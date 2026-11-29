@@ -1,0 +1,40 @@
+# English Words Trainer
+
+Learn English words inside Obsidian:
+
+- **Home** — today's goal, streak, word progress, 2-week activity and a menu of all pages.
+- **Learn New Words** — pick a topic and answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
+- **Study Words** — a plain Markdown table you own: `| Слово | Перевод | Объяснение | Пример | # |`. You can point the plugin at an existing table in the same format.
+- **Train** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank in an example sentence, typing. After each answer you see the definition and example from your table and when the word comes back.
+
+The pages are normal notes with an `english-words` code block, so they live in your vault and follow your theme (light/dark, any accent colour). Pronunciation uses your system's text-to-speech and works offline.
+
+## Pricing and disclosures
+
+- **Payment is required for full access.** The "Popular words" topic is free. A one-time purchase (no subscription) unlocks all other topics, including topics added in later versions.
+- **Network use:** only to activate and re-check a license key with Lemon Squeezy (`api.lemonsqueezy.com`), at most once a week. Nothing else is sent. If the server can't be reached, an activated license keeps working.
+- No telemetry, no ads, no account.
+
+## Files and data
+
+On first start the plugin creates `EnglishWords/` with `Home.md`, `Learn New Words.md`, `Study Words.md` and `Train.md`. Existing files are never overwritten. Learning progress (FSRS schedule, daily stats) is stored in the plugin's `data.json` in your vault, so the word table stays clean.
+
+## Development
+
+```bash
+npm install
+npm run dev        # watch build to main.js
+npm run build:dev  # one-off dev build (accepts the test key DEV-UNLOCK)
+npm run build      # production build
+npm test           # logic tests: table parsing, quiz options, FSRS, streaks
+npm run harness    # builds harness/dist: the real views in a browser with a stubbed Obsidian API
+```
+
+Copy `main.js`, `manifest.json` and `styles.css` to `<vault>/.obsidian/plugins/english-words-trainer/`.
+
+Before selling: create the product in Lemon Squeezy and fill `LICENSE_CONFIG` in `src/license.ts` (store id, product id, checkout URL).
+
+## Word data
+
+- Word frequency: [top-english-wordlists](https://github.com/david47k/top-english-wordlists) (david47k), derived from Google Books Ngrams (2012), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). `scripts/build-wordlist.mjs` turns it into `data/wordlist-2500.txt` (lemmas via [wink-lemmatizer](https://github.com/winkjs/wink-lemmatizer), MIT; validity via WordNet lemmas from wink-lexicon).
+- Dictionary entries in `data/packs/` (translations, definitions, examples) were written for this project and are checked by `npm run validate`.

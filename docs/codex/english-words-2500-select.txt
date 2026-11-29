@@ -1,0 +1,14 @@
+Task: build the list of the 2500 most frequent English words (lemmas) for a vocabulary-learning plugin.
+
+Input: data/source/top_english_words_lower_10000.txt — one word per line, most frequent first (Google Books Ngrams, CC BY 3.0). It contains inflected forms, names, abbreviations and junk.
+
+Output: data/wordlist-2500.txt — exactly 2500 lines, one lemma per line, lower case, only letters a–z (an apostrophe or hyphen only if the dictionary form has one), no duplicates. Order = position of the first appearance of the lemma or any of its forms in the input.
+
+Rules:
+- Reduce forms to the dictionary lemma: was/is/been -> be, years -> year, made -> make, better/best -> good, children -> child. A form that is a separate common word stays separate (e.g. "used" as in "used to" -> use; "following" -> follow; "however" stays).
+- Skip: articles (a, an, the), proper names and places (john, london, america, english as a language name is fine to keep), abbreviations and letters (op, mr, st, ii, b), numbers written in digits, non-English and archaic words, offensive words.
+- Keep pronouns, prepositions, conjunctions, modal verbs and number words (one, two, hundred).
+- Continue down the input until you have 2500 lemmas.
+
+Do it with a small script plus your own judgement for the lemma mapping; do not download anything and do not change any other file. Do not commit.
+Finally check: `wc -l data/wordlist-2500.txt` is 2500 and `sort data/wordlist-2500.txt | uniq -d` is empty. Reply in Russian with: how many input lines you used, 20 examples of skipped words, and any lemma decisions you were unsure about. Keep the reply short.

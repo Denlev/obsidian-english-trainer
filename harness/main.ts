@@ -1,0 +1,131 @@
+import type { Ctx, Page } from "../src/controller.ts";
+import { dayKey, defaultData, today } from "../src/data.ts";
+import { PACKS } from "../src/packs/index.ts";
+import { Srs, type StoredCard } from "../src/srs.ts";
+import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
+import type { Grade, Pack, WordEntry } from "../src/types.ts";
+import type { View } from "../src/ui/dom.ts";
+import { HomeView } from "../src/ui/home.ts";
+import { LearnView } from "../src/ui/learn.ts";
+import { TrainView } from "../src/ui/train.ts";
+
+const USER_ROWS = `| **copper** | 1) медь | A reddish-brown metal used especially for electrical wires and pipes.<br>(Красновато-коричневый металл, часто используемый для проводов и труб.) | 1) The wires are made of copper.<br>(Провода сделаны из меди.)<br>2) Copper conducts electricity very well.<br>(Медь очень хорошо проводит электричество.) | 502 |
+| **retain** | 1) сохранять <br>2) удерживать <br>3) запоминать | To keep something, continue having it, or remember information. <br>(Сохранять что-то, продолжать владеть этим или удерживать информацию в памяти.) | 1) The company wants to **retain** its best employees. <br>(Компания хочет удержать своих лучших сотрудников.) <br>2) The system **retains** user data for 30 days. <br>(Система хранит данные пользователей в течение 30 дней.) | 597 |`;
+
+const params = new URLSearchParams(location.search);
+
+async function boot() {
+  const srs = await Srs.create();
+  const data = defaultData();
+  let md = `${TABLE_HEADER}\n${USER_ROWS}\n`;
+  if (params.get("empty") !== "1") {
+    for (const w of PACKS[0].words.slice(0, 14)) md = appendEntry(md, w) ?? md;
+    // History: a few reviewed words and two weeks of activity.
+    const now = new Date();
+    const rows = parseStudyTable(md);
+    rows.slice(0, 9).forEach((r, i) => {
+      let card: StoredCard | undefined;
+      let t = new Date(now.getTime() - (60 - i * 4) * 86400000);
+      for (let k = 0; k < (i % 4) + 1; k++) {
+        card = srs.review(card, "good", t);
+        t = new Date(new Date(card.dueAt).getTime() + 1000);
+      }
+      if (i % 3 === 0 && card) card = { ...card, dueAt: new Date(now.getTime() - 3600000).toISOString() };
+      data.cards[normalizeWord(r.word)] = card!;
+    });
+    for (let i = 13; i >= 1; i--) {
+      if (i === 5 || i === 9) continue;
+      const d = new Date(now);
+      d.setDate(d.getDate() - i);
+      const reviewed = Math.round(6 + 14 * Math.abs(Math.sin(i)));
+      data.days[dayKey(d)] = { reviewed, correct: Math.round(reviewed * 0.8), newWords: 3, added: 2 };
+    }
+    data.seen.top = PACKS[0].words.slice(0, 20).map((w) => normalizeWord(w.word));
+  }
+
+  const listeners = new Set<() => void>();
+  const emit = () => listeners.forEach((l) => l());
+  let unlocked = params.get("unlocked") === "1";
+  let current: View | null = null;
+  const host = document.getElementById("page")!;
+
+  const ctx: Ctx = {
+    data,
+    packs: PACKS,
+    isUnlocked: (p: Pack) => p.free || unlocked,
+    readStudyRows: async () => parseStudyTable(md),
+    addToStudy: async (entry: WordEntry) => {
+      const next = appendEntry(md, entry);
+      if (next === null) return "exists";
+      md = next;
+      today(data).added++;
+      emit();
+      return "added";
+    },
+    review: async (word: string, grade: Grade) => {
+      const key = normalizeWord(word);
+      const prev = data.cards[key];
+      const card = srs.review(prev, grade);
+      data.cards[key] = card;
+      const d = today(data);
+      d.reviewed++;
+      if (grade !== "again") d.correct++;
+      if (!prev || prev.reps === 0) d.newWords++;
+      emit();
+      return card;
+    },
+    markSeen: async (packId: string, word: string) => {
+      (data.seen[packId] ??= []).push(normalizeWord(word));
+    },
+    markKnown: async (word: string) => {
+      data.known.push(normalizeWord(word));
+    },
+    resetPack: async (packId: string) => {
+      delete data.seen[packId];
+    },
+    speak: (text: string) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-US";
+      speechSynthesis.speak(u);
+    },
+    open: (page: Page) => show(page),
+    openSettings: () => console.log("settings"),
+    showUnlock: () => {
+      if (confirm("Harness: unlock all packs?")) {
+        unlocked = true;
+        show(currentPage);
+      }
+    },
+    notice: (m: string) => console.log("notice", m),
+    onChange: (cb: () => void) => {
+      listeners.add(cb);
+      return () => listeners.delete(cb);
+    },
+  };
+
+  let currentPage: Page = (params.get("page") as Page) || "home";
+  function show(page: Page) {
+    currentPage = page;
+    current?.destroy();
+    host.replaceChildren();
+    document.querySelectorAll<HTMLButtonElement>("[data-page]").forEach((b) => b.classList.toggle("active", b.dataset.page === page));
+    if (page === "study") {
+      const pre = document.createElement("pre");
+      pre.className = "study-md";
+      pre.textContent = md;
+      host.append(pre);
+      current = null;
+      return;
+    }
+    const wrap = document.createElement("div");
+    wrap.className = "block-language-english-words";
+    host.append(wrap);
+    current = page === "learn" ? new LearnView(ctx) : page === "train" ? new TrainView(ctx) : new HomeView(ctx);
+    current.mount(wrap);
+  }
+  document.querySelectorAll<HTMLButtonElement>("[data-page]").forEach((b) => b.addEventListener("click", () => show(b.dataset.page as Page)));
+  (window as unknown as { ewShow: typeof show }).ewShow = show;
+  show(currentPage);
+}
+
+void boot();

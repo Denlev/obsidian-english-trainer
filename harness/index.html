@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Words — preview harness</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Approximation of Obsidian's default theme variables. */
+  body {
+    --font-interface: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+    --font-monospace: Menlo, monospace;
+    --font-ui-smaller: 12px; --font-ui-small: 13px; --font-ui-medium: 15px;
+    --radius-m: 8px; --radius-l: 12px;
+    --interactive-accent: hsl(258, 88%, 66%); --interactive-accent-hover: hsl(258, 88%, 72%);
+    --text-on-accent: #fff;
+    margin: 0; font-family: var(--font-interface); font-size: 16px;
+  }
+  body.theme-light {
+    --background-primary: #fff; --background-secondary: #f6f6f6;
+    --background-modifier-border: #e3e3e3; --background-modifier-hover: rgba(0,0,0,.06);
+    --text-normal: #222; --text-muted: #5c5c5c; --text-faint: #ababab;
+    --color-green: #08b94e; --color-green-rgb: 8,185,78; --color-red: #e93147; --color-red-rgb: 233,49,71; --color-orange: #ec7500; --color-yellow: #e0ac00;
+    --interactive-normal: #fff;
+  }
+  body.theme-dark {
+    --background-primary: #1e1e1e; --background-secondary: #262626;
+    --background-modifier-border: #363636; --background-modifier-hover: rgba(255,255,255,.075);
+    --text-normal: #dadada; --text-muted: #b3b3b3; --text-faint: #666;
+    --color-green: #44cf6e; --color-green-rgb: 68,207,110; --color-red: #fb464c; --color-red-rgb: 251,70,76; --color-orange: #e9973f; --color-yellow: #e0de71;
+    --interactive-normal: #363636;
+  }
+  body.accent-green { --interactive-accent: #2f9e74; --interactive-accent-hover: #38b787; }
+  body.accent-blue { --interactive-accent: #3b82f6; --interactive-accent-hover: #5b96f7; }
+  body { background: var(--background-primary); color: var(--text-normal); }
+  /* Obsidian's global button style, so leaks show up here. */
+  button { background-color: var(--interactive-normal); box-shadow: 0 1px 2px rgba(0,0,0,.25); height: 30px; padding: 4px 12px; border: 0; border-radius: 4px; font-size: 13px; color: var(--text-normal); }
+  .svg-icon { width: 16px; height: 16px; stroke-width: 2; }
+  .bar { position: sticky; top: 0; z-index: 2; display: flex; gap: 6px; padding: 8px 16px; border-bottom: 1px solid var(--background-modifier-border); background: var(--background-secondary); font-size: 12px; align-items: center; }
+  .bar .active { outline: 2px solid var(--interactive-accent); }
+  .view { max-width: 760px; margin: 0 auto; padding: 24px 28px; }
+  .study-md { white-space: pre-wrap; font-size: 11px; }
+</style>
+</head>
+<body class="theme-light">
+  <div class="bar">
+    <button data-page="home">Home</button>
+    <button data-page="learn">Learn</button>
+    <button data-page="study">Study (md)</button>
+    <button data-page="train">Train</button>
+    <span style="flex:1"></span>
+    <button onclick="document.body.classList.toggle('theme-dark');document.body.classList.toggle('theme-light')">Light/Dark</button>
+    <button onclick="const b=document.body.classList;const n=b.contains('accent-green')?'accent-blue':b.contains('accent-blue')?'':'accent-green';b.remove('accent-green','accent-blue');if(n)b.add(n)">Accent</button>
+  </div>
+  <div class="view markdown-rendered"><div id="page"></div></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

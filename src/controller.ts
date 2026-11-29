@@ -1,0 +1,27 @@
+import type { PluginData } from "./data.ts";
+import type { StoredCard } from "./srs.ts";
+import type { Grade, Pack, StudyRow, WordEntry } from "./types.ts";
+
+export type Page = "home" | "learn" | "study" | "train";
+
+/** What the views need from the plugin. The browser harness implements it in memory. */
+export interface Ctx {
+  readonly data: PluginData;
+  readonly packs: Pack[];
+  isUnlocked(pack: Pack): boolean;
+  readStudyRows(): Promise<StudyRow[]>;
+  /** Adds a word to the Study Words table. */
+  addToStudy(entry: WordEntry): Promise<"added" | "exists">;
+  /** Records a training answer; returns the new schedule. */
+  review(word: string, grade: Grade): Promise<StoredCard>;
+  markSeen(packId: string, word: string): Promise<void>;
+  markKnown(word: string): Promise<void>;
+  resetPack(packId: string): Promise<void>;
+  speak(text: string): void;
+  open(page: Page): void;
+  openSettings(): void;
+  showUnlock(): void;
+  notice(message: string): void;
+  /** Subscribes to data changes; returns an unsubscribe function. */
+  onChange(cb: () => void): () => void;
+}

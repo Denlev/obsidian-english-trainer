@@ -1,0 +1,30 @@
+{
+  "name": "obsidian-english-words",
+  "version": "0.1.0",
+  "description": "Learn English words in Obsidian: topic quizzes, a word table and spaced-repetition training.",
+  "main": "main.js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "build:dev": "tsc --noEmit && node esbuild.config.mjs development",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "harness": "node harness/build.mjs",
+    "validate": "node scripts/validate-packs.mjs",
+    "progress": "node scripts/progress.mjs",
+    "install-vault": "npm run build && node scripts/install.mjs"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.84.0",
+    "obsidian": "^1.14.4",
+    "typescript": "^5.9.0",
+    "wink-lemmatizer": "^3.0.4"
+  },
+  "dependencies": {
+    "ts-fsrs": "^6.0.1"
+  }
+}

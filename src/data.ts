@@ -1,0 +1,131 @@
+import type { StoredCard } from "./srs.ts";
+
+export interface Settings {
+  folder: string;
+  /** Vault path of the Study Words table. It can point to an existing word table. */
+  studyFile: string;
+  dailyNewLimit: number;
+  autoAdvanceMs: number;
+  tts: boolean;
+  ttsRate: number;
+  readingMode: boolean;
+}
+
+export interface DayStat {
+  reviewed: number;
+  correct: number;
+  /** Words reviewed for the first time (counts against the daily new-word limit). */
+  newWords: number;
+  added: number;
+}
+
+export interface LicenseState {
+  key: string;
+  instanceId: string;
+  valid: boolean;
+  checkedAt: number;
+}
+
+export interface PluginData {
+  version: 1;
+  initialized: boolean;
+  settings: Settings;
+  /** FSRS state per word (lower-case). */
+  cards: Record<string, StoredCard>;
+  /** Words already answered in Learn New Words, per pack. */
+  seen: Record<string, string[]>;
+  /** Words marked "I know this word". */
+  known: string[];
+  /** Activity per local date (YYYY-MM-DD). */
+  days: Record<string, DayStat>;
+  license: LicenseState | null;
+}
+
+export const DEFAULT_FOLDER = "EnglishWords";
+
+export function defaultData(): PluginData {
+  return {
+    version: 1,
+    initialized: false,
+    settings: {
+      folder: DEFAULT_FOLDER,
+      studyFile: `${DEFAULT_FOLDER}/Study Words.md`,
+      dailyNewLimit: 20,
+      autoAdvanceMs: 900,
+      tts: true,
+      ttsRate: 0.9,
+      readingMode: true,
+    },
+    cards: {},
+    seen: {},
+    known: [],
+    days: {},
+    license: null,
+  };
+}
+
+export function mergeData(raw: unknown): PluginData {
+  const base = defaultData();
+  if (!raw || typeof raw !== "object") return base;
+  const r = raw as Partial<PluginData>;
+  return {
+    ...base,
+    ...r,
+    version: 1,
+    settings: { ...base.settings, ...(r.settings ?? {}) },
+    cards: r.cards ?? {},
+    seen: r.seen ?? {},
+    known: r.known ?? [],
+    days: r.days ?? {},
+    license: r.license ?? null,
+  };
+}
+
+export function dayKey(date = new Date()): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, "0");
+  const d = String(date.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+export function today(data: PluginData, date = new Date()): DayStat {
+  const key = dayKey(date);
+  return (data.days[key] ??= { reviewed: 0, correct: 0, newWords: 0, added: 0 });
+}
+
+function active(stat: DayStat | undefined): boolean {
+  return !!stat && stat.reviewed + stat.added > 0;
+}
+
+/** Consecutive active days ending today (or yesterday, so the streak is not lost before today's practice). */
+export function streak(data: PluginData, now = new Date()): number {
+  const d = new Date(now);
+  if (!active(data.days[dayKey(d)])) d.setDate(d.getDate() - 1);
+  let count = 0;
+  while (active(data.days[dayKey(d)])) {
+    count++;
+    d.setDate(d.getDate() - 1);
+  }
+  return count;
+}
+
+export function lastDays(data: PluginData, n: number, now = new Date()): { key: string; date: Date; stat: DayStat | undefined }[] {
+  const out = [];
+  for (let i = n - 1; i >= 0; i--) {
+    const date = new Date(now);
+    date.setDate(date.getDate() - i);
+    const key = dayKey(date);
+    out.push({ key, date, stat: data.days[key] });
+  }
+  return out;
+}
+
+export function accuracy(data: PluginData, days: number, now = new Date()): number | null {
+  let reviewed = 0;
+  let correct = 0;
+  for (const { stat } of lastDays(data, days, now)) {
+    reviewed += stat?.reviewed ?? 0;
+    correct += stat?.correct ?? 0;
+  }
+  return reviewed ? Math.round((correct / reviewed) * 100) : null;
+}

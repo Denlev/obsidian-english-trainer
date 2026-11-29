@@ -1,0 +1,149 @@
+import { setIcon } from "obsidian";
+
+type Child = Node | string | null | undefined | false;
+
+interface Props {
+  cls?: string;
+  text?: string;
+  attr?: Record<string, string>;
+  style?: Record<string, string>;
+  on?: { [K in keyof HTMLElementEventMap]?: (e: HTMLElementEventMap[K]) => void };
+}
+
+export function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Props = {}, children: Child[] = []): HTMLElementTagNameMap[K] {
+  const el = document.createElement(tag);
+  if (props.cls) el.className = props.cls;
+  if (props.text !== undefined) el.textContent = props.text;
+  for (const [k, v] of Object.entries(props.attr ?? {})) el.setAttribute(k, v);
+  for (const [k, v] of Object.entries(props.style ?? {})) el.style.setProperty(k, v);
+  for (const [k, fn] of Object.entries(props.on ?? {})) el.addEventListener(k, fn as EventListener);
+  for (const c of children) if (c) el.append(c);
+  return el;
+}
+
+export function icon(name: string, cls = "ew-icon"): HTMLSpanElement {
+  const el = h("span", { cls, attr: { "aria-hidden": "true" } });
+  setIcon(el, name);
+  return el;
+}
+
+export function button(
+  label: string,
+  onClick: () => void,
+  opts: { cls?: string; icon?: string; iconAfter?: string; title?: string; disabled?: boolean } = {},
+): HTMLButtonElement {
+  const b = h("button", { cls: `ew-btn ${opts.cls ?? ""}`.trim(), attr: { type: "button" } }, [
+    opts.icon ? icon(opts.icon) : null,
+    label ? h("span", { text: label }) : null,
+    opts.iconAfter ? icon(opts.iconAfter) : null,
+  ]);
+  if (opts.title) {
+    b.setAttribute("aria-label", opts.title);
+    b.title = opts.title;
+  }
+  if (opts.disabled) b.disabled = true;
+  b.addEventListener("click", (e) => {
+    e.preventDefault();
+    onClick();
+  });
+  return b;
+}
+
+/** Renders text with **bold** segments; any other markup is shown as plain text. */
+export function inline(text: string, cls?: string, tag: "div" | "span" | "p" = "span"): HTMLElement {
+  const el = h(tag, { cls });
+  const clean = text.replace(/<[^>]+>/g, "");
+  clean.split(/(\*\*[^*]+\*\*)/g).forEach((part) => {
+    if (!part) return;
+    if (part.startsWith("**") && part.endsWith("**")) el.append(h("strong", { text: part.slice(2, -2) }));
+    else el.append(part);
+  });
+  return el;
+}
+
+export function progressBar(value: number, max: number, cls = ""): HTMLElement {
+  const pct = max > 0 ? Math.min(100, Math.round((value / max) * 100)) : 0;
+  return h("div", { cls: `ew-bar ${cls}`.trim(), attr: { role: "progressbar", "aria-valuenow": String(pct), "aria-valuemin": "0", "aria-valuemax": "100" } }, [
+    h("div", { cls: "ew-bar-fill", style: { width: `${pct}%` } }),
+  ]);
+}
+
+export function plural(n: number, one: string, few: string, many: string): string {
+  const m10 = n % 10;
+  const m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return one;
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+  return many;
+}
+
+export function speakButton(ctx: { speak(text: string): void; data: { settings: { tts: boolean } } }, text: string): HTMLButtonElement | null {
+  if (!ctx.data.settings.tts) return null;
+  return button("", () => ctx.speak(text), { cls: "ew-btn-icon ew-speak", icon: "volume-2", title: "Произнести" });
+}
+
+const POS_LABEL: Record<string, string> = {
+  noun: "сущ.",
+  verb: "глагол",
+  adj: "прил.",
+  adv: "нареч.",
+  phrase: "фраза",
+  other: "",
+};
+
+export function posLabel(pos?: string): string {
+  return pos ? POS_LABEL[pos] ?? "" : "";
+}
+
+/** Base view: a focusable root that cleans up its listeners and timers on destroy. */
+export abstract class View {
+  root: HTMLElement;
+  protected cleanups: (() => void)[] = [];
+  private timers = new Set<number>();
+
+  constructor(cls: string) {
+    this.root = h("div", { cls: `ew-root ${cls}`, attr: { tabindex: "0" } });
+    // Keep clicks inside the widget from moving the editor cursor in Live Preview.
+    this.root.addEventListener("mousedown", (e) => e.stopPropagation());
+    this.root.addEventListener("keydown", (e) => this.onKey(e));
+  }
+
+  mount(parent: HTMLElement): void {
+    parent.append(this.root);
+    this.render();
+  }
+
+  destroy(): void {
+    this.cleanups.forEach((fn) => fn());
+    this.cleanups = [];
+    this.timers.forEach((t) => window.clearTimeout(t));
+    this.timers.clear();
+  }
+
+  protected later(fn: () => void, ms: number): number {
+    const id = window.setTimeout(() => {
+      this.timers.delete(id);
+      fn();
+    }, ms);
+    this.timers.add(id);
+    return id;
+  }
+
+  protected cancel(id: number | null): void {
+    if (id === null) return;
+    window.clearTimeout(id);
+    this.timers.delete(id);
+  }
+
+  protected focus(): void {
+    // Only take focus if nothing else (like the editor) is being typed into.
+    const active = document.activeElement;
+    if (!active || active === document.body || this.root.contains(active)) this.root.focus({ preventScroll: true });
+  }
+
+  protected setContent(...children: Child[]): void {
+    this.root.replaceChildren(...(children.filter(Boolean) as (Node | string)[]));
+  }
+
+  abstract render(): void;
+  protected onKey(_e: KeyboardEvent): void {}
+}
