@@ -4,7 +4,7 @@ import { buildChoice, checkTyped, findWordForm, rowKey, shuffle, type TypedResul
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
-import { button, h, icon, inline, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { button, h, icon, inline, levelChip, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type";
 
@@ -372,9 +372,10 @@ export class TrainView extends View {
       h("section", { cls: "ew-card ew-word-card" }, [
         h("div", { cls: "ew-card-top" }, [
           h("span", { cls: "ew-chip", text: MODE_LABEL[it.mode] }),
+          levelChip(entry?.level),
           it.isNew && !it.retry ? h("span", { cls: "ew-chip ew-chip-accent", text: "новое" }) : null,
           it.retry ? h("span", { cls: "ew-chip", text: "повтор" }) : null,
-          entry?.pos && it.mode === "en-ru" ? h("span", { cls: "ew-chip", text: posLabel(entry.pos) }) : null,
+          posLabel(entry?.pos) && it.mode === "en-ru" ? h("span", { cls: "ew-chip", text: posLabel(entry?.pos) }) : null,
         ]),
         prompt,
         it.mode === "en-ru" && !done ? h("div", { cls: "ew-ipa-row" }, [entry?.ipa ? h("span", { cls: "ew-ipa", text: `/${entry.ipa}/` }) : null, speakButton(this.ctx, it.row.word)]) : null,

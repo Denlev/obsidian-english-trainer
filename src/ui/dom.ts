@@ -81,6 +81,12 @@ export function speakButton(ctx: { speak(text: string): void; data: { settings: 
   return button("", () => ctx.speak(text), { cls: "ew-btn-icon ew-speak", icon: "volume-2", title: "Произнести" });
 }
 
+export function levelChip(level?: string): HTMLElement | null {
+  if (!level) return null;
+  const label = level === "C1" ? "C1+" : level;
+  return h("span", { cls: `ew-chip ew-lv ew-lv-${level.toLowerCase()}`, text: label, attr: { title: "Уровень CEFR" } });
+}
+
 const POS_LABEL: Record<string, string> = {
   noun: "сущ.",
   verb: "глагол",

@@ -3,7 +3,7 @@
 Learn English words inside Obsidian:
 
 - **Home** — today's goal, streak, word progress, 2-week activity and a menu of all pages.
-- **Learn New Words** — pick a topic and answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
+- **Learn New Words** — choose word levels (A1–C1+, CEFR) and a topic, then answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
 - **Study Words** — a plain Markdown table you own: `| Слово | Перевод | Объяснение | Пример | # |`. You can point the plugin at an existing table in the same format.
 - **Train** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank in an example sentence, typing. After each answer you see the definition and example from your table and when the word comes back.
 
@@ -37,4 +37,5 @@ Before selling: create the product in Lemon Squeezy and fill `LICENSE_CONFIG` in
 ## Word data
 
 - Word frequency: [top-english-wordlists](https://github.com/david47k/top-english-wordlists) (david47k), derived from Google Books Ngrams (2012), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). `scripts/build-wordlist.mjs` turns it into `data/wordlist-2500.txt` (lemmas via [wink-lemmatizer](https://github.com/winkjs/wink-lemmatizer), MIT; validity via WordNet lemmas from wink-lexicon).
+- Word levels: The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html (via [olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj)); free for research and commercial use with citation. CEFR-J covers A1–B2; other words are shown as C1+. `scripts/assign-levels.mjs` writes `data/levels.json`.
 - Dictionary entries in `data/packs/` (translations, definitions, examples) were written for this project and are checked by `npm run validate`.

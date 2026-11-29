@@ -80,6 +80,9 @@ async function boot() {
     markKnown: async (word: string) => {
       data.known.push(normalizeWord(word));
     },
+    setLevels: (levels) => {
+      data.settings.levels = levels;
+    },
     resetPack: async (packId: string) => {
       delete data.seen[packId];
     },

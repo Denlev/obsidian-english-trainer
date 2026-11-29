@@ -2,6 +2,7 @@ import type { Ctx, Page } from "../controller.ts";
 import { accuracy, lastDays, streak, today } from "../data.ts";
 import { rowKey } from "../quiz.ts";
 import { isDue, wordStatus } from "../srs.ts";
+import { byLevels, levelsLabel } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { StudyRow } from "../types.ts";
 import { button, h, icon, plural, progressBar, View } from "./dom.ts";
@@ -139,14 +140,18 @@ export class HomeView extends View {
     const known = new Set(this.ctx.data.known);
     return h("section", { cls: "ew-card" }, [
       h("div", { cls: "ew-card-head" }, [
-        h("h3", { cls: "ew-card-title", text: "Темы" }),
+        h("h3", { cls: "ew-card-title" }, [
+          h("span", { text: "Темы" }),
+          h("button", { cls: "ew-levels-link", text: `· ${levelsLabel(this.ctx.data.settings.levels)}`, attr: { type: "button", title: "Выбрать уровень слов" }, on: { click: () => this.ctx.open("learn") } }),
+        ]),
         this.ctx.packs.some((p) => !this.ctx.isUnlocked(p))
           ? button("Открыть все словари", () => this.ctx.showUnlock(), { cls: "ew-btn-ghost ew-btn-sm", icon: "lock-open" })
           : h("span", { cls: "ew-chip ew-chip-ok" }, [icon("badge-check"), h("span", { text: "Полная версия" })]),
       ]),
       h("div", { cls: "ew-topic-list" }, this.ctx.packs.map((pack) => {
         const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
-        const done = pack.words.filter((w) => {
+        const words = byLevels(pack.words, this.ctx.data.settings.levels);
+        const done = words.filter((w) => {
           const k = normalizeWord(w.word);
           return seen.has(k) || inStudy.has(k) || known.has(k);
         }).length;
@@ -155,9 +160,9 @@ export class HomeView extends View {
           h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
           h("span", { cls: "ew-topic-row-main" }, [
             h("span", { cls: "ew-topic-row-title" }, [h("span", { text: pack.title }), unlocked ? null : icon("lock", "ew-icon ew-muted")]),
-            progressBar(done, pack.words.length),
+            progressBar(done, words.length),
           ]),
-          h("span", { cls: "ew-muted ew-small ew-nowrap", text: `${done} / ${pack.words.length}` }),
+          h("span", { cls: "ew-muted ew-small ew-nowrap", text: `${done} / ${words.length}` }),
         ]);
         rowEl.addEventListener("click", () => (unlocked ? this.ctx.open("learn") : this.ctx.showUnlock()));
         return rowEl;

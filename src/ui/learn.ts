@@ -1,8 +1,9 @@
 import type { Ctx } from "../controller.ts";
 import { buildChoice, entryPools, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
+import { byLevels, LEVEL_INFO, LEVELS } from "../levels.ts";
 import type { Pack, WordEntry } from "../types.ts";
-import { button, h, icon, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { button, h, icon, levelChip, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
 
 interface Item {
   entry: WordEntry;
@@ -51,11 +52,13 @@ export class LearnView extends View {
     const cards = this.ctx.packs.map((pack) => {
       const unlocked = this.ctx.isUnlocked(pack);
       const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
-      const done = pack.words.filter((w) => {
+      const words = byLevels(pack.words, this.ctx.data.settings.levels);
+      const done = words.filter((w) => {
         const k = normalizeWord(w.word);
         return seen.has(k) || this.studyKeys.has(k) || known.has(k);
       }).length;
-      const card = h("button", { cls: `ew-topic ${unlocked ? "" : "is-locked"}`, attr: { type: "button" } }, [
+      const empty = words.length === 0;
+      const card = h("button", { cls: `ew-topic ${unlocked ? "" : "is-locked"} ${empty ? "is-empty" : ""}`, attr: { type: "button" } }, [
         h("div", { cls: "ew-topic-head" }, [
           h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
           unlocked ? null : h("span", { cls: "ew-chip ew-chip-lock" }, [icon("lock"), h("span", { text: "Полная версия" })]),
@@ -63,10 +66,11 @@ export class LearnView extends View {
         h("div", { cls: "ew-topic-title", text: pack.title }),
         h("div", { cls: "ew-topic-desc", text: pack.description }),
         h("div", { cls: "ew-topic-foot" }, [
-          progressBar(done, pack.words.length),
-          h("span", { cls: "ew-muted ew-small", text: `${done} из ${pack.words.length}` }),
+          progressBar(done, words.length),
+          h("span", { cls: "ew-muted ew-small", text: empty ? "Нет слов выбранного уровня" : `${done} из ${words.length}` }),
         ]),
       ]);
+      if (empty) card.disabled = true;
       card.addEventListener("click", () => (unlocked ? void this.start(pack) : this.ctx.showUnlock()));
       return card;
     });
@@ -79,6 +83,7 @@ export class LearnView extends View {
         ]),
         button("", () => this.ctx.open("home"), { cls: "ew-btn-icon", icon: "home", title: "Главная" }),
       ]),
+      this.levelPicker(),
       h("div", { cls: "ew-topic-grid" }, cards),
       locked.length
         ? h("div", { cls: "ew-banner" }, [
@@ -98,12 +103,36 @@ export class LearnView extends View {
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
     const known = new Set(this.ctx.data.known);
-    const queue = pack.words.filter((w) => {
+    const queue = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => {
       const k = normalizeWord(w.word);
       return !seen.has(k) && !known.has(k) && !this.studyKeys.has(k);
     });
     this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0 };
     this.next();
+  }
+
+  /** Level filter: toggles; at least one level stays on. */
+  private levelPicker(): HTMLElement {
+    const chosen = new Set(this.ctx.data.settings.levels);
+    return h("div", { cls: "ew-levels", attr: { role: "group", "aria-label": "Уровень слов" } }, [
+      h("span", { cls: "ew-levels-label", text: "Уровень слов" }),
+      h("div", { cls: "ew-levels-row" }, LEVELS.map((level) => {
+        const on = chosen.has(level);
+        const b = h("button", { cls: `ew-level ew-lv-${level.toLowerCase()} ${on ? "is-on" : ""}`, attr: { type: "button", "aria-pressed": String(on) } }, [
+          h("span", { cls: "ew-level-code", text: LEVEL_INFO[level].label }),
+          h("span", { cls: "ew-level-name", text: LEVEL_INFO[level].name }),
+        ]);
+        b.addEventListener("click", () => {
+          const next = new Set(chosen);
+          if (on) next.delete(level);
+          else next.add(level);
+          if (next.size === 0) return;
+          this.ctx.setLevels(LEVELS.filter((l) => next.has(l)));
+          void this.renderTopics();
+        });
+        return b;
+      })),
+    ]);
   }
 
   // ---------- quiz ----------
@@ -253,7 +282,10 @@ export class LearnView extends View {
       ]),
       progressBar(position - (done ? 0 : 1), Math.max(total, 1), "ew-bar-thin"),
       h("section", { cls: "ew-card ew-word-card" }, [
-        it.entry.pos ? h("span", { cls: "ew-chip", text: posLabel(it.entry.pos) }) : null,
+        h("div", { cls: "ew-card-top" }, [
+          levelChip(it.entry.level),
+          posLabel(it.entry.pos) ? h("span", { cls: "ew-chip", text: posLabel(it.entry.pos) }) : null,
+        ]),
         h("div", { cls: "ew-word", text: it.entry.word, attr: { lang: "en" } }),
         h("div", { cls: "ew-ipa-row" }, [
           it.entry.ipa ? h("span", { cls: "ew-ipa", text: `/${it.entry.ipa}/` }) : null,

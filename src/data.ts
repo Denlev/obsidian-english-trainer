@@ -1,4 +1,5 @@
 import type { StoredCard } from "./srs.ts";
+import type { Level } from "./types.ts";
 
 export interface Settings {
   folder: string;
@@ -9,6 +10,8 @@ export interface Settings {
   tts: boolean;
   ttsRate: number;
   readingMode: boolean;
+  /** Word levels shown in Learn New Words. */
+  levels: Level[];
 }
 
 export interface DayStat {
@@ -55,6 +58,7 @@ export function defaultData(): PluginData {
       tts: true,
       ttsRate: 0.9,
       readingMode: true,
+      levels: ["A1", "A2", "B1", "B2", "C1"],
     },
     cards: {},
     seen: {},

@@ -5,7 +5,7 @@ import { activateLicense, deactivateLicense, LICENSE_CONFIG, purchaseConfigured,
 import { PACKS } from "./packs/index.ts";
 import { Srs, type StoredCard } from "./srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "./table.ts";
-import type { Grade, Pack, StudyRow, WordEntry } from "./types.ts";
+import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 import type { View } from "./ui/dom.ts";
 import { HomeView } from "./ui/home.ts";
 import { LearnView } from "./ui/learn.ts";
@@ -196,6 +196,11 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
       const words = new Set(pack.words.map((w) => normalizeWord(w.word)));
       this.data.known = this.data.known.filter((k) => !words.has(k));
     }
+    this.save();
+  }
+
+  setLevels(levels: Level[]): void {
+    this.data.settings.levels = levels;
     this.save();
   }
 

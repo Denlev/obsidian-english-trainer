@@ -1,6 +1,6 @@
 import type { PluginData } from "./data.ts";
 import type { StoredCard } from "./srs.ts";
-import type { Grade, Pack, StudyRow, WordEntry } from "./types.ts";
+import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 
 export type Page = "home" | "learn" | "study" | "train";
 
@@ -17,6 +17,8 @@ export interface Ctx {
   markSeen(packId: string, word: string): Promise<void>;
   markKnown(word: string): Promise<void>;
   resetPack(packId: string): Promise<void>;
+  /** Chooses which word levels Learn New Words shows. */
+  setLevels(levels: Level[]): void;
   speak(text: string): void;
   open(page: Page): void;
   openSettings(): void;

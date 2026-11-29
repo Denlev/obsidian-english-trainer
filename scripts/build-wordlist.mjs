@@ -48,25 +48,30 @@ const SKIP = new Set([
   "von", "der", "des", "de", "la", "le", "du", "los", "que", "il", "et", "al", "qui", "nicht", "di", "da", "el", "en", "und", "per", "ibid", "etc", "vs", "cf", "ie", "eg",
   "thou", "thee", "thy", "thine", "hath", "doth", "ye", "shalt", "unto",
   "mr", "mrs", "ms", "dr", "st", "jr", "sr", "co", "inc", "ltd", "op",
+  // fragments of abbreviations and foreign phrases ("fig.", "eds.", "en masse", "pas de"), names
+  "fig", "non", "eds", "ed", "sub", "sec", "med", "min", "par", "don", "den", "masse", "pas", "mid", "jack", "fort", "doe", "negro", "china",
   "nigger", "faggot", "cunt", "chink", "fuck", "shit", "bitch", "whore", "dick", "cock", "nigga",
 ]);
 // Lemmatizer results that would be wrong for a learner.
 const KEEP_AS_IS = new Set(
-  "would could might should born means data news species series people perhaps however sometimes left ground media politics economics physics mathematics statistics goods clothes thanks united following further rather during morning evening ceiling feeling meaning building painting writing reading meeting training beginning hearing setting saying being thing nothing something anything everything king spring ring string evening across".split(" "),
+  "according clothes would could might should born means data news species series people perhaps however sometimes left ground media politics economics physics mathematics statistics goods clothes thanks united following further rather during morning evening ceiling feeling meaning building painting writing reading meeting training beginning hearing setting saying being thing nothing something anything everything king spring ring string evening across".split(" "),
 );
 const MAP = new Map(Object.entries({
   centre: "center", theatre: "theater", colour: "color", behaviour: "behavior", programme: "program", labour: "labor",
   favour: "favor", honour: "honor", defence: "defense", analyse: "analyze", organisation: "organization", realise: "realize",
   recognise: "recognize", neighbour: "neighbor", harbour: "harbor", humour: "humor", licence: "license", catalogue: "catalog",
   metre: "meter", fibre: "fiber", grey: "gray", towards: "toward", amongst: "among", whilst: "while", learnt: "learn",
-  others: "other",
+  others: "other", does: "do", lives: "life",
 }));
 
 function lemma(word) {
   if (KEEP_AS_IS.has(word)) return word;
   if (MAP.has(word)) return MAP.get(word);
+  // "pass", "discuss", "analysis" are already base forms; stripping their "s" gives "pas", "discus".
+  if (word !== "is" && /(ss|us|is)$/.test(word)) return word;
   const valid = (w) => w !== word && (dict.has(w) || MODERN.has(w));
-  for (const fn of [lemmatizer.noun, lemmatizer.verb, lemmatizer.adjective]) {
+  // Verb forms first: "does" is "do", not "doe".
+  for (const fn of [lemmatizer.verb, lemmatizer.noun, lemmatizer.adjective]) {
     const l = fn(word);
     if (valid(l)) return MAP.get(l) ?? l;
   }

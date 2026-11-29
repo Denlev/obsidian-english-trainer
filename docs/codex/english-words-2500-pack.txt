@@ -1,7 +1,7 @@
 Task: write dictionary entries for pack core-PACKNUM of the English Words Obsidian plugin (repository in the current directory).
 
 Words: lines LINEFROM–LINETO of data/wordlist-2500.txt, in that exact order (500 words).
-File: data/packs/core-PACKNUM.json — keep its existing id/title/emoji/description/free fields, fill "words". Change no other file. No network, no commits.
+File: data/packs/core-PACKNUM.json — keep its existing id/title/emoji/description/free fields, fill "words". The file may already start with finished entries for the first words: keep them unchanged and continue from the first missing word. Change no other file. No network, no commits.
 
 Entry format (see WordEntry in src/types.ts; style examples in src/packs/top.ts):
 {"word": "approach", "ipa": "əˈprəʊtʃ", "pos": "noun",

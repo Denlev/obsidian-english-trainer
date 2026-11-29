@@ -147,3 +147,15 @@ test("distractors never share a meaning with the correct answer", () => {
     assert.ok(!wrong.some((o) => /справл|управл/.test(o)), wrong.join(" | "));
   }
 });
+
+test("every shipped word has a CEFR level and level filters work", async () => {
+  const { byLevels, levelsLabel } = await import("../src/levels.ts");
+  for (const p of PACKS) for (const w of p.words) assert.ok(w.level, `${p.id}/${w.word} has no level`);
+  const words = PACKS.flatMap((p) => p.words);
+  const a = byLevels(words, ["A1", "A2"]);
+  assert.ok(a.length > 0 && a.every((w) => w.level === "A1" || w.level === "A2"));
+  assert.equal(byLevels(words, ["A1", "A2", "B1", "B2", "C1"]).length, words.length);
+  assert.equal(levelsLabel(["A1", "A2", "B1", "B2", "C1"]), "все уровни");
+  assert.equal(levelsLabel(["A2", "B1", "B2"]), "A2–B2");
+  assert.equal(levelsLabel(["A1", "C1"]), "A1, C1+");
+});

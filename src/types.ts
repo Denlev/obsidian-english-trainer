@@ -1,5 +1,8 @@
 export type Pos = "noun" | "verb" | "adj" | "adv" | "phrase" | "other";
 
+/** CEFR level; C1 means "C1 or above" (CEFR-J lists only A1–B2). */
+export type Level = "A1" | "A2" | "B1" | "B2" | "C1";
+
 /** One meaning of a word: English explanation plus its Russian translation. */
 export interface Sense {
   en: string;
@@ -16,6 +19,7 @@ export interface WordEntry {
   word: string;
   ipa?: string;
   pos?: Pos;
+  level?: Level;
   translations: string[];
   senses: Sense[];
   examples: Example[];
