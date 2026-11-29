@@ -13,6 +13,7 @@ const ctx = await esbuild.context({
   logLevel: "info",
   sourcemap: prod ? false : "inline",
   minify: prod,
+  charset: "utf8",
   treeShaking: true,
   define: { __DEV__: prod ? "false" : "true" },
   outfile: "main.js",

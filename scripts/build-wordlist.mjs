@@ -54,7 +54,7 @@ const SKIP = new Set([
 ]);
 // Lemmatizer results that would be wrong for a learner.
 const KEEP_AS_IS = new Set(
-  "according clothes would could might should born means data news species series people perhaps however sometimes left ground media politics economics physics mathematics statistics goods clothes thanks united following further rather during morning evening ceiling feeling meaning building painting writing reading meeting training beginning hearing setting saying being thing nothing something anything everything king spring ring string evening across".split(" "),
+  "according clothes clothing rent would could might should born means data news species series people perhaps however sometimes left ground media politics economics physics mathematics statistics goods clothes thanks united following further rather during morning evening ceiling feeling meaning building painting writing reading meeting training beginning hearing setting saying being thing nothing something anything everything king spring ring string evening across".split(" "),
 );
 const MAP = new Map(Object.entries({
   centre: "center", theatre: "theater", colour: "color", behaviour: "behavior", programme: "program", labour: "labor",
