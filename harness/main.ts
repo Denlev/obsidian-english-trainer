@@ -4,10 +4,7 @@ import { PACKS } from "../src/packs/index.ts";
 import { Srs, type StoredCard } from "../src/srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
 import type { Grade, Pack, WordEntry } from "../src/types.ts";
-import type { View } from "../src/ui/dom.ts";
-import { HomeView } from "../src/ui/home.ts";
-import { LearnView } from "../src/ui/learn.ts";
-import { TrainView } from "../src/ui/train.ts";
+import { isShellPage, Shell } from "../src/ui/shell.ts";
 
 const USER_ROWS = `| **copper** | 1) медь | A reddish-brown metal used especially for electrical wires and pipes.<br>(Красновато-коричневый металл, часто используемый для проводов и труб.) | 1) The wires are made of copper.<br>(Провода сделаны из меди.)<br>2) Copper conducts electricity very well.<br>(Медь очень хорошо проводит электричество.) | 502 |
 | **retain** | 1) сохранять <br>2) удерживать <br>3) запоминать | To keep something, continue having it, or remember information. <br>(Сохранять что-то, продолжать владеть этим или удерживать информацию в памяти.) | 1) The company wants to **retain** its best employees. <br>(Компания хочет удержать своих лучших сотрудников.) <br>2) The system **retains** user data for 30 days. <br>(Система хранит данные пользователей в течение 30 дней.) | 597 |`;
@@ -40,13 +37,22 @@ async function boot() {
       const reviewed = Math.round(6 + 14 * Math.abs(Math.sin(i)));
       data.days[dayKey(d)] = { reviewed, correct: Math.round(reviewed * 0.8), newWords: 3, added: 2 };
     }
-    data.seen.top = PACKS[0].words.slice(0, 20).map((w) => normalizeWord(w.word));
+    // Learn New Words answers: more of the frequent packs, fewer of the later ones.
+    PACKS.forEach((p, i) => {
+      data.seen[p.id] = p.words.slice(0, Math.max(0, 70 - i * 15)).map((w) => normalizeWord(w.word));
+    });
+    data.known.push(...PACKS.flatMap((p) => p.words.filter((w) => w.level === "B2" || w.level === "C1").slice(0, 3)).map((w) => normalizeWord(w.word)));
+    // A month of vocabulary estimates growing over time.
+    for (let i = 30; i >= 1; i--) {
+      const d = new Date(now);
+      d.setDate(d.getDate() - i);
+      data.vocabHistory[dayKey(d)] = Math.round((1500 + (30 - i) * 25 + Math.sin(i) * 30) / 10) * 10;
+    }
   }
 
   const listeners = new Set<() => void>();
   const emit = () => listeners.forEach((l) => l());
   let unlocked = params.get("unlocked") === "1";
-  let current: View | null = null;
   const host = document.getElementById("page")!;
 
   const ctx: Ctx = {
@@ -80,6 +86,7 @@ async function boot() {
     markKnown: async (word: string) => {
       data.known.push(normalizeWord(word));
     },
+    persist: () => {},
     setLevels: (levels) => {
       data.settings.levels = levels;
     },
@@ -96,7 +103,7 @@ async function boot() {
     showUnlock: () => {
       if (confirm("Harness: unlock all packs?")) {
         unlocked = true;
-        show(currentPage);
+        shell.navigate(shell.page, true);
       }
     },
     notice: (m: string) => console.log("notice", m),
@@ -106,29 +113,31 @@ async function boot() {
     },
   };
 
-  let currentPage: Page = (params.get("page") as Page) || "home";
-  function show(page: Page) {
-    currentPage = page;
-    current?.destroy();
-    host.replaceChildren();
-    document.querySelectorAll<HTMLButtonElement>("[data-page]").forEach((b) => b.classList.toggle("active", b.dataset.page === page));
-    if (page === "study") {
-      const pre = document.createElement("pre");
-      pre.className = "study-md";
-      pre.textContent = md;
-      host.append(pre);
-      current = null;
-      return;
-    }
-    const wrap = document.createElement("div");
-    wrap.className = "block-language-english-words";
-    host.append(wrap);
-    current = page === "learn" ? new LearnView(ctx) : page === "train" ? new TrainView(ctx) : new HomeView(ctx);
-    current.mount(wrap);
+  // Study Words opens "in a new tab": here, a dialog with the Markdown.
+  const dialog = document.createElement("dialog");
+  dialog.className = "study-dialog";
+  document.body.append(dialog);
+  function showStudy() {
+    dialog.replaceChildren();
+    const close = document.createElement("button");
+    close.textContent = "Закрыть";
+    close.onclick = () => dialog.close();
+    const pre = document.createElement("pre");
+    pre.className = "study-md";
+    pre.textContent = md;
+    dialog.append(close, pre);
+    dialog.showModal();
   }
-  document.querySelectorAll<HTMLButtonElement>("[data-page]").forEach((b) => b.addEventListener("click", () => show(b.dataset.page as Page)));
+
+  const shell: Shell = new Shell(ctx);
+  function show(page: Page) {
+    if (page === "study") showStudy();
+    else shell.navigate(page, true);
+  }
+  const start = params.get("page");
+  shell.page = isShellPage(start) ? start : "home";
+  shell.mount(host);
   (window as unknown as { ewShow: typeof show }).ewShow = show;
-  show(currentPage);
 }
 
 void boot();

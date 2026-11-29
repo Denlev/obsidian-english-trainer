@@ -1375,3 +1375,350 @@
     display: none;
   }
 }
+
+/* ---------- single window (ItemView) ---------- */
+
+.ew-view {
+  padding: 0 !important;
+}
+
+.ew-shell {
+  container-type: inline-size;
+  min-height: 100%;
+}
+
+.ew-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px max(12px, calc((100% - 760px) / 2));
+  background: var(--background-primary);
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-family: var(--font-interface);
+}
+
+.ew-tabs-spacer {
+  flex: 1;
+}
+
+.ew-tabs .ew-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border: none;
+  border-radius: var(--radius-m, 8px);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: var(--font-ui-small, 13px);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.ew-tabs .ew-tab:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.ew-tabs .ew-tab.is-active {
+  background: color-mix(in srgb, var(--interactive-accent) 14%, transparent);
+  color: var(--interactive-accent);
+}
+
+.ew-tabs .ew-tab:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 1px;
+}
+
+.ew-tabs .ew-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ew-tabs .ew-tab-ext svg {
+  width: 12px;
+  height: 12px;
+  opacity: 0.7;
+}
+
+.ew-tab-badge {
+  min-width: 18px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ew-tab-badge[hidden] {
+  display: none;
+}
+
+.ew-page {
+  padding: 12px 16px 32px;
+}
+
+.ew-btn-spacer {
+  width: 36px;
+  flex-shrink: 0;
+}
+
+@container (max-width: 560px) {
+  .ew-tabs .ew-tab-label {
+    display: none;
+  }
+
+  .ew-tabs .ew-tab {
+    padding: 0 10px;
+  }
+
+  .ew-page {
+    padding: 8px 10px 24px;
+  }
+}
+
+/* ---------- vocabulary size ---------- */
+
+.ew-vocab {
+  position: relative;
+  overflow: hidden;
+  gap: 10px;
+  padding: 20px;
+  background:
+    radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--ew-accent) 22%, transparent) 0%, transparent 55%),
+    linear-gradient(160deg, color-mix(in srgb, var(--ew-accent) 8%, var(--ew-surface-2)), var(--ew-surface-2));
+  border-color: color-mix(in srgb, var(--ew-accent) 30%, var(--ew-border));
+}
+
+.ew-vocab-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ew-accent);
+}
+
+.ew-vocab-head .ew-card-title {
+  color: var(--text-muted);
+}
+
+.ew-levelup {
+  margin-left: auto;
+  animation: ew-pop 0.5s var(--ew-ease), ew-glow 2.4s ease-in-out 0.5s 2;
+}
+
+.ew-vocab-main {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+
+.ew-vocab-big {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  line-height: 1;
+}
+
+.ew-vocab-approx {
+  font-size: 1.6em;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ew-vocab-num {
+  font-size: 3.2em;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(90deg, var(--ew-accent), color-mix(in srgb, var(--ew-accent) 55%, var(--ew-ok)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ew-vocab-unit {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ew-vocab-q {
+  font-size: 3em;
+  font-weight: 800;
+  color: var(--text-faint);
+  line-height: 1;
+}
+
+.ew-vocab-delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: var(--font-ui-small, 13px);
+  font-weight: 700;
+}
+
+.ew-vocab-delta.is-up {
+  background: rgba(var(--ew-ok-rgb), 0.15);
+  color: var(--ew-ok);
+}
+
+.ew-vocab-delta.is-down {
+  background: var(--ew-hover);
+  color: var(--text-muted);
+}
+
+.ew-vocab-persona {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 1.05em;
+}
+
+.ew-vocab-cefr {
+  background: color-mix(in srgb, var(--ew-accent) 18%, transparent);
+  color: var(--ew-accent);
+  font-weight: 800;
+}
+
+.ew-ladder {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.ew-ladder-track {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--ew-hover);
+}
+
+.ew-ladder-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--ew-ok), var(--ew-mid), var(--ew-accent));
+  animation: ew-grow 1s var(--ew-ease);
+  transform-origin: left;
+}
+
+.ew-ladder-marker {
+  position: absolute;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--ew-surface);
+  border: 4px solid var(--ew-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ew-accent) 20%, transparent);
+  transform: translate(-50%, -50%);
+}
+
+.ew-ladder-steps {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ew-ladder-step {
+  width: 28px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-faint);
+}
+
+.ew-ladder-step:first-child {
+  text-align: left;
+}
+
+.ew-ladder-step:last-child {
+  text-align: right;
+}
+
+.ew-ladder-step.is-done {
+  color: var(--text-muted);
+}
+
+.ew-ladder-step.is-current {
+  color: var(--ew-accent);
+}
+
+.ew-vocab-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ew-spark {
+  width: 120px;
+  height: 32px;
+  overflow: visible;
+}
+
+.ew-spark-line {
+  fill: none;
+  stroke: var(--ew-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ew-spark-area {
+  fill: color-mix(in srgb, var(--ew-accent) 15%, transparent);
+}
+
+.ew-spark-dot {
+  fill: var(--ew-accent);
+}
+
+.ew-vocab-note {
+  text-align: left;
+}
+
+.ew-vocab.is-levelup {
+  animation: ew-celebrate 1.2s var(--ew-ease);
+}
+
+@keyframes ew-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes ew-glow {
+  0%, 100% { box-shadow: none; }
+  50% { box-shadow: 0 0 0 6px rgba(var(--ew-ok-rgb), 0.18); }
+}
+
+@keyframes ew-celebrate {
+  0% { transform: scale(0.98); }
+  40% { transform: scale(1.01); }
+  100% { transform: scale(1); }
+}
+
+@container (max-width: 520px) {
+  .ew-vocab-num {
+    font-size: 2.6em;
+  }
+
+  .ew-ladder-step {
+    width: 22px;
+    font-size: 10px;
+  }
+}

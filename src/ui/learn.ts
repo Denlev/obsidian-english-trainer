@@ -81,7 +81,6 @@ export class LearnView extends View {
           h("h2", { cls: "ew-title", text: "Новые слова" }),
           h("p", { cls: "ew-subtitle", text: "Выберите тему и проверьте себя. Слова, в которых ошиблись, сами попадут в Study Words." }),
         ]),
-        button("", () => this.ctx.open("home"), { cls: "ew-btn-icon", icon: "home", title: "Главная" }),
       ]),
       this.levelPicker(),
       h("div", { cls: "ew-topic-grid" }, cards),

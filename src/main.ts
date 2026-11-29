@@ -1,37 +1,67 @@
-import { App, MarkdownRenderChild, MarkdownView, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, TFolder } from "obsidian";
+import { App, ItemView, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page } from "./controller.ts";
-import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
+import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { activateLicense, deactivateLicense, LICENSE_CONFIG, purchaseConfigured, REVALIDATE_MS, validateLicense } from "./license.ts";
 import { PACKS } from "./packs/index.ts";
 import { Srs, type StoredCard } from "./srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "./table.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
-import type { View } from "./ui/dom.ts";
-import { HomeView } from "./ui/home.ts";
-import { LearnView } from "./ui/learn.ts";
-import { TrainView } from "./ui/train.ts";
+import { isShellPage, Shell, type ShellPage } from "./ui/shell.ts";
 
-const BLOCK = "english-words";
+export const VIEW_TYPE = "english-words-view";
 
-const PAGE_FILES: Record<Exclude<Page, "study">, string> = {
-  home: "Home.md",
-  learn: "Learn New Words.md",
-  train: "Train.md",
-};
+/** The plugin's single window: Home, Learn New Words and Train behind a tab bar. */
+class EnglishWordsView extends ItemView {
+  private plugin: EnglishWordsPlugin;
+  private shell: Shell | null = null;
+  private page: ShellPage = "home";
 
-const block = (kind: string) => `\`\`\`${BLOCK}\n${kind}\n\`\`\`\n`;
-
-class ViewChild extends MarkdownRenderChild {
-  private view: View;
-  constructor(el: HTMLElement, view: View) {
-    super(el);
-    this.view = view;
+  constructor(leaf: WorkspaceLeaf, plugin: EnglishWordsPlugin) {
+    super(leaf);
+    this.plugin = plugin;
   }
-  onload(): void {
-    this.view.mount(this.containerEl);
+
+  getViewType(): string {
+    return VIEW_TYPE;
   }
-  onunload(): void {
-    this.view.destroy();
+
+  getDisplayText(): string {
+    return "English Words";
+  }
+
+  getIcon(): string {
+    return "languages";
+  }
+
+  async onOpen(): Promise<void> {
+    this.contentEl.empty();
+    this.contentEl.addClass("ew-view");
+    this.shell = new Shell(this.plugin, (page) => {
+      this.page = page;
+      this.app.workspace.requestSaveLayout();
+    });
+    this.shell.page = this.page;
+    this.shell.mount(this.contentEl);
+  }
+
+  async onClose(): Promise<void> {
+    this.shell?.destroy();
+    this.shell = null;
+  }
+
+  navigate(page: ShellPage): void {
+    this.page = page;
+    this.shell?.navigate(page, true);
+  }
+
+  getState(): Record<string, unknown> {
+    return { ...super.getState(), page: this.page };
+  }
+
+  async setState(state: unknown, result: ViewStateResult): Promise<void> {
+    const page = (state as { page?: unknown } | null)?.page;
+    if (isShellPage(page)) this.navigate(page);
+    await super.setState(state, result);
   }
 }
 
@@ -46,37 +76,20 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.data = mergeData(await this.loadData());
     this.srs = await Srs.create();
 
-    this.registerMarkdownCodeBlockProcessor(BLOCK, (source, el, mdCtx) => {
-      const kind = source.trim().split(/\s+/)[0] || "home";
-      const view = kind === "learn" ? new LearnView(this) : kind === "train" ? new TrainView(this) : new HomeView(this);
-      mdCtx.addChild(new ViewChild(el, view));
-    });
-
+    this.registerView(VIEW_TYPE, (leaf) => new EnglishWordsView(leaf, this));
     this.addRibbonIcon("languages", "English Words", () => this.open("home"));
-    this.addCommand({ id: "open-home", name: "Открыть главную", callback: () => this.open("home") });
-    this.addCommand({ id: "open-learn", name: "Новые слова (Learn New Words)", callback: () => this.open("learn") });
-    this.addCommand({ id: "open-train", name: "Тренировка (Train)", callback: () => this.open("train") });
+    this.addCommand({ id: "open-home", name: "Открыть English Words", callback: () => this.open("home") });
+    this.addCommand({ id: "open-learn", name: "Новые слова", callback: () => this.open("learn") });
+    this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
     this.addCommand({ id: "open-study", name: "Таблица слов (Study Words)", callback: () => this.open("study") });
-    this.addCommand({ id: "create-files", name: "Создать недостающие файлы", callback: () => void this.ensureFiles(true) });
     this.addSettingTab(new SettingsTab(this.app, this));
-
-    // Plugin pages look best without the editor around them.
-    this.registerEvent(
-      this.app.workspace.on("file-open", (file) => {
-        if (!file || !this.data.settings.readingMode || !this.isPluginPage(file.path)) return;
-        const view = this.app.workspace.getActiveViewOfType(MarkdownView);
-        if (view && view.file === file && view.getMode() !== "preview") {
-          const state = view.leaf.getViewState();
-          void view.leaf.setViewState({ ...state, state: { ...state.state, mode: "preview" } });
-        }
-      }),
-    );
 
     this.app.workspace.onLayoutReady(async () => {
       if (!this.data.initialized) {
-        await this.ensureFiles(false);
+        await this.ensureStudyFile();
         this.data.initialized = true;
         await this.saveNow();
+        await this.activateView("home");
       }
       void this.revalidateLicense();
     });
@@ -89,45 +102,52 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     }
   }
 
-  // ---------- files ----------
+  // ---------- window & files ----------
 
-  private pagePath(page: Page): string {
-    if (page === "study") return normalizePath(this.data.settings.studyFile);
-    return normalizePath(`${this.data.settings.folder}/${PAGE_FILES[page]}`);
-  }
-
-  private isPluginPage(path: string): boolean {
-    return (["home", "learn", "train"] as Page[]).some((p) => this.pagePath(p) === path);
-  }
-
-  async ensureFiles(announce: boolean): Promise<void> {
-    const vault = this.app.vault;
-    const folder = normalizePath(this.data.settings.folder);
-    if (!(vault.getAbstractFileByPath(folder) instanceof TFolder)) await vault.createFolder(folder).catch(() => undefined);
-    let created = 0;
-    for (const page of ["home", "learn", "train"] as const) {
-      const path = this.pagePath(page);
-      if (!vault.getAbstractFileByPath(path)) {
-        await vault.create(path, block(page));
-        created++;
-      }
+  /** Shows the plugin window (reusing an open one) on the given page. */
+  async activateView(page: ShellPage): Promise<void> {
+    const { workspace } = this.app;
+    let leaf = workspace.getLeavesOfType(VIEW_TYPE)[0];
+    if (!leaf) {
+      leaf = workspace.getLeaf("tab");
+      await leaf.setViewState({ type: VIEW_TYPE, active: true, state: { page } });
+    } else {
+      (leaf.view as EnglishWordsView).navigate(page);
     }
-    const study = this.pagePath("study");
-    if (!vault.getAbstractFileByPath(study)) {
-      await this.ensureParent(study);
-      await vault.create(study, `${TABLE_HEADER}\n`);
-      created++;
-    }
-    if (announce) new Notice(created ? `English Words: создано файлов — ${created}.` : "English Words: все файлы уже на месте.");
+    await workspace.revealLeaf(leaf);
   }
 
-  private async ensureParent(path: string): Promise<void> {
-    const parent = path.split("/").slice(0, -1).join("/");
+  private studyPath(): string {
+    return normalizePath(this.data.settings.studyFile);
+  }
+
+  async ensureStudyFile(): Promise<TFile> {
+    const existing = this.app.vault.getAbstractFileByPath(this.studyPath());
+    if (existing instanceof TFile) return existing;
+    const parent = this.studyPath().split("/").slice(0, -1).join("/");
     if (parent && !this.app.vault.getAbstractFileByPath(parent)) await this.app.vault.createFolder(parent).catch(() => undefined);
+    return this.app.vault.create(this.studyPath(), `${TABLE_HEADER}\n`);
+  }
+
+  /** Opens Study Words in a new tab, or switches to the tab where it is already open. */
+  private async openStudy(): Promise<void> {
+    const file = await this.ensureStudyFile();
+    const { workspace } = this.app;
+    let found: WorkspaceLeaf | null = null;
+    workspace.iterateAllLeaves((leaf) => {
+      const view = leaf.view as { file?: TFile | null };
+      if (!found && view.file?.path === file.path) found = leaf;
+    });
+    if (found) {
+      await workspace.revealLeaf(found);
+      workspace.setActiveLeaf(found, { focus: true });
+      return;
+    }
+    await workspace.getLeaf("tab").openFile(file, { active: true });
   }
 
   private studyFile(): TFile | null {
-    const f = this.app.vault.getAbstractFileByPath(this.pagePath("study"));
+    const f = this.app.vault.getAbstractFileByPath(this.studyPath());
     return f instanceof TFile ? f : null;
   }
 
@@ -144,11 +164,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   async addToStudy(entry: WordEntry): Promise<"added" | "exists"> {
-    let file = this.studyFile();
-    if (!file) {
-      await this.ensureParent(this.pagePath("study"));
-      file = await this.app.vault.create(this.pagePath("study"), `${TABLE_HEADER}\n`);
-    }
+    const file = await this.ensureStudyFile();
     let status = "exists" as "added" | "exists";
     await this.app.vault.process(file, (md) => {
       const next = appendEntry(md, entry);
@@ -220,14 +236,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   open(page: Page): void {
-    void (async () => {
-      let file = this.app.vault.getAbstractFileByPath(this.pagePath(page));
-      if (!(file instanceof TFile)) {
-        await this.ensureFiles(false);
-        file = this.app.vault.getAbstractFileByPath(this.pagePath(page));
-      }
-      if (file instanceof TFile) await this.app.workspace.getLeaf(false).openFile(file, { active: true });
-    })();
+    void (page === "study" ? this.openStudy() : this.activateView(page));
   }
 
   openSettings(): void {
@@ -252,6 +261,10 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   emit(): void {
     this.listeners.forEach((cb) => cb());
+  }
+
+  persist(): void {
+    void this.saveData(this.data);
   }
 
   /** Debounced save; also notifies open pages (e.g. Home) to refresh. */
@@ -364,29 +377,12 @@ class SettingsTab extends PluginSettingTab {
     const s = this.plugin.data.settings;
     containerEl.empty();
 
-    new Setting(containerEl).setName("Файлы").setHeading();
+    new Setting(containerEl).setName("Таблица слов").setHeading();
     new Setting(containerEl)
-      .setName("Папка")
-      .setDesc("Где лежат Home, Learn New Words и Train.")
-      .addText((t) => t.setValue(s.folder).onChange((v) => {
-        s.folder = v.trim() || "EnglishWords";
-        this.plugin.save();
-      }));
-    new Setting(containerEl)
-      .setName("Таблица слов")
-      .setDesc("Путь к Study Words. Можно указать свою таблицу с колонками Слово | Перевод | Объяснение | Пример | #.")
+      .setName("Файл Study Words")
+      .setDesc("Путь к таблице слов в хранилище. Можно указать свою таблицу с колонками Слово | Перевод | Объяснение | Пример | #.")
       .addText((t) => t.setValue(s.studyFile).onChange((v) => {
-        s.studyFile = v.trim() || `${s.folder}/Study Words.md`;
-        this.plugin.save();
-      }));
-    new Setting(containerEl)
-      .setName("Создать недостающие файлы")
-      .addButton((b) => b.setButtonText("Создать").onClick(() => void this.plugin.ensureFiles(true)));
-    new Setting(containerEl)
-      .setName("Открывать страницы в режиме чтения")
-      .setDesc("Home, Learn New Words и Train открываются без редактора вокруг формы.")
-      .addToggle((t) => t.setValue(s.readingMode).onChange((v) => {
-        s.readingMode = v;
+        s.studyFile = v.trim() || DEFAULT_STUDY_FILE;
         this.plugin.save();
       }));
 

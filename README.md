@@ -1,13 +1,13 @@
 # English Words Trainer
 
-Learn English words inside Obsidian:
+Learn English words inside Obsidian. The plugin opens as one tab (ribbon icon or command "Открыть English Words") with a tab bar:
 
-- **Home** — today's goal, streak, word progress, 2-week activity and a menu of all pages.
-- **Learn New Words** — choose word levels (A1–C1+, CEFR) and a topic, then answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
-- **Study Words** — a plain Markdown table you own: `| Слово | Перевод | Объяснение | Пример | # |`. You can point the plugin at an existing table in the same format.
-- **Train** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank in an example sentence, typing. After each answer you see the definition and example from your table and when the word comes back.
+- **Главная** — today's goal, streak, word progress, 2-week activity and a menu.
+- **Новые слова** — choose word levels (A1–C1+, CEFR) and a topic, then answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
+- **Тренировка** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank, typing. After each answer you see the definition and example from your table and when the word comes back.
+- **Study Words** — opens your word table, a plain Markdown note, in a new Obsidian tab: `| Слово | Перевод | Объяснение | Пример | # |`. You can point the plugin at an existing table in the same format.
 
-The pages are normal notes with an `english-words` code block, so they live in your vault and follow your theme (light/dark, any accent colour). Pronunciation uses your system's text-to-speech and works offline.
+The window follows your theme (light/dark, any accent colour). Pronunciation uses your system's text-to-speech and works offline.
 
 ## Pricing and disclosures
 
@@ -17,7 +17,7 @@ The pages are normal notes with an `english-words` code block, so they live in y
 
 ## Files and data
 
-On first start the plugin creates `EnglishWords/` with `Home.md`, `Learn New Words.md`, `Study Words.md` and `Train.md`. Existing files are never overwritten. Learning progress (FSRS schedule, daily stats) is stored in the plugin's `data.json` in your vault, so the word table stays clean.
+The only note the plugin creates is `EnglishWords/Study Words.md` (path configurable); an existing file is never overwritten. Learning progress (FSRS schedule, daily stats) is stored in the plugin's `data.json` in your vault, so the word table stays clean.
 
 ## Development
 

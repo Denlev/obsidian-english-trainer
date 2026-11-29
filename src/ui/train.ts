@@ -86,7 +86,6 @@ export class TrainView extends View {
         h("h2", { cls: "ew-title", text: "Тренировка" }),
         h("p", { cls: "ew-subtitle", text: "Слова повторяются по расписанию FSRS: трудные — чаще, лёгкие — реже." }),
       ]),
-      button("", () => this.ctx.open("home"), { cls: "ew-btn-icon", icon: "home", title: "Главная" }),
     ]);
 
     if (this.rows.length === 0) {
@@ -366,7 +365,7 @@ export class TrainView extends View {
           h("span", { cls: "ew-quiz-topic", text: s.practice ? "Дополнительная практика" : "Тренировка" }),
           h("span", { cls: "ew-muted ew-small", text: `${position} / ${s.queue.length}` }),
         ]),
-        button("", () => this.ctx.open("home"), { cls: "ew-btn-icon", icon: "home", title: "Главная" }),
+        h("span", { cls: "ew-btn-spacer" }),
       ]),
       progressBar(s.pos + (done ? 1 : 0), s.queue.length, "ew-bar-thin"),
       h("section", { cls: "ew-card ew-word-card" }, [

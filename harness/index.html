@@ -38,21 +38,19 @@
   .svg-icon { width: 16px; height: 16px; stroke-width: 2; }
   .bar { position: sticky; top: 0; z-index: 2; display: flex; gap: 6px; padding: 8px 16px; border-bottom: 1px solid var(--background-modifier-border); background: var(--background-secondary); font-size: 12px; align-items: center; }
   .bar .active { outline: 2px solid var(--interactive-accent); }
-  .view { max-width: 760px; margin: 0 auto; padding: 24px 28px; }
+  .view { height: calc(100vh - 47px); overflow: auto; }
+  .study-dialog { width: min(900px, 90vw); max-height: 80vh; background: var(--background-primary); color: var(--text-normal); border: 1px solid var(--background-modifier-border); border-radius: 12px; }
   .study-md { white-space: pre-wrap; font-size: 11px; }
 </style>
 </head>
 <body class="theme-light">
   <div class="bar">
-    <button data-page="home">Home</button>
-    <button data-page="learn">Learn</button>
-    <button data-page="study">Study (md)</button>
-    <button data-page="train">Train</button>
+    <span>Preview harness</span>
     <span style="flex:1"></span>
     <button onclick="document.body.classList.toggle('theme-dark');document.body.classList.toggle('theme-light')">Light/Dark</button>
     <button onclick="const b=document.body.classList;const n=b.contains('accent-green')?'accent-blue':b.contains('accent-blue')?'':'accent-green';b.remove('accent-green','accent-blue');if(n)b.add(n)">Accent</button>
   </div>
-  <div class="view markdown-rendered"><div id="page"></div></div>
+  <div class="view ew-view" id="page"></div>
   <script type="module" src="app.js"></script>
 </body>
 </html>

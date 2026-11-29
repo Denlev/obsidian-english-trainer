@@ -159,3 +159,30 @@ test("every shipped word has a CEFR level and level filters work", async () => {
   assert.equal(levelsLabel(["A2", "B1", "B2"]), "A2–B2");
   assert.equal(levelsLabel(["A1", "C1"]), "A1, C1+");
 });
+
+test("vocabulary estimate grows with known words and uses levels", async () => {
+  const { estimateVocabulary, personaFor, roundApprox, collectSamples } = await import("../src/vocab.ts");
+  const many = (level: "A1" | "A2" | "B1" | "B2" | "C1", n: number, score: number) => Array.from({ length: n }, () => ({ level, score }));
+  const beginner = estimateVocabulary([...many("A1", 20, 0.5), ...many("A2", 10, 0.1)]);
+  const strong = estimateVocabulary([...many("A1", 20, 1), ...many("A2", 20, 1), ...many("B1", 20, 0.9), ...many("B2", 20, 0.6), ...many("C1", 10, 0.3)]);
+  assert.ok(beginner.words < strong.words);
+  assert.ok(strong.words >= 2500 && strong.words <= 5000, String(strong.words));
+  // Knowing B2 words well implies the easier levels are known even without answers there.
+  const skipped = estimateVocabulary(many("B2", 20, 1));
+  assert.ok(skipped.words >= 3500, String(skipped.words));
+  assert.equal(roundApprox(1834), 1800);
+  assert.equal(roundApprox(437), 450);
+  assert.equal(personaFor(1800).cefr, "A2");
+  assert.equal(personaFor(2100).cefr, "B1");
+
+  const samples = collectSamples({
+    packs: PACKS,
+    seen: { "x": ["achieve", "approach"] },
+    known: ["benefit"],
+    cards: {},
+    rows: [{ word: "approach", translations: [], explanation: [], examples: [], n: 1 }],
+  });
+  const byWord = Object.fromEntries(samples.map((s, i) => [i, s.score]));
+  assert.equal(samples.length, 3);
+  assert.deepEqual(Object.values(byWord).sort(), [0, 1, 1]);
+});

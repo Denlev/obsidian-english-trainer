@@ -24,6 +24,8 @@ export interface Ctx {
   openSettings(): void;
   showUnlock(): void;
   notice(message: string): void;
+  /** Saves plugin data without notifying views (for values views record themselves). */
+  persist(): void;
   /** Subscribes to data changes; returns an unsubscribe function. */
   onChange(cb: () => void): () => void;
 }

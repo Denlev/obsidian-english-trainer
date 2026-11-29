@@ -2,14 +2,12 @@ import type { StoredCard } from "./srs.ts";
 import type { Level } from "./types.ts";
 
 export interface Settings {
-  folder: string;
   /** Vault path of the Study Words table. It can point to an existing word table. */
   studyFile: string;
   dailyNewLimit: number;
   autoAdvanceMs: number;
   tts: boolean;
   ttsRate: number;
-  readingMode: boolean;
   /** Word levels shown in Learn New Words. */
   levels: Level[];
 }
@@ -42,22 +40,22 @@ export interface PluginData {
   /** Activity per local date (YYYY-MM-DD). */
   days: Record<string, DayStat>;
   license: LicenseState | null;
+  /** Vocabulary estimate per day (YYYY-MM-DD), for the growth chart. */
+  vocabHistory: Record<string, number>;
 }
 
-export const DEFAULT_FOLDER = "EnglishWords";
+export const DEFAULT_STUDY_FILE = "EnglishWords/Study Words.md";
 
 export function defaultData(): PluginData {
   return {
     version: 1,
     initialized: false,
     settings: {
-      folder: DEFAULT_FOLDER,
-      studyFile: `${DEFAULT_FOLDER}/Study Words.md`,
+      studyFile: DEFAULT_STUDY_FILE,
       dailyNewLimit: 20,
       autoAdvanceMs: 900,
       tts: true,
       ttsRate: 0.9,
-      readingMode: true,
       levels: ["A1", "A2", "B1", "B2", "C1"],
     },
     cards: {},
@@ -65,6 +63,7 @@ export function defaultData(): PluginData {
     known: [],
     days: {},
     license: null,
+    vocabHistory: {},
   };
 }
 
@@ -82,6 +81,7 @@ export function mergeData(raw: unknown): PluginData {
     known: r.known ?? [],
     days: r.days ?? {},
     license: r.license ?? null,
+    vocabHistory: r.vocabHistory ?? {},
   };
 }
 

@@ -1,0 +1,103 @@
+import type { Ctx } from "../controller.ts";
+import { rowKey } from "../quiz.ts";
+import { isDue } from "../srs.ts";
+import type { View } from "./dom.ts";
+import { h, icon } from "./dom.ts";
+import { HomeView } from "./home.ts";
+import { LearnView } from "./learn.ts";
+import { TrainView } from "./train.ts";
+
+export type ShellPage = "home" | "learn" | "train";
+
+export function isShellPage(value: unknown): value is ShellPage {
+  return value === "home" || value === "learn" || value === "train";
+}
+
+const TABS: { page: ShellPage; label: string; icon: string }[] = [
+  { page: "home", label: "Главная", icon: "home" },
+  { page: "learn", label: "Новые слова", icon: "sparkles" },
+  { page: "train", label: "Тренировка", icon: "dumbbell" },
+];
+
+/** One window for the whole plugin: a tab bar on top and the current page below. */
+export class Shell {
+  readonly root: HTMLElement;
+  page: ShellPage = "home";
+  private ctx: Ctx;
+  private host: HTMLElement;
+  private tabs = new Map<ShellPage, HTMLButtonElement>();
+  private badge: HTMLElement;
+  private current: View | null = null;
+  private onPage: (page: ShellPage) => void;
+  private unsubscribe: () => void;
+
+  constructor(ctx: Ctx, onPage: (page: ShellPage) => void = () => {}) {
+    this.ctx = ctx;
+    this.onPage = onPage;
+    this.badge = h("span", { cls: "ew-tab-badge" });
+    const nav = h("nav", { cls: "ew-tabs", attr: { role: "tablist", "aria-label": "English Words" } });
+    for (const tab of TABS) {
+      const b = h("button", { cls: "ew-tab", attr: { type: "button", role: "tab", title: tab.label } }, [
+        icon(tab.icon),
+        h("span", { cls: "ew-tab-label", text: tab.label }),
+        tab.page === "train" ? this.badge : null,
+      ]);
+      b.addEventListener("click", () => this.navigate(tab.page));
+      this.tabs.set(tab.page, b);
+      nav.append(b);
+    }
+    const study = h("button", { cls: "ew-tab ew-tab-study", attr: { type: "button", title: "Открыть таблицу Study Words в новой вкладке" } }, [
+      icon("table"),
+      h("span", { cls: "ew-tab-label", text: "Study Words" }),
+      icon("external-link", "ew-icon ew-tab-ext"),
+    ]);
+    study.addEventListener("click", () => ctx.open("study"));
+    nav.append(h("span", { cls: "ew-tabs-spacer" }), study);
+
+    this.host = h("div", { cls: "ew-page" });
+    this.root = h("div", { cls: "ew-shell" }, [nav, this.host]);
+    this.unsubscribe = ctx.onChange(() => void this.updateBadge());
+  }
+
+  mount(parent: HTMLElement): void {
+    parent.append(this.root);
+    this.navigate(this.page, true);
+  }
+
+  navigate(page: ShellPage, force = false): void {
+    if (page === this.page && this.current && !force) {
+      // Clicking the active tab returns to the start of that page (e.g. the topic list).
+      this.current.destroy();
+      this.current = null;
+    }
+    this.page = page;
+    this.current?.destroy();
+    this.host.replaceChildren();
+    for (const [p, b] of this.tabs) {
+      b.classList.toggle("is-active", p === page);
+      b.setAttribute("aria-selected", String(p === page));
+    }
+    this.current = page === "learn" ? new LearnView(this.ctx) : page === "train" ? new TrainView(this.ctx) : new HomeView(this.ctx);
+    this.current.mount(this.host);
+    this.root.parentElement?.scrollTo?.({ top: 0 });
+    this.onPage(page);
+    void this.updateBadge();
+  }
+
+  private async updateBadge(): Promise<void> {
+    const rows = await this.ctx.readStudyRows();
+    const now = new Date();
+    const due = rows.filter((r) => {
+      const card = this.ctx.data.cards[rowKey(r)];
+      return isDue(card, now) && (card?.reps ?? 0) > 0;
+    }).length;
+    this.badge.textContent = due ? String(due) : "";
+    this.badge.toggleAttribute("hidden", !due);
+  }
+
+  destroy(): void {
+    this.current?.destroy();
+    this.current = null;
+    this.unsubscribe();
+  }
+}
