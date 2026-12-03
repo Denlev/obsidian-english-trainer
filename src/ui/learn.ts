@@ -30,6 +30,7 @@ export class LearnView extends View {
   private session: Session | null = null;
   private autoTimer: number | null = null;
   private studyKeys = new Set<string>();
+  private own: Pack[] = [];
 
   constructor(ctx: Ctx) {
     super("ew-learn");
@@ -46,34 +47,18 @@ export class LearnView extends View {
   private async renderTopics(): Promise<void> {
     const rows = await this.ctx.readStudyRows();
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
-    const known = new Set(this.ctx.data.known);
+    this.own = await this.ctx.readOwnPacks();
     const locked = this.ctx.packs.filter((p) => !this.ctx.isUnlocked(p));
-
-    const cards = this.ctx.packs.map((pack) => {
-      const unlocked = this.ctx.isUnlocked(pack);
-      const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
-      const words = byLevels(pack.words, this.ctx.data.settings.levels);
-      const done = words.filter((w) => {
-        const k = normalizeWord(w.word);
-        return seen.has(k) || this.studyKeys.has(k) || known.has(k);
-      }).length;
-      const empty = words.length === 0;
-      const card = h("button", { cls: `ew-topic ${unlocked ? "" : "is-locked"} ${empty ? "is-empty" : ""}`, attr: { type: "button" } }, [
-        h("div", { cls: "ew-topic-head" }, [
-          h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
-          unlocked ? null : h("span", { cls: "ew-chip ew-chip-lock" }, [icon("lock"), h("span", { text: "Полная версия" })]),
-        ]),
-        h("div", { cls: "ew-topic-title", text: pack.title }),
-        h("div", { cls: "ew-topic-desc", text: pack.description }),
-        h("div", { cls: "ew-topic-foot" }, [
-          progressBar(done, words.length),
-          h("span", { cls: "ew-muted ew-small", text: empty ? "Нет слов выбранного уровня" : `${done} из ${words.length}` }),
-        ]),
-      ]);
-      if (empty) card.disabled = true;
-      card.addEventListener("click", () => (unlocked ? void this.start(pack) : this.ctx.showUnlock()));
-      return card;
-    });
+    const cards = this.ctx.packs.map((pack) => this.topicCard(pack));
+    const ownCards = this.own.length
+      ? this.own.map((pack) => this.topicCard(pack))
+      : [
+          h("button", { cls: "ew-topic ew-topic-add", attr: { type: "button" }, on: { click: () => this.ctx.openSettings() } }, [
+            h("div", { cls: "ew-topic-head" }, [h("span", { cls: "ew-topic-emoji", text: "➕" })]),
+            h("div", { cls: "ew-topic-title", text: "Подключить свою таблицу" }),
+            h("div", { cls: "ew-topic-desc", text: "Заметка с таблицей Слово | Перевод | Объяснение | Пример | #. Настройки → «Мои таблицы»." }),
+          ]),
+        ];
 
     this.setContent(
       h("header", { cls: "ew-header" }, [
@@ -83,6 +68,9 @@ export class LearnView extends View {
         ]),
       ]),
       this.levelPicker(),
+      h("h3", { cls: "ew-section-title", text: "Мои таблицы" }),
+      h("div", { cls: "ew-topic-grid" }, ownCards),
+      h("h3", { cls: "ew-section-title", text: "Словари" }),
       h("div", { cls: "ew-topic-grid" }, cards),
       locked.length
         ? h("div", { cls: "ew-banner" }, [
@@ -97,15 +85,42 @@ export class LearnView extends View {
     );
   }
 
+  /** Words of a topic already answered: the user's own words are in the study list anyway. */
+  private isDone(pack: Pack, word: string, seen: Set<string>, known: Set<string>): boolean {
+    const k = normalizeWord(word);
+    return seen.has(k) || known.has(k) || (!pack.own && this.studyKeys.has(k));
+  }
+
+  private topicCard(pack: Pack): HTMLButtonElement {
+    const unlocked = this.ctx.isUnlocked(pack);
+    const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
+    const known = new Set(this.ctx.data.known);
+    const words = byLevels(pack.words, this.ctx.data.settings.levels);
+    const done = words.filter((w) => this.isDone(pack, w.word, seen, known)).length;
+    const empty = words.length === 0;
+    const card = h("button", { cls: `ew-topic ${unlocked ? "" : "is-locked"} ${empty ? "is-empty" : ""}`, attr: { type: "button" } }, [
+      h("div", { cls: "ew-topic-head" }, [
+        h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
+        unlocked ? null : h("span", { cls: "ew-chip ew-chip-lock" }, [icon("lock"), h("span", { text: "Полная версия" })]),
+      ]),
+      h("div", { cls: "ew-topic-title", text: pack.title }),
+      h("div", { cls: "ew-topic-desc", text: pack.own ? `${pack.words.length} ${plural(pack.words.length, "слово", "слова", "слов")} из вашей заметки` : pack.description }),
+      h("div", { cls: "ew-topic-foot" }, [
+        progressBar(done, words.length),
+        h("span", { cls: "ew-muted ew-small", text: empty ? "Нет слов выбранного уровня" : `${done} из ${words.length}` }),
+      ]),
+    ]);
+    if (empty) card.disabled = true;
+    card.addEventListener("click", () => (unlocked ? void this.start(pack) : this.ctx.showUnlock()));
+    return card;
+  }
+
   private async start(pack: Pack): Promise<void> {
     const rows = await this.ctx.readStudyRows();
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
     const known = new Set(this.ctx.data.known);
-    const queue = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => {
-      const k = normalizeWord(w.word);
-      return !seen.has(k) && !known.has(k) && !this.studyKeys.has(k);
-    });
+    const queue = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => !this.isDone(pack, w.word, seen, known));
     this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0 };
     this.next();
   }
@@ -191,7 +206,10 @@ export class LearnView extends View {
     if (right) s.correct++;
     else s.wrong++;
     await this.ctx.markSeen(s.pack.id, it.entry.word);
-    if (!right) await this.add(it, false);
+    if (s.pack.own) {
+      // The word is already in the user's table: a right answer means "I know it", a wrong one is left to training.
+      if (right) await this.ctx.markKnown(it.entry.word);
+    } else if (!right) await this.add(it, false);
     if (right && s.pos === s.items.length - 1) {
       this.autoTimer = this.later(() => this.next(), this.ctx.data.settings.autoAdvanceMs);
     }
@@ -258,10 +276,10 @@ export class LearnView extends View {
         ? h("div", { cls: "ew-feedback-title" }, [icon("bookmark-plus"), h("span", { text: "Добавлено для изучения" })])
         : right
           ? h("div", { cls: "ew-feedback-title" }, [icon("check-circle-2"), h("span", { text: "Верно!" })])
-          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: "Неверно — слово добавлено в Study Words" })]);
+          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? "Неверно — это слово придёт в тренировке" : "Неверно — слово добавлено в Study Words" })]);
       feedback = h("div", { cls: `ew-feedback ${right ? "is-correct" : it.chosen === null ? "is-info" : "is-wrong"}`, attr: { role: "status" } }, [
         title,
-        h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru).join(" · ") }),
+        h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ") }),
         ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null,
       ]);
     }
@@ -295,7 +313,9 @@ export class LearnView extends View {
       autoBar,
       feedback,
       h("footer", { cls: "ew-actions" }, [
-        it.added
+        s.pack.own
+          ? h("span", { cls: "ew-chip" }, [icon("table"), h("span", { text: "Из вашей таблицы" })])
+          : it.added
           ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: "В Study Words" })])
           : button("Добавить для изучения", () => void this.add(it), { cls: "ew-btn-secondary", icon: "bookmark-plus" }),
         done ? null : button("Знаю это слово", () => void this.know(it), { cls: "ew-btn-ghost", icon: "check-check" }),

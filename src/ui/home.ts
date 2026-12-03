@@ -4,7 +4,7 @@ import { rowKey } from "../quiz.ts";
 import { isDue, wordStatus } from "../srs.ts";
 import { byLevels, levelsLabel } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
-import type { StudyRow } from "../types.ts";
+import type { Pack, StudyRow } from "../types.ts";
 import { collectSamples, estimateVocabulary, PERSONAS, personaFor, type Estimate } from "../vocab.ts";
 import { button, h, icon, plural, progressBar, View } from "./dom.ts";
 
@@ -72,7 +72,7 @@ export class HomeView extends View {
         ]),
         h("div", { cls: "ew-card" }, [h("h3", { cls: "ew-card-title", text: "Активность за 2 недели" }), this.activity()]),
       ]),
-      this.topics(rows),
+      this.topics(rows, await this.ctx.readOwnPacks()),
     );
   }
 
@@ -273,7 +273,7 @@ export class HomeView extends View {
     }));
   }
 
-  private topics(rows: StudyRow[]): HTMLElement {
+  private topics(rows: StudyRow[], own: Pack[]): HTMLElement {
     const inStudy = new Set(rows.map((r) => normalizeWord(r.word)));
     const known = new Set(this.ctx.data.known);
     return h("section", { cls: "ew-card" }, [
@@ -286,12 +286,12 @@ export class HomeView extends View {
           ? button("Открыть все словари", () => this.ctx.showUnlock(), { cls: "ew-btn-ghost ew-btn-sm", icon: "lock-open" })
           : h("span", { cls: "ew-chip ew-chip-ok" }, [icon("badge-check"), h("span", { text: "Полная версия" })]),
       ]),
-      h("div", { cls: "ew-topic-list" }, this.ctx.packs.map((pack) => {
+      h("div", { cls: "ew-topic-list" }, [...own, ...this.ctx.packs].map((pack) => {
         const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
         const words = byLevels(pack.words, this.ctx.data.settings.levels);
         const done = words.filter((w) => {
           const k = normalizeWord(w.word);
-          return seen.has(k) || inStudy.has(k) || known.has(k);
+          return seen.has(k) || known.has(k) || (!pack.own && inStudy.has(k));
         }).length;
         const unlocked = this.ctx.isUnlocked(pack);
         const rowEl = h("button", { cls: "ew-topic-row", attr: { type: "button" } }, [

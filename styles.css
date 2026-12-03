@@ -1722,3 +1722,19 @@
     font-size: 10px;
   }
 }
+
+/* ---------- own tables in Learn ---------- */
+
+.ew-root .ew-section-title {
+  margin: 6px 0 -2px;
+  font-size: var(--font-ui-small, 13px);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.ew-root .ew-topic-add {
+  border-style: dashed;
+  background: transparent;
+}

@@ -1,0 +1,44 @@
+import { levelOf } from "./levels.ts";
+import type { Pack, Sense, StudyRow, WordEntry } from "./types.ts";
+
+const CYR = /[а-яё]/i;
+
+/** Explanation lines "English.<br>(Русский.)" -> senses; a lone line becomes a sense on its own. */
+function sensesFrom(lines: string[]): Sense[] {
+  const out: Sense[] = [];
+  for (const raw of lines) {
+    const line = raw.replace(/\*\*/g, "").replace(/<[^>]+>/g, "").replace(/^\s*\d+[).]\s*/, "").trim();
+    if (!line) continue;
+    const ru = line.match(/^\(([\s\S]*)\)$/);
+    if (ru && CYR.test(line) && out.length > 0 && !out[out.length - 1].ru) out[out.length - 1].ru = ru[1].trim();
+    else if (CYR.test(line) && !/[a-z]{3,}/i.test(line)) out.push({ en: "", ru: line });
+    else out.push({ en: line, ru: "" });
+  }
+  return out;
+}
+
+export function tableTitle(path: string): string {
+  return path.split("/").pop()?.replace(/\.md$/, "") ?? path;
+}
+
+/** Turns one of the user's tables into a topic for Learn New Words. */
+export function rowsToPack(path: string, rows: StudyRow[]): Pack {
+  const words: WordEntry[] = rows
+    .filter((r) => r.translations.length > 0)
+    .map((r) => ({
+      word: r.word,
+      level: levelOf(r.word) ?? "C1",
+      translations: r.translations,
+      senses: sensesFrom(r.explanation),
+      examples: r.examples,
+    }));
+  return {
+    id: `table:${path}`,
+    title: tableTitle(path),
+    emoji: "📒",
+    description: "Слова из вашей заметки",
+    free: true,
+    own: true,
+    words,
+  };
+}

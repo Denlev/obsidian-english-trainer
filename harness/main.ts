@@ -1,6 +1,7 @@
 import type { Ctx, Page } from "../src/controller.ts";
 import { dayKey, defaultData, today } from "../src/data.ts";
 import { PACKS } from "../src/packs/index.ts";
+import { rowsToPack } from "../src/own.ts";
 import { Srs, type StoredCard } from "../src/srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
 import type { Grade, Pack, WordEntry } from "../src/types.ts";
@@ -15,6 +16,9 @@ async function boot() {
   const srs = await Srs.create();
   const data = defaultData();
   let md = `${TABLE_HEADER}\n${USER_ROWS}\n`;
+  // A sample of the user's own table, in their format.
+  let ownMd = `${TABLE_HEADER}\n${USER_ROWS}\n`;
+  for (const w of PACKS.find((p) => p.id === "travel")?.words.slice(0, 14) ?? []) ownMd = appendEntry(ownMd, w) ?? ownMd;
   if (params.get("empty") !== "1") {
     for (const w of PACKS[0].words.slice(0, 14)) md = appendEntry(md, w) ?? md;
     // History: a few reviewed words and two weeks of activity.
@@ -60,6 +64,7 @@ async function boot() {
     packs: PACKS,
     isUnlocked: (p: Pack) => p.free || unlocked,
     readStudyRows: async () => parseStudyTable(md),
+    readOwnPacks: async () => [rowsToPack("Home/English/Words 💬 (пример).md", parseStudyTable(ownMd))],
     addToStudy: async (entry: WordEntry) => {
       const next = appendEntry(md, entry);
       if (next === null) return "exists";

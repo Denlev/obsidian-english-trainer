@@ -2,6 +2,7 @@ import { App, FuzzySuggestModal, ItemView, Modal, normalizePath, Notice, Plugin,
 import type { Ctx, Page } from "./controller.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { activateLicense, deactivateLicense, LICENSE_CONFIG, purchaseConfigured, REVALIDATE_MS, validateLicense } from "./license.ts";
+import { rowsToPack } from "./own.ts";
 import { PACKS } from "./packs/index.ts";
 import { Srs, type StoredCard } from "./srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "./table.ts";
@@ -191,6 +192,15 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
       }
     }
     return rows;
+  }
+
+  async readOwnPacks(): Promise<Pack[]> {
+    const packs: Pack[] = [];
+    for (const path of this.data.settings.tables.map((p) => normalizePath(p))) {
+      const file = this.app.vault.getAbstractFileByPath(path);
+      if (file instanceof TFile) packs.push(rowsToPack(path, parseStudyTable(await this.app.vault.cachedRead(file))));
+    }
+    return packs.filter((p) => p.words.length > 0);
   }
 
   /** All tables the plugin reads: Study Words first, then the user's own. */
