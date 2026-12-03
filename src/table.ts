@@ -9,7 +9,6 @@ export const TABLE_HEADER =
   "| Слово | Перевод | Объяснение | Пример | # |\n| --- | --- | --- | --- | --- |";
 
 const BR = /<br\s*\/?>/gi;
-const NUMBERED = /^\s*\d+[).]\s*/;
 
 export function normalizeWord(word: string): string {
   return word.replace(/\*\*/g, "").trim().toLowerCase();
@@ -57,17 +56,77 @@ export function stripMd(text: string): string {
   return text.replace(/\*\*/g, "").replace(/<[^>]+>/g, "").trim();
 }
 
+const CYR = /[а-яё]/i;
+
+/** Splits off top-level "(…)" groups that contain Russian text (nested brackets allowed). */
+function splitRussianGroups(text: string): { en: string; ru: string[] } {
+  let en = "";
+  const ru: string[] = [];
+  let depth = 0;
+  let group = "";
+  for (const ch of text) {
+    if (ch === "(") {
+      if (depth > 0) group += ch;
+      depth++;
+    } else if (ch === ")" && depth > 0) {
+      depth--;
+      if (depth > 0) group += ch;
+      else if (CYR.test(group)) ru.push(group.trim());
+      else en += `(${group})`;
+      if (depth === 0) group = "";
+    } else if (depth > 0) group += ch;
+    else en += ch;
+  }
+  if (depth > 0) en += `(${group}`;
+  return { en, ru };
+}
+
+/** "1) a 2) b" in one line -> ["a", "b"]; a line without numbers stays whole. */
+export function splitNumbered(line: string): string[] {
+  return line
+    .split(/(?:^|\s)\d+\s*\)\s*/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
+
+/**
+ * Examples in either style:
+ *   1) Sentence.<br>(Перевод.)<br>2) Sentence.<br>(Перевод.)
+ *   1) Sentence. (Перевод.) 2) Sentence. (Перевод.)
+ * Notes that are not English sentences ("change your tune → «поменять мнение»") are skipped.
+ */
 export function parseExamples(cell: string): Example[] {
   const out: Example[] = [];
   for (const raw of lines(cell)) {
-    const ru = raw.match(/^\((.*)\)$/s);
-    if (ru && out.length > 0 && !out[out.length - 1].ru) {
-      out[out.length - 1].ru = ru[1].trim();
-    } else {
-      out.push({ en: stripMd(raw.replace(NUMBERED, "")), ru: "" });
+    for (const seg of splitNumbered(stripMd(raw))) {
+      if (seg.startsWith("(") && CYR.test(seg)) {
+        // A translation line for the previous sentence; anything after its ")" is a stray note.
+        const ru = seg.match(/^\(([\s\S]*?)\)/)?.[1] ?? seg.slice(1);
+        if (out.length > 0 && !out[out.length - 1].ru) out[out.length - 1].ru = ru.trim();
+        continue;
+      }
+      const parts = splitRussianGroups(seg);
+      const en = parts.en.replace(/\s+/g, " ").replace(/\s+([.,!?;:])/g, "$1").trim();
+      if (!en || CYR.test(en)) continue;
+      out.push({ en, ru: parts.ru.join(" ") });
     }
   }
-  return out.filter((e) => e.en.length > 0);
+  return out;
+}
+
+/** Translation options; "(разг.) …" or "(UK usually puma)" lines are notes to the previous option. */
+export function parseTranslations(cell: string): string[] {
+  const out: string[] = [];
+  for (const raw of lines(cell)) {
+    for (const seg of splitNumbered(stripMd(raw))) {
+      const text = seg.replace(/\s+/g, " ").trim();
+      if (!text) continue;
+      const isNote = /^\([^)]*\)$/.test(text) || /^«[^»]*»$/.test(text);
+      if (isNote && out.length > 0) out[out.length - 1] += ` ${text}`;
+      else out.push(text);
+    }
+  }
+  return out;
 }
 
 interface TableLocation {
@@ -101,7 +160,7 @@ function locate(md: string): TableLocation {
     const n = parseInt((cells[4] ?? "").replace(/\D/g, ""), 10);
     rows.push({
       word,
-      translations: lines(cells[1] ?? "").map((l) => stripMd(l.replace(NUMBERED, ""))).filter(Boolean),
+      translations: parseTranslations(cells[1] ?? ""),
       explanation: lines(cells[2] ?? ""),
       examples: parseExamples(cells[3] ?? ""),
       n: Number.isFinite(n) ? n : null,

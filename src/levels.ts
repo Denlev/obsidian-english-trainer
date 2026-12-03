@@ -1,3 +1,4 @@
+import levels from "../data/levels.json" with { type: "json" };
 import type { Level, WordEntry } from "./types.ts";
 
 export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1"];
@@ -12,6 +13,14 @@ export const LEVEL_INFO: Record<Level, { label: string; name: string }> = {
 
 export function isLevel(value: unknown): value is Level {
   return typeof value === "string" && (LEVELS as string[]).includes(value);
+}
+
+const LEVEL_OF = levels as Record<string, string>;
+
+/** CEFR level of a word (CEFR-J list plus the plugin's dictionaries), if known. */
+export function levelOf(word: string): Level | undefined {
+  const level = LEVEL_OF[word.replace(/\*\*/g, "").trim().toLowerCase()];
+  return isLevel(level) ? level : undefined;
 }
 
 /** Words of the chosen levels; words without a level count as C1+. */

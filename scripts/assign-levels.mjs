@@ -29,7 +29,9 @@ const OVERRIDES = {
 };
 for (const [w, l] of Object.entries(OVERRIDES)) cefr.set(w, l);
 
+// Every CEFR-J headword gets a level too, so words from the user's own tables have one.
 const words = [
+  ...cefr.keys(),
   ...readFileSync("data/wordlist-2500.txt", "utf8").split("\n").map((w) => w.trim()).filter(Boolean),
   ...[topPack, programmingPack, travelPack].flatMap((p) => p.words.map((w) => w.word.toLowerCase())),
 ];

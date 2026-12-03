@@ -186,3 +186,32 @@ test("vocabulary estimate grows with known words and uses levels", async () => {
   assert.equal(samples.length, 3);
   assert.deepEqual(Object.values(byWord).sort(), [0, 1, 1]);
 });
+
+test("reads older tables: inline examples, nested brackets, notes in translations", () => {
+  const md = `| Слово | Перевод | Объяснение | Пример | # |
+| --- | --- | --- | --- | --- |
+| **admit** | признавать | to agree that something is true | 1 )He admitted his mistake. (он признал свою ошибку) 2) I wasn't honest with him, I admit. (Признаюсь, я был нечестен с ним.) | 1 |
+| **tune** | 1) мелодия, мотив<br>2) (разг.) манера | a series of notes | 1) That's a catchy tune (= easy to remember). (Это запоминающаяся мелодия (= легко запомнить).)<br>2) change your tune → «поменять мнение» | 2 |
+| **cougar** | 1) пума mainly US<br>(UK usually puma) | A large wild cat. | 1) The cougar lives in the mountains.<br>(Пума живёт в горах.)     пума | 3 |
+| **persuade** | 1) уговаривать<br>2) убеждать<br>«склонить к действию» | To convince someone. | 1) She persuaded him.<br>(Она уговорила его.) | 4 |
+| **posse up** |  | When people group together. |  | 5 |`;
+  const rows = parseStudyTable(md);
+  const by = Object.fromEntries(rows.map((r) => [r.word, r]));
+  assert.deepEqual(by.admit.examples, [
+    { en: "He admitted his mistake.", ru: "он признал свою ошибку" },
+    { en: "I wasn't honest with him, I admit.", ru: "Признаюсь, я был нечестен с ним." },
+  ]);
+  assert.deepEqual(by.tune.examples, [{ en: "That's a catchy tune (= easy to remember).", ru: "Это запоминающаяся мелодия (= легко запомнить)." }]);
+  assert.deepEqual(by.tune.translations, ["мелодия, мотив", "(разг.) манера"]);
+  assert.deepEqual(by.cougar.translations, ["пума mainly US (UK usually puma)"]);
+  assert.deepEqual(by.cougar.examples, [{ en: "The cougar lives in the mountains.", ru: "Пума живёт в горах." }]);
+  assert.deepEqual(by.persuade.translations, ["уговаривать", "убеждать «склонить к действию»"]);
+  assert.deepEqual(by["posse up"].translations, []);
+});
+
+test("CEFR levels are known for common words outside the plugin's dictionaries", async () => {
+  const { levelOf } = await import("../src/levels.ts");
+  assert.ok(levelOf("abandon"));
+  assert.ok(levelOf("**Furniture**"));
+  assert.equal(levelOf("zzzz"), undefined);
+});

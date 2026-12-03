@@ -17,6 +17,8 @@ The window follows your theme (light/dark, any accent colour). Pronunciation use
 
 ## Files and data
 
+**Your own tables.** Settings → "Мои таблицы" → "Добавить файл" adds any note with a table in the same format. Tables are read straight from the notes: words you add later show up in training and statistics right away. Both layouts work: examples on separate lines (`1) Sentence.<br>(Перевод.)`) and in one line (`1) Sentence. (Перевод.) 2) …`). Rows without a translation are skipped in training.
+
 The only note the plugin creates is `EnglishWords/Study Words.md` (path configurable); an existing file is never overwritten. Learning progress (FSRS schedule, daily stats) is stored in the plugin's `data.json` in your vault, so the word table stays clean.
 
 ## Development

@@ -1,4 +1,4 @@
-import { LEVELS } from "./levels.ts";
+import { levelOf as cefrLevel, LEVELS } from "./levels.ts";
 import { wordStatus, type StoredCard } from "./srs.ts";
 import { normalizeWord } from "./table.ts";
 import type { Level, Pack, StudyRow } from "./types.ts";
@@ -102,18 +102,27 @@ export function collectSamples(input: {
 
   const score = new Map<string, number>();
   const inStudy = new Set(input.rows.map((r) => normalizeWord(r.word)));
+  const seenAll = new Set(Object.values(input.seen).flat());
   // Answered correctly in Learn New Words: seen there and not sent to the study list.
-  for (const list of Object.values(input.seen)) for (const w of list) if (!inStudy.has(w)) score.set(w, 1);
-  // Words in the study list: learned = known, in progress = half, not trained yet = unknown.
+  for (const w of seenAll) if (!inStudy.has(w)) score.set(w, 1);
+  // Words in the study tables: learned = known, in progress = half. Without training history
+  // a word counts as unknown only if the user got it wrong in a test; words from the user's
+  // own tables that were never trained here say nothing either way.
   for (const key of inStudy) {
-    const status = wordStatus(input.cards[key]);
-    score.set(key, status === "learned" ? 1 : status === "learning" ? 0.5 : 0);
+    const card = input.cards[key];
+    if (card && card.reps > 0) {
+      const status = wordStatus(card);
+      score.set(key, status === "learned" ? 1 : 0.5);
+    } else if (seenAll.has(key)) {
+      score.set(key, 0);
+    }
   }
   for (const w of input.known) score.set(w, 1);
 
   const out: Sample[] = [];
   for (const [w, s] of score) {
-    const level = levelOf.get(w);
+    // Words outside CEFR-J (often rare ones from the user's own tables) count as C1+.
+    const level = levelOf.get(w) ?? cefrLevel(w) ?? "C1";
     if (level) out.push({ level, score: s });
   }
   return out;

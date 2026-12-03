@@ -1,4 +1,4 @@
-import { App, ItemView, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { App, FuzzySuggestModal, ItemView, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page } from "./controller.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { activateLicense, deactivateLicense, LICENSE_CONFIG, purchaseConfigured, REVALIDATE_MS, validateLicense } from "./license.ts";
@@ -84,6 +84,30 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.addCommand({ id: "open-study", name: "Таблица слов (Study Words)", callback: () => this.open("study") });
     this.addSettingTab(new SettingsTab(this.app, this));
 
+    // Tables are read straight from the notes: when one changes, open pages refresh.
+    let refresh: number | null = null;
+    const changed = (path: string) => {
+      if (!this.sourcePaths().includes(path)) return;
+      if (refresh !== null) window.clearTimeout(refresh);
+      refresh = window.setTimeout(() => {
+        refresh = null;
+        this.emit();
+      }, 500);
+    };
+    this.registerEvent(this.app.vault.on("modify", (f) => changed(f.path)));
+    this.registerEvent(this.app.vault.on("delete", (f) => changed(f.path)));
+    this.registerEvent(
+      this.app.vault.on("rename", (f, oldPath) => {
+        const s = this.data.settings;
+        if (s.studyFile === oldPath) s.studyFile = f.path;
+        s.tables = s.tables.map((p) => (p === oldPath ? f.path : p));
+        if (s.studyFile === f.path || s.tables.includes(f.path)) {
+          this.save();
+          changed(f.path);
+        }
+      }),
+    );
+
     this.app.workspace.onLayoutReady(async () => {
       if (!this.data.initialized) {
         await this.ensureStudyFile();
@@ -146,21 +170,38 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     await workspace.getLeaf("tab").openFile(file, { active: true });
   }
 
-  private studyFile(): TFile | null {
-    const f = this.app.vault.getAbstractFileByPath(this.studyPath());
-    return f instanceof TFile ? f : null;
-  }
-
   // ---------- Ctx ----------
 
   isUnlocked(pack: Pack): boolean {
     return pack.free || !!this.data.license?.valid;
   }
 
+  /** Study Words plus the user's own tables; a word listed twice is kept once (first wins). */
   async readStudyRows(): Promise<StudyRow[]> {
-    const file = this.studyFile();
-    if (!file) return [];
-    return parseStudyTable(await this.app.vault.cachedRead(file));
+    const rows: StudyRow[] = [];
+    const seen = new Set<string>();
+    for (const path of this.sourcePaths()) {
+      const file = this.app.vault.getAbstractFileByPath(path);
+      if (!(file instanceof TFile)) continue;
+      for (const row of parseStudyTable(await this.app.vault.cachedRead(file))) {
+        const key = normalizeWord(row.word);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        rows.push(row);
+      }
+    }
+    return rows;
+  }
+
+  /** All tables the plugin reads: Study Words first, then the user's own. */
+  sourcePaths(): string[] {
+    return [...new Set([this.studyPath(), ...this.data.settings.tables.map((p) => normalizePath(p))])];
+  }
+
+  /** Words in one table (for the settings list). */
+  async countRows(path: string): Promise<number | null> {
+    const file = this.app.vault.getAbstractFileByPath(path);
+    return file instanceof TFile ? parseStudyTable(await this.app.vault.cachedRead(file)).length : null;
   }
 
   async addToStudy(entry: WordEntry): Promise<"added" | "exists"> {
@@ -365,6 +406,36 @@ class UnlockModal extends Modal {
   }
 }
 
+/** Picks a Markdown note to use as a word table. */
+class TablePicker extends FuzzySuggestModal<TFile> {
+  private exclude: string[];
+  private onPick: (file: TFile) => void;
+
+  constructor(app: App, exclude: string[], onPick: (file: TFile) => void) {
+    super(app);
+    this.exclude = exclude;
+    this.onPick = onPick;
+    this.setPlaceholder("Заметка с таблицей «Слово | Перевод | Объяснение | Пример | #»");
+  }
+
+  getItems(): TFile[] {
+    return this.app.vault.getMarkdownFiles().filter((f) => !this.exclude.includes(f.path));
+  }
+
+  getItemText(file: TFile): string {
+    return file.path;
+  }
+
+  onChooseItem(file: TFile): void {
+    void this.app.vault.cachedRead(file).then((md) => {
+      const n = parseStudyTable(md).length;
+      if (n === 0) new Notice(`В «${file.basename}» не найдено таблицы слов. Нужна таблица с колонками Слово | Перевод | Объяснение | Пример | #.`);
+      else new Notice(`«${file.basename}»: ${n} слов добавлено в English Words.`);
+      if (n > 0) this.onPick(file);
+    });
+  }
+}
+
 class SettingsTab extends PluginSettingTab {
   private plugin: EnglishWordsPlugin;
   constructor(app: App, plugin: EnglishWordsPlugin) {
@@ -385,6 +456,29 @@ class SettingsTab extends PluginSettingTab {
         s.studyFile = v.trim() || DEFAULT_STUDY_FILE;
         this.plugin.save();
       }));
+
+    new Setting(containerEl)
+      .setName("Мои таблицы")
+      .setDesc("Ваши заметки с таблицей слов в том же формате. Плагин читает их напрямую: новые строки сразу попадают в тренировку и статистику. Новые слова из тестов записываются в Study Words.")
+      .addButton((b) => b.setButtonText("Добавить файл").onClick(() => {
+        new TablePicker(this.app, this.plugin.sourcePaths(), (file) => {
+          s.tables = [...s.tables, file.path];
+          this.plugin.save();
+          this.display();
+        }).open();
+      }));
+    for (const path of s.tables) {
+      const row = new Setting(containerEl)
+        .setName(path.split("/").pop()?.replace(/\.md$/, "") ?? path)
+        .setDesc(path)
+        .addExtraButton((b) => b.setIcon("x").setTooltip("Убрать из списка (файл не удаляется)").onClick(() => {
+          s.tables = s.tables.filter((p) => p !== path);
+          this.plugin.save();
+          this.display();
+        }));
+      row.settingEl.addClass("ew-table-setting");
+      void this.plugin.countRows(path).then((n) => row.setDesc(n === null ? `${path} — файл не найден` : `${path} — ${n} слов`));
+    }
 
     new Setting(containerEl).setName("Обучение").setHeading();
     new Setting(containerEl)

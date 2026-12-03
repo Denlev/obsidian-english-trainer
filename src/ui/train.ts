@@ -2,6 +2,7 @@ import type { Ctx } from "../controller.ts";
 import { today } from "../data.ts";
 import { buildChoice, checkTyped, findWordForm, rowKey, shuffle, type TypedResult } from "../quiz.ts";
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
+import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
 import { button, h, icon, inline, levelChip, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
@@ -79,7 +80,8 @@ export class TrainView extends View {
   // ---------- start ----------
 
   private async renderStart(): Promise<void> {
-    this.rows = await this.ctx.readStudyRows();
+    // Rows without a translation (notes, unfinished lines) can't be asked.
+    this.rows = (await this.ctx.readStudyRows()).filter((r) => r.translations.length > 0);
     const { due, fresh } = this.plan();
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
@@ -371,7 +373,7 @@ export class TrainView extends View {
       h("section", { cls: "ew-card ew-word-card" }, [
         h("div", { cls: "ew-card-top" }, [
           h("span", { cls: "ew-chip", text: MODE_LABEL[it.mode] }),
-          levelChip(entry?.level),
+          levelChip(entry?.level ?? levelOf(it.row.word)),
           it.isNew && !it.retry ? h("span", { cls: "ew-chip ew-chip-accent", text: "новое" }) : null,
           it.retry ? h("span", { cls: "ew-chip", text: "повтор" }) : null,
           posLabel(entry?.pos) && it.mode === "en-ru" ? h("span", { cls: "ew-chip", text: posLabel(entry?.pos) }) : null,

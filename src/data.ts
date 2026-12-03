@@ -8,6 +8,8 @@ export interface Settings {
   autoAdvanceMs: number;
   tts: boolean;
   ttsRate: number;
+  /** The user's own word tables (same format), read together with Study Words. */
+  tables: string[];
   /** Word levels shown in Learn New Words. */
   levels: Level[];
 }
@@ -52,6 +54,7 @@ export function defaultData(): PluginData {
     initialized: false,
     settings: {
       studyFile: DEFAULT_STUDY_FILE,
+      tables: [],
       dailyNewLimit: 20,
       autoAdvanceMs: 900,
       tts: true,
