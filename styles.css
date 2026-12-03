@@ -1792,3 +1792,76 @@
   outline: 2px solid var(--ew-accent);
   outline-offset: 1px;
 }
+
+/* ---------- known words: levels and goal ---------- */
+
+.ew-lvbars {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.ew-lvbar {
+  --ew-lv: var(--ew-accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.ew-lvbar-track {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: flex-end;
+  border-radius: 6px;
+  background: var(--ew-hover);
+  overflow: hidden;
+}
+
+.ew-lvbar-fill {
+  width: 100%;
+  border-radius: 6px 6px 0 0;
+  background: color-mix(in srgb, var(--ew-lv) 75%, transparent);
+  animation: ew-rise-bar 0.8s var(--ew-ease);
+  transform-origin: bottom;
+}
+
+.ew-lvbar-count {
+  font-size: var(--font-ui-small, 13px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ew-lvbar-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ew-lv);
+}
+
+.ew-goal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ew-goal-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-ui-small, 13px);
+}
+
+.ew-goal-bar .ew-bar-fill {
+  background: linear-gradient(90deg, var(--ew-accent), color-mix(in srgb, var(--ew-accent) 55%, var(--ew-ok)));
+}
+
+.ew-vocab-foot .ew-vocab-note {
+  flex: 1;
+  min-width: 200px;
+}
+
+@keyframes ew-rise-bar {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}

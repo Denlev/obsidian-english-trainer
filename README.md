@@ -2,7 +2,7 @@
 
 Learn English words inside Obsidian. The plugin opens as one tab (ribbon icon or command "Открыть English Words") with a tab bar:
 
-- **Главная** — today's goal, streak, word progress, 2-week activity and a menu.
+- **Главная** — "Знаю N слов" (words marked known, answered right or learned in training, by CEFR level, with a goal and growth), today's goal, streak, word progress, 2-week activity and a menu.
 - **Новые слова** — choose word levels (A1–C1+, CEFR) and a topic, then answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
 - **Тренировка** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank, typing. After each answer you see the definition and example from your table and when the word comes back.
 - **Study Words** — opens your word table, a plain Markdown note, in a new Obsidian tab: `| Слово | Перевод | Объяснение | Пример | # |`. You can point the plugin at an existing table in the same format.

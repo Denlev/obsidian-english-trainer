@@ -46,11 +46,11 @@ async function boot() {
       data.seen[p.id] = p.words.slice(0, Math.max(0, 70 - i * 15)).map((w) => normalizeWord(w.word));
     });
     data.known.push(...PACKS.flatMap((p) => p.words.filter((w) => w.level === "B2" || w.level === "C1").slice(0, 3)).map((w) => normalizeWord(w.word)));
-    // A month of vocabulary estimates growing over time.
+    // A month of known-word counts growing over time.
     for (let i = 30; i >= 1; i--) {
       const d = new Date(now);
       d.setDate(d.getDate() - i);
-      data.vocabHistory[dayKey(d)] = Math.round((1500 + (30 - i) * 25 + Math.sin(i) * 30) / 10) * 10;
+      data.knownHistory[dayKey(d)] = Math.max(0, Math.round((30 - i) * 2.2 + Math.sin(i) * 2));
     }
   }
 

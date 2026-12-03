@@ -2,10 +2,10 @@ import type { Ctx, Page } from "../controller.ts";
 import { accuracy, dayKey, lastDays, streak, today } from "../data.ts";
 import { rowKey } from "../quiz.ts";
 import { isDue, wordStatus } from "../srs.ts";
-import { byLevels, levelsLabel } from "../levels.ts";
+import { byLevels, LEVEL_INFO, LEVELS, levelsLabel } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
-import type { Pack, StudyRow } from "../types.ts";
-import { collectSamples, estimateVocabulary, PERSONAS, personaFor, type Estimate } from "../vocab.ts";
+import type { Level, Pack, StudyRow } from "../types.ts";
+import { countKnown, nextMilestone } from "../vocab.ts";
 import { button, h, icon, plural, progressBar, View } from "./dom.ts";
 
 const WEEKDAYS = ["вс", "пн", "вт", "ср", "чт", "пт", "сб"];
@@ -76,69 +76,72 @@ export class HomeView extends View {
     );
   }
 
-  // ---------- vocabulary ----------
+  // ---------- known words ----------
 
   private vocabCard(rows: StudyRow[]): HTMLElement {
     const data = this.ctx.data;
-    const samples = collectSamples({ packs: this.ctx.packs, seen: data.seen, known: data.known, cards: data.cards, rows });
-    const NEED = 20;
-    if (samples.length < NEED) {
+    const c = countKnown({ packs: this.ctx.packs, seen: data.seen, known: data.known, cards: data.cards, rows });
+    if (c.known === 0 && c.learning === 0) {
       return h("section", { cls: "ew-card ew-vocab ew-vocab-empty" }, [
-        h("div", { cls: "ew-vocab-head" }, [icon("gauge"), h("span", { cls: "ew-card-title", text: "Ваш словарный запас" })]),
-        h("div", { cls: "ew-vocab-q", text: "≈ ?" }),
-        h("p", { cls: "ew-muted", text: `Ответьте на ${NEED} слов в «Новых словах», и мы оценим ваш словарный запас.` }),
-        progressBar(samples.length, NEED),
-        h("div", { cls: "ew-vocab-foot" }, [
-          h("span", { cls: "ew-muted ew-small", text: `${samples.length} из ${NEED}` }),
-          button("Пройти тест", () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" }),
-        ]),
+        h("div", { cls: "ew-vocab-head" }, [icon("book-open-check"), h("span", { cls: "ew-card-title", text: "Знаю слов" })]),
+        h("div", { cls: "ew-vocab-q", text: "0" }),
+        h("p", { cls: "ew-muted", text: "Проходите тесты в «Новых словах» и отмечайте знакомые слова: здесь будет расти число слов, которые вы знаете." }),
+        h("div", { cls: "ew-vocab-foot" }, [h("span"), button("Пройти тест", () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" })]),
       ]);
     }
 
-    const est = estimateVocabulary(samples);
-    const history = this.recordHistory(est.words);
+    const history = this.recordHistory(c.known);
     const weekAgo = this.historyAt(history, 7);
-    const delta = weekAgo === null ? null : est.words - weekAgo;
+    const delta = weekAgo === null ? null : c.known - weekAgo;
     const yesterday = this.historyAt(history, 1);
-    const levelUp = yesterday !== null && est.words > yesterday && personaFor(yesterday) !== est.persona;
-    const idx = PERSONAS.indexOf(est.persona);
-    const next = PERSONAS[idx + 1];
+    const { prev, next } = nextMilestone(c.known);
+    const reached = yesterday !== null && yesterday < prev && c.known >= prev;
 
     const number = h("span", { cls: "ew-vocab-num", text: "0" });
-    this.countUp(number, yesterday ?? Math.round(est.words * 0.6), est.words);
+    this.countUp(number, yesterday ?? 0, c.known);
 
-    return h("section", { cls: `ew-card ew-vocab ${levelUp ? "is-levelup" : ""}` }, [
+    return h("section", { cls: `ew-card ew-vocab ${reached ? "is-levelup" : ""}` }, [
       h("div", { cls: "ew-vocab-head" }, [
-        icon("gauge"),
-        h("span", { cls: "ew-card-title", text: "Ваш словарный запас" }),
-        levelUp ? h("span", { cls: "ew-chip ew-chip-ok ew-levelup" }, [icon("party-popper"), h("span", { text: "Новый уровень!" })]) : null,
+        icon("book-open-check"),
+        h("span", { cls: "ew-card-title", text: "Знаю слов" }),
+        reached ? h("span", { cls: "ew-chip ew-chip-ok ew-levelup" }, [icon("party-popper"), h("span", { text: `Цель ${prev} достигнута!` })]) : null,
       ]),
       h("div", { cls: "ew-vocab-main" }, [
-        h("div", { cls: "ew-vocab-big" }, [h("span", { cls: "ew-vocab-approx", text: "≈" }), number, h("span", { cls: "ew-vocab-unit", text: "слов" })]),
+        h("div", { cls: "ew-vocab-big" }, [number, h("span", { cls: "ew-vocab-unit", text: plural(c.known, "слово", "слова", "слов") })]),
         delta !== null && delta !== 0
           ? h("span", { cls: `ew-vocab-delta ${delta > 0 ? "is-up" : "is-down"}` }, [icon(delta > 0 ? "trending-up" : "trending-down"), h("span", { text: `${delta > 0 ? "+" : "−"}${Math.abs(delta)} за неделю` })])
           : null,
       ]),
-      h("div", { cls: "ew-vocab-persona" }, [
-        h("span", { text: "как у " }),
-        h("strong", { text: est.persona.who }),
-        h("span", { cls: "ew-chip ew-vocab-cefr", text: est.persona.cefr }),
-      ]),
-      h("div", { cls: "ew-muted ew-small", text: `Хватает на: ${est.persona.can}` }),
-      this.ladder(est),
+      c.learning ? h("div", { cls: "ew-muted", text: `и ещё ${c.learning} ${plural(c.learning, "слово", "слова", "слов")} изучаю в тренировке` }) : null,
+      this.levelBreakdown(c.byLevel),
+      next
+        ? h("div", { cls: "ew-goal" }, [
+            h("div", { cls: "ew-goal-text" }, [h("span", { cls: "ew-muted", text: `Цель: ${next} слов` }), h("strong", { text: `ещё ${next - c.known}` })]),
+            progressBar(c.known - prev, next - prev, "ew-goal-bar"),
+          ])
+        : null,
       h("div", { cls: "ew-vocab-foot" }, [
-        next
-          ? h("span", { cls: "ew-small" }, [h("span", { cls: "ew-muted", text: `До уровня ${next.cefr} ещё ` }), h("strong", { text: `≈ ${Math.max(50, Math.round((next.min - est.words) / 50) * 50)} слов` })])
-          : h("strong", { cls: "ew-small", text: "Вы на вершине шкалы 🎓" }),
+        h("span", { cls: "ew-hint ew-vocab-note", text: "Считаются слова, отмеченные «Знаю», верно отвеченные в тестах и выученные в тренировке." }),
         this.sparkline(history),
       ]),
-      h("div", { cls: "ew-hint ew-vocab-note", text: `Оценка по ${est.sample} проверенным словам с учётом уровней. Чем больше слов проходите, тем она точнее.` }),
     ]);
   }
 
-  /** Stores today's estimate and returns the whole history. */
+  /** Known words per CEFR level as small bars. */
+  private levelBreakdown(byLevel: Record<Level, number>): HTMLElement {
+    const max = Math.max(1, ...LEVELS.map((l) => byLevel[l]));
+    return h("div", { cls: "ew-lvbars", attr: { role: "img", "aria-label": LEVELS.map((l) => `${LEVEL_INFO[l].label}: ${byLevel[l]}`).join(", ") } }, LEVELS.map((l) =>
+      h("div", { cls: `ew-lvbar ew-lv-${l.toLowerCase()}` }, [
+        h("div", { cls: "ew-lvbar-track" }, [h("div", { cls: "ew-lvbar-fill", style: { height: `${byLevel[l] ? Math.max(8, (byLevel[l] / max) * 100) : 0}%` } })]),
+        h("span", { cls: "ew-lvbar-count", text: String(byLevel[l]) }),
+        h("span", { cls: "ew-lvbar-label", text: LEVEL_INFO[l].label }),
+      ]),
+    ));
+  }
+
+  /** Stores today's count and returns the whole history. */
   private recordHistory(words: number): Record<string, number> {
-    const history = this.ctx.data.vocabHistory;
+    const history = this.ctx.data.knownHistory;
     const key = dayKey();
     if (history[key] !== words) {
       history[key] = words;
@@ -147,7 +150,7 @@ export class HomeView extends View {
     return history;
   }
 
-  /** The latest recorded estimate at least `daysAgo` days old. */
+  /** The latest recorded count at least `daysAgo` days old. */
   private historyAt(history: Record<string, number>, daysAgo: number): number | null {
     const limit = new Date();
     limit.setDate(limit.getDate() - daysAgo);
@@ -175,24 +178,7 @@ export class HomeView extends View {
     requestAnimationFrame(step);
   }
 
-  /** A0 … C2 scale with a "you are here" marker. */
-  private ladder(est: Estimate): HTMLElement {
-    const idx = PERSONAS.indexOf(est.persona);
-    const next = PERSONAS[idx + 1];
-    const within = next ? Math.min(1, (est.words - est.persona.min) / (next.min - est.persona.min)) : 1;
-    const pos = ((idx + within) / (PERSONAS.length - 1)) * 100;
-    return h("div", { cls: "ew-ladder", attr: { role: "img", "aria-label": `Уровень ${est.persona.cefr}` } }, [
-      h("div", { cls: "ew-ladder-track" }, [
-        h("div", { cls: "ew-ladder-fill", style: { width: `${Math.min(100, pos)}%` } }),
-        h("div", { cls: "ew-ladder-marker", style: { left: `${Math.min(100, pos)}%` } }),
-      ]),
-      h("div", { cls: "ew-ladder-steps" }, PERSONAS.map((p, i) =>
-        h("span", { cls: `ew-ladder-step ${i < idx ? "is-done" : i === idx ? "is-current" : ""}`, text: p.cefr, attr: { title: `${p.cefr}: от ${p.min} слов — как у ${p.who}` } }),
-      )),
-    ]);
-  }
-
-  /** Last 30 days of the estimate. */
+  /** Last 30 days of the known-words count. */
   private sparkline(history: Record<string, number>): HTMLElement | null {
     const points = lastDays(this.ctx.data, 30).map(({ key }) => history[key]).filter((v): v is number => typeof v === "number");
     if (points.length < 2) return null;
@@ -207,7 +193,7 @@ export class HomeView extends View {
     svg.setAttribute("viewBox", `0 0 ${w} ${hgt}`);
     svg.setAttribute("class", "ew-spark");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Рост словарного запаса за месяц");
+    svg.setAttribute("aria-label", "Рост числа знакомых слов за месяц");
     svg.innerHTML = `<path d="${line} L${w},${hgt} L0,${hgt} Z" class="ew-spark-area"/><path d="${line}" class="ew-spark-line"/><circle cx="${xy[xy.length - 1][0]}" cy="${xy[xy.length - 1][1]}" r="3" class="ew-spark-dot"/>`;
     return svg as unknown as HTMLElement;
   }

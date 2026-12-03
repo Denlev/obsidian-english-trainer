@@ -44,8 +44,8 @@ export interface PluginData {
   /** Activity per local date (YYYY-MM-DD). */
   days: Record<string, DayStat>;
   license: LicenseState | null;
-  /** Vocabulary estimate per day (YYYY-MM-DD), for the growth chart. */
-  vocabHistory: Record<string, number>;
+  /** Known-words count per day (YYYY-MM-DD), for the growth chart. */
+  knownHistory: Record<string, number>;
 }
 
 export const DEFAULT_STUDY_FILE = "EnglishWords/Study Words.md";
@@ -69,7 +69,7 @@ export function defaultData(): PluginData {
     known: [],
     days: {},
     license: null,
-    vocabHistory: {},
+    knownHistory: {},
   };
 }
 
@@ -87,7 +87,7 @@ export function mergeData(raw: unknown): PluginData {
     known: r.known ?? [],
     days: r.days ?? {},
     license: r.license ?? null,
-    vocabHistory: r.vocabHistory ?? {},
+    knownHistory: r.knownHistory ?? {},
   };
 }
 
