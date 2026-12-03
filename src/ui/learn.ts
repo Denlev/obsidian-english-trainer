@@ -1,5 +1,5 @@
 import type { Ctx } from "../controller.ts";
-import { buildChoice, entryPools, translationLabel } from "../quiz.ts";
+import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
 import { byLevels, LEVEL_INFO, LEVELS } from "../levels.ts";
 import type { Pack, WordEntry } from "../types.ts";
@@ -68,7 +68,10 @@ export class LearnView extends View {
         ]),
       ]),
       this.levelPicker(),
-      h("h3", { cls: "ew-section-title", text: "Мои таблицы" }),
+      h("div", { cls: "ew-section-head" }, [
+        h("h3", { cls: "ew-section-title", text: "Мои таблицы" }),
+        this.own.length ? this.orderToggle() : null,
+      ]),
       h("div", { cls: "ew-topic-grid" }, ownCards),
       h("h3", { cls: "ew-section-title", text: "Словари" }),
       h("div", { cls: "ew-topic-grid" }, cards),
@@ -83,6 +86,25 @@ export class LearnView extends View {
           ])
         : null,
     );
+  }
+
+  /** "По порядку / Вперемешку" for the user's own tables. */
+  private orderToggle(): HTMLElement {
+    const current = this.ctx.data.settings.ownOrder ?? "sequential";
+    const option = (value: "sequential" | "random", label: string, iconName: string) => {
+      const on = current === value;
+      const b = h("button", { cls: `ew-seg-btn ${on ? "is-on" : ""}`, attr: { type: "button", "aria-pressed": String(on) } }, [icon(iconName), h("span", { text: label })]);
+      b.addEventListener("click", () => {
+        if (on) return;
+        this.ctx.setOwnOrder(value);
+        void this.renderTopics();
+      });
+      return b;
+    };
+    return h("div", { cls: "ew-seg-ctl", attr: { role: "group", "aria-label": "Порядок слов в ваших таблицах" } }, [
+      option("sequential", "По порядку", "list-ordered"),
+      option("random", "Вперемешку", "shuffle"),
+    ]);
   }
 
   /** Words of a topic already answered: the user's own words are in the study list anyway. */
@@ -120,7 +142,9 @@ export class LearnView extends View {
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
     const known = new Set(this.ctx.data.known);
-    const queue = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => !this.isDone(pack, w.word, seen, known));
+    const fresh = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => !this.isDone(pack, w.word, seen, known));
+    // Own tables: in the order of the note, or shuffled, as the user chose.
+    const queue = pack.own && this.ctx.data.settings.ownOrder === "random" ? shuffle(fresh) : fresh;
     this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0 };
     this.next();
   }

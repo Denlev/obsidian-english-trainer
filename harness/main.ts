@@ -92,6 +92,9 @@ async function boot() {
       data.known.push(normalizeWord(word));
     },
     persist: () => {},
+    setOwnOrder: (order) => {
+      data.settings.ownOrder = order;
+    },
     setLevels: (levels) => {
       data.settings.levels = levels;
     },

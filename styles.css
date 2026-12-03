@@ -1738,3 +1738,57 @@
   border-style: dashed;
   background: transparent;
 }
+
+.ew-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.ew-section-head .ew-section-title {
+  margin: 0;
+}
+
+.ew-seg-ctl {
+  display: inline-flex;
+  padding: 3px;
+  gap: 2px;
+  border-radius: var(--ew-radius-s);
+  background: var(--ew-hover);
+}
+
+.ew-root .ew-seg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border: none;
+  border-radius: calc(var(--ew-radius-s) - 2px);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: var(--font-ui-smaller, 12px);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ew-root .ew-seg-btn .ew-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ew-root .ew-seg-btn.is-on {
+  background: var(--ew-surface);
+  color: var(--text-normal);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.ew-root .ew-seg-btn:focus-visible {
+  outline: 2px solid var(--ew-accent);
+  outline-offset: 1px;
+}

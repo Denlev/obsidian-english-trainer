@@ -10,6 +10,8 @@ export interface Settings {
   ttsRate: number;
   /** The user's own word tables (same format), read together with Study Words. */
   tables: string[];
+  /** Order of words when testing the user's own tables. */
+  ownOrder: "sequential" | "random";
   /** Word levels shown in Learn New Words. */
   levels: Level[];
 }
@@ -55,6 +57,7 @@ export function defaultData(): PluginData {
     settings: {
       studyFile: DEFAULT_STUDY_FILE,
       tables: [],
+      ownOrder: "sequential",
       dailyNewLimit: 20,
       autoAdvanceMs: 900,
       tts: true,

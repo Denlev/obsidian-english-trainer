@@ -266,6 +266,11 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.save();
   }
 
+  setOwnOrder(order: "sequential" | "random"): void {
+    this.data.settings.ownOrder = order;
+    this.save();
+  }
+
   setLevels(levels: Level[]): void {
     this.data.settings.levels = levels;
     this.save();

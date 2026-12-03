@@ -21,6 +21,8 @@ export interface Ctx {
   resetPack(packId: string): Promise<void>;
   /** Chooses which word levels Learn New Words shows. */
   setLevels(levels: Level[]): void;
+  /** Word order for the user's own tables in Learn New Words. */
+  setOwnOrder(order: "sequential" | "random"): void;
   speak(text: string): void;
   open(page: Page): void;
   openSettings(): void;
