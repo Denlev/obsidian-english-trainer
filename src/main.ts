@@ -194,6 +194,36 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     return rows;
   }
 
+  async readTrainRows(): Promise<StudyRow[]> {
+    const read = async (path: string) => {
+      const file = this.app.vault.getAbstractFileByPath(path);
+      return file instanceof TFile ? parseStudyTable(await this.app.vault.cachedRead(file)) : [];
+    };
+    const rows = await read(this.studyPath());
+    const have = new Set(rows.map((r) => normalizeWord(r.word)));
+    const sent = new Set(this.data.trainOwn);
+    const answeredWrong = new Set(Object.values(this.data.seen).flat());
+    for (const path of this.data.settings.tables.map((p) => normalizePath(p))) {
+      for (const row of await read(path)) {
+        const key = normalizeWord(row.word);
+        // Sent to training; or, from before this rule, trained after a wrong test answer.
+        // Words that training picked up on its own from the user's tables are left out.
+        const trainedAfterTest = (this.data.cards[key]?.reps ?? 0) > 0 && answeredWrong.has(key) && !this.data.known.includes(key);
+        if (have.has(key) || !(sent.has(key) || trainedAfterTest)) continue;
+        have.add(key);
+        rows.push(row);
+      }
+    }
+    return rows;
+  }
+
+  async addToTraining(word: string): Promise<void> {
+    const key = normalizeWord(word);
+    if (!this.data.trainOwn.includes(key)) this.data.trainOwn.push(key);
+    today(this.data).added++;
+    this.save();
+  }
+
   async readOwnPacks(): Promise<Pack[]> {
     const packs: Pack[] = [];
     for (const path of this.data.settings.tables.map((p) => normalizePath(p))) {

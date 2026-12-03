@@ -24,7 +24,7 @@ export class HomeView extends View {
   }
 
   private async draw(): Promise<void> {
-    const rows = await this.ctx.readStudyRows();
+    const rows = await this.ctx.readTrainRows();
     const data = this.ctx.data;
     const now = new Date();
     const counts = { new: 0, learning: 0, learned: 0 };
@@ -56,7 +56,7 @@ export class HomeView extends View {
       this.todayCard(todo, due, newLeft, day.reviewed, goal),
       h("nav", { cls: "ew-nav", attr: { "aria-label": "Разделы" } }, [
         this.navItem("learn", "sparkles", "Learn New Words", "Тесты по темам: проверьте, какие слова уже знаете"),
-        this.navItem("study", "table", "Study Words", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в ваших таблицах`),
+        this.navItem("study", "table", "Study Words", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в тренировке`),
         this.navItem("train", "dumbbell", "Train", todo ? `${todo} ${plural(todo, "карточка", "карточки", "карточек")} на сегодня` : "На сегодня всё повторено", todo),
       ]),
       h("section", { cls: "ew-grid-2" }, [

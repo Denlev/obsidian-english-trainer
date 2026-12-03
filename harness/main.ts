@@ -64,6 +64,11 @@ async function boot() {
     packs: PACKS,
     isUnlocked: (p: Pack) => p.free || unlocked,
     readStudyRows: async () => parseStudyTable(md),
+    readTrainRows: async () => [...parseStudyTable(md), ...parseStudyTable(ownMd).filter((r) => data.trainOwn.includes(normalizeWord(r.word)))],
+    addToTraining: async (word: string) => {
+      data.trainOwn.push(normalizeWord(word));
+      emit();
+    },
     readOwnPacks: async () => [rowsToPack("Home/English/Words 💬 (пример).md", parseStudyTable(ownMd))],
     addToStudy: async (entry: WordEntry) => {
       const next = appendEntry(md, entry);

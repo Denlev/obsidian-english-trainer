@@ -10,6 +10,10 @@ export interface Ctx {
   readonly packs: Pack[];
   isUnlocked(pack: Pack): boolean;
   readStudyRows(): Promise<StudyRow[]>;
+  /** Words to train: Study Words plus words from the user's own tables sent to training. */
+  readTrainRows(): Promise<StudyRow[]>;
+  /** Sends a word from the user's own table to training without changing any note. */
+  addToTraining(word: string): Promise<void>;
   /** The user's own tables as topics for Learn New Words. */
   readOwnPacks(): Promise<Pack[]>;
   /** Adds a word to the Study Words table. */

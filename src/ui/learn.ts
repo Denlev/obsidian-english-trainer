@@ -110,7 +110,7 @@ export class LearnView extends View {
   /** Words of a topic already answered: the user's own words are in the study list anyway. */
   private isDone(pack: Pack, word: string, seen: Set<string>, known: Set<string>): boolean {
     const k = normalizeWord(word);
-    return seen.has(k) || known.has(k) || (!pack.own && this.studyKeys.has(k));
+    return seen.has(k) || known.has(k) || (pack.own ? this.ctx.data.trainOwn.includes(k) : this.studyKeys.has(k));
   }
 
   private topicCard(pack: Pack): HTMLButtonElement {
@@ -230,10 +230,8 @@ export class LearnView extends View {
     if (right) s.correct++;
     else s.wrong++;
     await this.ctx.markSeen(s.pack.id, it.entry.word);
-    if (s.pack.own) {
-      // The word is already in the user's table: a right answer means "I know it", a wrong one is left to training.
-      if (right) await this.ctx.markKnown(it.entry.word);
-    } else if (!right) await this.add(it, false);
+    if (s.pack.own && right) await this.ctx.markKnown(it.entry.word);
+    else if (!right) await this.add(it, false);
     if (right && s.pos === s.items.length - 1) {
       this.autoTimer = this.later(() => this.next(), this.ctx.data.settings.autoAdvanceMs);
     }
@@ -245,7 +243,10 @@ export class LearnView extends View {
     if (!s || it.added) return;
     this.cancel(this.autoTimer);
     this.autoTimer = null;
-    const status = await this.ctx.addToStudy(it.entry);
+    // Own tables: the row stays in the user's note, the word just joins training.
+    let status: "added" | "exists" = "added";
+    if (s.pack.own) await this.ctx.addToTraining(it.entry.word);
+    else status = await this.ctx.addToStudy(it.entry);
     it.added = true;
     if (status === "added") s.addedCount++;
     this.studyKeys.add(normalizeWord(it.entry.word));
@@ -300,7 +301,7 @@ export class LearnView extends View {
         ? h("div", { cls: "ew-feedback-title" }, [icon("bookmark-plus"), h("span", { text: "Добавлено для изучения" })])
         : right
           ? h("div", { cls: "ew-feedback-title" }, [icon("check-circle-2"), h("span", { text: "Верно!" })])
-          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? "Неверно — это слово придёт в тренировке" : "Неверно — слово добавлено в Study Words" })]);
+          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? "Неверно — слово добавлено в тренировку" : "Неверно — слово добавлено в Study Words" })]);
       feedback = h("div", { cls: `ew-feedback ${right ? "is-correct" : it.chosen === null ? "is-info" : "is-wrong"}`, attr: { role: "status" } }, [
         title,
         h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ") }),
@@ -337,10 +338,8 @@ export class LearnView extends View {
       autoBar,
       feedback,
       h("footer", { cls: "ew-actions" }, [
-        s.pack.own
-          ? h("span", { cls: "ew-chip" }, [icon("table"), h("span", { text: "Из вашей таблицы" })])
-          : it.added
-          ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: "В Study Words" })])
+        it.added
+          ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: s.pack.own ? "В тренировке" : "В Study Words" })])
           : button("Добавить для изучения", () => void this.add(it), { cls: "ew-btn-secondary", icon: "bookmark-plus" }),
         done ? null : button("Знаю это слово", () => void this.know(it), { cls: "ew-btn-ghost", icon: "check-check" }),
         h("span", { cls: "ew-spacer" }),

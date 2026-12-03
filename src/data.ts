@@ -44,6 +44,8 @@ export interface PluginData {
   /** Activity per local date (YYYY-MM-DD). */
   days: Record<string, DayStat>;
   license: LicenseState | null;
+  /** Words from the user's own tables sent to training (their rows stay in the user's notes). */
+  trainOwn: string[];
   /** Known-words count per day (YYYY-MM-DD), for the growth chart. */
   knownHistory: Record<string, number>;
 }
@@ -70,6 +72,7 @@ export function defaultData(): PluginData {
     days: {},
     license: null,
     knownHistory: {},
+    trainOwn: [],
   };
 }
 
@@ -88,6 +91,7 @@ export function mergeData(raw: unknown): PluginData {
     days: r.days ?? {},
     license: r.license ?? null,
     knownHistory: r.knownHistory ?? {},
+    trainOwn: r.trainOwn ?? [],
   };
 }
 

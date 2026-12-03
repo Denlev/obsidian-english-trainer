@@ -85,7 +85,7 @@ export class Shell {
   }
 
   private async updateBadge(): Promise<void> {
-    const rows = await this.ctx.readStudyRows();
+    const rows = await this.ctx.readTrainRows();
     const now = new Date();
     const due = rows.filter((r) => {
       const card = this.ctx.data.cards[rowKey(r)];

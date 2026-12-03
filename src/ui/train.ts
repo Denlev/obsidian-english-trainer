@@ -81,7 +81,7 @@ export class TrainView extends View {
 
   private async renderStart(): Promise<void> {
     // Rows without a translation (notes, unfinished lines) can't be asked.
-    this.rows = (await this.ctx.readStudyRows()).filter((r) => r.translations.length > 0);
+    this.rows = (await this.ctx.readTrainRows()).filter((r) => r.translations.length > 0);
     const { due, fresh } = this.plan();
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
