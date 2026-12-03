@@ -492,7 +492,11 @@ class SettingsTab extends PluginSettingTab {
           this.display();
         }));
       row.settingEl.addClass("ew-table-setting");
-      void this.plugin.countRows(path).then((n) => row.setDesc(n === null ? `${path} — файл не найден` : `${path} — ${n} слов`));
+      // Braces matter: Obsidian's Setting has a then() method, so returning it from a promise
+      // callback makes the promise try to "await" it forever and freezes the app.
+      void this.plugin.countRows(path).then((n) => {
+        row.setDesc(n === null ? `${path} — файл не найден` : `${path} — ${n} слов`);
+      });
     }
 
     new Setting(containerEl).setName("Обучение").setHeading();

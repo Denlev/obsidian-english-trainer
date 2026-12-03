@@ -215,3 +215,14 @@ test("CEFR levels are known for common words outside the plugin's dictionaries",
   assert.ok(levelOf("**Furniture**"));
   assert.equal(levelOf("zzzz"), undefined);
 });
+
+test("no promise callback returns an Obsidian component (they are thenables and freeze the app)", async () => {
+  const { readFileSync, readdirSync } = await import("node:fs");
+  const files = ["src/main.ts", ...readdirSync("src/ui").map((f) => `src/ui/${f}`)];
+  for (const f of files) {
+    const src = readFileSync(f, "utf8");
+    // ".then((x) => something.setX(...))" without braces returns the component itself.
+    const bad = src.match(/\.then\(\s*\(?[\w\s,]*\)?\s*=>\s*(?!\{)[\w.]+\.(set|add)\w*\(/g);
+    assert.equal(bad, null, `${f}: ${bad}`);
+  }
+});
