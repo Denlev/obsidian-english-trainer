@@ -4,6 +4,7 @@ Learn English words inside Obsidian. The plugin opens as one tab (ribbon icon or
 
 - **Главная** — "Знаю N слов" (words marked known, answered right or learned in training, by CEFR level, with a goal and growth), today's goal, streak, word progress, 2-week activity and a menu.
 - **Новые слова** — choose word levels (A1–C1+, CEFR) and a topic, then answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
+- **Фразовые глаголы** — 150 frequent phrasal verbs in three topics of "Новые слова" (most frequent first; the first 50 are free). They work like words: quiz, wrong answers go to Study Words, then FSRS training. Options are other phrasal verbs (give up / give in / give back), and gap-fills find any form of the verb, also split by an object ("She ___ the TV ___." → turned … off).
 - **Грамматика** — topics from A1 to C1+, filtered by level, section and search. Each topic is a short article in Russian (rules, forms, examples, typical mistakes of Russian speakers) followed by 10 exercises: multiple choice, typing the missing words, building a sentence from words, and finding the mistake. Every answer is explained. After practice the topic comes back in training on its own schedule (switch "Повторять в тренировке" per topic).
 - **Тренировка** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank, typing. After each answer you see the definition and example from your table and when the word comes back. Grammar topics that are due add three exercises each (up to three topics per session), mixed in between the word cards.
 
@@ -14,7 +15,7 @@ The window follows your theme (light/dark, any accent colour). Pronunciation use
 
 ## Pricing and disclosures
 
-- **Payment is required for full access.** The "Popular words" topic and A1 grammar are free. A one-time purchase (no subscription) unlocks all other topics and all grammar, including topics added in later versions.
+- **Payment is required for full access.** The "Popular words" topic, the first 50 phrasal verbs and A1 grammar are free. A one-time purchase (no subscription) unlocks all other topics and all grammar, including topics added in later versions.
 - **Network use:** only to activate and re-check a license key with Lemon Squeezy (`api.lemonsqueezy.com`), at most once a week. Nothing else is sent. If the server can't be reached, an activated license keeps working.
 - No telemetry, no ads, no account.
 
@@ -44,5 +45,6 @@ Before selling: create the product in Lemon Squeezy and fill `LICENSE_CONFIG` in
 
 - Word frequency: [top-english-wordlists](https://github.com/david47k/top-english-wordlists) (david47k), derived from Google Books Ngrams (2012), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). `scripts/build-wordlist.mjs` turns it into `data/wordlist-2500.txt` (lemmas via [wink-lemmatizer](https://github.com/winkjs/wink-lemmatizer), MIT; validity via WordNet lemmas from wink-lexicon).
 - Word levels: The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html (via [olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj)); free for research and commercial use with citation. CEFR-J covers A1–B2; other words are shown as C1+. `scripts/assign-levels.mjs` writes `data/levels.json`.
+- Phrasal verbs: the list follows the idea of the PHaVE List (Garnier & Schmitt, 2015: the most frequent phrasal verbs and their main senses); the entries in `data/phrasal/*.txt` were written for this project, levels are the author's estimate in the style of the English Vocabulary Profile. `npm run phrasal` builds `data/packs/phrasal-*.json`.
 - Dictionary entries in `data/packs/` (translations, definitions, examples) were written for this project and are checked by `npm run validate`.
 - Grammar topic list: based on the CEFR-J Grammar Profile Version 20180315 (Tono Laboratory, Tokyo University of Foreign Studies), retrieved from http://www.cefr-j.org/download.html via [olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj); free for research and commercial use with citation. Its levels also draw on the British Council / EAQUALS Core Inventory and the English Grammar Profile columns of that file. Articles and exercises in `data/grammar/` were written for this project and are checked by `npm run validate:grammar`.

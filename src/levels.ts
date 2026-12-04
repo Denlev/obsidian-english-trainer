@@ -1,4 +1,7 @@
 import levels from "../data/levels.json" with { type: "json" };
+import phrasal1 from "../data/packs/phrasal-1.json" with { type: "json" };
+import phrasal2 from "../data/packs/phrasal-2.json" with { type: "json" };
+import phrasal3 from "../data/packs/phrasal-3.json" with { type: "json" };
 import type { Level, WordEntry } from "./types.ts";
 
 export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1"];
@@ -15,7 +18,11 @@ export function isLevel(value: unknown): value is Level {
   return typeof value === "string" && (LEVELS as string[]).includes(value);
 }
 
-const LEVEL_OF = levels as Record<string, string>;
+/** CEFR-J levels plus the levels given to phrasal verbs (CEFR-J has almost none). */
+const LEVEL_OF: Record<string, string> = {
+  ...Object.fromEntries([phrasal1, phrasal2, phrasal3].flatMap((p) => p.words.map((w) => [w.word, w.level]))),
+  ...(levels as Record<string, string>),
+};
 
 /** CEFR level of a word (CEFR-J list plus the plugin's dictionaries), if known. */
 export function levelOf(word: string): Level | undefined {

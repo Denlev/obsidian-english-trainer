@@ -1,7 +1,7 @@
 import type { Ctx } from "../controller.ts";
 import { today } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
-import { buildChoice, checkTyped, findWordForm, rowKey, shuffle, type TypedResult } from "../quiz.ts";
+import { buildChoice, checkTyped, findWordParts, rowKey, shuffle, type TypedResult } from "../quiz.ts";
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
@@ -16,8 +16,8 @@ interface Item {
   row: StudyRow;
   mode: Mode;
   prompt: string;
-  /** Cloze: sentence parts around the blank and the Russian hint. */
-  cloze?: { before: string; after: string; form: string; hint: string };
+  /** Cloze: the sentence as text and gaps (a phrasal verb split by its object has two), and the Russian hint. */
+  cloze?: { segments: (string | { gap: string })[]; hint: string };
   options: string[];
   correctIndex: number;
   chosen: number | null;
@@ -214,7 +214,7 @@ export class TrainView extends View {
 
   private pickMode(row: StudyRow, practice: boolean): Mode {
     const card = this.card(row);
-    const hasCloze = row.examples.some((e) => findWordForm(e.en, row.word));
+    const hasCloze = row.examples.some((e) => findWordParts(e.en, row.word));
     const r = Math.random();
     if (practice) {
       const modes: Mode[] = ["en-ru", "ru-en", "type", ...(hasCloze ? (["cloze"] as Mode[]) : [])];
@@ -258,12 +258,26 @@ export class TrainView extends View {
       return { ...base, ...choice };
     }
     if (mode === "ru-en" || mode === "cloze") {
-      const choice = buildChoice(row.word, others.map((r) => r.word), dictOthers.map((w) => w.word));
+      // A phrasal verb is asked among other phrasal verbs, so the answer can't be told by its shape.
+      const phrasal = row.word.trim().includes(" ");
+      const like = (w: string) => w.trim().includes(" ") === phrasal;
+      const choice = buildChoice(
+        row.word,
+        others.map((r) => r.word).filter(like),
+        [...dictOthers.map((w) => w.word).filter(like), ...others.map((r) => r.word), ...dictOthers.map((w) => w.word)],
+      );
       if (mode === "cloze") {
-        const ex = row.examples.find((e) => findWordForm(e.en, row.word));
-        const m = ex ? findWordForm(ex.en, row.word) : null;
-        if (ex && m) {
-          return { ...base, ...choice, prompt: "", cloze: { before: ex.en.slice(0, m.start), after: ex.en.slice(m.end), form: ex.en.slice(m.start, m.end), hint: ex.ru } };
+        const ex = row.examples.find((e) => findWordParts(e.en, row.word));
+        const parts = ex ? findWordParts(ex.en, row.word) : null;
+        if (ex && parts) {
+          const segments: (string | { gap: string })[] = [];
+          let at = 0;
+          for (const p of parts) {
+            segments.push(ex.en.slice(at, p.start), { gap: ex.en.slice(p.start, p.end) });
+            at = p.end;
+          }
+          segments.push(ex.en.slice(at));
+          return { ...base, ...choice, prompt: "", cloze: { segments, hint: ex.ru } };
         }
         return { ...base, ...choice, mode: "ru-en", prompt: ruPrompt };
       }
@@ -411,11 +425,13 @@ export class TrainView extends View {
       prompt = h("div", { cls: "ew-word", text: it.row.word, attr: { lang: "en" } });
     } else if (it.mode === "cloze" && it.cloze) {
       prompt = h("div", { cls: "ew-cloze" }, [
-        h("div", { cls: "ew-cloze-text", attr: { lang: "en" } }, [
-          it.cloze.before,
-          h("span", { cls: `ew-blank ${done ? (it.result === "wrong" ? "is-wrong" : "is-correct") : ""}`, text: done ? it.cloze.form : "   " }),
-          it.cloze.after,
-        ]),
+        h(
+          "div",
+          { cls: "ew-cloze-text", attr: { lang: "en" } },
+          it.cloze.segments.map((seg) =>
+            typeof seg === "string" ? seg : h("span", { cls: `ew-blank ${done ? (it.result === "wrong" ? "is-wrong" : "is-correct") : ""}`, text: done ? seg.gap : "   " }),
+          ),
+        ),
         it.cloze.hint ? h("div", { cls: "ew-muted ew-small", text: it.cloze.hint }) : null,
       ]);
     } else {

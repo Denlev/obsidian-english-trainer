@@ -15,7 +15,8 @@
     "progress": "node scripts/progress.mjs",
     "install-vault": "npm run build && node scripts/install.mjs",
     "grammar": "node scripts/validate-grammar.mjs --partial --write --quiet",
-    "validate:grammar": "node scripts/validate-grammar.mjs"
+    "validate:grammar": "node scripts/validate-grammar.mjs",
+    "phrasal": "node scripts/build-phrasal.mjs"
   },
   "license": "UNLICENSED",
   "devDependencies": {

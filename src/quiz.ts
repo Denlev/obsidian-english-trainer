@@ -1,4 +1,5 @@
 import { normalizeWord } from "./table.ts";
+import { IRREGULAR, verbForms } from "./verbs.ts";
 import type { Pos, StudyRow, WordEntry } from "./types.ts";
 
 export type Rng = () => number;
@@ -21,6 +22,8 @@ export interface Choice {
 
 /** Rough word stems, so "справляться" and "справиться" count as the same meaning. */
 export function stems(text: string): string[] {
+  // English phrases (phrasal verbs) are compared whole: "give up" and "give in" are different answers.
+  if (/^[a-z' -]+$/i.test(text.trim()) && text.trim().includes(" ")) return [norm(text)];
   return norm(text)
     .split(/[^a-zа-я0-9-]+/i)
     .filter((w) => w.length >= 4)
@@ -76,17 +79,54 @@ export function entryPools(entry: WordEntry, pack: WordEntry[], others: WordEntr
   };
 }
 
-/** Finds the word (or a form of it: retains, blossomed, summoning) in a sentence. */
-export function findWordForm(sentence: string, word: string): { start: number; end: number } | null {
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+export interface Span {
+  start: number;
+  end: number;
+}
+
+/**
+ * Finds the word in a sentence and returns the parts to hide in a gap-fill.
+ * Single words match their forms (retains, blossomed, went). Phrasal verbs match any form
+ * of the verb followed by the particle, also with an object in between
+ * ("turned the TV off" gives two parts: "turned" and "off").
+ */
+export function findWordParts(sentence: string, word: string): Span[] | null {
   const w = word.trim();
-  if (!w || w.includes(" ")) {
-    const i = sentence.toLowerCase().indexOf(w.toLowerCase());
-    return w && i >= 0 ? { start: i, end: i + w.length } : null;
+  if (!w) return null;
+  const tokens = w.split(/\s+/);
+  if (tokens.length === 1) {
+    const stem = w.length > 4 && /e$/i.test(w) ? w.slice(0, -1) : w;
+    const irregular = IRREGULAR[w.toLowerCase()];
+    const alts = [`${esc(stem)}[a-z]{0,4}`, ...(irregular ?? []).map(esc)];
+    const m = new RegExp(`\\b(?:${alts.join("|")})\\b`, "i").exec(sentence);
+    return m ? [{ start: m.index, end: m.index + m[0].length }] : null;
   }
-  const stem = w.length > 4 && /e$/i.test(w) ? w.slice(0, -1) : w;
-  const re = new RegExp(`\\b${stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[a-z]{0,4}\\b`, "i");
+  const [verb, ...rest] = tokens;
+  const forms = verbForms(verb).sort((a, b) => b.length - a.length).map(esc).join("|");
+  const particle = rest.map(esc).join("\\s+");
+  // Verb, then up to three words of an object, then the particle(s).
+  const re = new RegExp(`\\b(${forms})\\b((?:\\s+[\\w'’-]+){0,3}?)\\s+(${particle})\\b`, "i");
   const m = re.exec(sentence);
-  return m ? { start: m.index, end: m.index + m[0].length } : null;
+  if (!m) {
+    const i = sentence.toLowerCase().indexOf(w.toLowerCase());
+    return i >= 0 ? [{ start: i, end: i + w.length }] : null;
+  }
+  const verbEnd = m.index + m[1].length;
+  const partEnd = m.index + m[0].length;
+  const partStart = partEnd - m[3].length;
+  if (!m[2]) return [{ start: m.index, end: partEnd }];
+  return [
+    { start: m.index, end: verbEnd },
+    { start: partStart, end: partEnd },
+  ];
+}
+
+/** The whole stretch from the first to the last part of the word in the sentence. */
+export function findWordForm(sentence: string, word: string): Span | null {
+  const parts = findWordParts(sentence, word);
+  return parts ? { start: parts[0].start, end: parts[parts.length - 1].end } : null;
 }
 
 /** Levenshtein distance, used to accept small typos as "almost right". */
