@@ -47,13 +47,15 @@ export interface DailyPlan {
   started: boolean;
 }
 
-/** Words of a dictionary not answered, marked known or already in the study list. */
+/** Words of a dictionary not answered, marked known or already being learned. */
 export function remainingWords(pack: Pack, data: PluginData, studyKeys: Set<string>): number {
   const seen = new Set(data.seen[pack.id] ?? []);
   const known = new Set(data.known);
+  // The user's own tables: their words are in the notes already; "learning" means joined training.
+  const learning = pack.own ? new Set(data.trainOwn) : studyKeys;
   return byLevels(pack.words, data.settings.levels).filter((w) => {
     const k = normalizeWord(w.word);
-    return !seen.has(k) && !known.has(k) && !studyKeys.has(k);
+    return !seen.has(k) && !known.has(k) && !learning.has(k);
   }).length;
 }
 
@@ -140,12 +142,13 @@ export function dailyPlan(input: {
 
 /** The plan for now, read through the plugin. */
 export async function loadDailyPlan(ctx: Ctx): Promise<DailyPlan> {
-  const [trainRows, studyRows] = await Promise.all([ctx.readTrainRows(), ctx.readStudyRows()]);
+  const [trainRows, studyRows, own] = await Promise.all([ctx.readTrainRows(), ctx.readStudyRows(), ctx.readOwnPacks()]);
   return dailyPlan({
     data: ctx.data,
     trainRows,
     studyRows,
-    packs: ctx.packs,
+    // Built-in dictionaries first, then the user's own tables.
+    packs: [...ctx.packs, ...own],
     grammar: ctx.grammar,
     isUnlocked: (p) => ctx.isUnlocked(p),
     isTopicUnlocked: (t) => ctx.isTopicUnlocked(t),
@@ -160,6 +163,6 @@ export function stepCount(plan: DailyPlan): number {
 /** Where the lesson goes after `afterStep` (1 = reviews, 2 = new words); null when all is done. */
 export function nextStep(plan: DailyPlan, afterStep: number): { page: Page; intent: PageIntent; label: string; step: number } | null {
   if (afterStep < 2 && !plan.wordsDone) return { page: "learn", intent: { daily: true }, label: "новые слова", step: 2 };
-  if (afterStep < 3 && plan.topic) return { page: "grammar", intent: { daily: true, topic: plan.topic.id }, label: "грамматика", step: 3 };
+  if (afterStep < 3 && plan.topic) return { page: "grammar", intent: { daily: true }, label: "грамматика", step: 3 };
   return null;
 }

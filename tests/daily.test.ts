@@ -53,7 +53,7 @@ test("grammar step: every other day, the chosen topic, done after practice", () 
   data.settings.dailyTopic = GRAMMAR[3].id;
   const plan = dailyPlan(input);
   assert.equal(plan.topic?.id, GRAMMAR[3].id);
-  assert.equal(nextStep(plan, 2)?.intent.topic, GRAMMAR[3].id);
+  assert.equal(nextStep(plan, 2)?.page, "grammar");
   data.days[dayKey(now)] = { reviewed: 0, correct: 0, newWords: 0, added: 0, grammarNew: GRAMMAR[3].id };
   const after = dailyPlan(input);
   assert.equal(after.grammarStep, true);

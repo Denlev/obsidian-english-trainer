@@ -602,7 +602,7 @@ class SettingsTab extends PluginSettingTab {
     new Setting(containerEl)
       .setName("Пауза после верного ответа")
       .setDesc("В Learn New Words: через сколько миллисекунд показать следующее слово.")
-      .addSlider((sl) => sl.setLimits(400, 3000, 100).setValue(s.autoAdvanceMs).setDynamicTooltip().onChange((v) => {
+      .addSlider((sl) => sl.setLimits(400, 10000, 100).setValue(s.autoAdvanceMs).setDynamicTooltip().onChange((v) => {
         s.autoAdvanceMs = v;
         this.plugin.save();
       }));
