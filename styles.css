@@ -1876,6 +1876,51 @@
 .ew-root .ew-search {
   width: 100%;
 }
+
+/* ---------- Word search (Новые слова) ---------- */
+
+.ew-learn > .ew-search {
+  flex: none;
+}
+.ew-find-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ew-find-list[hidden],
+.ew-browse[hidden] {
+  display: none;
+}
+.ew-browse {
+  display: contents;
+}
+.ew-find-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ew-find-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ew-find-word {
+  font-size: 1.35em;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.ew-find-tr {
+  font-weight: 600;
+  color: var(--ew-accent);
+}
+.ew-find-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
 .ew-chip-row {
   display: flex;
   flex-wrap: wrap;

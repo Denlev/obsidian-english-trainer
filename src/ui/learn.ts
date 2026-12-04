@@ -5,6 +5,7 @@ import { today } from "../data.ts";
 import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
 import { byLevels } from "../levels.ts";
+import { searchWords, type Found } from "../search.ts";
 import type { Pack, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
 
@@ -38,6 +39,8 @@ export class LearnView extends View {
   private autoTimer: number | null = null;
   private studyKeys = new Set<string>();
   private own: Pack[] = [];
+  /** Word search on the dictionary list. */
+  private query = "";
 
   private daily: boolean;
   /** Daily lesson, step 2: the dictionary picked in the "Новые слова" window. */
@@ -116,6 +119,22 @@ export class LearnView extends View {
           ]),
         ];
 
+    const results = h("div", { cls: "ew-find-list", attr: { "aria-live": "polite" } });
+    const browse = h("div", { cls: "ew-browse" });
+    const search = h("input", {
+      cls: "ew-input ew-search",
+      attr: { type: "search", placeholder: "Найти слово: run или бежать", "aria-label": "Поиск слова по-английски или по-русски" },
+    });
+    search.value = this.query;
+    const update = () => {
+      this.query = search.value;
+      const on = this.query.trim().length > 0;
+      browse.hidden = on;
+      results.hidden = !on;
+      if (on) results.replaceChildren(...this.searchResults());
+    };
+    search.addEventListener("input", update);
+
     this.setContent(
       h("header", { cls: "ew-header" }, [
         h("div", {}, [
@@ -123,6 +142,11 @@ export class LearnView extends View {
           h("p", { cls: "ew-subtitle", text: "Выберите тему и проверьте себя. Слова, в которых ошиблись, сами попадут в таблицу слов." }),
         ]),
       ]),
+      search,
+      results,
+      browse,
+    );
+    browse.append(
       this.levelPicker(),
       h("div", { cls: "ew-section-head" }, [
         h("h3", { cls: "ew-section-title", text: "Мои таблицы" }),
@@ -139,8 +163,62 @@ export class LearnView extends View {
             ]),
             button("Открыть", () => this.ctx.showUnlock(), { cls: "ew-btn-primary" }),
           ])
-        : null,
+        : "",
     );
+    update();
+  }
+
+  // ---------- word search ----------
+
+  private searchResults(): HTMLElement[] {
+    // The user's tables first, then open dictionaries, then the rest: a word shows from the first one.
+    const packs = [...this.own, ...this.ctx.packs.filter((p) => this.ctx.isUnlocked(p)), ...this.ctx.packs.filter((p) => !this.ctx.isUnlocked(p))];
+    const found = searchWords(packs, this.query);
+    if (!found.length) return [h("div", { cls: "ew-empty ew-muted", text: "Такого слова нет в словарях" })];
+    return found.map((f) => this.foundCard(f));
+  }
+
+  /** A found word: translation, meaning, example and a button to study it. */
+  private foundCard(f: Found): HTMLElement {
+    const { entry, pack } = f;
+    const unlocked = this.ctx.isUnlocked(pack);
+    const ex = entry.examples[0];
+    const meaning = entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ");
+    const foot = h("div", { cls: "ew-find-foot" });
+    const card = h("section", { cls: "ew-card ew-find-card" }, [
+      h("div", { cls: "ew-find-head" }, [
+        h("span", { cls: "ew-find-word", text: entry.word, attr: { lang: "en" } }),
+        entry.ipa ? h("span", { cls: "ew-ipa", text: `/${entry.ipa}/` }) : null,
+        speakButton(this.ctx, entry.word),
+        h("span", { cls: "ew-spacer" }),
+        levelChip(entry.level),
+        posLabel(entry.pos) ? h("span", { cls: "ew-chip", text: posLabel(entry.pos) }) : null,
+      ]),
+      h("div", { cls: "ew-find-tr", text: entry.translations.join(", ") }),
+      unlocked && meaning ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null,
+      unlocked && ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null,
+      foot,
+    ]);
+    const fill = () => {
+      const key = normalizeWord(entry.word);
+      const inStudy = pack.own ? this.ctx.data.trainOwn.includes(key) : this.studyKeys.has(key);
+      const source = h("span", { cls: "ew-muted ew-small", text: `${pack.emoji} ${pack.title}` });
+      let action: HTMLElement;
+      if (inStudy) action = h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: pack.own ? "В тренировке" : "В таблице слов" })]);
+      else if (!unlocked) action = button("Полная версия", () => this.ctx.showUnlock(), { cls: "ew-btn-ghost", icon: "lock" });
+      else
+        action = button("Добавить для изучения", async () => {
+          (action as HTMLButtonElement).disabled = true;
+          if (pack.own) await this.ctx.addToTraining(entry.word);
+          else await this.ctx.addToStudy(entry);
+          await this.ctx.markSeen(pack.id, entry.word);
+          this.studyKeys.add(key);
+          fill();
+        }, { cls: "ew-btn-secondary", icon: "bookmark-plus" });
+      foot.replaceChildren(source, h("span", { cls: "ew-spacer" }), action);
+    };
+    fill();
+    return card;
   }
 
   /** Built-in dictionaries in groups: frequent words, phrasal verbs, topics. */
