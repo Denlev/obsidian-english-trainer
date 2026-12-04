@@ -1,7 +1,7 @@
 import type { Ctx, Page } from "../controller.ts";
 import { dueTopics } from "../grammar.ts";
 import { accuracy, dayKey, lastDays, streak, today, type DayStat } from "../data.ts";
-import { dailyPlan, type DailyPlan } from "../daily.ts";
+import { dailyPlan, remainingWords, type DailyPlan } from "../daily.ts";
 import { rowKey } from "../quiz.ts";
 import { wordStatus } from "../srs.ts";
 import { byLevels, LEVEL_INFO, LEVELS, levelsLabel } from "../levels.ts";
@@ -14,6 +14,8 @@ const WEEKDAYS = ["вс", "пн", "вт", "ср", "чт", "пт", "сб"];
 
 export class HomeView extends View {
   private ctx: Ctx;
+  /** The dictionary picker of the daily card is open. */
+  private pickerOpen = false;
 
   constructor(ctx: Ctx) {
     super("ew-home");
@@ -47,7 +49,7 @@ export class HomeView extends View {
           button("", () => this.ctx.openSettings(), { cls: "ew-btn-icon", icon: "settings", title: "Настройки" }),
         ]),
       ]),
-      this.dailyCard(plan, today(data, now), days),
+      this.dailyCard(plan, today(data, now), days, new Set(studyRows.map((r) => normalizeWord(r.word)))),
       h("div", { cls: "ew-home-row" }, [this.vocabCard(vocab), this.activityCard(now)]),
       h("nav", { cls: "ew-nav", attr: { "aria-label": "Разделы" } }, [
         this.navItem("learn", "sparkles", "Новые слова", "Тесты по словарям и темам"),
@@ -78,7 +80,7 @@ export class HomeView extends View {
 
   // ---------- daily lesson ----------
 
-  private dailyCard(plan: DailyPlan, day: DayStat, days: number): HTMLElement {
+  private dailyCard(plan: DailyPlan, day: DayStat, days: number, studyKeys: Set<string>): HTMLElement {
     const reviewDone = plan.reviews + plan.fresh + plan.grammar === 0;
     const wordsDone = plan.quiz === 0;
     if (plan.done) return this.dailyDone(day, days);
@@ -92,11 +94,14 @@ export class HomeView extends View {
     const quizzed = day.quizzed ?? 0;
     const step2Sub = wordsDone
       ? quizzed ? `Готово: ${quizzed} ${plural(quizzed, "слово", "слова", "слов")}` : "Все словари пройдены"
-      : `${plan.quiz} ${plural(plan.quiz, "слово", "слова", "слов")} · ${plan.pack?.emoji ?? ""} ${plan.pack?.title ?? ""}`.trim();
+      : `${plan.quiz} ${plural(plan.quiz, "слово", "слова", "слов")} для проверки`;
 
     const current = reviewDone ? 2 : 1;
     const startTrain = () => this.ctx.open("train", { daily: true });
     const startLearn = () => this.ctx.open("learn", { daily: true });
+    // A finished step opens its section as usual (extra practice, other dictionaries) instead of the lesson.
+    const openStep1 = reviewDone ? () => this.ctx.open("train") : startTrain;
+    const openStep2 = wordsDone ? () => this.ctx.open("learn") : startLearn;
     const doneSteps = (reviewDone ? 1 : 0) + (wordsDone ? 1 : 0);
 
     return h("section", { cls: "ew-card ew-daily" }, [
@@ -105,10 +110,11 @@ export class HomeView extends View {
         h("span", { cls: "ew-chip ew-daily-time" }, [icon("clock"), h("span", { text: `≈ ${plan.minutes} мин` })]),
       ]),
       h("div", { cls: "ew-daily-steps" }, [
-        this.step(1, "repeat", "Повторение", step1Sub, reviewDone ? "done" : "current", startTrain),
+        this.step(1, "repeat", "Повторение", step1Sub, reviewDone ? "done" : "current", openStep1),
         h("span", { cls: `ew-daily-link ${reviewDone ? "is-done" : ""}`, attr: { "aria-hidden": "true" } }),
-        this.step(2, "sparkles", "Новые слова", step2Sub, wordsDone ? "done" : current === 2 ? "current" : "next", startLearn),
+        this.step(2, "sparkles", "Новые слова", step2Sub, wordsDone ? "done" : current === 2 ? "current" : "next", openStep2),
       ]),
+      wordsDone ? null : this.packPicker(plan.pack, studyKeys),
       h("div", { cls: "ew-daily-foot" }, [
         h("div", { cls: "ew-daily-progress", attr: { "aria-label": `Выполнено шагов: ${doneSteps} из 2` } }, [0, 1].map((i) => h("span", { cls: i < doneSteps ? "is-on" : "" }))),
         button(current === 1 ? (plan.started ? "Продолжить занятие" : "Начать занятие") : "Шаг 2: новые слова", current === 1 ? startTrain : startLearn, {
@@ -116,6 +122,51 @@ export class HomeView extends View {
           icon: "play",
         }),
       ]),
+    ]);
+  }
+
+  /** "Слова из: 🥇 Топ 1–500 ▾" — choose the dictionary for the new words right on the card. */
+  private packPicker(current: Pack | null, studyKeys: Set<string>): HTMLElement {
+    const toggle = h("button", { cls: "ew-daily-pack", attr: { type: "button", "aria-expanded": String(this.pickerOpen) } }, [
+      h("span", { text: current ? `${current.emoji} ${current.title}` : "Выбрать словарь" }),
+      icon(this.pickerOpen ? "chevron-up" : "chevron-down"),
+    ]);
+    toggle.addEventListener("click", () => {
+      this.pickerOpen = !this.pickerOpen;
+      this.render();
+    });
+    const data = this.ctx.data;
+    const options = this.pickerOpen
+      ? h("div", { cls: "ew-daily-picker", attr: { role: "listbox", "aria-label": "Словарь для новых слов" } }, this.ctx.packs.map((pack) => {
+          const unlocked = this.ctx.isUnlocked(pack);
+          const left = remainingWords(pack, data, studyKeys);
+          const active = pack.id === current?.id;
+          const b = h("button", {
+            cls: `ew-daily-option ${active ? "is-active" : ""} ${!unlocked ? "is-locked" : ""} ${unlocked && !left ? "is-empty" : ""}`,
+            attr: { type: "button", role: "option", "aria-selected": String(active) },
+          }, [
+            h("span", { cls: "ew-daily-option-emoji", text: pack.emoji }),
+            h("span", { cls: "ew-daily-option-text" }, [
+              h("span", { cls: "ew-daily-option-title", text: pack.title }),
+              h("span", { cls: "ew-daily-option-sub", text: !unlocked ? "в полной версии" : left ? `осталось ${left}` : "пройден" }),
+            ]),
+            active ? icon("check") : !unlocked ? icon("lock") : null,
+          ]);
+          if (!unlocked) b.addEventListener("click", () => this.ctx.showUnlock());
+          else if (!left) b.disabled = true;
+          else
+            b.addEventListener("click", () => {
+              data.settings.dailyPack = pack.id;
+              this.ctx.persist();
+              this.pickerOpen = false;
+              this.render();
+            });
+          return b;
+        }))
+      : null;
+    return h("div", { cls: "ew-daily-source" }, [
+      h("div", { cls: "ew-daily-source-row" }, [h("span", { cls: "ew-muted ew-small", text: "Новые слова из:" }), toggle]),
+      options,
     ]);
   }
 
