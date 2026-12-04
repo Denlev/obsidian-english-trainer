@@ -8,7 +8,7 @@ import { programmingPack } from "../src/packs/programming.ts";
 import { topPack } from "../src/packs/top.ts";
 import { travelPack } from "../src/packs/travel.ts";
 
-const ORDER = ["A1", "A2", "B1", "B2"];
+const ORDER = ["A1", "A2", "B1", "B2", "C1"];
 const cefr = new Map();
 const rows = readFileSync("data/source/cefrj-vocabulary-profile-1.5.csv", "utf8").split("\n").slice(1);
 for (const row of rows) {
@@ -28,7 +28,12 @@ const OVERRIDES = {
   fourth: "A1", nineteenth: "A2", twentieth: "A2", eighteenth: "A2", born: "A1", saying: "B1", according: "A2",
 };
 for (const [w, l] of Object.entries(OVERRIDES)) cefr.set(w, l);
-// Topic-pack words missing from CEFR-J, levelled by hand.
+// Oxford 3000/5000 levels win over CEFR-J where both list a word.
+for (const line of readFileSync("data/source/oxford-3000-5000.txt", "utf8").split("\n")) {
+  const [w, l] = line.split("\t");
+  if (w && !w.startsWith("#") && ["A1", "A2", "B1", "B2", "C1"].includes(l?.trim())) cefr.set(w.trim(), l.trim());
+}
+// Topic-pack words missing from both lists, levelled by hand.
 for (const line of readFileSync("data/source/levels-topics.txt", "utf8").split("\n")) {
   const m = /^(A1|A2|B1|B2):\s*(.+)$/.exec(line.trim());
   if (m) for (const w of m[2].split(",")) if (!cefr.has(w.trim())) cefr.set(w.trim(), m[1]);
@@ -41,7 +46,7 @@ const words = [
   ...[topPack, programmingPack, travelPack].flatMap((p) => p.words.map((w) => w.word.toLowerCase())),
   // Frequent-word and topic packs (phrasal verbs carry their own levels).
   ...readdirSync("data/packs")
-    .filter((f) => /^(core|topic)-.*\.json$/.test(f))
+    .filter((f) => /^(core|more|topic)-.*\.json$/.test(f))
     .flatMap((f) => JSON.parse(readFileSync(`data/packs/${f}`, "utf8")).words.map((w) => w.word.toLowerCase())),
 ];
 

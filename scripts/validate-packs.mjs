@@ -30,7 +30,16 @@ function formRegex(word) {
   return new RegExp(`\\b${stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[a-z']{0,5}\\b`, "i");
 }
 
-const files = readdirSync("data/packs").filter((f) => /^(core-\d+|topic-[a-z]+)\.json$/.test(f)).sort();
+const files = readdirSync("data/packs").filter((f) => /^(core-\d+|more-\d+|topic-[a-z]+)\.json$/.test(f)).sort();
+// "Ещё слова" packs: Oxford 3000/5000 words missing from the Top, listed in data/wordlist-more.txt.
+const moreList = new Map();
+if (existsSync("data/wordlist-more.txt")) {
+  for (const line of readFileSync("data/wordlist-more.txt", "utf8").split("\n")) {
+    const [pid, w] = line.split("\t");
+    if (!pid || pid.startsWith("#") || !w) continue;
+    moreList.set(pid, [...(moreList.get(pid) ?? []), w.trim()]);
+  }
+}
 // Words of the topic packs, to keep them unique across topics (a topic word may also be in a Top pack).
 const topicSeen = new Map();
 for (const f of ["src/packs/travel.ts", "src/packs/programming.ts", "src/packs/top.ts"]) {
@@ -61,8 +70,9 @@ for (const file of files) {
   if (!Array.isArray(pack.words)) errors.push(`${id}: words must be an array`);
 
   const n = Number(id.split("-")[1]);
-  const expected = wordlist && !topic ? wordlist.slice((n - 1) * PACK_SIZE, n * PACK_SIZE) : null;
-  const size = topic ? TOPIC_SIZE : PACK_SIZE;
+  const more = id.startsWith("more-");
+  const expected = more ? (moreList.get(id) ?? []) : wordlist && !topic ? wordlist.slice((n - 1) * PACK_SIZE, n * PACK_SIZE) : null;
+  const size = topic ? TOPIC_SIZE : more ? expected.length : PACK_SIZE;
   if (!partial && words.length !== size) errors.push(`${id}: has ${words.length} words, expected ${size}`);
 
   words.forEach((w, i) => {
@@ -71,7 +81,7 @@ for (const file of files) {
     const allowed = new Set(["word", "ipa", "pos", "translations", "senses", "examples"]);
     for (const k of Object.keys(w)) if (!allowed.has(k)) err(`unknown field "${k}"`);
     if (typeof w.word !== "string" || !/^[a-z][a-z' -]*$/.test(w.word)) err("word must be lower-case English");
-    if (expected && expected[i] !== undefined && w.word !== expected[i]) err(`order: expected "${expected[i]}" (line ${(n - 1) * PACK_SIZE + i + 1} of wordlist)`);
+    if (expected && expected[i] !== undefined && w.word !== expected[i]) err(`order: expected "${expected[i]}" (${more ? "data/wordlist-more.txt" : `line ${(n - 1) * PACK_SIZE + i + 1} of wordlist`})`);
     if (typeof w.ipa !== "string" || !w.ipa || /[/\[\]]/.test(w.ipa)) err("ipa must be IPA without slashes or brackets");
     if (!POS.has(w.pos)) err(`pos must be one of ${[...POS].join(", ")}`);
 

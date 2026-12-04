@@ -224,7 +224,7 @@ export class LearnView extends View {
   /** Built-in dictionaries in groups: frequent words, phrasal verbs, topics. */
   private packSections(): HTMLElement[] {
     const groups: { title: string; hint: string; test: (p: Pack) => boolean }[] = [
-      { title: "Частые слова", hint: "Самые нужные слова английского, от частых к редким", test: (p) => p.id.startsWith("core-") },
+      { title: "Частые слова", hint: "Самые нужные слова английского, от частых к редким", test: (p) => p.id.startsWith("core-") || p.id.startsWith("more-") },
       { title: "Фразовые глаголы", hint: "give up, look after, run out… Учатся так же, как слова", test: (p) => p.id.startsWith("phrasal-") },
       { title: "Темы", hint: "Слова для работы, поездок и хобби", test: () => true },
     ];

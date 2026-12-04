@@ -101,6 +101,8 @@ export function findWordParts(sentence: string, word: string): Span[] | null {
     const lower = w.toLowerCase();
     const alts = [`${esc(stem)}[a-z]{0,4}`, ...(IRREGULAR[lower] ?? []).map(esc)];
     if (IRREGULAR_PLURAL[lower]) alts.push(esc(IRREGULAR_PLURAL[lower]));
+    // Short verbs ending in -e: dive → diving (the stem rule keeps the -e for 4-letter words).
+    if (/[^e]e$/i.test(w)) alts.push(`${esc(w.slice(0, -1))}ing`);
     // casualty → casualties, knife → knives, leaf → leaves.
     if (/[^aeiou]y$/i.test(w)) alts.push(`${esc(w.slice(0, -1))}ie[a-z]{0,2}`);
     if (/fe?$/i.test(w)) alts.push(`${esc(w.replace(/fe?$/i, ""))}ves`);
