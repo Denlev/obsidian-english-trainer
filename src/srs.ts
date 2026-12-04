@@ -53,7 +53,11 @@ export class Srs {
 
   review(card: StoredCard | undefined, grade: Grade, now = new Date()): StoredCard {
     const current = card ? fromStored(card) : this.scheduler.newCard({ now });
-    return toStored(this.scheduler.review({ card: current, grade: GRADES[grade], now }).card);
+    // A review stamped later than "now" (clocks differ between synced devices) would make FSRS
+    // refuse the answer; treat such a review as just now instead.
+    const last = (current as { lastReviewAt?: Date | null }).lastReviewAt?.getTime() ?? 0;
+    const at = now.getTime() < last ? new Date(last) : now;
+    return toStored(this.scheduler.review({ card: current, grade: GRADES[grade], now: at }).card);
   }
 }
 

@@ -1,4 +1,4 @@
-import type { Ctx, Page } from "../src/controller.ts";
+import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
 import { dayKey, defaultData, today } from "../src/data.ts";
 import { recordGrammar } from "../src/grammar.ts";
@@ -119,6 +119,8 @@ async function boot() {
     },
     markSeen: async (packId: string, word: string) => {
       (data.seen[packId] ??= []).push(normalizeWord(word));
+      const d = today(data);
+      d.quizzed = (d.quizzed ?? 0) + 1;
     },
     markKnown: async (word: string) => {
       data.known.push(normalizeWord(word));
@@ -133,12 +135,14 @@ async function boot() {
     resetPack: async (packId: string) => {
       delete data.seen[packId];
     },
-    speak: (text: string) => {
+    speak: (text: string, slow?: boolean) => {
+      speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = "en-US";
+      u.rate = slow ? 0.6 : 0.9;
       speechSynthesis.speak(u);
     },
-    open: (page: Page) => show(page),
+    open: (page: Page, intent?: PageIntent) => show(page, intent),
     openSettings: () => console.log("settings"),
     showUnlock: () => {
       if (confirm("Harness: unlock all packs?")) {
@@ -170,9 +174,9 @@ async function boot() {
   }
 
   const shell: Shell = new Shell(ctx);
-  function show(page: Page) {
+  function show(page: Page, intent: PageIntent = {}) {
     if (page === "study") showStudy();
-    else shell.navigate(page, true);
+    else shell.navigate(page, true, intent);
   }
   const start = params.get("page");
   shell.page = isShellPage(start) ? start : "home";

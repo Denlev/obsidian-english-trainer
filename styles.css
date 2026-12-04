@@ -2270,3 +2270,526 @@
   color: var(--ew-bad);
   border-bottom-color: var(--ew-bad);
 }
+
+/* ---------- daily lesson (home) ---------- */
+
+.ew-daily {
+  gap: 14px;
+  padding: 18px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--ew-accent) 20%, transparent) 0%, transparent 60%),
+    linear-gradient(160deg, color-mix(in srgb, var(--ew-accent) 7%, var(--ew-surface-2)), var(--ew-surface-2));
+  border-color: color-mix(in srgb, var(--ew-accent) 35%, var(--ew-border));
+  animation: ew-pop-in 0.35s var(--ew-ease);
+}
+
+.ew-daily-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ew-daily-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.15em;
+  font-weight: 700;
+}
+
+.ew-daily-title .ew-icon {
+  color: var(--ew-accent);
+}
+
+.ew-daily-steps {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.ew-root .ew-daily-step {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  height: auto;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--ew-radius);
+  border: 1px solid var(--ew-border);
+  background: var(--ew-surface);
+  box-shadow: none;
+  transition: border-color 0.15s, transform 0.15s var(--ew-ease), box-shadow 0.15s;
+}
+
+.ew-root .ew-daily-step:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--ew-accent) 55%, var(--ew-border));
+}
+
+.ew-root .ew-daily-step.is-current {
+  border-color: var(--ew-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ew-accent) 18%, transparent);
+}
+
+.ew-root .ew-daily-step.is-next {
+  opacity: 0.75;
+}
+
+.ew-daily-num {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ew-accent) 14%, transparent);
+  color: var(--ew-accent);
+}
+
+.is-current .ew-daily-num {
+  background: var(--ew-accent);
+  color: var(--text-on-accent);
+  animation: ew-pulse 2s ease-in-out infinite;
+}
+
+.is-done .ew-daily-num {
+  background: var(--ew-ok);
+  color: #fff;
+  animation: ew-pop-in 0.4s var(--ew-ease);
+}
+
+.ew-daily-step-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ew-daily-step-top {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.ew-daily-step-title {
+  font-weight: 650;
+}
+
+.ew-daily-state {
+  font-size: var(--font-ui-smaller, 12px);
+  font-weight: 600;
+  color: var(--text-faint);
+}
+
+.is-current .ew-daily-state {
+  color: var(--ew-accent);
+}
+
+.is-done .ew-daily-state {
+  color: var(--ew-ok);
+}
+
+.ew-daily-step-sub {
+  font-size: var(--font-ui-smaller, 12px);
+  color: var(--text-muted);
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.ew-daily-link {
+  align-self: center;
+  width: 18px;
+  height: 2px;
+  flex-shrink: 0;
+  background: var(--ew-border);
+}
+
+.ew-daily-link.is-done {
+  background: var(--ew-ok);
+}
+
+.ew-daily-foot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ew-daily-progress {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+}
+
+.ew-daily-progress span {
+  flex: 1;
+  max-width: 60px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--ew-hover);
+  transition: background-color 0.3s;
+}
+
+.ew-daily-progress span.is-on {
+  background: var(--ew-ok);
+}
+
+.ew-root .ew-daily-go {
+  padding: 10px 20px;
+  height: auto;
+  font-weight: 650;
+}
+
+.ew-daily.is-done {
+  border-color: color-mix(in srgb, var(--ew-ok) 40%, var(--ew-border));
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--ew-ok) 18%, transparent) 0%, transparent 60%),
+    var(--ew-surface-2);
+}
+
+.ew-daily-done {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ew-daily-done-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ew-daily-done-title {
+  font-size: 1.15em;
+  font-weight: 700;
+}
+
+.ew-check-anim {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+.ew-check-anim circle {
+  fill: color-mix(in srgb, var(--ew-ok) 14%, transparent);
+  stroke: var(--ew-ok);
+  stroke-width: 3;
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  animation: ew-draw 0.6s var(--ew-ease) forwards;
+}
+
+.ew-check-anim path {
+  fill: none;
+  stroke: var(--ew-ok);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: ew-draw 0.4s 0.45s var(--ew-ease) forwards;
+}
+
+.ew-daily-streak .ew-icon {
+  animation: ew-pulse 1.6s ease-in-out 3;
+}
+
+.ew-daily-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@keyframes ew-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ew-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ew-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+/* ---------- "more" block on home ---------- */
+
+.ew-more {
+  display: flex;
+  flex-direction: column;
+}
+
+.ew-more-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--ew-radius);
+  border: 1px dashed var(--ew-border);
+  color: var(--text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.ew-more-summary::-webkit-details-marker {
+  display: none;
+}
+
+.ew-more-summary:hover {
+  color: var(--text-normal);
+  border-color: color-mix(in srgb, var(--ew-accent) 50%, var(--ew-border));
+}
+
+.ew-more-chevron {
+  margin-left: auto;
+  transition: transform 0.2s var(--ew-ease);
+}
+
+.ew-more[open] .ew-more-chevron {
+  transform: rotate(180deg);
+}
+
+.ew-more-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ew-gap);
+  margin-top: var(--ew-gap);
+  animation: ew-pop-in 0.25s var(--ew-ease);
+}
+
+@container (max-width: 520px) {
+  .ew-daily-steps {
+    flex-direction: column;
+  }
+
+  .ew-daily-link {
+    width: 2px;
+    height: 10px;
+    margin-left: 32px;
+  }
+
+  .ew-daily-foot {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .ew-daily-progress {
+    justify-content: center;
+  }
+
+  .ew-root .ew-daily-go {
+    width: 100%;
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-daily,
+  .ew-daily-num,
+  .ew-more-body,
+  .ew-daily-streak .ew-icon {
+    animation: none !important;
+  }
+
+  .ew-check-anim circle,
+  .ew-check-anim path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ---------- phones: room for Obsidian's bottom toolbar, big "Next" ---------- */
+
+.is-mobile .ew-shell {
+  --ew-bottom-room: calc(env(safe-area-inset-bottom, 0px) + 96px);
+  padding-bottom: var(--ew-bottom-room);
+}
+
+.is-mobile .ew-view {
+  scroll-padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 96px);
+}
+
+.is-mobile .ew-root .ew-next {
+  order: 10;
+  flex: 1 1 100%;
+  width: 100%;
+  min-height: 52px;
+  padding: 14px 20px;
+  font-size: 1.1em;
+  font-weight: 650;
+  border-radius: var(--ew-radius);
+  justify-content: center;
+}
+
+.is-mobile .ew-actions:has(.ew-next) > .ew-spacer {
+  display: none;
+}
+
+.ew-vocab-main .ew-spark {
+  margin-left: auto;
+  align-self: flex-end;
+}
+
+/* ---------- dictation ---------- */
+
+.ew-listen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.ew-listen-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ew-root .ew-listen-play {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border-radius: 50%;
+  border: none;
+  background: var(--ew-accent);
+  color: var(--text-on-accent);
+  cursor: pointer;
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--ew-accent) 35%, transparent);
+  transition: transform 0.15s var(--ew-ease);
+}
+
+.ew-root .ew-listen-play:hover {
+  transform: scale(1.05);
+}
+
+.ew-root .ew-listen-play:active {
+  transform: scale(0.96);
+}
+
+.ew-listen-play svg {
+  width: 30px;
+  height: 30px;
+}
+
+.ew-listen-play::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--ew-accent);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ew-listen-play.is-playing::after {
+  animation: ew-ripple 0.8s ease-out;
+}
+
+@keyframes ew-ripple {
+  from {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-listen-play.is-playing::after {
+    animation: none;
+  }
+}
+
+/* ---------- home: known words + activity row ---------- */
+
+.ew-home-row {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: var(--ew-gap);
+}
+
+.ew-act-card {
+  gap: 10px;
+}
+
+.ew-act-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ew-act-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ew-accent);
+}
+
+.ew-act-title .ew-card-title {
+  color: var(--text-muted);
+}
+
+.ew-act-card .ew-activity {
+  flex: 1;
+  min-height: 96px;
+}
+
+.ew-act-bar {
+  transform-origin: bottom;
+  animation: ew-grow 0.5s var(--ew-ease) backwards;
+}
+
+@keyframes ew-grow {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@container (max-width: 620px) {
+  .ew-home-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-act-bar {
+    animation: none;
+  }
+}
+
+.is-mobile .ew-option-key {
+  display: none;
+}
+
+.ew-tiles.ew-tiles-compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

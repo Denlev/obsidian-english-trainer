@@ -1,9 +1,10 @@
-import type { Ctx } from "../controller.ts";
+import type { Ctx, PageIntent } from "../controller.ts";
+import { dailyPlan } from "../daily.ts";
 import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
 import { byLevels } from "../levels.ts";
 import type { Pack, WordEntry } from "../types.ts";
-import { button, h, icon, levelChip, levelPicker, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
 
 interface Item {
   entry: WordEntry;
@@ -23,6 +24,8 @@ interface Session {
   correct: number;
   wrong: number;
   addedCount: number;
+  /** Step 2 of the daily lesson. */
+  daily: boolean;
 }
 
 export class LearnView extends View {
@@ -32,14 +35,56 @@ export class LearnView extends View {
   private studyKeys = new Set<string>();
   private own: Pack[] = [];
 
-  constructor(ctx: Ctx) {
+  private daily: boolean;
+
+  constructor(ctx: Ctx, intent: PageIntent = {}) {
     super("ew-learn");
     this.ctx = ctx;
+    this.daily = !!intent.daily;
   }
 
   render(): void {
     if (this.session) this.renderQuiz();
+    else if (this.daily) void this.startDaily();
     else void this.renderTopics();
+  }
+
+  // ---------- daily lesson ----------
+
+  /** Step 2 of "Занятие на сегодня": a few new words from the dictionary in progress. */
+  private async startDaily(): Promise<void> {
+    this.daily = false;
+    const studyRows = await this.ctx.readStudyRows();
+    const plan = dailyPlan({
+      data: this.ctx.data,
+      trainRows: await this.ctx.readTrainRows(),
+      studyRows,
+      packs: this.ctx.packs,
+      grammar: this.ctx.grammar,
+      isUnlocked: (p) => this.ctx.isUnlocked(p),
+    });
+    if (plan.pack && plan.quiz > 0) await this.start(plan.pack, { limit: plan.quiz, daily: true });
+    else this.renderDailyDone(null);
+  }
+
+  private renderDailyDone(s: Session | null): void {
+    const answered = s ? s.correct + s.wrong : 0;
+    this.setContent(
+      h("section", { cls: "ew-card ew-done" }, [
+        h("div", { cls: "ew-done-emoji", text: "🎉" }),
+        h("h2", { cls: "ew-title", text: "Занятие на сегодня выполнено" }),
+        answered
+          ? h("p", { cls: "ew-subtitle", text: `Новые слова: верно ${s!.correct} из ${answered}${s!.addedCount ? `, ${s!.addedCount} ${plural(s!.addedCount, "слово добавлено", "слова добавлено", "слов добавлено")} в тренировку` : ""}.` })
+          : h("p", { cls: "ew-subtitle", text: "Повторения сделаны, новые слова на сегодня пройдены." }),
+        h("p", { cls: "ew-hint", text: "Завтра здесь будет новое занятие: повторения придут по расписанию." }),
+        h("div", { cls: "ew-actions ew-actions-center" }, [
+          button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
+          s ? button("Ещё слова", () => void this.start(s.pack), { cls: "ew-btn-secondary", icon: "sparkles" }) : null,
+          button("Грамматика", () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open" }),
+        ]),
+      ]),
+    );
+    this.focus();
   }
 
   // ---------- topics ----------
@@ -49,7 +94,21 @@ export class LearnView extends View {
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     this.own = await this.ctx.readOwnPacks();
     const locked = this.ctx.packs.filter((p) => !this.ctx.isUnlocked(p));
-    const cards = this.ctx.packs.map((pack) => this.topicCard(pack));
+    const groups: { title: string; hint: string; test: (p: Pack) => boolean }[] = [
+      { title: "Частые слова", hint: "Самые нужные слова английского, от частых к редким", test: (p) => p.id.startsWith("core-") },
+      { title: "Фразовые глаголы", hint: "give up, look after, run out… Учатся так же, как слова", test: (p) => p.id.startsWith("phrasal-") },
+      { title: "Темы", hint: "Слова для работы, поездок и хобби", test: () => true },
+    ];
+    const used = new Set<string>();
+    const sections = groups.flatMap((g) => {
+      const packs = this.ctx.packs.filter((p) => !used.has(p.id) && g.test(p));
+      packs.forEach((p) => used.add(p.id));
+      if (!packs.length) return [];
+      return [
+        h("div", { cls: "ew-section-head" }, [h("h3", { cls: "ew-section-title", text: g.title }), h("span", { cls: "ew-muted ew-small", text: g.hint })]),
+        h("div", { cls: "ew-topic-grid" }, packs.map((pack) => this.topicCard(pack))),
+      ];
+    });
     const ownCards = this.own.length
       ? this.own.map((pack) => this.topicCard(pack))
       : [
@@ -73,8 +132,7 @@ export class LearnView extends View {
         this.own.length ? this.orderToggle() : null,
       ]),
       h("div", { cls: "ew-topic-grid" }, ownCards),
-      h("h3", { cls: "ew-section-title", text: "Словари" }),
-      h("div", { cls: "ew-topic-grid" }, cards),
+      ...sections,
       locked.length
         ? h("div", { cls: "ew-banner" }, [
             icon("sparkles"),
@@ -137,15 +195,21 @@ export class LearnView extends View {
     return card;
   }
 
-  private async start(pack: Pack): Promise<void> {
+  private async start(pack: Pack, opts: { limit?: number; daily?: boolean } = {}): Promise<void> {
+    // The dictionary opened last is where the daily lesson takes new words from.
+    if (!pack.own && this.ctx.data.settings.dailyPack !== pack.id) {
+      this.ctx.data.settings.dailyPack = pack.id;
+      this.ctx.persist();
+    }
     const rows = await this.ctx.readStudyRows();
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
     const known = new Set(this.ctx.data.known);
     const fresh = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => !this.isDone(pack, w.word, seen, known));
     // Own tables: in the order of the note, or shuffled, as the user chose.
-    const queue = pack.own && this.ctx.data.settings.ownOrder === "random" ? shuffle(fresh) : fresh;
-    this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0 };
+    const ordered = pack.own && this.ctx.data.settings.ownOrder === "random" ? shuffle(fresh) : fresh;
+    const queue = opts.limit ? ordered.slice(0, opts.limit) : ordered;
+    this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0, daily: !!opts.daily };
     this.next();
   }
 
@@ -302,7 +366,7 @@ export class LearnView extends View {
       h("header", { cls: "ew-quiz-top" }, [
         button("", () => this.back(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Предыдущее слово", disabled: s.pos <= 0 }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: `${s.pack.emoji} ${s.pack.title}` }),
+          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 2 из 2 · ${s.pack.title}` : `${s.pack.emoji} ${s.pack.title}` }),
           h("span", { cls: "ew-muted ew-small", text: `${position} / ${total}` }),
         ]),
         button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: "К темам" }),
@@ -328,9 +392,9 @@ export class LearnView extends View {
           : button("Добавить для изучения", () => void this.add(it), { cls: "ew-btn-secondary", icon: "bookmark-plus" }),
         done ? null : button("Знаю это слово", () => void this.know(it), { cls: "ew-btn-ghost", icon: "check-check" }),
         h("span", { cls: "ew-spacer" }),
-        done ? button(isLatest ? "Дальше" : "Вперёд", () => this.next(), { cls: "ew-btn-primary", iconAfter: "arrow-right" }) : null,
+        done ? nextButton(isLatest ? "Дальше" : "Вперёд", () => this.next()) : null,
       ]),
-      h("div", { cls: "ew-hint", text: "1–4 — выбрать · Enter — дальше · ← — назад" }),
+      keyHint("1–4 — выбрать · Enter — дальше · ← — назад"),
     );
     this.focus();
   }
@@ -338,6 +402,10 @@ export class LearnView extends View {
   private renderDone(): void {
     const s = this.session;
     if (!s) return;
+    if (s.daily) {
+      this.renderDailyDone(s);
+      return;
+    }
     const answered = s.correct + s.wrong;
     this.setContent(
       h("section", { cls: "ew-card ew-done" }, [

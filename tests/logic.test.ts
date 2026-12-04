@@ -222,3 +222,12 @@ test("no promise callback returns an Obsidian component (they are thenables and 
     assert.equal(bad, null, `${f}: ${bad}`);
   }
 });
+
+test("a review stamped in the future (clock skew between devices) is still accepted", async () => {
+  const srs = await Srs.create();
+  const now = new Date("2026-12-04T10:00:00Z");
+  const ahead = new Date(now.getTime() + 3 * 3600000);
+  const card = srs.review(undefined, "good", ahead);
+  const next = srs.review(card, "good", now);
+  assert.ok(next.reps > card.reps);
+});

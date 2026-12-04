@@ -5,6 +5,11 @@ import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 
 export type Page = "home" | "learn" | "grammar" | "study" | "train";
 
+/** How a page opens: as a step of the daily lesson. */
+export interface PageIntent {
+  daily?: boolean;
+}
+
 /** What the views need from the plugin. The browser harness implements it in memory. */
 export interface Ctx {
   readonly data: PluginData;
@@ -39,8 +44,9 @@ export interface Ctx {
   setLevels(levels: Level[]): void;
   /** Word order for the user's own tables in Learn New Words. */
   setOwnOrder(order: "sequential" | "random"): void;
-  speak(text: string): void;
-  open(page: Page): void;
+  /** Pronounces English text; slow for dictation replays. */
+  speak(text: string, slow?: boolean): void;
+  open(page: Page, intent?: PageIntent): void;
   openSettings(): void;
   showUnlock(): void;
   notice(message: string): void;

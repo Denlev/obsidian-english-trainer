@@ -1,4 +1,4 @@
-import type { Ctx } from "../controller.ts";
+import type { Ctx, PageIntent } from "../controller.ts";
 import { today } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
 import { buildChoice, checkTyped, findWordParts, rowKey, shuffle, type TypedResult } from "../quiz.ts";
@@ -6,10 +6,13 @@ import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
-import { button, h, icon, inline, levelChip, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { button, h, icon, inline, keyHint, levelChip, nextButton, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 
-type Mode = "en-ru" | "ru-en" | "cloze" | "type";
+type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
+
+/** Modes answered by typing. */
+const TYPED: Mode[] = ["type", "listen"];
 
 interface Item {
   kind: "word";
@@ -18,6 +21,10 @@ interface Item {
   prompt: string;
   /** Cloze: the sentence as text and gaps (a phrasal verb split by its object has two), and the Russian hint. */
   cloze?: { segments: (string | { gap: string })[]; hint: string };
+  /** Dictation: what is spoken, the sentence with its gap (if any) and the translation shown after the answer. */
+  listen?: { speak: string; segments: (string | { gap: string })[] | null; ru: string; played: boolean };
+  /** Typed answer when it differs from the word itself (a form in a sentence, e.g. "went"). */
+  answer?: string;
   options: string[];
   correctIndex: number;
   chosen: number | null;
@@ -56,6 +63,8 @@ interface Session {
   startedAt: number;
   grammar: Map<string, TopicTally>;
   topicsDone: number;
+  /** Step 1 of the daily lesson. */
+  daily: boolean;
 }
 
 const MODE_LABEL: Record<Mode, string> = {
@@ -63,6 +72,7 @@ const MODE_LABEL: Record<Mode, string> = {
   "ru-en": "Выберите английское слово",
   cloze: "Вставьте слово в предложение",
   type: "Напишите слово по-английски",
+  listen: "Диктант: напишите услышанное",
 };
 
 const PRACTICE_SIZE = 10;
@@ -74,9 +84,12 @@ export class TrainView extends View {
   private dict = new Map<string, WordEntry>();
   private input: HTMLInputElement | null = null;
 
-  constructor(ctx: Ctx) {
+  private daily: boolean;
+
+  constructor(ctx: Ctx, intent: PageIntent = {}) {
     super("ew-train");
     this.ctx = ctx;
+    this.daily = !!intent.daily;
     for (const pack of ctx.packs) for (const w of pack.words) this.dict.set(normalizeWord(w.word), w);
   }
 
@@ -110,6 +123,13 @@ export class TrainView extends View {
     this.rows = (await this.ctx.readTrainRows()).filter((r) => r.translations.length > 0);
     const { due, fresh } = this.plan();
     const topics = this.grammarDue();
+    if (this.daily) {
+      // Daily lesson: reviews start right away; with nothing to review, go on to new words.
+      this.daily = false;
+      if (due.length + fresh.length + topics.length > 0) this.start(false, true);
+      else this.ctx.open("learn", { daily: true });
+      return;
+    }
     const inReview = Object.values(this.ctx.data.grammar).filter((p) => p.review && p.card).length;
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
@@ -187,7 +207,7 @@ export class TrainView extends View {
     return h("div", { cls: "ew-tile" }, [icon(iconName), h("div", { cls: "ew-tile-value", text: value }), h("div", { cls: "ew-tile-label", text: label })]);
   }
 
-  private start(practice: boolean): void {
+  private start(practice: boolean, daily = false): void {
     let rows: StudyRow[];
     if (practice) {
       rows = shuffle(this.rows).slice(0, PRACTICE_SIZE);
@@ -206,7 +226,7 @@ export class TrainView extends View {
       }
     }
     const queue = interleave(words, roundRobin(exercises));
-    this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0 };
+    this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily };
     this.renderItem();
   }
 
@@ -215,13 +235,16 @@ export class TrainView extends View {
   private pickMode(row: StudyRow, practice: boolean): Mode {
     const card = this.card(row);
     const hasCloze = row.examples.some((e) => findWordParts(e.en, row.word));
+    const canListen = this.ctx.data.settings.tts && typeof window !== "undefined" && "speechSynthesis" in window;
     const r = Math.random();
     if (practice) {
-      const modes: Mode[] = ["en-ru", "ru-en", "type", ...(hasCloze ? (["cloze"] as Mode[]) : [])];
+      const modes: Mode[] = ["en-ru", "ru-en", "type", ...(hasCloze ? (["cloze"] as Mode[]) : []), ...(canListen ? (["listen"] as Mode[]) : [])];
       return modes[Math.floor(r * modes.length)];
     }
     if (!card || card.reps === 0) return "en-ru";
     if (card.stability < 3) return r < 0.5 ? "en-ru" : "ru-en";
+    // Dictation trains listening and spelling once the word is somewhat familiar.
+    if (canListen && Math.random() < (card.stability < 21 ? 0.2 : 0.25)) return "listen";
     if (card.stability < 21) return hasCloze && r < 0.5 ? "cloze" : "ru-en";
     return r < 0.6 ? "type" : hasCloze ? "cloze" : "ru-en";
   }
@@ -283,6 +306,17 @@ export class TrainView extends View {
       }
       return { ...base, ...choice, prompt: ruPrompt };
     }
+    if (mode === "listen") {
+      // A sentence with one gap: hear it and write the missing form. Otherwise hear the word alone.
+      for (const ex of row.examples) {
+        const parts = findWordParts(ex.en, row.word);
+        if (parts?.length !== 1) continue;
+        const [p] = parts;
+        const segments = [ex.en.slice(0, p.start), { gap: ex.en.slice(p.start, p.end) }, ex.en.slice(p.end)];
+        return { ...base, prompt: "", answer: ex.en.slice(p.start, p.end), listen: { speak: ex.en, segments, ru: ex.ru, played: false } };
+      }
+      return { ...base, prompt: "", listen: { speak: row.word, segments: null, ru: ruPrompt, played: false } };
+    }
     return { ...base, prompt: ruPrompt };
   }
 
@@ -336,10 +370,10 @@ export class TrainView extends View {
         ? h("footer", { cls: "ew-actions" }, [
             done && !it.card.result ? button("Статья", () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open", title: "Открыть раздел грамматики" }) : null,
             h("span", { cls: "ew-spacer" }),
-            button("Дальше", () => this.next(), { cls: "ew-btn-primary", iconAfter: "arrow-right" }),
+            nextButton("Дальше", () => this.next()),
           ])
         : null,
-      h("div", { cls: "ew-hint", text: done ? "Enter — дальше" : ex.type === "choice" ? "1–4 — выбрать" : ex.type === "input" ? "Enter — проверить" : ex.type === "order" ? "Нажимайте на слова по порядку" : "Нажмите на слово с ошибкой" }),
+      keyHint(done ? "Enter — дальше" : ex.type === "choice" ? "1–4 — выбрать" : ex.type === "input" ? "Enter — проверить" : ex.type === "order" ? "Нажимайте на слова по порядку" : "Нажмите на слово с ошибкой"),
     );
     if (!done && ex.type === "input") it.card.focusInput();
     else this.focus();
@@ -351,7 +385,7 @@ export class TrainView extends View {
       h("header", { cls: "ew-quiz-top" }, [
         button("", () => this.stop(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Закончить тренировку" }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: s.practice ? "Дополнительная практика" : "Тренировка" }),
+          h("span", { cls: "ew-quiz-topic", text: s.daily ? "Занятие · шаг 1 из 2 · повторение" : s.practice ? "Дополнительная практика" : "Тренировка" }),
           h("span", { cls: "ew-muted ew-small", text: `${position} / ${s.queue.length}` }),
         ]),
         h("span", { cls: "ew-btn-spacer" }),
@@ -385,17 +419,17 @@ export class TrainView extends View {
 
   private choose(i: number): void {
     const it = this.item;
-    if (!it || it.result || it.mode === "type") return;
+    if (!it || it.result || TYPED.includes(it.mode)) return;
     it.chosen = i;
     void this.finish(it, i === it.correctIndex ? "correct" : "wrong");
   }
 
   private submitTyped(): void {
     const it = this.item;
-    if (!it || it.result || it.mode !== "type") return;
+    if (!it || it.result || !TYPED.includes(it.mode)) return;
     it.typed = this.input?.value ?? "";
     if (!it.typed.trim()) return;
-    void this.finish(it, checkTyped(it.typed, it.row.word));
+    void this.finish(it, checkTyped(it.typed, it.answer ?? it.row.word));
   }
 
   private next(): void {
@@ -434,16 +468,18 @@ export class TrainView extends View {
         ),
         it.cloze.hint ? h("div", { cls: "ew-muted ew-small", text: it.cloze.hint }) : null,
       ]);
+    } else if (it.mode === "listen" && it.listen) {
+      prompt = this.listenPrompt(it.listen, done, it.result);
     } else {
       prompt = h("div", { cls: "ew-word ew-word-ru", text: it.prompt });
     }
 
     // Answer area
     let answer: HTMLElement;
-    if (it.mode === "type") {
+    if (TYPED.includes(it.mode)) {
       const input = h("input", {
         cls: `ew-input ${done ? (it.result === "wrong" ? "is-wrong" : "is-correct") : ""}`,
-        attr: { type: "text", placeholder: "Введите слово…", autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": "Слово по-английски" },
+        attr: { type: "text", placeholder: it.mode === "listen" ? "Что вы услышали?" : "Введите слово…", autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": "Слово по-английски" },
       });
       input.value = it.typed;
       if (done) input.readOnly = true;
@@ -517,12 +553,41 @@ export class TrainView extends View {
       answer,
       reveal,
       done
-        ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), button("Дальше", () => this.next(), { cls: "ew-btn-primary", iconAfter: "arrow-right" })])
+        ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), nextButton("Дальше", () => this.next())])
         : null,
-      h("div", { cls: "ew-hint", text: it.mode === "type" ? "Enter — проверить" : "1–4 — выбрать · Enter — дальше" }),
+      keyHint(TYPED.includes(it.mode) ? "Enter — проверить" : "1–4 — выбрать · Enter — дальше"),
     );
     if (this.input && !done) this.input.focus({ preventScroll: true });
     else this.focus();
+    if (it.listen && !done && !it.listen.played) {
+      it.listen.played = true;
+      this.ctx.speak(it.listen.speak);
+    }
+  }
+
+  /** Dictation: a big play button, a slow replay, and the sentence with a gap (translation after the answer). */
+  private listenPrompt(l: NonNullable<Item["listen"]>, done: boolean, result: TypedResult | null): HTMLElement {
+    const play = h("button", { cls: "ew-listen-play", attr: { type: "button", "aria-label": "Прослушать ещё раз", title: "Прослушать ещё раз" } }, [icon("volume-2")]);
+    play.addEventListener("click", () => {
+      play.classList.remove("is-playing");
+      void play.offsetWidth;
+      play.classList.add("is-playing");
+      this.ctx.speak(l.speak);
+    });
+    const slow = button("Медленно", () => this.ctx.speak(l.speak, true), { cls: "ew-btn-ghost ew-btn-sm", icon: "turtle" });
+    return h("div", { cls: "ew-listen" }, [
+      h("div", { cls: "ew-listen-controls" }, [play, slow]),
+      l.segments
+        ? h(
+            "div",
+            { cls: "ew-cloze-text", attr: { lang: "en" } },
+            l.segments.map((seg) =>
+              typeof seg === "string" ? seg : h("span", { cls: `ew-blank ${done ? (result === "wrong" ? "is-wrong" : "is-correct") : ""}`, text: done ? seg.gap : "\u2003\u2003\u2003" }),
+            ),
+          )
+        : h("div", { cls: "ew-muted ew-small", text: done ? "" : "Напишите слово, которое прозвучало" }),
+      done && l.ru ? h("div", { cls: "ew-muted ew-small", text: l.ru }) : null,
+    ]);
   }
 
   private stop(): void {
@@ -544,7 +609,7 @@ export class TrainView extends View {
     this.setContent(
       h("section", { cls: "ew-card ew-done" }, [
         h("div", { cls: "ew-done-emoji", text: pct >= 80 ? "🏆" : pct >= 50 ? "💪" : "📚" }),
-        h("h2", { cls: "ew-title", text: "Тренировка завершена" }),
+        h("h2", { cls: "ew-title", text: s.daily ? "Повторение готово" : "Тренировка завершена" }),
         h("div", { cls: "ew-tiles" }, [
           this.tile(`${pct}%`, "точность", "target"),
           s.scheduled.size || s.practice || !s.topicsDone
@@ -554,10 +619,15 @@ export class TrainView extends View {
         ]),
         s.topicsDone ? h("p", { cls: "ew-muted", text: `Повторено ${s.topicsDone} ${plural(s.topicsDone, "тема", "темы", "тем")} грамматики.` }) : null,
         s.practice ? h("p", { cls: "ew-hint", text: "Это была практика без изменения расписания." }) : null,
-        h("div", { cls: "ew-actions ew-actions-center" }, [
-          button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-secondary", icon: "home" }),
-          button("Ещё раз", () => void this.renderStart(), { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
-        ]),
+        s.daily
+          ? h("div", { cls: "ew-actions ew-actions-center" }, [
+              button("Шаг 2: новые слова", () => this.ctx.open("learn", { daily: true }), { cls: "ew-btn-primary", iconAfter: "arrow-right" }),
+              button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }),
+            ])
+          : h("div", { cls: "ew-actions ew-actions-center" }, [
+              button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-secondary", icon: "home" }),
+              button("Ещё раз", () => void this.renderStart(), { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
+            ]),
       ]),
     );
   }
@@ -576,7 +646,7 @@ export class TrainView extends View {
     const it = this.item;
     if (!this.session || !it || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target instanceof HTMLInputElement) return;
-    if (/^[1-4]$/.test(e.key) && !it.result && it.mode !== "type") {
+    if (/^[1-4]$/.test(e.key) && !it.result && !TYPED.includes(it.mode)) {
       e.preventDefault();
       this.choose(Number(e.key) - 1);
     } else if ((e.key === "Enter" || e.key === " " || e.key === "ArrowRight") && it.result) {

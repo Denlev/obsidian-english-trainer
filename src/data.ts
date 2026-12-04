@@ -17,6 +17,10 @@ export interface Settings {
   levels: Level[];
   /** Grammar topic levels shown in the grammar list. */
   grammarLevels: Level[];
+  /** Dictionary for new words in the daily lesson: the one the user opened last. */
+  dailyPack: string | null;
+  /** "Подробнее" on Home is open. */
+  homeDetails: boolean;
 }
 
 export interface DayStat {
@@ -25,6 +29,8 @@ export interface DayStat {
   /** Words reviewed for the first time (counts against the daily new-word limit). */
   newWords: number;
   added: number;
+  /** Words answered in Learn New Words. */
+  quizzed?: number;
 }
 
 export interface LicenseState {
@@ -71,6 +77,8 @@ export function defaultData(): PluginData {
       ttsRate: 0.9,
       levels: ["A1", "A2", "B1", "B2", "C1"],
       grammarLevels: ["A1", "A2", "B1", "B2", "C1"],
+      dailyPack: null,
+      homeDetails: false,
     },
     cards: {},
     seen: {},

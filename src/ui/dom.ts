@@ -51,6 +51,30 @@ export function button(
   return b;
 }
 
+/**
+ * The primary "next" button after an answer. On phones it spans the full width and, once
+ * shown, scrolls itself above Obsidian's bottom toolbar so it is never covered.
+ */
+export function nextButton(label: string, onClick: () => void): HTMLButtonElement {
+  const b = button(label, onClick, { cls: "ew-btn-primary ew-next", iconAfter: "arrow-right" });
+  if (document.body.classList.contains("is-mobile")) {
+    requestAnimationFrame(() => {
+      if (b.isConnected) b.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
+  }
+  return b;
+}
+
+/**
+ * A hint line like "1–4 — выбрать · Enter — дальше". Parts about the keyboard are dropped on
+ * phones and tablets, where there is no keyboard; the rest (e.g. "Нажмите на слово") stays.
+ */
+export function keyHint(text: string): HTMLElement | null {
+  const mobile = document.body.classList.contains("is-mobile");
+  const parts = text.split(" · ").filter((p) => !mobile || !/(Enter|Backspace|Esc|←|→|\b1–4\b)/.test(p));
+  return parts.length ? h("div", { cls: "ew-hint", text: parts.join(" · ") }) : null;
+}
+
 /** Renders text with **bold** segments; any other markup is shown as plain text. */
 export function inline(text: string, cls?: string, tag: "div" | "span" | "p" = "span"): HTMLElement {
   const el = h(tag, { cls });

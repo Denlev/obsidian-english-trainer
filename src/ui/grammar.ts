@@ -12,7 +12,7 @@ import {
 } from "../grammar.ts";
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { dueLabel } from "../srs.ts";
-import { button, h, icon, inline, levelChip, levelPicker, plural, progressBar, View } from "./dom.ts";
+import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, plural, progressBar, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 
 interface PracticeItem {
@@ -335,9 +335,9 @@ export class GrammarView extends View {
         it.card.el,
       ]),
       done
-        ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), button("Дальше", () => this.nextExercise(), { cls: "ew-btn-primary", iconAfter: "arrow-right" })])
+        ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), nextButton("Дальше", () => this.nextExercise())])
         : null,
-      h("div", { cls: "ew-hint", text: this.hint(ex.type, done) }),
+      keyHint(this.hint(ex.type, done)),
     );
     if (!done && ex.type === "input") it.card.focusInput();
     else this.focus();

@@ -1,4 +1,4 @@
-import type { Ctx } from "../controller.ts";
+import type { Ctx, PageIntent } from "../controller.ts";
 import { dueTopics } from "../grammar.ts";
 import { rowKey } from "../quiz.ts";
 import { isDue } from "../srs.ts";
@@ -67,7 +67,7 @@ export class Shell {
     this.navigate(this.page, true);
   }
 
-  navigate(page: ShellPage, force = false): void {
+  navigate(page: ShellPage, force = false, intent: PageIntent = {}): void {
     if (page === this.page && this.current && !force) {
       // Clicking the active tab returns to the start of that page (e.g. the topic list).
       this.current.destroy();
@@ -81,7 +81,13 @@ export class Shell {
       b.setAttribute("aria-selected", String(p === page));
     }
     this.current =
-      page === "learn" ? new LearnView(this.ctx) : page === "grammar" ? new GrammarView(this.ctx) : page === "train" ? new TrainView(this.ctx) : new HomeView(this.ctx);
+      page === "learn"
+        ? new LearnView(this.ctx, intent)
+        : page === "grammar"
+          ? new GrammarView(this.ctx)
+          : page === "train"
+            ? new TrainView(this.ctx, intent)
+            : new HomeView(this.ctx);
     this.current.mount(this.host);
     this.root.parentElement?.scrollTo?.({ top: 0 });
     this.onPage(page);

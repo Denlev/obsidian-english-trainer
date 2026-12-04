@@ -1,5 +1,5 @@
 import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
-import type { Ctx, Page } from "./controller.ts";
+import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
 import { GRAMMAR } from "./grammar-data.ts";
@@ -52,9 +52,9 @@ class EnglishWordsView extends ItemView {
     this.shell = null;
   }
 
-  navigate(page: ShellPage): void {
+  navigate(page: ShellPage, intent: PageIntent = {}): void {
     this.page = page;
-    this.shell?.navigate(page, true);
+    this.shell?.navigate(page, true, intent);
   }
 
   getState(): Record<string, unknown> {
@@ -134,14 +134,15 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   // ---------- window & files ----------
 
   /** Shows the plugin window (reusing an open one) on the given page. */
-  async activateView(page: ShellPage): Promise<void> {
+  async activateView(page: ShellPage, intent: PageIntent = {}): Promise<void> {
     const { workspace } = this.app;
     let leaf = workspace.getLeavesOfType(VIEW_TYPE)[0];
     if (!leaf) {
       leaf = workspace.getLeaf("tab");
       await leaf.setViewState({ type: VIEW_TYPE, active: true, state: { page } });
+      if (intent.daily) (leaf.view as EnglishWordsView).navigate(page, intent);
     } else {
-      (leaf.view as EnglishWordsView).navigate(page);
+      (leaf.view as EnglishWordsView).navigate(page, intent);
     }
     await workspace.revealLeaf(leaf);
   }
@@ -312,6 +313,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     const list = (this.data.seen[packId] ??= []);
     const key = normalizeWord(word);
     if (!list.includes(key)) list.push(key);
+    const day = today(this.data);
+    day.quizzed = (day.quizzed ?? 0) + 1;
     this.save();
   }
 
@@ -341,7 +344,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.save();
   }
 
-  speak(text: string): void {
+  speak(text: string, slow = false): void {
     const synth = window.speechSynthesis;
     if (!synth) {
       new Notice("Озвучка недоступна на этом устройстве.");
@@ -352,12 +355,12 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     const voices = synth.getVoices();
     u.voice = voices.find((v) => v.lang === "en-US" && v.localService) ?? voices.find((v) => v.lang.startsWith("en")) ?? null;
     u.lang = "en-US";
-    u.rate = this.data.settings.ttsRate;
+    u.rate = slow ? Math.min(0.7, this.data.settings.ttsRate) : this.data.settings.ttsRate;
     synth.speak(u);
   }
 
-  open(page: Page): void {
-    void (page === "study" ? this.openStudy() : this.activateView(page));
+  open(page: Page, intent: PageIntent = {}): void {
+    void (page === "study" ? this.openStudy() : this.activateView(page, intent));
   }
 
   openSettings(): void {
