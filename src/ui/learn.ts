@@ -120,7 +120,7 @@ export class LearnView extends View {
       h("header", { cls: "ew-header" }, [
         h("div", {}, [
           h("h2", { cls: "ew-title", text: "Новые слова" }),
-          h("p", { cls: "ew-subtitle", text: "Выберите тему и проверьте себя. Слова, в которых ошиблись, сами попадут в Study Words." }),
+          h("p", { cls: "ew-subtitle", text: "Выберите тему и проверьте себя. Слова, в которых ошиблись, сами попадут в таблицу слов." }),
         ]),
       ]),
       this.levelPicker(),
@@ -375,7 +375,7 @@ export class LearnView extends View {
         ? h("div", { cls: "ew-feedback-title" }, [icon("bookmark-plus"), h("span", { text: "Добавлено для изучения" })])
         : right
           ? h("div", { cls: "ew-feedback-title" }, [icon("check-circle-2"), h("span", { text: "Верно!" })])
-          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? "Неверно — слово добавлено в тренировку" : "Неверно — слово добавлено в Study Words" })]);
+          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? "Неверно — слово добавлено в тренировку" : "Неверно — слово добавлено в таблицу слов" })]);
       feedback = h("div", { cls: `ew-feedback ${right ? "is-correct" : it.chosen === null ? "is-info" : "is-wrong"}`, attr: { role: "status" } }, [
         title,
         h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ") }),
@@ -415,7 +415,7 @@ export class LearnView extends View {
       feedback,
       h("footer", { cls: "ew-actions" }, [
         it.added
-          ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: s.pack.own ? "В тренировке" : "В Study Words" })])
+          ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: s.pack.own ? "В тренировке" : "В таблице слов" })])
           : button("Добавить для изучения", () => void this.add(it), { cls: "ew-btn-secondary", icon: "bookmark-plus" }),
         done ? null : button("Знаю это слово", () => void this.know(it), { cls: "ew-btn-ghost", icon: "check-check" }),
         h("span", { cls: "ew-spacer" }),

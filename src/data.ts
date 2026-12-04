@@ -3,13 +3,13 @@ import type { StoredCard } from "./srs.ts";
 import type { Level } from "./types.ts";
 
 export interface Settings {
-  /** Vault path of the Study Words table. It can point to an existing word table. */
+  /** Vault path of the word table. It can point to an existing word table. */
   studyFile: string;
   dailyNewLimit: number;
   autoAdvanceMs: number;
   tts: boolean;
   ttsRate: number;
-  /** The user's own word tables (same format), read together with Study Words. */
+  /** The user's own word tables (same format), read together with the word table. */
   tables: string[];
   /** Order of words when testing the user's own tables. */
   ownOrder: "sequential" | "random";
@@ -71,7 +71,7 @@ export interface PluginData {
   grammar: Record<string, GrammarProgress>;
 }
 
-export const DEFAULT_STUDY_FILE = "EnglishWords/Study Words.md";
+export const DEFAULT_STUDY_FILE = "EnglishWords/Таблица слов.md";
 
 export function defaultData(): PluginData {
   return {

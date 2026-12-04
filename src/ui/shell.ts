@@ -49,9 +49,9 @@ export class Shell {
       this.tabs.set(tab.page, b);
       nav.append(b);
     }
-    const study = h("button", { cls: "ew-tab ew-tab-study", attr: { type: "button", title: "Открыть таблицу Study Words в новой вкладке" } }, [
+    const study = h("button", { cls: "ew-tab ew-tab-study", attr: { type: "button", title: "Открыть таблицу слов в новой вкладке" } }, [
       icon("table"),
-      h("span", { cls: "ew-tab-label", text: "Study Words" }),
+      h("span", { cls: "ew-tab-label", text: "Таблица слов" }),
       icon("external-link", "ew-icon ew-tab-ext"),
     ]);
     study.addEventListener("click", () => ctx.open("study"));

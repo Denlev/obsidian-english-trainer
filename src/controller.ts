@@ -32,13 +32,13 @@ export interface Ctx {
   /** Turns reviews of a topic in training on or off. */
   setGrammarReview(id: string, on: boolean): void;
   readStudyRows(): Promise<StudyRow[]>;
-  /** Words to train: Study Words plus words from the user's own tables sent to training. */
+  /** Words to train: the word table plus words from the user's own tables sent to training. */
   readTrainRows(): Promise<StudyRow[]>;
   /** Sends a word from the user's own table to training without changing any note. */
   addToTraining(word: string): Promise<void>;
   /** The user's own tables as topics for Learn New Words. */
   readOwnPacks(): Promise<Pack[]>;
-  /** Adds a word to the Study Words table. */
+  /** Adds a word to the word table. */
   addToStudy(entry: WordEntry): Promise<"added" | "exists">;
   /** Records a training answer; returns the new schedule. */
   review(word: string, grade: Grade): Promise<StoredCard>;

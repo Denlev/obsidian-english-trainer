@@ -157,7 +157,7 @@ async function boot() {
     },
   };
 
-  // Study Words opens "in a new tab": here, a dialog with the Markdown.
+  // The word table opens "in a new tab": here, a dialog with the Markdown.
   const dialog = document.createElement("dialog");
   dialog.className = "study-dialog";
   document.body.append(dialog);

@@ -1,7 +1,7 @@
 import type { Example, StudyRow, WordEntry } from "./types.ts";
 
 /**
- * The Study Words table has the same columns as the user's own word table:
+ * The word table has the same columns as the user's own word table:
  * | Слово | Перевод | Объяснение | Пример | # |
  * Multi-line cells use <br>, numbered items look like "1) ...".
  */

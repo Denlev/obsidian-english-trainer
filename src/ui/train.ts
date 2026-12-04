@@ -152,7 +152,7 @@ export class TrainView extends View {
         header,
         h("section", { cls: "ew-card ew-empty" }, [
           h("div", { cls: "ew-done-emoji", text: "📭" }),
-          h("p", { text: inReview ? "В Study Words пока нет слов, а темы грамматики повторены." : "В Study Words пока нет слов." }),
+          h("p", { text: inReview ? "В таблице слов пока нет слов, а темы грамматики повторены." : "В таблице слов пока нет слов." }),
           h("div", { cls: "ew-actions ew-actions-center" }, [
             button("Найти новые слова", () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" }),
             button("Грамматика", () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open" }),

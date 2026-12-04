@@ -37,7 +37,7 @@ export interface Pack {
   words: WordEntry[];
 }
 
-/** A row of the Study Words table, parsed from Markdown. */
+/** A row of the word table, parsed from Markdown. */
 export interface StudyRow {
   word: string;
   translations: string[];

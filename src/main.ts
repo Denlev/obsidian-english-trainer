@@ -86,7 +86,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.addCommand({ id: "open-learn", name: "Новые слова", callback: () => this.open("learn") });
     this.addCommand({ id: "open-grammar", name: "Грамматика", callback: () => this.open("grammar") });
     this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
-    this.addCommand({ id: "open-study", name: "Таблица слов (Study Words)", callback: () => this.open("study") });
+    this.addCommand({ id: "open-study", name: "Таблица слов", callback: () => this.open("study") });
     this.addSettingTab(new SettingsTab(this.app, this));
 
     // Tables are read straight from the notes: when one changes, open pages refresh.
@@ -159,7 +159,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     return this.app.vault.create(this.studyPath(), `${TABLE_HEADER}\n`);
   }
 
-  /** Opens Study Words in a new tab, or switches to the tab where it is already open. */
+  /** Opens the word table in a new tab, or switches to the tab where it is already open. */
   private async openStudy(): Promise<void> {
     const file = await this.ensureStudyFile();
     const { workspace } = this.app;
@@ -213,7 +213,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.save();
   }
 
-  /** Study Words plus the user's own tables; a word listed twice is kept once (first wins). */
+  /** The word table plus the user's own tables; a word listed twice is kept once (first wins). */
   async readStudyRows(): Promise<StudyRow[]> {
     const rows: StudyRow[] = [];
     const seen = new Set<string>();
@@ -269,7 +269,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     return packs.filter((p) => p.words.length > 0);
   }
 
-  /** All tables the plugin reads: Study Words first, then the user's own. */
+  /** All tables the plugin reads: the word table first, then the user's own. */
   sourcePaths(): string[] {
     return [...new Set([this.studyPath(), ...this.data.settings.tables.map((p) => normalizePath(p))])];
   }
@@ -533,7 +533,7 @@ class SettingsTab extends PluginSettingTab {
 
     new Setting(containerEl).setName("Таблица слов").setHeading();
     new Setting(containerEl)
-      .setName("Файл Study Words")
+      .setName("Файл таблицы слов")
       .setDesc("Путь к таблице слов в хранилище. Можно указать свою таблицу с колонками Слово | Перевод | Объяснение | Пример | #.")
       .addText((t) => t.setValue(s.studyFile).onChange((v) => {
         s.studyFile = v.trim() || DEFAULT_STUDY_FILE;
@@ -542,7 +542,7 @@ class SettingsTab extends PluginSettingTab {
 
     new Setting(containerEl)
       .setName("Мои таблицы")
-      .setDesc("Ваши заметки с таблицей слов в том же формате. Плагин читает их напрямую: новые строки сразу попадают в тренировку и статистику. Новые слова из тестов записываются в Study Words.")
+      .setDesc("Ваши заметки с таблицей слов в том же формате. Плагин читает их напрямую: новые строки сразу попадают в тренировку и статистику. Новые слова из тестов записываются в таблицу слов.")
       .addButton((b) => b.setButtonText("Добавить файл").onClick(() => {
         new TablePicker(this.app, this.plugin.sourcePaths(), (file) => {
           s.tables = [...s.tables, file.path];
@@ -570,7 +570,7 @@ class SettingsTab extends PluginSettingTab {
     new Setting(containerEl).setName("Обучение").setHeading();
     new Setting(containerEl)
       .setName("Новых слов в день")
-      .setDesc("Сколько слов из Study Words впервые попадает в тренировку за день. 10–20 — оптимально.")
+      .setDesc("Сколько слов из таблицы слов впервые попадает в тренировку за день. 10–20 — оптимально.")
       .addSlider((sl) => sl.setLimits(5, 50, 5).setValue(s.dailyNewLimit).setDynamicTooltip().onChange((v) => {
         s.dailyNewLimit = v;
         this.plugin.save();
@@ -640,7 +640,7 @@ class SettingsTab extends PluginSettingTab {
     new Setting(containerEl).setName("Данные").setHeading();
     new Setting(containerEl)
       .setName("Сбросить прогресс")
-      .setDesc("Удаляет расписание повторений и статистику. Таблица Study Words не меняется.")
+      .setDesc("Удаляет расписание повторений и статистику. Таблица слов не меняется.")
       .addButton((b) => b.setWarning().setButtonText("Сбросить").onClick(async () => {
         if (!window.confirm("Сбросить весь прогресс? Это нельзя отменить.")) return;
         const d = this.plugin.data;
