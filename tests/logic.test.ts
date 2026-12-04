@@ -96,6 +96,11 @@ test("dictionaries are complete and every word gets 4 distinct options", () => {
 test("finds word forms for cloze questions", () => {
   assert.deepEqual(findWordForm("The system retains user data.", "retain"), { start: 11, end: 18 });
   assert.ok(findWordForm("She achieved her goal.", "achieve"));
+  // Irregular verbs and plurals.
+  assert.ok(findWordForm("Many families fled when the river rose.", "flee"));
+  assert.ok(findWordForm("One of my front teeth feels loose.", "tooth"));
+  assert.ok(findWordForm("The butter knives are in the top drawer.", "knife"));
+  assert.ok(findWordForm("There were no casualties in the fire.", "casualty"));
   assert.ok(findWordForm("We went through customs quickly.", "customs"));
   assert.ok(findWordForm("Did you test the edge cases?", "edge case"));
   assert.equal(findWordForm("Nothing here.", "copper"), null);

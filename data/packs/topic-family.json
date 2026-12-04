@@ -4,5 +4,2472 @@
   "emoji": "❤️",
   "description": "Родные, друзья, свидания, ссоры и праздники",
   "free": false,
-  "words": []
+  "words": [
+    {
+      "word": "relative",
+      "ipa": "ˈrelətɪv",
+      "pos": "noun",
+      "translations": [
+        "родственник",
+        "родственница"
+      ],
+      "senses": [
+        {
+          "en": "A member of your family, such as an aunt or cousin.",
+          "ru": "Член вашей семьи, например тётя или двоюродный брат."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A relative lent us her flat for the weekend.",
+          "ru": "Одна родственница одолжила нам свою квартиру на выходные."
+        },
+        {
+          "en": "Do you have any relatives nearby?",
+          "ru": "У тебя есть родственники поблизости?"
+        }
+      ]
+    },
+    {
+      "word": "sibling",
+      "ipa": "ˈsɪblɪŋ",
+      "pos": "noun",
+      "translations": [
+        "брат или сестра"
+      ],
+      "senses": [
+        {
+          "en": "A brother or sister.",
+          "ru": "Брат или сестра."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do either of your siblings still live at home?",
+          "ru": "Кто-нибудь из твоих братьев или сестёр ещё живёт с родителями?"
+        },
+        {
+          "en": "As the oldest sibling, I used to babysit a lot.",
+          "ru": "Я была старшей и часто присматривала за младшими."
+        }
+      ]
+    },
+    {
+      "word": "cousin",
+      "ipa": "ˈkʌzən",
+      "pos": "noun",
+      "translations": [
+        "двоюродный брат",
+        "двоюродная сестра"
+      ],
+      "senses": [
+        {
+          "en": "A child of your aunt or uncle.",
+          "ru": "Ребёнок вашей тёти или вашего дяди."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My cousin and I grew up on the same street.",
+          "ru": "Мы с двоюродным братом выросли на одной улице."
+        },
+        {
+          "en": "Two of her cousins came over for dinner.",
+          "ru": "К ней на ужин пришли две двоюродные сестры."
+        }
+      ]
+    },
+    {
+      "word": "niece",
+      "ipa": "niːs",
+      "pos": "noun",
+      "translations": [
+        "племянница"
+      ],
+      "senses": [
+        {
+          "en": "A daughter of your sibling or of your partner's sibling.",
+          "ru": "Дочь вашего брата или сестры либо брата или сестры вашего партнёра."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My niece turns six on Saturday.",
+          "ru": "В субботу моей племяннице исполняется шесть."
+        },
+        {
+          "en": "We picked up our niece from dance class.",
+          "ru": "Мы забрали племянницу с танцев."
+        }
+      ]
+    },
+    {
+      "word": "nephew",
+      "ipa": "ˈnefjuː",
+      "pos": "noun",
+      "translations": [
+        "племянник"
+      ],
+      "senses": [
+        {
+          "en": "A son of your sibling or of your partner's sibling.",
+          "ru": "Сын вашего брата или сестры либо брата или сестры вашего партнёра."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My nephew keeps asking for a pet rabbit.",
+          "ru": "Мой племянник всё просит завести кролика."
+        },
+        {
+          "en": "Her nephews made her breakfast on her birthday.",
+          "ru": "В день рождения племянники приготовили ей завтрак."
+        }
+      ]
+    },
+    {
+      "word": "friendship",
+      "ipa": "ˈfrendʃɪp",
+      "pos": "noun",
+      "translations": [
+        "дружба"
+      ],
+      "senses": [
+        {
+          "en": "A relationship in which people care about each other as friends.",
+          "ru": "Отношения, в которых люди дружат и заботятся друг о друге."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Moving away put a strain on our friendship.",
+          "ru": "Из-за переезда нам стало труднее поддерживать дружбу."
+        },
+        {
+          "en": "Their friendship began over lunch on the first day.",
+          "ru": "Их дружба началась за обедом в первый же день."
+        }
+      ]
+    },
+    {
+      "word": "date",
+      "ipa": "deɪt",
+      "pos": "noun",
+      "translations": [
+        "свидание"
+      ],
+      "senses": [
+        {
+          "en": "A meeting between two people who are interested in each other romantically.",
+          "ru": "Встреча двух людей, которые испытывают друг к другу романтический интерес."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We went bowling on our second date.",
+          "ru": "На втором свидании мы пошли в боулинг."
+        },
+        {
+          "en": "She had a date with someone from her yoga class.",
+          "ru": "У неё было свидание с парнем с занятий по йоге."
+        }
+      ]
+    },
+    {
+      "word": "wedding",
+      "ipa": "ˈwedɪŋ",
+      "pos": "noun",
+      "translations": [
+        "свадьба"
+      ],
+      "senses": [
+        {
+          "en": "The ceremony and celebration when two people get married.",
+          "ru": "Церемония и праздник по случаю вступления двух людей в брак."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They had a small wedding in May.",
+          "ru": "В мае они сыграли скромную свадьбу."
+        },
+        {
+          "en": "Our wedding photographs finally arrived yesterday.",
+          "ru": "Вчера нам наконец прислали свадебные фотографии."
+        }
+      ]
+    },
+    {
+      "word": "get along",
+      "ipa": "ɡet əˈlɒŋ",
+      "pos": "phrase",
+      "translations": [
+        "ладить",
+        "уживаться"
+      ],
+      "senses": [
+        {
+          "en": "To have a friendly relationship with someone.",
+          "ru": "Быть в хороших отношениях с кем-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My sister and I get along much better now.",
+          "ru": "Сейчас мы с сестрой ладим гораздо лучше."
+        },
+        {
+          "en": "Do you get along with your partner's parents?",
+          "ru": "Ты ладишь с родителями своего партнёра?"
+        }
+      ]
+    },
+    {
+      "word": "keep in touch",
+      "ipa": "kiːp ɪn ˈtʌtʃ",
+      "pos": "phrase",
+      "translations": [
+        "поддерживать связь",
+        "оставаться на связи"
+      ],
+      "senses": [
+        {
+          "en": "To keep speaking or writing to someone over time.",
+          "ru": "Продолжать общаться с человеком лично или по переписке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We keep in touch even though she lives abroad.",
+          "ru": "Мы поддерживаем связь, хотя она живёт за границей."
+        },
+        {
+          "en": "How do you keep in touch with your school friends?",
+          "ru": "Как ты поддерживаешь связь со школьными друзьями?"
+        }
+      ]
+    },
+    {
+      "word": "boyfriend",
+      "ipa": "ˈbɔɪfrend",
+      "pos": "noun",
+      "translations": [
+        "парень",
+        "молодой человек"
+      ],
+      "senses": [
+        {
+          "en": "A boy or man someone is in a romantic relationship with.",
+          "ru": "Мальчик или мужчина, с которым у кого-либо романтические отношения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My boyfriend met my parents on Sunday.",
+          "ru": "В воскресенье мой парень познакомился с моими родителями."
+        },
+        {
+          "en": "Her boyfriend helped us decorate the room.",
+          "ru": "Её молодой человек помог нам украсить комнату."
+        }
+      ]
+    },
+    {
+      "word": "girlfriend",
+      "ipa": "ˈɡɜːlfrend",
+      "pos": "noun",
+      "translations": [
+        "девушка",
+        "возлюбленная"
+      ],
+      "senses": [
+        {
+          "en": "A girl or woman someone is in a romantic relationship with.",
+          "ru": "Девочка или женщина, с которой у кого-либо романтические отношения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My girlfriend and I met at a friend's wedding.",
+          "ru": "Мы с моей девушкой познакомились на свадьбе друга."
+        },
+        {
+          "en": "Is Ben bringing his girlfriend to dinner?",
+          "ru": "Бен придёт на ужин со своей девушкой?"
+        }
+      ]
+    },
+    {
+      "word": "make friends",
+      "ipa": "meɪk ˈfrendz",
+      "pos": "phrase",
+      "translations": [
+        "заводить друзей",
+        "подружиться"
+      ],
+      "senses": [
+        {
+          "en": "To get to know people and become their friend.",
+          "ru": "Знакомиться с людьми и начинать с ними дружить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I found it hard to make friends after moving.",
+          "ru": "После переезда мне было трудно завести друзей."
+        },
+        {
+          "en": "Kids often make friends by playing together.",
+          "ru": "Дети часто заводят друзей во время совместных игр."
+        }
+      ]
+    },
+    {
+      "word": "childhood",
+      "ipa": "ˈtʃaɪldhʊd",
+      "pos": "noun",
+      "translations": [
+        "детство"
+      ],
+      "senses": [
+        {
+          "en": "The years of your life when you are a child.",
+          "ru": "Годы жизни, когда вы были ребёнком."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We spent most of our childhood at Gran's.",
+          "ru": "Бо́льшую часть детства мы провели у бабушки."
+        },
+        {
+          "en": "Dad seldom talks about his childhood.",
+          "ru": "Папа редко рассказывает о своём детстве."
+        }
+      ]
+    },
+    {
+      "word": "grow up",
+      "ipa": "ɡrəʊ ˈʌp",
+      "pos": "phrase",
+      "translations": [
+        "расти",
+        "взрослеть"
+      ],
+      "senses": [
+        {
+          "en": "To go from being a child to being an adult.",
+          "ru": "Из ребёнка постепенно становиться взрослым."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did you grow up with a big family?",
+          "ru": "Ты вырос в большой семье?"
+        },
+        {
+          "en": "I want my children to grow up near their cousins.",
+          "ru": "Я хочу, чтобы дети росли рядом с двоюродными братьями и сёстрами."
+        }
+      ]
+    },
+    {
+      "word": "anniversary",
+      "ipa": "ˌænɪˈvɜːsəri",
+      "pos": "noun",
+      "translations": [
+        "годовщина",
+        "юбилей"
+      ],
+      "senses": [
+        {
+          "en": "A date when people remember an event from an earlier year.",
+          "ru": "Дата, когда вспоминают событие, произошедшее в этот день в прошлом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We always cook dinner together on our anniversary.",
+          "ru": "В годовщину мы всегда готовим ужин вместе."
+        },
+        {
+          "en": "Gran's planning a party for their fiftieth wedding anniversary.",
+          "ru": "Бабушка собирается устроить праздник на золотую свадьбу."
+        }
+      ]
+    },
+    {
+      "word": "invitation",
+      "ipa": "ˌɪnvɪˈteɪʃən",
+      "pos": "noun",
+      "translations": [
+        "приглашение"
+      ],
+      "senses": [
+        {
+          "en": "A message asking someone to come to an event.",
+          "ru": "Сообщение с просьбой прийти на мероприятие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Have they sent all the wedding invitations yet?",
+          "ru": "Они уже разослали все приглашения на свадьбу?"
+        },
+        {
+          "en": "Thanks for the invitation to your birthday lunch.",
+          "ru": "Спасибо, что пригласила меня на обед в честь своего дня рождения."
+        }
+      ]
+    },
+    {
+      "word": "fall out",
+      "ipa": "fɔːl ˈaʊt",
+      "pos": "phrase",
+      "translations": [
+        "поссориться",
+        "разругаться"
+      ],
+      "senses": [
+        {
+          "en": "To have an argument that damages a friendship or relationship.",
+          "ru": "Поссориться так, что дружба или отношения портятся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did you fall out with your sister again?",
+          "ru": "Ты опять поссорился с сестрой?"
+        },
+        {
+          "en": "I don't want us to fall out over money.",
+          "ru": "Я не хочу, чтобы мы ссорились из-за денег."
+        }
+      ]
+    },
+    {
+      "word": "apologise",
+      "ipa": "əˈpɒlədʒaɪz",
+      "pos": "verb",
+      "translations": [
+        "извиняться",
+        "просить прощения"
+      ],
+      "senses": [
+        {
+          "en": "To say you are sorry for something you did.",
+          "ru": "Говорить, что вы сожалеете о своём поступке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I should apologise for missing your birthday.",
+          "ru": "Мне нужно извиниться за то, что я пропустил твой день рождения."
+        },
+        {
+          "en": "She apologised to her brother before leaving.",
+          "ru": "Перед уходом она извинилась перед братом."
+        }
+      ]
+    },
+    {
+      "word": "forgive",
+      "ipa": "fəˈɡɪv",
+      "pos": "verb",
+      "translations": [
+        "прощать"
+      ],
+      "senses": [
+        {
+          "en": "To stop blaming someone for hurting or upsetting you.",
+          "ru": "Переставать винить человека за то, что он вас обидел или расстроил."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I hope you can forgive me for forgetting.",
+          "ru": "Надеюсь, ты простишь меня за то, что я забыла."
+        },
+        {
+          "en": "He couldn't forgive his brother for telling everyone.",
+          "ru": "Он не мог простить брату, что тот всем рассказал."
+        }
+      ]
+    },
+    {
+      "word": "aunt",
+      "ipa": "ɑːnt",
+      "pos": "noun",
+      "translations": [
+        "тётя"
+      ],
+      "senses": [
+        {
+          "en": "A sister of one of your parents, or your uncle's or aunt's wife.",
+          "ru": "Сестра одного из ваших родителей или жена вашего дяди или тёти."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My aunt always brings too much cake.",
+          "ru": "Моя тётя всегда приносит слишком много торта."
+        },
+        {
+          "en": "We sat with my aunt after the wedding.",
+          "ru": "После свадьбы мы посидели с моей тётей."
+        }
+      ]
+    },
+    {
+      "word": "uncle",
+      "ipa": "ˈʌŋkəl",
+      "pos": "noun",
+      "translations": [
+        "дядя"
+      ],
+      "senses": [
+        {
+          "en": "A brother of one of your parents, or your aunt's or uncle's husband.",
+          "ru": "Брат одного из ваших родителей или муж вашей тёти или дяди."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My uncle taught me to ride a bike.",
+          "ru": "Мой дядя научил меня кататься на велосипеде."
+        },
+        {
+          "en": "Her uncle couldn't make it to the party.",
+          "ru": "Её дядя не смог прийти на праздник."
+        }
+      ]
+    },
+    {
+      "word": "grandparent",
+      "ipa": "ˈɡrænpeərənt",
+      "pos": "noun",
+      "translations": [
+        "бабушка или дедушка"
+      ],
+      "senses": [
+        {
+          "en": "The mother or father of one of your parents.",
+          "ru": "Мать или отец одного из ваших родителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "One grandparent came to each school play.",
+          "ru": "На каждый школьный спектакль приходил кто-то из бабушек или дедушек."
+        },
+        {
+          "en": "Her grandparents live just outside Bristol.",
+          "ru": "Её бабушка и дедушка живут недалеко от Бристоля."
+        }
+      ]
+    },
+    {
+      "word": "grandchild",
+      "ipa": "ˈɡræntʃaɪld",
+      "pos": "noun",
+      "translations": [
+        "внук",
+        "внучка"
+      ],
+      "senses": [
+        {
+          "en": "The child of your son or daughter.",
+          "ru": "Ребёнок вашего сына или дочери."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dad took his youngest grandchild to the zoo.",
+          "ru": "Папа сводил младшего внука в зоопарк."
+        },
+        {
+          "en": "My first grandchild was born in July.",
+          "ru": "Моя первая внучка родилась в июле."
+        }
+      ]
+    },
+    {
+      "word": "toddler",
+      "ipa": "ˈtɒdlə",
+      "pos": "noun",
+      "translations": [
+        "малыш",
+        "ребёнок ясельного возраста"
+      ],
+      "senses": [
+        {
+          "en": "A very young child who is learning to walk or has just learnt.",
+          "ru": "Маленький ребёнок, который учится или недавно научился ходить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our toddler wants to do everything herself.",
+          "ru": "Наша малышка хочет всё делать сама."
+        },
+        {
+          "en": "The toddlers were still awake when we got home.",
+          "ru": "Когда мы вернулись домой, малыши ещё не спали."
+        }
+      ]
+    },
+    {
+      "word": "teenager",
+      "ipa": "ˈtiːneɪdʒə",
+      "pos": "noun",
+      "translations": [
+        "подросток"
+      ],
+      "senses": [
+        {
+          "en": "Someone aged thirteen to nineteen.",
+          "ru": "Человек в возрасте от тринадцати до девятнадцати лет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I rarely agreed with my parents as a teenager.",
+          "ru": "В подростковом возрасте я редко соглашался с родителями."
+        },
+        {
+          "en": "Their teenager prefers celebrating with friends.",
+          "ru": "Их сын-подросток предпочитает отмечать праздники с друзьями."
+        }
+      ]
+    },
+    {
+      "word": "twin",
+      "ipa": "twɪn",
+      "pos": "noun",
+      "translations": [
+        "близнец",
+        "двойняшка"
+      ],
+      "senses": [
+        {
+          "en": "One of two children born to the same mother at the same time.",
+          "ru": "Один из двух детей, родившихся у одной матери в одних родах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My twin and I share a birthday cake every year.",
+          "ru": "Каждый год у нас с братом-близнецом один торт на двоих."
+        },
+        {
+          "en": "The twins chose completely different outfits for the party.",
+          "ru": "Близнецы выбрали совершенно разные наряды для вечеринки."
+        }
+      ]
+    },
+    {
+      "word": "mate",
+      "ipa": "meɪt",
+      "pos": "noun",
+      "translations": [
+        "приятель",
+        "друг",
+        "подруга"
+      ],
+      "senses": [
+        {
+          "en": "A friend, especially in informal British English.",
+          "ru": "Друг или приятель, особенно в разговорном британском английском."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A mate from school is coming round later.",
+          "ru": "Попозже зайдёт мой школьный приятель."
+        },
+        {
+          "en": "She's been my best mate since we were five.",
+          "ru": "Она моя лучшая подруга с пяти лет."
+        }
+      ]
+    },
+    {
+      "word": "in-laws",
+      "ipa": "ˈɪnlɔːz",
+      "pos": "noun",
+      "translations": [
+        "родня супруга",
+        "родня супруги"
+      ],
+      "senses": [
+        {
+          "en": "Your husband or wife's family, especially their parents.",
+          "ru": "Семья мужа или жены, особенно родители."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We're spending New Year with my in-laws.",
+          "ru": "Мы встречаем Новый год с родителями моей жены."
+        },
+        {
+          "en": "Her in-laws helped look after the twins.",
+          "ru": "Родители её мужа помогали присматривать за близнецами."
+        }
+      ]
+    },
+    {
+      "word": "single parent",
+      "ipa": "ˌsɪŋɡəl ˈpeərənt",
+      "pos": "noun",
+      "translations": [
+        "одинокий родитель",
+        "родитель-одиночка"
+      ],
+      "senses": [
+        {
+          "en": "A person raising a child without a partner living with them.",
+          "ru": "Человек, который растит ребёнка без партнёра, живущего вместе с ним."
+        }
+      ],
+      "examples": [
+        {
+          "en": "As a single parent, she plans every weekend carefully.",
+          "ru": "Она воспитывает ребёнка одна, поэтому тщательно планирует каждые выходные."
+        },
+        {
+          "en": "My dad was a single parent for several years.",
+          "ru": "Папа несколько лет воспитывал меня один."
+        }
+      ]
+    },
+    {
+      "word": "celebrate",
+      "ipa": "ˈseləbreɪt",
+      "pos": "verb",
+      "translations": [
+        "отмечать",
+        "праздновать"
+      ],
+      "senses": [
+        {
+          "en": "To do something enjoyable to mark an important day or event.",
+          "ru": "Устраивать что-нибудь приятное по случаю важной даты или события."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We're celebrating her birthday at my sister's.",
+          "ru": "Мы отмечаем её день рождения у моей сестры."
+        },
+        {
+          "en": "How did you celebrate your engagement?",
+          "ru": "Как вы отпраздновали помолвку?"
+        }
+      ]
+    },
+    {
+      "word": "breakup",
+      "ipa": "ˈbreɪkʌp",
+      "pos": "noun",
+      "translations": [
+        "расставание",
+        "разрыв отношений"
+      ],
+      "senses": [
+        {
+          "en": "The end of a romantic relationship.",
+          "ru": "Конец романтических отношений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I moved back in with Mum after the breakup.",
+          "ru": "После расставания я снова переехала к маме."
+        },
+        {
+          "en": "Neither of them wanted to talk about the breakup.",
+          "ru": "Ни один из них не хотел говорить о расставании."
+        }
+      ]
+    },
+    {
+      "word": "divorce",
+      "ipa": "dɪˈvɔːs",
+      "pos": "noun",
+      "translations": [
+        "развод",
+        "расторжение брака"
+      ],
+      "senses": [
+        {
+          "en": "The legal ending of a marriage.",
+          "ru": "Официальное прекращение брака."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They stayed friends after the divorce.",
+          "ru": "После развода они остались друзьями."
+        },
+        {
+          "en": "The children still see both parents after the divorce.",
+          "ru": "После развода дети по-прежнему видятся с обоими родителями."
+        }
+      ]
+    },
+    {
+      "word": "engaged",
+      "ipa": "ɪnˈɡeɪdʒd",
+      "pos": "adj",
+      "translations": [
+        "помолвленный",
+        "обручённый"
+      ],
+      "senses": [
+        {
+          "en": "Having agreed to marry someone.",
+          "ru": "Договорившийся с кем-либо вступить в брак."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My sister got engaged while she was in Spain.",
+          "ru": "Сестра обручилась в Испании."
+        },
+        {
+          "en": "How long were you engaged before you got married?",
+          "ru": "Сколько времени прошло между помолвкой и свадьбой?"
+        }
+      ]
+    },
+    {
+      "word": "take after",
+      "ipa": "teɪk ˈɑːftə",
+      "pos": "phrase",
+      "translations": [
+        "пойти в кого-то",
+        "походить на родственника"
+      ],
+      "senses": [
+        {
+          "en": "To look or behave like an older member of your family.",
+          "ru": "Быть похожим внешностью или характером на старшего родственника."
+        }
+      ],
+      "examples": [
+        {
+          "en": "People say I take after my aunt.",
+          "ru": "Говорят, я пошла в тётю."
+        },
+        {
+          "en": "Do the twins take after their dad?",
+          "ru": "Близнецы похожи на папу?"
+        }
+      ]
+    },
+    {
+      "word": "hang out",
+      "ipa": "hæŋ ˈaʊt",
+      "pos": "phrase",
+      "translations": [
+        "проводить время",
+        "тусоваться"
+      ],
+      "senses": [
+        {
+          "en": "To spend time somewhere or with someone in a relaxed way.",
+          "ru": "Проводить время где-либо или с кем-либо в непринуждённой обстановке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do you still hang out with your school friends?",
+          "ru": "Ты ещё проводишь время со школьными друзьями?"
+        },
+        {
+          "en": "We used to hang out at Nina's after class.",
+          "ru": "После уроков мы обычно тусовались у Нины."
+        }
+      ]
+    },
+    {
+      "word": "lose touch",
+      "ipa": "luːz ˈtʌtʃ",
+      "pos": "phrase",
+      "translations": [
+        "терять связь",
+        "переставать общаться"
+      ],
+      "senses": [
+        {
+          "en": "To stop speaking or writing to someone over time.",
+          "ru": "Со временем перестать общаться или переписываться с кем-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I don't want to lose touch after we leave school.",
+          "ru": "Я не хочу терять связь после окончания школы."
+        },
+        {
+          "en": "It's easy to lose touch when you live far apart.",
+          "ru": "Легко потерять связь, когда живёшь далеко друг от друга."
+        }
+      ]
+    },
+    {
+      "word": "reunion",
+      "ipa": "ˌriːˈjuːniən",
+      "pos": "noun",
+      "translations": [
+        "встреча после разлуки",
+        "воссоединение"
+      ],
+      "senses": [
+        {
+          "en": "A meeting of relatives or friends who haven't seen each other for a while.",
+          "ru": "Встреча родственников или друзей, которые давно не виделись."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our family reunion brought cousins from four countries.",
+          "ru": "На семейную встречу съехались двоюродные братья и сёстры из четырёх стран."
+        },
+        {
+          "en": "I recognised her voice straight away at the reunion.",
+          "ru": "На встрече выпускников я сразу узнала её по голосу."
+        }
+      ]
+    },
+    {
+      "word": "supportive",
+      "ipa": "səˈpɔːtɪv",
+      "pos": "adj",
+      "translations": [
+        "готовый поддержать",
+        "отзывчивый"
+      ],
+      "senses": [
+        {
+          "en": "Giving someone help or encouragement when they need it.",
+          "ru": "Готовый помочь или подбодрить, когда это нужно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My parents were supportive when we decided to separate.",
+          "ru": "Родители поддержали меня, когда мы решили разойтись."
+        },
+        {
+          "en": "I never expected his family to be so supportive.",
+          "ru": "Я не ожидала, что его семья так меня поддержит."
+        }
+      ]
+    },
+    {
+      "word": "acquaintance",
+      "ipa": "əˈkweɪntəns",
+      "pos": "noun",
+      "translations": [
+        "знакомый",
+        "знакомая"
+      ],
+      "senses": [
+        {
+          "en": "Someone you know a little but do not think of as a friend.",
+          "ru": "Человек, которого вы немного знаете, но не считаете другом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She's an acquaintance I met through my cousin.",
+          "ru": "Это моя знакомая, с которой меня свёл двоюродный брат."
+        },
+        {
+          "en": "I bumped into an old acquaintance at the wedding.",
+          "ru": "На свадьбе я случайно встретила старого знакомого."
+        }
+      ]
+    },
+    {
+      "word": "misunderstanding",
+      "ipa": "ˌmɪsʌndəˈstændɪŋ",
+      "pos": "noun",
+      "translations": [
+        "недоразумение",
+        "непонимание"
+      ],
+      "senses": [
+        {
+          "en": "A mistake about what someone means, wants or has agreed to.",
+          "ru": "Ошибочное понимание чьих-либо слов, желаний или договорённостей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A misunderstanding left both of us waiting at different cafés.",
+          "ru": "Из-за недоразумения мы ждали друг друга в разных кафе."
+        },
+        {
+          "en": "We cleared up the misunderstanding before the party.",
+          "ru": "Мы разобрались с недоразумением до вечеринки."
+        }
+      ]
+    },
+    {
+      "word": "spouse",
+      "ipa": "spaʊs",
+      "pos": "noun",
+      "translations": [
+        "супруг",
+        "супруга"
+      ],
+      "senses": [
+        {
+          "en": "The person you are married to.",
+          "ru": "Человек, с которым вы состоите в браке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can bring your spouse to the ceremony.",
+          "ru": "На церемонию можно прийти с супругом или супругой."
+        },
+        {
+          "en": "Her spouse is listed as her emergency contact.",
+          "ru": "Для экстренной связи она указала номер супруга."
+        }
+      ]
+    },
+    {
+      "word": "mother-in-law",
+      "ipa": "ˈmʌðər ɪn lɔː",
+      "pos": "noun",
+      "translations": [
+        "свекровь",
+        "тёща"
+      ],
+      "senses": [
+        {
+          "en": "The mother of the person you are married to.",
+          "ru": "Мать вашего супруга или вашей супруги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I asked my mother-in-law for her pie recipe.",
+          "ru": "Я попросил тёщу поделиться рецептом пирога."
+        },
+        {
+          "en": "My mother-in-law is staying with us this week.",
+          "ru": "На этой неделе у нас гостит моя свекровь."
+        }
+      ]
+    },
+    {
+      "word": "father-in-law",
+      "ipa": "ˈfɑːðər ɪn lɔː",
+      "pos": "noun",
+      "translations": [
+        "свёкор",
+        "тесть"
+      ],
+      "senses": [
+        {
+          "en": "The father of the person you are married to.",
+          "ru": "Отец вашего супруга или вашей супруги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My father-in-law insists on taking the family photo.",
+          "ru": "Мой тесть настаивает на том, чтобы самому сделать семейное фото."
+        },
+        {
+          "en": "Her father-in-law told the children about his childhood.",
+          "ru": "Её свёкор рассказал детям о своём детстве."
+        }
+      ]
+    },
+    {
+      "word": "stepmother",
+      "ipa": "ˈstepmʌðə",
+      "pos": "noun",
+      "translations": [
+        "мачеха"
+      ],
+      "senses": [
+        {
+          "en": "A woman married to one of your parents who isn't your mother.",
+          "ru": "Жена одного из ваших родителей, которая не является вашей матерью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My stepmother helped me choose a wedding dress.",
+          "ru": "Мачеха помогла мне выбрать свадебное платье."
+        },
+        {
+          "en": "He spends Sundays with his father and stepmother.",
+          "ru": "По воскресеньям он бывает у отца и мачехи."
+        }
+      ]
+    },
+    {
+      "word": "stepfather",
+      "ipa": "ˈstepfɑːðə",
+      "pos": "noun",
+      "translations": [
+        "отчим"
+      ],
+      "senses": [
+        {
+          "en": "A man married to one of your parents who isn't your father.",
+          "ru": "Муж одного из ваших родителей, который не является вашим отцом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My stepfather walked me home after the party.",
+          "ru": "Отчим проводил меня домой после вечеринки."
+        },
+        {
+          "en": "She asked her stepfather to help with the baby.",
+          "ru": "Она попросила отчима помочь с малышом."
+        }
+      ]
+    },
+    {
+      "word": "half-brother",
+      "ipa": "ˈhɑːf brʌðə",
+      "pos": "noun",
+      "translations": [
+        "неполнородный брат",
+        "брат по отцу",
+        "брат по матери"
+      ],
+      "senses": [
+        {
+          "en": "A brother who shares only one parent with you.",
+          "ru": "Брат, с которым у вас только один общий родитель."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I met my half-brother when I was eighteen.",
+          "ru": "Я познакомилась с братом по отцу, когда мне было восемнадцать."
+        },
+        {
+          "en": "His half-brother has the same mum but a different dad.",
+          "ru": "У них с братом одна мама, а отцы разные."
+        }
+      ]
+    },
+    {
+      "word": "half-sister",
+      "ipa": "ˈhɑːf sɪstə",
+      "pos": "noun",
+      "translations": [
+        "неполнородная сестра",
+        "сестра по отцу",
+        "сестра по матери"
+      ],
+      "senses": [
+        {
+          "en": "A sister who has only one parent in common with you.",
+          "ru": "Сестра, с которой у вас только один общий родитель."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dad called to tell me I had a half-sister.",
+          "ru": "Папа позвонил и сказал, что у меня родилась сестра по отцу."
+        },
+        {
+          "en": "My half-sister and I have different dads.",
+          "ru": "У нас с сестрой разные отцы."
+        }
+      ]
+    },
+    {
+      "word": "only child",
+      "ipa": "ˌəʊnli ˈtʃaɪld",
+      "pos": "noun",
+      "translations": [
+        "единственный ребёнок"
+      ],
+      "senses": [
+        {
+          "en": "A child with no brothers or sisters.",
+          "ru": "Ребёнок, у которого нет братьев и сестёр."
+        }
+      ],
+      "examples": [
+        {
+          "en": "As an only child, I loved visiting my cousins.",
+          "ru": "Я росла одна и очень любила гостить у двоюродных братьев и сестёр."
+        },
+        {
+          "en": "Lena was an only child until she was ten.",
+          "ru": "Лена была единственным ребёнком в семье до десяти лет."
+        }
+      ]
+    },
+    {
+      "word": "family tree",
+      "ipa": "ˈfæməli triː",
+      "pos": "noun",
+      "translations": [
+        "родословное дерево",
+        "генеалогическое древо"
+      ],
+      "senses": [
+        {
+          "en": "A drawing showing how different members of a family are related.",
+          "ru": "Схема, на которой показано родство между членами семьи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Grandad drew our family tree on a napkin.",
+          "ru": "Дедушка нарисовал наше родословное дерево на салфетке."
+        },
+        {
+          "en": "There are three generations on this family tree.",
+          "ru": "На этом родословном дереве три поколения."
+        }
+      ]
+    },
+    {
+      "word": "close-knit",
+      "ipa": "ˌkləʊsˈnɪt",
+      "pos": "adj",
+      "translations": [
+        "сплочённый",
+        "дружный"
+      ],
+      "senses": [
+        {
+          "en": "Having strong relationships and giving each other a lot of support.",
+          "ru": "Связанный крепкими отношениями и взаимной поддержкой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We grew up in a close-knit family.",
+          "ru": "Мы выросли в дружной семье."
+        },
+        {
+          "en": "They're a close-knit group who've known each other since school.",
+          "ru": "Это сплочённая компания, все в ней знакомы со школы."
+        }
+      ]
+    },
+    {
+      "word": "upbringing",
+      "ipa": "ˈʌpbrɪŋɪŋ",
+      "pos": "noun",
+      "translations": [
+        "воспитание"
+      ],
+      "senses": [
+        {
+          "en": "The way you were cared for and taught as a child.",
+          "ru": "То, как о вас заботились и чему вас учили в детстве."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My strict upbringing made sleepovers a rare treat.",
+          "ru": "Меня воспитывали строго, и ночевать у подруг разрешали редко."
+        },
+        {
+          "en": "They had very different upbringings but agreed on bedtime rules.",
+          "ru": "Их воспитывали по-разному, но о времени отбоя для детей они договорились."
+        }
+      ]
+    },
+    {
+      "word": "raise",
+      "ipa": "reɪz",
+      "pos": "verb",
+      "translations": [
+        "растить",
+        "воспитывать"
+      ],
+      "senses": [
+        {
+          "en": "To care for children and help them grow into adults.",
+          "ru": "Заботиться о детях и воспитывать их до взросления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dad raised three children on his own.",
+          "ru": "Папа один вырастил троих детей."
+        },
+        {
+          "en": "They want to raise their kids near their grandparents.",
+          "ru": "Они хотят растить детей рядом с бабушкой и дедушкой."
+        }
+      ]
+    },
+    {
+      "word": "adopt",
+      "ipa": "əˈdɒpt",
+      "pos": "verb",
+      "translations": [
+        "усыновлять",
+        "удочерять"
+      ],
+      "senses": [
+        {
+          "en": "To become the legal parent of a child born to someone else.",
+          "ru": "Официально становиться родителем ребёнка, рождённого другими людьми."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My aunt and uncle adopted a little girl.",
+          "ru": "Мои тётя и дядя удочерили маленькую девочку."
+        },
+        {
+          "en": "They decided to adopt after years of talking about it.",
+          "ru": "Они годами это обсуждали и наконец решили усыновить ребёнка."
+        }
+      ]
+    },
+    {
+      "word": "foster",
+      "ipa": "ˈfɒstə",
+      "pos": "verb",
+      "translations": [
+        "взять на воспитание"
+      ],
+      "senses": [
+        {
+          "en": "To care for a child in your home without becoming their legal parent.",
+          "ru": "Воспитывать ребёнка у себя дома, не усыновляя его."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our neighbours fostered two brothers for a year.",
+          "ru": "Двое братьев год жили в приёмной семье у наших соседей."
+        },
+        {
+          "en": "Could we foster a child without a spare bedroom?",
+          "ru": "Можем ли мы взять ребёнка в семью, если у нас нет свободной спальни?"
+        }
+      ]
+    },
+    {
+      "word": "orphan",
+      "ipa": "ˈɔːfən",
+      "pos": "noun",
+      "translations": [
+        "сирота"
+      ],
+      "senses": [
+        {
+          "en": "A child whose parents have died.",
+          "ru": "Ребёнок, у которого умерли родители."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My grandfather was an orphan by the age of eight.",
+          "ru": "К восьми годам мой дедушка остался сиротой."
+        },
+        {
+          "en": "The orphan went to live with his aunt.",
+          "ru": "Мальчика, оставшегося сиротой, взяла к себе тётя."
+        }
+      ]
+    },
+    {
+      "word": "guardian",
+      "ipa": "ˈɡɑːdiən",
+      "pos": "noun",
+      "translations": [
+        "опекун",
+        "попечитель"
+      ],
+      "senses": [
+        {
+          "en": "An adult legally responsible for looking after someone, often a child.",
+          "ru": "Взрослый, который по закону отвечает за другого человека, чаще всего за ребёнка."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My aunt became my guardian when I was twelve.",
+          "ru": "Когда мне исполнилось двенадцать, тётя стала моим опекуном."
+        },
+        {
+          "en": "A parent or guardian must sign this school form.",
+          "ru": "Эту школьную форму должен подписать кто-то из родителей или опекун."
+        }
+      ]
+    },
+    {
+      "word": "babysitter",
+      "ipa": "ˈbeɪbisɪtə",
+      "pos": "noun",
+      "translations": [
+        "няня"
+      ],
+      "senses": [
+        {
+          "en": "Someone who looks after children while their parents are out.",
+          "ru": "Человек, который присматривает за детьми, пока родителей нет дома."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our babysitter can only stay until ten.",
+          "ru": "Наша няня может остаться только до десяти."
+        },
+        {
+          "en": "We couldn't find a babysitter for the wedding.",
+          "ru": "Мы не смогли найти няню на время свадьбы."
+        }
+      ]
+    },
+    {
+      "word": "childcare",
+      "ipa": "ˈtʃaɪldkeə",
+      "pos": "noun",
+      "translations": [
+        "присмотр за детьми",
+        "уход за детьми"
+      ],
+      "senses": [
+        {
+          "en": "Keeping children safe and occupied while their parents are busy or away.",
+          "ru": "Присмотр за детьми, пока родители заняты или отсутствуют."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Childcare costs went up when we moved.",
+          "ru": "После переезда мы стали больше платить за присмотр за детьми."
+        },
+        {
+          "en": "We share childcare with another family during the holidays.",
+          "ru": "На каникулах мы по очереди с другой семьёй присматриваем за детьми."
+        }
+      ]
+    },
+    {
+      "word": "maternity leave",
+      "ipa": "məˈtɜːnəti liːv",
+      "pos": "noun",
+      "translations": [
+        "декретный отпуск"
+      ],
+      "senses": [
+        {
+          "en": "Time off work for a mother around the birth of her baby.",
+          "ru": "Отпуск для матери на время до и после рождения ребёнка."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She's starting maternity leave in May.",
+          "ru": "Она уходит в декрет в мае."
+        },
+        {
+          "en": "My sister spent part of her maternity leave with us.",
+          "ru": "Часть декретного отпуска моя сестра провела у нас."
+        }
+      ]
+    },
+    {
+      "word": "paternity leave",
+      "ipa": "pəˈtɜːnəti liːv",
+      "pos": "noun",
+      "translations": [
+        "отпуск для отца"
+      ],
+      "senses": [
+        {
+          "en": "Time off work for a father when a child joins the family.",
+          "ru": "Отпуск для отца в связи с появлением ребёнка в семье."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He took paternity leave when the twins were born.",
+          "ru": "Когда родились близнецы, он взял отпуск как отец новорождённых."
+        },
+        {
+          "en": "Is your brother still on paternity leave?",
+          "ru": "Твой брат ещё в отпуске после рождения ребёнка?"
+        }
+      ]
+    },
+    {
+      "word": "nappy",
+      "ipa": "ˈnæpi",
+      "pos": "noun",
+      "translations": [
+        "подгузник"
+      ],
+      "senses": [
+        {
+          "en": "A piece of soft material a baby wears to stay clean and dry.",
+          "ru": "Изделие из мягкого материала, которое надевают на малыша, чтобы сохранить чистоту и сухость."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you change the baby's nappy before we go?",
+          "ru": "Можешь сменить малышу подгузник перед выходом?"
+        },
+        {
+          "en": "There's a spare nappy in the front pocket.",
+          "ru": "В переднем кармане есть запасной подгузник."
+        }
+      ]
+    },
+    {
+      "word": "pram",
+      "ipa": "præm",
+      "pos": "noun",
+      "translations": [
+        "детская коляска",
+        "коляска-люлька"
+      ],
+      "senses": [
+        {
+          "en": "A small vehicle in which you push a baby lying down.",
+          "ru": "Коляска, в которой малыша возят лёжа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She fell asleep in her pram on the way home.",
+          "ru": "По дороге домой она уснула в коляске."
+        },
+        {
+          "en": "There's no room for the pram in the hall.",
+          "ru": "В прихожей нет места для коляски."
+        }
+      ]
+    },
+    {
+      "word": "lullaby",
+      "ipa": "ˈlʌləbaɪ",
+      "pos": "noun",
+      "translations": [
+        "колыбельная"
+      ],
+      "senses": [
+        {
+          "en": "A gentle song that helps a child fall asleep.",
+          "ru": "Тихая песня, под которую ребёнок засыпает."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dad sang the same lullaby every night.",
+          "ru": "Папа каждый вечер пел одну и ту же колыбельную."
+        },
+        {
+          "en": "Does anyone remember Gran's lullaby?",
+          "ru": "Кто-нибудь помнит бабушкину колыбельную?"
+        }
+      ]
+    },
+    {
+      "word": "bedtime",
+      "ipa": "ˈbedtaɪm",
+      "pos": "noun",
+      "translations": [
+        "время сна",
+        "время отбоя"
+      ],
+      "senses": [
+        {
+          "en": "The time when a person, especially a child, usually goes to bed.",
+          "ru": "Время, когда человек, особенно ребёнок, обычно ложится спать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can we stay up past bedtime tonight?",
+          "ru": "Можно нам сегодня лечь попозже?"
+        },
+        {
+          "en": "Bath time is half an hour before bedtime.",
+          "ru": "Мы купаемся за полчаса до сна."
+        }
+      ]
+    },
+    {
+      "word": "household",
+      "ipa": "ˈhaʊshəʊld",
+      "pos": "noun",
+      "translations": [
+        "домочадцы",
+        "домохозяйство"
+      ],
+      "senses": [
+        {
+          "en": "All the people who live together in one home.",
+          "ru": "Все люди, которые живут вместе в одном доме или квартире."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Everyone in our household helps with the cooking.",
+          "ru": "У нас дома все помогают готовить."
+        },
+        {
+          "en": "A new baby changes the rhythm of the whole household.",
+          "ru": "С появлением малыша меняется привычный уклад всей семьи."
+        }
+      ]
+    },
+    {
+      "word": "generation",
+      "ipa": "ˌdʒenəˈreɪʃən",
+      "pos": "noun",
+      "translations": [
+        "поколение"
+      ],
+      "senses": [
+        {
+          "en": "People at the same level in a family, such as all the grandchildren.",
+          "ru": "Члены семьи одного поколения, например все внуки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Three generations sat around the table.",
+          "ru": "За столом собрались три поколения семьи."
+        },
+        {
+          "en": "Each generation adds names to the family tree.",
+          "ru": "Каждое поколение дополняет родословное дерево новыми именами."
+        }
+      ]
+    },
+    {
+      "word": "surname",
+      "ipa": "ˈsɜːneɪm",
+      "pos": "noun",
+      "translations": [
+        "фамилия"
+      ],
+      "senses": [
+        {
+          "en": "A family name, usually written after a person's first name in English.",
+          "ru": "Фамилия, которую в английском обычно пишут после имени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She kept her surname after the wedding.",
+          "ru": "После свадьбы она сохранила свою фамилию."
+        },
+        {
+          "en": "Dan has the same surname as his stepfather.",
+          "ru": "У Дэна та же фамилия, что и у отчима."
+        }
+      ]
+    },
+    {
+      "word": "resemblance",
+      "ipa": "rɪˈzembləns",
+      "pos": "noun",
+      "translations": [
+        "сходство",
+        "похожесть"
+      ],
+      "senses": [
+        {
+          "en": "A likeness between people, especially in the way they look.",
+          "ru": "Сходство между людьми, особенно внешнее."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's a strong resemblance between the two cousins.",
+          "ru": "Двоюродные братья очень похожи друг на друга."
+        },
+        {
+          "en": "I see the resemblance when she laughs.",
+          "ru": "Когда она смеётся, я замечаю сходство."
+        }
+      ]
+    },
+    {
+      "word": "bring up",
+      "ipa": "brɪŋ ˈʌp",
+      "pos": "phrase",
+      "translations": [
+        "воспитывать",
+        "растить"
+      ],
+      "senses": [
+        {
+          "en": "To look after and teach a child as they get older.",
+          "ru": "Заботиться о ребёнке и воспитывать его по мере взросления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They decided to bring up their children bilingually.",
+          "ru": "Они решили воспитывать детей на двух языках."
+        },
+        {
+          "en": "Is it hard to bring up twins on your own?",
+          "ru": "Трудно ли растить близнецов в одиночку?"
+        }
+      ]
+    },
+    {
+      "word": "blended family",
+      "ipa": "ˌblendɪd ˈfæməli",
+      "pos": "noun",
+      "translations": [
+        "смешанная семья"
+      ],
+      "senses": [
+        {
+          "en": "A family that includes children from one or both partners' earlier relationships.",
+          "ru": "Семья, в которой есть дети одного или обоих партнёров от прежних отношений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our blended family has four children and three cats.",
+          "ru": "В нашей большой семье четверо детей и три кошки."
+        },
+        {
+          "en": "We started new traditions as a blended family.",
+          "ru": "Когда наши семьи объединились, у нас появились новые традиции."
+        }
+      ]
+    },
+    {
+      "word": "start a family",
+      "ipa": "stɑːt ə ˈfæməli",
+      "pos": "phrase",
+      "translations": [
+        "завести детей"
+      ],
+      "senses": [
+        {
+          "en": "To have or adopt your first child.",
+          "ru": "Родить или усыновить первого ребёнка."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They'd like to start a family next year.",
+          "ru": "Они хотели бы завести ребёнка в следующем году."
+        },
+        {
+          "en": "We decided to start a family after moving closer to Mum.",
+          "ru": "Мы решили завести ребёнка после переезда поближе к маме."
+        }
+      ]
+    },
+    {
+      "word": "empty nest",
+      "ipa": "ˌempti ˈnest",
+      "pos": "noun",
+      "translations": [
+        "опустевшее гнездо"
+      ],
+      "senses": [
+        {
+          "en": "A home where parents live after their children have moved out.",
+          "ru": "Дом, в котором родители остаются после того, как дети разъезжаются."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mum filled her empty nest with plants.",
+          "ru": "Когда мы разъехались, мама заполнила дом комнатными растениями."
+        },
+        {
+          "en": "They haven't got used to their empty nest yet.",
+          "ru": "Они ещё не привыкли к тому, что дети разъехались."
+        }
+      ]
+    },
+    {
+      "word": "godparent",
+      "ipa": "ˈɡɒdpeərənt",
+      "pos": "noun",
+      "translations": [
+        "крёстный отец",
+        "крёстная мать"
+      ],
+      "senses": [
+        {
+          "en": "Someone chosen at a child's baptism to help guide and support them.",
+          "ru": "Человек, которого при крещении ребёнка выбирают наставником и опорой для него."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My sister asked me to be her baby's godparent.",
+          "ru": "Сестра попросила меня стать крёстной её малыша."
+        },
+        {
+          "en": "Both godparents came to his birthday tea.",
+          "ru": "На чай по случаю его дня рождения пришли оба крёстных."
+        }
+      ]
+    },
+    {
+      "word": "pen pal",
+      "ipa": "ˈpen pæl",
+      "pos": "noun",
+      "translations": [
+        "друг по переписке",
+        "подруга по переписке"
+      ],
+      "senses": [
+        {
+          "en": "Someone you become friends with by writing to each other regularly.",
+          "ru": "Человек, с которым вы подружились благодаря регулярной переписке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I finally met my pen pal last summer.",
+          "ru": "Прошлым летом я наконец встретился со своим другом по переписке."
+        },
+        {
+          "en": "My pen pal sent me a card from Wales.",
+          "ru": "Моя подруга по переписке прислала мне открытку из Уэльса."
+        }
+      ]
+    },
+    {
+      "word": "bond",
+      "ipa": "bɒnd",
+      "pos": "noun",
+      "translations": [
+        "близкая связь",
+        "узы"
+      ],
+      "senses": [
+        {
+          "en": "A strong feeling of closeness or trust between people.",
+          "ru": "Сильное чувство близости или доверия между людьми."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The twins share a strong bond.",
+          "ru": "Близнецы очень привязаны друг к другу."
+        },
+        {
+          "en": "Cooking together created a bond between them.",
+          "ru": "Они сблизились, когда начали готовить вместе."
+        }
+      ]
+    },
+    {
+      "word": "estranged",
+      "ipa": "ɪˈstreɪndʒd",
+      "pos": "adj",
+      "translations": [
+        "отдалившийся",
+        "прекративший общение"
+      ],
+      "senses": [
+        {
+          "en": "No longer in a close relationship with a spouse or relative.",
+          "ru": "Утративший близкие отношения с супругом или родственником."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her estranged father didn't come to the wedding.",
+          "ru": "Её отец, с которым она давно не общалась, не пришёл на свадьбу."
+        },
+        {
+          "en": "They've been estranged since their mother died.",
+          "ru": "Они не общаются с тех пор, как умерла их мать."
+        }
+      ]
+    },
+    {
+      "word": "confide",
+      "ipa": "kənˈfaɪd",
+      "pos": "verb",
+      "translations": [
+        "доверять секрет",
+        "делиться сокровенным"
+      ],
+      "senses": [
+        {
+          "en": "To tell someone you trust about something personal or private.",
+          "ru": "Рассказывать о чём-то личном тому, кому доверяете."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I can confide in my sister about anything.",
+          "ru": "Сестре я могу рассказать о чём угодно."
+        },
+        {
+          "en": "He confided in me after the breakup.",
+          "ru": "После расставания он поделился со мной тем, что переживал."
+        }
+      ]
+    },
+    {
+      "word": "loyal",
+      "ipa": "ˈlɔɪəl",
+      "pos": "adj",
+      "translations": [
+        "верный",
+        "преданный"
+      ],
+      "senses": [
+        {
+          "en": "Continuing to stand by someone, even when things are difficult.",
+          "ru": "Остающийся на стороне человека даже в трудные времена."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Sam stayed loyal to his friend through the quarrel.",
+          "ru": "Даже в разгар ссоры Сэм не отвернулся от друга."
+        },
+        {
+          "en": "She's a loyal friend who always checks on me.",
+          "ru": "Она верная подруга и всегда спрашивает, как я."
+        }
+      ]
+    },
+    {
+      "word": "mutual friend",
+      "ipa": "ˌmjuːtʃuəl ˈfrend",
+      "pos": "noun",
+      "translations": [
+        "общий друг",
+        "общая подруга"
+      ],
+      "senses": [
+        {
+          "en": "A person who is a friend of two people who know each other.",
+          "ru": "Человек, с которым дружат двое знакомых друг с другом людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A mutual friend introduced us at her birthday party.",
+          "ru": "Нас познакомила общая подруга на своём дне рождения."
+        },
+        {
+          "en": "We heard about their engagement from a mutual friend.",
+          "ru": "Об их помолвке мы узнали от общего друга."
+        }
+      ]
+    },
+    {
+      "word": "gathering",
+      "ipa": "ˈɡæðərɪŋ",
+      "pos": "noun",
+      "translations": [
+        "встреча",
+        "торжество"
+      ],
+      "senses": [
+        {
+          "en": "An occasion when a group of people comes together.",
+          "ru": "Событие, на которое собирается группа людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We had a small gathering for Mum's birthday.",
+          "ru": "Мы собрались тесным кругом на мамин день рождения."
+        },
+        {
+          "en": "Every family gathering ends with someone telling that story.",
+          "ru": "На каждой семейной встрече под конец кто-нибудь рассказывает эту историю."
+        }
+      ]
+    },
+    {
+      "word": "quarrel",
+      "ipa": "ˈkwɒrəl",
+      "pos": "noun",
+      "translations": [
+        "ссора",
+        "перепалка"
+      ],
+      "senses": [
+        {
+          "en": "An angry disagreement, often between people who know each other well.",
+          "ru": "Резкий спор, часто между людьми, которые хорошо друг друга знают."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Their quarrel started over a borrowed jumper.",
+          "ru": "Они поссорились из-за свитера, который один взял у другого."
+        },
+        {
+          "en": "I feel awful about our quarrel last night.",
+          "ru": "Мне ужасно тяжело после нашей вчерашней ссоры."
+        }
+      ]
+    },
+    {
+      "word": "apology",
+      "ipa": "əˈpɒlədʒi",
+      "pos": "noun",
+      "translations": [
+        "извинение",
+        "просьба о прощении"
+      ],
+      "senses": [
+        {
+          "en": "Something you say or write to show you are sorry.",
+          "ru": "Устное или письменное выражение сожаления о своём поступке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I owe you an apology for what I said.",
+          "ru": "Я должен извиниться перед тобой за свои слова."
+        },
+        {
+          "en": "She accepted his apology but still needed some space.",
+          "ru": "Она приняла его извинения, но ей всё ещё нужно было побыть одной."
+        }
+      ]
+    },
+    {
+      "word": "reconcile",
+      "ipa": "ˈrekənsaɪl",
+      "pos": "verb",
+      "translations": [
+        "мириться",
+        "примиряться"
+      ],
+      "senses": [
+        {
+          "en": "To become friendly again after a serious disagreement or separation.",
+          "ru": "Восстанавливать хорошие отношения после серьёзной ссоры или расставания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sisters reconciled after a long talk.",
+          "ru": "Сёстры помирились после долгого разговора."
+        },
+        {
+          "en": "He wants to reconcile with his father.",
+          "ru": "Он хочет помириться с отцом."
+        }
+      ]
+    },
+    {
+      "word": "compromise",
+      "ipa": "ˈkɒmprəmaɪz",
+      "pos": "verb",
+      "translations": [
+        "идти на компромисс",
+        "уступать"
+      ],
+      "senses": [
+        {
+          "en": "To reach an agreement by giving up part of what you want.",
+          "ru": "Договариваться, отказываясь от части своих требований."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We compromised and visited both families over Christmas.",
+          "ru": "Мы нашли компромисс и на Рождество навестили обе семьи."
+        },
+        {
+          "en": "Neither of them would compromise on the guest list.",
+          "ru": "Никто из них не хотел уступать в вопросе списка гостей."
+        }
+      ]
+    },
+    {
+      "word": "boundaries",
+      "ipa": "ˈbaʊndəriz",
+      "pos": "noun",
+      "translations": [
+        "личные границы"
+      ],
+      "senses": [
+        {
+          "en": "Limits you set on what feels acceptable in a relationship.",
+          "ru": "Пределы того, что вы считаете допустимым в отношениях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They set boundaries about dropping by without calling.",
+          "ru": "Они договорились не приходить друг к другу без звонка."
+        },
+        {
+          "en": "My friends respect my boundaries around lending money.",
+          "ru": "Друзья уважают мои принципы, когда речь заходит о деньгах в долг."
+        }
+      ]
+    },
+    {
+      "word": "hug",
+      "ipa": "hʌɡ",
+      "pos": "verb",
+      "translations": [
+        "обнимать"
+      ],
+      "senses": [
+        {
+          "en": "To put your arms around someone to show affection or give comfort.",
+          "ru": "Обхватывать человека руками в знак нежности или чтобы его утешить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She hugged her dad at the station.",
+          "ru": "Она обняла папу на вокзале."
+        },
+        {
+          "en": "My little cousin always wants to hug everyone goodbye.",
+          "ru": "Моя маленькая двоюродная сестра всегда хочет обнять всех на прощание."
+        }
+      ]
+    },
+    {
+      "word": "blind date",
+      "ipa": "ˌblaɪnd ˈdeɪt",
+      "pos": "noun",
+      "translations": [
+        "свидание вслепую"
+      ],
+      "senses": [
+        {
+          "en": "A romantic meeting with someone you've never met before.",
+          "ru": "Свидание с человеком, с которым вы раньше не встречались."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our friends set us up on a blind date.",
+          "ru": "Друзья устроили нам свидание вслепую."
+        },
+        {
+          "en": "My first blind date lasted five minutes.",
+          "ru": "Моё первое свидание вслепую продлилось пять минут."
+        }
+      ]
+    },
+    {
+      "word": "engagement",
+      "ipa": "ɪnˈɡeɪdʒmənt",
+      "pos": "noun",
+      "translations": [
+        "помолвка",
+        "обручение"
+      ],
+      "senses": [
+        {
+          "en": "An agreement to get married, or the time before the wedding.",
+          "ru": "Договорённость о браке или период от этой договорённости до свадьбы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They announced their engagement at breakfast.",
+          "ru": "Они объявили о помолвке за завтраком."
+        },
+        {
+          "en": "We kept our engagement a secret for a week.",
+          "ru": "Мы неделю держали помолвку в секрете."
+        }
+      ]
+    },
+    {
+      "word": "propose",
+      "ipa": "prəˈpəʊz",
+      "pos": "verb",
+      "translations": [
+        "предложить пожениться",
+        "делать предложение"
+      ],
+      "senses": [
+        {
+          "en": "To ask someone to marry you.",
+          "ru": "Предлагать другому человеку вступить с вами в брак."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Leah proposed to him on the beach.",
+          "ru": "Лия сделала ему предложение на пляже."
+        },
+        {
+          "en": "I nearly dropped the ring when I proposed.",
+          "ru": "Когда я делал предложение, я чуть не уронил кольцо."
+        }
+      ]
+    },
+    {
+      "word": "bride",
+      "ipa": "braɪd",
+      "pos": "noun",
+      "translations": [
+        "невеста"
+      ],
+      "senses": [
+        {
+          "en": "A woman on or just before her wedding day.",
+          "ru": "Женщина в день свадьбы или незадолго до неё."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bride wore her mother's necklace.",
+          "ru": "На невесте было мамино ожерелье."
+        },
+        {
+          "en": "The bride thanked everyone for coming so far.",
+          "ru": "Невеста поблагодарила гостей за то, что они приехали издалека."
+        }
+      ]
+    },
+    {
+      "word": "groom",
+      "ipa": "ɡruːm",
+      "pos": "noun",
+      "translations": [
+        "жених"
+      ],
+      "senses": [
+        {
+          "en": "A man on his wedding day or just before it.",
+          "ru": "Мужчина в день свадьбы или незадолго до неё."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The groom forgot where he'd put the rings.",
+          "ru": "Жених забыл, куда положил кольца."
+        },
+        {
+          "en": "We sat with the groom's family during dinner.",
+          "ru": "За ужином мы сидели с семьёй жениха."
+        }
+      ]
+    },
+    {
+      "word": "bridesmaid",
+      "ipa": "ˈbraɪdzmeɪd",
+      "pos": "noun",
+      "translations": [
+        "подружка невесты"
+      ],
+      "senses": [
+        {
+          "en": "A woman or girl who supports and walks with the bride at a wedding.",
+          "ru": "Женщина или девочка, которая помогает невесте и сопровождает её на свадьбе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My cousin asked me to be her bridesmaid.",
+          "ru": "Двоюродная сестра попросила меня стать её подружкой на свадьбе."
+        },
+        {
+          "en": "One bridesmaid carried the flowers while the bride signed.",
+          "ru": "Одна из подружек держала букет, пока невеста расписывалась."
+        }
+      ]
+    },
+    {
+      "word": "honeymoon",
+      "ipa": "ˈhʌnimuːn",
+      "pos": "noun",
+      "translations": [
+        "медовый месяц",
+        "свадебное путешествие"
+      ],
+      "senses": [
+        {
+          "en": "A holiday a couple takes after their wedding.",
+          "ru": "Поездка, в которую пара отправляется после свадьбы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We spent our honeymoon in a cottage by the sea.",
+          "ru": "Медовый месяц мы провели в домике у моря."
+        },
+        {
+          "en": "They postponed their honeymoon until September.",
+          "ru": "Они отложили свадебное путешествие до сентября."
+        }
+      ]
+    },
+    {
+      "word": "separate",
+      "ipa": "ˈsepəreɪt",
+      "pos": "verb",
+      "translations": [
+        "расходиться",
+        "разъезжаться"
+      ],
+      "senses": [
+        {
+          "en": "To stop living together as a couple.",
+          "ru": "Переставать жить вместе как пара."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My parents separated when I was six.",
+          "ru": "Родители разошлись, когда мне было шесть."
+        },
+        {
+          "en": "They agreed to separate before the summer.",
+          "ru": "Они договорились разъехаться до лета."
+        }
+      ]
+    },
+    {
+      "word": "celebration",
+      "ipa": "ˌseləˈbreɪʃən",
+      "pos": "noun",
+      "translations": [
+        "праздник",
+        "торжество"
+      ],
+      "senses": [
+        {
+          "en": "A special event held to mark a happy or important occasion.",
+          "ru": "Особое мероприятие по радостному или важному поводу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The celebration went on long after the children fell asleep.",
+          "ru": "Праздник продолжался ещё долго после того, как дети уснули."
+        },
+        {
+          "en": "Our neighbours joined the celebration after dinner.",
+          "ru": "После ужина к празднику присоединились соседи."
+        }
+      ]
+    },
+    {
+      "word": "guest list",
+      "ipa": "ˈɡest lɪst",
+      "pos": "noun",
+      "translations": [
+        "список гостей"
+      ],
+      "senses": [
+        {
+          "en": "The names of people invited to a particular event.",
+          "ru": "Имена людей, приглашённых на определённое мероприятие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Aunt Ruth isn't on the guest list yet.",
+          "ru": "Тёти Рут пока нет в списке гостей."
+        },
+        {
+          "en": "We had to shorten the guest list for the wedding.",
+          "ru": "Нам пришлось сократить список гостей на свадьбу."
+        }
+      ]
+    },
+    {
+      "word": "host",
+      "ipa": "həʊst",
+      "pos": "noun",
+      "translations": [
+        "хозяин",
+        "хозяйка",
+        "организатор"
+      ],
+      "senses": [
+        {
+          "en": "A person who invites people to a meal, visit or party.",
+          "ru": "Человек, который приглашает людей в гости, на обед или на вечеринку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our host introduced us to everyone at the party.",
+          "ru": "Хозяйка познакомила нас со всеми на вечеринке."
+        },
+        {
+          "en": "We brought flowers for the host.",
+          "ru": "Мы принесли цветы для хозяйки."
+        }
+      ]
+    },
+    {
+      "word": "birthday card",
+      "ipa": "ˈbɜːθdeɪ kɑːd",
+      "pos": "noun",
+      "translations": [
+        "поздравительная открытка"
+      ],
+      "senses": [
+        {
+          "en": "A card you give or send to someone on their birthday.",
+          "ru": "Открытка, которую дарят или отправляют кому-либо на день рождения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The twins made Dad a birthday card.",
+          "ru": "Близнецы смастерили папе открытку на день рождения."
+        },
+        {
+          "en": "I found your birthday card under a pile of post.",
+          "ru": "Я нашла твою открытку с поздравлением под стопкой писем."
+        }
+      ]
+    },
+    {
+      "word": "wrapping paper",
+      "ipa": "ˈræpɪŋ ˌpeɪpə",
+      "pos": "noun",
+      "translations": [
+        "упаковочная бумага"
+      ],
+      "senses": [
+        {
+          "en": "Decorative paper used to cover presents.",
+          "ru": "Декоративная бумага, в которую заворачивают подарки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cat fell asleep on the wrapping paper.",
+          "ru": "Кошка уснула прямо на упаковочной бумаге."
+        },
+        {
+          "en": "I reused some wrapping paper from my birthday.",
+          "ru": "Я снова использовала упаковочную бумагу от подарков на свой день рождения."
+        }
+      ]
+    }
+  ]
 }

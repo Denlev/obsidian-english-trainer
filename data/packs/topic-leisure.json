@@ -4,5 +4,2481 @@
   "emoji": "🎬",
   "description": "Фильмы, сериалы, концерты, книги и увлечения",
   "free": false,
-  "words": []
+  "words": [
+    {
+      "word": "hobby",
+      "ipa": "ˈhɒbi",
+      "pos": "noun",
+      "translations": [
+        "увлечение",
+        "хобби"
+      ],
+      "senses": [
+        {
+          "en": "An activity you do regularly for pleasure, outside work or school.",
+          "ru": "Занятие, которому вы регулярно уделяете время в своё удовольствие вне работы или учёбы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her latest hobby is making tiny houses.",
+          "ru": "Её новое увлечение — мастерить миниатюрные домики."
+        },
+        {
+          "en": "Does your hobby get you out of the house?",
+          "ru": "Твоё увлечение помогает тебе чаще выходить из дома?"
+        }
+      ]
+    },
+    {
+      "word": "cinema",
+      "ipa": "ˈsɪnəmə",
+      "pos": "noun",
+      "translations": [
+        "кинотеатр",
+        "кино"
+      ],
+      "senses": [
+        {
+          "en": "A place where people pay to watch films on a large screen.",
+          "ru": "Место, где за плату смотрят фильмы на большом экране."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cinema on King Street has cheaper tickets on Mondays.",
+          "ru": "В кинотеатре на Кинг-стрит по понедельникам билеты дешевле."
+        },
+        {
+          "en": "Shall we go to the cinema after dinner?",
+          "ru": "Может, сходим в кино после ужина?"
+        }
+      ]
+    },
+    {
+      "word": "concert",
+      "ipa": "ˈkɒnsət",
+      "pos": "noun",
+      "translations": [
+        "концерт"
+      ],
+      "senses": [
+        {
+          "en": "An event at which musicians perform for an audience.",
+          "ru": "Мероприятие, на котором музыканты выступают перед публикой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "What time does the concert start?",
+          "ru": "Во сколько начинается концерт?"
+        },
+        {
+          "en": "We heard the concert from the square outside.",
+          "ru": "Мы слышали концерт с площади перед зданием."
+        }
+      ]
+    },
+    {
+      "word": "episode",
+      "ipa": "ˈepɪsəʊd",
+      "pos": "noun",
+      "translations": [
+        "серия",
+        "выпуск"
+      ],
+      "senses": [
+        {
+          "en": "One part of a story or programme released in several parts.",
+          "ru": "Одна из частей истории или передачи, которая выходит в нескольких частях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We watched the first episode over dinner.",
+          "ru": "За ужином мы посмотрели первую серию."
+        },
+        {
+          "en": "The next episode comes out on Friday.",
+          "ru": "Следующая серия выйдет в пятницу."
+        }
+      ]
+    },
+    {
+      "word": "series",
+      "ipa": "ˈsɪəriːz",
+      "pos": "noun",
+      "translations": [
+        "сериал",
+        "цикл передач"
+      ],
+      "senses": [
+        {
+          "en": "A set of related programmes, often telling one story across several episodes.",
+          "ru": "Цикл передач или серий, часто объединённых одним сюжетом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Have you finished that detective series yet?",
+          "ru": "Ты уже досмотрел тот детективный сериал?"
+        },
+        {
+          "en": "This series follows three families over twenty years.",
+          "ru": "Сериал рассказывает о жизни трёх семей на протяжении двадцати лет."
+        }
+      ]
+    },
+    {
+      "word": "plot",
+      "ipa": "plɒt",
+      "pos": "noun",
+      "translations": [
+        "сюжет"
+      ],
+      "senses": [
+        {
+          "en": "The main events in a story, film or play.",
+          "ru": "Основные события в книге, фильме или пьесе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The plot gets confusing halfway through.",
+          "ru": "К середине фильма сюжет становится запутанным."
+        },
+        {
+          "en": "I loved the setting, but the plot felt predictable.",
+          "ru": "Мне понравилось место действия, но сюжет показался предсказуемым."
+        }
+      ]
+    },
+    {
+      "word": "character",
+      "ipa": "ˈkærəktə",
+      "pos": "noun",
+      "translations": [
+        "персонаж",
+        "герой"
+      ],
+      "senses": [
+        {
+          "en": "A person or other figure in a story, play or film.",
+          "ru": "Человек или другое действующее лицо в рассказе, пьесе или фильме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Which character did you like most?",
+          "ru": "Какой персонаж тебе больше всего понравился?"
+        },
+        {
+          "en": "The main character disappears halfway through the book.",
+          "ru": "Главный герой исчезает в середине книги."
+        }
+      ]
+    },
+    {
+      "word": "novel",
+      "ipa": "ˈnɒvəl",
+      "pos": "noun",
+      "translations": [
+        "роман"
+      ],
+      "senses": [
+        {
+          "en": "A long story, usually in a book, about imaginary people or events.",
+          "ru": "Длинная история, обычно в виде книги, о вымышленных людях или событиях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I took a detective novel on holiday.",
+          "ru": "Я взяла в отпуск детективный роман."
+        },
+        {
+          "en": "Her second novel is set in Glasgow.",
+          "ru": "Действие её второго романа происходит в Глазго."
+        }
+      ]
+    },
+    {
+      "word": "book tickets",
+      "ipa": "bʊk ˈtɪkɪts",
+      "pos": "phrase",
+      "translations": [
+        "бронировать билеты",
+        "заказывать билеты"
+      ],
+      "senses": [
+        {
+          "en": "To arrange and usually pay for places at an event in advance.",
+          "ru": "Заранее заказывать и обычно оплачивать места на мероприятии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you book tickets for the Sunday matinee?",
+          "ru": "Можешь взять билеты на воскресный дневной сеанс?"
+        },
+        {
+          "en": "Let's book tickets before the best seats go.",
+          "ru": "Давай забронируем билеты, пока не разобрали лучшие места."
+        }
+      ]
+    },
+    {
+      "word": "subtitles",
+      "ipa": "ˈsʌbtaɪtəlz",
+      "pos": "noun",
+      "translations": [
+        "субтитры"
+      ],
+      "senses": [
+        {
+          "en": "Words on a screen that show what's being said, sometimes in another language.",
+          "ru": "Текст на экране, передающий слова героев, иногда на другом языке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I turned on subtitles because the dialogue was so quiet.",
+          "ru": "Я включил субтитры, потому что герои говорили очень тихо."
+        },
+        {
+          "en": "These subtitles are too small to read from the sofa.",
+          "ru": "С дивана такие мелкие субтитры не разобрать."
+        }
+      ]
+    },
+    {
+      "word": "trailer",
+      "ipa": "ˈtreɪlə",
+      "pos": "noun",
+      "translations": [
+        "трейлер",
+        "рекламный ролик"
+      ],
+      "senses": [
+        {
+          "en": "A short video showing parts of a film or programme to attract viewers.",
+          "ru": "Короткий ролик с фрагментами фильма или передачи, призванный заинтересовать зрителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The trailer gave away the funniest joke.",
+          "ru": "Самую смешную шутку раскрыли в трейлере."
+        },
+        {
+          "en": "I saw the trailer and booked tickets straight away.",
+          "ru": "Посмотрев трейлер, я сразу забронировала билеты."
+        }
+      ]
+    },
+    {
+      "word": "cast",
+      "ipa": "kɑːst",
+      "pos": "noun",
+      "translations": [
+        "актёрский состав"
+      ],
+      "senses": [
+        {
+          "en": "All the actors in a particular film, programme or play.",
+          "ru": "Все актёры, которые играют в конкретном фильме, передаче или спектакле."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The whole cast came out to take a bow.",
+          "ru": "Весь актёрский состав вышел на поклон."
+        },
+        {
+          "en": "I recognised only one person in the cast.",
+          "ru": "Я узнала только одного актёра из всего состава."
+        }
+      ]
+    },
+    {
+      "word": "scene",
+      "ipa": "siːn",
+      "pos": "noun",
+      "translations": [
+        "сцена",
+        "эпизод"
+      ],
+      "senses": [
+        {
+          "en": "A section of a film, play or story showing one set of events.",
+          "ru": "Часть фильма, пьесы или рассказа, в которой показан отдельный эпизод."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They filmed that rooftop scene in Glasgow.",
+          "ru": "Ту сцену на крыше сняли в Глазго."
+        },
+        {
+          "en": "I missed the opening scene because my phone rang.",
+          "ru": "Я пропустил первую сцену, потому что зазвонил телефон."
+        }
+      ]
+    },
+    {
+      "word": "comedy",
+      "ipa": "ˈkɒmədi",
+      "pos": "noun",
+      "translations": [
+        "комедия"
+      ],
+      "senses": [
+        {
+          "en": "A film, play or programme meant to make people laugh.",
+          "ru": "Фильм, пьеса или передача, цель которых — рассмешить зрителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We picked a light comedy for Friday night.",
+          "ru": "На вечер пятницы мы выбрали лёгкую комедию."
+        },
+        {
+          "en": "I'd forgotten how funny that old comedy was.",
+          "ru": "Я и забыл, какая смешная эта старая комедия."
+        }
+      ]
+    },
+    {
+      "word": "thriller",
+      "ipa": "ˈθrɪlə",
+      "pos": "noun",
+      "translations": [
+        "триллер"
+      ],
+      "senses": [
+        {
+          "en": "An exciting story or film that keeps you worried about what happens next.",
+          "ru": "Захватывающая история или фильм, в которых ждёшь следующего поворота с тревогой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The thriller kept me awake long past midnight.",
+          "ru": "Я зачитался триллером далеко за полночь."
+        },
+        {
+          "en": "We watched a thriller set on a remote island.",
+          "ru": "Мы посмотрели триллер, действие которого происходит на далёком острове."
+        }
+      ]
+    },
+    {
+      "word": "documentary",
+      "ipa": "ˌdɒkjəˈmentəri",
+      "pos": "noun",
+      "translations": [
+        "документальный фильм"
+      ],
+      "senses": [
+        {
+          "en": "A film or programme about real people, events or subjects.",
+          "ru": "Фильм или передача о реальных людях, событиях или явлениях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "That documentary about bees changed how I see my garden.",
+          "ru": "После этого документального фильма о пчёлах я по-другому смотрю на свой сад."
+        },
+        {
+          "en": "The documentary includes footage from the 1960s.",
+          "ru": "В документальном фильме есть кадры шестидесятых годов."
+        }
+      ]
+    },
+    {
+      "word": "gig",
+      "ipa": "ɡɪɡ",
+      "pos": "noun",
+      "translations": [
+        "концерт",
+        "выступление"
+      ],
+      "senses": [
+        {
+          "en": "A live performance, especially by a band or musician.",
+          "ru": "Выступление перед публикой, особенно группы или музыканта."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We caught their first gig in a tiny pub.",
+          "ru": "Мы попали на их первый концерт в крошечном пабе."
+        },
+        {
+          "en": "They're playing a free gig tomorrow night.",
+          "ru": "Завтра вечером они выступают бесплатно."
+        }
+      ]
+    },
+    {
+      "word": "venue",
+      "ipa": "ˈvenjuː",
+      "pos": "noun",
+      "translations": [
+        "площадка",
+        "место проведения"
+      ],
+      "senses": [
+        {
+          "en": "The place where a concert, show or other event happens.",
+          "ru": "Место, где проходит концерт, спектакль или другое мероприятие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This venue only holds about two hundred people.",
+          "ru": "На этой площадке помещается всего около двухсот человек."
+        },
+        {
+          "en": "We walked past the venue without spotting the entrance.",
+          "ru": "Мы прошли мимо концертной площадки и не заметили входа."
+        }
+      ]
+    },
+    {
+      "word": "audience",
+      "ipa": "ˈɔːdiəns",
+      "pos": "noun",
+      "translations": [
+        "публика",
+        "зрители",
+        "аудитория"
+      ],
+      "senses": [
+        {
+          "en": "The people who watch or listen to a performance or programme.",
+          "ru": "Люди, которые смотрят или слушают выступление или передачу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The audience started singing before the band did.",
+          "ru": "Публика запела раньше музыкантов."
+        },
+        {
+          "en": "Only half the audience stayed after the interval.",
+          "ru": "После антракта осталась только половина зрителей."
+        }
+      ]
+    },
+    {
+      "word": "festival",
+      "ipa": "ˈfestɪvəl",
+      "pos": "noun",
+      "translations": [
+        "фестиваль"
+      ],
+      "senses": [
+        {
+          "en": "An organised event with several shows or other activities, often over several days.",
+          "ru": "Мероприятие с несколькими выступлениями или другими событиями, часто на несколько дней."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The festival has two outdoor stages this year.",
+          "ru": "В этом году на фестивале две сцены под открытым небом."
+        },
+        {
+          "en": "We saw four short films at the festival.",
+          "ru": "На фестивале мы посмотрели четыре короткометражки."
+        }
+      ]
+    },
+    {
+      "word": "soundtrack",
+      "ipa": "ˈsaʊndtræk",
+      "pos": "noun",
+      "translations": [
+        "саундтрек",
+        "музыка к фильму"
+      ],
+      "senses": [
+        {
+          "en": "The music heard in a film, programme or game.",
+          "ru": "Музыка, которая звучит в фильме, передаче или игре."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I bought the soundtrack before I saw the film.",
+          "ru": "Я купила саундтрек ещё до просмотра фильма."
+        },
+        {
+          "en": "The soundtrack made that last scene even sadder.",
+          "ru": "Из-за музыки последняя сцена получилась ещё печальнее."
+        }
+      ]
+    },
+    {
+      "word": "playlist",
+      "ipa": "ˈpleɪlɪst",
+      "pos": "noun",
+      "translations": [
+        "плейлист",
+        "подборка песен"
+      ],
+      "senses": [
+        {
+          "en": "A group of songs or videos chosen to play in a particular order.",
+          "ru": "Подборка песен или видео для воспроизведения в определённом порядке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I made a playlist for the drive home.",
+          "ru": "Я собрала плейлист на дорогу домой."
+        },
+        {
+          "en": "The playlist starts with an old soul song.",
+          "ru": "Плейлист начинается со старой песни в стиле соул."
+        }
+      ]
+    },
+    {
+      "word": "album",
+      "ipa": "ˈælbəm",
+      "pos": "noun",
+      "translations": [
+        "музыкальный альбом"
+      ],
+      "senses": [
+        {
+          "en": "A collection of songs or pieces released together.",
+          "ru": "Сборник песен или музыкальных пьес, выпущенных вместе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I listened to the entire album on the train.",
+          "ru": "В поезде я прослушал весь альбом."
+        },
+        {
+          "en": "Their new album comes out next Friday.",
+          "ru": "В следующую пятницу выходит их новый альбом."
+        }
+      ]
+    },
+    {
+      "word": "board game",
+      "ipa": "ˈbɔːd ɡeɪm",
+      "pos": "noun",
+      "translations": [
+        "настольная игра"
+      ],
+      "senses": [
+        {
+          "en": "A game played on a board, often by moving pieces according to rules.",
+          "ru": "Игра на специальном поле, где часто нужно передвигать фишки по правилам."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's take a board game in case it rains.",
+          "ru": "Давай возьмём настольную игру на случай дождя."
+        },
+        {
+          "en": "That board game takes hours to finish.",
+          "ru": "Партия в эту настольную игру занимает несколько часов."
+        }
+      ]
+    },
+    {
+      "word": "puzzle",
+      "ipa": "ˈpʌzəl",
+      "pos": "noun",
+      "translations": [
+        "головоломка",
+        "загадка"
+      ],
+      "senses": [
+        {
+          "en": "A game or problem you solve by thinking carefully.",
+          "ru": "Игра или задача, для решения которой нужно хорошенько подумать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We solved the final puzzle just before closing time.",
+          "ru": "Мы решили последнюю головоломку перед самым закрытием."
+        },
+        {
+          "en": "Today's puzzle has a surprisingly simple answer.",
+          "ru": "У сегодняшней головоломки удивительно простое решение."
+        }
+      ]
+    },
+    {
+      "word": "recommend",
+      "ipa": "ˌrekəˈmend",
+      "pos": "verb",
+      "translations": [
+        "рекомендовать",
+        "советовать"
+      ],
+      "senses": [
+        {
+          "en": "To suggest something because you think another person will enjoy it.",
+          "ru": "Советовать что-либо, потому что, по вашему мнению, это понравится другому человеку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you recommend a funny audiobook for the journey?",
+          "ru": "Можешь посоветовать смешную аудиокнигу в дорогу?"
+        },
+        {
+          "en": "I recommended the series to everyone at work.",
+          "ru": "Я посоветовала сериал всем коллегам."
+        }
+      ]
+    },
+    {
+      "word": "stream",
+      "ipa": "striːm",
+      "pos": "verb",
+      "translations": [
+        "смотреть онлайн",
+        "слушать онлайн",
+        "транслировать"
+      ],
+      "senses": [
+        {
+          "en": "To watch or listen online while the sound or video is being sent.",
+          "ru": "Смотреть или слушать через интернет по мере передачи видео или звука."
+        },
+        {
+          "en": "To broadcast video or audio over the internet.",
+          "ru": "Передавать видео или звук через интернет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can stream the whole series from Monday.",
+          "ru": "С понедельника весь сериал можно смотреть онлайн."
+        },
+        {
+          "en": "The theatre streamed the final performance for free.",
+          "ru": "Театр бесплатно показал последний спектакль в интернете."
+        }
+      ]
+    },
+    {
+      "word": "spoiler",
+      "ipa": "ˈspɔɪlə",
+      "pos": "noun",
+      "translations": [
+        "спойлер"
+      ],
+      "senses": [
+        {
+          "en": "Information that reveals an important surprise in a story before you reach it.",
+          "ru": "Информация, которая заранее раскрывает важный неожиданный поворот сюжета."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I kept off social media to avoid spoilers.",
+          "ru": "Я не заходил в соцсети, чтобы не наткнуться на спойлеры."
+        },
+        {
+          "en": "She gave us a spoiler without realising it.",
+          "ru": "Она случайно раскрыла нам часть сюжета."
+        }
+      ]
+    },
+    {
+      "word": "fiction",
+      "ipa": "ˈfɪkʃən",
+      "pos": "noun",
+      "translations": [
+        "художественная литература",
+        "вымысел"
+      ],
+      "senses": [
+        {
+          "en": "Literature based on stories that writers make up.",
+          "ru": "Литература, основанная на историях, которые придумывают авторы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I read fiction when I want to switch off.",
+          "ru": "Когда хочется отвлечься, я читаю художественную литературу."
+        },
+        {
+          "en": "The library keeps fiction downstairs.",
+          "ru": "В библиотеке художественная литература находится на нижнем этаже."
+        }
+      ]
+    },
+    {
+      "word": "non-fiction",
+      "ipa": "ˌnɒnˈfɪkʃən",
+      "pos": "noun",
+      "translations": [
+        "нехудожественная литература",
+        "нон-фикшен"
+      ],
+      "senses": [
+        {
+          "en": "Writing about real people, events or ideas.",
+          "ru": "Тексты о реальных людях, событиях или идеях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I used to read mostly non-fiction.",
+          "ru": "Раньше я читал в основном нехудожественную литературу."
+        },
+        {
+          "en": "Our book club chose non-fiction for a change.",
+          "ru": "Наш книжный клуб для разнообразия выбрал нон-фикшен."
+        }
+      ]
+    },
+    {
+      "word": "audiobook",
+      "ipa": "ˈɔːdiəʊbʊk",
+      "pos": "noun",
+      "translations": [
+        "аудиокнига"
+      ],
+      "senses": [
+        {
+          "en": "A recording of a book read aloud.",
+          "ru": "Запись книги, прочитанной вслух."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The author reads her own audiobook.",
+          "ru": "Автор сама читает свою аудиокнигу."
+        },
+        {
+          "en": "We listened to an audiobook on the drive to York.",
+          "ru": "По дороге в Йорк мы слушали аудиокнигу."
+        }
+      ]
+    },
+    {
+      "word": "paperback",
+      "ipa": "ˈpeɪpəbæk",
+      "pos": "noun",
+      "translations": [
+        "мягкий переплёт"
+      ],
+      "senses": [
+        {
+          "en": "A book with a thin, flexible cover.",
+          "ru": "Книга с тонкой гибкой обложкой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The paperback comes out in October.",
+          "ru": "Издание в мягкой обложке выходит в октябре."
+        },
+        {
+          "en": "I slipped a paperback into my coat pocket.",
+          "ru": "Я сунула книжку в мягкой обложке в карман пальто."
+        }
+      ]
+    },
+    {
+      "word": "live music",
+      "ipa": "ˌlaɪv ˈmjuːzɪk",
+      "pos": "noun",
+      "translations": [
+        "живая музыка"
+      ],
+      "senses": [
+        {
+          "en": "Music played by people who are performing at that moment.",
+          "ru": "Музыка, которую исполнители играют в данный момент."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is there live music at that pub on Fridays?",
+          "ru": "В том пабе по пятницам бывает живая музыка?"
+        },
+        {
+          "en": "We could hear live music from the courtyard.",
+          "ru": "Со двора доносилась живая музыка."
+        }
+      ]
+    },
+    {
+      "word": "take up a hobby",
+      "ipa": "teɪk ˌʌp ə ˈhɒbi",
+      "pos": "phrase",
+      "translations": [
+        "завести хобби",
+        "найти увлечение"
+      ],
+      "senses": [
+        {
+          "en": "To start doing a new activity regularly for pleasure.",
+          "ru": "Начать регулярно заниматься чем-то новым в своё удовольствие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I wanted to take up a hobby that didn't require screens.",
+          "ru": "Мне хотелось найти хобби, для которого не нужен экран."
+        },
+        {
+          "en": "Did you take up a hobby while you were off work?",
+          "ru": "Ты нашёл новое увлечение, пока не работал?"
+        }
+      ]
+    },
+    {
+      "word": "stage",
+      "ipa": "steɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "сцена",
+        "эстрада"
+      ],
+      "senses": [
+        {
+          "en": "The area where musicians, actors or other performers appear before an audience.",
+          "ru": "Площадка, на которой музыканты, актёры или другие артисты выступают перед зрителями."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We stood close enough to see the whole stage.",
+          "ru": "Мы стояли достаточно близко, чтобы видеть всю сцену."
+        },
+        {
+          "en": "A piano stood at one side of the stage.",
+          "ru": "С краю сцены стояло пианино."
+        }
+      ]
+    },
+    {
+      "word": "exhibition",
+      "ipa": "ˌeksɪˈbɪʃən",
+      "pos": "noun",
+      "translations": [
+        "выставка",
+        "экспозиция"
+      ],
+      "senses": [
+        {
+          "en": "An event where art or other objects are shown to the public.",
+          "ru": "Мероприятие, на котором публике показывают произведения искусства или другие предметы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The photography exhibition closes at the end of March.",
+          "ru": "Фотовыставка закрывается в конце марта."
+        },
+        {
+          "en": "We skipped the permanent collection and saw the new exhibition.",
+          "ru": "Мы пропустили постоянную экспозицию и пошли на новую выставку."
+        }
+      ]
+    },
+    {
+      "word": "screening",
+      "ipa": "ˈskriːnɪŋ",
+      "pos": "noun",
+      "translations": [
+        "кинопоказ",
+        "сеанс"
+      ],
+      "senses": [
+        {
+          "en": "An occasion when a film is shown to an audience.",
+          "ru": "Сеанс, на котором зрителям показывают фильм."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The early screening still has seats near the back.",
+          "ru": "На ранний сеанс ещё есть места в задних рядах."
+        },
+        {
+          "en": "There was an outdoor screening in the park.",
+          "ru": "В парке устроили кинопоказ под открытым небом."
+        }
+      ]
+    },
+    {
+      "word": "premiere",
+      "ipa": "ˈpremieə",
+      "pos": "noun",
+      "translations": [
+        "премьера"
+      ],
+      "senses": [
+        {
+          "en": "The first public showing of a film or other new work.",
+          "ru": "Первый показ фильма или другого нового произведения публике."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The director answered questions after the premiere.",
+          "ru": "После премьеры режиссёр ответил на вопросы."
+        },
+        {
+          "en": "We won two tickets to the London premiere.",
+          "ru": "Мы выиграли два билета на премьеру в Лондоне."
+        }
+      ]
+    },
+    {
+      "word": "sequel",
+      "ipa": "ˈsiːkwəl",
+      "pos": "noun",
+      "translations": [
+        "продолжение",
+        "сиквел"
+      ],
+      "senses": [
+        {
+          "en": "A film, book or game that continues an earlier story.",
+          "ru": "Фильм, книга или игра, которые продолжают уже начатую историю."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sequel takes place ten years later.",
+          "ru": "Действие продолжения разворачивается десять лет спустя."
+        },
+        {
+          "en": "I enjoyed the sequel more than the original.",
+          "ru": "Продолжение мне понравилось больше оригинала."
+        }
+      ]
+    },
+    {
+      "word": "karaoke",
+      "ipa": "ˌkæriˈəʊki",
+      "pos": "noun",
+      "translations": [
+        "караоке"
+      ],
+      "senses": [
+        {
+          "en": "Singing to recorded music, usually while reading the words from a screen.",
+          "ru": "Пение под записанное музыкальное сопровождение, обычно с текстом на экране."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We ended up doing karaoke until midnight.",
+          "ru": "В итоге мы пели караоке до полуночи."
+        },
+        {
+          "en": "It's my turn to choose a karaoke song.",
+          "ru": "Теперь моя очередь выбирать песню для караоке."
+        }
+      ]
+    },
+    {
+      "word": "season finale",
+      "ipa": "ˌsiːzən fɪˈnɑːli",
+      "pos": "noun",
+      "translations": [
+        "финал сезона"
+      ],
+      "senses": [
+        {
+          "en": "The last episode in one group of episodes of a series.",
+          "ru": "Последняя серия в очередном сезоне сериала."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The season finale left several questions unanswered.",
+          "ru": "Финал сезона оставил несколько вопросов без ответа."
+        },
+        {
+          "en": "Can we watch the season finale together tomorrow?",
+          "ru": "Посмотрим завтра последнюю серию сезона вместе?"
+        }
+      ]
+    },
+    {
+      "word": "horror",
+      "ipa": "ˈhɒrə",
+      "pos": "noun",
+      "translations": [
+        "ужасы",
+        "хоррор"
+      ],
+      "senses": [
+        {
+          "en": "A type of story or film made to frighten people.",
+          "ru": "Жанр книг и фильмов, цель которых — напугать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm fine with horror as long as it's not too bloody.",
+          "ru": "Я нормально отношусь к фильмам ужасов, если в них не слишком много крови."
+        },
+        {
+          "en": "The cinema runs a horror night every October.",
+          "ru": "Каждый октябрь в кинотеатре устраивают ночь фильмов ужасов."
+        }
+      ]
+    },
+    {
+      "word": "sitcom",
+      "ipa": "ˈsɪtkɒm",
+      "pos": "noun",
+      "translations": [
+        "ситком",
+        "ситуационная комедия"
+      ],
+      "senses": [
+        {
+          "en": "A funny series in which the same characters get into different situations.",
+          "ru": "Комедийный сериал, в котором одни и те же герои попадают в разные ситуации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We put on a sitcom while making dinner.",
+          "ru": "Пока готовили ужин, мы включили ситком."
+        },
+        {
+          "en": "The whole sitcom takes place in one office.",
+          "ru": "Действие всего ситкома происходит в одном офисе."
+        }
+      ]
+    },
+    {
+      "word": "animation",
+      "ipa": "ˌænɪˈmeɪʃən",
+      "pos": "noun",
+      "translations": [
+        "анимация",
+        "мультфильм"
+      ],
+      "senses": [
+        {
+          "en": "Moving images made from drawings, models or computer graphics.",
+          "ru": "Движущиеся изображения, созданные из рисунков, моделей или компьютерной графики."
+        },
+        {
+          "en": "A film made with moving drawings, models or computer images.",
+          "ru": "Фильм из движущихся рисунков, моделей или компьютерных изображений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The opening animation was made with paper cut-outs.",
+          "ru": "Анимацию в начале сделали из бумажных вырезок."
+        },
+        {
+          "en": "The festival opened with a short animation about a fox.",
+          "ru": "Фестиваль открылся коротким мультфильмом о лисе."
+        }
+      ]
+    },
+    {
+      "word": "remake",
+      "ipa": "ˈriːmeɪk",
+      "pos": "noun",
+      "translations": [
+        "ремейк",
+        "новая версия"
+      ],
+      "senses": [
+        {
+          "en": "A new version of a film or programme made before.",
+          "ru": "Новая версия ранее снятого фильма или передачи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The remake gives the story a different ending.",
+          "ru": "В ремейке у истории другой финал."
+        },
+        {
+          "en": "My dad refused to watch the remake.",
+          "ru": "Папа отказался смотреть ремейк."
+        }
+      ]
+    },
+    {
+      "word": "dubbed",
+      "ipa": "dʌbd",
+      "pos": "adj",
+      "translations": [
+        "дублированный"
+      ],
+      "senses": [
+        {
+          "en": "With the original spoken words replaced by voices in another language.",
+          "ru": "С заменой оригинальной речи голосами на другом языке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We accidentally rented the dubbed version.",
+          "ru": "Мы случайно взяли напрокат дублированную версию."
+        },
+        {
+          "en": "Is this film dubbed into English?",
+          "ru": "Этот фильм дублирован на английский?"
+        }
+      ]
+    },
+    {
+      "word": "binge-watch",
+      "ipa": "ˈbɪndʒ wɒtʃ",
+      "pos": "verb",
+      "translations": [
+        "смотреть запоем",
+        "смотреть серии подряд"
+      ],
+      "senses": [
+        {
+          "en": "To watch many episodes of a series in one sitting.",
+          "ru": "Смотреть много серий подряд за один раз."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We binge-watched the series during a rainy weekend.",
+          "ru": "В дождливые выходные мы запоем посмотрели весь сериал."
+        },
+        {
+          "en": "I'd rather watch slowly than binge-watch the whole thing.",
+          "ru": "Я лучше растяну удовольствие, чем посмотрю всё залпом."
+        }
+      ]
+    },
+    {
+      "word": "performer",
+      "ipa": "pəˈfɔːmə",
+      "pos": "noun",
+      "translations": [
+        "исполнитель",
+        "артист"
+      ],
+      "senses": [
+        {
+          "en": "Someone who entertains an audience, for example by singing, dancing or acting.",
+          "ru": "Человек, который выступает перед публикой, например поёт, танцует или играет роль."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The youngest performer sang without a microphone.",
+          "ru": "Самая юная исполнительница пела без микрофона."
+        },
+        {
+          "en": "All the performers returned for the final song.",
+          "ru": "На заключительную песню вернулись все исполнители."
+        }
+      ]
+    },
+    {
+      "word": "headline",
+      "ipa": "ˈhedlaɪn",
+      "pos": "verb",
+      "translations": [
+        "быть хедлайнером",
+        "возглавлять программу"
+      ],
+      "senses": [
+        {
+          "en": "To be the main performer at a concert, festival or other show.",
+          "ru": "Быть главным исполнителем на концерте, фестивале или другом шоу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A local band will headline the festival this year.",
+          "ru": "В этом году хедлайнером фестиваля станет местная группа."
+        },
+        {
+          "en": "She headlined two nights at the same venue.",
+          "ru": "Она была главной исполнительницей два вечера подряд на одной площадке."
+        }
+      ]
+    },
+    {
+      "word": "encore",
+      "ipa": "ˈɒŋkɔː",
+      "pos": "noun",
+      "translations": [
+        "номер на бис",
+        "выход на бис"
+      ],
+      "senses": [
+        {
+          "en": "An extra song or piece played after the audience asks for more.",
+          "ru": "Дополнительная песня или пьеса, которую исполняют по просьбе публики."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They saved their biggest hit for the encore.",
+          "ru": "Свой главный хит они приберегли на бис."
+        },
+        {
+          "en": "We stayed for the encore and missed the bus.",
+          "ru": "Мы остались послушать номер на бис и пропустили автобус."
+        }
+      ]
+    },
+    {
+      "word": "applause",
+      "ipa": "əˈplɔːz",
+      "pos": "noun",
+      "translations": [
+        "аплодисменты",
+        "овации"
+      ],
+      "senses": [
+        {
+          "en": "The sound of people clapping to show that they enjoyed something.",
+          "ru": "Хлопки в ладоши, которыми зрители выражают своё одобрение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The applause continued after the lights came up.",
+          "ru": "Свет уже включили, а аплодисменты всё не стихали."
+        },
+        {
+          "en": "She smiled when she heard the applause.",
+          "ru": "Услышав аплодисменты, она улыбнулась."
+        }
+      ]
+    },
+    {
+      "word": "clap",
+      "ipa": "klæp",
+      "pos": "verb",
+      "translations": [
+        "хлопать",
+        "аплодировать"
+      ],
+      "senses": [
+        {
+          "en": "To hit your hands together, often to show you enjoyed a performance.",
+          "ru": "Хлопать в ладоши, часто в знак того, что выступление понравилось."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Everyone clapped when the drummer finished her solo.",
+          "ru": "Когда барабанщица закончила соло, все зааплодировали."
+        },
+        {
+          "en": "The children began to clap along with the song.",
+          "ru": "Дети начали хлопать в такт песне."
+        }
+      ]
+    },
+    {
+      "word": "rehearsal",
+      "ipa": "rɪˈhɜːsəl",
+      "pos": "noun",
+      "translations": [
+        "репетиция",
+        "прогон"
+      ],
+      "senses": [
+        {
+          "en": "A practice session before a play, concert or other performance.",
+          "ru": "Подготовительное занятие перед спектаклем, концертом или другим выступлением."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The band moved rehearsal to Thursday.",
+          "ru": "Группа перенесла репетицию на четверг."
+        },
+        {
+          "en": "We finally got the ending right at rehearsal.",
+          "ru": "На репетиции у нас наконец получился финал."
+        }
+      ]
+    },
+    {
+      "word": "setlist",
+      "ipa": "ˈsetlɪst",
+      "pos": "noun",
+      "translations": [
+        "список песен",
+        "программа выступления"
+      ],
+      "senses": [
+        {
+          "en": "A list of songs a musician plans to play in a particular order.",
+          "ru": "Список песен в порядке, в котором музыкант собирается их исполнить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Someone posted last night's setlist on the band's page.",
+          "ru": "Кто-то выложил список песен со вчерашнего концерта на странице группы."
+        },
+        {
+          "en": "My favourite song wasn't on the setlist.",
+          "ru": "Моей любимой песни не было в программе."
+        }
+      ]
+    },
+    {
+      "word": "acoustic",
+      "ipa": "əˈkuːstɪk",
+      "pos": "adj",
+      "translations": [
+        "акустический"
+      ],
+      "senses": [
+        {
+          "en": "Played on instruments that produce sound without needing electricity.",
+          "ru": "Исполняемый на инструментах, которым не нужно электричество для извлечения звука."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They ended the concert with an acoustic set.",
+          "ru": "Они завершили концерт акустической программой."
+        },
+        {
+          "en": "I prefer the acoustic version of that song.",
+          "ru": "Мне больше нравится акустическая версия этой песни."
+        }
+      ]
+    },
+    {
+      "word": "instrument",
+      "ipa": "ˈɪnstrəmənt",
+      "pos": "noun",
+      "translations": [
+        "музыкальный инструмент"
+      ],
+      "senses": [
+        {
+          "en": "An object designed for making music.",
+          "ru": "Предмет, предназначенный для исполнения музыки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It's never too late to learn an instrument.",
+          "ru": "Научиться играть на музыкальном инструменте никогда не поздно."
+        },
+        {
+          "en": "Three musicians swapped instruments halfway through the concert.",
+          "ru": "В середине концерта трое музыкантов поменялись инструментами."
+        }
+      ]
+    },
+    {
+      "word": "lyrics",
+      "ipa": "ˈlɪrɪks",
+      "pos": "noun",
+      "translations": [
+        "текст песни",
+        "слова песни"
+      ],
+      "senses": [
+        {
+          "en": "The words people sing in a song.",
+          "ru": "Слова, которые поют в песне."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I knew the melody but kept forgetting the lyrics.",
+          "ru": "Я знала мелодию, но всё время забывала слова."
+        },
+        {
+          "en": "She writes lyrics on the bus home.",
+          "ru": "Она пишет тексты песен в автобусе по дороге домой."
+        }
+      ]
+    },
+    {
+      "word": "chorus",
+      "ipa": "ˈkɔːrəs",
+      "pos": "noun",
+      "translations": [
+        "припев"
+      ],
+      "senses": [
+        {
+          "en": "The part of a song that repeats after the verses.",
+          "ru": "Часть песни, которая повторяется после куплетов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The crowd joined in for the chorus.",
+          "ru": "На припеве зрители начали подпевать."
+        },
+        {
+          "en": "We could only remember the chorus.",
+          "ru": "Мы смогли вспомнить только припев."
+        }
+      ]
+    },
+    {
+      "word": "duet",
+      "ipa": "djuˈet",
+      "pos": "noun",
+      "translations": [
+        "дуэт"
+      ],
+      "senses": [
+        {
+          "en": "A piece of music for two singers or players.",
+          "ru": "Музыкальное произведение для двух певцов или музыкантов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My brother and I sang a duet at the concert.",
+          "ru": "Мы с братом спели дуэтом на концерте."
+        },
+        {
+          "en": "The piano duet sounded better at a slower pace.",
+          "ru": "Фортепианный дуэт лучше звучал в более медленном темпе."
+        }
+      ]
+    },
+    {
+      "word": "opening act",
+      "ipa": "ˈəʊpənɪŋ ækt",
+      "pos": "noun",
+      "translations": [
+        "артист на разогреве",
+        "группа на разогреве"
+      ],
+      "senses": [
+        {
+          "en": "The performer or group on stage before the main act.",
+          "ru": "Артист или группа, которые выходят на сцену перед основным исполнителем."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I liked the opening act more than the main band.",
+          "ru": "Группа на разогреве понравилась мне больше основной."
+        },
+        {
+          "en": "We got there too late for the opening act.",
+          "ru": "Мы пришли слишком поздно и пропустили разогрев."
+        }
+      ]
+    },
+    {
+      "word": "standing ovation",
+      "ipa": "ˌstændɪŋ əʊˈveɪʃən",
+      "pos": "noun",
+      "translations": [
+        "овация стоя"
+      ],
+      "senses": [
+        {
+          "en": "A show of approval when the audience stands up and claps.",
+          "ru": "Выражение восторга, когда зрители встают и аплодируют."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cast received a standing ovation on opening night.",
+          "ru": "На премьере публика стоя аплодировала актёрам."
+        },
+        {
+          "en": "Even Gran joined the standing ovation.",
+          "ru": "Даже бабушка встала и зааплодировала вместе со всеми."
+        }
+      ]
+    },
+    {
+      "word": "go on stage",
+      "ipa": "ɡəʊ ɒn ˈsteɪdʒ",
+      "pos": "phrase",
+      "translations": [
+        "выходить на сцену"
+      ],
+      "senses": [
+        {
+          "en": "To step in front of an audience where you are about to perform.",
+          "ru": "Выходить перед публикой, чтобы начать выступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We go on stage straight after the interval.",
+          "ru": "Мы выходим на сцену сразу после антракта."
+        },
+        {
+          "en": "I get nervous just before I go on stage.",
+          "ru": "Я нервничаю прямо перед выходом на сцену."
+        }
+      ]
+    },
+    {
+      "word": "play by ear",
+      "ipa": "pleɪ baɪ ˈɪə",
+      "pos": "phrase",
+      "translations": [
+        "играть на слух",
+        "подбирать на слух"
+      ],
+      "senses": [
+        {
+          "en": "To play music from what you hear without reading the notes.",
+          "ru": "Играть музыку по слуху, не читая нот."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Grandad can play by ear on the piano.",
+          "ru": "Дедушка умеет играть на пианино на слух."
+        },
+        {
+          "en": "I had to play by ear because I'd lost the music.",
+          "ru": "Мне пришлось играть на слух, потому что я потеряла ноты."
+        }
+      ]
+    },
+    {
+      "word": "hardback",
+      "ipa": "ˈhɑːdbæk",
+      "pos": "noun",
+      "translations": [
+        "твёрдый переплёт"
+      ],
+      "senses": [
+        {
+          "en": "A book with a hard cover that does not easily bend.",
+          "ru": "Книга с жёсткой обложкой, которая почти не гнётся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I bought the hardback as a present for Mum.",
+          "ru": "Я купил книгу в твёрдом переплёте в подарок маме."
+        },
+        {
+          "en": "This hardback won't fit on the shelf.",
+          "ru": "Эта книга в твёрдом переплёте не помещается на полку."
+        }
+      ]
+    },
+    {
+      "word": "e-book",
+      "ipa": "ˈiː bʊk",
+      "pos": "noun",
+      "translations": [
+        "электронная книга"
+      ],
+      "senses": [
+        {
+          "en": "A book in a digital form that you read on a screen.",
+          "ru": "Книга в цифровом формате, которую читают с экрана."
+        }
+      ],
+      "examples": [
+        {
+          "en": "With an e-book, I can make the text bigger.",
+          "ru": "В электронной книге я могу увеличить шрифт."
+        },
+        {
+          "en": "The library lends e-books as well as printed copies.",
+          "ru": "В библиотеке можно брать и электронные, и печатные книги."
+        }
+      ]
+    },
+    {
+      "word": "short story",
+      "ipa": "ˌʃɔːt ˈstɔːri",
+      "pos": "noun",
+      "translations": [
+        "рассказ",
+        "новелла"
+      ],
+      "senses": [
+        {
+          "en": "A piece of fiction much shorter than a novel.",
+          "ru": "Художественное произведение, которое значительно короче романа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I read a short story while waiting for the bus.",
+          "ru": "Пока ждала автобус, я прочитала рассказ."
+        },
+        {
+          "en": "Her first short story appeared in a literary magazine.",
+          "ru": "Её первый рассказ вышел в литературном журнале."
+        }
+      ]
+    },
+    {
+      "word": "narrator",
+      "ipa": "nəˈreɪtə",
+      "pos": "noun",
+      "translations": [
+        "рассказчик",
+        "закадровый голос"
+      ],
+      "senses": [
+        {
+          "en": "The person or voice telling the story in a book, film or show.",
+          "ru": "Человек или голос, который ведёт повествование в книге, фильме или передаче."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The narrator is a child who misunderstands the adults.",
+          "ru": "Рассказчик — ребёнок, который неправильно понимает взрослых."
+        },
+        {
+          "en": "The narrator speaks only at the start of the film.",
+          "ru": "Закадровый голос звучит только в начале фильма."
+        }
+      ]
+    },
+    {
+      "word": "reread",
+      "ipa": "ˌriːˈriːd",
+      "pos": "verb",
+      "translations": [
+        "перечитывать"
+      ],
+      "senses": [
+        {
+          "en": "To read something again after you have already read it.",
+          "ru": "Читать заново то, что уже было прочитано."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I often reread that novel in winter.",
+          "ru": "Зимой я часто перечитываю этот роман."
+        },
+        {
+          "en": "You might want to reread the last page.",
+          "ru": "Возможно, тебе стоит перечитать последнюю страницу."
+        }
+      ]
+    },
+    {
+      "word": "biography",
+      "ipa": "baɪˈɒɡrəfi",
+      "pos": "noun",
+      "translations": [
+        "биография",
+        "жизнеописание"
+      ],
+      "senses": [
+        {
+          "en": "The story of a person's life written by someone else.",
+          "ru": "История жизни человека, написанная другим человеком."
+        }
+      ],
+      "examples": [
+        {
+          "en": "His biography of the singer won a prize.",
+          "ru": "Его биография певицы получила премию."
+        },
+        {
+          "en": "I bought a biography of the actor who played Hamlet.",
+          "ru": "Я купила биографию актёра, сыгравшего Гамлета."
+        }
+      ]
+    },
+    {
+      "word": "memoir",
+      "ipa": "ˈmemwɑː",
+      "pos": "noun",
+      "translations": [
+        "мемуары",
+        "воспоминания"
+      ],
+      "senses": [
+        {
+          "en": "A book in which someone writes about their own experiences.",
+          "ru": "Книга, в которой человек рассказывает о собственном жизненном опыте."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her memoir describes growing up above a theatre.",
+          "ru": "В мемуарах она рассказывает о детстве в квартире над театром."
+        },
+        {
+          "en": "I finished the memoir in one evening.",
+          "ru": "Я прочитал мемуары за один вечер."
+        }
+      ]
+    },
+    {
+      "word": "poetry",
+      "ipa": "ˈpəʊətri",
+      "pos": "noun",
+      "translations": [
+        "поэзия",
+        "стихи"
+      ],
+      "senses": [
+        {
+          "en": "Writing that uses sound, rhythm and carefully chosen words to express ideas or feelings.",
+          "ru": "Тексты, в которых мысли и чувства передают через звучание, ритм и тщательно подобранные слова."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We went to a poetry reading at the bookshop.",
+          "ru": "Мы сходили на чтение стихов в книжном магазине."
+        },
+        {
+          "en": "She started writing poetry during lockdown.",
+          "ru": "Она начала писать стихи во время карантина."
+        }
+      ]
+    },
+    {
+      "word": "poem",
+      "ipa": "ˈpəʊɪm",
+      "pos": "noun",
+      "translations": [
+        "стихотворение",
+        "стих"
+      ],
+      "senses": [
+        {
+          "en": "A piece of writing in lines, often with a particular rhythm.",
+          "ru": "Произведение, разбитое на строки, часто с определённым ритмом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He read a poem at the end of the show.",
+          "ru": "В конце выступления он прочитал стихотворение."
+        },
+        {
+          "en": "Can you recite the whole poem from memory?",
+          "ru": "Ты можешь прочитать всё стихотворение наизусть?"
+        }
+      ]
+    },
+    {
+      "word": "detective story",
+      "ipa": "dɪˈtektɪv ˌstɔːri",
+      "pos": "noun",
+      "translations": [
+        "детектив",
+        "детективный рассказ"
+      ],
+      "senses": [
+        {
+          "en": "A story in which someone tries to find out who committed a crime.",
+          "ru": "История, в которой кто-то пытается выяснить, кто совершил преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I always guess wrong in a detective story.",
+          "ru": "В детективах я никогда не угадываю, кто преступник."
+        },
+        {
+          "en": "The detective story begins with a missing painting.",
+          "ru": "Детектив начинается с исчезновения картины."
+        }
+      ]
+    },
+    {
+      "word": "bestseller",
+      "ipa": "ˌbestˈselə",
+      "pos": "noun",
+      "translations": [
+        "бестселлер",
+        "хит продаж"
+      ],
+      "senses": [
+        {
+          "en": "A book that sells many more copies than most other books.",
+          "ru": "Книга, которая продаётся гораздо лучше большинства других."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her debut became a bestseller within a month.",
+          "ru": "Её первая книга стала бестселлером за месяц."
+        },
+        {
+          "en": "The bookshop has a whole shelf for bestsellers.",
+          "ru": "В книжном магазине бестселлерам отведена целая полка."
+        }
+      ]
+    },
+    {
+      "word": "blurb",
+      "ipa": "blɜːb",
+      "pos": "noun",
+      "translations": [
+        "аннотация"
+      ],
+      "senses": [
+        {
+          "en": "A short description on a book or its sales page to interest readers.",
+          "ru": "Краткое описание на книге или странице продажи, которое должно заинтересовать читателей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The blurb made it sound like a comedy.",
+          "ru": "По аннотации казалось, что это комедия."
+        },
+        {
+          "en": "I bought it without even reading the blurb.",
+          "ru": "Я купила книгу, даже не прочитав аннотацию."
+        }
+      ]
+    },
+    {
+      "word": "publisher",
+      "ipa": "ˈpʌblɪʃə",
+      "pos": "noun",
+      "translations": [
+        "издательство",
+        "издатель"
+      ],
+      "senses": [
+        {
+          "en": "A person or company that makes books available to buy or read.",
+          "ru": "Человек или компания, выпускающие книги для продажи или чтения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The publisher brought out a larger-print edition.",
+          "ru": "Издательство выпустило издание с более крупным шрифтом."
+        },
+        {
+          "en": "She signed copies at the publisher's book launch.",
+          "ru": "Она подписывала экземпляры на презентации, устроенной издательством."
+        }
+      ]
+    },
+    {
+      "word": "bookshop",
+      "ipa": "ˈbʊkʃɒp",
+      "pos": "noun",
+      "translations": [
+        "книжный магазин"
+      ],
+      "senses": [
+        {
+          "en": "A shop that sells books.",
+          "ru": "Магазин, в котором продают книги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's a used bookshop behind the theatre.",
+          "ru": "За театром есть букинистический магазин."
+        },
+        {
+          "en": "We spent an hour in the bookshop after lunch.",
+          "ru": "После обеда мы провели час в книжном магазине."
+        }
+      ]
+    },
+    {
+      "word": "bookmark a page",
+      "ipa": "ˈbʊkmɑːk ə peɪdʒ",
+      "pos": "phrase",
+      "translations": [
+        "отметить страницу закладкой"
+      ],
+      "senses": [
+        {
+          "en": "To mark a page so you can find it again easily.",
+          "ru": "Отмечать страницу, чтобы потом легко к ней вернуться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can bookmark a page by tapping the corner.",
+          "ru": "Страницу можно отметить закладкой, нажав на уголок."
+        },
+        {
+          "en": "I sometimes bookmark a page to share a favourite quote.",
+          "ru": "Иногда я отмечаю страницу закладкой, чтобы поделиться любимой цитатой."
+        }
+      ]
+    },
+    {
+      "word": "library card",
+      "ipa": "ˈlaɪbrəri kɑːd",
+      "pos": "noun",
+      "translations": [
+        "читательский билет"
+      ],
+      "senses": [
+        {
+          "en": "A card that identifies you as someone who can borrow from a library.",
+          "ru": "Документ, по которому вам выдают книги в библиотеке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I renew my library card online?",
+          "ru": "Можно продлить читательский билет через интернет?"
+        },
+        {
+          "en": "I used my library card to borrow an audiobook.",
+          "ru": "Я взяла аудиокнигу по читательскому билету."
+        }
+      ]
+    },
+    {
+      "word": "book club",
+      "ipa": "ˈbʊk klʌb",
+      "pos": "noun",
+      "translations": [
+        "книжный клуб"
+      ],
+      "senses": [
+        {
+          "en": "A group that meets to talk about books its members have read.",
+          "ru": "Группа людей, которые встречаются, чтобы обсудить прочитанные книги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our book club meets on the first Tuesday.",
+          "ru": "Наш книжный клуб собирается в первый вторник месяца."
+        },
+        {
+          "en": "I joined a book club to read more widely.",
+          "ru": "Я вступила в книжный клуб, чтобы читать более разнообразные книги."
+        }
+      ]
+    },
+    {
+      "word": "page-turner",
+      "ipa": "ˈpeɪdʒ tɜːnə",
+      "pos": "noun",
+      "translations": [
+        "захватывающая книга",
+        "увлекательный роман"
+      ],
+      "senses": [
+        {
+          "en": "A book that makes you want to keep reading to see what happens.",
+          "ru": "Книга, от которой трудно оторваться, потому что хочется узнать, что будет дальше."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It looked boring, but it was a real page-turner.",
+          "ru": "На вид книга казалась скучной, но от неё было не оторваться."
+        },
+        {
+          "en": "I wanted a page-turner for the long train journey.",
+          "ru": "В долгую поездку на поезде мне хотелось взять увлекательную книгу."
+        }
+      ]
+    },
+    {
+      "word": "gripping",
+      "ipa": "ˈɡrɪpɪŋ",
+      "pos": "adj",
+      "translations": [
+        "захватывающий",
+        "увлекательный"
+      ],
+      "senses": [
+        {
+          "en": "So interesting or exciting that you give it all your attention.",
+          "ru": "Настолько интересный или захватывающий, что вы полностью на нём сосредоточены."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It's a gripping novel about two missing sisters.",
+          "ru": "Это захватывающий роман о двух пропавших сёстрах."
+        },
+        {
+          "en": "I found the opening scene particularly gripping.",
+          "ru": "Особенно меня захватила первая сцена."
+        }
+      ]
+    },
+    {
+      "word": "pastime",
+      "ipa": "ˈpɑːstaɪm",
+      "pos": "noun",
+      "translations": [
+        "занятие на досуге",
+        "развлечение"
+      ],
+      "senses": [
+        {
+          "en": "Something you enjoy doing in your free time.",
+          "ru": "Занятие, которым вы с удовольствием занимаетесь в свободное время."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Crosswords are my favourite pastime on long train rides.",
+          "ru": "В долгих поездках на поезде я больше всего люблю разгадывать кроссворды."
+        },
+        {
+          "en": "Painting became a regular pastime after I retired.",
+          "ru": "После выхода на пенсию я стала регулярно рисовать."
+        }
+      ]
+    },
+    {
+      "word": "jigsaw",
+      "ipa": "ˈdʒɪɡsɔː",
+      "pos": "noun",
+      "translations": [
+        "пазл",
+        "мозаика"
+      ],
+      "senses": [
+        {
+          "en": "A puzzle in which small pieces fit together to make a picture.",
+          "ru": "Головоломка, в которой картинку собирают из маленьких деталей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We finished the jigsaw except for one missing piece.",
+          "ru": "Мы собрали пазл, только одной детали не хватало."
+        },
+        {
+          "en": "A thousand-piece jigsaw covered the kitchen table.",
+          "ru": "Пазл на тысячу деталей занял весь кухонный стол."
+        }
+      ]
+    },
+    {
+      "word": "crossword",
+      "ipa": "ˈkrɒswɜːd",
+      "pos": "noun",
+      "translations": [
+        "кроссворд"
+      ],
+      "senses": [
+        {
+          "en": "A puzzle where answers to clues fit into rows and columns of squares.",
+          "ru": "Головоломка, где ответы на подсказки вписывают в клетки по горизонтали и вертикали."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I do the crossword with my morning coffee.",
+          "ru": "За утренним кофе я разгадываю кроссворд."
+        },
+        {
+          "en": "This crossword has three clues I can't work out.",
+          "ru": "В этом кроссворде я не могу разгадать три слова."
+        }
+      ]
+    },
+    {
+      "word": "quiz",
+      "ipa": "kwɪz",
+      "pos": "noun",
+      "translations": [
+        "викторина",
+        "квиз"
+      ],
+      "senses": [
+        {
+          "en": "A game in which people answer questions, often to win points.",
+          "ru": "Игра, в которой отвечают на вопросы, часто за баллы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The pub quiz starts at eight on Wednesdays.",
+          "ru": "По средам викторина в пабе начинается в восемь."
+        },
+        {
+          "en": "Our team won the music quiz by one point.",
+          "ru": "Наша команда выиграла музыкальную викторину с перевесом в одно очко."
+        }
+      ]
+    },
+    {
+      "word": "sketch",
+      "ipa": "sketʃ",
+      "pos": "verb",
+      "translations": [
+        "делать набросок",
+        "зарисовывать"
+      ],
+      "senses": [
+        {
+          "en": "To draw something quickly without showing every detail.",
+          "ru": "Быстро рисовать что-либо, не прорисовывая все детали."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We sat by the river to sketch the boats.",
+          "ru": "Мы сели у реки, чтобы зарисовать лодки."
+        },
+        {
+          "en": "I sketched the singer on the back of my ticket.",
+          "ru": "Я набросала портрет певицы на обороте билета."
+        }
+      ]
+    },
+    {
+      "word": "watercolour",
+      "ipa": "ˈwɔːtəkʌlə",
+      "pos": "noun",
+      "translations": [
+        "акварель"
+      ],
+      "senses": [
+        {
+          "en": "A paint mixed with water, or a picture made with it.",
+          "ru": "Краска, которую смешивают с водой, или картина, написанная такой краской."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She's taking a watercolour class on Saturdays.",
+          "ru": "По субботам она ходит на занятия по акварели."
+        },
+        {
+          "en": "I hung a small watercolour above the piano.",
+          "ru": "Я повесила небольшую акварель над пианино."
+        }
+      ]
+    },
+    {
+      "word": "knitting",
+      "ipa": "ˈnɪtɪŋ",
+      "pos": "noun",
+      "translations": [
+        "вязание спицами",
+        "вязание"
+      ],
+      "senses": [
+        {
+          "en": "Making clothes or other things using yarn and long needles.",
+          "ru": "Изготовление одежды или других вещей из пряжи с помощью спиц."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I took my knitting to the book club.",
+          "ru": "Я взяла вязание с собой в книжный клуб."
+        },
+        {
+          "en": "Knitting helps me relax while I listen to music.",
+          "ru": "Вязание помогает мне расслабиться, пока я слушаю музыку."
+        }
+      ]
+    },
+    {
+      "word": "crochet",
+      "ipa": "ˈkrəʊʃeɪ",
+      "pos": "noun",
+      "translations": [
+        "вязание крючком"
+      ],
+      "senses": [
+        {
+          "en": "Making cloth or shapes by pulling yarn through loops with a hook.",
+          "ru": "Создание полотна или фигурок с помощью крючка, которым протягивают нить через петли."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My aunt taught me crochet over the holidays.",
+          "ru": "На каникулах тётя научила меня вязать крючком."
+        },
+        {
+          "en": "We started a crochet group at the library.",
+          "ru": "Мы организовали кружок вязания крючком в библиотеке."
+        }
+      ]
+    },
+    {
+      "word": "pottery",
+      "ipa": "ˈpɒtəri",
+      "pos": "noun",
+      "translations": [
+        "гончарное дело",
+        "керамика"
+      ],
+      "senses": [
+        {
+          "en": "Making bowls, cups or other objects from clay.",
+          "ru": "Изготовление мисок, чашек и других предметов из глины."
+        },
+        {
+          "en": "Pots and other objects made from clay and hardened by heat.",
+          "ru": "Горшки и другие изделия из обожжённой глины."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We're trying pottery at the community centre tonight.",
+          "ru": "Сегодня вечером мы пробуем себя в гончарном деле в районном центре."
+        },
+        {
+          "en": "The museum displays pottery from the local area.",
+          "ru": "В музее выставлена местная керамика."
+        }
+      ]
+    },
+    {
+      "word": "scrapbook",
+      "ipa": "ˈskræpbʊk",
+      "pos": "noun",
+      "translations": [
+        "альбом для вырезок",
+        "альбом с вырезками"
+      ],
+      "senses": [
+        {
+          "en": "A book in which you keep photos, tickets or other things you collect.",
+          "ru": "Альбом, в котором хранят снимки, билеты и другие памятные вещи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I stuck our concert tickets into the scrapbook.",
+          "ru": "Я вклеила билеты с концерта в памятный альбом."
+        },
+        {
+          "en": "Her scrapbook is full of postcards and old photos.",
+          "ru": "В её альбоме полно открыток и старых фотографий."
+        }
+      ]
+    },
+    {
+      "word": "photography",
+      "ipa": "fəˈtɒɡrəfi",
+      "pos": "noun",
+      "translations": [
+        "фотография",
+        "фотосъёмка"
+      ],
+      "senses": [
+        {
+          "en": "The activity or art of taking photographs.",
+          "ru": "Съёмка фотографий как занятие или вид искусства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I got into photography on a trip to Wales.",
+          "ru": "Я увлеклась фотографией во время поездки в Уэльс."
+        },
+        {
+          "en": "His photography club meets at the park on Sundays.",
+          "ru": "Его фотоклуб собирается в парке по воскресеньям."
+        }
+      ]
+    },
+    {
+      "word": "model kit",
+      "ipa": "ˈmɒdəl kɪt",
+      "pos": "noun",
+      "translations": [
+        "сборная модель",
+        "набор для моделирования"
+      ],
+      "senses": [
+        {
+          "en": "A set of parts for building a small copy of something.",
+          "ru": "Набор деталей для сборки уменьшенной копии чего-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The model kit came with paints and a brush.",
+          "ru": "В комплекте со сборной моделью шли краски и кисть."
+        },
+        {
+          "en": "I spent Sunday building a model kit with my niece.",
+          "ru": "В воскресенье мы с племянницей собирали модель."
+        }
+      ]
+    },
+    {
+      "word": "paint by numbers",
+      "ipa": "peɪnt baɪ ˈnʌmbəz",
+      "pos": "phrase",
+      "translations": [
+        "рисовать по номерам"
+      ],
+      "senses": [
+        {
+          "en": "To fill numbered areas of a picture with the matching colours.",
+          "ru": "Закрашивать пронумерованные участки рисунка соответствующими цветами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We learnt to paint by numbers during a rainy holiday.",
+          "ru": "На дождливых каникулах мы научились рисовать по номерам."
+        },
+        {
+          "en": "I paint by numbers when I need a quiet evening.",
+          "ru": "Когда хочется тихого вечера, я рисую по номерам."
+        }
+      ]
+    },
+    {
+      "word": "improvise",
+      "ipa": "ˈɪmprəvaɪz",
+      "pos": "verb",
+      "translations": [
+        "импровизировать"
+      ],
+      "senses": [
+        {
+          "en": "To invent music, words or actions as you perform.",
+          "ru": "Придумывать музыку, реплики или действия прямо во время выступления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The guitarist improvised for nearly five minutes.",
+          "ru": "Гитарист импровизировал почти пять минут."
+        },
+        {
+          "en": "We had to improvise when Tom forgot his lines.",
+          "ru": "Нам пришлось импровизировать, когда Том забыл свои реплики."
+        }
+      ]
+    },
+    {
+      "word": "read aloud",
+      "ipa": "riːd əˈlaʊd",
+      "pos": "phrase",
+      "translations": [
+        "читать вслух"
+      ],
+      "senses": [
+        {
+          "en": "To say the words of a text so someone can hear them.",
+          "ru": "Произносить слова текста так, чтобы их было слышно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We take turns to read aloud at our book club.",
+          "ru": "В книжном клубе мы по очереди читаем вслух."
+        },
+        {
+          "en": "The poems sound better when you read aloud.",
+          "ru": "Стихи звучат лучше, когда их читаешь вслух."
+        }
+      ]
+    },
+    {
+      "word": "dress up",
+      "ipa": "dres ˈʌp",
+      "pos": "phrase",
+      "translations": [
+        "наряжаться",
+        "переодеваться в костюм"
+      ],
+      "senses": [
+        {
+          "en": "To wear a costume or put on smart clothes for a special occasion.",
+          "ru": "Надевать костюм персонажа или нарядную одежду для особого случая."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fans often dress up as characters from the film.",
+          "ru": "Поклонники часто наряжаются героями фильма."
+        },
+        {
+          "en": "Do people dress up for opening night at that theatre?",
+          "ru": "На премьеру в этом театре принято наряжаться?"
+        }
+      ]
+    },
+    {
+      "word": "put on a show",
+      "ipa": "pʊt ˌɒn ə ˈʃəʊ",
+      "pos": "phrase",
+      "translations": [
+        "устроить представление",
+        "поставить спектакль"
+      ],
+      "senses": [
+        {
+          "en": "To arrange and give a performance for an audience.",
+          "ru": "Организовать и провести выступление для зрителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our drama group will put on a show in June.",
+          "ru": "Наш театральный кружок покажет спектакль в июне."
+        },
+        {
+          "en": "We decided to put on a show in the village hall.",
+          "ru": "Мы решили устроить представление в сельском клубе."
+        }
+      ]
+    },
+    {
+      "word": "get hooked on",
+      "ipa": "ɡet ˈhʊkt ɒn",
+      "pos": "phrase",
+      "translations": [
+        "сильно увлечься",
+        "подсесть на что-либо"
+      ],
+      "senses": [
+        {
+          "en": "To start enjoying something so much that you keep doing it.",
+          "ru": "Так увлечься чем-либо, что хочется продолжать этим заниматься."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It's easy to get hooked on that series.",
+          "ru": "На этот сериал легко подсесть."
+        },
+        {
+          "en": "How did you get hooked on crossword puzzles?",
+          "ru": "Как ты так увлёкся кроссвордами?"
+        }
+      ]
+    }
+  ]
 }

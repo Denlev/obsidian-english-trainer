@@ -1,5 +1,5 @@
 import { normalizeWord } from "./table.ts";
-import { IRREGULAR, verbForms } from "./verbs.ts";
+import { IRREGULAR, IRREGULAR_PLURAL, verbForms } from "./verbs.ts";
 import type { Pos, StudyRow, WordEntry } from "./types.ts";
 
 export type Rng = () => number;
@@ -98,8 +98,12 @@ export function findWordParts(sentence: string, word: string): Span[] | null {
   const tokens = w.split(/\s+/);
   if (tokens.length === 1) {
     const stem = w.length > 4 && /e$/i.test(w) ? w.slice(0, -1) : w;
-    const irregular = IRREGULAR[w.toLowerCase()];
-    const alts = [`${esc(stem)}[a-z]{0,4}`, ...(irregular ?? []).map(esc)];
+    const lower = w.toLowerCase();
+    const alts = [`${esc(stem)}[a-z]{0,4}`, ...(IRREGULAR[lower] ?? []).map(esc)];
+    if (IRREGULAR_PLURAL[lower]) alts.push(esc(IRREGULAR_PLURAL[lower]));
+    // casualty → casualties, knife → knives, leaf → leaves.
+    if (/[^aeiou]y$/i.test(w)) alts.push(`${esc(w.slice(0, -1))}ie[a-z]{0,2}`);
+    if (/fe?$/i.test(w)) alts.push(`${esc(w.replace(/fe?$/i, ""))}ves`);
     const m = new RegExp(`\\b(?:${alts.join("|")})\\b`, "i").exec(sentence);
     return m ? [{ start: m.index, end: m.index + m[0].length }] : null;
   }

@@ -3,7 +3,7 @@
 // (via github.com/openlanguageprofiles/olp-en-cefrj; free for research and commercial use with citation).
 // CEFR-J covers A1–B2; words it doesn't list are marked C1 (shown as "C1+").
 // Usage: node scripts/assign-levels.mjs
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { programmingPack } from "../src/packs/programming.ts";
 import { topPack } from "../src/packs/top.ts";
 import { travelPack } from "../src/packs/travel.ts";
@@ -28,20 +28,38 @@ const OVERRIDES = {
   fourth: "A1", nineteenth: "A2", twentieth: "A2", eighteenth: "A2", born: "A1", saying: "B1", according: "A2",
 };
 for (const [w, l] of Object.entries(OVERRIDES)) cefr.set(w, l);
+// Topic-pack words missing from CEFR-J, levelled by hand.
+for (const line of readFileSync("data/source/levels-topics.txt", "utf8").split("\n")) {
+  const m = /^(A1|A2|B1|B2):\s*(.+)$/.exec(line.trim());
+  if (m) for (const w of m[2].split(",")) if (!cefr.has(w.trim())) cefr.set(w.trim(), m[1]);
+}
 
 // Every CEFR-J headword gets a level too, so words from the user's own tables have one.
 const words = [
   ...cefr.keys(),
-  ...readFileSync("data/wordlist-2500.txt", "utf8").split("\n").map((w) => w.trim()).filter(Boolean),
+  ...readFileSync("data/wordlist-5000.txt", "utf8").split("\n").map((w) => w.trim()).filter(Boolean),
   ...[topPack, programmingPack, travelPack].flatMap((p) => p.words.map((w) => w.word.toLowerCase())),
+  // Frequent-word and topic packs (phrasal verbs carry their own levels).
+  ...readdirSync("data/packs")
+    .filter((f) => /^(core|topic)-.*\.json$/.test(f))
+    .flatMap((f) => JSON.parse(readFileSync(`data/packs/${f}`, "utf8")).words.map((w) => w.word.toLowerCase())),
 ];
+
+// Words that don't make a phrase harder ("do the dishes" is as easy as "do" and "dish").
+const SMALL = new Set(["a", "an", "the", "to", "of", "in", "on", "at", "by", "for", "with", "up", "down", "out", "off", "over", "one's", "someone", "something"]);
+/** CEFR-J level of a word or of its singular / base form (dishes → dish, chores → chore). */
+function lookup(w) {
+  if (cefr.has(w)) return cefr.get(w);
+  const bases = [w.replace(/ies$/, "y"), w.replace(/es$/, ""), w.replace(/s$/, "")];
+  return bases.map((b) => b !== w && cefr.get(b)).find(Boolean);
+}
 
 const levels = {};
 for (const w of words) {
   // Phrases ("edge case") take the hardest level of their words.
-  const parts = w.split(/[\s-]+/);
-  const known = parts.map((p) => cefr.get(p));
-  levels[w] = cefr.get(w) ?? (known.every(Boolean) ? known.sort((a, b) => ORDER.indexOf(b) - ORDER.indexOf(a))[0] : "C1");
+  const parts = w.split(/[\s-]+/).filter((p) => p && !SMALL.has(p));
+  const known = parts.map(lookup);
+  levels[w] = lookup(w) ?? (parts.length && known.every(Boolean) ? known.sort((a, b) => ORDER.indexOf(b) - ORDER.indexOf(a))[0] : "C1");
 }
 writeFileSync("data/levels.json", JSON.stringify(levels, null, 0).replace(/,"/g, ',\n"') + "\n");
 

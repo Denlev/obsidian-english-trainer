@@ -1,5 +1,6 @@
 /** Past and past participle of common irregular verbs (the ones used in phrasal verbs and frequent words). */
 export const IRREGULAR: Record<string, [string, string]> = {
+  awake: ["awoke", "awoken"],
   be: ["was", "been"],
   bear: ["bore", "born"],
   beat: ["beat", "beaten"],
@@ -7,6 +8,7 @@ export const IRREGULAR: Record<string, [string, string]> = {
   begin: ["began", "begun"],
   bend: ["bent", "bent"],
   bite: ["bit", "bitten"],
+  bleed: ["bled", "bled"],
   blow: ["blew", "blown"],
   break: ["broke", "broken"],
   bring: ["brought", "brought"],
@@ -29,7 +31,9 @@ export const IRREGULAR: Record<string, [string, string]> = {
   feel: ["felt", "felt"],
   fight: ["fought", "fought"],
   find: ["found", "found"],
+  flee: ["fled", "fled"],
   fly: ["flew", "flown"],
+  forbid: ["forbade", "forbidden"],
   forget: ["forgot", "forgotten"],
   freeze: ["froze", "frozen"],
   get: ["got", "gotten"],
@@ -55,6 +59,8 @@ export const IRREGULAR: Record<string, [string, string]> = {
   make: ["made", "made"],
   mean: ["meant", "meant"],
   meet: ["met", "met"],
+  mislead: ["misled", "misled"],
+  overcome: ["overcame", "overcome"],
   pay: ["paid", "paid"],
   put: ["put", "put"],
   read: ["read", "read"],
@@ -77,28 +83,45 @@ export const IRREGULAR: Record<string, [string, string]> = {
   sleep: ["slept", "slept"],
   slide: ["slid", "slid"],
   speak: ["spoke", "spoken"],
+  speed: ["sped", "sped"],
   spend: ["spent", "spent"],
   split: ["split", "split"],
   spread: ["spread", "spread"],
   stand: ["stood", "stood"],
   stick: ["stuck", "stuck"],
   strike: ["struck", "struck"],
+  sweep: ["swept", "swept"],
   swim: ["swam", "swum"],
+  swing: ["swung", "swung"],
   take: ["took", "taken"],
   teach: ["taught", "taught"],
   tear: ["tore", "torn"],
   tell: ["told", "told"],
   think: ["thought", "thought"],
   throw: ["threw", "thrown"],
+  undergo: ["underwent", "undergone"],
   understand: ["understood", "understood"],
   wake: ["woke", "woken"],
   wear: ["wore", "worn"],
   win: ["won", "won"],
   wind: ["wound", "wound"],
+  withdraw: ["withdrew", "withdrawn"],
   write: ["wrote", "written"],
 };
 
 /** All forms a verb can take in a sentence: base, -s, past, participle, -ing (regular and irregular). */
+/** Irregular noun plurals that the -s/-es rules miss. */
+export const IRREGULAR_PLURAL: Record<string, string> = {
+  child: "children",
+  foot: "feet",
+  goose: "geese",
+  man: "men",
+  mouse: "mice",
+  person: "people",
+  tooth: "teeth",
+  woman: "women",
+};
+
 export function verbForms(base: string): string[] {
   const b = base.toLowerCase();
   const out = new Set<string>([b]);

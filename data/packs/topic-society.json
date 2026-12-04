@@ -4,5 +4,2491 @@
   "emoji": "📰",
   "description": "Политика, экономика, закон и события в мире",
   "free": false,
-  "words": []
+  "words": [
+    {
+      "word": "election",
+      "ipa": "ɪˈlekʃən",
+      "pos": "noun",
+      "translations": [
+        "выборы"
+      ],
+      "senses": [
+        {
+          "en": "An event in which people vote to choose a leader or representative.",
+          "ru": "Событие, на котором люди голосуют за руководителя или представителя."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mayor lost the election by forty votes.",
+          "ru": "Мэр проиграл выборы с разницей в сорок голосов."
+        },
+        {
+          "en": "There's a local election next month.",
+          "ru": "В следующем месяце пройдут местные выборы."
+        }
+      ]
+    },
+    {
+      "word": "vote",
+      "ipa": "vəʊt",
+      "pos": "verb",
+      "translations": [
+        "голосовать"
+      ],
+      "senses": [
+        {
+          "en": "To show your official choice in an election or group decision.",
+          "ru": "Официально выражать свой выбор на выборах или при коллективном принятии решения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'll vote for the candidate who supports public libraries.",
+          "ru": "Я голосую за кандидата, который поддерживает публичные библиотеки."
+        },
+        {
+          "en": "The council voted against closing the park.",
+          "ru": "Совет проголосовал против закрытия парка."
+        }
+      ]
+    },
+    {
+      "word": "candidate",
+      "ipa": "ˈkændɪdət",
+      "pos": "noun",
+      "translations": [
+        "кандидат",
+        "кандидатка"
+      ],
+      "senses": [
+        {
+          "en": "Someone who is trying to be elected to a position.",
+          "ru": "Человек, который хочет занять выборную должность."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Every candidate spoke for five minutes.",
+          "ru": "Каждый кандидат выступил в течение пяти минут."
+        },
+        {
+          "en": "The youngest candidate won the most votes.",
+          "ru": "Самая молодая кандидатка набрала больше всего голосов."
+        }
+      ]
+    },
+    {
+      "word": "campaign",
+      "ipa": "kæmˈpeɪn",
+      "pos": "noun",
+      "translations": [
+        "кампания",
+        "предвыборная кампания"
+      ],
+      "senses": [
+        {
+          "en": "A planned series of actions to win support or bring about change.",
+          "ru": "Запланированная последовательность действий, чтобы заручиться поддержкой или добиться изменений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The campaign started with a meeting at the library.",
+          "ru": "Кампания началась со встречи в библиотеке."
+        },
+        {
+          "en": "Our campaign persuaded the council to keep the playground open.",
+          "ru": "Благодаря нашей кампании совет решил не закрывать детскую площадку."
+        }
+      ]
+    },
+    {
+      "word": "parliament",
+      "ipa": "ˈpɑːləmənt",
+      "pos": "noun",
+      "translations": [
+        "парламент"
+      ],
+      "senses": [
+        {
+          "en": "The group of people who discuss and pass laws for a country.",
+          "ru": "Орган, который обсуждает и принимает законы страны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Parliament debated the proposal for two days.",
+          "ru": "Парламент два дня обсуждал предложение."
+        },
+        {
+          "en": "She hopes to enter parliament at the next election.",
+          "ru": "Она надеется попасть в парламент на следующих выборах."
+        }
+      ]
+    },
+    {
+      "word": "policy",
+      "ipa": "ˈpɒləsi",
+      "pos": "noun",
+      "translations": [
+        "политика",
+        "официальный курс"
+      ],
+      "senses": [
+        {
+          "en": "A plan or set of rules that guides official decisions.",
+          "ru": "План или набор правил, на которые опираются при принятии официальных решений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The town changed its policy on parking permits.",
+          "ru": "Город изменил правила выдачи разрешений на парковку."
+        },
+        {
+          "en": "Housing policy was the main issue in the debate.",
+          "ru": "Главной темой дебатов стала жилищная политика."
+        }
+      ]
+    },
+    {
+      "word": "protest",
+      "ipa": "ˈprəʊtest",
+      "pos": "noun",
+      "translations": [
+        "акция протеста",
+        "протест"
+      ],
+      "senses": [
+        {
+          "en": "An event or action that publicly shows strong disagreement.",
+          "ru": "Публичное мероприятие или действие, которое выражает решительное несогласие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The protest took place outside the council building.",
+          "ru": "Акция протеста прошла перед зданием местного совета."
+        },
+        {
+          "en": "Hundreds joined the protest against library closures.",
+          "ru": "Сотни людей вышли на акцию против закрытия библиотек."
+        }
+      ]
+    },
+    {
+      "word": "council",
+      "ipa": "ˈkaʊnsəl",
+      "pos": "noun",
+      "translations": [
+        "местный совет",
+        "муниципальный совет"
+      ],
+      "senses": [
+        {
+          "en": "A group chosen to make decisions and organise services for a local area.",
+          "ru": "Орган, который принимает решения и организует работу служб на местном уровне."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council plans to repair the footbridge.",
+          "ru": "Местный совет планирует отремонтировать пешеходный мост."
+        },
+        {
+          "en": "I reported the broken streetlight to the council.",
+          "ru": "Я сообщил в муниципальный совет, что фонарь не работает."
+        }
+      ]
+    },
+    {
+      "word": "mayor",
+      "ipa": "meə",
+      "pos": "noun",
+      "translations": [
+        "мэр"
+      ],
+      "senses": [
+        {
+          "en": "A person chosen to lead the government of a town or city.",
+          "ru": "Человек, которого выбирают главой города."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mayor opened the new library on Saturday.",
+          "ru": "В субботу мэр открыла новую библиотеку."
+        },
+        {
+          "en": "Residents asked the mayor about the bus cuts.",
+          "ru": "Жители спросили мэра о сокращении автобусных рейсов."
+        }
+      ]
+    },
+    {
+      "word": "economy",
+      "ipa": "ɪˈkɒnəmi",
+      "pos": "noun",
+      "translations": [
+        "экономика",
+        "хозяйство"
+      ],
+      "senses": [
+        {
+          "en": "The way a place makes, sells and uses goods and services.",
+          "ru": "То, как на определённой территории производят, продают и используют товары и услуги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tourism supports much of the local economy.",
+          "ru": "Значительная часть местной экономики держится на туризме."
+        },
+        {
+          "en": "The economy grew more slowly this year.",
+          "ru": "В этом году экономика росла медленнее."
+        }
+      ]
+    },
+    {
+      "word": "inflation",
+      "ipa": "ɪnˈfleɪʃən",
+      "pos": "noun",
+      "translations": [
+        "инфляция",
+        "рост цен"
+      ],
+      "senses": [
+        {
+          "en": "A general rise in prices over time.",
+          "ru": "Общий рост цен с течением времени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Inflation has slowed, but groceries still feel expensive.",
+          "ru": "Инфляция замедлилась, но продукты всё равно кажутся дорогими."
+        },
+        {
+          "en": "The report compares inflation across five countries.",
+          "ru": "В отчёте сравнивают инфляцию в пяти странах."
+        }
+      ]
+    },
+    {
+      "word": "unemployment",
+      "ipa": "ˌʌnɪmˈplɔɪmənt",
+      "pos": "noun",
+      "translations": [
+        "безработица"
+      ],
+      "senses": [
+        {
+          "en": "A situation in which people who want jobs cannot find them.",
+          "ru": "Ситуация, когда люди хотят работать, но не могут найти работу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Youth unemployment rose after the factories closed.",
+          "ru": "После закрытия заводов безработица среди молодёжи выросла."
+        },
+        {
+          "en": "The mayor promised to tackle unemployment in the area.",
+          "ru": "Мэр пообещал заняться проблемой безработицы в регионе."
+        }
+      ]
+    },
+    {
+      "word": "recession",
+      "ipa": "rɪˈseʃən",
+      "pos": "noun",
+      "translations": [
+        "рецессия",
+        "экономический спад"
+      ],
+      "senses": [
+        {
+          "en": "A period when a country's economy shrinks and business activity falls.",
+          "ru": "Период, когда экономика страны сокращается, а деловая активность падает."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The town lost several factories during the recession.",
+          "ru": "Во время рецессии в городе закрылось несколько заводов."
+        },
+        {
+          "en": "Economists disagree about how long the recession will last.",
+          "ru": "Экономисты расходятся во мнениях о том, сколько продлится рецессия."
+        }
+      ]
+    },
+    {
+      "word": "cost of living",
+      "ipa": "ˌkɒst əv ˈlɪvɪŋ",
+      "pos": "noun",
+      "translations": [
+        "стоимость жизни"
+      ],
+      "senses": [
+        {
+          "en": "The amount people spend on everyday needs such as food and housing.",
+          "ru": "Сумма, которую люди тратят на повседневные нужды, например продукты и жильё."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cost of living is higher in the capital.",
+          "ru": "В столице стоимость жизни выше."
+        },
+        {
+          "en": "Many families are struggling with the rising cost of living.",
+          "ru": "Многим семьям трудно справляться с ростом стоимости жизни."
+        }
+      ]
+    },
+    {
+      "word": "tax",
+      "ipa": "tæks",
+      "pos": "noun",
+      "translations": [
+        "налог"
+      ],
+      "senses": [
+        {
+          "en": "Money people or businesses must pay to the government.",
+          "ru": "Деньги, которые люди или организации обязаны платить государству."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council proposed a new tax on empty homes.",
+          "ru": "Муниципальный совет предложил ввести новый налог на пустующее жильё."
+        },
+        {
+          "en": "The shop price includes tax.",
+          "ru": "Налог уже включён в цену товара."
+        }
+      ]
+    },
+    {
+      "word": "minimum wage",
+      "ipa": "ˌmɪnɪməm ˈweɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "минимальная оплата труда",
+        "минимальная зарплата"
+      ],
+      "senses": [
+        {
+          "en": "The lowest amount employers are allowed to pay workers.",
+          "ru": "Самая низкая оплата, которую закон разрешает работодателям устанавливать для работников."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Most new staff here start on the minimum wage.",
+          "ru": "Большинство новых сотрудников начинают здесь с минимальной зарплаты."
+        },
+        {
+          "en": "Both candidates backed a rise in the minimum wage.",
+          "ru": "Оба кандидата поддержали повышение минимальной зарплаты."
+        }
+      ]
+    },
+    {
+      "word": "crime",
+      "ipa": "kraɪm",
+      "pos": "noun",
+      "translations": [
+        "преступление",
+        "преступность"
+      ],
+      "senses": [
+        {
+          "en": "An act that breaks the law and can be punished.",
+          "ru": "Действие, за которое закон предусматривает наказание."
+        },
+        {
+          "en": "Illegal activity considered as a problem in a place or group.",
+          "ru": "Незаконная деятельность как общественная проблема."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The police asked anyone who saw the crime to call.",
+          "ru": "Полиция попросила позвонить всех, кто стал свидетелем преступления."
+        },
+        {
+          "en": "Crime fell in the city centre last year.",
+          "ru": "В прошлом году преступность в центре города снизилась."
+        }
+      ]
+    },
+    {
+      "word": "offence",
+      "ipa": "əˈfens",
+      "pos": "noun",
+      "translations": [
+        "правонарушение",
+        "проступок"
+      ],
+      "senses": [
+        {
+          "en": "An action that is against the law.",
+          "ru": "Действие, которое нарушает закон."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He admitted a minor driving offence.",
+          "ru": "Он признал, что совершил незначительное нарушение правил дорожного движения."
+        },
+        {
+          "en": "The court considered it a serious offence.",
+          "ru": "Суд счёл это серьёзным правонарушением."
+        }
+      ]
+    },
+    {
+      "word": "arrest",
+      "ipa": "əˈrest",
+      "pos": "verb",
+      "translations": [
+        "задерживать",
+        "арестовывать"
+      ],
+      "senses": [
+        {
+          "en": "To take someone into police custody because of a suspected offence.",
+          "ru": "Задерживать человека по подозрению в правонарушении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police arrested two suspects near the station.",
+          "ru": "Полиция задержала двух подозреваемых у вокзала."
+        },
+        {
+          "en": "Officers later arrested a third person.",
+          "ru": "Позже полицейские задержали ещё одного человека."
+        }
+      ]
+    },
+    {
+      "word": "suspect",
+      "ipa": "ˈsʌspekt",
+      "pos": "noun",
+      "translations": [
+        "подозреваемый",
+        "подозреваемая"
+      ],
+      "senses": [
+        {
+          "en": "Someone the police think may have committed a crime.",
+          "ru": "Человек, который, по мнению полиции, мог совершить преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The suspect answered questions at the police station.",
+          "ru": "Подозреваемый ответил на вопросы в полицейском участке."
+        },
+        {
+          "en": "Police released the suspect later that evening.",
+          "ru": "Позже тем же вечером полиция отпустила подозреваемого."
+        }
+      ]
+    },
+    {
+      "word": "witness",
+      "ipa": "ˈwɪtnəs",
+      "pos": "noun",
+      "translations": [
+        "свидетель",
+        "свидетельница"
+      ],
+      "senses": [
+        {
+          "en": "Someone who saw an event or gives information about it in court.",
+          "ru": "Человек, который видел событие или даёт о нём показания в суде."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A witness described what happened at the crossing.",
+          "ru": "Свидетель описал, что произошло на переходе."
+        },
+        {
+          "en": "The lawyer called a second witness after lunch.",
+          "ru": "После обеда адвокат вызвал второго свидетеля."
+        }
+      ]
+    },
+    {
+      "word": "trial",
+      "ipa": "ˈtraɪəl",
+      "pos": "noun",
+      "translations": [
+        "судебный процесс",
+        "судебное разбирательство"
+      ],
+      "senses": [
+        {
+          "en": "A court process that examines evidence and decides the outcome of a case.",
+          "ru": "Судебный процесс, на котором изучают доказательства и решают исход дела."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The trial is expected to last three weeks.",
+          "ru": "Ожидается, что судебный процесс продлится три недели."
+        },
+        {
+          "en": "Both sides presented photographs during the trial.",
+          "ru": "В ходе процесса обе стороны представили фотографии."
+        }
+      ]
+    },
+    {
+      "word": "judge",
+      "ipa": "dʒʌdʒ",
+      "pos": "noun",
+      "translations": [
+        "судья"
+      ],
+      "senses": [
+        {
+          "en": "An official who leads a court case and makes legal decisions.",
+          "ru": "Должностное лицо, которое ведёт судебное разбирательство и принимает решения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge asked the witness to speak more slowly.",
+          "ru": "Судья попросила свидетеля говорить медленнее."
+        },
+        {
+          "en": "The judge will announce the sentence on Monday.",
+          "ru": "Судья огласит приговор в понедельник."
+        }
+      ]
+    },
+    {
+      "word": "guilty",
+      "ipa": "ˈɡɪlti",
+      "pos": "adj",
+      "translations": [
+        "виновный"
+      ],
+      "senses": [
+        {
+          "en": "Responsible for an offence, especially after a court has decided the case.",
+          "ru": "Совершивший правонарушение, особенно признанный виновным судом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The jury found him guilty of theft.",
+          "ru": "Присяжные признали его виновным в краже."
+        },
+        {
+          "en": "She pleaded guilty at the start of the trial.",
+          "ru": "В начале процесса она признала себя виновной."
+        }
+      ]
+    },
+    {
+      "word": "fine",
+      "ipa": "faɪn",
+      "pos": "noun",
+      "translations": [
+        "штраф"
+      ],
+      "senses": [
+        {
+          "en": "Money you must pay as punishment for breaking a rule or law.",
+          "ru": "Деньги, которые нужно заплатить в наказание за нарушение правила или закона."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She received a fine for parking on the pavement.",
+          "ru": "Ей выписали штраф за парковку на тротуаре."
+        },
+        {
+          "en": "The company paid a fine after the inspection.",
+          "ru": "После проверки компания заплатила штраф."
+        }
+      ]
+    },
+    {
+      "word": "citizen",
+      "ipa": "ˈsɪtɪzən",
+      "pos": "noun",
+      "translations": [
+        "гражданин",
+        "гражданка"
+      ],
+      "senses": [
+        {
+          "en": "Someone who is legally a member of a country.",
+          "ru": "Человек, у которого есть гражданство той или иной страны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She became a citizen after many years abroad.",
+          "ru": "После многих лет за границей она получила гражданство новой страны."
+        },
+        {
+          "en": "Citizens can ask their elected representatives for help.",
+          "ru": "Граждане могут обратиться за помощью к избранным ими представителям."
+        }
+      ]
+    },
+    {
+      "word": "resident",
+      "ipa": "ˈrezɪdənt",
+      "pos": "noun",
+      "translations": [
+        "житель",
+        "жительница"
+      ],
+      "senses": [
+        {
+          "en": "A person who lives in a particular place.",
+          "ru": "Человек, который живёт в определённом месте."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Residents asked for a safer crossing near the school.",
+          "ru": "Жители попросили сделать у школы более безопасный переход."
+        },
+        {
+          "en": "Every resident received a letter from the council.",
+          "ru": "Каждый житель получил письмо от местного совета."
+        }
+      ]
+    },
+    {
+      "word": "refugee",
+      "ipa": "ˌrefjʊˈdʒiː",
+      "pos": "noun",
+      "translations": [
+        "беженец",
+        "беженка"
+      ],
+      "senses": [
+        {
+          "en": "Someone forced to leave their country because staying there is dangerous.",
+          "ru": "Человек, вынужденный покинуть свою страну, потому что оставаться там опасно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The town welcomed several refugee families last winter.",
+          "ru": "Прошлой зимой город принял несколько семей беженцев."
+        },
+        {
+          "en": "She interviewed a refugee for the evening news.",
+          "ru": "Она взяла интервью у беженца для вечерних новостей."
+        }
+      ]
+    },
+    {
+      "word": "human rights",
+      "ipa": "ˌhjuːmən ˈraɪts",
+      "pos": "noun",
+      "translations": [
+        "права человека"
+      ],
+      "senses": [
+        {
+          "en": "The basic freedoms and protections every person should have.",
+          "ru": "Основные свободы и гарантии, которые должны быть у каждого человека."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lecture explored human rights in the workplace.",
+          "ru": "На лекции говорили о правах человека на рабочем месте."
+        },
+        {
+          "en": "Local groups called for stronger human rights protections.",
+          "ru": "Местные организации призвали усилить защиту прав человека."
+        }
+      ]
+    },
+    {
+      "word": "discrimination",
+      "ipa": "dɪˌskrɪmɪˈneɪʃən",
+      "pos": "noun",
+      "translations": [
+        "дискриминация"
+      ],
+      "senses": [
+        {
+          "en": "Unfair treatment based on things like someone's age, race or disability.",
+          "ru": "Несправедливое отношение к людям из-за их возраста, расы, инвалидности или других признаков."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The survey found signs of discrimination against older applicants.",
+          "ru": "Опрос выявил признаки дискриминации пожилых кандидатов."
+        },
+        {
+          "en": "She spoke about housing discrimination at a council meeting.",
+          "ru": "На заседании совета она рассказала о дискриминации в жилищной сфере."
+        }
+      ]
+    },
+    {
+      "word": "breaking news",
+      "ipa": "ˌbreɪkɪŋ ˈnjuːz",
+      "pos": "noun",
+      "translations": [
+        "срочные новости",
+        "экстренное сообщение"
+      ],
+      "senses": [
+        {
+          "en": "News about an important event that has just happened or is happening now.",
+          "ru": "Новость о важном событии, которое только что произошло или происходит сейчас."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The station interrupted the programme with breaking news.",
+          "ru": "Телеканал прервал передачу ради экстренного выпуска новостей."
+        },
+        {
+          "en": "I got a breaking news alert about the election result.",
+          "ru": "Мне пришло срочное уведомление с результатами выборов."
+        }
+      ]
+    },
+    {
+      "word": "public services",
+      "ipa": "ˌpʌblɪk ˈsɜːvɪsɪz",
+      "pos": "noun",
+      "translations": [
+        "общественные службы",
+        "государственные услуги"
+      ],
+      "senses": [
+        {
+          "en": "Services provided or paid for by the authorities for people in an area.",
+          "ru": "Услуги, которые власти оказывают или финансируют для жителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Public services are harder to reach in rural areas.",
+          "ru": "В сельской местности сложнее воспользоваться общественными услугами."
+        },
+        {
+          "en": "The campaign focused on improving public services.",
+          "ru": "Главной темой кампании было улучшение работы общественных служб."
+        }
+      ]
+    },
+    {
+      "word": "strike",
+      "ipa": "straɪk",
+      "pos": "noun",
+      "translations": [
+        "забастовка",
+        "стачка"
+      ],
+      "senses": [
+        {
+          "en": "A period when workers refuse to work to demand a change.",
+          "ru": "Период, когда работники отказываются работать, добиваясь изменений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bus drivers went on strike over their hours.",
+          "ru": "Водители автобусов объявили забастовку из-за рабочего графика."
+        },
+        {
+          "en": "The hospital postponed some appointments during the strike.",
+          "ru": "Во время забастовки больница перенесла часть приёмов."
+        }
+      ]
+    },
+    {
+      "word": "democracy",
+      "ipa": "dɪˈmɒkrəsi",
+      "pos": "noun",
+      "translations": [
+        "демократия"
+      ],
+      "senses": [
+        {
+          "en": "A system in which people have a say in how they are governed.",
+          "ru": "Система, при которой люди могут влиять на управление страной."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Free elections are an important part of democracy.",
+          "ru": "Свободные выборы — важная часть демократии."
+        },
+        {
+          "en": "The exhibition traces the country's return to democracy.",
+          "ru": "Выставка рассказывает о возвращении страны к демократии."
+        }
+      ]
+    },
+    {
+      "word": "referendum",
+      "ipa": "ˌrefəˈrendəm",
+      "pos": "noun",
+      "translations": [
+        "референдум",
+        "всенародное голосование"
+      ],
+      "senses": [
+        {
+          "en": "A public vote on one specific question or proposal.",
+          "ru": "Голосование жителей по одному конкретному вопросу или предложению."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The city held a referendum on the transport plan.",
+          "ru": "Город провёл референдум по транспортному плану."
+        },
+        {
+          "en": "The referendum result came in just after midnight.",
+          "ru": "Итоги референдума стали известны вскоре после полуночи."
+        }
+      ]
+    },
+    {
+      "word": "reform",
+      "ipa": "rɪˈfɔːm",
+      "pos": "noun",
+      "translations": [
+        "реформа",
+        "преобразование"
+      ],
+      "senses": [
+        {
+          "en": "A change intended to make a law, system or organisation work better.",
+          "ru": "Изменение, призванное улучшить закон, систему или организацию."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The reform would make local elections simpler.",
+          "ru": "Реформа упростила бы проведение местных выборов."
+        },
+        {
+          "en": "Teachers raised concerns about the planned reform.",
+          "ru": "Учителя выразили обеспокоенность по поводу намеченной реформы."
+        }
+      ]
+    },
+    {
+      "word": "debate",
+      "ipa": "dɪˈbeɪt",
+      "pos": "noun",
+      "translations": [
+        "дебаты",
+        "обсуждение"
+      ],
+      "senses": [
+        {
+          "en": "A discussion where people present and question different points of view.",
+          "ru": "Обсуждение, в котором участники высказывают и оспаривают разные точки зрения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We watched the debate between the mayoral candidates.",
+          "ru": "Мы смотрели дебаты кандидатов в мэры."
+        },
+        {
+          "en": "The proposal sparked a debate about school funding.",
+          "ru": "Предложение вызвало спор о финансировании школ."
+        }
+      ]
+    },
+    {
+      "word": "petition",
+      "ipa": "pəˈtɪʃən",
+      "pos": "noun",
+      "translations": [
+        "петиция",
+        "коллективное обращение"
+      ],
+      "senses": [
+        {
+          "en": "A written request that many people sign to support a change.",
+          "ru": "Письменное обращение в поддержку перемен, под которым подписываются многие люди."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our petition asks the council to keep the pool open.",
+          "ru": "В петиции мы просим совет не закрывать бассейн."
+        },
+        {
+          "en": "The petition received a thousand signatures in a day.",
+          "ru": "За день петиция собрала тысячу подписей."
+        }
+      ]
+    },
+    {
+      "word": "inequality",
+      "ipa": "ˌɪnɪˈkwɒləti",
+      "pos": "noun",
+      "translations": [
+        "неравенство"
+      ],
+      "senses": [
+        {
+          "en": "A lack of equal opportunities, rights or resources between people.",
+          "ru": "Неравные возможности, права или доступ к ресурсам у разных людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The figures show growing inequality between regions.",
+          "ru": "Цифры показывают, что неравенство между регионами растёт."
+        },
+        {
+          "en": "The group campaigns against inequality in education.",
+          "ru": "Группа выступает против неравенства в образовании."
+        }
+      ]
+    },
+    {
+      "word": "poverty",
+      "ipa": "ˈpɒvəti",
+      "pos": "noun",
+      "translations": [
+        "бедность",
+        "нищета"
+      ],
+      "senses": [
+        {
+          "en": "The state of having too little money for basic needs.",
+          "ru": "Положение, при котором денег не хватает на основные нужды."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The charity works with children living in poverty.",
+          "ru": "Благотворительная организация помогает детям, живущим в бедности."
+        },
+        {
+          "en": "The report examines poverty among pensioners.",
+          "ru": "В отчёте рассматривают проблему бедности среди пенсионеров."
+        }
+      ]
+    },
+    {
+      "word": "coverage",
+      "ipa": "ˈkʌvərɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "освещение событий",
+        "репортажи"
+      ],
+      "senses": [
+        {
+          "en": "Reports about a subject or event in newspapers, broadcasts or online.",
+          "ru": "Сообщения о теме или событии в газетах, эфире или интернете."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The paper expanded its coverage of local elections.",
+          "ru": "Газета стала подробнее освещать местные выборы."
+        },
+        {
+          "en": "Live coverage of the summit starts at nine.",
+          "ru": "Прямая трансляция с саммита начнётся в девять."
+        }
+      ]
+    },
+    {
+      "word": "take effect",
+      "ipa": "teɪk ɪˈfekt",
+      "pos": "phrase",
+      "translations": [
+        "вступать в силу"
+      ],
+      "senses": [
+        {
+          "en": "To start applying, as a law, rule or official change.",
+          "ru": "Начинать действовать, если речь о законе, правиле или официальном изменении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The new rules take effect in April.",
+          "ru": "Новые правила вступают в силу в апреле."
+        },
+        {
+          "en": "When will the changes to public transport take effect?",
+          "ru": "Когда вступят в силу изменения в работе общественного транспорта?"
+        }
+      ]
+    },
+    {
+      "word": "break the law",
+      "ipa": "breɪk ðə ˈlɔː",
+      "pos": "phrase",
+      "translations": [
+        "нарушать закон"
+      ],
+      "senses": [
+        {
+          "en": "To do something that is not allowed by law.",
+          "ru": "Делать то, что запрещено законом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge said the company did not break the law.",
+          "ru": "Судья сказал, что компания не нарушила закон."
+        },
+        {
+          "en": "People sometimes break the law without realising it.",
+          "ru": "Иногда люди нарушают закон, сами того не понимая."
+        }
+      ]
+    },
+    {
+      "word": "voter",
+      "ipa": "ˈvəʊtə",
+      "pos": "noun",
+      "translations": [
+        "избиратель",
+        "избирательница"
+      ],
+      "senses": [
+        {
+          "en": "A person who votes or has the right to vote.",
+          "ru": "Человек, который голосует или имеет право голосовать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "First-time voters queued outside the town hall.",
+          "ru": "У ратуши выстроились в очередь те, кто голосовал впервые."
+        },
+        {
+          "en": "Voters asked the candidates about bus routes.",
+          "ru": "Избиратели спрашивали кандидатов об автобусных маршрутах."
+        }
+      ]
+    },
+    {
+      "word": "minister",
+      "ipa": "ˈmɪnɪstə",
+      "pos": "noun",
+      "translations": [
+        "министр"
+      ],
+      "senses": [
+        {
+          "en": "A senior member of the government responsible for an area of public policy.",
+          "ru": "Высокопоставленный член правительства, отвечающий за отдельное направление государственной политики."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The education minister visited a school in Leeds.",
+          "ru": "Министр образования посетил школу в Лидсе."
+        },
+        {
+          "en": "The minister answered questions about the new housing plan.",
+          "ru": "Министр ответила на вопросы о новом жилищном плане."
+        }
+      ]
+    },
+    {
+      "word": "opposition",
+      "ipa": "ˌɒpəˈzɪʃən",
+      "pos": "noun",
+      "translations": [
+        "оппозиция"
+      ],
+      "senses": [
+        {
+          "en": "The political parties or politicians who do not form the government.",
+          "ru": "Политические партии или политики, которые не входят в состав правительства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The opposition called for another debate.",
+          "ru": "Оппозиция потребовала провести ещё одни дебаты."
+        },
+        {
+          "en": "The opposition gained seats in the local elections.",
+          "ru": "На местных выборах оппозиция получила дополнительные места."
+        }
+      ]
+    },
+    {
+      "word": "coalition",
+      "ipa": "ˌkəʊəˈlɪʃən",
+      "pos": "noun",
+      "translations": [
+        "коалиция",
+        "союз"
+      ],
+      "senses": [
+        {
+          "en": "Two or more groups or parties working together towards a shared goal.",
+          "ru": "Объединение двух или нескольких групп или партий ради общей цели."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The two parties formed a coalition after the election.",
+          "ru": "После выборов две партии создали коалицию."
+        },
+        {
+          "en": "Three smaller parties left the coalition.",
+          "ru": "Три небольшие партии вышли из коалиции."
+        }
+      ]
+    },
+    {
+      "word": "ballot",
+      "ipa": "ˈbælət",
+      "pos": "noun",
+      "translations": [
+        "голосование",
+        "избирательный бюллетень"
+      ],
+      "senses": [
+        {
+          "en": "A vote in which people's choices are usually kept secret.",
+          "ru": "Голосование, при котором выбор участников обычно держат в тайне."
+        },
+        {
+          "en": "A piece of paper on which a voter marks their choice.",
+          "ru": "Лист, на котором избиратель отмечает свой выбор."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The union held a ballot on the offer.",
+          "ru": "Профсоюз провёл голосование по предложению."
+        },
+        {
+          "en": "Fold your ballot before putting it in the box.",
+          "ru": "Сложите бюллетень, прежде чем опустить его в урну."
+        }
+      ]
+    },
+    {
+      "word": "polling station",
+      "ipa": "ˈpəʊlɪŋ ˌsteɪʃən",
+      "pos": "noun",
+      "translations": [
+        "избирательный участок"
+      ],
+      "senses": [
+        {
+          "en": "A place where people go to vote in an election.",
+          "ru": "Место, куда люди приходят голосовать на выборах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My polling station is in the primary school.",
+          "ru": "Мой избирательный участок находится в начальной школе."
+        },
+        {
+          "en": "The polling station stayed open until ten.",
+          "ru": "Избирательный участок работал до десяти."
+        }
+      ]
+    },
+    {
+      "word": "turnout",
+      "ipa": "ˈtɜːnaʊt",
+      "pos": "noun",
+      "translations": [
+        "явка избирателей",
+        "явка"
+      ],
+      "senses": [
+        {
+          "en": "The number or share of people who take part in a vote.",
+          "ru": "Число или доля людей, принявших участие в голосовании."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rain didn't stop a high turnout on election day.",
+          "ru": "Дождь не помешал высокой явке в день выборов."
+        },
+        {
+          "en": "Turnout was lower in the smaller towns.",
+          "ru": "В небольших городах явка оказалась ниже."
+        }
+      ]
+    },
+    {
+      "word": "majority",
+      "ipa": "məˈdʒɒrəti",
+      "pos": "noun",
+      "translations": [
+        "большинство",
+        "перевес голосов"
+      ],
+      "senses": [
+        {
+          "en": "More than half of the people, votes or seats in a group.",
+          "ru": "Более половины людей, голосов или мест в определённой группе."
+        },
+        {
+          "en": "The number of votes by which one person or party wins.",
+          "ru": "Число голосов, на которое победитель опережает соперника."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A majority of councillors approved the proposal.",
+          "ru": "Большинство членов совета одобрило предложение."
+        },
+        {
+          "en": "The mayor won with a majority of forty votes.",
+          "ru": "Мэр победил с перевесом в сорок голосов."
+        }
+      ]
+    },
+    {
+      "word": "minority",
+      "ipa": "maɪˈnɒrəti",
+      "pos": "noun",
+      "translations": [
+        "меньшинство"
+      ],
+      "senses": [
+        {
+          "en": "A group making up less than half of a larger group.",
+          "ru": "Группа, составляющая меньше половины большей группы."
+        },
+        {
+          "en": "A group that shares an identity less common in the wider population.",
+          "ru": "Группа, которая отличается от большинства населения, например языком или культурой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Only a minority of voters backed the proposal.",
+          "ru": "Предложение поддержало лишь меньшинство избирателей."
+        },
+        {
+          "en": "The station broadcasts programmes in several minority languages.",
+          "ru": "Радиостанция выпускает передачи на нескольких языках меньшинств."
+        }
+      ]
+    },
+    {
+      "word": "run for office",
+      "ipa": "rʌn fər ˈɒfɪs",
+      "pos": "phrase",
+      "translations": [
+        "баллотироваться",
+        "выдвигать свою кандидатуру"
+      ],
+      "senses": [
+        {
+          "en": "To try to win an elected political position.",
+          "ru": "Пытаться занять выборную политическую должность."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She decided to run for office after the library closed.",
+          "ru": "Она решила баллотироваться после закрытия библиотеки."
+        },
+        {
+          "en": "You must be eligible to run for office.",
+          "ru": "Чтобы баллотироваться, нужно соответствовать установленным требованиям."
+        }
+      ]
+    },
+    {
+      "word": "cast a vote",
+      "ipa": "kɑːst ə ˈvəʊt",
+      "pos": "phrase",
+      "translations": [
+        "проголосовать",
+        "отдать голос"
+      ],
+      "senses": [
+        {
+          "en": "To officially record your choice in an election or other vote.",
+          "ru": "Официально зафиксировать свой выбор на выборах или другом голосовании."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Everyone in the hall was allowed to cast a vote.",
+          "ru": "Все присутствующие в зале могли проголосовать."
+        },
+        {
+          "en": "You can cast a vote by post.",
+          "ru": "Можно проголосовать по почте."
+        }
+      ]
+    },
+    {
+      "word": "taxpayer",
+      "ipa": "ˈtækspeɪə",
+      "pos": "noun",
+      "translations": [
+        "налогоплательщик"
+      ],
+      "senses": [
+        {
+          "en": "A person or business that pays tax.",
+          "ru": "Человек или организация, которые платят налоги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Taxpayers helped fund the bridge repairs.",
+          "ru": "Ремонт моста частично оплатили из денег налогоплательщиков."
+        },
+        {
+          "en": "As a taxpayer, she wanted to see the figures.",
+          "ru": "Как налогоплательщица она хотела увидеть цифры."
+        }
+      ]
+    },
+    {
+      "word": "subsidy",
+      "ipa": "ˈsʌbsɪdi",
+      "pos": "noun",
+      "translations": [
+        "субсидия",
+        "дотация"
+      ],
+      "senses": [
+        {
+          "en": "Money from the government that helps pay for an activity or service.",
+          "ru": "Деньги, которыми государство помогает оплачивать какую-либо деятельность или услугу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bus route survives thanks to a local subsidy.",
+          "ru": "Автобусный маршрут сохраняется благодаря муниципальной субсидии."
+        },
+        {
+          "en": "The subsidy brought down the price of school meals.",
+          "ru": "Благодаря субсидии школьные обеды подешевели."
+        }
+      ]
+    },
+    {
+      "word": "welfare",
+      "ipa": "ˈwelfeə",
+      "pos": "noun",
+      "translations": [
+        "социальная помощь",
+        "социальное обеспечение"
+      ],
+      "senses": [
+        {
+          "en": "Public support for people who need help meeting their basic needs.",
+          "ru": "Государственная поддержка людей, которым трудно обеспечить свои основные потребности."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The report looks at gaps in the welfare system.",
+          "ru": "В отчёте рассматривают пробелы в системе социальной защиты."
+        },
+        {
+          "en": "The new law changes how welfare is funded.",
+          "ru": "Новый закон меняет порядок финансирования социальной помощи."
+        }
+      ]
+    },
+    {
+      "word": "benefits",
+      "ipa": "ˈbenɪfɪts",
+      "pos": "noun",
+      "translations": [
+        "социальные выплаты",
+        "пособия",
+        "льготы"
+      ],
+      "senses": [
+        {
+          "en": "Payments from the government to people who qualify for financial support.",
+          "ru": "Государственные выплаты людям, имеющим право на материальную поддержку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council runs a helpline about housing benefits.",
+          "ru": "В совете есть справочная линия по вопросам жилищных пособий."
+        },
+        {
+          "en": "They waited months for their benefits to come through.",
+          "ru": "Они несколько месяцев ждали, пока им начнут выплачивать пособия."
+        }
+      ]
+    },
+    {
+      "word": "public spending",
+      "ipa": "ˌpʌblɪk ˈspendɪŋ",
+      "pos": "noun",
+      "translations": [
+        "государственные расходы",
+        "бюджетные расходы"
+      ],
+      "senses": [
+        {
+          "en": "Money that the government spends on services, buildings and other needs.",
+          "ru": "Деньги, которые государство тратит на услуги, строительство и другие нужды."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The debate focused on public spending in rural areas.",
+          "ru": "На дебатах главным вопросом стали бюджетные расходы в сельской местности."
+        },
+        {
+          "en": "Public spending on libraries fell again last year.",
+          "ru": "В прошлом году бюджетные расходы на библиотеки вновь снизились."
+        }
+      ]
+    },
+    {
+      "word": "living standards",
+      "ipa": "ˈlɪvɪŋ ˌstændədz",
+      "pos": "noun",
+      "translations": [
+        "уровень жизни"
+      ],
+      "senses": [
+        {
+          "en": "The level of comfort and material well-being people can afford.",
+          "ru": "Уровень комфорта и материального благополучия, который могут себе позволить люди."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rising prices have put pressure on living standards.",
+          "ru": "Рост цен отрицательно сказался на уровне жизни."
+        },
+        {
+          "en": "The study compares living standards in towns and villages.",
+          "ru": "В исследовании сравнивают уровень жизни в городах и сёлах."
+        }
+      ]
+    },
+    {
+      "word": "shortage",
+      "ipa": "ˈʃɔːtɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "нехватка",
+        "дефицит"
+      ],
+      "senses": [
+        {
+          "en": "A situation in which less of something is available than people need.",
+          "ru": "Ситуация, когда чего-либо меньше, чем нужно людям."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's a shortage of affordable homes near the station.",
+          "ru": "Рядом со станцией не хватает доступного жилья."
+        },
+        {
+          "en": "A fuel shortage affected buses across the region.",
+          "ru": "Нехватка топлива привела к перебоям в движении автобусов по всему региону."
+        }
+      ]
+    },
+    {
+      "word": "economic growth",
+      "ipa": "ˌiːkəˈnɒmɪk ɡrəʊθ",
+      "pos": "noun",
+      "translations": [
+        "экономический рост"
+      ],
+      "senses": [
+        {
+          "en": "An increase in how much a country or region produces.",
+          "ru": "Увеличение объёма производства товаров и услуг в стране или регионе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The report links economic growth to investment in railways.",
+          "ru": "В отчёте экономический рост связывают с вложениями в железные дороги."
+        },
+        {
+          "en": "Economic growth slowed over the summer.",
+          "ru": "За лето экономический рост замедлился."
+        }
+      ]
+    },
+    {
+      "word": "pay gap",
+      "ipa": "ˈpeɪ ɡæp",
+      "pos": "noun",
+      "translations": [
+        "разрыв в зарплатах"
+      ],
+      "senses": [
+        {
+          "en": "A difference in average earnings between two groups.",
+          "ru": "Разница в среднем заработке между двумя группами людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The survey revealed a pay gap among office staff.",
+          "ru": "Опрос выявил разрыв в зарплатах офисных сотрудников."
+        },
+        {
+          "en": "The union asked the company to explain the pay gap.",
+          "ru": "Профсоюз попросил компанию объяснить разницу в оплате труда."
+        }
+      ]
+    },
+    {
+      "word": "downturn",
+      "ipa": "ˈdaʊntɜːn",
+      "pos": "noun",
+      "translations": [
+        "спад",
+        "падение"
+      ],
+      "senses": [
+        {
+          "en": "A period when business activity or demand falls.",
+          "ru": "Период, когда снижаются деловая активность или спрос."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The downturn hit small shops first.",
+          "ru": "Спад в первую очередь ударил по небольшим магазинам."
+        },
+        {
+          "en": "A downturn in tourism left many hotels empty.",
+          "ru": "Из-за спада туризма многие гостиницы опустели."
+        }
+      ]
+    },
+    {
+      "word": "income tax",
+      "ipa": "ˈɪnkʌm tæks",
+      "pos": "noun",
+      "translations": [
+        "подоходный налог"
+      ],
+      "senses": [
+        {
+          "en": "A tax on money people earn or receive as income.",
+          "ru": "Налог на деньги, которые человек зарабатывает или получает в качестве дохода."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both parties promised changes to income tax.",
+          "ru": "Обе партии пообещали изменить подоходный налог."
+        },
+        {
+          "en": "Income tax was the main topic at the meeting.",
+          "ru": "Главной темой встречи был подоходный налог."
+        }
+      ]
+    },
+    {
+      "word": "affordable housing",
+      "ipa": "əˌfɔːdəbəl ˈhaʊzɪŋ",
+      "pos": "noun",
+      "translations": [
+        "доступное жильё"
+      ],
+      "senses": [
+        {
+          "en": "Homes that people on low or moderate incomes can afford.",
+          "ru": "Жильё, которое могут себе позволить люди с низкими или средними доходами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council approved plans for more affordable housing.",
+          "ru": "Совет одобрил планы по строительству дополнительного доступного жилья."
+        },
+        {
+          "en": "Affordable housing is scarce near the new hospital.",
+          "ru": "Рядом с новой больницей мало доступного жилья."
+        }
+      ]
+    },
+    {
+      "word": "make ends meet",
+      "ipa": "meɪk ˌendz ˈmiːt",
+      "pos": "phrase",
+      "translations": [
+        "покрывать необходимые расходы"
+      ],
+      "senses": [
+        {
+          "en": "To manage to pay for the basic things you need.",
+          "ru": "Ухитряться оплачивать всё самое необходимое."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Many parents took extra shifts to make ends meet.",
+          "ru": "Многие брали дополнительные смены, чтобы прокормить семью."
+        },
+        {
+          "en": "It's harder to make ends meet since the rent went up.",
+          "ru": "После повышения аренды стало труднее сводить концы с концами."
+        }
+      ]
+    },
+    {
+      "word": "raise taxes",
+      "ipa": "reɪz ˈtæksɪz",
+      "pos": "phrase",
+      "translations": [
+        "повышать налоги"
+      ],
+      "senses": [
+        {
+          "en": "To increase the amount of tax people or businesses must pay.",
+          "ru": "Увеличивать сумму налогов, которую должны платить люди или организации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The government plans to raise taxes on empty homes.",
+          "ru": "Правительство планирует повысить налоги на пустующее жильё."
+        },
+        {
+          "en": "Councillors refused to raise taxes this year.",
+          "ru": "Члены совета отказались повышать налоги в этом году."
+        }
+      ]
+    },
+    {
+      "word": "cut spending",
+      "ipa": "kʌt ˈspendɪŋ",
+      "pos": "phrase",
+      "translations": [
+        "сокращать расходы"
+      ],
+      "senses": [
+        {
+          "en": "To reduce the amount of money spent.",
+          "ru": "Уменьшать сумму, которую тратят на что-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council wants to cut spending on street lighting.",
+          "ru": "Совет хочет сократить расходы на уличное освещение."
+        },
+        {
+          "en": "Departments were asked to cut spending by ten per cent.",
+          "ru": "Ведомствам предложили сократить расходы на десять процентов."
+        }
+      ]
+    },
+    {
+      "word": "testimony",
+      "ipa": "ˈtestɪməni",
+      "pos": "noun",
+      "translations": [
+        "показания",
+        "свидетельские показания"
+      ],
+      "senses": [
+        {
+          "en": "A formal statement someone gives as evidence, usually in court.",
+          "ru": "Показания, которые человек даёт официально, обычно в суде."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her testimony lasted less than an hour.",
+          "ru": "Она давала показания меньше часа."
+        },
+        {
+          "en": "The jury listened carefully to the neighbour's testimony.",
+          "ru": "Присяжные внимательно выслушали показания соседа."
+        }
+      ]
+    },
+    {
+      "word": "jury",
+      "ipa": "ˈdʒʊəri",
+      "pos": "noun",
+      "translations": [
+        "присяжные",
+        "коллегия присяжных"
+      ],
+      "senses": [
+        {
+          "en": "People chosen to hear a court case and decide the facts or verdict.",
+          "ru": "Группа людей, выбранных для рассмотрения дела и вынесения вердикта."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The jury asked to see the photographs again.",
+          "ru": "Присяжные попросили ещё раз показать им фотографии."
+        },
+        {
+          "en": "It took the jury five hours to reach a verdict.",
+          "ru": "Присяжным понадобилось пять часов, чтобы вынести вердикт."
+        }
+      ]
+    },
+    {
+      "word": "verdict",
+      "ipa": "ˈvɜːdɪkt",
+      "pos": "noun",
+      "translations": [
+        "вердикт",
+        "решение суда"
+      ],
+      "senses": [
+        {
+          "en": "The formal decision about a case given by a jury or judge.",
+          "ru": "Официальное решение по делу, вынесенное присяжными или судьёй."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The verdict was announced shortly after noon.",
+          "ru": "Вердикт объявили вскоре после полудня."
+        },
+        {
+          "en": "The defendant showed no reaction to the verdict.",
+          "ru": "Подсудимый никак не отреагировал на вердикт."
+        }
+      ]
+    },
+    {
+      "word": "sentence",
+      "ipa": "ˈsentəns",
+      "pos": "noun",
+      "translations": [
+        "приговор",
+        "наказание"
+      ],
+      "senses": [
+        {
+          "en": "A punishment a court gives to someone found guilty.",
+          "ru": "Наказание, которое суд назначает признанному виновным человеку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge gave him a two-year prison sentence.",
+          "ru": "Судья приговорил его к двум годам лишения свободы."
+        },
+        {
+          "en": "Her lawyer argued that the sentence was too harsh.",
+          "ru": "Адвокат заявил, что приговор был слишком суровым."
+        }
+      ]
+    },
+    {
+      "word": "innocent",
+      "ipa": "ˈɪnəsənt",
+      "pos": "adj",
+      "translations": [
+        "невиновный",
+        "непричастный"
+      ],
+      "senses": [
+        {
+          "en": "Not responsible for the offence someone is accused of.",
+          "ru": "Не совершивший правонарушения, в котором его обвиняют."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New evidence showed that he was innocent.",
+          "ru": "Новые доказательства показали, что он невиновен."
+        },
+        {
+          "en": "The report warned against treating innocent people as suspects.",
+          "ru": "В отчёте предостерегли от того, чтобы считать невиновных подозреваемыми."
+        }
+      ]
+    },
+    {
+      "word": "acquit",
+      "ipa": "əˈkwɪt",
+      "pos": "verb",
+      "translations": [
+        "оправдывать",
+        "выносить оправдательный приговор"
+      ],
+      "senses": [
+        {
+          "en": "To decide in court that someone is not guilty of an offence.",
+          "ru": "Признать в суде, что человек не виновен в правонарушении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The jury acquitted her of both charges.",
+          "ru": "Присяжные оправдали её по обоим пунктам обвинения."
+        },
+        {
+          "en": "The court acquitted him after a week-long trial.",
+          "ru": "Суд оправдал его после недельного разбирательства."
+        }
+      ]
+    },
+    {
+      "word": "convict",
+      "ipa": "kənˈvɪkt",
+      "pos": "verb",
+      "translations": [
+        "признавать виновным",
+        "осуждать"
+      ],
+      "senses": [
+        {
+          "en": "To decide in court that someone is guilty of an offence.",
+          "ru": "Признавать человека виновным в правонарушении по решению суда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The court convicted him of fraud.",
+          "ru": "Суд признал его виновным в мошенничестве."
+        },
+        {
+          "en": "She was convicted after a six-day trial.",
+          "ru": "Её признали виновной после шести дней разбирательства."
+        }
+      ]
+    },
+    {
+      "word": "appeal",
+      "ipa": "əˈpiːl",
+      "pos": "noun",
+      "translations": [
+        "апелляция",
+        "апелляционная жалоба"
+      ],
+      "senses": [
+        {
+          "en": "A formal request for a decision to be examined again.",
+          "ru": "Официальная просьба пересмотреть принятое решение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The court heard his appeal in June.",
+          "ru": "Суд рассмотрел его апелляцию в июне."
+        },
+        {
+          "en": "The appeal challenged the length of the sentence.",
+          "ru": "В апелляционной жалобе оспаривался срок наказания."
+        }
+      ]
+    },
+    {
+      "word": "defendant",
+      "ipa": "dɪˈfendənt",
+      "pos": "noun",
+      "translations": [
+        "подсудимый",
+        "подсудимая",
+        "ответчик"
+      ],
+      "senses": [
+        {
+          "en": "A person accused of a crime in court.",
+          "ru": "Человек, которого судят по обвинению в преступлении."
+        },
+        {
+          "en": "Someone a legal claim is made against in court.",
+          "ru": "Человек или организация, к которым предъявили иск в суде."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The defendant listened while the witnesses spoke.",
+          "ru": "Подсудимый слушал показания свидетелей."
+        },
+        {
+          "en": "The newspaper was the defendant in the case.",
+          "ru": "В этом деле ответчиком была газета."
+        }
+      ]
+    },
+    {
+      "word": "fraud",
+      "ipa": "frɔːd",
+      "pos": "noun",
+      "translations": [
+        "мошенничество",
+        "афера"
+      ],
+      "senses": [
+        {
+          "en": "Dishonest behaviour intended to get money or another advantage.",
+          "ru": "Обман, цель которого — получить деньги или другую выгоду."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council reported suspected fraud to the police.",
+          "ru": "Совет сообщил полиции о подозрении в мошенничестве."
+        },
+        {
+          "en": "A judge heard the fraud case last week.",
+          "ru": "На прошлой неделе судья рассмотрел дело о мошенничестве."
+        }
+      ]
+    },
+    {
+      "word": "theft",
+      "ipa": "θeft",
+      "pos": "noun",
+      "translations": [
+        "кража",
+        "воровство"
+      ],
+      "senses": [
+        {
+          "en": "The crime of taking something that belongs to someone else.",
+          "ru": "Преступление, при котором забирают чужое имущество."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The museum closed for a day after the theft.",
+          "ru": "После кражи музей закрылся на день."
+        },
+        {
+          "en": "Bike theft is a common complaint near the station.",
+          "ru": "Возле вокзала часто жалуются на кражи велосипедов."
+        }
+      ]
+    },
+    {
+      "word": "lawsuit",
+      "ipa": "ˈlɔːsuːt",
+      "pos": "noun",
+      "translations": [
+        "судебный иск",
+        "судебный спор"
+      ],
+      "senses": [
+        {
+          "en": "A disagreement a person or organisation takes to court for a decision.",
+          "ru": "Спор, который человек или организация передаёт на рассмотрение суда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Residents filed a lawsuit over the building plans.",
+          "ru": "Жители подали в суд из-за планов застройки."
+        },
+        {
+          "en": "The company settled the lawsuit before the hearing.",
+          "ru": "Компания урегулировала спор до слушания."
+        }
+      ]
+    },
+    {
+      "word": "criminal record",
+      "ipa": "ˌkrɪmɪnəl ˈrekɔːd",
+      "pos": "noun",
+      "translations": [
+        "судимость",
+        "сведения о судимостях"
+      ],
+      "senses": [
+        {
+          "en": "An official record of crimes a person has been found guilty of.",
+          "ru": "Официальные сведения о преступлениях, в которых человека признали виновным."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The article says he had no criminal record.",
+          "ru": "В статье говорится, что у него не было судимости."
+        },
+        {
+          "en": "The job application asked about her criminal record.",
+          "ru": "В анкете при приёме на работу её спросили о судимостях."
+        }
+      ]
+    },
+    {
+      "word": "press charges",
+      "ipa": "pres ˈtʃɑːdʒɪz",
+      "pos": "phrase",
+      "translations": [
+        "добиваться предъявления обвинения"
+      ],
+      "senses": [
+        {
+          "en": "To ask the authorities to formally accuse someone of a crime.",
+          "ru": "Обращаться к властям с просьбой официально предъявить кому-либо обвинение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She decided to press charges after speaking to a lawyer.",
+          "ru": "После разговора с адвокатом она решила добиваться предъявления обвинения."
+        },
+        {
+          "en": "The owner chose not to press charges.",
+          "ru": "Владелец решил не настаивать на предъявлении обвинения."
+        }
+      ]
+    },
+    {
+      "word": "stand trial",
+      "ipa": "stænd ˈtraɪəl",
+      "pos": "phrase",
+      "translations": [
+        "предстать перед судом"
+      ],
+      "senses": [
+        {
+          "en": "To be judged in court for a crime you are accused of.",
+          "ru": "Предстать перед судом по обвинению в преступлении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both men will stand trial in September.",
+          "ru": "Оба мужчины предстанут перед судом в сентябре."
+        },
+        {
+          "en": "The former official is due to stand trial next month.",
+          "ru": "Бывший чиновник должен предстать перед судом в следующем месяце."
+        }
+      ]
+    },
+    {
+      "word": "citizenship",
+      "ipa": "ˈsɪtɪzənʃɪp",
+      "pos": "noun",
+      "translations": [
+        "гражданство"
+      ],
+      "senses": [
+        {
+          "en": "The legal status of belonging to a particular country.",
+          "ru": "Правовой статус гражданина определённой страны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both sisters applied for citizenship last year.",
+          "ru": "Обе сестры подали заявления на гражданство в прошлом году."
+        },
+        {
+          "en": "The article explains why he gave up his citizenship.",
+          "ru": "В статье объясняется, почему он отказался от гражданства."
+        }
+      ]
+    },
+    {
+      "word": "immigrant",
+      "ipa": "ˈɪmɪɡrənt",
+      "pos": "noun",
+      "translations": [
+        "иммигрант",
+        "иммигрантка"
+      ],
+      "senses": [
+        {
+          "en": "Someone who has moved to another country to live there.",
+          "ru": "Человек, который переехал жить в другую страну."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The centre offers language classes for new immigrants.",
+          "ru": "Центр предлагает языковые курсы для недавно приехавших иммигрантов."
+        },
+        {
+          "en": "Her grandfather came here as a young immigrant.",
+          "ru": "Её дедушка иммигрировал сюда ещё молодым."
+        }
+      ]
+    },
+    {
+      "word": "asylum",
+      "ipa": "əˈsaɪləm",
+      "pos": "noun",
+      "translations": [
+        "убежище",
+        "политическое убежище"
+      ],
+      "senses": [
+        {
+          "en": "Protection a country gives someone who cannot safely return home.",
+          "ru": "Защита, которую страна предоставляет человеку, не способному безопасно вернуться на родину."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The family applied for asylum after arriving.",
+          "ru": "По прибытии семья подала заявление о предоставлении убежища."
+        },
+        {
+          "en": "The article followed three people seeking asylum.",
+          "ru": "В статье рассказывалось о трёх людях, ищущих убежище."
+        }
+      ]
+    },
+    {
+      "word": "border control",
+      "ipa": "ˈbɔːdə kənˌtrəʊl",
+      "pos": "noun",
+      "translations": [
+        "пограничный контроль"
+      ],
+      "senses": [
+        {
+          "en": "Checks on people and goods entering or leaving a country.",
+          "ru": "Проверки людей и грузов при въезде в страну или выезде из неё."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The new crossing has a separate lane for border control.",
+          "ru": "На новом пункте пропуска есть отдельная полоса для пограничного контроля."
+        },
+        {
+          "en": "Both governments discussed closer cooperation on border control.",
+          "ru": "Правительства обеих стран обсудили более тесное сотрудничество в сфере пограничного контроля."
+        }
+      ]
+    },
+    {
+      "word": "equal rights",
+      "ipa": "ˌiːkwəl ˈraɪts",
+      "pos": "noun",
+      "translations": [
+        "равные права",
+        "равноправие"
+      ],
+      "senses": [
+        {
+          "en": "The same basic rights for everyone, whatever group they belong to.",
+          "ru": "Одинаковые основные права для всех, независимо от принадлежности к какой-либо группе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The campaign called for equal rights for all workers.",
+          "ru": "Участники кампании требовали равных прав для всех работников."
+        },
+        {
+          "en": "She spoke at a rally for equal rights.",
+          "ru": "Она выступила на митинге за равноправие."
+        }
+      ]
+    },
+    {
+      "word": "freedom of speech",
+      "ipa": "ˌfriːdəm əv ˈspiːtʃ",
+      "pos": "noun",
+      "translations": [
+        "свобода слова"
+      ],
+      "senses": [
+        {
+          "en": "The right to express your views without unfair limits or punishment.",
+          "ru": "Право высказывать свои взгляды без необоснованных ограничений или наказания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Students held a debate about freedom of speech.",
+          "ru": "Студенты провели дебаты о свободе слова."
+        },
+        {
+          "en": "The ruling sparked a discussion about freedom of speech online.",
+          "ru": "Решение суда вызвало дискуссию о свободе слова в интернете."
+        }
+      ]
+    },
+    {
+      "word": "censorship",
+      "ipa": "ˈsensəʃɪp",
+      "pos": "noun",
+      "translations": [
+        "цензура"
+      ],
+      "senses": [
+        {
+          "en": "Control over what people may publish, see or hear.",
+          "ru": "Контроль над тем, что людям разрешено публиковать, смотреть или слушать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Writers protested against censorship of their books.",
+          "ru": "Писатели выступили против цензуры своих книг."
+        },
+        {
+          "en": "The documentary examines censorship on public television.",
+          "ru": "В документальном фильме рассматривается цензура на общественном телевидении."
+        }
+      ]
+    },
+    {
+      "word": "trade union",
+      "ipa": "ˌtreɪd ˈjuːniən",
+      "pos": "noun",
+      "translations": [
+        "профсоюз"
+      ],
+      "senses": [
+        {
+          "en": "An organisation that represents workers and speaks up for their interests.",
+          "ru": "Организация, которая представляет работников и защищает их интересы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The trade union negotiated a new pay agreement.",
+          "ru": "Профсоюз договорился о новом соглашении по оплате труда."
+        },
+        {
+          "en": "New staff can join the trade union at any time.",
+          "ru": "Новые сотрудники могут вступить в профсоюз в любое время."
+        }
+      ]
+    },
+    {
+      "word": "march",
+      "ipa": "mɑːtʃ",
+      "pos": "noun",
+      "translations": [
+        "шествие",
+        "марш"
+      ],
+      "senses": [
+        {
+          "en": "An organised walk in public to protest or support a cause.",
+          "ru": "Организованное шествие в знак протеста или в поддержку чего-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The march began in the square outside the library.",
+          "ru": "Шествие началось на площади перед библиотекой."
+        },
+        {
+          "en": "Residents joined a march for cleaner air.",
+          "ru": "Жители вышли на шествие за чистый воздух."
+        }
+      ]
+    },
+    {
+      "word": "ceasefire",
+      "ipa": "ˈsiːsfaɪə",
+      "pos": "noun",
+      "translations": [
+        "прекращение огня",
+        "перемирие"
+      ],
+      "senses": [
+        {
+          "en": "An agreement to stop fighting, often for a limited time.",
+          "ru": "Договорённость прекратить боевые действия, часто на ограниченный срок."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both sides agreed to a temporary ceasefire.",
+          "ru": "Обе стороны согласились на временное прекращение огня."
+        },
+        {
+          "en": "The ceasefire allowed aid to reach the town.",
+          "ru": "Благодаря прекращению огня помощь смогли доставить в город."
+        }
+      ]
+    },
+    {
+      "word": "treaty",
+      "ipa": "ˈtriːti",
+      "pos": "noun",
+      "translations": [
+        "международный договор",
+        "соглашение"
+      ],
+      "senses": [
+        {
+          "en": "A formal agreement between two or more countries.",
+          "ru": "Официальное соглашение между двумя или несколькими странами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Four countries signed the treaty on water use.",
+          "ru": "Четыре страны подписали договор об использовании водных ресурсов."
+        },
+        {
+          "en": "The treaty followed months of talks.",
+          "ru": "Договор заключили после нескольких месяцев переговоров."
+        }
+      ]
+    },
+    {
+      "word": "sanctions",
+      "ipa": "ˈsæŋkʃənz",
+      "pos": "noun",
+      "translations": [
+        "санкции",
+        "ограничительные меры"
+      ],
+      "senses": [
+        {
+          "en": "Official restrictions used to pressure a country, group or person to change their actions.",
+          "ru": "Официальные ограничения, которыми страну, группу или человека пытаются побудить изменить свои действия."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Several countries imposed sanctions after the talks failed.",
+          "ru": "После провала переговоров несколько стран ввели санкции."
+        },
+        {
+          "en": "The council called for the sanctions to be lifted.",
+          "ru": "Совет призвал отменить санкции."
+        }
+      ]
+    },
+    {
+      "word": "summit",
+      "ipa": "ˈsʌmɪt",
+      "pos": "noun",
+      "translations": [
+        "саммит",
+        "встреча лидеров"
+      ],
+      "senses": [
+        {
+          "en": "An important meeting between political leaders or other senior officials.",
+          "ru": "Важная встреча политических лидеров или других высокопоставленных лиц."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The summit brought together leaders from twelve countries.",
+          "ru": "На саммит приехали лидеры двенадцати стран."
+        },
+        {
+          "en": "Housing was discussed at the mayors' summit.",
+          "ru": "На встрече мэров обсуждали жилищный вопрос."
+        }
+      ]
+    },
+    {
+      "word": "humanitarian aid",
+      "ipa": "hjuːˌmænɪˈteəriən eɪd",
+      "pos": "noun",
+      "translations": [
+        "гуманитарная помощь"
+      ],
+      "senses": [
+        {
+          "en": "Food, medicine or other help given to people in a serious crisis.",
+          "ru": "Продовольствие, лекарства или другая помощь людям, оказавшимся в тяжёлом кризисе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Humanitarian aid began arriving after the floods.",
+          "ru": "После наводнений начала поступать гуманитарная помощь."
+        },
+        {
+          "en": "Volunteers helped distribute humanitarian aid near the border.",
+          "ru": "Волонтёры помогали распределять гуманитарную помощь у границы."
+        }
+      ]
+    },
+    {
+      "word": "news outlet",
+      "ipa": "ˈnjuːz ˌaʊtlet",
+      "pos": "noun",
+      "translations": [
+        "новостное издание",
+        "средство массовой информации"
+      ],
+      "senses": [
+        {
+          "en": "A newspaper, website, station or other organisation that reports the news.",
+          "ru": "Газета, сайт, телерадиостанция или другая организация, которая сообщает новости."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A local news outlet covered the council vote.",
+          "ru": "Местное издание рассказало о голосовании в совете."
+        },
+        {
+          "en": "Which news outlet interviewed the minister?",
+          "ru": "Какое издание взяло интервью у министра?"
+        }
+      ]
+    },
+    {
+      "word": "eyewitness",
+      "ipa": "ˈaɪwɪtnəs",
+      "pos": "noun",
+      "translations": [
+        "очевидец",
+        "очевидица"
+      ],
+      "senses": [
+        {
+          "en": "Someone who saw an event happen in person.",
+          "ru": "Человек, который своими глазами видел, как происходило событие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An eyewitness described the scene to local reporters.",
+          "ru": "Очевидец рассказал местным журналистам, что увидел на месте."
+        },
+        {
+          "en": "The newspaper published two eyewitness accounts.",
+          "ru": "Газета опубликовала рассказы двух очевидцев."
+        }
+      ]
+    }
+  ]
 }

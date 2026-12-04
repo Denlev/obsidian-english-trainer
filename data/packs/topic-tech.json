@@ -4,5 +4,2468 @@
   "emoji": "📱",
   "description": "Смартфон, приложения, соцсети и безопасность",
   "free": false,
-  "words": []
+  "words": [
+    {
+      "word": "smartphone",
+      "ipa": "ˈsmɑːtfəʊn",
+      "pos": "noun",
+      "translations": [
+        "смартфон"
+      ],
+      "senses": [
+        {
+          "en": "A mobile phone that runs apps and connects to the internet.",
+          "ru": "Мобильный телефон, на котором работают приложения и есть доступ в интернет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I use my smartphone to scan receipts.",
+          "ru": "Я сканирую чеки смартфоном."
+        },
+        {
+          "en": "Her smartphone fell between the seats.",
+          "ru": "Её смартфон упал между сиденьями."
+        }
+      ]
+    },
+    {
+      "word": "app",
+      "ipa": "æp",
+      "pos": "noun",
+      "translations": [
+        "приложение"
+      ],
+      "senses": [
+        {
+          "en": "A program you use on a phone, tablet or computer.",
+          "ru": "Программа для телефона, планшета или компьютера."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Which app do you use for maps?",
+          "ru": "Каким приложением с картами ты пользуешься?"
+        },
+        {
+          "en": "The banking app asks for my fingerprint.",
+          "ru": "Банковское приложение просит подтвердить вход отпечатком пальца."
+        }
+      ]
+    },
+    {
+      "word": "charger",
+      "ipa": "ˈtʃɑːdʒə",
+      "pos": "noun",
+      "translations": [
+        "зарядное устройство",
+        "зарядка"
+      ],
+      "senses": [
+        {
+          "en": "Something that puts power back into a battery.",
+          "ru": "Устройство, которое заряжает аккумулятор."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I borrow your charger until lunch?",
+          "ru": "Можно взять твою зарядку до обеда?"
+        },
+        {
+          "en": "This charger works with both our phones.",
+          "ru": "Эта зарядка подходит к обоим нашим телефонам."
+        }
+      ]
+    },
+    {
+      "word": "battery",
+      "ipa": "ˈbætəri",
+      "pos": "noun",
+      "translations": [
+        "аккумулятор",
+        "батарея"
+      ],
+      "senses": [
+        {
+          "en": "The part that supplies power when a device is unplugged.",
+          "ru": "Деталь, которая питает устройство, когда оно отключено от сети."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My battery barely lasts until lunchtime.",
+          "ru": "Моей батареи едва хватает до обеда."
+        },
+        {
+          "en": "Replacing the battery was cheaper than buying another phone.",
+          "ru": "Заменить аккумулятор оказалось дешевле, чем купить другой телефон."
+        }
+      ]
+    },
+    {
+      "word": "password",
+      "ipa": "ˈpɑːswɜːd",
+      "pos": "noun",
+      "translations": [
+        "пароль"
+      ],
+      "senses": [
+        {
+          "en": "A secret word or group of characters that gives you access.",
+          "ru": "Секретное слово или набор символов для получения доступа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I forgot the password for my old account.",
+          "ru": "Я забыл пароль от старого аккаунта."
+        },
+        {
+          "en": "This site needs a longer password.",
+          "ru": "Для этого сайта нужен пароль подлиннее."
+        }
+      ]
+    },
+    {
+      "word": "account",
+      "ipa": "əˈkaʊnt",
+      "pos": "noun",
+      "translations": [
+        "учётная запись",
+        "аккаунт"
+      ],
+      "senses": [
+        {
+          "en": "A personal record that lets you use an online service.",
+          "ru": "Личная запись, которая даёт доступ к онлайн-сервису."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I made a separate account for work.",
+          "ru": "Я завела отдельный аккаунт для работы."
+        },
+        {
+          "en": "Can I use the same account on both tablets?",
+          "ru": "Можно пользоваться одной учётной записью на обоих планшетах?"
+        }
+      ]
+    },
+    {
+      "word": "notification",
+      "ipa": "ˌnəʊtɪfɪˈkeɪʃən",
+      "pos": "noun",
+      "translations": [
+        "уведомление",
+        "оповещение"
+      ],
+      "senses": [
+        {
+          "en": "A message from an app or device that tells you something new.",
+          "ru": "Сообщение от приложения или устройства о новом событии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The notification appeared while I was recording a video.",
+          "ru": "Уведомление появилось, пока я записывал видео."
+        },
+        {
+          "en": "I turned off notifications from the group chat.",
+          "ru": "Я отключила уведомления из группового чата."
+        }
+      ]
+    },
+    {
+      "word": "settings",
+      "ipa": "ˈsetɪŋz",
+      "pos": "noun",
+      "translations": [
+        "настройки"
+      ],
+      "senses": [
+        {
+          "en": "The options you can change to make a device or app work differently.",
+          "ru": "Параметры, с помощью которых меняют работу устройства или приложения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Open settings and make the text bigger.",
+          "ru": "Открой настройки и увеличь размер текста."
+        },
+        {
+          "en": "Your privacy settings show who can see your posts.",
+          "ru": "В настройках приватности видно, кому доступны твои публикации."
+        }
+      ]
+    },
+    {
+      "word": "screenshot",
+      "ipa": "ˈskriːnʃɒt",
+      "pos": "noun",
+      "translations": [
+        "снимок экрана",
+        "скриншот"
+      ],
+      "senses": [
+        {
+          "en": "A picture of what is on your screen at a particular moment.",
+          "ru": "Изображение того, что видно на экране в конкретный момент."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Send me a screenshot of the error.",
+          "ru": "Пришли мне скриншот с ошибкой."
+        },
+        {
+          "en": "The screenshot shows the wrong address.",
+          "ru": "На снимке экрана указан неверный адрес."
+        }
+      ]
+    },
+    {
+      "word": "update",
+      "ipa": "ˈʌpdeɪt",
+      "pos": "noun",
+      "translations": [
+        "обновление"
+      ],
+      "senses": [
+        {
+          "en": "A newer version of an app or system that you can install.",
+          "ru": "Новая версия приложения или системы, которую можно установить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The latest update fixed the camera.",
+          "ru": "Последнее обновление исправило неполадку с камерой."
+        },
+        {
+          "en": "That update took up half my remaining space.",
+          "ru": "Это обновление заняло половину оставшегося места."
+        }
+      ]
+    },
+    {
+      "word": "download",
+      "ipa": "ˌdaʊnˈləʊd",
+      "pos": "verb",
+      "translations": [
+        "скачивать",
+        "загружать"
+      ],
+      "senses": [
+        {
+          "en": "To copy something from the internet to your device.",
+          "ru": "Копировать что-либо из интернета на своё устройство."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Download the map before we leave.",
+          "ru": "Скачай карту, пока мы не ушли."
+        },
+        {
+          "en": "She downloaded the photos to her tablet.",
+          "ru": "Она скачала фотографии на планшет."
+        }
+      ]
+    },
+    {
+      "word": "upload",
+      "ipa": "ˌʌpˈləʊd",
+      "pos": "verb",
+      "translations": [
+        "загружать",
+        "выкладывать"
+      ],
+      "senses": [
+        {
+          "en": "To send a file from your device to a website or online service.",
+          "ru": "Отправлять файл со своего устройства на сайт или в онлайн-сервис."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It took ten minutes to upload the video.",
+          "ru": "Загрузка видео заняла десять минут."
+        },
+        {
+          "en": "I uploaded the edited photo by mistake.",
+          "ru": "Я по ошибке загрузила отредактированную фотографию."
+        }
+      ]
+    },
+    {
+      "word": "log in",
+      "ipa": "lɒɡ ˈɪn",
+      "pos": "phrase",
+      "translations": [
+        "входить в аккаунт",
+        "авторизоваться"
+      ],
+      "senses": [
+        {
+          "en": "To enter a site or app through your account.",
+          "ru": "Входить на сайт или в приложение через свой аккаунт."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can log in with your email address.",
+          "ru": "Войти можно, указав адрес электронной почты."
+        },
+        {
+          "en": "I can't log in since I changed my number.",
+          "ru": "Я не могу войти с тех пор, как сменил номер."
+        }
+      ]
+    },
+    {
+      "word": "browser",
+      "ipa": "ˈbraʊzə",
+      "pos": "noun",
+      "translations": [
+        "браузер"
+      ],
+      "senses": [
+        {
+          "en": "A program for opening and viewing websites.",
+          "ru": "Программа для открытия и просмотра сайтов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Try opening the link in a different browser.",
+          "ru": "Попробуй открыть ссылку в другом браузере."
+        },
+        {
+          "en": "My browser remembers which pages I had open.",
+          "ru": "Мой браузер запоминает, какие страницы у меня были открыты."
+        }
+      ]
+    },
+    {
+      "word": "wireless",
+      "ipa": "ˈwaɪələs",
+      "pos": "adj",
+      "translations": [
+        "беспроводной"
+      ],
+      "senses": [
+        {
+          "en": "Able to connect or receive power without a cable.",
+          "ru": "Работающий без кабеля при подключении или зарядке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My wireless mouse keeps disconnecting.",
+          "ru": "Моя беспроводная мышь всё время отключается."
+        },
+        {
+          "en": "Does this model support wireless charging?",
+          "ru": "Эта модель поддерживает беспроводную зарядку?"
+        }
+      ]
+    },
+    {
+      "word": "username",
+      "ipa": "ˈjuːzəneɪm",
+      "pos": "noun",
+      "translations": [
+        "имя пользователя",
+        "логин"
+      ],
+      "senses": [
+        {
+          "en": "The name a service uses to identify you.",
+          "ru": "Имя, по которому сервис определяет, кто вы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Someone already has that username.",
+          "ru": "Это имя пользователя уже занято."
+        },
+        {
+          "en": "Her username is printed under the photo.",
+          "ru": "Её имя пользователя указано под фотографией."
+        }
+      ]
+    },
+    {
+      "word": "touchscreen",
+      "ipa": "ˈtʌtʃskriːn",
+      "pos": "noun",
+      "translations": [
+        "сенсорный экран"
+      ],
+      "senses": [
+        {
+          "en": "A screen that responds when you touch it.",
+          "ru": "Экран, который реагирует на прикосновения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The touchscreen stops responding when my fingers are wet.",
+          "ru": "Сенсорный экран не реагирует, когда у меня мокрые пальцы."
+        },
+        {
+          "en": "Her gloves work with a touchscreen.",
+          "ru": "В её перчатках можно пользоваться сенсорным экраном."
+        }
+      ]
+    },
+    {
+      "word": "profile",
+      "ipa": "ˈprəʊfaɪl",
+      "pos": "noun",
+      "translations": [
+        "профиль",
+        "страница пользователя"
+      ],
+      "senses": [
+        {
+          "en": "Your personal page on a site, with details about you.",
+          "ru": "Личная страница на сайте с информацией о вас."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My profile still shows my old photo.",
+          "ru": "В моём профиле до сих пор стоит старая фотография."
+        },
+        {
+          "en": "He made his profile private after the argument.",
+          "ru": "После спора он закрыл свой профиль."
+        }
+      ]
+    },
+    {
+      "word": "install",
+      "ipa": "ɪnˈstɔːl",
+      "pos": "verb",
+      "translations": [
+        "устанавливать"
+      ],
+      "senses": [
+        {
+          "en": "To put a program on a device and make it ready to use.",
+          "ru": "Добавлять программу на устройство и делать её готовой к работе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Install the app from the official store.",
+          "ru": "Установи приложение из официального магазина."
+        },
+        {
+          "en": "I installed the update while my phone was charging.",
+          "ru": "Я установил обновление, пока телефон заряжался."
+        }
+      ]
+    },
+    {
+      "word": "tab",
+      "ipa": "tæb",
+      "pos": "noun",
+      "translations": [
+        "вкладка"
+      ],
+      "senses": [
+        {
+          "en": "A part of a browser or app that lets you switch between pages.",
+          "ru": "Элемент браузера или приложения, через который переключаются между страницами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Keep the recipe open in another tab.",
+          "ru": "Оставь рецепт открытым в другой вкладке."
+        },
+        {
+          "en": "I closed the wrong tab during the call.",
+          "ru": "Во время звонка я закрыла не ту вкладку."
+        }
+      ]
+    },
+    {
+      "word": "attachment",
+      "ipa": "əˈtætʃmənt",
+      "pos": "noun",
+      "translations": [
+        "вложение",
+        "прикреплённый файл"
+      ],
+      "senses": [
+        {
+          "en": "A file sent with an email or other message.",
+          "ru": "Файл, который отправили вместе с письмом или другим сообщением."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The attachment is too large to email.",
+          "ru": "Вложение слишком большое для отправки по почте."
+        },
+        {
+          "en": "Never open an attachment from a stranger.",
+          "ru": "Никогда не открывай вложения от незнакомых отправителей."
+        }
+      ]
+    },
+    {
+      "word": "video call",
+      "ipa": "ˈvɪdiəʊ kɔːl",
+      "pos": "noun",
+      "translations": [
+        "видеозвонок"
+      ],
+      "senses": [
+        {
+          "en": "A call in which people can see each other live.",
+          "ru": "Звонок, во время которого собеседники видят друг друга в реальном времени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We had our first video call with the new teacher.",
+          "ru": "У нас впервые был видеозвонок с новым преподавателем."
+        },
+        {
+          "en": "My phone got hot during the video call.",
+          "ru": "Во время видеозвонка телефон нагрелся."
+        }
+      ]
+    },
+    {
+      "word": "group chat",
+      "ipa": "ˈɡruːp tʃæt",
+      "pos": "noun",
+      "translations": [
+        "групповой чат"
+      ],
+      "senses": [
+        {
+          "en": "An online conversation where several people can read and send messages.",
+          "ru": "Переписка, в которой несколько человек могут читать и отправлять сообщения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Put the picnic photos in the group chat.",
+          "ru": "Скинь фотографии с пикника в групповой чат."
+        },
+        {
+          "en": "I left the group chat when the course ended.",
+          "ru": "Я вышел из общего чата, когда курс закончился."
+        }
+      ]
+    },
+    {
+      "word": "mobile data",
+      "ipa": "ˌməʊbaɪl ˈdeɪtə",
+      "pos": "noun",
+      "translations": [
+        "мобильный интернет",
+        "мобильные данные"
+      ],
+      "senses": [
+        {
+          "en": "Internet access provided by a mobile phone network.",
+          "ru": "Доступ к интернету через сеть мобильной связи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Turn off mobile data before lending him your phone.",
+          "ru": "Отключи мобильный интернет, прежде чем дать ему телефон."
+        },
+        {
+          "en": "Watching videos uses a lot of mobile data.",
+          "ru": "Просмотр видео расходует много мобильного трафика."
+        }
+      ]
+    },
+    {
+      "word": "signal",
+      "ipa": "ˈsɪɡnəl",
+      "pos": "noun",
+      "translations": [
+        "сигнал",
+        "связь"
+      ],
+      "senses": [
+        {
+          "en": "The radio waves that allow a phone or device to connect.",
+          "ru": "Радиоволны, с помощью которых телефон или другое устройство подключается к сети."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's no signal in the basement.",
+          "ru": "В подвале нет связи."
+        },
+        {
+          "en": "My phone gets a stronger signal by the window.",
+          "ru": "У окна мой телефон лучше ловит сеть."
+        }
+      ]
+    },
+    {
+      "word": "scroll",
+      "ipa": "skrəʊl",
+      "pos": "verb",
+      "translations": [
+        "прокручивать",
+        "листать"
+      ],
+      "senses": [
+        {
+          "en": "To move the contents of a screen to see another part.",
+          "ru": "Перемещать содержимое экрана, чтобы увидеть другую его часть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Scroll down to see the older comments.",
+          "ru": "Прокрути вниз, чтобы увидеть более старые комментарии."
+        },
+        {
+          "en": "I scrolled past the same advert three times.",
+          "ru": "Мне трижды попалась одна и та же реклама, пока я листала ленту."
+        }
+      ]
+    },
+    {
+      "word": "swipe",
+      "ipa": "swaɪp",
+      "pos": "verb",
+      "translations": [
+        "проводить пальцем",
+        "смахивать"
+      ],
+      "senses": [
+        {
+          "en": "To move a finger across a touchscreen in one quick movement.",
+          "ru": "Быстро проводить пальцем по сенсорному экрану."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Swipe left to see the next photo.",
+          "ru": "Проведи пальцем влево, чтобы увидеть следующую фотографию."
+        },
+        {
+          "en": "She swiped the notification away without reading it.",
+          "ru": "Она смахнула уведомление, не прочитав его."
+        }
+      ]
+    },
+    {
+      "word": "tap",
+      "ipa": "tæp",
+      "pos": "verb",
+      "translations": [
+        "коснуться экрана",
+        "нажать"
+      ],
+      "senses": [
+        {
+          "en": "To touch a screen briefly with your finger.",
+          "ru": "Ненадолго прикасаться пальцем к экрану."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Tap the bell to see your notifications.",
+          "ru": "Нажми на колокольчик, чтобы увидеть уведомления."
+        },
+        {
+          "en": "I tapped the wrong contact by mistake.",
+          "ru": "Я случайно нажал не на тот контакт."
+        }
+      ]
+    },
+    {
+      "word": "restart",
+      "ipa": "ˌriːˈstɑːt",
+      "pos": "verb",
+      "translations": [
+        "перезагружать",
+        "перезапускать"
+      ],
+      "senses": [
+        {
+          "en": "To stop a device or program and start it again.",
+          "ru": "Останавливать работу устройства или программы и запускать заново."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Try to restart the phone without the cable attached.",
+          "ru": "Попробуй перезагрузить телефон, отсоединив кабель."
+        },
+        {
+          "en": "The tablet restarted halfway through the update.",
+          "ru": "Планшет перезагрузился в середине обновления."
+        }
+      ]
+    },
+    {
+      "word": "storage",
+      "ipa": "ˈstɔːrɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "память",
+        "хранилище"
+      ],
+      "senses": [
+        {
+          "en": "Space on a device or online for keeping files and apps.",
+          "ru": "Место на устройстве или в интернете для файлов и приложений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Videos take up most of my phone's storage.",
+          "ru": "Видео занимают большую часть памяти телефона."
+        },
+        {
+          "en": "We pay for extra storage for our photos.",
+          "ru": "Мы платим за дополнительное место для фотографий."
+        }
+      ]
+    },
+    {
+      "word": "backup",
+      "ipa": "ˈbækʌp",
+      "pos": "noun",
+      "translations": [
+        "резервная копия"
+      ],
+      "senses": [
+        {
+          "en": "An extra copy of files kept in case the originals are lost.",
+          "ru": "Дополнительная копия файлов на случай утраты оригиналов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Make a backup before you reset the phone.",
+          "ru": "Сделай резервную копию, прежде чем сбросить настройки телефона."
+        },
+        {
+          "en": "The backup was on my old laptop.",
+          "ru": "Резервная копия была на моём старом ноутбуке."
+        }
+      ]
+    },
+    {
+      "word": "spam",
+      "ipa": "spæm",
+      "pos": "noun",
+      "translations": [
+        "спам",
+        "нежелательная рассылка"
+      ],
+      "senses": [
+        {
+          "en": "Unwanted messages sent to many people at once.",
+          "ru": "Нежелательные сообщения, которые рассылают сразу многим людям."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The spam started after I posted my email address.",
+          "ru": "Спам пошёл после того, как я опубликовала адрес почты."
+        },
+        {
+          "en": "Mark that fake invoice as spam.",
+          "ru": "Отметь этот поддельный счёт как спам."
+        }
+      ]
+    },
+    {
+      "word": "scam",
+      "ipa": "skæm",
+      "pos": "noun",
+      "translations": [
+        "мошенничество",
+        "обман"
+      ],
+      "senses": [
+        {
+          "en": "A trick used to get someone's money or private details.",
+          "ru": "Уловка, чтобы выманить у человека деньги или личные данные."
+        }
+      ],
+      "examples": [
+        {
+          "en": "That message about a prize looks like a scam.",
+          "ru": "Это сообщение о выигрыше похоже на обман."
+        },
+        {
+          "en": "She warned our neighbours about the payment scam.",
+          "ru": "Она предупредила соседей о мошенничестве с платежами."
+        }
+      ]
+    },
+    {
+      "word": "privacy",
+      "ipa": "ˈprɪvəsi",
+      "pos": "noun",
+      "translations": [
+        "конфиденциальность",
+        "неприкосновенность частной жизни"
+      ],
+      "senses": [
+        {
+          "en": "The ability to keep personal information away from other people.",
+          "ru": "Возможность скрыть личную информацию от посторонних."
+        }
+      ],
+      "examples": [
+        {
+          "en": "For privacy, I hide my birthday on social media.",
+          "ru": "Я скрываю дату рождения в соцсетях, чтобы её не видели посторонние."
+        },
+        {
+          "en": "The new app gives users more privacy.",
+          "ru": "Новое приложение лучше защищает личные данные пользователей."
+        }
+      ]
+    },
+    {
+      "word": "block",
+      "ipa": "blɒk",
+      "pos": "verb",
+      "translations": [
+        "блокировать",
+        "банить"
+      ],
+      "senses": [
+        {
+          "en": "To stop someone from contacting you or seeing your online activity.",
+          "ru": "Запрещать кому-либо связываться с вами или видеть ваши действия в сети."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I blocked the account that kept sending adverts.",
+          "ru": "Я заблокировал аккаунт, который постоянно присылал рекламу."
+        },
+        {
+          "en": "You can block unknown callers in settings.",
+          "ru": "В настройках можно заблокировать звонки с неизвестных номеров."
+        }
+      ]
+    },
+    {
+      "word": "report",
+      "ipa": "rɪˈpɔːt",
+      "pos": "verb",
+      "translations": [
+        "жаловаться",
+        "сообщать о нарушении"
+      ],
+      "senses": [
+        {
+          "en": "To tell an online service that content or behaviour breaks its rules.",
+          "ru": "Сообщать онлайн-сервису, что публикация или чьё-то поведение нарушает его правила."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can report the comment without replying to it.",
+          "ru": "На комментарий можно пожаловаться, не отвечая на него."
+        },
+        {
+          "en": "We reported a profile that was using her photo.",
+          "ru": "Мы пожаловались на профиль, в котором использовали её фото."
+        }
+      ]
+    },
+    {
+      "word": "emoji",
+      "ipa": "ɪˈməʊdʒi",
+      "pos": "noun",
+      "translations": [
+        "эмодзи",
+        "смайлик"
+      ],
+      "senses": [
+        {
+          "en": "A small picture you can put in a message.",
+          "ru": "Маленькая картинка, которую можно вставить в сообщение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mum replied with a laughing emoji.",
+          "ru": "Мама ответила смеющимся смайликом."
+        },
+        {
+          "en": "That heart emoji made the message feel friendlier.",
+          "ru": "С этим сердечком сообщение выглядит дружелюбнее."
+        }
+      ]
+    },
+    {
+      "word": "selfie",
+      "ipa": "ˈselfi",
+      "pos": "noun",
+      "translations": [
+        "селфи"
+      ],
+      "senses": [
+        {
+          "en": "A photo you take of yourself, often with your phone.",
+          "ru": "Снимок самого себя, обычно сделанный на телефон."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We took a selfie outside the cinema.",
+          "ru": "Мы сделали селфи перед кинотеатром."
+        },
+        {
+          "en": "The app put cat ears on my selfie.",
+          "ru": "Приложение добавило кошачьи уши на моё селфи."
+        }
+      ]
+    },
+    {
+      "word": "hashtag",
+      "ipa": "ˈhæʃtæɡ",
+      "pos": "noun",
+      "translations": [
+        "хештег"
+      ],
+      "senses": [
+        {
+          "en": "A label starting with the hash sign that groups posts by topic.",
+          "ru": "Метка со знаком решётки, которая объединяет публикации по теме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "What hashtag are people using for the festival?",
+          "ru": "Какой хештег используют для фестиваля?"
+        },
+        {
+          "en": "I found her post through a local hashtag.",
+          "ru": "Я нашёл её публикацию по местному хештегу."
+        }
+      ]
+    },
+    {
+      "word": "inbox",
+      "ipa": "ˈɪnbɒks",
+      "pos": "noun",
+      "translations": [
+        "входящие сообщения",
+        "папка входящих"
+      ],
+      "senses": [
+        {
+          "en": "The place in an app where new messages arrive.",
+          "ru": "Раздел приложения, куда поступают новые сообщения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The confirmation should be in your inbox.",
+          "ru": "Подтверждение должно быть во входящих."
+        },
+        {
+          "en": "My inbox fills up whenever I sign up for something.",
+          "ru": "Стоит мне где-нибудь зарегистрироваться, как почта забивается письмами."
+        }
+      ]
+    },
+    {
+      "word": "uninstall",
+      "ipa": "ˌʌnɪnˈstɔːl",
+      "pos": "verb",
+      "translations": [
+        "удалять программу",
+        "удалять приложение"
+      ],
+      "senses": [
+        {
+          "en": "To remove a program from the device it was on.",
+          "ru": "Удалять программу с устройства, на котором она стояла."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I had to uninstall two games to make space.",
+          "ru": "Пришлось удалить две игры, чтобы освободить место."
+        },
+        {
+          "en": "Uninstall that app if it keeps showing ads.",
+          "ru": "Удали это приложение, если оно постоянно показывает рекламу."
+        }
+      ]
+    },
+    {
+      "word": "freeze",
+      "ipa": "friːz",
+      "pos": "verb",
+      "translations": [
+        "зависать"
+      ],
+      "senses": [
+        {
+          "en": "To stop responding suddenly while still switched on.",
+          "ru": "Внезапно переставать реагировать, оставаясь включённым."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My screen tends to freeze during video calls.",
+          "ru": "Во время видеозвонков у меня часто зависает экран."
+        },
+        {
+          "en": "Does the app freeze whenever you open a photo?",
+          "ru": "Приложение зависает каждый раз, когда ты открываешь фото?"
+        }
+      ]
+    },
+    {
+      "word": "glitch",
+      "ipa": "ɡlɪtʃ",
+      "pos": "noun",
+      "translations": [
+        "сбой",
+        "неполадка"
+      ],
+      "senses": [
+        {
+          "en": "A small fault that stops something working properly for a short time.",
+          "ru": "Небольшой сбой, из-за которого что-то ненадолго перестаёт нормально работать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A glitch made the chat show every message twice.",
+          "ru": "Из-за сбоя каждое сообщение в чате появилось дважды."
+        },
+        {
+          "en": "There was a sound glitch when I joined the call.",
+          "ru": "Когда я подключилась к звонку, возникла неполадка со звуком."
+        }
+      ]
+    },
+    {
+      "word": "bug",
+      "ipa": "bʌɡ",
+      "pos": "noun",
+      "translations": [
+        "ошибка программы",
+        "баг"
+      ],
+      "senses": [
+        {
+          "en": "A mistake in a program that causes it to work incorrectly.",
+          "ru": "Ошибка, из-за которой программа работает неправильно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A bug stopped the app saving my changes.",
+          "ru": "Из-за ошибки приложение не сохранило мои изменения."
+        },
+        {
+          "en": "They fixed the bug in yesterday's update.",
+          "ru": "Они исправили ошибку во вчерашнем обновлении."
+        }
+      ]
+    },
+    {
+      "word": "crash",
+      "ipa": "kræʃ",
+      "pos": "verb",
+      "translations": [
+        "аварийно завершаться",
+        "вылетать"
+      ],
+      "senses": [
+        {
+          "en": "To suddenly stop working because of an error.",
+          "ru": "Внезапно прекращать работу из-за ошибки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My browser crashes when I open that link.",
+          "ru": "Браузер вылетает, когда я открываю эту ссылку."
+        },
+        {
+          "en": "The app crashed before I could save the sketch.",
+          "ru": "Приложение вылетело, прежде чем я успела сохранить набросок."
+        }
+      ]
+    },
+    {
+      "word": "offline",
+      "ipa": "ˌɒfˈlaɪn",
+      "pos": "adv",
+      "translations": [
+        "без интернета",
+        "офлайн"
+      ],
+      "senses": [
+        {
+          "en": "Without being connected to the internet.",
+          "ru": "Без подключения к интернету."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I read these articles offline?",
+          "ru": "Можно читать эти статьи без интернета?"
+        },
+        {
+          "en": "Save the playlist so it will play offline.",
+          "ru": "Сохрани плейлист, чтобы он играл без интернета."
+        }
+      ]
+    },
+    {
+      "word": "online",
+      "ipa": "ˌɒnˈlaɪn",
+      "pos": "adv",
+      "translations": [
+        "в интернете",
+        "онлайн"
+      ],
+      "senses": [
+        {
+          "en": "Using the internet or connected to it.",
+          "ru": "Через интернет или при подключении к нему."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can change your phone plan online.",
+          "ru": "Сменить тариф можно через интернет."
+        },
+        {
+          "en": "We played online until midnight.",
+          "ru": "Мы играли по сети до полуночи."
+        }
+      ]
+    },
+    {
+      "word": "zoom",
+      "ipa": "zuːm",
+      "pos": "verb",
+      "translations": [
+        "приближать изображение",
+        "отдалять изображение"
+      ],
+      "senses": [
+        {
+          "en": "To make the view on a screen larger or smaller.",
+          "ru": "Увеличивать или уменьшать изображение на экране."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Zoom in on the serial number.",
+          "ru": "Приблизь изображение, чтобы рассмотреть серийный номер."
+        },
+        {
+          "en": "When I zoom out, the whole map fits.",
+          "ru": "Если отдалить изображение, карта помещается целиком."
+        }
+      ]
+    },
+    {
+      "word": "mute",
+      "ipa": "mjuːt",
+      "pos": "verb",
+      "translations": [
+        "отключать звук"
+      ],
+      "senses": [
+        {
+          "en": "To stop a device, app or person on a call from making sound.",
+          "ru": "Отключать звук устройства, приложения или участника звонка."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please mute your microphone while the kettle boils.",
+          "ru": "Пожалуйста, отключи микрофон, пока закипает чайник."
+        },
+        {
+          "en": "I muted the chat until Monday.",
+          "ru": "Я отключил звуковые уведомления чата до понедельника."
+        }
+      ]
+    },
+    {
+      "word": "unmute",
+      "ipa": "ˌʌnˈmjuːt",
+      "pos": "verb",
+      "translations": [
+        "включать звук"
+      ],
+      "senses": [
+        {
+          "en": "To turn sound back on after it was switched off.",
+          "ru": "Снова включать звук после отключения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can unmute yourself when it's your turn.",
+          "ru": "Можешь включить микрофон, когда будет твоя очередь говорить."
+        },
+        {
+          "en": "I unmuted the video to hear her answer.",
+          "ru": "Я включила звук в видео, чтобы услышать её ответ."
+        }
+      ]
+    },
+    {
+      "word": "keyboard",
+      "ipa": "ˈkiːbɔːd",
+      "pos": "noun",
+      "translations": [
+        "клавиатура"
+      ],
+      "senses": [
+        {
+          "en": "A set of keys used for typing on a device.",
+          "ru": "Набор клавиш для ввода текста на устройстве."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My keyboard has no key for that symbol.",
+          "ru": "На моей клавиатуре нет клавиши с этим символом."
+        },
+        {
+          "en": "Switch the keyboard to English before typing the password.",
+          "ru": "Переключи клавиатуру на английский, прежде чем вводить пароль."
+        }
+      ]
+    },
+    {
+      "word": "shortcut",
+      "ipa": "ˈʃɔːtkʌt",
+      "pos": "noun",
+      "translations": [
+        "сочетание клавиш",
+        "ярлык"
+      ],
+      "senses": [
+        {
+          "en": "A key combination that does something without opening a menu.",
+          "ru": "Сочетание клавиш, которое выполняет действие без открытия меню."
+        },
+        {
+          "en": "An icon that opens a file, folder or app directly.",
+          "ru": "Значок, который сразу открывает файл, папку или приложение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is there a shortcut for opening a new tab?",
+          "ru": "Есть сочетание клавиш для открытия новой вкладки?"
+        },
+        {
+          "en": "I put a shortcut to the app on my desktop.",
+          "ru": "Я добавила ярлык приложения на рабочий стол."
+        }
+      ]
+    },
+    {
+      "word": "microphone",
+      "ipa": "ˈmaɪkrəfəʊn",
+      "pos": "noun",
+      "translations": [
+        "микрофон"
+      ],
+      "senses": [
+        {
+          "en": "A device that picks up sound so it can be recorded or sent.",
+          "ru": "Устройство, которое улавливает звук для записи или передачи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The app needs permission to use the microphone.",
+          "ru": "Приложению нужно разрешение на доступ к микрофону."
+        },
+        {
+          "en": "Is your microphone picking up the fan?",
+          "ru": "Твой микрофон улавливает шум вентилятора?"
+        }
+      ]
+    },
+    {
+      "word": "speaker",
+      "ipa": "ˈspiːkə",
+      "pos": "noun",
+      "translations": [
+        "динамик",
+        "колонка"
+      ],
+      "senses": [
+        {
+          "en": "A device or part of a device that plays sound aloud.",
+          "ru": "Устройство или его часть, которая воспроизводит звук."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I can barely hear you through this speaker.",
+          "ru": "Через этот динамик тебя еле слышно."
+        },
+        {
+          "en": "We paired the phone with a portable speaker.",
+          "ru": "Мы подключили телефон к портативной колонке."
+        }
+      ]
+    },
+    {
+      "word": "webcam",
+      "ipa": "ˈwebkæm",
+      "pos": "noun",
+      "translations": [
+        "веб-камера"
+      ],
+      "senses": [
+        {
+          "en": "A camera used to send video over the internet.",
+          "ru": "Камера для передачи видео через интернет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's tape over my webcam.",
+          "ru": "У меня веб-камера заклеена."
+        },
+        {
+          "en": "The webcam makes the room look darker than it is.",
+          "ru": "На веб-камере комната кажется темнее, чем она есть."
+        }
+      ]
+    },
+    {
+      "word": "headset",
+      "ipa": "ˈhedset",
+      "pos": "noun",
+      "translations": [
+        "гарнитура",
+        "наушники с микрофоном"
+      ],
+      "senses": [
+        {
+          "en": "Headphones with a microphone attached for calls or games.",
+          "ru": "Наушники со встроенным микрофоном для звонков или игр."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I use a headset so my calls don't disturb anyone.",
+          "ru": "Я пользуюсь гарнитурой, чтобы мои звонки никому не мешали."
+        },
+        {
+          "en": "Her headset stopped working halfway through the meeting.",
+          "ru": "У неё перестала работать гарнитура в середине встречи."
+        }
+      ]
+    },
+    {
+      "word": "earbuds",
+      "ipa": "ˈɪəbʌdz",
+      "pos": "noun",
+      "translations": [
+        "наушники-вкладыши"
+      ],
+      "senses": [
+        {
+          "en": "Small headphones that fit into the ears.",
+          "ru": "Маленькие наушники, которые вставляются в уши."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I left my earbuds in their charging case.",
+          "ru": "Я оставила наушники в зарядном футляре."
+        },
+        {
+          "en": "These earbuds keep falling out when I run.",
+          "ru": "Эти наушники всё время выпадают, когда я бегу."
+        }
+      ]
+    },
+    {
+      "word": "tablet",
+      "ipa": "ˈtæblət",
+      "pos": "noun",
+      "translations": [
+        "планшет"
+      ],
+      "senses": [
+        {
+          "en": "A flat portable computer that you use by touching its screen.",
+          "ru": "Плоский переносной компьютер с сенсорным экраном."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The kids watch cartoons on the tablet.",
+          "ru": "Дети смотрят мультфильмы на планшете."
+        },
+        {
+          "en": "I draw on my tablet with a pen.",
+          "ru": "Я рисую на планшете стилусом."
+        }
+      ]
+    },
+    {
+      "word": "power bank",
+      "ipa": "ˈpaʊə bæŋk",
+      "pos": "noun",
+      "translations": [
+        "внешний аккумулятор",
+        "пауэрбанк"
+      ],
+      "senses": [
+        {
+          "en": "A battery you carry to charge your phone or other small devices.",
+          "ru": "Переносной аккумулятор для зарядки телефона или других небольших устройств."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Bring a power bank to the festival.",
+          "ru": "Возьми на фестиваль пауэрбанк."
+        },
+        {
+          "en": "This power bank can charge both phones at once.",
+          "ru": "От этого внешнего аккумулятора можно зарядить сразу два телефона."
+        }
+      ]
+    },
+    {
+      "word": "restore",
+      "ipa": "rɪˈstɔː",
+      "pos": "verb",
+      "translations": [
+        "восстанавливать"
+      ],
+      "senses": [
+        {
+          "en": "To bring back lost files or return a device to an earlier state.",
+          "ru": "Возвращать потерянные файлы или приводить устройство в прежнее состояние."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can we restore the missing contacts from a backup?",
+          "ru": "Можно восстановить пропавшие контакты из резервной копии?"
+        },
+        {
+          "en": "I restored my old settings on the new phone.",
+          "ru": "Я восстановила прежние настройки на новом телефоне."
+        }
+      ]
+    },
+    {
+      "word": "sync",
+      "ipa": "sɪŋk",
+      "pos": "verb",
+      "translations": [
+        "синхронизировать"
+      ],
+      "senses": [
+        {
+          "en": "To keep the same information up to date in two or more places.",
+          "ru": "Обновлять одни и те же данные в двух или нескольких местах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My watch doesn't sync with this fitness app.",
+          "ru": "Мои часы не синхронизируются с этим фитнес-приложением."
+        },
+        {
+          "en": "Can I sync my calendar with my laptop?",
+          "ru": "Можно синхронизировать мой календарь с ноутбуком?"
+        }
+      ]
+    },
+    {
+      "word": "malware",
+      "ipa": "ˈmælweə",
+      "pos": "noun",
+      "translations": [
+        "вредоносные программы"
+      ],
+      "senses": [
+        {
+          "en": "Software meant to damage devices, steal information or cause other problems.",
+          "ru": "Программы, созданные для повреждения устройств, кражи данных или причинения другого вреда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The scan found malware on my laptop.",
+          "ru": "Проверка выявила вредоносную программу на моём ноутбуке."
+        },
+        {
+          "en": "That fake update contained malware.",
+          "ru": "В том поддельном обновлении была вредоносная программа."
+        }
+      ]
+    },
+    {
+      "word": "antivirus",
+      "ipa": "ˈæntivaɪrəs",
+      "pos": "noun",
+      "translations": [
+        "антивирус"
+      ],
+      "senses": [
+        {
+          "en": "Software that finds and removes harmful programs.",
+          "ru": "Программа, которая находит и удаляет вредоносное ПО."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My antivirus flagged the email attachment.",
+          "ru": "Антивирус пометил вложение в письме как подозрительное."
+        },
+        {
+          "en": "The antivirus scans this laptop every Friday.",
+          "ru": "Антивирус проверяет этот ноутбук каждую пятницу."
+        }
+      ]
+    },
+    {
+      "word": "phishing",
+      "ipa": "ˈfɪʃɪŋ",
+      "pos": "noun",
+      "translations": [
+        "фишинг",
+        "выманивание данных"
+      ],
+      "senses": [
+        {
+          "en": "Using fake messages or websites to trick people into sharing private information.",
+          "ru": "Выманивание конфиденциальных данных с помощью поддельных сообщений или сайтов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bank warned us about phishing emails.",
+          "ru": "Банк предупредил нас о фишинговых письмах."
+        },
+        {
+          "en": "I reported the text as phishing.",
+          "ru": "Я пожаловалась на сообщение как на попытку фишинга."
+        }
+      ]
+    },
+    {
+      "word": "encryption",
+      "ipa": "ɪnˈkrɪpʃən",
+      "pos": "noun",
+      "translations": [
+        "шифрование"
+      ],
+      "senses": [
+        {
+          "en": "Protecting information by turning it into code that only authorised people can read.",
+          "ru": "Защита информации с помощью кода, доступного только тем, у кого есть разрешение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Does this messaging app use encryption?",
+          "ru": "В этом мессенджере есть шифрование?"
+        },
+        {
+          "en": "We turned on encryption for our backups.",
+          "ru": "Мы включили шифрование резервных копий."
+        }
+      ]
+    },
+    {
+      "word": "turn on flight mode",
+      "ipa": "tɜːn ɒn ˈflaɪt məʊd",
+      "pos": "phrase",
+      "translations": [
+        "включить авиарежим"
+      ],
+      "senses": [
+        {
+          "en": "To set a device so it stops connecting to mobile networks.",
+          "ru": "Переводить устройство в режим, в котором оно отключается от мобильной сети."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I turn on flight mode when I need to concentrate.",
+          "ru": "Я включаю авиарежим, когда нужно сосредоточиться."
+        },
+        {
+          "en": "Please turn on flight mode before take-off.",
+          "ru": "Пожалуйста, включите авиарежим перед взлётом."
+        }
+      ]
+    },
+    {
+      "word": "firewall",
+      "ipa": "ˈfaɪəwɔːl",
+      "pos": "noun",
+      "translations": [
+        "сетевой экран",
+        "брандмауэр"
+      ],
+      "senses": [
+        {
+          "en": "A system that controls connections to help protect a device or network.",
+          "ru": "Система, которая контролирует соединения и помогает защищать устройство или сеть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The firewall blocked the connection to my printer.",
+          "ru": "Брандмауэр заблокировал подключение к принтеру."
+        },
+        {
+          "en": "Is the firewall enabled on your new laptop?",
+          "ru": "На твоём новом ноутбуке включён сетевой экран?"
+        }
+      ]
+    },
+    {
+      "word": "passcode",
+      "ipa": "ˈpɑːskəʊd",
+      "pos": "noun",
+      "translations": [
+        "код доступа",
+        "код разблокировки"
+      ],
+      "senses": [
+        {
+          "en": "A short code, often made of numbers, that unlocks a device.",
+          "ru": "Короткий код, обычно из цифр, для разблокировки устройства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My phone asks for a passcode after restarting.",
+          "ru": "После перезагрузки телефон запрашивает код доступа."
+        },
+        {
+          "en": "Can I set a different passcode for this app?",
+          "ru": "Можно задать отдельный код доступа для этого приложения?"
+        }
+      ]
+    },
+    {
+      "word": "fingerprint",
+      "ipa": "ˈfɪŋɡəprɪnt",
+      "pos": "noun",
+      "translations": [
+        "отпечаток пальца"
+      ],
+      "senses": [
+        {
+          "en": "The pattern on a fingertip that some devices use to recognise you.",
+          "ru": "Узор на подушечке пальца, по которому некоторые устройства распознают пользователя."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I unlock my phone with my fingerprint.",
+          "ru": "Я разблокирую телефон отпечатком пальца."
+        },
+        {
+          "en": "The sensor can't read my fingerprint through gloves.",
+          "ru": "Датчик не считывает отпечаток через перчатки."
+        }
+      ]
+    },
+    {
+      "word": "security alert",
+      "ipa": "sɪˈkjʊərəti əˌlɜːt",
+      "pos": "noun",
+      "translations": [
+        "сигнал об угрозе"
+      ],
+      "senses": [
+        {
+          "en": "A message warning that your device or account might be at risk.",
+          "ru": "Сообщение о возможной угрозе устройству или учётной записи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I got a security alert after signing in abroad.",
+          "ru": "После входа в аккаунт за границей я получил предупреждение системы безопасности."
+        },
+        {
+          "en": "The security alert mentioned an unfamiliar tablet.",
+          "ru": "В предупреждении системы безопасности упоминался незнакомый планшет."
+        }
+      ]
+    },
+    {
+      "word": "data breach",
+      "ipa": "ˈdeɪtə briːtʃ",
+      "pos": "noun",
+      "translations": [
+        "утечка данных"
+      ],
+      "senses": [
+        {
+          "en": "An incident in which someone gets access to private information without permission.",
+          "ru": "Случай, когда кто-то без разрешения получает доступ к конфиденциальной информации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The shop emailed customers about a data breach.",
+          "ru": "Магазин сообщил покупателям об утечке данных по почте."
+        },
+        {
+          "en": "I changed my password after the data breach.",
+          "ru": "После утечки данных я сменила пароль."
+        }
+      ]
+    },
+    {
+      "word": "hacker",
+      "ipa": "ˈhækə",
+      "pos": "noun",
+      "translations": [
+        "хакер",
+        "взломщик"
+      ],
+      "senses": [
+        {
+          "en": "Someone who uses computing skills to get into accounts or systems without permission.",
+          "ru": "Человек, который с помощью компьютерных навыков получает доступ к чужим аккаунтам или системам."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A hacker took over my old email account.",
+          "ru": "Хакер завладел моей старой учётной записью на почте."
+        },
+        {
+          "en": "The hacker sent messages from her profile.",
+          "ru": "Взломщик отправлял сообщения с её страницы."
+        }
+      ]
+    },
+    {
+      "word": "reset a password",
+      "ipa": "ˌriːset ə ˈpɑːswɜːd",
+      "pos": "phrase",
+      "translations": [
+        "сбросить пароль"
+      ],
+      "senses": [
+        {
+          "en": "To replace a forgotten or unsafe password with a new one.",
+          "ru": "Заменять забытый или ненадёжный пароль новым."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You'll need that email address to reset a password.",
+          "ru": "Для сброса пароля тебе понадобится этот адрес почты."
+        },
+        {
+          "en": "How do I reset a password on this site?",
+          "ru": "Как сбросить пароль на этом сайте?"
+        }
+      ]
+    },
+    {
+      "word": "filter",
+      "ipa": "ˈfɪltə",
+      "pos": "noun",
+      "translations": [
+        "фильтр"
+      ],
+      "senses": [
+        {
+          "en": "A setting that shows, hides or removes items based on a rule.",
+          "ru": "Настройка, которая показывает, скрывает или удаляет элементы по заданному правилу."
+        },
+        {
+          "en": "An effect that changes the look of a photo or video.",
+          "ru": "Эффект, который меняет внешний вид фото или видео."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Set a filter to send receipts to this folder.",
+          "ru": "Настрой фильтр, чтобы чеки попадали в эту папку."
+        },
+        {
+          "en": "That filter makes the beach look orange.",
+          "ru": "С этим фильтром пляж выглядит оранжевым."
+        }
+      ]
+    },
+    {
+      "word": "pop-up",
+      "ipa": "ˈpɒp ʌp",
+      "pos": "noun",
+      "translations": [
+        "всплывающее окно"
+      ],
+      "senses": [
+        {
+          "en": "A small window that suddenly appears over what you're viewing.",
+          "ru": "Небольшое окно, которое внезапно появляется поверх просматриваемой страницы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A pop-up asked for my email address.",
+          "ru": "Во всплывающем окне запросили мой адрес почты."
+        },
+        {
+          "en": "I couldn't see the article behind the pop-up.",
+          "ru": "Из-за всплывающего окна я не мог прочитать статью."
+        }
+      ]
+    },
+    {
+      "word": "ad blocker",
+      "ipa": "ˈæd blɒkə",
+      "pos": "noun",
+      "translations": [
+        "блокировщик рекламы"
+      ],
+      "senses": [
+        {
+          "en": "A tool that stops ads from appearing on websites.",
+          "ru": "Инструмент, который не даёт рекламе появляться на сайтах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This news site asks me to disable my ad blocker.",
+          "ru": "Этот новостной сайт просит меня отключить блокировщик рекламы."
+        },
+        {
+          "en": "My ad blocker hides most of the banners.",
+          "ru": "Мой блокировщик рекламы скрывает большинство баннеров."
+        }
+      ]
+    },
+    {
+      "word": "link",
+      "ipa": "lɪŋk",
+      "pos": "noun",
+      "translations": [
+        "ссылка"
+      ],
+      "senses": [
+        {
+          "en": "Text or an image you click to open another page or file.",
+          "ru": "Текст или картинка, по нажатию на которые открывается другая страница или файл."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The link opens the wrong photo.",
+          "ru": "По ссылке открывается не та фотография."
+        },
+        {
+          "en": "I posted a link to the full interview.",
+          "ru": "Я выложил ссылку на полное интервью."
+        }
+      ]
+    },
+    {
+      "word": "bookmark",
+      "ipa": "ˈbʊkmɑːk",
+      "pos": "noun",
+      "translations": [
+        "закладка"
+      ],
+      "senses": [
+        {
+          "en": "A saved web address that you can easily open again.",
+          "ru": "Сохранённый адрес сайта, который легко открыть снова."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Add a bookmark so we can find this page again.",
+          "ru": "Добавь закладку, чтобы мы могли снова найти эту страницу."
+        },
+        {
+          "en": "All my bookmarks disappeared after the browser update.",
+          "ru": "После обновления браузера у меня пропали все закладки."
+        }
+      ]
+    },
+    {
+      "word": "search engine",
+      "ipa": "ˈsɜːtʃ ˌendʒɪn",
+      "pos": "noun",
+      "translations": [
+        "поисковая система",
+        "поисковик"
+      ],
+      "senses": [
+        {
+          "en": "An online service that finds pages matching the words you enter.",
+          "ru": "Интернет-сервис, который находит страницы по введённым словам."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Which search engine is set as your default?",
+          "ru": "Какой поисковик у тебя стоит по умолчанию?"
+        },
+        {
+          "en": "The search engine found a newer version of the article.",
+          "ru": "Поисковик нашёл более новую версию статьи."
+        }
+      ]
+    },
+    {
+      "word": "homepage",
+      "ipa": "ˈhəʊmpeɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "главная страница",
+        "домашняя страница"
+      ],
+      "senses": [
+        {
+          "en": "The main page of a website, where you usually start.",
+          "ru": "Основная страница сайта, с которой обычно начинают просмотр."
+        },
+        {
+          "en": "The page your browser shows when you press its home button.",
+          "ru": "Страница, которую браузер показывает при нажатии кнопки перехода домой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The homepage has a link to our latest photos.",
+          "ru": "На главной странице есть ссылка на наши свежие фотографии."
+        },
+        {
+          "en": "I set the weather site as my browser's homepage.",
+          "ru": "Я сделал сайт с прогнозом погоды домашней страницей браузера."
+        }
+      ]
+    },
+    {
+      "word": "feed",
+      "ipa": "fiːd",
+      "pos": "noun",
+      "translations": [
+        "лента",
+        "лента публикаций"
+      ],
+      "senses": [
+        {
+          "en": "A list of posts or updates that keeps changing as new ones appear.",
+          "ru": "Список публикаций или обновлений, который пополняется по мере их появления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My feed is full of holiday photos this week.",
+          "ru": "На этой неделе у меня вся лента в фотографиях из отпуска."
+        },
+        {
+          "en": "That post disappeared from my feed when I refreshed it.",
+          "ru": "Эта публикация пропала из ленты, когда я её обновила."
+        }
+      ]
+    },
+    {
+      "word": "follower",
+      "ipa": "ˈfɒləʊə",
+      "pos": "noun",
+      "translations": [
+        "подписчик"
+      ],
+      "senses": [
+        {
+          "en": "Someone who chooses to receive your posts on social media.",
+          "ru": "Человек, который подписался на ваши публикации в соцсети."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A follower asked where I'd taken the picture.",
+          "ru": "Один подписчик спросил, где я сделала снимок."
+        },
+        {
+          "en": "She gained fifty followers after posting that tutorial.",
+          "ru": "После публикации этой видеоинструкции у неё появилось пятьдесят новых подписчиков."
+        }
+      ]
+    },
+    {
+      "word": "unfollow",
+      "ipa": "ʌnˈfɒləʊ",
+      "pos": "verb",
+      "translations": [
+        "отписываться"
+      ],
+      "senses": [
+        {
+          "en": "To stop following someone's social media posts.",
+          "ru": "Отменять подписку на чьи-либо публикации в соцсетях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I unfollowed the page because it posted too often.",
+          "ru": "Я отписался от страницы, потому что на ней слишком часто что-то публиковали."
+        },
+        {
+          "en": "Will they be notified if I unfollow them?",
+          "ru": "Им придёт уведомление, если я от них отпишусь?"
+        }
+      ]
+    },
+    {
+      "word": "livestream",
+      "ipa": "ˈlaɪvstriːm",
+      "pos": "noun",
+      "translations": [
+        "прямой эфир",
+        "прямая трансляция"
+      ],
+      "senses": [
+        {
+          "en": "A video broadcast you can watch online as it happens.",
+          "ru": "Видеотрансляция, которую можно смотреть в интернете в реальном времени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The livestream froze just as she answered my question.",
+          "ru": "Прямой эфир завис как раз тогда, когда она отвечала на мой вопрос."
+        },
+        {
+          "en": "Is there a link to tonight's livestream?",
+          "ru": "Есть ссылка на сегодняшний прямой эфир?"
+        }
+      ]
+    },
+    {
+      "word": "send a voice note",
+      "ipa": "send ə ˈvɔɪs nəʊt",
+      "pos": "phrase",
+      "translations": [
+        "отправить голосовое сообщение"
+      ],
+      "senses": [
+        {
+          "en": "To record a short audio message and send it to someone.",
+          "ru": "Записать короткое аудиосообщение и отправить его кому-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Send a voice note if it's easier than typing.",
+          "ru": "Отправь голосовое, если так проще, чем печатать."
+        },
+        {
+          "en": "I can send a voice note from the app.",
+          "ru": "Я могу отправить голосовое сообщение из приложения."
+        }
+      ]
+    },
+    {
+      "word": "viral",
+      "ipa": "ˈvaɪrəl",
+      "pos": "adj",
+      "translations": [
+        "вирусный"
+      ],
+      "senses": [
+        {
+          "en": "Spread very quickly online because many people share it.",
+          "ru": "Быстро распространяющийся в интернете, потому что многие им делятся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "That dog video went viral overnight.",
+          "ru": "Видео с собакой разлетелось по интернету за ночь."
+        },
+        {
+          "en": "The viral post drew thousands of comments.",
+          "ru": "Вирусная публикация собрала тысячи комментариев."
+        }
+      ]
+    },
+    {
+      "word": "meme",
+      "ipa": "miːm",
+      "pos": "noun",
+      "translations": [
+        "мем"
+      ],
+      "senses": [
+        {
+          "en": "A funny image, video or idea that people share and often adapt online.",
+          "ru": "Шутка, картинка или видео, которыми делятся в интернете и которые часто переделывают."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My brother sent a meme about our terrible signal.",
+          "ru": "Брат прислал мем про нашу ужасную связь."
+        },
+        {
+          "en": "That reaction became a meme within hours.",
+          "ru": "Эта реакция стала мемом за считаные часы."
+        }
+      ]
+    },
+    {
+      "word": "caption",
+      "ipa": "ˈkæpʃən",
+      "pos": "noun",
+      "translations": [
+        "подпись к фотографии",
+        "подпись к видео"
+      ],
+      "senses": [
+        {
+          "en": "A short text that explains or comments on a picture or video.",
+          "ru": "Короткий текст с пояснением или комментарием к изображению или видео."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Write a caption so people know where we are.",
+          "ru": "Добавь подпись, чтобы было понятно, где мы."
+        },
+        {
+          "en": "I didn't get the joke until I read the caption.",
+          "ru": "Я не поняла шутку, пока не прочла подпись."
+        }
+      ]
+    },
+    {
+      "word": "tag",
+      "ipa": "tæɡ",
+      "pos": "verb",
+      "translations": [
+        "отмечать",
+        "помечать"
+      ],
+      "senses": [
+        {
+          "en": "To add a person's account name to a photo or post.",
+          "ru": "Добавлять отметку с именем пользователя к фотографии или публикации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please don't tag me in photos from that party.",
+          "ru": "Пожалуйста, не отмечай меня на фотографиях с той вечеринки."
+        },
+        {
+          "en": "He tagged the wrong person in the comments.",
+          "ru": "Он отметил в комментариях не того человека."
+        }
+      ]
+    },
+    {
+      "word": "repost",
+      "ipa": "ˌriːˈpəʊst",
+      "pos": "verb",
+      "translations": [
+        "репостить",
+        "публиковать повторно"
+      ],
+      "senses": [
+        {
+          "en": "To share a post online again, often with your own followers.",
+          "ru": "Повторно размещать публикацию в интернете, часто для своих подписчиков."
+        }
+      ],
+      "examples": [
+        {
+          "en": "May I repost your photo with your name on it?",
+          "ru": "Можно я поделюсь твоей фотографией и укажу твоё имя?"
+        },
+        {
+          "en": "She reposted the appeal on her own page.",
+          "ru": "Она разместила обращение у себя на странице."
+        }
+      ]
+    },
+    {
+      "word": "subscribe",
+      "ipa": "səbˈskraɪb",
+      "pos": "verb",
+      "translations": [
+        "подписываться",
+        "оформлять подписку"
+      ],
+      "senses": [
+        {
+          "en": "To sign up for regular updates or regular access to a service.",
+          "ru": "Оформлять подписку на обновления или постоянный доступ к сервису."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I subscribe to two channels about photography.",
+          "ru": "Я подписан на два канала о фотографии."
+        },
+        {
+          "en": "You don't need to subscribe to see the first lesson.",
+          "ru": "Чтобы посмотреть первый урок, подписываться не обязательно."
+        }
+      ]
+    },
+    {
+      "word": "unsubscribe",
+      "ipa": "ˌʌnsəbˈskraɪb",
+      "pos": "verb",
+      "translations": [
+        "отписываться",
+        "отменять подписку"
+      ],
+      "senses": [
+        {
+          "en": "To ask a service to stop sending you regular messages or content.",
+          "ru": "Отказываться от регулярных сообщений или материалов сервиса."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The button to unsubscribe is at the bottom.",
+          "ru": "Кнопка для отказа от рассылки находится внизу."
+        },
+        {
+          "en": "I unsubscribed after they started emailing me every morning.",
+          "ru": "Я отписалась, когда они стали присылать письма каждое утро."
+        }
+      ]
+    },
+    {
+      "word": "direct message",
+      "ipa": "dəˌrekt ˈmesɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "личное сообщение"
+      ],
+      "senses": [
+        {
+          "en": "A message sent privately to a person on social media.",
+          "ru": "Сообщение, отправленное человеку лично через соцсеть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Send me your number in a direct message.",
+          "ru": "Пришли мне свой номер в личном сообщении."
+        },
+        {
+          "en": "A direct message from a stranger landed in my inbox.",
+          "ru": "Мне пришло личное сообщение от незнакомца."
+        }
+      ]
+    },
+    {
+      "word": "go online",
+      "ipa": "ɡəʊ ˌɒnˈlaɪn",
+      "pos": "phrase",
+      "translations": [
+        "выходить в интернет"
+      ],
+      "senses": [
+        {
+          "en": "To connect to the internet or start using it.",
+          "ru": "Подключаться к интернету или начинать им пользоваться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'll go online when I get back to the flat.",
+          "ru": "Я выйду в интернет, когда вернусь домой."
+        },
+        {
+          "en": "You need to go online to send those photos.",
+          "ru": "Чтобы отправить эти фотографии, нужно подключиться к интернету."
+        }
+      ]
+    },
+    {
+      "word": "roaming",
+      "ipa": "ˈrəʊmɪŋ",
+      "pos": "noun",
+      "translations": [
+        "роуминг"
+      ],
+      "senses": [
+        {
+          "en": "Using your mobile phone through another network, often while you're abroad.",
+          "ru": "Использование телефона через сеть другого оператора, часто за границей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is roaming included in my plan?",
+          "ru": "Роуминг входит в мой тариф?"
+        },
+        {
+          "en": "She left roaming off for the whole trip.",
+          "ru": "Она не включала роуминг всю поездку."
+        }
+      ]
+    },
+    {
+      "word": "hotspot",
+      "ipa": "ˈhɒtspɒt",
+      "pos": "noun",
+      "translations": [
+        "точка доступа"
+      ],
+      "senses": [
+        {
+          "en": "A place or device that provides a wireless internet connection nearby.",
+          "ru": "Место или устройство, рядом с которым доступно беспроводное подключение к интернету."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you use your phone as a hotspot?",
+          "ru": "Можешь раздать интернет с телефона?"
+        },
+        {
+          "en": "The café's hotspot asks for a password.",
+          "ru": "Для подключения к точке доступа в кафе нужен пароль."
+        }
+      ]
+    },
+    {
+      "word": "log out",
+      "ipa": "lɒɡ ˈaʊt",
+      "pos": "phrase",
+      "translations": [
+        "выходить из аккаунта"
+      ],
+      "senses": [
+        {
+          "en": "To end your session on a site or app.",
+          "ru": "Завершать работу под своей учётной записью на сайте или в приложении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Remember to log out on the library computer.",
+          "ru": "Не забудь выйти из аккаунта на компьютере в библиотеке."
+        },
+        {
+          "en": "You don't need to log out to close the tab.",
+          "ru": "Чтобы закрыть вкладку, выходить из аккаунта не нужно."
+        }
+      ]
+    },
+    {
+      "word": "back up",
+      "ipa": "bæk ˈʌp",
+      "pos": "phrase",
+      "translations": [
+        "делать резервную копию"
+      ],
+      "senses": [
+        {
+          "en": "To make an extra copy of information so you can recover it later.",
+          "ru": "Делать дополнительную копию данных, чтобы потом их можно было восстановить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Back up the photos before you clear your phone.",
+          "ru": "Сделай резервную копию фотографий, прежде чем очистить телефон."
+        },
+        {
+          "en": "I back up my files every Sunday.",
+          "ru": "Я делаю резервные копии файлов каждое воскресенье."
+        }
+      ]
+    },
+    {
+      "word": "run out of battery",
+      "ipa": "rʌn ˌaʊt əv ˈbætəri",
+      "pos": "phrase",
+      "translations": [
+        "разряжаться",
+        "остаться без заряда"
+      ],
+      "senses": [
+        {
+          "en": "To lose all the power stored in a device's battery.",
+          "ru": "Израсходовать весь запас энергии в аккумуляторе устройства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My phone might run out of battery before we arrive.",
+          "ru": "Телефон может разрядиться до того, как мы приедем."
+        },
+        {
+          "en": "Phones run out of battery faster in the cold.",
+          "ru": "На холоде телефоны разряжаются быстрее."
+        }
+      ]
+    },
+    {
+      "word": "turn off notifications",
+      "ipa": "tɜːn ɒf ˌnəʊtɪfɪˈkeɪʃənz",
+      "pos": "phrase",
+      "translations": [
+        "отключать уведомления"
+      ],
+      "senses": [
+        {
+          "en": "To stop an app or device from showing you new alerts.",
+          "ru": "Запрещать приложению или устройству показывать новые уведомления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I turn off notifications before I go to bed.",
+          "ru": "Я отключаю уведомления перед сном."
+        },
+        {
+          "en": "Can you turn off notifications for just one app?",
+          "ru": "Можно отключить уведомления только для одного приложения?"
+        }
+      ]
+    }
+  ]
 }
