@@ -1,8 +1,9 @@
 import type { Ctx } from "../controller.ts";
-import { dailyTopic, newTopics, remainingWords, type DailyPlan } from "../daily.ts";
-import { CATEGORY_LABEL } from "../grammar.ts";
+import { dailyTopic, remainingWords, type DailyPlan } from "../daily.ts";
+import { CATEGORY_LABEL, type GrammarTopic } from "../grammar.ts";
+import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
-import type { Pack } from "../types.ts";
+import type { Level, Pack } from "../types.ts";
 import { h, levelChip, openSheet, plural, sheetOption } from "./dom.ts";
 
 /**
@@ -66,12 +67,13 @@ export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan):
   });
 }
 
-/** Step 3: which new grammar topic to learn (the next one in order first). */
+/** Step 3: which new grammar topic to learn: the next one in order, or any new topic of any level. */
 export function chooseTopic(ctx: Ctx, host: HTMLElement): void {
   const suggested = dailyTopic(ctx.grammar, ctx.data, (t) => ctx.isTopicUnlocked(t));
-  const list = newTopics(ctx.grammar, ctx.data, () => true).filter((t) => t.id !== suggested?.id).slice(0, 7);
+  const fresh = ctx.grammar.filter((t) => !ctx.data.grammar[t.id]?.practicedAt && t.id !== suggested?.id);
+  const levels = LEVELS.filter((l) => fresh.some((t) => t.level === l));
   let close = () => {};
-  const option = (t: (typeof list)[number]) => {
+  const option = (t: GrammarTopic) => {
     const unlocked = ctx.isTopicUnlocked(t);
     return sheetOption({
       lead: levelChip(t.level),
@@ -88,16 +90,34 @@ export function chooseTopic(ctx: Ctx, host: HTMLElement): void {
       },
     });
   };
+  // Other topics by level: chips A1…C1+ with the number of new topics, the list below.
+  const list = h("div", { cls: "ew-sheet-list" });
+  const chips = h("div", { cls: "ew-chip-row ew-sheet-levels", attr: { role: "tablist", "aria-label": "Уровень тем" } });
+  const show = (level: Level) => {
+    chips.querySelectorAll("button").forEach((b) => b.classList.toggle("is-on", b.dataset.level === level));
+    list.replaceChildren(...fresh.filter((t) => t.level === level).map(option));
+  };
+  for (const level of levels) {
+    const n = fresh.filter((t) => t.level === level).length;
+    const b = h("button", { cls: "ew-filter-chip", attr: { type: "button", role: "tab", "data-level": level } }, [
+      h("span", { text: LEVEL_INFO[level].label }),
+      h("span", { cls: "ew-sheet-count", text: String(n) }),
+    ]);
+    b.addEventListener("click", () => show(level));
+    chips.append(b);
+  }
   close = openSheet(host, {
     title: "Грамматика",
     subtitle: "Какую тему пройти? Короткая статья и 10 упражнений.",
     body: [
       suggested ? group("Следующая по порядку") : null,
       suggested ? option(suggested) : null,
-      list.length ? group("Или другая") : null,
-      ...list.map(option),
+      levels.length ? group("Или другая, любого уровня") : null,
+      levels.length ? chips : null,
+      list,
     ],
   });
+  if (levels.length) show(suggested && levels.includes(suggested.level) ? suggested.level : levels[0]);
 }
 
 /** Opens a step of the lesson: reviews start at once, new words and grammar ask what to take. */

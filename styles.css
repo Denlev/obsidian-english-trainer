@@ -2965,3 +2965,31 @@
     animation: none !important;
   }
 }
+
+.ew-sheet-levels {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ew-sheet-levels .ew-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ew-sheet-count {
+  font-size: var(--font-ui-smaller, 12px);
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.ew-filter-chip.is-on .ew-sheet-count {
+  color: inherit;
+  opacity: 0.8;
+}
+
+.ew-sheet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
