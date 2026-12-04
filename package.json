@@ -7,19 +7,22 @@
   "type": "module",
   "scripts": {
     "dev": "node esbuild.config.mjs",
-    "build": "tsc --noEmit && node esbuild.config.mjs production",
-    "build:dev": "tsc --noEmit && node esbuild.config.mjs development",
+    "build": "npm run -s grammar && tsc --noEmit && node esbuild.config.mjs production",
+    "build:dev": "npm run -s grammar && tsc --noEmit && node esbuild.config.mjs development",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
-    "harness": "node harness/build.mjs",
+    "harness": "npm run -s grammar && node harness/build.mjs",
     "validate": "node scripts/validate-packs.mjs",
     "progress": "node scripts/progress.mjs",
-    "install-vault": "npm run build && node scripts/install.mjs"
+    "install-vault": "npm run build && node scripts/install.mjs",
+    "grammar": "node scripts/validate-grammar.mjs --partial --write --quiet",
+    "validate:grammar": "node scripts/validate-grammar.mjs"
   },
   "license": "UNLICENSED",
   "devDependencies": {
     "@types/node": "^24.0.0",
     "esbuild": "^0.28.2",
     "lucide": "^1.84.0",
+    "marked": "^18.4.0",
     "obsidian": "^1.14.4",
     "typescript": "^5.9.0",
     "wink-lemmatizer": "^3.0.4"

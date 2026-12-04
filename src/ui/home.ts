@@ -1,4 +1,5 @@
 import type { Ctx, Page } from "../controller.ts";
+import { dueTopics } from "../grammar.ts";
 import { accuracy, dayKey, lastDays, streak, today } from "../data.ts";
 import { rowKey } from "../quiz.ts";
 import { isDue, wordStatus } from "../srs.ts";
@@ -56,6 +57,7 @@ export class HomeView extends View {
       this.todayCard(todo, due, newLeft, day.reviewed, goal),
       h("nav", { cls: "ew-nav", attr: { "aria-label": "Разделы" } }, [
         this.navItem("learn", "sparkles", "Learn New Words", "Тесты по темам: проверьте, какие слова уже знаете"),
+        this.grammarNav(now),
         this.navItem("study", "table", "Study Words", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в тренировке`),
         this.navItem("train", "dumbbell", "Train", todo ? `${todo} ${plural(todo, "карточка", "карточки", "карточек")} на сегодня` : "На сегодня всё повторено", todo),
       ]),
@@ -219,6 +221,16 @@ export class HomeView extends View {
         ? button("Тренировать", () => this.ctx.open("train"), { cls: "ew-btn-primary", icon: "play" })
         : button("Новые слова", () => this.ctx.open("learn"), { cls: "ew-btn-secondary", icon: "sparkles" }),
     ]);
+  }
+
+  private grammarNav(now: Date): HTMLElement {
+    const topics = this.ctx.grammar;
+    const done = topics.filter((t) => this.ctx.data.grammar[t.id]?.practicedAt).length;
+    const due = dueTopics(topics, this.ctx.data.grammar, now).length;
+    const desc = !topics.length
+      ? "Статьи и практика по уровням"
+      : `${done} из ${topics.length} ${plural(topics.length, "темы", "тем", "тем")} пройдено${due ? ` · ${due} к повторению` : ""}`;
+    return this.navItem("grammar", "book-open", "Grammar", desc, due);
   }
 
   private navItem(page: Page, iconName: string, title: string, desc: string, badge = 0): HTMLElement {

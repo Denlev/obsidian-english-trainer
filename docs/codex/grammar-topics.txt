@@ -1,0 +1,27 @@
+Task: write grammar topics LEVEL for the English Words Obsidian plugin (repository in the current directory). Russian-speaking learners.
+
+Topics: every topic with "level": "LEVEL" in data/grammar/topics.json that has no file in data/grammar/topics/ yet, in list order. File per topic: data/grammar/topics/<id>.json. Files that already exist are finished: do not change them.
+
+Format and style: copy the approach of the pilot topics PILOTS (read one or two of them first) and the rules below. Types: src/grammar.ts; checks: scripts/validate-grammar.mjs.
+{"id": "...", "article": "...markdown...", "keyPoints": ["...", "..."], "exercises": [...]}
+
+Article (Russian explanation, English examples), 1500–4500 characters of Markdown:
+- Sections with ### headings only, e.g. "### Когда используем", "### Как образуется" (a Markdown table for forms when it helps), "### Примеры", "### Частые ошибки" (required: typical mistakes of Russian speakers, lines like "❌ He go to work. → ✅ He goes to work." with a short reason), optional "### Сравните" with a close topic.
+- Examples as list lines: "- I **work** in a bank. — Я работаю в банке." Bold the grammar form.
+- Plain, friendly, precise; explain only this topic (mention a related topic in one line at most); no filler, no links, no HTML.
+keyPoints: 3–5 short Russian rules (max 160 characters each).
+Exercises: 18–20 per topic, all different sentences, natural everyday English (A2–B1 vocabulary for A1–B1 topics; richer for B2–C1):
+- at least 6 "choice" (one "___", 3–4 options; distractors are typical learner mistakes);
+- at least 4 "input" with "hint" (base form or words to use) and every correct variant in "answers" (contracted and full forms);
+- at least 3 "order" (words = the words of answer without final punctuation; no commas in the sentence);
+- at least 3 "fix" (exactly one wrong word, occurring once in q);
+- explain: one Russian sentence on why this answer is right for this sentence (no generic copies; the same explain may appear at most twice in the whole course);
+- ru: natural Russian translation of the correct sentence.
+- Every exercise must test this topic's rule and have exactly one correct answer: check that no other option also fits.
+- Original text only; do not copy textbooks or websites.
+
+Write every topic and exercise yourself. Do NOT generate content with code, templates or loops: a script may only check files. Content is reviewed by hand; generated filler means the work is thrown away.
+
+After each topic run `node scripts/validate-grammar.mjs --topic <id>` and fix all errors before the next one. At the end run `node scripts/validate-grammar.mjs --partial` (another run may be writing other levels at the same time; ignore errors in topics of other levels). Change no files except your new topic files. No network, no commits.
+
+Do not print topic content in your messages. Final reply in Russian, short: topics written, the validator's last lines, and topics where you were unsure about a rule or an answer.

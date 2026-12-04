@@ -4,14 +4,17 @@ Learn English words inside Obsidian. The plugin opens as one tab (ribbon icon or
 
 - **Главная** — "Знаю N слов" (words marked known, answered right or learned in training, by CEFR level, with a goal and growth), today's goal, streak, word progress, 2-week activity and a menu.
 - **Новые слова** — choose word levels (A1–C1+, CEFR) and a topic, then answer 4-option quizzes. Wrong answers are added to your word table automatically; "Add to study" and "I know this word" buttons; back button to the previous word; keyboard 1–4 / Enter / ←.
-- **Тренировка** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank, typing. After each answer you see the definition and example from your table and when the word comes back.
+- **Грамматика** — topics from A1 to C1+, filtered by level, section and search. Each topic is a short article in Russian (rules, forms, examples, typical mistakes of Russian speakers) followed by 10 exercises: multiple choice, typing the missing words, building a sentence from words, and finding the mistake. Every answer is explained. After practice the topic comes back in training on its own schedule (switch "Повторять в тренировке" per topic).
+- **Тренировка** — spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Exercises get harder as you learn a word: recognition (EN→RU), recall (RU→EN), fill-in-the-blank, typing. After each answer you see the definition and example from your table and when the word comes back. Grammar topics that are due add three exercises each (up to three topics per session), mixed in between the word cards.
+
+How grammar is remembered: the plugin uses the methods with the strongest evidence for learning rules — explicit explanation followed by practice with immediate corrective feedback, retrieval practice spaced over growing intervals (the same FSRS scheduler as for words, one card per topic, graded by the share of right answers), interleaving topics with each other and with words, and mostly production tasks (typing, word order, error correction) in reviews, with new sentences each time.
 - **Study Words** — opens your word table, a plain Markdown note, in a new Obsidian tab: `| Слово | Перевод | Объяснение | Пример | # |`. You can point the plugin at an existing table in the same format.
 
 The window follows your theme (light/dark, any accent colour). Pronunciation uses your system's text-to-speech and works offline.
 
 ## Pricing and disclosures
 
-- **Payment is required for full access.** The "Popular words" topic is free. A one-time purchase (no subscription) unlocks all other topics, including topics added in later versions.
+- **Payment is required for full access.** The "Popular words" topic and A1 grammar are free. A one-time purchase (no subscription) unlocks all other topics and all grammar, including topics added in later versions.
 - **Network use:** only to activate and re-check a license key with Lemon Squeezy (`api.lemonsqueezy.com`), at most once a week. Nothing else is sent. If the server can't be reached, an activated license keeps working.
 - No telemetry, no ads, no account.
 
@@ -28,7 +31,8 @@ npm install
 npm run dev        # watch build to main.js
 npm run build:dev  # one-off dev build (accepts the test key DEV-UNLOCK)
 npm run build      # production build
-npm test           # logic tests: table parsing, quiz options, FSRS, streaks
+npm test           # logic tests: table parsing, quiz options, FSRS, streaks, grammar
+npm run validate:grammar  # checks every grammar topic (build merges valid ones into data/grammar.json)
 npm run harness    # builds harness/dist: the real views in a browser with a stubbed Obsidian API
 ```
 
@@ -41,3 +45,4 @@ Before selling: create the product in Lemon Squeezy and fill `LICENSE_CONFIG` in
 - Word frequency: [top-english-wordlists](https://github.com/david47k/top-english-wordlists) (david47k), derived from Google Books Ngrams (2012), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). `scripts/build-wordlist.mjs` turns it into `data/wordlist-2500.txt` (lemmas via [wink-lemmatizer](https://github.com/winkjs/wink-lemmatizer), MIT; validity via WordNet lemmas from wink-lexicon).
 - Word levels: The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html (via [olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj)); free for research and commercial use with citation. CEFR-J covers A1–B2; other words are shown as C1+. `scripts/assign-levels.mjs` writes `data/levels.json`.
 - Dictionary entries in `data/packs/` (translations, definitions, examples) were written for this project and are checked by `npm run validate`.
+- Grammar topic list: based on the CEFR-J Grammar Profile Version 20180315 (Tono Laboratory, Tokyo University of Foreign Studies), retrieved from http://www.cefr-j.org/download.html via [olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj); free for research and commercial use with citation. Its levels also draw on the British Council / EAQUALS Core Inventory and the English Grammar Profile columns of that file. Articles and exercises in `data/grammar/` were written for this project and are checked by `npm run validate:grammar`.

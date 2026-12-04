@@ -1,15 +1,18 @@
 import type { Ctx } from "../controller.ts";
 import { today } from "../data.ts";
+import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
 import { buildChoice, checkTyped, findWordForm, rowKey, shuffle, type TypedResult } from "../quiz.ts";
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
 import { button, h, icon, inline, levelChip, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type";
 
 interface Item {
+  kind: "word";
   row: StudyRow;
   mode: Mode;
   prompt: string;
@@ -26,14 +29,33 @@ interface Item {
   nextLabel: string | null;
 }
 
+/** A grammar exercise from a topic due for review, placed between word cards. */
+interface GrammarItem {
+  kind: "grammar";
+  topic: GrammarTopic;
+  index: number;
+  card: ExerciseCard | null;
+}
+
+type QueueItem = Item | GrammarItem;
+
+interface TopicTally {
+  correct: number;
+  total: number;
+  expected: number;
+  shown: number[];
+}
+
 interface Session {
-  queue: Item[];
+  queue: QueueItem[];
   pos: number;
   practice: boolean;
   correct: number;
   wrong: number;
   scheduled: Set<string>;
   startedAt: number;
+  grammar: Map<string, TopicTally>;
+  topicsDone: number;
 }
 
 const MODE_LABEL: Record<Mode, string> = {
@@ -67,6 +89,10 @@ export class TrainView extends View {
     return this.ctx.data.cards[rowKey(row)];
   }
 
+  private grammarDue(): GrammarTopic[] {
+    return dueTopics(this.ctx.grammar, this.ctx.data.grammar).slice(0, REVIEW_TOPICS_PER_SESSION);
+  }
+
   private plan(): { due: StudyRow[]; fresh: StudyRow[]; newLeft: number } {
     const now = new Date();
     const due = this.rows
@@ -83,29 +109,35 @@ export class TrainView extends View {
     // Rows without a translation (notes, unfinished lines) can't be asked.
     this.rows = (await this.ctx.readTrainRows()).filter((r) => r.translations.length > 0);
     const { due, fresh } = this.plan();
+    const topics = this.grammarDue();
+    const inReview = Object.values(this.ctx.data.grammar).filter((p) => p.review && p.card).length;
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
         h("h2", { cls: "ew-title", text: "Тренировка" }),
-        h("p", { cls: "ew-subtitle", text: "Слова повторяются по расписанию FSRS: трудные — чаще, лёгкие — реже." }),
+        h("p", { cls: "ew-subtitle", text: "Слова и темы грамматики повторяются по расписанию FSRS: трудные — чаще, лёгкие — реже." }),
       ]),
     ]);
 
-    if (this.rows.length === 0) {
+    if (this.rows.length === 0 && topics.length === 0) {
       this.setContent(
         header,
         h("section", { cls: "ew-card ew-empty" }, [
           h("div", { cls: "ew-done-emoji", text: "📭" }),
-          h("p", { text: "В Study Words пока нет слов." }),
-          button("Найти новые слова", () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" }),
+          h("p", { text: inReview ? "В Study Words пока нет слов, а темы грамматики повторены." : "В Study Words пока нет слов." }),
+          h("div", { cls: "ew-actions ew-actions-center" }, [
+            button("Найти новые слова", () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" }),
+            button("Грамматика", () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open" }),
+          ]),
         ]),
       );
       return;
     }
 
-    const total = due.length + fresh.length;
+    const total = due.length + fresh.length + topics.length;
     const stats = h("div", { cls: "ew-tiles" }, [
       this.tile(String(due.length), "к повторению", "rotate-ccw"),
       this.tile(String(fresh.length), "новых сегодня", "sparkles"),
+      inReview ? this.tile(String(topics.length), plural(topics.length, "тема грамматики", "темы грамматики", "тем грамматики"), "book-open") : null,
       this.tile(String(this.rows.length), "всего в списке", "list"),
     ]);
 
@@ -122,7 +154,7 @@ export class TrainView extends View {
           h("p", { cls: "ew-strong", text: "На сегодня всё повторено" }),
           next ? h("p", { cls: "ew-muted", text: `Следующее повторение ${dueLabel(next)}.` }) : null,
           h("div", { cls: "ew-actions ew-actions-center" }, [
-            button("Дополнительная практика", () => this.start(true), { cls: "ew-btn-secondary", icon: "dumbbell" }),
+            this.rows.length ? button("Дополнительная практика", () => this.start(true), { cls: "ew-btn-secondary", icon: "dumbbell" }) : null,
             button("Новые слова", () => this.ctx.open("learn"), { cls: "ew-btn-ghost", icon: "sparkles" }),
           ]),
           h("p", { cls: "ew-hint", text: "Дополнительная практика не меняет расписание повторений." }),
@@ -135,12 +167,20 @@ export class TrainView extends View {
       header,
       stats,
       h("section", { cls: "ew-card ew-start" }, [
-        h("p", { cls: "ew-strong", text: `Сегодня: ${total} ${plural(total, "карточка", "карточки", "карточек")}` }),
-        h("p", { cls: "ew-muted", text: `Примерно ${Math.max(1, Math.round(total * 0.2))} мин.` }),
+        h("p", { cls: "ew-strong", text: this.todayText(due.length + fresh.length, topics.length) }),
+        topics.length ? h("p", { cls: "ew-muted ew-small", text: `Грамматика: ${topics.map((t) => t.title).join(", ")}` }) : null,
+        h("p", { cls: "ew-muted", text: `Примерно ${Math.max(1, Math.round((due.length + fresh.length) * 0.2 + topics.length * 1.5))} мин.` }),
         button("Начать тренировку", () => this.start(false), { cls: "ew-btn-primary ew-btn-lg", icon: "play" }),
       ]),
     );
     this.focus();
+  }
+
+  private todayText(cards: number, topics: number): string {
+    const parts = [];
+    if (cards) parts.push(`${cards} ${plural(cards, "карточка", "карточки", "карточек")}`);
+    if (topics) parts.push(`${topics} ${plural(topics, "тема", "темы", "тем")} грамматики`);
+    return `Сегодня: ${parts.join(" и ")}`;
   }
 
   private tile(value: string, label: string, iconName: string): HTMLElement {
@@ -155,8 +195,18 @@ export class TrainView extends View {
       const { due, fresh } = this.plan();
       rows = [...due, ...shuffle(fresh)];
     }
-    const queue = rows.map((r) => this.makeItem(r, practice));
-    this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now() };
+    const words: QueueItem[] = rows.map((r) => this.makeItem(r, practice));
+    const grammar = new Map<string, TopicTally>();
+    const exercises: GrammarItem[][] = [];
+    if (!practice) {
+      for (const topic of this.grammarDue()) {
+        const shown = pickReview(topic, this.ctx.data.grammar[topic.id]?.recent);
+        grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown });
+        exercises.push(shown.map((index) => ({ kind: "grammar", topic, index, card: null })));
+      }
+    }
+    const queue = interleave(words, roundRobin(exercises));
+    this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0 };
     this.renderItem();
   }
 
@@ -182,6 +232,7 @@ export class TrainView extends View {
     const others = this.rows.filter((r) => rowKey(r) !== key);
     const dictOthers = [...this.dict.values()].filter((w) => normalizeWord(w.word) !== key);
     const base: Item = {
+      kind: "word",
       row,
       mode,
       prompt: row.word,
@@ -221,9 +272,79 @@ export class TrainView extends View {
     return { ...base, prompt: ruPrompt };
   }
 
-  private get item(): Item | null {
+  private get current(): QueueItem | null {
     const s = this.session;
     return s ? s.queue[s.pos] ?? null : null;
+  }
+
+  private get item(): Item | null {
+    const it = this.current;
+    return it?.kind === "word" ? it : null;
+  }
+
+  private grammarAnswered(it: GrammarItem, right: boolean): void {
+    const s = this.session;
+    if (!s) return;
+    if (right) s.correct++;
+    else s.wrong++;
+    const tally = s.grammar.get(it.topic.id);
+    if (tally) {
+      tally.total++;
+      if (right) tally.correct++;
+      if (tally.total === tally.expected) {
+        this.ctx.recordGrammar(it.topic.id, { correct: tally.correct, total: tally.total, shown: tally.shown, practice: false });
+        s.topicsDone++;
+      }
+    }
+    this.renderItem();
+  }
+
+  private renderGrammarItem(s: Session, it: GrammarItem): void {
+    it.card ??= new ExerciseCard(it.topic.exercises[it.index], (right) => this.grammarAnswered(it, right), () => this.focus());
+    const ex = it.topic.exercises[it.index];
+    const done = it.card.done;
+    const p = this.ctx.data.grammar[it.topic.id];
+    const tally = s.grammar.get(it.topic.id);
+    const finished = done && tally && tally.total === tally.expected;
+    this.setContent(
+      this.topBar(s, done),
+      h("section", { cls: "ew-card ew-word-card ew-ex-card" }, [
+        h("div", { cls: "ew-card-top" }, [
+          h("span", { cls: "ew-chip ew-chip-accent" }, [icon("book-open"), h("span", { text: "Грамматика" })]),
+          h("span", { cls: "ew-chip", text: EXERCISE_LABEL[ex.type] }),
+          levelChip(it.topic.level),
+        ]),
+        h("div", { cls: "ew-gr-topic-line ew-muted ew-small", text: it.topic.title }),
+        it.card.el,
+      ]),
+      finished && p?.card ? h("div", { cls: "ew-hint", text: `Тема «${it.topic.title}»: ${tally.correct} из ${tally.total}, следующее повторение ${dueLabel(p.card)}.` }) : null,
+      done
+        ? h("footer", { cls: "ew-actions" }, [
+            done && !it.card.result ? button("Статья", () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open", title: "Открыть раздел грамматики" }) : null,
+            h("span", { cls: "ew-spacer" }),
+            button("Дальше", () => this.next(), { cls: "ew-btn-primary", iconAfter: "arrow-right" }),
+          ])
+        : null,
+      h("div", { cls: "ew-hint", text: done ? "Enter — дальше" : ex.type === "choice" ? "1–4 — выбрать" : ex.type === "input" ? "Enter — проверить" : ex.type === "order" ? "Нажимайте на слова по порядку" : "Нажмите на слово с ошибкой" }),
+    );
+    if (!done && ex.type === "input") it.card.focusInput();
+    else this.focus();
+  }
+
+  private topBar(s: Session, done: boolean): HTMLElement {
+    const position = Math.min(s.pos + 1, s.queue.length);
+    const frag = h("div", { cls: "ew-train-top" }, [
+      h("header", { cls: "ew-quiz-top" }, [
+        button("", () => this.stop(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Закончить тренировку" }),
+        h("div", { cls: "ew-quiz-meta" }, [
+          h("span", { cls: "ew-quiz-topic", text: s.practice ? "Дополнительная практика" : "Тренировка" }),
+          h("span", { cls: "ew-muted ew-small", text: `${position} / ${s.queue.length}` }),
+        ]),
+        h("span", { cls: "ew-btn-spacer" }),
+      ]),
+      progressBar(s.pos + (done ? 1 : 0), s.queue.length, "ew-bar-thin"),
+    ]);
+    return frag;
   }
 
   private async finish(it: Item, result: TypedResult): Promise<void> {
@@ -273,6 +394,11 @@ export class TrainView extends View {
 
   private renderItem(): void {
     const s = this.session;
+    const cur = this.current;
+    if (s && cur?.kind === "grammar") {
+      this.renderGrammarItem(s, cur);
+      return;
+    }
     const it = this.item;
     if (!s || !it) return;
     const done = it.result !== null;
@@ -359,17 +485,8 @@ export class TrainView extends View {
       ]);
     }
 
-    const position = Math.min(s.pos + 1, s.queue.length);
     this.setContent(
-      h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.stop(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Закончить тренировку" }),
-        h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: s.practice ? "Дополнительная практика" : "Тренировка" }),
-          h("span", { cls: "ew-muted ew-small", text: `${position} / ${s.queue.length}` }),
-        ]),
-        h("span", { cls: "ew-btn-spacer" }),
-      ]),
-      progressBar(s.pos + (done ? 1 : 0), s.queue.length, "ew-bar-thin"),
+      this.topBar(s, done),
       h("section", { cls: "ew-card ew-word-card" }, [
         h("div", { cls: "ew-card-top" }, [
           h("span", { cls: "ew-chip", text: MODE_LABEL[it.mode] }),
@@ -414,9 +531,12 @@ export class TrainView extends View {
         h("h2", { cls: "ew-title", text: "Тренировка завершена" }),
         h("div", { cls: "ew-tiles" }, [
           this.tile(`${pct}%`, "точность", "target"),
-          this.tile(String(s.scheduled.size || answered), s.practice ? "ответов" : plural(s.scheduled.size, "слово", "слова", "слов"), "layers"),
+          s.scheduled.size || s.practice || !s.topicsDone
+            ? this.tile(String(s.scheduled.size || answered), s.practice ? "ответов" : plural(s.scheduled.size, "слово", "слова", "слов"), "layers")
+            : this.tile(String(s.topicsDone), plural(s.topicsDone, "тема", "темы", "тем"), "book-open"),
           this.tile(`${minutes}`, "мин", "timer"),
         ]),
+        s.topicsDone ? h("p", { cls: "ew-muted", text: `Повторено ${s.topicsDone} ${plural(s.topicsDone, "тема", "темы", "тем")} грамматики.` }) : null,
         s.practice ? h("p", { cls: "ew-hint", text: "Это была практика без изменения расписания." }) : null,
         h("div", { cls: "ew-actions ew-actions-center" }, [
           button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-secondary", icon: "home" }),
@@ -427,6 +547,16 @@ export class TrainView extends View {
   }
 
   protected onKey(e: KeyboardEvent): void {
+    const cur = this.current;
+    if (this.session && cur?.kind === "grammar" && cur.card && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      if (cur.card.handleKey(e)) {
+        e.preventDefault();
+      } else if (cur.card.done && (e.key === "Enter" || e.key === " " || e.key === "ArrowRight")) {
+        e.preventDefault();
+        this.next();
+      }
+      return;
+    }
     const it = this.item;
     if (!this.session || !it || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target instanceof HTMLInputElement) return;
@@ -439,3 +569,4 @@ export class TrainView extends View {
     }
   }
 }
+

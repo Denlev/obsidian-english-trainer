@@ -330,7 +330,7 @@
 
 .ew-tiles {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
   gap: 8px;
 }
 
@@ -1864,4 +1864,409 @@
 @keyframes ew-rise-bar {
   from { transform: scaleY(0); }
   to { transform: scaleY(1); }
+}
+
+/* ---------- Grammar ---------- */
+
+.ew-gr-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ew-root .ew-search {
+  width: 100%;
+}
+.ew-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ew-root .ew-filter-chip {
+  height: auto;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--ew-border);
+  background: var(--ew-surface);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller, 12px);
+  cursor: pointer;
+}
+.ew-root .ew-filter-chip:hover {
+  background: var(--ew-hover);
+  color: var(--text-normal);
+}
+.ew-root .ew-filter-chip.is-on {
+  background: color-mix(in srgb, var(--ew-accent) 16%, transparent);
+  border-color: color-mix(in srgb, var(--ew-accent) 45%, transparent);
+  color: var(--ew-accent);
+  font-weight: 600;
+}
+.ew-gr-level {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ew-gr-level .ew-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ew-gr-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius);
+  overflow: hidden;
+  background: var(--ew-surface-2);
+}
+.ew-root .ew-gr-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: auto;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 0;
+  border-top: 1px solid var(--ew-border);
+  background: transparent;
+  box-shadow: none;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+  color: var(--text-normal);
+}
+.ew-root .ew-gr-row:first-child {
+  border-top: none;
+}
+.ew-root .ew-gr-row:hover {
+  background: var(--ew-hover);
+}
+.ew-gr-status {
+  flex: none;
+  display: flex;
+  color: var(--text-faint);
+}
+.ew-gr-row.is-read .ew-gr-status {
+  color: var(--ew-accent);
+}
+.ew-gr-row.is-practiced .ew-gr-status {
+  color: var(--ew-ok);
+}
+.ew-gr-row.is-due .ew-gr-status,
+.ew-gr-row.is-due .ew-gr-side {
+  color: var(--ew-warn);
+}
+.ew-gr-row.is-locked {
+  opacity: 0.7;
+}
+.ew-gr-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ew-gr-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  font-weight: 600;
+}
+.ew-gr-en {
+  font-weight: 400;
+  font-size: var(--font-ui-smaller, 12px);
+  color: var(--text-faint);
+}
+.ew-gr-summary {
+  font-size: var(--font-ui-small, 13px);
+  color: var(--text-muted);
+}
+.ew-gr-side {
+  flex: none;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.ew-root .ew-gr-next {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: auto;
+  padding: 14px 16px;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--ew-accent) 40%, var(--ew-border));
+}
+.ew-root .ew-gr-next:hover {
+  background: var(--ew-hover);
+}
+.ew-gr-next .ew-nav-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+.ew-gr-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ew-gr-hero .ew-title {
+  margin: 0;
+}
+.ew-gr-hero-en {
+  font-size: var(--font-ui-medium, 15px);
+}
+.ew-gr-hero .ew-subtitle {
+  margin: 4px 0 0;
+}
+
+/* The article uses the theme's own Markdown styles; only spacing is set here. */
+.ew-article {
+  padding: 4px 2px;
+  line-height: var(--line-height-normal, 1.6);
+  user-select: text;
+}
+.ew-article h3 {
+  margin: 1.4em 0 0.5em;
+  font-size: 1.12em;
+}
+.ew-article h3:first-child {
+  margin-top: 0.2em;
+}
+.ew-article table {
+  margin: 0.6em 0;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.ew-article th,
+.ew-article td {
+  padding: 6px 10px;
+  border: 1px solid var(--ew-border);
+}
+.ew-article th {
+  background: var(--ew-surface-2);
+}
+.ew-article ul {
+  padding-left: 1.3em;
+}
+.ew-article li {
+  margin: 0.25em 0;
+}
+.ew-gr-key ul {
+  margin: 0;
+  padding-left: 1.2em;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ew-gr-key .ew-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ew-gr-key .ew-card-title .ew-icon {
+  color: var(--ew-accent);
+}
+.ew-gr-review {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 8px;
+}
+.ew-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: var(--font-ui-small, 13px);
+}
+.ew-gr-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ew-gr-pager .ew-btn {
+  max-width: 48%;
+}
+.ew-gr-pager .ew-btn span:not(.ew-icon) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ew-gr-score {
+  font-size: 2.6em;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ew-accent);
+}
+.ew-gr-topic-line {
+  margin-top: -4px;
+}
+
+/* Exercises */
+.ew-ex {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  align-self: stretch;
+  text-align: center;
+}
+.ew-ex .ew-type-row,
+.ew-ex .ew-options {
+  text-align: left;
+}
+.ew-ex-feedback {
+  text-align: left;
+}
+.ew-ex-sentence {
+  font-size: 1.3em;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.ew-blank-hint {
+  color: var(--text-muted);
+  font-weight: 500;
+  font-style: italic;
+  font-size: 0.85em;
+}
+.ew-blank s {
+  color: var(--ew-bad);
+  font-weight: 500;
+}
+.ew-ex-ru {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small, 13px);
+}
+.ew-ex-card .ew-options {
+  margin-top: 2px;
+}
+.ew-ex-feedback {
+  margin-top: 2px;
+}
+.ew-ex-answer {
+  font-weight: 600;
+  font-size: 1.05em;
+}
+.ew-ex-explain {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+.ew-ex-explain .ew-icon {
+  flex: none;
+  margin-top: 2px;
+  color: var(--ew-mid);
+}
+.ew-order {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ew-order-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 8px 10px;
+  border: 2px dashed var(--ew-border);
+  border-radius: var(--ew-radius-s);
+}
+.ew-order-line.is-correct {
+  border-style: solid;
+  border-color: var(--ew-ok);
+  background: rgba(var(--ew-ok-rgb), 0.08);
+}
+.ew-order-line.is-wrong {
+  border-style: solid;
+  border-color: var(--ew-bad);
+  background: rgba(var(--ew-bad-rgb), 0.08);
+}
+.ew-order-punct {
+  margin-left: -4px;
+  font-weight: 600;
+}
+.ew-order-pool {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.ew-root .ew-token {
+  height: auto;
+  padding: 6px 12px;
+  border-radius: var(--ew-radius-s);
+  border: 1px solid var(--ew-border);
+  background: var(--ew-surface);
+  box-shadow: 0 1px 0 var(--ew-border);
+  font-size: 1.05em;
+  cursor: pointer;
+  color: var(--text-normal);
+  transition: transform 0.12s var(--ew-ease), background-color 0.12s;
+}
+.ew-root .ew-token:hover:not(:disabled) {
+  background: var(--ew-hover);
+  transform: translateY(-1px);
+}
+.ew-root .ew-token.is-placed {
+  background: color-mix(in srgb, var(--ew-accent) 14%, var(--ew-surface));
+  border-color: color-mix(in srgb, var(--ew-accent) 40%, var(--ew-border));
+}
+.ew-root .ew-token.is-used {
+  visibility: hidden;
+}
+.ew-root .ew-token:disabled {
+  cursor: default;
+}
+.ew-order-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ew-fix {
+  line-height: 2.1;
+  word-spacing: -0.15em;
+}
+.ew-root .ew-fix-word {
+  display: inline;
+  height: auto;
+  padding: 2px 4px;
+  margin: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  font: inherit;
+  color: var(--text-normal);
+  cursor: pointer;
+  border-bottom: 2px dotted var(--ew-border);
+}
+.ew-root .ew-fix-word:hover:not(:disabled) {
+  background: var(--ew-hover);
+}
+.ew-root .ew-fix-word:disabled {
+  cursor: default;
+}
+.ew-root .ew-fix-word.is-correct {
+  background: rgba(var(--ew-ok-rgb), 0.16);
+  color: var(--ew-ok);
+  border-bottom-color: var(--ew-ok);
+}
+.ew-root .ew-fix-word.is-wrong {
+  background: rgba(var(--ew-bad-rgb), 0.14);
+  color: var(--ew-bad);
+  border-bottom-color: var(--ew-bad);
 }

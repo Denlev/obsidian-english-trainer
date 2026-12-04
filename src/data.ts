@@ -1,3 +1,4 @@
+import type { GrammarProgress } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
 import type { Level } from "./types.ts";
 
@@ -14,6 +15,8 @@ export interface Settings {
   ownOrder: "sequential" | "random";
   /** Word levels shown in Learn New Words. */
   levels: Level[];
+  /** Grammar topic levels shown in the grammar list. */
+  grammarLevels: Level[];
 }
 
 export interface DayStat {
@@ -48,6 +51,8 @@ export interface PluginData {
   trainOwn: string[];
   /** Known-words count per day (YYYY-MM-DD), for the growth chart. */
   knownHistory: Record<string, number>;
+  /** Grammar topics: reading, practice scores and the review schedule. */
+  grammar: Record<string, GrammarProgress>;
 }
 
 export const DEFAULT_STUDY_FILE = "EnglishWords/Study Words.md";
@@ -65,6 +70,7 @@ export function defaultData(): PluginData {
       tts: true,
       ttsRate: 0.9,
       levels: ["A1", "A2", "B1", "B2", "C1"],
+      grammarLevels: ["A1", "A2", "B1", "B2", "C1"],
     },
     cards: {},
     seen: {},
@@ -73,6 +79,7 @@ export function defaultData(): PluginData {
     license: null,
     knownHistory: {},
     trainOwn: [],
+    grammar: {},
   };
 }
 
@@ -92,6 +99,7 @@ export function mergeData(raw: unknown): PluginData {
     license: r.license ?? null,
     knownHistory: r.knownHistory ?? {},
     trainOwn: r.trainOwn ?? [],
+    grammar: r.grammar ?? {},
   };
 }
 

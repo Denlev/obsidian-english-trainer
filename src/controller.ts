@@ -1,14 +1,26 @@
 import type { PluginData } from "./data.ts";
+import type { GrammarProgress, GrammarTopic } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 
-export type Page = "home" | "learn" | "study" | "train";
+export type Page = "home" | "learn" | "grammar" | "study" | "train";
 
 /** What the views need from the plugin. The browser harness implements it in memory. */
 export interface Ctx {
   readonly data: PluginData;
   readonly packs: Pack[];
   isUnlocked(pack: Pack): boolean;
+  /** Grammar topics, easy to hard. */
+  readonly grammar: GrammarTopic[];
+  /** A1 topics are free; the rest open with the one-time purchase. */
+  isTopicUnlocked(topic: GrammarTopic): boolean;
+  /** Renders Markdown (a grammar article) into el; returns a cleanup function. */
+  renderMarkdown(markdown: string, el: HTMLElement): Promise<() => void>;
+  markGrammarRead(id: string): void;
+  /** Records a practice (after the article) or a review in training; schedules the next review. */
+  recordGrammar(id: string, result: { correct: number; total: number; shown: number[]; practice: boolean }): GrammarProgress;
+  /** Turns reviews of a topic in training on or off. */
+  setGrammarReview(id: string, on: boolean): void;
   readStudyRows(): Promise<StudyRow[]>;
   /** Words to train: Study Words plus words from the user's own tables sent to training. */
   readTrainRows(): Promise<StudyRow[]>;

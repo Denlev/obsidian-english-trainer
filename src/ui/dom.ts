@@ -1,4 +1,6 @@
 import { setIcon } from "obsidian";
+import { LEVEL_INFO, LEVELS } from "../levels.ts";
+import type { Level } from "../types.ts";
 
 type Child = Node | string | null | undefined | false;
 
@@ -85,6 +87,29 @@ export function levelChip(level?: string): HTMLElement | null {
   if (!level) return null;
   const label = level === "C1" ? "C1+" : level;
   return h("span", { cls: `ew-chip ew-lv ew-lv-${level.toLowerCase()}`, text: label, attr: { title: "Уровень CEFR" } });
+}
+
+/** Level buttons A1…C1+; at least one stays on. */
+export function levelPicker(chosen: Level[], label: string, onChange: (levels: Level[]) => void): HTMLElement {
+  const on = new Set(chosen);
+  return h("div", { cls: "ew-levels", attr: { role: "group", "aria-label": label } }, [
+    h("span", { cls: "ew-levels-label", text: label }),
+    h("div", { cls: "ew-levels-row" }, LEVELS.map((level) => {
+      const active = on.has(level);
+      const b = h("button", { cls: `ew-level ew-lv-${level.toLowerCase()} ${active ? "is-on" : ""}`, attr: { type: "button", "aria-pressed": String(active) } }, [
+        h("span", { cls: "ew-level-code", text: LEVEL_INFO[level].label }),
+        h("span", { cls: "ew-level-name", text: LEVEL_INFO[level].name }),
+      ]);
+      b.addEventListener("click", () => {
+        const next = new Set(on);
+        if (active) next.delete(level);
+        else next.add(level);
+        if (next.size === 0) return;
+        onChange(LEVELS.filter((l) => next.has(l)));
+      });
+      return b;
+    })),
+  ]);
 }
 
 const POS_LABEL: Record<string, string> = {

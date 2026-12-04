@@ -1,21 +1,24 @@
 import type { Ctx } from "../controller.ts";
+import { dueTopics } from "../grammar.ts";
 import { rowKey } from "../quiz.ts";
 import { isDue } from "../srs.ts";
 import type { View } from "./dom.ts";
 import { h, icon } from "./dom.ts";
+import { GrammarView } from "./grammar.ts";
 import { HomeView } from "./home.ts";
 import { LearnView } from "./learn.ts";
 import { TrainView } from "./train.ts";
 
-export type ShellPage = "home" | "learn" | "train";
+export type ShellPage = "home" | "learn" | "grammar" | "train";
 
 export function isShellPage(value: unknown): value is ShellPage {
-  return value === "home" || value === "learn" || value === "train";
+  return value === "home" || value === "learn" || value === "grammar" || value === "train";
 }
 
 const TABS: { page: ShellPage; label: string; icon: string }[] = [
   { page: "home", label: "Главная", icon: "home" },
   { page: "learn", label: "Новые слова", icon: "sparkles" },
+  { page: "grammar", label: "Грамматика", icon: "book-open" },
   { page: "train", label: "Тренировка", icon: "dumbbell" },
 ];
 
@@ -77,7 +80,8 @@ export class Shell {
       b.classList.toggle("is-active", p === page);
       b.setAttribute("aria-selected", String(p === page));
     }
-    this.current = page === "learn" ? new LearnView(this.ctx) : page === "train" ? new TrainView(this.ctx) : new HomeView(this.ctx);
+    this.current =
+      page === "learn" ? new LearnView(this.ctx) : page === "grammar" ? new GrammarView(this.ctx) : page === "train" ? new TrainView(this.ctx) : new HomeView(this.ctx);
     this.current.mount(this.host);
     this.root.parentElement?.scrollTo?.({ top: 0 });
     this.onPage(page);
@@ -90,7 +94,7 @@ export class Shell {
     const due = rows.filter((r) => {
       const card = this.ctx.data.cards[rowKey(r)];
       return isDue(card, now) && (card?.reps ?? 0) > 0;
-    }).length;
+    }).length + dueTopics(this.ctx.grammar, this.ctx.data.grammar, now).length;
     this.badge.textContent = due ? String(due) : "";
     this.badge.toggleAttribute("hidden", !due);
   }

@@ -1,0 +1,33 @@
+Task: create the grammar course for the English Words Obsidian plugin (repository in the current directory): the topic list plus three pilot topics. Russian-speaking learners, levels A1 to C1.
+
+Read first: src/grammar.ts (types GrammarTopic, Exercise, categories), scripts/validate-grammar.mjs (the checks), data/source/cefrj-grammar-profile-20180315.csv (CEFR-J Grammar Profile: 500 grammar items with levels; columns "CEFR-J Level", "Core Inventory", "EGP" give levels from three frameworks). Read the CSV selectively (cut/grep), not all at once into your reply.
+
+Step 1. data/grammar/topics.json — a JSON array of topics, sorted from A1 to C1 (inside a level: the order a teacher would teach them).
+{"id": "present-simple", "title": "Present Simple: утверждения", "titleEn": "Present Simple", "level": "A1", "category": "tenses", "summary": "Привычки, факты и расписания: I work, she works.", "sources": ["15", "15-1"]}
+- Group the fine-grained CSV items into learnable topics: one topic = one lesson of 10–15 minutes. Use the CSV levels (prefer Core Inventory, then EGP, then CEFR-J); level C1 means C1 and above. Add standard topics that the CSV misses (e.g. articles, countable/uncountable, prepositions of time and place, used to / be used to, inversion, cleft sentences, participle clauses) with "sources": [].
+- Aim for 140–170 topics, roughly A1 25, A2 35, B1 40, B2 35, C1 25. Split big themes (e.g. articles: a/an vs the; zero article; the with places) instead of one huge topic. No two topics with the same content.
+- title: Russian, short, may contain the English form; titleEn: the English name; summary: one Russian line (max 120 characters) with 1–2 tiny English examples.
+- category: one of the categories in src/grammar.ts.
+- sources: IDs from the CSV "ID" column that the topic covers (may be empty).
+
+Step 2. Content of three pilot topics: present-simple (A1), the first articles topic (A2) and mixed conditionals (B2) — use your ids from step 1. File data/grammar/topics/<id>.json:
+{"id": "...", "article": "...markdown...", "keyPoints": ["...", "..."], "exercises": [...]}
+Article (Russian explanation, English examples), 1500–4500 characters of Markdown:
+- Sections with ### headings only, for example: "### Когда используем", "### Как образуется" (a Markdown table for forms when it helps), "### Примеры", "### Частые ошибки" (required: typical mistakes of Russian speakers caused by Russian, as lines "❌ He go to work. → ✅ He goes to work." with a short reason), optional "### Сравните" with a similar topic.
+- Examples as list lines: "- I **work** in a bank. — Я работаю в банке." Bold the grammar form in English examples.
+- Plain, friendly, precise; no filler, no history of the language, no links, no HTML.
+keyPoints: 3–5 short Russian rules (max 160 characters each) — the summary shown before practice and in reviews.
+Exercises: 18–20 per topic, all different sentences, natural everyday English with A2–B1 vocabulary (harder vocabulary only for B2–C1 topics):
+- at least 6 "choice": {"type": "choice", "q": "She ___ coffee every morning.", "options": ["drink", "drinks", "drinking"], "answer": 1, "explain": "...", "ru": "Она пьёт кофе каждое утро."} — one "___", 3–4 options, distractors are typical mistakes, not nonsense;
+- at least 4 "input": {"type": "input", "q": "My brother ___ fish.", "hint": "not / like", "answers": ["doesn't like", "does not like"], "explain": "...", "ru": "Мой брат не любит рыбу."} — list every correct variant (contracted and full forms);
+- at least 3 "order": {"type": "order", "words": ["does", "Where", "she", "work"], "answer": "Where does she work?", "explain": "...", "ru": "Где она работает?"} — words are exactly the words of answer without final punctuation, no commas in the sentence;
+- at least 3 "fix": {"type": "fix", "q": "He go to school by bus.", "wrong": "go", "correct": "He goes to school by bus.", "explain": "...", "ru": "Он ездит в школу на автобусе."} — exactly one wrong word, occurring once in q;
+- explain: one Russian sentence that says why this answer is right for this very sentence (not a generic copy; the same explain text may appear at most twice in the whole course);
+- ru: natural Russian translation of the correct sentence.
+- Write original explanations and sentences; do not copy textbooks or websites.
+
+Write every topic and exercise yourself. Do NOT generate content with code, templates or loops: a script may only check files. The result is reviewed by hand; generated filler means the work is thrown away.
+
+Checks: `node scripts/validate-grammar.mjs --partial` must print OK (warnings are fine if they are not about your mistakes). Change no files except data/grammar/topics.json and data/grammar/topics/*.json. No network, no commits.
+
+STOP after these steps. Final reply in Russian, short: number of topics per level, the ids of the pilot topics, the validator's last lines, and any topics you were unsure about (level or splitting).

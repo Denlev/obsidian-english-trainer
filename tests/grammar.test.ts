@@ -1,0 +1,117 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { defaultData, dayKey } from "../src/data.ts";
+import {
+  checkInput,
+  checkOrder,
+  dueTopics,
+  exerciseText,
+  gradeFrom,
+  interleave,
+  isWrongToken,
+  orderTokens,
+  pickPractice,
+  pickReview,
+  recordGrammar,
+  rememberShown,
+  roundRobin,
+  topicStatus,
+  type Exercise,
+  type GrammarTopic,
+} from "../src/grammar.ts";
+import { Srs } from "../src/srs.ts";
+
+const choice = (i: number): Exercise => ({ type: "choice", q: `She ___ tea ${i}.`, options: ["drink", "drinks", "drinking"], answer: 1, explain: "Третье лицо: -s." });
+const input = (i: number): Exercise => ({ type: "input", q: `He ___ fish ${i}.`, hint: "not / like", answers: ["doesn't like", "does not like"], explain: "Отрицание с does.", ru: "Он не любит рыбу." });
+const order = (i: number): Exercise => ({ type: "order", words: ["does", "Where", "she", `work${i}`], answer: `Where does she work${i}?`, explain: "Вопрос с does.", ru: "Где она работает?" });
+const fix = (i: number): Exercise => ({ type: "fix", q: `He go to school ${i}.`, wrong: "go", correct: `He goes to school ${i}.`, explain: "He → goes.", ru: "Он ходит в школу." });
+
+const TOPIC: GrammarTopic = {
+  id: "present-simple",
+  title: "Present Simple",
+  titleEn: "Present Simple",
+  level: "A1",
+  category: "tenses",
+  summary: "Привычки и факты.",
+  sources: [],
+  article: "### Когда используем",
+  keyPoints: ["a", "b", "c"],
+  exercises: [...[0, 1, 2, 3, 4, 5].map(choice), ...[0, 1, 2, 3].map(input), ...[0, 1, 2].map(order), ...[0, 1, 2].map(fix)],
+};
+
+test("typed answers: case, apostrophes and final punctuation do not matter", () => {
+  assert.ok(checkInput("Doesn’t like", ["doesn't like"]));
+  assert.ok(checkInput("  does   not like. ", ["doesn't like", "does not like"]));
+  assert.ok(!checkInput("don't like", ["doesn't like"]));
+  assert.ok(!checkInput("   ", ["a"]));
+});
+
+test("word order: right sentence, any case; shuffled words never start solved", () => {
+  const ex = order(0) as Extract<Exercise, { type: "order" }>;
+  assert.ok(checkOrder(["where", "does", "she", "work0"], ex.answer));
+  assert.ok(!checkOrder(["does", "where", "she", "work0"], ex.answer));
+  for (let i = 0; i < 30; i++) assert.ok(!checkOrder(orderTokens(ex), ex.answer));
+});
+
+test("error correction matches the wrong word with punctuation around it", () => {
+  const ex: Extract<Exercise, { type: "fix" }> = { type: "fix", q: "Yesterday I go home.", wrong: "go", correct: "Yesterday I went home.", explain: "x" };
+  assert.ok(isWrongToken("go", ex));
+  assert.ok(!isWrongToken("home.", ex));
+  assert.ok(isWrongToken("home.", { ...ex, wrong: "home" }));
+  assert.equal(exerciseText(choice(1)), "She drinks tea 1.");
+});
+
+test("practice: 10 exercises, every type, easy types first", () => {
+  const picked = pickPractice(TOPIC);
+  assert.equal(picked.length, 10);
+  assert.equal(new Set(picked).size, 10);
+  const types = picked.map((i) => TOPIC.exercises[i].type);
+  assert.deepEqual([...new Set(types)], ["choice", "fix", "order", "input"]);
+});
+
+test("review: fresh sentences, at most one multiple choice", () => {
+  const recent = [0, 1, 2, 6, 7, 10];
+  for (let k = 0; k < 20; k++) {
+    const picked = pickReview(TOPIC, recent);
+    assert.equal(picked.length, 3);
+    assert.ok(picked.every((i) => !recent.includes(i)));
+    assert.ok(picked.filter((i) => TOPIC.exercises[i].type === "choice").length <= 1);
+  }
+  const p = { review: true, recent: [1, 2] };
+  rememberShown(p, [2, 5, 9], TOPIC.exercises.length);
+  assert.deepEqual(p.recent, [1, 2, 5, 9]);
+});
+
+test("grades and the review schedule", () => {
+  assert.equal(gradeFrom(3, 3), "good");
+  assert.equal(gradeFrom(2, 3), "hard");
+  assert.equal(gradeFrom(1, 3), "again");
+  assert.equal(gradeFrom(9, 10), "good");
+});
+
+test("practice schedules a review; due topics come back", async () => {
+  const srs = await Srs.create();
+  const data = defaultData();
+  const start = new Date("2026-12-01T10:00:00");
+  assert.equal(topicStatus(data.grammar[TOPIC.id]), "new");
+  const p = recordGrammar(data, srs, TOPIC, { correct: 9, total: 10, shown: [0, 1, 2], practice: true }, start);
+  assert.equal(p.best, 90);
+  assert.equal(p.review, true);
+  assert.ok(new Date(p.card!.dueAt) > start);
+  assert.equal(data.days[dayKey(start)].reviewed, 10);
+  assert.equal(topicStatus(p, start), "practiced");
+  const later = new Date(new Date(p.card!.dueAt).getTime() + 1000);
+  assert.equal(topicStatus(p, later), "due");
+  assert.deepEqual(dueTopics([TOPIC], data.grammar, later).map((t) => t.id), [TOPIC.id]);
+  p.review = false;
+  assert.deepEqual(dueTopics([TOPIC], data.grammar, later), []);
+});
+
+test("grammar exercises are spread between word cards, topics alternate", () => {
+  assert.deepEqual(roundRobin([["a1", "a2"], ["b1", "b2"], ["c1"]]), ["a1", "b1", "c1", "a2", "b2"]);
+  const out = interleave(["w1", "w2", "w3", "w4", "w5", "w6"], ["g1", "g2"]);
+  assert.equal(out.length, 8);
+  assert.notEqual(out[0], "g1");
+  assert.ok(out.indexOf("g2") - out.indexOf("g1") >= 2);
+  assert.deepEqual(interleave([], ["g1"]), ["g1"]);
+});

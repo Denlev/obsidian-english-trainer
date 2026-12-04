@@ -1,6 +1,8 @@
-import { App, FuzzySuggestModal, ItemView, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page } from "./controller.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
+import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
+import { GRAMMAR } from "./grammar-data.ts";
 import { activateLicense, deactivateLicense, LICENSE_CONFIG, purchaseConfigured, REVALIDATE_MS, validateLicense } from "./license.ts";
 import { rowsToPack } from "./own.ts";
 import { PACKS } from "./packs/index.ts";
@@ -69,6 +71,7 @@ class EnglishWordsView extends ItemView {
 export default class EnglishWordsPlugin extends Plugin implements Ctx {
   data: PluginData = defaultData();
   readonly packs: Pack[] = PACKS;
+  readonly grammar: GrammarTopic[] = GRAMMAR;
   private srs!: Srs;
   private listeners = new Set<() => void>();
   private saveTimer: number | null = null;
@@ -81,6 +84,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.addRibbonIcon("languages", "English Words", () => this.open("home"));
     this.addCommand({ id: "open-home", name: "Открыть English Words", callback: () => this.open("home") });
     this.addCommand({ id: "open-learn", name: "Новые слова", callback: () => this.open("learn") });
+    this.addCommand({ id: "open-grammar", name: "Грамматика", callback: () => this.open("grammar") });
     this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
     this.addCommand({ id: "open-study", name: "Таблица слов (Study Words)", callback: () => this.open("study") });
     this.addSettingTab(new SettingsTab(this.app, this));
@@ -175,6 +179,37 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   isUnlocked(pack: Pack): boolean {
     return pack.free || !!this.data.license?.valid;
+  }
+
+  isTopicUnlocked(topic: GrammarTopic): boolean {
+    return topic.level === "A1" || !!this.data.license?.valid;
+  }
+
+  async renderMarkdown(markdown: string, el: HTMLElement): Promise<() => void> {
+    const component = new Component();
+    component.load();
+    await MarkdownRenderer.render(this.app, markdown, el, "", component);
+    return () => component.unload();
+  }
+
+  markGrammarRead(id: string): void {
+    const p = (this.data.grammar[id] ??= { review: true });
+    if (p.readAt) return;
+    p.readAt = new Date().toISOString();
+    this.save();
+  }
+
+  recordGrammar(id: string, result: { correct: number; total: number; shown: number[]; practice: boolean }): GrammarProgress {
+    const topic = this.grammar.find((t) => t.id === id);
+    if (!topic) throw new Error(`unknown grammar topic ${id}`);
+    const p = recordGrammar(this.data, this.srs, topic, result);
+    this.save();
+    return p;
+  }
+
+  setGrammarReview(id: string, on: boolean): void {
+    (this.data.grammar[id] ??= { review: on }).review = on;
+    this.save();
   }
 
   /** Study Words plus the user's own tables; a word listed twice is kept once (first wins). */

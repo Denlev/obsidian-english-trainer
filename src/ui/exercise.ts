@@ -1,0 +1,253 @@
+import { checkInput, checkOrder, exerciseText, finalPunct, fixTokens, GAP, isWrongToken, orderTokens, type Exercise } from "../grammar.ts";
+import { button, h, icon } from "./dom.ts";
+
+export const EXERCISE_LABEL: Record<Exercise["type"], string> = {
+  choice: "Выберите вариант",
+  input: "Впишите пропущенное",
+  order: "Соберите предложение",
+  fix: "Найдите ошибку",
+};
+
+/**
+ * One grammar exercise with its answer area and feedback. The owner puts `el` on the page,
+ * passes keys to `handleKey` and moves on after `onResult`.
+ */
+export class ExerciseCard {
+  readonly el: HTMLElement;
+  result: boolean | null = null;
+  private ex: Exercise;
+  private onResult: (right: boolean) => void;
+  private chosen: number | null = null;
+  private typed = "";
+  private tokens: string[] = [];
+  private picked: number[] = [];
+  private fixPick: number | null = null;
+  private input: HTMLInputElement | null = null;
+  private onRender: () => void;
+
+  /** onRender runs after the card redraws itself (the owner keeps keyboard focus with it). */
+  constructor(ex: Exercise, onResult: (right: boolean) => void, onRender: () => void = () => {}) {
+    this.ex = ex;
+    this.onResult = onResult;
+    this.onRender = onRender;
+    if (ex.type === "order") this.tokens = orderTokens(ex);
+    this.el = h("div", { cls: "ew-ex" });
+    this.render();
+  }
+
+  get done(): boolean {
+    return this.result !== null;
+  }
+
+  focusInput(): void {
+    if (this.input && !this.done) this.input.focus({ preventScroll: true });
+  }
+
+  /** Returns true when the key was used. */
+  handleKey(e: KeyboardEvent): boolean {
+    if (this.done || e.target instanceof HTMLInputElement) return false;
+    const ex = this.ex;
+    if (ex.type === "choice" && /^[1-9]$/.test(e.key) && Number(e.key) <= ex.options.length) {
+      this.choose(Number(e.key) - 1);
+      return true;
+    }
+    if (ex.type === "order") {
+      if (e.key === "Backspace" && this.picked.length) {
+        this.picked.pop();
+        this.render();
+        return true;
+      }
+      if (e.key === "Enter" && this.picked.length === this.tokens.length) {
+        this.checkOrder();
+        return true;
+      }
+    }
+    return false;
+  }
+
+  private finish(right: boolean): void {
+    if (this.done) return;
+    this.result = right;
+    this.render();
+    this.onResult(right);
+  }
+
+  private choose(i: number): void {
+    if (this.done || this.ex.type !== "choice") return;
+    this.chosen = i;
+    this.finish(i === this.ex.answer);
+  }
+
+  private submitTyped(): void {
+    if (this.done || this.ex.type !== "input") return;
+    this.typed = this.input?.value ?? "";
+    if (!this.typed.trim()) return;
+    this.finish(checkInput(this.typed, this.ex.answers));
+  }
+
+  private checkOrder(): void {
+    if (this.done || this.ex.type !== "order") return;
+    this.finish(checkOrder(this.picked.map((i) => this.tokens[i]), this.ex.answer));
+  }
+
+  private pickFix(i: number, token: string): void {
+    if (this.done || this.ex.type !== "fix") return;
+    this.fixPick = i;
+    this.finish(isWrongToken(token, this.ex));
+  }
+
+  private render(): void {
+    this.input = null;
+    const ex = this.ex;
+    const parts: (HTMLElement | null)[] = [];
+    // The translation helps with meaning; for choice and fix it would give the answer away, so it comes after.
+    const ru = ex.ru && (ex.type === "input" || ex.type === "order") ? h("div", { cls: "ew-ex-ru", text: ex.ru }) : null;
+    if (ex.type === "choice" || ex.type === "input") parts.push(this.gapSentence(), ru);
+    if (ex.type === "order") parts.push(ru, this.orderArea());
+    if (ex.type === "fix") parts.push(this.fixSentence());
+    if (ex.type === "choice") parts.push(this.options());
+    if (ex.type === "input") parts.push(this.typeRow());
+    if (this.done) parts.push(this.feedback());
+    this.el.replaceChildren(...parts.filter((p): p is HTMLElement => !!p));
+    if (this.ex.type !== "input" || this.done) this.onRender();
+  }
+
+  private gapSentence(): HTMLElement {
+    const ex = this.ex as Extract<Exercise, { type: "choice" | "input" }>;
+    const [before, after] = ex.q.split(GAP);
+    let gap: HTMLElement;
+    if (!this.done) {
+      gap = h("span", { cls: "ew-blank", text: ex.type === "input" && ex.hint ? ex.hint : "   " });
+      if (ex.type === "input" && ex.hint) gap.classList.add("ew-blank-hint");
+    } else {
+      const right = ex.type === "choice" ? ex.options[ex.answer] : ex.answers[0];
+      const given = ex.type === "choice" ? (this.chosen !== null ? ex.options[this.chosen] : "") : this.typed.trim();
+      gap = this.result
+        ? h("span", { cls: "ew-blank is-correct", text: given || right })
+        : h("span", { cls: "ew-blank is-wrong" }, [given ? h("s", { text: given }) : null, h("span", { text: ` ${right}` })]);
+    }
+    return h("div", { cls: "ew-ex-sentence", attr: { lang: "en" } }, [before, gap, after]);
+  }
+
+  private options(): HTMLElement {
+    const ex = this.ex as Extract<Exercise, { type: "choice" }>;
+    return h(
+      "div",
+      { cls: "ew-options", attr: { role: "group", "aria-label": "Варианты ответа" } },
+      ex.options.map((text, i) => {
+        let state = "";
+        if (this.done) state = i === ex.answer ? "is-correct" : i === this.chosen ? "is-wrong" : "is-dim";
+        const b = h("button", { cls: `ew-option ${state}`, attr: { type: "button" } }, [
+          h("span", { cls: "ew-option-key", text: String(i + 1) }),
+          h("span", { cls: "ew-option-text", text, attr: { lang: "en" } }),
+          state === "is-correct" ? icon("check", "ew-icon ew-option-mark") : null,
+          state === "is-wrong" ? icon("x", "ew-icon ew-option-mark") : null,
+        ]);
+        if (this.done) b.setAttribute("aria-disabled", "true");
+        b.addEventListener("click", () => this.choose(i));
+        return b;
+      }),
+    );
+  }
+
+  private typeRow(): HTMLElement {
+    const done = this.done;
+    const input = h("input", {
+      cls: `ew-input ${done ? (this.result ? "is-correct" : "is-wrong") : ""}`,
+      attr: { type: "text", placeholder: "Пропущенные слова…", autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": "Ответ" },
+    });
+    input.value = this.typed;
+    if (done) input.readOnly = true;
+    input.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" || done) return;
+      e.preventDefault();
+      e.stopPropagation();
+      this.submitTyped();
+    });
+    this.input = input;
+    return h("div", { cls: "ew-type-row" }, [input, done ? null : button("Проверить", () => this.submitTyped(), { cls: "ew-btn-primary" })]);
+  }
+
+  private orderArea(): HTMLElement {
+    const ex = this.ex as Extract<Exercise, { type: "order" }>;
+    const done = this.done;
+    const built = h(
+      "div",
+      { cls: `ew-order-line ${done ? (this.result ? "is-correct" : "is-wrong") : ""}`, attr: { lang: "en", "aria-label": "Ваше предложение" } },
+      this.picked.length
+        ? [
+            ...this.picked.map((ti, pos) => {
+              const b = h("button", { cls: "ew-token is-placed", text: this.tokens[ti], attr: { type: "button" } });
+              if (done) b.disabled = true;
+              b.addEventListener("click", () => {
+                this.picked.splice(pos, 1);
+                this.render();
+              });
+              return b;
+            }),
+            h("span", { cls: "ew-order-punct", text: finalPunct(ex.answer) }),
+          ]
+        : [h("span", { cls: "ew-muted ew-small", text: "Нажимайте на слова по порядку" })],
+    );
+    const pool = h(
+      "div",
+      { cls: "ew-order-pool", attr: { lang: "en" } },
+      this.tokens.map((t, i) => {
+        const used = this.picked.includes(i);
+        const b = h("button", { cls: `ew-token ${used ? "is-used" : ""}`, text: t, attr: { type: "button" } });
+        if (used || done) b.disabled = true;
+        b.addEventListener("click", () => {
+          if (this.picked.includes(i) || this.done) return;
+          this.picked.push(i);
+          this.render();
+        });
+        return b;
+      }),
+    );
+    const ready = this.picked.length === this.tokens.length;
+    return h("div", { cls: "ew-order" }, [
+      built,
+      done ? null : pool,
+      done
+        ? null
+        : h("div", { cls: "ew-order-actions" }, [
+            button("Сбросить", () => {
+              this.picked = [];
+              this.render();
+            }, { cls: "ew-btn-ghost", icon: "rotate-ccw", disabled: this.picked.length === 0 }),
+            button("Проверить", () => this.checkOrder(), { cls: "ew-btn-primary", disabled: !ready }),
+          ]),
+    ]);
+  }
+
+  private fixSentence(): HTMLElement {
+    const ex = this.ex as Extract<Exercise, { type: "fix" }>;
+    const tokens = fixTokens(ex.q);
+    return h(
+      "div",
+      { cls: "ew-ex-sentence ew-fix", attr: { lang: "en", role: "group", "aria-label": "Нажмите на неверное слово" } },
+      tokens.flatMap((t, i) => {
+        let state = "";
+        if (this.done) state = isWrongToken(t, ex) ? "is-correct" : i === this.fixPick ? "is-wrong" : "";
+        const b = h("button", { cls: `ew-fix-word ${state}`, text: t, attr: { type: "button" } });
+        if (this.done) b.disabled = true;
+        b.addEventListener("click", () => this.pickFix(i, t));
+        return [b, " "];
+      }) as HTMLElement[],
+    );
+  }
+
+  private feedback(): HTMLElement {
+    const ex = this.ex;
+    const right = this.result === true;
+    const showSentence = ex.type === "fix" || ex.type === "order" || !right;
+    return h("section", { cls: `ew-card ew-reveal ew-ex-feedback is-${right ? "correct" : "wrong"}`, attr: { role: "status" } }, [
+      h("div", { cls: "ew-reveal-head" }, [
+        h("span", { cls: "ew-verdict" }, [icon(right ? "check-circle-2" : "x-circle"), h("span", { text: right ? "Верно!" : "Неверно" })]),
+      ]),
+      showSentence ? h("div", { cls: "ew-ex-answer", text: exerciseText(ex), attr: { lang: "en" } }) : null,
+      ex.ru && (ex.type === "choice" || ex.type === "fix") ? h("div", { cls: "ew-muted", text: ex.ru }) : null,
+      h("div", { cls: "ew-ex-explain" }, [icon("lightbulb"), h("span", { text: ex.explain })]),
+    ]);
+  }
+}

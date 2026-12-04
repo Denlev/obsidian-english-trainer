@@ -1,5 +1,8 @@
 import type { Ctx, Page } from "../src/controller.ts";
+import { marked } from "marked";
 import { dayKey, defaultData, today } from "../src/data.ts";
+import { recordGrammar } from "../src/grammar.ts";
+import { GRAMMAR } from "../src/grammar-data.ts";
 import { PACKS } from "../src/packs/index.ts";
 import { rowsToPack } from "../src/own.ts";
 import { Srs, type StoredCard } from "../src/srs.ts";
@@ -54,6 +57,12 @@ async function boot() {
     }
   }
 
+  if (params.get("empty") !== "1" && GRAMMAR.length) {
+    const t = GRAMMAR[0];
+    const p = recordGrammar(data, srs, t, { correct: 9, total: 10, shown: [0, 1, 2], practice: true }, new Date(Date.now() - 5 * 86400000));
+    if (p.card) p.card.dueAt = new Date(Date.now() - 3600000).toISOString();
+  }
+
   const listeners = new Set<() => void>();
   const emit = () => listeners.forEach((l) => l());
   let unlocked = params.get("unlocked") === "1";
@@ -63,6 +72,24 @@ async function boot() {
     data,
     packs: PACKS,
     isUnlocked: (p: Pack) => p.free || unlocked,
+    grammar: GRAMMAR,
+    isTopicUnlocked: (t) => t.level === "A1" || unlocked,
+    renderMarkdown: async (markdown, el) => {
+      el.innerHTML = await marked.parse(markdown);
+      return () => {};
+    },
+    markGrammarRead: (id) => {
+      (data.grammar[id] ??= { review: true }).readAt ??= new Date().toISOString();
+    },
+    recordGrammar: (id, result) => {
+      const p = recordGrammar(data, srs, GRAMMAR.find((t) => t.id === id)!, result);
+      emit();
+      return p;
+    },
+    setGrammarReview: (id, on) => {
+      (data.grammar[id] ??= { review: on }).review = on;
+      emit();
+    },
     readStudyRows: async () => parseStudyTable(md),
     readTrainRows: async () => [...parseStudyTable(md), ...parseStudyTable(ownMd).filter((r) => data.trainOwn.includes(normalizeWord(r.word)))],
     addToTraining: async (word: string) => {
