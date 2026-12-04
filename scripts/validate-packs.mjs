@@ -1,10 +1,12 @@
-// Checks the frequency packs in data/packs against the format the plugin needs.
+// Checks the frequency packs (core-N, 500 words in the order of the word list) and the topic packs
+// (topic-X, 100 words) in data/packs against the format the plugin needs.
 // Usage: node scripts/validate-packs.mjs [--pack core-3] [--partial]
 //   --pack     check one pack only
-//   --partial  allow a pack that is not finished yet (fewer than 500 words)
+//   --partial  allow a pack that is not finished yet
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 const PACK_SIZE = 500;
+const TOPIC_SIZE = 100;
 const POS = new Set(["noun", "verb", "adj", "adv", "phrase", "other"]);
 const CYR = /[а-яё]/i;
 const LAT = /[a-z]/i;
@@ -14,9 +16,10 @@ const args = process.argv.slice(2);
 const only = args.includes("--pack") ? args[args.indexOf("--pack") + 1] : null;
 const partial = args.includes("--partial");
 
-const wordlist = existsSync("data/wordlist-2500.txt")
-  ? readFileSync("data/wordlist-2500.txt", "utf8").split("\n").map((w) => w.trim()).filter(Boolean)
-  : null;
+// The longest word list: data/wordlist-5000.txt starts with the same 2500 words as wordlist-2500.txt.
+const LIST = ["data/wordlist-5000.txt", "data/wordlist-2500.txt"].find((p) => existsSync(p));
+const LIST_SIZE = LIST ? Number(LIST.match(/(\d+)\.txt$/)[1]) : 0;
+const wordlist = LIST ? readFileSync(LIST, "utf8").split("\n").map((w) => w.trim()).filter(Boolean) : null;
 
 const errors = [];
 const warnings = [];
@@ -27,7 +30,12 @@ function formRegex(word) {
   return new RegExp(`\\b${stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[a-z']{0,5}\\b`, "i");
 }
 
-const files = readdirSync("data/packs").filter((f) => /^core-\d+\.json$/.test(f)).sort();
+const files = readdirSync("data/packs").filter((f) => /^(core-\d+|topic-[a-z]+)\.json$/.test(f)).sort();
+// Words of the topic packs, to keep them unique across topics (a topic word may also be in a Top pack).
+const topicSeen = new Map();
+for (const f of ["src/packs/travel.ts", "src/packs/programming.ts", "src/packs/top.ts"]) {
+  for (const m of readFileSync(f, "utf8").matchAll(/\bw\("([^"]+)"/g)) topicSeen.set(m[1].toLowerCase(), f.replace(/.*\/|\.ts$/g, ""));
+}
 for (const file of files) {
   const id = file.replace(/\.json$/, "");
   let pack;
@@ -38,10 +46,12 @@ for (const file of files) {
     continue;
   }
   const words = Array.isArray(pack.words) ? pack.words : [];
+  const topic = id.startsWith("topic-");
+  const pool = topic ? topicSeen : seen;
   for (const w of words) {
     const k = String(w.word ?? "").toLowerCase();
-    if (seen.has(k)) errors.push(`${id}/${k}: duplicate (also in ${seen.get(k)})`);
-    seen.set(k, id);
+    if (pool.has(k)) errors.push(`${id}/${k}: duplicate (also in ${pool.get(k)})`);
+    pool.set(k, id);
   }
   if (only && id !== only) continue;
 
@@ -51,8 +61,9 @@ for (const file of files) {
   if (!Array.isArray(pack.words)) errors.push(`${id}: words must be an array`);
 
   const n = Number(id.split("-")[1]);
-  const expected = wordlist ? wordlist.slice((n - 1) * PACK_SIZE, n * PACK_SIZE) : null;
-  if (!partial && words.length !== PACK_SIZE) errors.push(`${id}: has ${words.length} words, expected ${PACK_SIZE}`);
+  const expected = wordlist && !topic ? wordlist.slice((n - 1) * PACK_SIZE, n * PACK_SIZE) : null;
+  const size = topic ? TOPIC_SIZE : PACK_SIZE;
+  if (!partial && words.length !== size) errors.push(`${id}: has ${words.length} words, expected ${size}`);
 
   words.forEach((w, i) => {
     const at = `${id}[${i}] ${w.word ?? "?"}`;
@@ -120,8 +131,8 @@ for (const file of files) {
 
 if (wordlist) {
   const uniq = new Set(wordlist);
-  if (wordlist.length !== 2500) errors.push(`wordlist-2500.txt: ${wordlist.length} lines, expected 2500`);
-  if (uniq.size !== wordlist.length) errors.push("wordlist-2500.txt: duplicate lines");
+  if (wordlist.length !== LIST_SIZE) errors.push(`${LIST}: ${wordlist.length} lines, expected ${LIST_SIZE}`);
+  if (uniq.size !== wordlist.length) errors.push(`${LIST}: duplicate lines`);
 }
 
 if (warnings.length) {

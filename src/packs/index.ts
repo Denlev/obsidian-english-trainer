@@ -5,6 +5,23 @@ import core2 from "../../data/packs/core-2.json" with { type: "json" };
 import core3 from "../../data/packs/core-3.json" with { type: "json" };
 import core4 from "../../data/packs/core-4.json" with { type: "json" };
 import core5 from "../../data/packs/core-5.json" with { type: "json" };
+import core6 from "../../data/packs/core-6.json" with { type: "json" };
+import core7 from "../../data/packs/core-7.json" with { type: "json" };
+import core8 from "../../data/packs/core-8.json" with { type: "json" };
+import core9 from "../../data/packs/core-9.json" with { type: "json" };
+import core10 from "../../data/packs/core-10.json" with { type: "json" };
+import topicFood from "../../data/packs/topic-food.json" with { type: "json" };
+import topicWork from "../../data/packs/topic-work.json" with { type: "json" };
+import topicHealth from "../../data/packs/topic-health.json" with { type: "json" };
+import topicHome from "../../data/packs/topic-home.json" with { type: "json" };
+import topicShopping from "../../data/packs/topic-shopping.json" with { type: "json" };
+import topicFeelings from "../../data/packs/topic-feelings.json" with { type: "json" };
+import topicNature from "../../data/packs/topic-nature.json" with { type: "json" };
+import topicSport from "../../data/packs/topic-sport.json" with { type: "json" };
+import topicTech from "../../data/packs/topic-tech.json" with { type: "json" };
+import topicFamily from "../../data/packs/topic-family.json" with { type: "json" };
+import topicLeisure from "../../data/packs/topic-leisure.json" with { type: "json" };
+import topicSociety from "../../data/packs/topic-society.json" with { type: "json" };
 import phrasal1 from "../../data/packs/phrasal-1.json" with { type: "json" };
 import phrasal2 from "../../data/packs/phrasal-2.json" with { type: "json" };
 import phrasal3 from "../../data/packs/phrasal-3.json" with { type: "json" };
@@ -13,13 +30,19 @@ import { topPack } from "./top.ts";
 import { travelPack } from "./travel.ts";
 
 /** Frequency packs (data/packs/*.json, generated and checked by scripts/validate-packs.mjs). */
-export const CORE_PACKS = [core1, core2, core3, core4, core5] as Pack[];
+export const CORE_PACKS = [core1, core2, core3, core4, core5, core6, core7, core8, core9, core10] as Pack[];
+
+/** Topic packs of 100 words (data/packs/topic-*.json, checked by scripts/validate-packs.mjs). */
+export const TOPIC_PACKS = [
+  topicFood, topicWork, topicHealth, topicHome, topicShopping, topicFeelings,
+  topicNature, topicSport, topicTech, topicFamily, topicLeisure, topicSociety,
+] as Pack[];
 
 /** 150 frequent phrasal verbs, most frequent first (data/phrasal/*.txt, built by scripts/build-phrasal.mjs). */
 export const PHRASAL_PACKS = [phrasal1, phrasal2, phrasal3] as Pack[];
 
 /** Packs with CEFR levels from data/levels.json (scripts/assign-levels.mjs). Packs without words yet are hidden. */
-export const PACKS: Pack[] = [...CORE_PACKS, ...PHRASAL_PACKS, topPack, programmingPack, travelPack]
+export const PACKS: Pack[] = [...CORE_PACKS, ...PHRASAL_PACKS, topPack, ...TOPIC_PACKS, travelPack, programmingPack]
   .filter((p) => p.words.length > 0)
   .map((p) => ({
     ...p,

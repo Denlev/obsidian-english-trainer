@@ -1,0 +1,26 @@
+Task: write dictionary entries for pack core-PACKNUM of the English Words Obsidian plugin (repository in the current directory).
+
+Words: lines LINEFROM–LINETO of data/wordlist-5000.txt, in that exact order (500 words).
+File: data/packs/core-PACKNUM.json — keep its existing id/title/emoji/description/free fields, fill "words". The file may already start with finished entries for the first words: keep them unchanged and continue from the first missing word. Change no other file. No network, no commits.
+
+Entry format (see WordEntry in src/types.ts; style examples in src/packs/top.ts):
+{"word": "approach", "ipa": "əˈprəʊtʃ", "pos": "noun",
+ "translations": ["подход", "приближаться"],
+ "senses": [{"en": "A way of dealing with something.", "ru": "Способ решения чего-либо."},
+            {"en": "To come closer to something.", "ru": "Подходить ближе к чему-либо."}],
+ "examples": [{"en": "We need a new approach to this problem.", "ru": "Нам нужен новый подход к этой проблеме."},
+              {"en": "The train is approaching the station.", "ru": "Поезд приближается к станции."}]}
+
+Rules:
+- word: exactly as in the word list.
+- ipa: British IPA, no slashes. pos: noun | verb | adj | adv | phrase | other (other = pronoun, preposition, conjunction, determiner, number, interjection).
+- translations: 1–3 most common Russian translations, most frequent meaning first, 1–3 words each, no numbering. For function words give the usual equivalents with a short hint in brackets, e.g. "в (внутри)", "о (о чём-то)".
+- senses: one per clearly different meaning, 1–3 total, in the same order as translations. en: a simple B1-level definition, max ~15 words. ru: natural Russian translation of that definition.
+- examples: exactly 2 short natural sentences (max ~12 words, A2–B1 level) that contain the word or a form of it; if the word has several meanings, show different ones. ru: natural translation.
+- Write original definitions and examples; do not copy dictionary text.
+- Write every entry yourself, word by word. Do NOT generate entries with code, templates, loops or placeholder text: a script may only merge your chunks into the file or run the validator. The validator rejects repeated template sentences and fake transcriptions, and the result is reviewed by hand; filler means the whole pack is thrown away.
+- Russian must be correct and natural; English must sound native. No "|", "*", "<", ">" characters.
+
+Work in chunks of 50 words: write them to the file, then run `node scripts/validate-packs.mjs --pack core-PACKNUM --partial` and fix every error before the next chunk. At the end run `node scripts/validate-packs.mjs --pack core-PACKNUM` (without --partial): it must print OK. Warnings about irregular forms are fine; fix the others.
+
+Do not print the entries in your messages. Final reply in Russian, short: word count, the validator's last lines, and words where the translation was hard to choose.

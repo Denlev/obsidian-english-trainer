@@ -2,7 +2,8 @@
 // Sources: data/source/top_english_words_{lower_10000,mixed_20000}.txt (Google Books Ngrams via
 // github.com/david47k/top-english-wordlists, CC BY 3.0), lemmas by wink-lemmatizer (MIT),
 // validity check against WordNet lemmas from wink-lexicon (MIT) plus a closed list of function words.
-// Usage: node scripts/build-wordlist.mjs [--report]
+// Usage: node scripts/build-wordlist.mjs [--report] [--target 5000]
+// --target 5000 writes data/wordlist-5000.txt; its first 2500 lines must equal data/wordlist-2500.txt.
 import { readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import lemmatizer from "wink-lemmatizer";
@@ -10,7 +11,8 @@ import lemmatizer from "wink-lemmatizer";
 const require = createRequire(import.meta.url);
 const wordnet = require("wink-lexicon/src/wn-words.js");
 
-const TARGET = 2500;
+const tIdx = process.argv.indexOf("--target");
+const TARGET = tIdx > 0 ? Number(process.argv[tIdx + 1]) : 2500;
 const report = process.argv.includes("--report");
 const read = (p) => readFileSync(p, "utf8").split("\n").map((w) => w.trim()).filter(Boolean);
 
@@ -52,6 +54,8 @@ const SKIP = new Set([
   "fig", "non", "eds", "ed", "sub", "sec", "med", "min", "par", "don", "den", "masse", "pas", "mid", "jack", "fort", "doe", "negro", "china",
   "nigger", "faggot", "cunt", "chink", "fuck", "shit", "bitch", "whore", "dick", "cock", "nigga",
 ]);
+// Beyond the first 2500: junk, broken lemmas and narrow scientific terms (see the file header).
+for (const w of read("data/source/skip-learner.txt")) if (!w.startsWith("#")) SKIP.add(w);
 // Lemmatizer results that would be wrong for a learner.
 const KEEP_AS_IS = new Set(
   "according clothes clothing rent would could might should born means data news species series people perhaps however sometimes left ground media politics economics physics mathematics statistics goods clothes thanks united following further rather during morning evening ceiling feeling meaning building painting writing reading meeting training beginning hearing setting saying being thing nothing something anything everything king spring ring string evening across".split(" "),
@@ -106,7 +110,7 @@ for (const word of lower) {
 }
 
 if (out.length < TARGET) throw new Error(`only ${out.length} lemmas found`);
-writeFileSync("data/wordlist-2500.txt", out.join("\n") + "\n");
+writeFileSync(`data/wordlist-${TARGET}.txt`, out.join("\n") + "\n");
 console.log(`wrote ${out.length} lemmas from the first ${line} source lines; skipped ${skipped.length}, mapped ${mapped.length}`);
 if (report) {
   console.log("\nSKIPPED:\n" + skipped.join(" "));
