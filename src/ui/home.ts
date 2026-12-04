@@ -2,6 +2,7 @@ import type { Ctx, Page } from "../controller.ts";
 import { dueTopics } from "../grammar.ts";
 import { accuracy, dayKey, lastDays, streak, today, type DayStat } from "../data.ts";
 import { dailyPlan, type DailyPlan } from "../daily.ts";
+import { openStep } from "./daily-choice.ts";
 import { rowKey } from "../quiz.ts";
 import { wordStatus } from "../srs.ts";
 import { byLevels, LEVEL_INFO, LEVELS, levelsLabel } from "../levels.ts";
@@ -98,11 +99,8 @@ export class HomeView extends View {
     const order = [!reviewDone, !wordsDone, plan.grammarStep && !grammarDone];
     const current = order.findIndex(Boolean) + 1;
     const state = (n: number, done: boolean) => (done ? "done" : n === current ? "current" : "next") as "done" | "current" | "next";
-    const go = (n: number) => {
-      if (n === 1) this.ctx.open("train", { daily: true });
-      else if (n === 2) this.ctx.open("learn", { daily: true });
-      else this.ctx.open("grammar", { daily: true });
-    };
+    // Reviews start at once; new words and grammar first ask what to take, in a small window.
+    const go = (n: number) => openStep(this.ctx, this.root, plan, n);
     // A finished step opens its section as usual (extra practice, other dictionaries) instead of the lesson.
     const open = (n: number, done: boolean) => () => {
       if (!done) go(n);

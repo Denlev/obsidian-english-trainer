@@ -52,6 +52,53 @@ export function button(
 }
 
 /**
+ * A small window over the page with a short list to choose from (a bottom sheet on phones).
+ * Closes on Esc, a click outside, or the close button; returns the function that closes it.
+ */
+export function openSheet(host: HTMLElement, opts: { title: string; subtitle?: string; body: Child[]; foot?: Child[] }): () => void {
+  const prevFocus = document.activeElement as HTMLElement | null;
+  const panel = h("div", { cls: "ew-sheet", attr: { role: "dialog", "aria-modal": "true", "aria-label": opts.title } }, [
+    h("div", { cls: "ew-sheet-head" }, [
+      h("div", { cls: "ew-sheet-titles" }, [h("h3", { cls: "ew-sheet-title", text: opts.title }), opts.subtitle ? h("p", { cls: "ew-muted ew-small", text: opts.subtitle }) : null]),
+      button("", () => close(), { cls: "ew-btn-icon", icon: "x", title: "Закрыть" }),
+    ]),
+    h("div", { cls: "ew-sheet-body" }, opts.body),
+    opts.foot?.length ? h("div", { cls: "ew-sheet-foot" }, opts.foot) : null,
+  ]);
+  const backdrop = h("div", { cls: "ew-sheet-backdrop" }, [panel]);
+  const onKey = (e: KeyboardEvent) => {
+    e.stopPropagation();
+    if (e.key === "Escape") {
+      e.preventDefault();
+      close();
+    }
+  };
+  function close(): void {
+    backdrop.removeEventListener("keydown", onKey);
+    backdrop.remove();
+    prevFocus?.focus?.({ preventScroll: true });
+  }
+  backdrop.addEventListener("click", (e) => {
+    if (e.target === backdrop) close();
+  });
+  backdrop.addEventListener("keydown", onKey);
+  host.append(backdrop);
+  panel.querySelector<HTMLElement>(".ew-sheet-body button")?.focus({ preventScroll: true });
+  return close;
+}
+
+/** A row of a sheet list: emoji or chip, title, a short note, and a mark for the current choice. */
+export function sheetOption(opts: { lead: string | HTMLElement | null; title: string; sub?: string; active?: boolean; locked?: boolean; onPick: () => void }): HTMLButtonElement {
+  const b = h("button", { cls: `ew-sheet-option ${opts.active ? "is-active" : ""} ${opts.locked ? "is-locked" : ""}`, attr: { type: "button" } }, [
+    typeof opts.lead === "string" ? h("span", { cls: "ew-sheet-lead", text: opts.lead }) : opts.lead,
+    h("span", { cls: "ew-sheet-option-text" }, [h("span", { cls: "ew-sheet-option-title", text: opts.title }), opts.sub ? h("span", { cls: "ew-sheet-option-sub", text: opts.sub }) : null]),
+    opts.locked ? icon("lock") : opts.active ? icon("check") : icon("chevron-right", "ew-icon ew-sheet-chevron"),
+  ]);
+  b.addEventListener("click", opts.onPick);
+  return b;
+}
+
+/**
  * The primary "next" button after an answer. On phones it spans the full width and, once
  * shown, scrolls itself above Obsidian's bottom toolbar so it is never covered.
  */

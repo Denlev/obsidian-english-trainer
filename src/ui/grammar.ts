@@ -1,5 +1,5 @@
 import type { Ctx, PageIntent } from "../controller.ts";
-import { dailyTopic, loadDailyPlan, newTopics } from "../daily.ts";
+import { dailyTopic, loadDailyPlan } from "../daily.ts";
 import {
   CATEGORIES,
   CATEGORY_LABEL,
@@ -32,7 +32,7 @@ interface Practice {
   shown: number[];
 }
 
-type Screen = { kind: "list" } | { kind: "choose" } | { kind: "topic"; topic: GrammarTopic } | { kind: "practice"; practice: Practice } | { kind: "result"; topic: GrammarTopic; score: number; progress: GrammarProgress };
+type Screen = { kind: "list" } | { kind: "topic"; topic: GrammarTopic } | { kind: "practice"; practice: Practice } | { kind: "result"; topic: GrammarTopic; score: number; progress: GrammarProgress };
 
 const STATUS_ICON: Record<TopicStatus, string> = {
   new: "circle",
@@ -55,15 +55,18 @@ export class GrammarView extends View {
     this.ctx = ctx;
     this.cleanups.push(() => this.articleCleanup?.());
     this.daily = !!intent.daily;
-    const topic = intent.topic ? ctx.grammar.find((t) => t.id === intent.topic) : undefined;
+    // Daily lesson: the topic picked in the "Грамматика" window, or the next one in order.
+    const topic = intent.topic
+      ? ctx.grammar.find((t) => t.id === intent.topic)
+      : this.daily
+        ? dailyTopic(ctx.grammar, ctx.data, (t) => ctx.isTopicUnlocked(t)) ?? undefined
+        : undefined;
     if (topic && ctx.isTopicUnlocked(topic)) this.screen = { kind: "topic", topic };
-    else if (this.daily) this.screen = { kind: "choose" };
   }
 
   render(): void {
     const s = this.screen;
     if (s.kind === "list") this.renderList();
-    else if (s.kind === "choose") this.renderChoose();
     else if (s.kind === "topic") void this.renderTopic(s.topic);
     else if (s.kind === "practice") this.renderPractice();
     else this.renderResult();
@@ -222,55 +225,6 @@ export class GrammarView extends View {
     ]);
     b.addEventListener("click", () => (unlocked ? this.go({ kind: "topic", topic: t }) : this.ctx.showUnlock()));
     return b;
-  }
-
-  /** Step 3 of the daily lesson starts with a choice of the new topic. */
-  private renderChoose(): void {
-    const list = newTopics(this.ctx.grammar, this.ctx.data, () => true);
-    const suggested = dailyTopic(this.ctx.grammar, this.ctx.data, (t) => this.ctx.isTopicUnlocked(t));
-    const others = list.filter((t) => t.id !== suggested?.id).slice(0, 15);
-    this.setContent(
-      h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.ctx.open("home"), { cls: "ew-btn-icon", icon: "arrow-left", title: "На главную" }),
-        h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: "Занятие · шаг 3 из 3" }),
-          h("span", { cls: "ew-muted ew-small", text: "грамматика" }),
-        ]),
-      ]),
-      h("header", { cls: "ew-header" }, [
-        h("div", {}, [
-          h("h2", { cls: "ew-title", text: "Какую тему пройти сегодня?" }),
-          h("p", { cls: "ew-subtitle", text: "Короткая статья и 10 упражнений. Потом тема будет возвращаться в тренировке." }),
-        ]),
-      ]),
-      suggested
-        ? h("button", { cls: "ew-card ew-gr-next ew-daily-continue", attr: { type: "button" }, on: { click: () => this.chooseTopic(suggested) } }, [
-            h("span", { cls: "ew-nav-icon" }, [icon("play")]),
-            h("span", { cls: "ew-nav-text" }, [
-              h("span", { cls: "ew-nav-desc", text: "Следующая по порядку" }),
-              h("span", { cls: "ew-nav-title", text: suggested.title }),
-              h("span", { cls: "ew-nav-desc", text: CATEGORY_LABEL[suggested.category] }),
-            ]),
-            levelChip(suggested.level),
-            icon("chevron-right", "ew-icon ew-nav-chevron"),
-          ])
-        : h("p", { cls: "ew-muted", text: "Все темы выбранных уровней пройдены." }),
-      levelPicker(this.levels(), "Уровень тем", (levels) => {
-        this.ctx.data.settings.grammarLevels = levels;
-        this.ctx.persist();
-        this.renderChoose();
-      }),
-      others.length ? h("div", { cls: "ew-section-head" }, [h("h3", { cls: "ew-section-title", text: "Или выберите другую" })]) : null,
-      others.length ? h("div", { cls: "ew-gr-list" }, others.map((t) => this.topicRow(t))) : null,
-      h("div", { cls: "ew-actions ew-actions-center" }, [button("Все темы", () => this.go({ kind: "list" }), { cls: "ew-btn-ghost", icon: "list" })]),
-    );
-    this.focus();
-  }
-
-  private chooseTopic(t: GrammarTopic): void {
-    this.ctx.data.settings.dailyTopic = t.id;
-    this.ctx.persist();
-    this.openTopic(t);
   }
 
   // ---------- article ----------

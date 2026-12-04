@@ -1,5 +1,6 @@
 import type { Ctx, PageIntent } from "../controller.ts";
-import { DAILY_MAX_QUESTIONS, loadDailyPlan, nextStep, remainingWords, stepCount, type DailyPlan } from "../daily.ts";
+import { DAILY_MAX_QUESTIONS, loadDailyPlan, nextStep, stepCount } from "../daily.ts";
+import { openStep } from "./daily-choice.ts";
 import { today } from "../data.ts";
 import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
@@ -39,13 +40,14 @@ export class LearnView extends View {
   private own: Pack[] = [];
 
   private daily: boolean;
-  /** Daily lesson, step 2: a click on a dictionary starts the step with it instead of a plain test. */
-  private pick: ((pack: Pack) => void) | null = null;
+  /** Daily lesson, step 2: the dictionary picked in the "Новые слова" window. */
+  private dailyPackId: string | null;
 
   constructor(ctx: Ctx, intent: PageIntent = {}) {
     super("ew-learn");
     this.ctx = ctx;
     this.daily = !!intent.daily;
+    this.dailyPackId = intent.pack ?? null;
   }
 
   render(): void {
@@ -60,59 +62,10 @@ export class LearnView extends View {
   private async startDaily(): Promise<void> {
     this.daily = false;
     const plan = await loadDailyPlan(this.ctx);
-    if (!plan.wordsDone && plan.pack) {
-      await this.renderDailyChoose(plan);
-      return;
-    }
-    const next = nextStep(plan, 2);
-    if (next) this.ctx.open(next.page, next.intent);
+    const own = await this.ctx.readOwnPacks();
+    const picked = [...this.ctx.packs, ...own].find((p) => p.id === this.dailyPackId) ?? plan.pack;
+    if (!plan.wordsDone && picked) await this.start(picked, { daily: true, steps: stepCount(plan), findGoal: plan.findGoal });
     else void this.renderDailyDone(null);
-  }
-
-  /** Step 2 starts with a choice: go on with the last dictionary or pick another one (own tables too). */
-  private async renderDailyChoose(plan: DailyPlan): Promise<void> {
-    const rows = await this.ctx.readStudyRows();
-    this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
-    this.own = await this.ctx.readOwnPacks();
-    const opts = { daily: true, steps: stepCount(plan), findGoal: plan.findGoal };
-    this.pick = (pack) => void this.start(pack, opts);
-    const last = plan.pack;
-    const left = last ? remainingWords(last, this.ctx.data, this.studyKeys) : 0;
-    const go = last
-      ? h("button", { cls: "ew-card ew-gr-next ew-daily-continue", attr: { type: "button" }, on: { click: () => void this.start(last, opts) } }, [
-          h("span", { cls: "ew-nav-icon" }, [icon("play")]),
-          h("span", { cls: "ew-nav-text" }, [
-            h("span", { cls: "ew-nav-desc", text: this.ctx.data.settings.dailyPack === last.id ? "Продолжить" : "Предлагаем" }),
-            h("span", { cls: "ew-nav-title", text: `${last.emoji} ${last.title}` }),
-            h("span", { cls: "ew-nav-desc", text: `осталось ${left} ${plural(left, "слово", "слова", "слов")}` }),
-          ]),
-          icon("chevron-right", "ew-icon ew-nav-chevron"),
-        ])
-      : null;
-    this.setContent(
-      h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.ctx.open("home"), { cls: "ew-btn-icon", icon: "arrow-left", title: "На главную" }),
-        h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: `Занятие · шаг 2 из ${opts.steps}` }),
-          h("span", { cls: "ew-muted ew-small", text: "новые слова" }),
-        ]),
-      ]),
-      h("header", { cls: "ew-header" }, [
-        h("div", {}, [
-          h("h2", { cls: "ew-title", text: "Откуда взять новые слова?" }),
-          h("p", { cls: "ew-subtitle", text: `Слова пойдут, пока не найдётся ${plan.toFind} ${plural(plan.toFind, "незнакомое", "незнакомых", "незнакомых")}. Знакомые не считаются.` }),
-        ]),
-      ]),
-      go,
-      levelPicker(this.ctx.data.settings.levels, "Уровень слов", (levels) => {
-        this.ctx.setLevels(levels);
-        void loadDailyPlan(this.ctx).then((p) => this.renderDailyChoose(p));
-      }),
-      this.own.length ? h("div", { cls: "ew-section-head" }, [h("h3", { cls: "ew-section-title", text: "Мои таблицы" }), this.orderToggle(() => void this.renderDailyChoose(plan))]) : null,
-      this.own.length ? h("div", { cls: "ew-topic-grid" }, this.own.map((pack) => this.topicCard(pack))) : null,
-      ...this.packSections(),
-    );
-    this.focus();
   }
 
   /** End of step 2: on to grammar if it is part of today's lesson, otherwise the lesson is done. */
@@ -134,7 +87,7 @@ export class LearnView extends View {
         next ? null : h("p", { cls: "ew-hint", text: "Завтра здесь будет новое занятие: повторения придут по расписанию." }),
         h("div", { cls: "ew-actions ew-actions-center" }, [
           next
-            ? button(`Шаг ${next.step}: ${next.label}`, () => this.ctx.open(next.page, next.intent), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
+            ? button(`Шаг ${next.step}: ${next.label}`, () => openStep(this.ctx, this.root, plan, next.step), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
             : button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
           tooEasy ? button("Другой словарь", () => this.exit(), { cls: "ew-btn-secondary", icon: "layout-grid" }) : null,
           s && !tooEasy ? button("Ещё слова", () => void this.start(s.pack), { cls: "ew-btn-secondary", icon: "sparkles" }) : null,
@@ -148,7 +101,6 @@ export class LearnView extends View {
   // ---------- topics ----------
 
   private async renderTopics(): Promise<void> {
-    this.pick = null;
     const rows = await this.ctx.readStudyRows();
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     this.own = await this.ctx.readOwnPacks();
@@ -211,7 +163,7 @@ export class LearnView extends View {
   }
 
   /** "По порядку / Вперемешку" for the user's own tables. */
-  private orderToggle(redraw: () => void = () => void this.renderTopics()): HTMLElement {
+  private orderToggle(): HTMLElement {
     const current = this.ctx.data.settings.ownOrder ?? "sequential";
     const option = (value: "sequential" | "random", label: string, iconName: string) => {
       const on = current === value;
@@ -219,7 +171,7 @@ export class LearnView extends View {
       b.addEventListener("click", () => {
         if (on) return;
         this.ctx.setOwnOrder(value);
-        redraw();
+        void this.renderTopics();
       });
       return b;
     };
@@ -255,16 +207,11 @@ export class LearnView extends View {
       ]),
     ]);
     if (empty) card.disabled = true;
-    card.addEventListener("click", () => {
-      if (!unlocked) this.ctx.showUnlock();
-      else if (this.pick) this.pick(pack);
-      else void this.start(pack);
-    });
+    card.addEventListener("click", () => (unlocked ? void this.start(pack) : this.ctx.showUnlock()));
     return card;
   }
 
   private async start(pack: Pack, opts: { limit?: number; daily?: boolean; steps?: number; findGoal?: number } = {}): Promise<void> {
-    this.pick = null;
     // The dictionary opened last is where the daily lesson takes new words from.
     if (this.ctx.data.settings.dailyPack !== pack.id) {
       this.ctx.data.settings.dailyPack = pack.id;

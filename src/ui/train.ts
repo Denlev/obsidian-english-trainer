@@ -1,5 +1,6 @@
 import type { Ctx, PageIntent } from "../controller.ts";
 import { loadDailyPlan, nextStep, stepCount } from "../daily.ts";
+import { openStep } from "./daily-choice.ts";
 import { today } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
 import { buildChoice, checkTyped, findWordParts, rowKey, shuffle, type TypedResult } from "../quiz.ts";
@@ -644,7 +645,7 @@ export class TrainView extends View {
       const next = nextStep(plan, 1);
       box.replaceChildren(
         next
-          ? button(`Шаг ${next.step}: ${next.label}`, () => this.ctx.open(next.page, next.intent), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
+          ? button(`Шаг ${next.step}: ${next.label}`, () => openStep(this.ctx, this.root, plan, next.step), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
           : button("Занятие выполнено", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
         next ? button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }) : "",
       );

@@ -2794,9 +2794,174 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-/* ---------- daily lesson: choice screens ---------- */
 
-.ew-daily-continue {
+/* ---------- popup sheet (choose a dictionary / topic) ---------- */
+
+.ew-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-modal, 50);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.35);
+  animation: ew-fade 0.15s ease-out;
+}
+
+.ew-sheet {
+  display: flex;
+  flex-direction: column;
+  width: min(440px, 100%);
+  max-height: min(80vh, 640px);
+  border-radius: var(--ew-radius);
+  border: 1px solid var(--ew-border);
+  background: var(--ew-surface);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  animation: ew-pop-in 0.2s var(--ew-ease);
+}
+
+.ew-sheet-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 16px 8px;
+}
+
+.ew-sheet-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ew-root .ew-sheet-title {
+  margin: 0;
+  font-size: 1.1em;
+  font-weight: 700;
+}
+
+.ew-sheet-titles p {
+  margin: 0;
+}
+
+.ew-sheet-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 16px 16px;
+  overflow-y: auto;
+}
+
+.ew-sheet-group {
+  margin: 8px 2px 0;
+  font-size: var(--font-ui-smaller, 12px);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-faint);
+}
+
+.ew-sheet-foot {
+  display: flex;
+  justify-content: center;
+  padding: 10px 16px 14px;
+  border-top: 1px solid var(--ew-border);
+}
+
+.ew-root .ew-sheet-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: auto;
+  padding: 10px 12px;
+  border-radius: var(--ew-radius-s);
+  border: 1px solid var(--ew-border);
+  background: var(--ew-surface-2);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  box-shadow: none;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s var(--ew-ease);
+}
+
+.ew-root .ew-sheet-option:hover {
+  border-color: color-mix(in srgb, var(--ew-accent) 55%, var(--ew-border));
+  transform: translateX(2px);
+}
+
+.ew-root .ew-sheet-option.is-active {
   border-color: var(--ew-accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ew-accent) 15%, transparent);
+  background: color-mix(in srgb, var(--ew-accent) 10%, var(--ew-surface-2));
+}
+
+.ew-root .ew-sheet-option.is-active > .ew-icon {
+  color: var(--ew-accent);
+}
+
+.ew-root .ew-sheet-option.is-locked {
+  opacity: 0.6;
+}
+
+.ew-sheet-lead {
+  font-size: 1.3em;
+  width: 1.6em;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.ew-sheet-option-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.ew-sheet-option-title {
+  font-weight: 600;
+}
+
+.ew-sheet-option-sub {
+  font-size: var(--font-ui-smaller, 12px);
+  color: var(--text-muted);
+}
+
+.ew-sheet-chevron {
+  color: var(--text-faint);
+}
+
+@keyframes ew-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Phones: a sheet from the bottom, above Obsidian's toolbar. */
+.is-mobile .ew-sheet-backdrop {
+  place-items: end center;
+  padding: 0;
+}
+
+.is-mobile .ew-sheet {
+  width: 100%;
+  max-height: 75vh;
+  border-radius: var(--ew-radius) var(--ew-radius) 0 0;
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 72px);
+  animation: ew-slide-up 0.25s var(--ew-ease);
+}
+
+@keyframes ew-slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ew-sheet,
+  .ew-sheet-backdrop {
+    animation: none !important;
+  }
 }

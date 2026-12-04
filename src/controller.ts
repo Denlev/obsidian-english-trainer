@@ -11,6 +11,8 @@ export interface PageIntent {
   daily?: boolean;
   /** Grammar: open this topic. */
   topic?: string;
+  /** Learn New Words (daily lesson): start with this dictionary. */
+  pack?: string;
 }
 
 /** What the views need from the plugin. The browser harness implements it in memory. */
