@@ -1,0 +1,216 @@
+{
+  "id": "concessive-as-though",
+  "article": "### Когда используем\n\nУступка называет обстоятельство, которое могло бы помешать, но не изменило итог. Tired though I was, I kept going означает «хотя я и устал, я не остановился». Поставив tired первым, мы выделяем именно усталость. Такой порядок особенно уместен в рассказе, отзыве или вдумчивом ответе. По-русски его часто передают через «хотя» или «как ни».\n\n### Как образуется\n\nВынесите признак или степень на первое место. Потом поставьте **as** или **though**, а дальше подлежащее и глагол в обычном порядке. В обороте **much as** слово much усиливает отношение, например симпатию или сожаление. Можно вынести и наречие образа действия, как в Hard as we tried. В выражении **try as I might** в начале стоит уже сам глагол try.\n\nЕсли первым выносится существительное, обозначающее роль или качество, в такой модели обычно опускают a или an. Child as he was значит «хоть он и был ребёнком». В начале предложения уступительную часть отделяем запятой. Смысл уступки ясен по контрасту с основной частью.\n\n### Примеры\n\n- **Cramped though the kitchen was**, we managed to feed twelve people. — Хоть кухня и была тесной, мы смогли накормить двенадцать человек.\n- **Much as I admire her work**, I can’t afford one of her prints. — Как бы мне ни нравились её работы, купить одну из её гравюр я не могу.\n- **Hard as we tried**, we couldn’t get the lid off. — Как мы ни старались, снять крышку не удалось.\n- **Try as I might**, I couldn’t remember where I’d parked. — Как я ни пытался, я не мог вспомнить, где припарковался.\n\n### Частые ошибки\n\n- ❌ **Tired though was I**, I finished the job. → ✅ **Tired though I was**, I finished the job. — Вперёд выходит tired, а внутри уступки остаётся порядок I was.\n- ❌ **Much although I like the flat**, it’s beyond my budget. → ✅ **Much as I like the flat**, it’s beyond my budget. — После вынесенного much в этой конструкции подходит as.\n- ❌ **A beginner as she was**, she soon found her rhythm. → ✅ **Beginner as she was**, she soon found her rhythm. — Вынесенное название роли beginner здесь употребляется без артикля.",
+  "keyPoints": [
+    "Вынесите признак или степень, если хотите подчеркнуть его в уступке.",
+    "За as или though сохраняйте обычный порядок подлежащего и глагола.",
+    "Much as выделяет степень отношения, а try as I might подчёркивает тщетность усилий.",
+    "Перед вынесенным названием роли обычно опускаем a или an."
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "___, the jacket still let the wind through.",
+      "options": [
+        "Warm although it looked",
+        "Warm though it looked",
+        "Warm though looked it"
+      ],
+      "answer": 1,
+      "explain": "Вынесенный признак warm вводим через though и сохраняем порядок it looked.",
+      "ru": "Хоть куртка и выглядела тёплой, она всё равно продувалась."
+    },
+    {
+      "type": "choice",
+      "q": "___ to stay, I’ve promised to be home by nine.",
+      "options": [
+        "Much as I’d like",
+        "Much although I’d like",
+        "Much as would I like"
+      ],
+      "answer": 0,
+      "explain": "Сочетание much as подчёркивает желание остаться, а следом идёт обычный порядок I’d like.",
+      "ru": "Как бы мне ни хотелось остаться, я пообещал быть дома к девяти."
+    },
+    {
+      "type": "choice",
+      "q": "Try ___, I couldn’t prise the drawer open.",
+      "options": [
+        "although I might",
+        "as might I",
+        "as I might"
+      ],
+      "answer": 2,
+      "explain": "В выражении try as I might вынесенный try подчёркивает тщетность попыток открыть ящик.",
+      "ru": "Как я ни пытался, поддеть и открыть ящик не удалось."
+    },
+    {
+      "type": "choice",
+      "q": "___, he spotted the mistake before anyone else.",
+      "options": [
+        "A newcomer as he was",
+        "Newcomer as he was",
+        "Newcomer he as was"
+      ],
+      "answer": 1,
+      "explain": "Слово newcomer называет вынесенную вперёд роль и в этой конструкции обходится без артикля.",
+      "ru": "Хоть он и был новичком, он заметил ошибку раньше всех."
+    },
+    {
+      "type": "choice",
+      "q": "___, it’s still worth repairing.",
+      "options": [
+        "Old though is the chair",
+        "Old although the chair is",
+        "Old though the chair is"
+      ],
+      "answer": 2,
+      "explain": "Уступку о возрасте стула строим с old в начале и прямым порядком the chair is после though.",
+      "ru": "Хоть стул и старый, его всё же стоит починить."
+    },
+    {
+      "type": "choice",
+      "q": "___, we couldn’t catch the last train.",
+      "options": [
+        "Fast as we ran",
+        "Fast as ran we",
+        "Fast although we ran"
+      ],
+      "answer": 0,
+      "explain": "Наречие fast выносим для усиления, а после as сохраняем порядок we ran.",
+      "ru": "Как быстро мы ни бежали, на последний поезд всё равно не успели."
+    },
+    {
+      "type": "input",
+      "q": "___, I read the whole thing in one evening.",
+      "hint": "long / though / the book / be, прошедшее",
+      "answers": [
+        "Long though the book was"
+      ],
+      "explain": "Длину книги подчёркиваем начальным long, а после though ставим the book was.",
+      "ru": "Хоть книга и была длинной, я прочёл её целиком за один вечер."
+    },
+    {
+      "type": "input",
+      "q": "___ his cooking, I’d rather eat at home tonight.",
+      "hint": "much / as / I / like, настоящее",
+      "answers": [
+        "Much as I like"
+      ],
+      "explain": "Much as вводит сильную симпатию к его стряпне, которая всё же не меняет решения поужинать дома.",
+      "ru": "Как бы мне ни нравилось, как он готовит, сегодня я предпочёл бы поужинать дома."
+    },
+    {
+      "type": "input",
+      "q": "___, the keys were nowhere to be found.",
+      "hint": "hard / as / we / look, прошедшее",
+      "answers": [
+        "Hard as we looked"
+      ],
+      "explain": "Hard выносим перед as, чтобы подчеркнуть усердные, но безрезультатные поиски.",
+      "ru": "Как тщательно мы ни искали, ключей нигде не было."
+    },
+    {
+      "type": "input",
+      "q": "___ to join you at the coast, I can’t take Friday off.",
+      "hint": "much / as / I / would / love",
+      "answers": [
+        "Much as I would love",
+        "Much as I'd love"
+      ],
+      "explain": "После much as порядок I would love передаёт желание поехать, хотя взять выходной не получится.",
+      "ru": "Как бы мне ни хотелось поехать с вами на побережье, я не могу взять выходной в пятницу."
+    },
+    {
+      "type": "input",
+      "q": "___, the substitute knew exactly how to calm the class.",
+      "hint": "new / though / she / be, прошедшее",
+      "answers": [
+        "New though she was"
+      ],
+      "explain": "Выносим new перед though, чтобы противопоставить неопытность на новом месте уверенности в классе.",
+      "ru": "Хоть она и была здесь новенькой, подменная учительница прекрасно знала, как успокоить класс."
+    },
+    {
+      "type": "order",
+      "words": [
+        "want",
+        "I’ll",
+        "much",
+        "stay",
+        "I",
+        "as",
+        "leave",
+        "to"
+      ],
+      "answer": "I’ll stay, much as I want to leave.",
+      "explain": "В конце фразы much as I want to leave подчёркивает желание уйти, хотя решение остаться уже принято.",
+      "ru": "Я останусь, как бы мне ни хотелось уйти."
+    },
+    {
+      "type": "order",
+      "words": [
+        "though",
+        "I",
+        "was",
+        "tired",
+        "kept",
+        "I",
+        "walking"
+      ],
+      "answer": "I kept walking, tired though I was.",
+      "explain": "После I kept walking слова tired though I was показывают, что усталость не помешала идти дальше.",
+      "ru": "Я продолжал идти, хоть и устал."
+    },
+    {
+      "type": "order",
+      "words": [
+        "I",
+        "much",
+        "admit",
+        "as",
+        "miss",
+        "it",
+        "I",
+        "hate",
+        "it",
+        "to"
+      ],
+      "answer": "I miss it, much as I hate to admit it.",
+      "explain": "Оборот much as I hate to admit it обозначает, что мне трудно признаться в тоске по этому месту.",
+      "ru": "Я по нему скучаю, как бы мне ни было неприятно это признавать."
+    },
+    {
+      "type": "fix",
+      "q": "Useful although the guide was, it didn’t mention the entrance fee.",
+      "wrong": "although",
+      "correct": "Useful though the guide was, it didn’t mention the entrance fee.",
+      "explain": "После вынесенного useful ставим though перед the guide was, чтобы подчеркнуть уступку.",
+      "ru": "Хоть путеводитель и был полезным, о плате за вход там не говорилось."
+    },
+    {
+      "type": "fix",
+      "q": "Much although I respect her opinion, I’m going to ask someone else.",
+      "wrong": "although",
+      "correct": "Much as I respect her opinion, I’m going to ask someone else.",
+      "explain": "После вынесенного much ставим as, подчёркивая уважение к мнению, которое не меняет решения.",
+      "ru": "Как бы я ни уважал её мнение, я спрошу ещё у кого-нибудь."
+    },
+    {
+      "type": "fix",
+      "q": "Tried as I might, I couldn’t get the zip to move.",
+      "wrong": "Tried",
+      "correct": "Try as I might, I couldn’t get the zip to move.",
+      "explain": "В уступке try as I might начальная форма try сохраняется даже в рассказе о прошлой неудаче.",
+      "ru": "Как я ни пытался, молнию не удалось сдвинуть с места."
+    },
+    {
+      "type": "fix",
+      "q": "Small though the room were, we fitted a desk and a bed inside.",
+      "wrong": "were",
+      "correct": "Small though the room was, we fitted a desk and a bed inside.",
+      "explain": "Внутри уступки с вынесенным small глагол was согласуется с единственным числом the room.",
+      "ru": "Хоть комната и была маленькой, мы уместили в ней письменный стол и кровать."
+    }
+  ]
+}

@@ -63,7 +63,7 @@ export interface InputEx {
   ru?: string;
 }
 
-/** Put the words in order. `answer` is the sentence; `words` are its words without final punctuation. */
+/** Put the words in order. `answer` is the sentence; `words` are its words without punctuation (commas are shown in the answer). */
 export interface OrderEx {
   type: "order";
   words: string[];
@@ -135,9 +135,14 @@ export function checkInput(typed: string, answers: string[]): boolean {
   return t !== "" && answers.some((a) => normalizeAnswer(a) === t);
 }
 
-/** Word order is right when the sentence reads the same (case and final punctuation aside). */
+/** Sentence of an order exercise without commas and dashes: the words are given without them. */
+function orderKey(s: string): string {
+  return normalizeAnswer(s.replace(/[,;—–]/g, " "));
+}
+
+/** Word order is right when the words read the same (case and punctuation aside). */
 export function checkOrder(picked: string[], answer: string): boolean {
-  return normalizeAnswer(picked.join(" ")) === normalizeAnswer(answer);
+  return orderKey(picked.join(" ")) === orderKey(answer);
 }
 
 /** Shuffled words for an order exercise, never already in the right order. */

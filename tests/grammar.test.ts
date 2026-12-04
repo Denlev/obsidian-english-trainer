@@ -51,6 +51,9 @@ test("word order: right sentence, any case; shuffled words never start solved", 
   assert.ok(checkOrder(["where", "does", "she", "work0"], ex.answer));
   assert.ok(!checkOrder(["does", "where", "she", "work0"], ex.answer));
   for (let i = 0; i < 30; i++) assert.ok(!checkOrder(orderTokens(ex), ex.answer));
+  // Commas live only in the answer; the words come without them.
+  assert.ok(checkOrder(["The", "kettle", "which", "was", "mine", "broke"], "The kettle, which was mine, broke."));
+  assert.ok(checkOrder(["It’s", "mine", "isn’t", "it"], "It’s mine, isn’t it?"));
 });
 
 test("error correction matches the wrong word with punctuation around it", () => {

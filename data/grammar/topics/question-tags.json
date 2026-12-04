@@ -1,0 +1,211 @@
+{
+  "id": "question-tags",
+  "article": "### Зачем нужен хвостик\n\nК высказыванию можно добавить короткий вопрос, чтобы попросить собеседника подтвердить сказанное. По-русски это часто «да?», «верно?» или «не так ли?». В английском хвостик зависит от всей предыдущей части. Обычно после утверждения ставим отрицательный хвостик, а после отрицания — утвердительный.\n\n- It’s warm in here, **isn’t it**? — Здесь тепло, правда?\n- You don’t know Max, **do you**? — Ты ведь не знаешь Макса?\n- They can help, **can’t they**? — Они могут помочь, да?\n\n### Как подобрать глагол и местоимение\n\nПовторяем вспомогательный или модальный глагол основной части. Если есть be, используем его: Mary was there, wasn’t she? Если подходящего глагола нет, ставим do, does или did по времени и подлежащему. Имя или существительное заменяем местоимением: Mary → she, the books → they.\n\n| Основная часть | Хвостик |\n| --- | --- |\n| You like coffee | **don’t you**? |\n| Alex works here | **doesn’t he**? |\n| The bus stopped | **didn’t it**? |\n| We haven’t met | **have we**? |\n\n### На что обратить внимание\n\nNever уже даёт отрицательное значение, поэтому после You never drive хвостик будет do you? После I am стандартный отрицательный хвостик — aren’t I? Обычно отделяем хвостик запятой. В реплике заметную паузу можно передать тире, как в It’s yours — isn’t it?\n\n### Частые ошибки\n\n- ❌ He works here, isn’t he? → ✅ He works here, **doesn’t he**? — Для works в хвостике нужен does.\n- ❌ You weren’t there, weren’t you? → ✅ You weren’t there, **were you**? — Отрицательная основная часть требует утвердительного хвостика.\n- ❌ The twins are here, aren’t the twins? → ✅ The twins are here, **aren’t they**? — Заменяем существительное местоимением they.",
+  "keyPoints": [
+    "Для обычного подтверждения после утверждения ставим отрицательный хвостик, после отрицания — утвердительный.",
+    "Берём вспомогательный или модальный глагол основной части; если его нет, выбираем do, does или did.",
+    "В хвостике подлежащее заменяем местоимением.",
+    "После I am употребляем aren’t I, а после never ставим утвердительный хвостик."
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "The door is locked, ___?",
+      "options": [
+        "isn’t it",
+        "doesn’t it",
+        "aren’t they"
+      ],
+      "answer": 0,
+      "explain": "Для the door используем it, а из основной части берём is.",
+      "ru": "Дверь заперта, верно?"
+    },
+    {
+      "type": "choice",
+      "q": "You don’t mind the noise, ___?",
+      "options": [
+        "are you",
+        "don’t you",
+        "do you"
+      ],
+      "answer": 2,
+      "explain": "После don’t mind ставим утвердительный хвостик с do.",
+      "ru": "Тебе ведь не мешает шум?"
+    },
+    {
+      "type": "choice",
+      "q": "Kim lives nearby, ___?",
+      "options": [
+        "isn’t she",
+        "doesn’t she",
+        "don’t she"
+      ],
+      "answer": 1,
+      "explain": "Lives требует does, а Kim заменяем на she.",
+      "ru": "Ким живёт неподалёку, да?"
+    },
+    {
+      "type": "choice",
+      "q": "The boys weren’t at school, ___?",
+      "options": [
+        "were they",
+        "weren’t they",
+        "did they"
+      ],
+      "answer": 0,
+      "explain": "Weren’t уже отрицательное, поэтому в хвостике ставим were they.",
+      "ru": "Мальчиков ведь не было в школе?"
+    },
+    {
+      "type": "choice",
+      "q": "You can carry both bags, ___?",
+      "options": [
+        "don’t you",
+        "can’t they",
+        "can’t you"
+      ],
+      "answer": 2,
+      "explain": "В хвостик переносим can и добавляем отрицание, сохраняя you.",
+      "ru": "Ты можешь нести обе сумки, да?"
+    },
+    {
+      "type": "choice",
+      "q": "Mia called yesterday, ___?",
+      "options": [
+        "doesn’t she",
+        "didn’t she",
+        "wasn’t she"
+      ],
+      "answer": 1,
+      "explain": "Called стоит в простом прошедшем, поэтому в хвостике нужен did.",
+      "ru": "Мия вчера звонила, верно?"
+    },
+    {
+      "type": "choice",
+      "q": "I’m late, ___?",
+      "options": [
+        "aren’t I",
+        "don’t I",
+        "isn’t I"
+      ],
+      "answer": 0,
+      "explain": "После I am обычный отрицательный хвостик — aren’t I.",
+      "ru": "Я опоздала, да?"
+    },
+    {
+      "type": "choice",
+      "q": "You never take sugar, ___?",
+      "options": [
+        "don’t you",
+        "didn’t you",
+        "do you"
+      ],
+      "answer": 2,
+      "explain": "Never делает основную часть отрицательной по смыслу, поэтому ставим do you.",
+      "ru": "Ты ведь никогда не кладёшь сахар?"
+    },
+    {
+      "type": "input",
+      "q": "They haven’t paid yet, ___?",
+      "hint": "have / they; утвердительный хвостик",
+      "answers": [
+        "have they"
+      ],
+      "explain": "После haven’t paid подтверждение спрашиваем с have they.",
+      "ru": "Они ведь ещё не заплатили?"
+    },
+    {
+      "type": "input",
+      "q": "Omar knows your sister, ___?",
+      "hint": "does / not / he",
+      "answers": [
+        "doesn't he",
+        "does he not"
+      ],
+      "explain": "Knows требует does, а хвостик к утверждению делаем отрицательным.",
+      "ru": "Омар знает твою сестру, да?"
+    },
+    {
+      "type": "input",
+      "q": "You didn’t see the sign, ___?",
+      "hint": "did / you; утвердительный хвостик",
+      "answers": [
+        "did you"
+      ],
+      "explain": "После didn’t see используем утвердительный did you.",
+      "ru": "Ты ведь не видел табличку?"
+    },
+    {
+      "type": "input",
+      "q": "We should leave soon, ___?",
+      "hint": "should / not / we",
+      "answers": [
+        "shouldn't we",
+        "should we not"
+      ],
+      "explain": "Из первой части берём should и добавляем отрицание, чтобы попросить подтверждения.",
+      "ru": "Нам скоро пора уходить, да?"
+    },
+    {
+      "type": "order",
+      "words": [
+        "mine",
+        "it",
+        "isn’t",
+        "It’s"
+      ],
+      "answer": "It’s mine, isn’t it?",
+      "explain": "В хвостике после паузы сохраняем is и it, добавляя отрицание.",
+      "ru": "Это моё, правда?"
+    },
+    {
+      "type": "order",
+      "words": [
+        "will",
+        "They",
+        "come",
+        "they",
+        "won’t"
+      ],
+      "answer": "They won’t come, will they?",
+      "explain": "После won’t come утвердительный хвостик строим с will they.",
+      "ru": "Они ведь не придут?"
+    },
+    {
+      "type": "order",
+      "words": [
+        "you",
+        "aren’t",
+        "You’re",
+        "ready"
+      ],
+      "answer": "You’re ready, aren’t you?",
+      "explain": "Из you’re берём are и ставим отрицательный хвостик aren’t you.",
+      "ru": "Ты готова, да?"
+    },
+    {
+      "type": "fix",
+      "q": "Your phone works now, isn’t it?",
+      "wrong": "isn’t",
+      "correct": "Your phone works now, doesn’t it?",
+      "explain": "Для глагола works в настоящем времени выбираем doesn’t.",
+      "ru": "Твой телефон теперь работает, да?"
+    },
+    {
+      "type": "fix",
+      "q": "The windows are open, aren’t it?",
+      "wrong": "it",
+      "correct": "The windows are open, aren’t they?",
+      "explain": "Множественное windows заменяем в хвостике на they.",
+      "ru": "Окна открыты, верно?"
+    },
+    {
+      "type": "fix",
+      "q": "She didn’t take the key, does she?",
+      "wrong": "does",
+      "correct": "She didn’t take the key, did she?",
+      "explain": "После didn’t take сохраняем прошедшее время через did в утвердительном хвостике.",
+      "ru": "Она ведь не брала ключ?"
+    }
+  ]
+}

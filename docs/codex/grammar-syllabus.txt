@@ -20,7 +20,7 @@ keyPoints: 3–5 short Russian rules (max 160 characters each) — the summary s
 Exercises: 18–20 per topic, all different sentences, natural everyday English with A2–B1 vocabulary (harder vocabulary only for B2–C1 topics):
 - at least 6 "choice": {"type": "choice", "q": "She ___ coffee every morning.", "options": ["drink", "drinks", "drinking"], "answer": 1, "explain": "...", "ru": "Она пьёт кофе каждое утро."} — one "___", 3–4 options, distractors are typical mistakes, not nonsense;
 - at least 4 "input": {"type": "input", "q": "My brother ___ fish.", "hint": "not / like", "answers": ["doesn't like", "does not like"], "explain": "...", "ru": "Мой брат не любит рыбу."} — list every correct variant (contracted and full forms);
-- at least 3 "order": {"type": "order", "words": ["does", "Where", "she", "work"], "answer": "Where does she work?", "explain": "...", "ru": "Где она работает?"} — words are exactly the words of answer without final punctuation, no commas in the sentence;
+- at least 3 "order": {"type": "order", "words": ["does", "Where", "she", "work"], "answer": "Where does she work?", "explain": "...", "ru": "Где она работает?"} — words are exactly the words of answer without any punctuation; commas go only in answer where English needs them; no brackets or dashes;
 - at least 3 "fix": {"type": "fix", "q": "He go to school by bus.", "wrong": "go", "correct": "He goes to school by bus.", "explain": "...", "ru": "Он ездит в школу на автобусе."} — exactly one wrong word, occurring once in q;
 - explain: one Russian sentence that says why this answer is right for this very sentence (not a generic copy; the same explain text may appear at most twice in the whole course);
 - ru: natural Russian translation of the correct sentence.

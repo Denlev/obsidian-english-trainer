@@ -128,8 +128,9 @@ function checkExercise(w, ex, seen) {
       if (!Array.isArray(ex.words) || ex.words.length < 3 || ex.words.length > 10) err(w, "words: 3–10 items");
       else if (typeof ex.answer === "string") {
         if (ex.words.some((t) => typeof t !== "string" || /\s/.test(t.trim()) || !t.trim())) err(w, "each item of words must be one word");
-        if (/,/.test(ex.answer)) err(w, "order answers must not contain commas");
-        const a = words(ex.answer).map((t) => t.toLowerCase()).sort().join(" ");
+        if (/[()\[\]—–;:"]/.test(ex.answer)) err(w, "order answers: no brackets, dashes, colons or quotes (commas are fine)");
+        if (ex.words.some((t) => /[,()—–;:"]/.test(t))) err(w, "order words must not carry punctuation (commas live only in answer)");
+        const a = words(ex.answer.replace(/,/g, " ")).map((t) => t.toLowerCase()).sort().join(" ");
         const b = ex.words.map((t) => t.replace(/[.!?]+$/, "").toLowerCase()).sort().join(" ");
         if (a !== b) err(w, `words do not match answer ("${ex.words.join(" ")}" vs "${ex.answer}")`);
       }
