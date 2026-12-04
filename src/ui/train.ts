@@ -1,4 +1,5 @@
 import type { Ctx, PageIntent } from "../controller.ts";
+import { loadDailyPlan, nextStep, stepCount } from "../daily.ts";
 import { today } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
 import { buildChoice, checkTyped, findWordParts, rowKey, shuffle, type TypedResult } from "../quiz.ts";
@@ -85,6 +86,8 @@ export class TrainView extends View {
   private input: HTMLInputElement | null = null;
 
   private daily: boolean;
+  /** Steps of today's lesson (2 or 3), for the "шаг 1 из N" label. */
+  private steps = 2;
 
   constructor(ctx: Ctx, intent: PageIntent = {}) {
     super("ew-train");
@@ -126,8 +129,13 @@ export class TrainView extends View {
     if (this.daily) {
       // Daily lesson: reviews start right away; with nothing to review, go on to new words.
       this.daily = false;
+      const plan = await loadDailyPlan(this.ctx);
+      this.steps = stepCount(plan);
       if (due.length + fresh.length + topics.length > 0) this.start(false, true);
-      else this.ctx.open("learn", { daily: true });
+      else {
+        const next = nextStep(plan, 1);
+        this.ctx.open(next?.page ?? "home", next?.intent);
+      }
       return;
     }
     const inReview = Object.values(this.ctx.data.grammar).filter((p) => p.review && p.card).length;
@@ -385,7 +393,7 @@ export class TrainView extends View {
       h("header", { cls: "ew-quiz-top" }, [
         button("", () => this.stop(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Закончить тренировку" }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: s.daily ? "Занятие · шаг 1 из 2 · повторение" : s.practice ? "Дополнительная практика" : "Тренировка" }),
+          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 1 из ${this.steps} · повторение` : s.practice ? "Дополнительная практика" : "Тренировка" }),
           h("span", { cls: "ew-muted ew-small", text: `${position} / ${s.queue.length}` }),
         ]),
         h("span", { cls: "ew-btn-spacer" }),
@@ -620,16 +628,28 @@ export class TrainView extends View {
         s.topicsDone ? h("p", { cls: "ew-muted", text: `Повторено ${s.topicsDone} ${plural(s.topicsDone, "тема", "темы", "тем")} грамматики.` }) : null,
         s.practice ? h("p", { cls: "ew-hint", text: "Это была практика без изменения расписания." }) : null,
         s.daily
-          ? h("div", { cls: "ew-actions ew-actions-center" }, [
-              button("Шаг 2: новые слова", () => this.ctx.open("learn", { daily: true }), { cls: "ew-btn-primary", iconAfter: "arrow-right" }),
-              button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }),
-            ])
+          ? this.dailyActions()
           : h("div", { cls: "ew-actions ew-actions-center" }, [
               button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-secondary", icon: "home" }),
               button("Ещё раз", () => void this.renderStart(), { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
             ]),
       ]),
     );
+  }
+
+  /** After the reviews of the daily lesson: the next step, or home when nothing is left. */
+  private dailyActions(): HTMLElement {
+    const box = h("div", { cls: "ew-actions ew-actions-center" });
+    void loadDailyPlan(this.ctx).then((plan) => {
+      const next = nextStep(plan, 1);
+      box.replaceChildren(
+        next
+          ? button(`Шаг ${next.step}: ${next.label}`, () => this.ctx.open(next.page, next.intent), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
+          : button("Занятие выполнено", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
+        next ? button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }) : "",
+      );
+    });
+    return box;
   }
 
   protected onKey(e: KeyboardEvent): void {

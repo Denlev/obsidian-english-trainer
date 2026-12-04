@@ -1,5 +1,6 @@
 import type { Ctx, PageIntent } from "../controller.ts";
-import { dailyPlan } from "../daily.ts";
+import { DAILY_MAX_QUESTIONS, loadDailyPlan, nextStep, stepCount } from "../daily.ts";
+import { today } from "../data.ts";
 import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
 import { byLevels } from "../levels.ts";
@@ -24,8 +25,10 @@ interface Session {
   correct: number;
   wrong: number;
   addedCount: number;
-  /** Step 2 of the daily lesson. */
+  /** Step 2 of the daily lesson: number of steps today, and unknown words to find. */
   daily: boolean;
+  steps: number;
+  findGoal: number;
 }
 
 export class LearnView extends View {
@@ -54,33 +57,40 @@ export class LearnView extends View {
   /** Step 2 of "Занятие на сегодня": a few new words from the dictionary in progress. */
   private async startDaily(): Promise<void> {
     this.daily = false;
-    const studyRows = await this.ctx.readStudyRows();
-    const plan = dailyPlan({
-      data: this.ctx.data,
-      trainRows: await this.ctx.readTrainRows(),
-      studyRows,
-      packs: this.ctx.packs,
-      grammar: this.ctx.grammar,
-      isUnlocked: (p) => this.ctx.isUnlocked(p),
-    });
-    if (plan.pack && plan.quiz > 0) await this.start(plan.pack, { limit: plan.quiz, daily: true });
-    else this.renderDailyDone(null);
+    const plan = await loadDailyPlan(this.ctx);
+    if (!plan.wordsDone && plan.pack) {
+      await this.start(plan.pack, { daily: true, steps: stepCount(plan), findGoal: plan.findGoal });
+      return;
+    }
+    const next = nextStep(plan, 2);
+    if (next) this.ctx.open(next.page, next.intent);
+    else void this.renderDailyDone(null);
   }
 
-  private renderDailyDone(s: Session | null): void {
+  /** End of step 2: on to grammar if it is part of today's lesson, otherwise the lesson is done. */
+  private async renderDailyDone(s: Session | null): Promise<void> {
+    const plan = await loadDailyPlan(this.ctx);
+    const next = nextStep(plan, 2);
+    const found = today(this.ctx.data).found ?? 0;
+    // Too few unknown words in this dictionary: the step stopped at the question limit.
+    const tooEasy = !!s && found < s.findGoal && s.items.length > 0 && (today(this.ctx.data).quizzed ?? 0) >= DAILY_MAX_QUESTIONS;
     const answered = s ? s.correct + s.wrong : 0;
     this.setContent(
       h("section", { cls: "ew-card ew-done" }, [
-        h("div", { cls: "ew-done-emoji", text: "🎉" }),
-        h("h2", { cls: "ew-title", text: "Занятие на сегодня выполнено" }),
+        h("div", { cls: "ew-done-emoji", text: next ? "✨" : "🎉" }),
+        h("h2", { cls: "ew-title", text: next ? "Новые слова найдены" : "Занятие на сегодня выполнено" }),
         answered
-          ? h("p", { cls: "ew-subtitle", text: `Новые слова: верно ${s!.correct} из ${answered}${s!.addedCount ? `, ${s!.addedCount} ${plural(s!.addedCount, "слово добавлено", "слова добавлено", "слов добавлено")} в тренировку` : ""}.` })
-          : h("p", { cls: "ew-subtitle", text: "Повторения сделаны, новые слова на сегодня пройдены." }),
-        h("p", { cls: "ew-hint", text: "Завтра здесь будет новое занятие: повторения придут по расписанию." }),
+          ? h("p", { cls: "ew-subtitle", text: `Проверено ${answered} ${plural(answered, "слово", "слова", "слов")}, незнакомых ${found}: они уже в тренировке.` })
+          : h("p", { cls: "ew-subtitle", text: "Новые слова на сегодня найдены." }),
+        tooEasy ? h("p", { cls: "ew-hint", text: "В этом словаре вы знаете почти всё. Выберите словарь или уровень посложнее." }) : null,
+        next ? null : h("p", { cls: "ew-hint", text: "Завтра здесь будет новое занятие: повторения придут по расписанию." }),
         h("div", { cls: "ew-actions ew-actions-center" }, [
-          button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
-          s ? button("Ещё слова", () => void this.start(s.pack), { cls: "ew-btn-secondary", icon: "sparkles" }) : null,
-          button("Грамматика", () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open" }),
+          next
+            ? button(`Шаг ${next.step}: ${next.label}`, () => this.ctx.open(next.page, next.intent), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
+            : button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
+          tooEasy ? button("Другой словарь", () => this.exit(), { cls: "ew-btn-secondary", icon: "layout-grid" }) : null,
+          s && !tooEasy ? button("Ещё слова", () => void this.start(s.pack), { cls: "ew-btn-secondary", icon: "sparkles" }) : null,
+          next ? button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }) : null,
         ]),
       ]),
     );
@@ -195,7 +205,7 @@ export class LearnView extends View {
     return card;
   }
 
-  private async start(pack: Pack, opts: { limit?: number; daily?: boolean } = {}): Promise<void> {
+  private async start(pack: Pack, opts: { limit?: number; daily?: boolean; steps?: number; findGoal?: number } = {}): Promise<void> {
     // The dictionary opened last is where the daily lesson takes new words from.
     if (!pack.own && this.ctx.data.settings.dailyPack !== pack.id) {
       this.ctx.data.settings.dailyPack = pack.id;
@@ -209,7 +219,7 @@ export class LearnView extends View {
     // Own tables: in the order of the note, or shuffled, as the user chose.
     const ordered = pack.own && this.ctx.data.settings.ownOrder === "random" ? shuffle(fresh) : fresh;
     const queue = opts.limit ? ordered.slice(0, opts.limit) : ordered;
-    this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0, daily: !!opts.daily };
+    this.session = { pack, queue, items: [], pos: -1, correct: 0, wrong: 0, addedCount: 0, daily: !!opts.daily, steps: opts.steps ?? 2, findGoal: opts.findGoal ?? 0 };
     this.next();
   }
 
@@ -245,7 +255,10 @@ export class LearnView extends View {
     if (s.pos < s.items.length - 1) {
       s.pos++;
     } else {
-      const entry = s.queue.shift();
+      // Daily lesson: stop once enough unknown words are found (or after the question limit).
+      const day = today(this.ctx.data);
+      const enough = s.daily && ((day.found ?? 0) >= s.findGoal || (day.quizzed ?? 0) >= DAILY_MAX_QUESTIONS);
+      const entry = enough ? undefined : s.queue.shift();
       if (!entry) {
         s.pos = s.items.length;
         this.renderDone();
@@ -297,7 +310,12 @@ export class LearnView extends View {
     if (s.pack.own) await this.ctx.addToTraining(it.entry.word);
     else status = await this.ctx.addToStudy(it.entry);
     it.added = true;
-    if (status === "added") s.addedCount++;
+    if (status === "added") {
+      s.addedCount++;
+      const day = today(this.ctx.data);
+      day.found = (day.found ?? 0) + 1;
+      this.ctx.persist();
+    }
     this.studyKeys.add(normalizeWord(it.entry.word));
     if (!this.answered(it)) {
       it.revealed = true;
@@ -321,6 +339,7 @@ export class LearnView extends View {
     if (!s || !it) return;
     const done = this.answered(it);
     const total = s.items.length + s.queue.length;
+    const found = today(this.ctx.data).found ?? 0;
     const position = s.pos + 1;
     const isLatest = s.pos === s.items.length - 1;
     const right = it.chosen === it.correctIndex;
@@ -366,12 +385,14 @@ export class LearnView extends View {
       h("header", { cls: "ew-quiz-top" }, [
         button("", () => this.back(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Предыдущее слово", disabled: s.pos <= 0 }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 2 из 2 · ${s.pack.title}` : `${s.pack.emoji} ${s.pack.title}` }),
-          h("span", { cls: "ew-muted ew-small", text: `${position} / ${total}` }),
+          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 2 из ${s.steps} · ${s.pack.title}` : `${s.pack.emoji} ${s.pack.title}` }),
+          s.daily
+            ? h("span", { cls: "ew-muted ew-small", text: `незнакомых ${Math.min(found, s.findGoal)} из ${s.findGoal}` })
+            : h("span", { cls: "ew-muted ew-small", text: `${position} / ${total}` }),
         ]),
         button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: "К темам" }),
       ]),
-      progressBar(position - (done ? 0 : 1), Math.max(total, 1), "ew-bar-thin"),
+      s.daily ? progressBar(found, Math.max(s.findGoal, 1), "ew-bar-thin") : progressBar(position - (done ? 0 : 1), Math.max(total, 1), "ew-bar-thin"),
       h("section", { cls: "ew-card ew-word-card" }, [
         h("div", { cls: "ew-card-top" }, [
           levelChip(it.entry.level),
@@ -403,7 +424,7 @@ export class LearnView extends View {
     const s = this.session;
     if (!s) return;
     if (s.daily) {
-      this.renderDailyDone(s);
+      void this.renderDailyDone(s);
       return;
     }
     const answered = s.correct + s.wrong;

@@ -21,6 +21,12 @@ export interface Settings {
   dailyPack: string | null;
   /** "Подробнее" on Home is open. */
   homeDetails: boolean;
+  /** Daily lesson, step 2: test new words until this many unknown ones are found. */
+  dailyFind: number;
+  /** Daily lesson, step 3: a new grammar topic every day, every other day, or never. */
+  dailyGrammar: "daily" | "every2" | "off";
+  /** Grammar topic chosen for the next daily lesson (null: the next one in order). */
+  dailyTopic: string | null;
 }
 
 export interface DayStat {
@@ -31,6 +37,10 @@ export interface DayStat {
   added: number;
   /** Words answered in Learn New Words. */
   quizzed?: number;
+  /** Unknown words found in Learn New Words (answered wrong or added for study). */
+  found?: number;
+  /** Grammar topic practised for the first time this day. */
+  grammarNew?: string;
 }
 
 export interface LicenseState {
@@ -79,6 +89,9 @@ export function defaultData(): PluginData {
       grammarLevels: ["A1", "A2", "B1", "B2", "C1"],
       dailyPack: null,
       homeDetails: false,
+      dailyFind: 10,
+      dailyGrammar: "every2",
+      dailyTopic: null,
     },
     cards: {},
     seen: {},

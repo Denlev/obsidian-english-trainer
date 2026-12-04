@@ -7,7 +7,10 @@ export type Page = "home" | "learn" | "grammar" | "study" | "train";
 
 /** How a page opens: as a step of the daily lesson. */
 export interface PageIntent {
+  /** Opened as a step of "Занятие на сегодня". */
   daily?: boolean;
+  /** Grammar: open this topic. */
+  topic?: string;
 }
 
 /** What the views need from the plugin. The browser harness implements it in memory. */

@@ -84,7 +84,7 @@ export class Shell {
       page === "learn"
         ? new LearnView(this.ctx, intent)
         : page === "grammar"
-          ? new GrammarView(this.ctx)
+          ? new GrammarView(this.ctx, intent)
           : page === "train"
             ? new TrainView(this.ctx, intent)
             : new HomeView(this.ctx);

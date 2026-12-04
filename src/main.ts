@@ -576,6 +576,30 @@ class SettingsTab extends PluginSettingTab {
         this.plugin.save();
       }));
     new Setting(containerEl)
+      .setName("Занятие: незнакомых слов")
+      .setDesc("Шаг «Новые слова» идёт, пока не найдётся столько слов, которых вы не знаете. Знакомые слова не считаются.")
+      .addDropdown((d) => {
+        for (const n of [5, 10, 15, 20]) d.addOption(String(n), String(n));
+        d.setValue(String(s.dailyFind)).onChange((v) => {
+          s.dailyFind = Number(v);
+          this.plugin.save();
+        });
+      });
+    new Setting(containerEl)
+      .setName("Занятие: новая тема грамматики")
+      .setDesc("Статья и практика по следующей теме. Через день — пройденное успевает закрепиться.")
+      .addDropdown((d) =>
+        d
+          .addOption("every2", "Через день")
+          .addOption("daily", "Каждый день")
+          .addOption("off", "Не добавлять")
+          .setValue(s.dailyGrammar)
+          .onChange((v) => {
+            s.dailyGrammar = v as typeof s.dailyGrammar;
+            this.plugin.save();
+          }),
+      );
+    new Setting(containerEl)
       .setName("Пауза после верного ответа")
       .setDesc("В Learn New Words: через сколько миллисекунд показать следующее слово.")
       .addSlider((sl) => sl.setLimits(400, 3000, 100).setValue(s.autoAdvanceMs).setDynamicTooltip().onChange((v) => {

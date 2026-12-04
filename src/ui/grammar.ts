@@ -1,4 +1,5 @@
-import type { Ctx } from "../controller.ts";
+import type { Ctx, PageIntent } from "../controller.ts";
+import { loadDailyPlan } from "../daily.ts";
 import {
   CATEGORIES,
   CATEGORY_LABEL,
@@ -46,11 +47,16 @@ export class GrammarView extends View {
   private query = "";
   private category: GrammarCategory | "all" = "all";
   private articleCleanup: (() => void) | null = null;
+  /** Opened as step 3 of the daily lesson. */
+  private daily: boolean;
 
-  constructor(ctx: Ctx) {
+  constructor(ctx: Ctx, intent: PageIntent = {}) {
     super("ew-grammar");
     this.ctx = ctx;
     this.cleanups.push(() => this.articleCleanup?.());
+    this.daily = !!intent.daily;
+    const topic = intent.topic ? ctx.grammar.find((t) => t.id === intent.topic) : undefined;
+    if (topic && ctx.isTopicUnlocked(topic)) this.screen = { kind: "topic", topic };
   }
 
   render(): void {
@@ -236,7 +242,7 @@ export class GrammarView extends View {
       h("header", { cls: "ew-quiz-top" }, [
         button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: "Все темы" }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: "Грамматика" }),
+          h("span", { cls: "ew-quiz-topic", text: this.daily ? "Занятие · грамматика" : "Грамматика" }),
           h("span", { cls: "ew-muted ew-small", text: CATEGORY_LABEL[topic.category] }),
         ]),
         levelChip(topic.level),
@@ -376,14 +382,26 @@ export class GrammarView extends View {
         h("p", { cls: "ew-muted", text: message }),
         this.reviewLine(topic, progress),
         h("p", { cls: "ew-hint", text: "Повторения приходят всё реже: сначала через пару дней, потом через недели. Так правило переходит в долгую память." }),
+        this.daily ? this.dailyActions() : null,
         h("div", { cls: "ew-actions ew-actions-center" }, [
           score < 60 ? button("Перечитать статью", () => this.go({ kind: "topic", topic }), { cls: "ew-btn-secondary", icon: "book-open" }) : null,
-          next ? button("Следующая тема", () => this.openTopic(next), { cls: score >= 60 ? "ew-btn-primary" : "ew-btn-secondary", iconAfter: "arrow-right" }) : null,
+          next ? button("Следующая тема", () => this.openTopic(next), { cls: score >= 60 && !this.daily ? "ew-btn-primary" : "ew-btn-secondary", iconAfter: "arrow-right" }) : null,
           button("Все темы", () => this.go({ kind: "list" }), { cls: "ew-btn-ghost", icon: "list" }),
         ]),
       ]),
     );
     this.focus();
+  }
+
+  /** End of step 3: "Занятие выполнено" or back to the steps still left. */
+  private dailyActions(): HTMLElement {
+    const box = h("div", { cls: "ew-actions ew-actions-center" });
+    void loadDailyPlan(this.ctx).then((plan) => {
+      box.replaceChildren(
+        button(plan.done ? "Занятие на сегодня выполнено" : "Вернуться к занятию", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: plan.done ? "party-popper" : "home" }),
+      );
+    });
+    return box;
   }
 
   protected onKey(e: KeyboardEvent): void {

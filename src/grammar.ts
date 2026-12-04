@@ -253,6 +253,7 @@ export function recordGrammar(
   p.card = srs.review(p.card, gradeFrom(result.correct, result.total), now);
   rememberShown(p, result.shown, topic.exercises.length);
   if (result.practice) {
+    if (!p.practicedAt) today(data, now).grammarNew = topic.id;
     const score = result.total ? Math.round((result.correct / result.total) * 100) : 0;
     p.last = score;
     p.best = Math.max(p.best ?? 0, score);
