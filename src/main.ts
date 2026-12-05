@@ -1,4 +1,4 @@
-import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, Modal, normalizePath, Notice, Platform, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
@@ -125,6 +125,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   onunload(): void {
+    this.silence?.pause();
     if (this.saveTimer !== null) {
       window.clearTimeout(this.saveTimer);
       void this.saveData(this.data);
@@ -356,18 +357,31 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     u.voice = voices.find((v) => v.lang === "en-US" && v.localService) ?? voices.find((v) => v.lang.startsWith("en")) ?? null;
     u.lang = "en-US";
     u.rate = slow ? Math.min(0.7, this.data.settings.ttsRate) : this.data.settings.ttsRate;
-    // iOS mutes speech on the phone speaker when the ring switch is on silent (headphones still
-    // play). A "playback" audio session plays like a video does; it is put back after speaking.
-    const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession;
-    if (session) {
-      session.type = "playback";
-      const restore = () => {
-        if (!synth.speaking) session.type = "auto";
-      };
-      u.onend = restore;
-      u.onerror = restore;
-    }
-    synth.speak(u);
+    if (Platform.isIosApp) this.speakUnmuted(synth, u);
+    else synth.speak(u);
+  }
+
+  private silence: HTMLAudioElement | null = null;
+  private utterance: SpeechSynthesisUtterance | null = null;
+
+  /**
+   * iOS mutes speech on the phone speaker when the phone is on silent (headphones still play).
+   * A silent <audio> playing alongside switches the app to media playback, which silent mode
+   * does not mute (the trick of the unmute-ios-audio / unmute.js libraries, which only handle
+   * Web Audio). It stops when the speech ends; a playing song is paused, as by a video.
+   */
+  private speakUnmuted(synth: SpeechSynthesis, u: SpeechSynthesisUtterance): void {
+    this.silence ??= Object.assign(new Audio(silentWavUrl()), { loop: true });
+    const audio = this.silence;
+    this.utterance = u;
+    // The cancelled previous phrase reports its end later; only the current one stops the audio.
+    const stop = () => {
+      if (this.utterance === u) audio.pause();
+    };
+    u.onend = stop;
+    u.onerror = stop;
+    const speak = () => synth.speak(u);
+    audio.play().then(speak, speak);
   }
 
   open(page: Page, intent: PageIntent = {}): void {
@@ -664,4 +678,29 @@ class SettingsTab extends PluginSettingTab {
       }));
     containerEl.createEl("p", { cls: "setting-item-description", text: `Сегодня: ${dayKey()}. Данные хранятся только в этом хранилище.` });
   }
+}
+
+let silentUrl: string | null = null;
+
+/** Half a second of silence as a WAV file (8 kHz, 8-bit mono), made once. */
+function silentWavUrl(): string {
+  if (silentUrl) return silentUrl;
+  const samples = 4000;
+  const buf = new DataView(new ArrayBuffer(44 + samples));
+  const text = (at: number, str: string) => [...str].forEach((c, i) => buf.setUint8(at + i, c.charCodeAt(0)));
+  text(0, "RIFF");
+  buf.setUint32(4, 36 + samples, true);
+  text(8, "WAVEfmt ");
+  buf.setUint32(16, 16, true);
+  buf.setUint16(20, 1, true); // PCM
+  buf.setUint16(22, 1, true); // mono
+  buf.setUint32(24, 8000, true);
+  buf.setUint32(28, 8000, true);
+  buf.setUint16(32, 1, true);
+  buf.setUint16(34, 8, true);
+  text(36, "data");
+  buf.setUint32(40, samples, true);
+  for (let i = 0; i < samples; i++) buf.setUint8(44 + i, 128);
+  silentUrl = URL.createObjectURL(new Blob([buf.buffer], { type: "audio/wav" }));
+  return silentUrl;
 }
