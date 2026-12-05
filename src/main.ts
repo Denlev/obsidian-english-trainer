@@ -86,7 +86,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.addCommand({ id: "open-learn", name: "Новые слова", callback: () => this.open("learn") });
     this.addCommand({ id: "open-grammar", name: "Грамматика", callback: () => this.open("grammar") });
     this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
-    this.addCommand({ id: "open-study", name: "Таблица слов", callback: () => this.open("study") });
+    this.addCommand({ id: "open-study", name: "Таблица слов", callback: () => this.open("words") });
+    this.addCommand({ id: "open-study-file", name: "Таблица слов: открыть заметку", callback: () => this.open("study") });
     this.addSettingTab(new SettingsTab(this.app, this));
 
     // Tables are read straight from the notes: when one changes, open pages refresh.

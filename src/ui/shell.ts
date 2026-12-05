@@ -8,11 +8,12 @@ import { GrammarView } from "./grammar.ts";
 import { HomeView } from "./home.ts";
 import { LearnView } from "./learn.ts";
 import { TrainView } from "./train.ts";
+import { WordsView } from "./words.ts";
 
-export type ShellPage = "home" | "learn" | "grammar" | "train";
+export type ShellPage = "home" | "learn" | "grammar" | "train" | "words";
 
 export function isShellPage(value: unknown): value is ShellPage {
-  return value === "home" || value === "learn" || value === "grammar" || value === "train";
+  return value === "home" || value === "learn" || value === "grammar" || value === "train" || value === "words";
 }
 
 const TABS: { page: ShellPage; label: string; icon: string }[] = [
@@ -49,12 +50,12 @@ export class Shell {
       this.tabs.set(tab.page, b);
       nav.append(b);
     }
-    const study = h("button", { cls: "ew-tab ew-tab-study", attr: { type: "button", title: "Открыть таблицу слов в новой вкладке" } }, [
+    const study = h("button", { cls: "ew-tab ew-tab-study", attr: { type: "button", role: "tab", title: "Таблица слов" } }, [
       icon("table"),
       h("span", { cls: "ew-tab-label", text: "Таблица слов" }),
-      icon("external-link", "ew-icon ew-tab-ext"),
     ]);
-    study.addEventListener("click", () => ctx.open("study"));
+    study.addEventListener("click", () => this.navigate("words"));
+    this.tabs.set("words", study);
     nav.append(h("span", { cls: "ew-tabs-spacer" }), study);
 
     this.host = h("div", { cls: "ew-page" });
@@ -88,7 +89,9 @@ export class Shell {
           ? new GrammarView(this.ctx, intent)
           : page === "train"
             ? new TrainView(this.ctx, intent)
-            : new HomeView(this.ctx);
+            : page === "words"
+              ? new WordsView(this.ctx)
+              : new HomeView(this.ctx);
     this.current.mount(this.host);
     this.root.parentElement?.scrollTo?.({ top: 0 });
     this.onPage(page);

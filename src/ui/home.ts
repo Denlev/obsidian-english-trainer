@@ -53,7 +53,7 @@ export class HomeView extends View {
       h("nav", { cls: "ew-nav", attr: { "aria-label": "Разделы" } }, [
         this.navItem("learn", "sparkles", "Новые слова", "Тесты по словарям и темам"),
         this.grammarNav(now),
-        this.navItem("study", "table", "Таблица слов", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в тренировке`),
+        this.navItem("words", "table", "Таблица слов", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в тренировке`),
         this.navItem("train", "dumbbell", "Тренировка", plan.reviews ? `${plan.reviews} ${plural(plan.reviews, "карточка", "карточки", "карточек")} к повторению` : "Повторения на сегодня нет", plan.reviews),
       ]),
       this.details([

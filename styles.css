@@ -1444,12 +1444,6 @@
   height: 16px;
 }
 
-.ew-tabs .ew-tab-ext svg {
-  width: 12px;
-  height: 12px;
-  opacity: 0.7;
-}
-
 .ew-tab-badge {
   min-width: 18px;
   padding: 1px 6px;
@@ -3038,3 +3032,198 @@
   flex-direction: column;
   gap: 6px;
 }
+
+/* ---------- Word table (Таблица слов) ---------- */
+
+.ew-words > .ew-search {
+  flex: none;
+}
+
+.ew-words-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ew-words-filters {
+  flex-wrap: wrap;
+}
+
+.ew-words-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius);
+  overflow: hidden;
+  background: var(--ew-surface);
+}
+
+.ew-words-table th {
+  padding: 8px 12px;
+  text-align: left;
+  font-size: var(--font-ui-smaller, 12px);
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--ew-hover);
+}
+
+.ew-words-table td {
+  padding: 8px 12px;
+  border-top: 1px solid var(--ew-border);
+  vertical-align: middle;
+}
+
+.ew-words-row {
+  cursor: pointer;
+}
+
+.ew-words-row:hover,
+.ew-words-row.is-open {
+  background: var(--ew-hover);
+}
+
+.ew-words-row:focus-visible {
+  outline: 2px solid var(--ew-accent);
+  outline-offset: -2px;
+}
+
+.ew-words-word {
+  white-space: nowrap;
+}
+
+.ew-words-word > * {
+  vertical-align: middle;
+}
+
+.ew-words-en {
+  font-weight: 650;
+  margin-right: 6px;
+}
+
+.ew-words-word .ew-speak {
+  margin-left: 2px;
+}
+
+.ew-words-tr {
+  color: var(--text-normal);
+}
+
+.ew-words-status {
+  white-space: nowrap;
+  width: 1%;
+}
+
+.ew-words-state {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--font-ui-small, 13px);
+}
+
+.ew-words-when {
+  display: block;
+  font-size: var(--font-ui-smaller, 12px);
+  color: var(--text-faint);
+}
+
+.ew-words-when.is-due {
+  color: var(--ew-accent);
+  font-weight: 600;
+}
+
+.ew-words-details td {
+  border-top: none;
+  padding-top: 0;
+  background: var(--ew-hover);
+}
+
+.ew-words-details p {
+  margin: 4px 0;
+}
+
+.ew-words-expl {
+  color: var(--text-muted);
+}
+
+.ew-words-ex {
+  margin: 8px 0;
+  padding-left: 10px;
+  border-left: 2px solid var(--ew-border);
+}
+
+.ew-words-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ew-words-none {
+  text-align: center;
+}
+
+/* Phones: each word is a small card: word and status on top, translation below. */
+@container (max-width: 520px) {
+  .ew-words-table thead {
+    display: none;
+  }
+
+  .ew-words-table,
+  .ew-words-table tbody {
+    display: block;
+  }
+
+  .ew-words-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    border-top: 1px solid var(--ew-border);
+  }
+
+  .ew-words-row:first-child {
+    border-top: none;
+  }
+
+  .ew-words-table .ew-words-row td {
+    border-top: none;
+    padding: 4px 12px;
+  }
+
+  .ew-words-row .ew-words-word {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 10px;
+    white-space: normal;
+  }
+
+  .ew-words-row .ew-words-status {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: auto;
+    padding-top: 10px;
+    text-align: right;
+  }
+
+  .ew-words-row .ew-words-state {
+    justify-content: flex-end;
+  }
+
+  .ew-words-row .ew-words-tr {
+    grid-column: 1;
+    grid-row: 2;
+    padding-bottom: 10px;
+    color: var(--text-muted);
+  }
+
+  .ew-words-details {
+    display: block;
+  }
+
+  .ew-words-details td {
+    /* flow-root keeps the first paragraph's margin inside the grey block. */
+    display: flow-root;
+    padding: 0 12px 10px;
+  }
+}
+

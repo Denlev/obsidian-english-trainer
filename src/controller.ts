@@ -3,7 +3,8 @@ import type { GrammarProgress, GrammarTopic } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 
-export type Page = "home" | "learn" | "grammar" | "study" | "train";
+/** "words" is the word table inside the plugin; "study" opens its note. */
+export type Page = "home" | "learn" | "grammar" | "words" | "study" | "train";
 
 /** How a page opens: as a step of the daily lesson. */
 export interface PageIntent {
