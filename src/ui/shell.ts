@@ -3,7 +3,7 @@ import { dueTopics } from "../grammar.ts";
 import { rowKey } from "../quiz.ts";
 import { isDue } from "../srs.ts";
 import type { View } from "./dom.ts";
-import { h, icon } from "./dom.ts";
+import { h, icon, keepFieldInView } from "./dom.ts";
 import { GrammarView } from "./grammar.ts";
 import { HomeView } from "./home.ts";
 import { LearnView } from "./learn.ts";
@@ -59,6 +59,7 @@ export class Shell {
 
     this.host = h("div", { cls: "ew-page" });
     this.root = h("div", { cls: "ew-shell" }, [nav, this.host]);
+    keepFieldInView(this.root);
     this.unsubscribe = ctx.onChange(() => void this.updateBadge());
   }
 

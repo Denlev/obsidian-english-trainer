@@ -249,3 +249,37 @@ export abstract class View {
   abstract render(): void;
   protected onKey(_e: KeyboardEvent): void {}
 }
+
+/**
+ * Phones: when the on-screen keyboard opens, iOS and Obsidian re-lay out the page and the
+ * plugin window can jump away from the field being typed into (to the end of the page).
+ * For a short while after a text field gets focus, bring it back into view if it left.
+ */
+export function keepFieldInView(root: HTMLElement): void {
+  if (!document.body.classList.contains("is-mobile")) return;
+  root.addEventListener("focusin", (e) => {
+    const field = e.target as HTMLInputElement;
+    if (field.tagName !== "INPUT" || field.readOnly || !/^(text|search)$/.test(field.type)) return;
+    const scroller = root.parentElement;
+    const vv = window.visualViewport;
+    let frame = 0;
+    const check = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (document.activeElement !== field || !field.isConnected) return;
+        const r = field.getBoundingClientRect();
+        const top = root.querySelector(".ew-tabs")?.getBoundingClientRect().bottom ?? 0;
+        const bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+        if (r.top < top || r.bottom > bottom) field.scrollIntoView({ block: "center" });
+      });
+    };
+    scroller?.addEventListener("scroll", check, { passive: true });
+    vv?.addEventListener("resize", check);
+    const timers = [100, 350, 700].map((ms) => window.setTimeout(check, ms));
+    window.setTimeout(() => {
+      scroller?.removeEventListener("scroll", check);
+      vv?.removeEventListener("resize", check);
+      timers.forEach((t) => window.clearTimeout(t));
+    }, 1200);
+  });
+}

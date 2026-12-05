@@ -356,6 +356,17 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     u.voice = voices.find((v) => v.lang === "en-US" && v.localService) ?? voices.find((v) => v.lang.startsWith("en")) ?? null;
     u.lang = "en-US";
     u.rate = slow ? Math.min(0.7, this.data.settings.ttsRate) : this.data.settings.ttsRate;
+    // iOS mutes speech on the phone speaker when the ring switch is on silent (headphones still
+    // play). A "playback" audio session plays like a video does; it is put back after speaking.
+    const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession;
+    if (session) {
+      session.type = "playback";
+      const restore = () => {
+        if (!synth.speaking) session.type = "auto";
+      };
+      u.onend = restore;
+      u.onerror = restore;
+    }
     synth.speak(u);
   }
 

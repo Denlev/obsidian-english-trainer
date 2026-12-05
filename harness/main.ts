@@ -16,6 +16,8 @@ const USER_ROWS = `| **copper** | 1) медь | A reddish-brown metal used espec
 const params = new URLSearchParams(location.search);
 
 async function boot() {
+  // ?mobile: lay out like Obsidian on a phone.
+  if (params.has("mobile")) document.body.classList.add("is-mobile");
   const srs = await Srs.create();
   const data = defaultData();
   let md = `${TABLE_HEADER}\n${USER_ROWS}\n`;
