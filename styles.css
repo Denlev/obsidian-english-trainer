@@ -3227,3 +3227,12 @@
   }
 }
 
+
+.ew-words-train:empty {
+  display: none;
+}
+
+.is-mobile .ew-words-train .ew-btn {
+  width: 100%;
+  justify-content: center;
+}

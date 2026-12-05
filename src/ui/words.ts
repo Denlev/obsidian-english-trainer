@@ -30,6 +30,7 @@ export class WordsView extends View {
   private list = h("div", { cls: "ew-words-list" });
   private filters = h("div", { cls: "ew-seg-ctl ew-words-filters", attr: { role: "group", "aria-label": "Какие слова показать" } });
   private sorts = h("div", { cls: "ew-seg-ctl", attr: { role: "group", "aria-label": "Порядок" } });
+  private trainBox = h("div", { cls: "ew-words-train" });
 
   constructor(ctx: Ctx) {
     super("ew-words");
@@ -56,6 +57,7 @@ export class WordsView extends View {
       ]),
       search,
       h("div", { cls: "ew-words-controls" }, [this.filters, this.sorts]),
+      this.trainBox,
       this.list,
     );
     void this.load();
@@ -133,6 +135,7 @@ export class WordsView extends View {
     if (this.sort === "added") shown.sort((a, b) => b.index - a.index);
     else if (this.sort === "abc") shown.sort((a, b) => a.row.word.localeCompare(b.row.word, "en"));
     else shown.sort((a, b) => time(a) - time(b) || a.index - b.index);
+    this.drawTrain(shown);
 
     if (!this.items.length) {
       this.list.replaceChildren(
@@ -152,6 +155,21 @@ export class WordsView extends View {
         h("thead", {}, [h("tr", {}, [h("th", { text: "Слово" }), h("th", { text: "Перевод" }), h("th", { text: "Статус" })])]),
         h("tbody", {}, shown.flatMap((it) => this.rowEls(it))),
       ]),
+    );
+  }
+
+  /** "Тренировать N": the words of the current filter and search, now. */
+  private drawTrain(shown: Item[]): void {
+    // Rows without a translation can't be asked in training.
+    const words = shown.filter((it) => it.row.translations.length > 0).map((it) => rowKey(it.row));
+    this.trainBox.replaceChildren(
+      words.length
+        ? button(`Тренировать ${words.length} ${plural(words.length, "слово", "слова", "слов")}`, () => this.ctx.open("train", { words }), {
+            cls: "ew-btn-primary",
+            icon: "dumbbell",
+            title: "Тренировать слова, которые сейчас показаны в таблице",
+          })
+        : "",
     );
   }
 

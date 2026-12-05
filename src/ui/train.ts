@@ -33,6 +33,8 @@ interface Item {
   typed: string;
   result: TypedResult | null;
   isNew: boolean;
+  /** The answer moves the word's review schedule (off in practice and for words not due yet). */
+  schedule: boolean;
   /** Repeated after a mistake: shown again but not scheduled again. */
   retry: boolean;
   nextLabel: string | null;
@@ -67,6 +69,8 @@ interface Session {
   topicsDone: number;
   /** Step 1 of the daily lesson. */
   daily: boolean;
+  /** Words picked in the word table. */
+  picked: boolean;
 }
 
 const MODE_LABEL: Record<Mode, string> = {
@@ -87,6 +91,8 @@ export class TrainView extends View {
   private input: HTMLInputElement | null = null;
 
   private daily: boolean;
+  /** Words picked in the word table; training them starts at once. */
+  private picked: Set<string> | null;
   /** Steps of today's lesson (2 or 3), for the "шаг 1 из N" label. */
   private steps = 2;
 
@@ -94,6 +100,7 @@ export class TrainView extends View {
     super("ew-train");
     this.ctx = ctx;
     this.daily = !!intent.daily;
+    this.picked = intent.words ? new Set(intent.words) : null;
     for (const pack of ctx.packs) for (const w of pack.words) this.dict.set(normalizeWord(w.word), w);
   }
 
@@ -127,6 +134,12 @@ export class TrainView extends View {
     this.rows = (await this.ctx.readTrainRows()).filter((r) => r.translations.length > 0);
     const { due, fresh } = this.plan();
     const topics = this.grammarDue();
+    if (this.picked) {
+      const picked = this.picked;
+      const rows = this.rows.filter((r) => picked.has(rowKey(r)));
+      if (rows.length) return this.startPicked(rows);
+      this.picked = null;
+    }
     if (this.daily) {
       // Daily lesson: reviews start right away; with nothing to review, go on to new words.
       this.daily = false;
@@ -224,7 +237,7 @@ export class TrainView extends View {
       const { due, fresh } = this.plan();
       rows = [...due, ...shuffle(fresh)];
     }
-    const words: QueueItem[] = rows.map((r) => this.makeItem(r, practice));
+    const words: QueueItem[] = rows.map((r) => this.makeItem(r, !practice));
     const grammar = new Map<string, TopicTally>();
     const exercises: GrammarItem[][] = [];
     if (!practice) {
@@ -235,7 +248,21 @@ export class TrainView extends View {
       }
     }
     const queue = interleave(words, roundRobin(exercises));
-    this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily };
+    this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily, picked: false };
+    this.renderItem();
+  }
+
+  /**
+   * Words picked in the word table, in random order. Words due for review and new words are
+   * scheduled as in normal training; the rest are practice and keep their schedule.
+   */
+  private startPicked(rows: StudyRow[]): void {
+    const now = new Date();
+    const queue = shuffle(rows).map((r) => {
+      const card = this.card(r);
+      return this.makeItem(r, !card || card.reps === 0 || isDue(card, now));
+    });
+    this.session = { queue, pos: 0, practice: false, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar: new Map(), topicsDone: 0, daily: false, picked: true };
     this.renderItem();
   }
 
@@ -258,8 +285,8 @@ export class TrainView extends View {
     return r < 0.6 ? "type" : hasCloze ? "cloze" : "ru-en";
   }
 
-  private makeItem(row: StudyRow, practice: boolean, forced?: Mode): Item {
-    const mode = forced ?? this.pickMode(row, practice);
+  private makeItem(row: StudyRow, schedule: boolean, forced?: Mode): Item {
+    const mode = forced ?? this.pickMode(row, !schedule);
     const key = rowKey(row);
     const others = this.rows.filter((r) => rowKey(r) !== key);
     const dictOthers = [...this.dict.values()].filter((w) => normalizeWord(w.word) !== key);
@@ -274,6 +301,7 @@ export class TrainView extends View {
       typed: "",
       result: null,
       isNew: (this.card(row)?.reps ?? 0) === 0,
+      schedule,
       retry: false,
       nextLabel: null,
     };
@@ -394,7 +422,7 @@ export class TrainView extends View {
       h("header", { cls: "ew-quiz-top" }, [
         button("", () => this.stop(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Закончить тренировку" }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 1 из ${this.steps} · повторение` : s.practice ? "Дополнительная практика" : "Тренировка" }),
+          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 1 из ${this.steps} · повторение` : s.practice ? "Дополнительная практика" : s.picked ? "Тренировка · слова из таблицы" : "Тренировка" }),
           h("span", { cls: "ew-muted ew-small", text: `${position} / ${s.queue.length}` }),
         ]),
         h("span", { cls: "ew-btn-spacer" }),
@@ -411,7 +439,7 @@ export class TrainView extends View {
     if (result === "wrong") s.wrong++;
     else s.correct++;
     const key = rowKey(it.row);
-    if (!s.practice && !it.retry && !s.scheduled.has(key)) {
+    if (it.schedule && !it.retry && !s.scheduled.has(key)) {
       s.scheduled.add(key);
       const grade: Grade = result === "correct" ? "good" : result === "typo" ? "hard" : "again";
       const card = await this.ctx.review(it.row.word, grade);
@@ -419,7 +447,7 @@ export class TrainView extends View {
     }
     if (result === "wrong") {
       // Show the word once more at the end of the session, as a recognition question.
-      const again = this.makeItem(it.row, s.practice, "en-ru");
+      const again = this.makeItem(it.row, false, "en-ru");
       again.retry = true;
       s.queue.push(again);
     }
@@ -602,7 +630,11 @@ export class TrainView extends View {
   private stop(): void {
     const s = this.session;
     if (s && s.pos > 0) this.renderSummary();
-    else {
+    else if (s?.picked) {
+      // Nothing answered yet: back to the word table the words came from.
+      this.session = null;
+      this.ctx.open("words");
+    } else {
       this.session = null;
       void this.renderStart();
     }
@@ -628,10 +660,15 @@ export class TrainView extends View {
         ]),
         s.topicsDone ? h("p", { cls: "ew-muted", text: `Повторено ${s.topicsDone} ${plural(s.topicsDone, "тема", "темы", "тем")} грамматики.` }) : null,
         s.practice ? h("p", { cls: "ew-hint", text: "Это была практика без изменения расписания." }) : null,
+        s.picked && s.queue.some((q) => q.kind === "word" && !q.schedule && !q.retry)
+          ? h("p", { cls: "ew-hint", text: "Слова, которым ещё рано повторяться, не меняли расписание: так оно остаётся точным." })
+          : null,
         s.daily
           ? this.dailyActions()
           : h("div", { cls: "ew-actions ew-actions-center" }, [
-              button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-secondary", icon: "home" }),
+              s.picked
+                ? button("К таблице слов", () => this.ctx.open("words"), { cls: "ew-btn-secondary", icon: "table" })
+                : button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-secondary", icon: "home" }),
               button("Ещё раз", () => void this.renderStart(), { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
             ]),
       ]),

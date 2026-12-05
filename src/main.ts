@@ -10,6 +10,7 @@ import { Srs, type StoredCard } from "./srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "./table.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 import { isShellPage, Shell, type ShellPage } from "./ui/shell.ts";
+import { englishVoices, voiceLabel } from "./voices.ts";
 
 export const VIEW_TYPE = "english-words-view";
 
@@ -141,7 +142,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     if (!leaf) {
       leaf = workspace.getLeaf("tab");
       await leaf.setViewState({ type: VIEW_TYPE, active: true, state: { page } });
-      if (intent.daily) (leaf.view as EnglishWordsView).navigate(page, intent);
+      if (intent.daily || intent.words) (leaf.view as EnglishWordsView).navigate(page, intent);
     } else {
       (leaf.view as EnglishWordsView).navigate(page, intent);
     }
@@ -354,7 +355,12 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
     const voices = synth.getVoices();
-    u.voice = voices.find((v) => v.lang === "en-US" && v.localService) ?? voices.find((v) => v.lang.startsWith("en")) ?? null;
+    const chosen = this.data.settings.ttsVoice;
+    u.voice =
+      (chosen ? voices.find((v) => v.voiceURI === chosen) : undefined) ??
+      voices.find((v) => v.lang === "en-US" && v.localService) ??
+      voices.find((v) => v.lang.startsWith("en")) ??
+      null;
     u.lang = "en-US";
     u.rate = slow ? Math.min(0.7, this.data.settings.ttsRate) : this.data.settings.ttsRate;
     synth.speak(u);
@@ -527,6 +533,35 @@ class SettingsTab extends PluginSettingTab {
     this.plugin = plugin;
   }
 
+  /** System voices for English; their gender comes from known voice names. */
+  private voiceSetting(containerEl: HTMLElement): void {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    const s = this.plugin.data.settings;
+    const voices = englishVoices(synth.getVoices());
+    const setting = new Setting(containerEl)
+      .setName("Голос")
+      .setDesc("Голоса английского, установленные на этом устройстве. Новые голоса можно скачать в настройках системы.");
+    if (!voices.length) {
+      // Voices load asynchronously the first time; show the list once they arrive.
+      synth.addEventListener("voiceschanged", () => this.display(), { once: true });
+      setting.setDesc("Голоса загружаются… Если список не появится, на устройстве нет английских голосов.");
+      return;
+    }
+    setting
+      .addDropdown((d) => {
+        d.addOption("", "Автоматически");
+        for (const v of voices) d.addOption(v.voiceURI, voiceLabel(v));
+        d.setValue(voices.some((v) => v.voiceURI === s.ttsVoice) ? (s.ttsVoice ?? "") : "");
+        d.onChange((v) => {
+          s.ttsVoice = v || undefined;
+          this.plugin.save();
+          this.plugin.speak("Hello! This is my voice.");
+        });
+      })
+      .addExtraButton((b) => b.setIcon("volume-2").setTooltip("Послушать").onClick(() => this.plugin.speak("Hello! This is my voice.")));
+  }
+
   display(): void {
     const { containerEl } = this;
     const s = this.plugin.data.settings;
@@ -614,6 +649,7 @@ class SettingsTab extends PluginSettingTab {
         s.tts = v;
         this.plugin.save();
       }));
+    this.voiceSetting(containerEl);
     new Setting(containerEl)
       .setName("Скорость речи")
       .addSlider((sl) => sl.setLimits(0.5, 1.3, 0.1).setValue(s.ttsRate).setDynamicTooltip().onChange((v) => {

@@ -14,6 +14,8 @@ export interface PageIntent {
   topic?: string;
   /** Learn New Words (daily lesson): start with this dictionary. */
   pack?: string;
+  /** Training: train just these words (keys from rowKey), e.g. a filter of the word table. */
+  words?: string[];
 }
 
 /** What the views need from the plugin. The browser harness implements it in memory. */

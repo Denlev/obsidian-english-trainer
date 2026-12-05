@@ -9,6 +9,8 @@ export interface Settings {
   autoAdvanceMs: number;
   tts: boolean;
   ttsRate: number;
+  /** voiceURI of the chosen system voice; empty: picked automatically. */
+  ttsVoice?: string;
   /** The user's own word tables (same format), read together with the word table. */
   tables: string[];
   /** Order of words when testing the user's own tables. */
