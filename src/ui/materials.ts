@@ -109,7 +109,10 @@ export class MaterialsView extends View {
         const ready = units.filter((u) => u.ready).length;
         const done = units.filter((u) => Object.keys(this.progress(c.id)[u.id]?.ex ?? {}).length).length;
         const card = h("button", { cls: "ew-card ew-mat-course", attr: { type: "button" } }, [
-          c.cover ? h("img", { cls: "ew-mat-cover", attr: { src: this.ctx.courseFileUrl(c.id, c.cover), alt: "" } }) : h("span", { cls: "ew-mat-cover ew-mat-cover-icon" }, [icon("book")]),
+          h("span", { cls: "ew-mat-poster" }, [
+            c.cover ? h("img", { cls: "ew-mat-cover", attr: { src: this.ctx.courseFileUrl(c.id, c.cover), alt: "" } }) : h("span", { cls: "ew-mat-cover ew-mat-cover-icon" }, [icon("book")]),
+            courseLevelChip(c.level),
+          ]),
           h("span", { cls: "ew-mat-course-text" }, [
             h("span", { cls: "ew-mat-course-title", text: c.title }),
             c.subtitle ? h("span", { cls: "ew-muted ew-small", text: c.subtitle }) : null,
@@ -160,7 +163,7 @@ export class MaterialsView extends View {
           button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: "Все материалы" }),
           h("div", {}, [
             h("h2", { cls: "ew-title", text: course.title }),
-            h("p", { cls: "ew-subtitle", text: `${course.subtitle ? `${course.subtitle} · ` : ""}начато ${started} из ${units.length}` }),
+            h("p", { cls: "ew-subtitle ew-mat-course-sub" }, [courseLevelChip(course.level), `${course.subtitle ? `${course.subtitle} · ` : ""}начато ${started} из ${units.length}`]),
           ]),
         ]),
       ]),
@@ -581,4 +584,10 @@ function breakAfterSlash(root: HTMLElement): void {
 function withLang(el: HTMLElement): HTMLElement {
   el.setAttribute("lang", "en");
   return el;
+}
+
+/** The book's CEFR level ("B1" or "B1–B2"), coloured like word levels by its first level. */
+function courseLevelChip(level?: string): HTMLElement | null {
+  if (!level) return null;
+  return h("span", { cls: `ew-chip ew-lv ew-lv-${level.slice(0, 2).toLowerCase()} ew-mat-level`, text: level, attr: { title: "Для какого уровня книга (CEFR)" } });
 }

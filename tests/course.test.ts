@@ -78,3 +78,12 @@ test("course: bold check flags only a pair that opens inside a word", () => {
   assert.ok(!boldOpensInWord("**She’s driving**"));
   assert.ok(!boldOpensInWord("a **friend**’s\n\nShe said **yes**’"));
 });
+
+test("course: level must be a CEFR level or a range", () => {
+  const course = { ...read("course.json") };
+  const units = fs.readdirSync(new URL("units/", dir)).map((f) => f.replace(/\.json$/, ""));
+  const check = (level: string) => validateCourse({ ...course, level }, (id) => units.includes(id), has);
+  assert.deepEqual(check("B1"), []);
+  assert.deepEqual(check("B1–B2"), []);
+  assert.match(check("Level 4").join("\n"), /level must be a CEFR level/);
+});

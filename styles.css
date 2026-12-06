@@ -1281,7 +1281,8 @@
   --ew-lv: var(--color-yellow, #e0ac00);
 }
 
-.ew-root .ew-lv-c1 {
+.ew-root .ew-lv-c1,
+.ew-root .ew-lv-c2 {
   --ew-lv: var(--color-red, #e03131);
 }
 
@@ -3269,6 +3270,26 @@
   border-radius: var(--ew-radius-s);
   object-fit: cover;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+/* The course poster with its level label in the corner. */
+.ew-mat-poster {
+  position: relative;
+  flex: none;
+  display: flex;
+}
+.ew-mat-poster .ew-mat-level {
+  position: absolute;
+  left: 4px;
+  bottom: 4px;
+  background: var(--ew-lv);
+  color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+.ew-mat-course-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
 }
 .ew-mat-cover-icon {
   display: flex;

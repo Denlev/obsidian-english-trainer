@@ -13,6 +13,8 @@ export interface CourseInfo {
   description?: string;
   /** Picture for the course card, relative to the course folder. */
   cover?: string;
+  /** CEFR level the book is for: "B1" or a range "B1–B2". Shown on the cover. */
+  level?: string;
   sections: CourseSection[];
 }
 
@@ -268,12 +270,15 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
 }
 
 /** Checks course.json: sections list units with unique ids; ready units need a file. */
+const COURSE_LEVEL = /^(?:A1|A2|B1|B2|C1|C2)(?:[–-](?:A1|A2|B1|B2|C1|C2))?$/;
+
 export function validateCourse(c: unknown, hasUnit: (id: string) => boolean, hasFile: (path: string) => boolean): string[] {
   const errs: string[] = [];
   if (!c || typeof c !== "object") return ["course: not an object"];
   const course = c as CourseInfo;
   if (!course.id || !course.title) errs.push("course: id and title are required");
   if (course.cover && !hasFile(course.cover)) errs.push(`course: missing cover ${course.cover}`);
+  if (course.level !== undefined && !COURSE_LEVEL.test(course.level)) errs.push(`course: level must be a CEFR level like "B1" or "B1–B2", got ${JSON.stringify(course.level)}`);
   if (!Array.isArray(course.sections) || course.sections.length === 0) return [...errs, "course: sections are required"];
   const seen = new Set<string>();
   for (const s of course.sections) {
