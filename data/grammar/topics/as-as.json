@@ -24,6 +24,6 @@
     {"type":"order","words":["as","cold","ice","It’s","as"],"answer":"It’s as cold as ice.","explain":"Температуру сравниваем с помощью обычной формы cold между двумя as.","ru":"Это холодное, как лёд."},
     {"type":"fix","q":"My bag is as heavier as yours.","wrong":"heavier","correct":"My bag is as heavy as yours.","explain":"Одинаковый вес сумок выражаем словом heavy без окончания сравнительной степени.","ru":"Моя сумка такая же тяжёлая, как твоя."},
     {"type":"fix","q":"I can’t walk as quickly than you.","wrong":"than","correct":"I can’t walk as quickly as you.","explain":"После quickly в этой конструкции сравнение продолжает второе as.","ru":"Я не могу идти так же быстро, как ты."},
-    {"type":"fix","q":"They have as much cups as we do.","wrong":"much","correct":"They have as many cups as we do.","explain":"Cups — исчисляемое множественное число, поэтому ставим many.","ru":"У них столько же чашек, сколько у нас."}
+    {"type":"fix","q":"They have as much cups as we do.","wrong":"much","correct":"They have as many cups as we do.","explain":"Чашки можно посчитать, поэтому many, а не much.","ru":"У них столько же чашек, сколько у нас."}
   ]
 }

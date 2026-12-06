@@ -12,7 +12,7 @@
     {"type":"choice","q":"I ___ at the bus stop.","options":["am","is","are"],"answer":0,"explain":"О своём местоположении говорим с I am.","ru":"Я на автобусной остановке."},
     {"type":"choice","q":"My cousins ___ in the garden.","options":["am","is","are"],"answer":2,"explain":"Нескольких двоюродных братьев или сестёр обозначает they, поэтому нужна форма are.","ru":"Мои двоюродные братья в саду."},
     {"type":"choice","q":"You ___ very kind.","options":["is","am","are"],"answer":2,"explain":"С you всегда ставим are.","ru":"Ты очень добрый."},
-    {"type":"choice","q":"Her brother ___ a taxi driver.","options":["is","are","am"],"answer":0,"explain":"Подлежащее her brother заменяется на he, поэтому перед названием профессии ставим is.","ru":"Её брат работает таксистом."},
+    {"type":"choice","q":"Her brother ___ a taxi driver.","options":["is","are","am"],"answer":0,"explain":"Her brother — это he, поэтому is.","ru":"Её брат работает таксистом."},
     {"type":"choice","q":"We ___ ready for dinner.","options":["is","are","am"],"answer":1,"explain":"Когда говорим о готовности от лица группы, с we подходит are.","ru":"Мы готовы ужинать."},
     {"type":"input","q":"___ free after lunch.","hint":"I / be","answers":["I am","I'm"],"explain":"Сообщая о своём свободном времени, выбираем I am или сокращённое I'm.","ru":"После обеда я свободна."},
     {"type":"input","q":"___ on the top shelf.","hint":"they / be","answers":["They are","They're"],"explain":"Местоимение they требует are, а вместе их можно сократить до they're.","ru":"Они на верхней полке."},

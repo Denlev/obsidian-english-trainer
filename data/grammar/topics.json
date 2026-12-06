@@ -22,7 +22,7 @@
     "titleEn": "Present Simple of Be: Questions and Negatives",
     "level": "A1",
     "category": "questions",
-    "summary": "Ставим be перед подлежащим в вопросе и добавляем not в отрицании: Are you ready? I am not ready.",
+    "summary": "В вопросе ставим am, is, are вперёд, в отрицании добавляем not: Are you ready? I am not ready.",
     "sources": [
       "1-1",
       "1-2",
@@ -337,7 +337,7 @@
   },
   {
     "id": "countable-uncountable",
-    "title": "Исчисляемые и неисчисляемые слова",
+    "title": "Что можно посчитать, а что нет",
     "titleEn": "Countable and Uncountable Nouns",
     "level": "A2",
     "category": "nouns",
@@ -512,11 +512,11 @@
   },
   {
     "id": "double-object-verbs",
-    "title": "Кому и что: два дополнения",
+    "title": "Кому и что: give me the key",
     "titleEn": "Verbs with Two Objects",
     "level": "A2",
     "category": "verbs",
-    "summary": "Выбираем порядок дополнений после give и send и знаем, когда нужен to: Give me the key. Send it to me.",
+    "summary": "Порядок «кому» и «что» после give и send и когда нужен to: Give me the key. Send it to me.",
     "sources": [
       "197",
       "197-1",
@@ -764,7 +764,7 @@
     "titleEn": "Future Time Clauses",
     "level": "A2",
     "category": "clauses",
-    "summary": "Выражаем будущее настоящей формой в придаточной части времени: I’ll call when I arrive.",
+    "summary": "После when, before, until о будущем — настоящее время: I’ll call when I arrive.",
     "sources": [
       "155",
       "161"
@@ -776,7 +776,7 @@
     "titleEn": "Verb + To-Infinitive",
     "level": "A2",
     "category": "verbs",
-    "summary": "Ставим инфинитив с to после глаголов желания, решения и плана: want to leave, decide not to go.",
+    "summary": "После глаголов желания, решения и плана ставим to + глагол: want to leave, decide not to go.",
     "sources": [
       "88",
       "89",
@@ -798,11 +798,11 @@
   },
   {
     "id": "intransitive-phrasal-verbs",
-    "title": "Фразовые глаголы без дополнения",
+    "title": "Фразовые глаголы без «кого» и «что»",
     "titleEn": "Intransitive Phrasal Verbs",
     "level": "A2",
     "category": "verbs",
-    "summary": "Узнаём сочетания глагола с частицей, которым не нужно дополнение: Sit down. The bus pulled away.",
+    "summary": "Глаголы с частицей, после которых ничего не нужно: Sit down. The bus pulled away.",
     "sources": [
       "55"
     ]
@@ -1016,7 +1016,7 @@
     "titleEn": "Substitution with One and Ones",
     "level": "B1",
     "category": "pronouns",
-    "summary": "Избегаем повтора исчисляемого существительного и сохраняем его число: the red one, the cheaper ones.",
+    "summary": "One и ones заменяют уже названный предмет, один или несколько: the red one, the cheaper ones.",
     "sources": [
       "25"
     ]
@@ -1027,7 +1027,7 @@
     "titleEn": "Modifiers after Indefinite Pronouns",
     "level": "B1",
     "category": "pronouns",
-    "summary": "Ставим описание или инфинитив после местоимений на -thing, -body и -one: something new, someone to talk to.",
+    "summary": "Описание или to + глагол — после something, someone: something new, someone to talk to.",
     "sources": [
       "31",
       "94"
@@ -1074,7 +1074,7 @@
     "titleEn": "Reported Questions",
     "level": "B1",
     "category": "reported",
-    "summary": "Передаём вопрос с if, whether или вопросительным словом и ставим подлежащее перед глаголом: She asked where I lived.",
+    "summary": "Пересказываем вопрос с if или вопросительным словом, порядок как в рассказе: She asked where I lived.",
     "sources": [
       "154",
       "203"
@@ -1086,7 +1086,7 @@
     "titleEn": "Reported Requests and Commands",
     "level": "B1",
     "category": "reported",
-    "summary": "Передаём указания с tell и просьбы с ask, добавляя адресата и инфинитив: She told me to wait. He asked me not to go.",
+    "summary": "Указания — через tell, просьбы — через ask: кого + to + глагол. She told me to wait. He asked me not to go.",
     "sources": [
       "209"
     ]
@@ -1109,7 +1109,7 @@
     "titleEn": "Question Tags",
     "level": "B1",
     "category": "questions",
-    "summary": "Просим собеседника подтвердить сказанное, подбирая вспомогательный глагол и знак: It’s cold, isn’t it?",
+    "summary": "Короткий вопрос в конце просит подтвердить: плюс — минус, минус — плюс. It’s cold, isn’t it?",
     "sources": [
       "193",
       "193-1"
@@ -1121,7 +1121,7 @@
     "titleEn": "Subject and Object Questions",
     "level": "B1",
     "category": "questions",
-    "summary": "Различаем вопрос к подлежащему и к дополнению по наличию do, does или did: Who called you? Who did you call?",
+    "summary": "«Кто сделал?» — без do, «кого? что?» — с do, does, did: Who called you? Who did you call?",
     "sources": [
       "237"
     ]
@@ -1207,7 +1207,7 @@
     "titleEn": "Modals of Past Deduction",
     "level": "B1",
     "category": "modals",
-    "summary": "Оцениваем, что, вероятно, произошло, с модальным глаголом, have и третьей формой: She might have left.",
+    "summary": "Догадка о прошлом: must, might, can’t + have + третья форма: She might have left.",
     "sources": [
       "145",
       "145-1"
@@ -1229,7 +1229,7 @@
   },
   {
     "id": "separable-phrasal-verbs",
-    "title": "Куда ставить дополнение во фразовом глаголе",
+    "title": "Turn it off: куда ставить «что» во фразовом глаголе",
     "titleEn": "Separable Phrasal Verbs",
     "level": "B1",
     "category": "verbs",
@@ -1264,7 +1264,7 @@
     "titleEn": "Gerund vs Infinitive with Changes in Meaning",
     "level": "B1",
     "category": "verbs",
-    "summary": "Различаем значение -ing и инфинитива после одних и тех же глаголов: stop talking, stop to talk.",
+    "summary": "После stop, remember, try смысл меняется от -ing или to: stop talking, stop to talk.",
     "sources": [
       "101",
       "112"
@@ -1276,7 +1276,7 @@
     "titleEn": "Verb + Object + To-Infinitive",
     "level": "B1",
     "category": "verbs",
-    "summary": "Называем исполнителя между первым глаголом и инфинитивом с to: I want him to stay. We expected her to call.",
+    "summary": "«Хочу, чтобы ты…» = want + кого + to + глагол: I want him to stay. We expected her to call.",
     "sources": [
       "103",
       "104"
@@ -1288,7 +1288,7 @@
     "titleEn": "Anticipatory It with To-Infinitives",
     "level": "B1",
     "category": "clauses",
-    "summary": "Ставим оценку перед инфинитивом и при необходимости называем исполнителя: It’s easy to miss. It’s hard for me to wait.",
+    "summary": "«Легко / трудно сделать» = It’s easy to…, кому — через for: It’s hard for me to wait.",
     "sources": [
       "93",
       "163",
@@ -1303,7 +1303,7 @@
     "titleEn": "Purpose with To and So That",
     "level": "B1",
     "category": "clauses",
-    "summary": "Выражаем цель инфинитивом или целой частью с so that: I left early to rest. I spoke slowly so that Mia could follow.",
+    "summary": "Цель — to + глагол или so that + целая фраза: I left early to rest. I spoke slowly so that Mia could follow.",
     "sources": [
       "88",
       "95",
@@ -1324,11 +1324,11 @@
   },
   {
     "id": "defining-relatives-subject",
-    "title": "Кто или что: who, which, that вместо подлежащего",
+    "title": "Который делает: who, which, that",
     "titleEn": "Defining Relative Clauses with Subject Pronouns",
     "level": "B1",
     "category": "clauses",
-    "summary": "Уточняем, о ком или о чём речь, и сохраняем местоимение-подлежащее: the person who called, a bus that stops here.",
+    "summary": "Уточняем, кто или что, и не выкидываем who / that, если он сам действует: the person who called.",
     "sources": [
       "172",
       "173",
@@ -1341,7 +1341,7 @@
     "titleEn": "Defining Relative Clauses with Object Pronouns",
     "level": "B1",
     "category": "clauses",
-    "summary": "Опускаем относительное местоимение, если оно служит дополнением: the film that we saw, the film we saw.",
+    "summary": "That можно убрать, если дальше идёт другой «кто»: the film that we saw = the film we saw.",
     "sources": [
       "175",
       "176",
@@ -1352,7 +1352,7 @@
   },
   {
     "id": "relative-whose",
-    "title": "Чей в придаточной части: whose",
+    "title": "Чей, у которого: whose",
     "titleEn": "Relative Clauses with Whose",
     "level": "B1",
     "category": "clauses",
@@ -1367,7 +1367,7 @@
     "titleEn": "Relative Adverbs: Where, When and Why",
     "level": "B1",
     "category": "clauses",
-    "summary": "Уточняем место, время или причину короткой придаточной частью: the place where we met, the reason why I left.",
+    "summary": "Место, время и причина: the place where we met, the day when we moved, the reason why I left.",
     "sources": [
       "185"
     ]
@@ -1476,7 +1476,7 @@
     "titleEn": "Non-Defining Relative Clauses",
     "level": "B2",
     "category": "clauses",
-    "summary": "Добавляем сведения об известном человеке или предмете, выделяя придаточную запятыми: My dad, who hates flying, drove.",
+    "summary": "Пояснение «кстати» в запятых — без that: My dad, who hates flying, drove.",
     "sources": [
       "181",
       "187"
@@ -1484,7 +1484,7 @@
   },
   {
     "id": "relative-prepositions",
-    "title": "Предлог внутри определительного придаточного",
+    "title": "Предлог в «который»: the chair I sat on",
     "titleEn": "Prepositions in Relative Clauses",
     "level": "B2",
     "category": "clauses",
@@ -1512,7 +1512,7 @@
     "titleEn": "Adverbial Participle Clauses",
     "level": "B2",
     "category": "clauses",
-    "summary": "Связываем события оборотом с общим подлежащим: Walking home, I called Dan. Warned about ice, we drove slowly.",
+    "summary": "Начало на -ing или третью форму, тот же человек после запятой: Walking home, I called Dan.",
     "sources": [
       "213",
       "213-1",
@@ -1612,11 +1612,11 @@
   },
   {
     "id": "passive-two-objects",
-    "title": "Пассив, когда было два дополнения",
+    "title": "Мне дали ключ: I was given a key",
     "titleEn": "Passives of Verbs with Two Objects",
     "level": "B2",
     "category": "passive",
-    "summary": "Выбираем получателя или предмет как подлежащее пассива: I was given a key. A key was given to me.",
+    "summary": "Пассив можно начать с «кому» или с «что»: I was given a key. A key was given to me.",
     "sources": [
       "85",
       "85-1",
@@ -1634,7 +1634,7 @@
     "titleEn": "Passive Reporting Structures",
     "level": "B2",
     "category": "passive",
-    "summary": "Передаём мнение через it или инфинитив при подлежащем: It is said that she lives here. She is said to live here.",
+    "summary": "«Говорят, считается» без источника: It is said that she lives here. She is said to live here.",
     "sources": []
   },
   {
@@ -1666,7 +1666,7 @@
     "titleEn": "Causative Let, Make and Have",
     "level": "B2",
     "category": "verbs",
-    "summary": "Ставим дополнение и глагол без to после let, make и have в активных конструкциях: Let him go. They made us wait.",
+    "summary": "Let, make, have + кого + глагол без to: Let him go. They made us wait.",
     "sources": [
       "206"
     ]
@@ -1699,7 +1699,7 @@
   },
   {
     "id": "passive-infinitive",
-    "title": "Пассивный инфинитив: to be done",
+    "title": "Нужно сделать с ним: to be done",
     "titleEn": "Passive Infinitives",
     "level": "B2",
     "category": "verbs",
@@ -1774,7 +1774,7 @@
     "titleEn": "Agreement with So and Neither",
     "level": "B2",
     "category": "other",
-    "summary": "Подтверждаем, что сказанное относится и к нам, подбирая вспомогательный глагол: So do I. Neither can I.",
+    "summary": "«Я тоже» и «я тоже нет» — повторяем глагол-помощник: So do I. Neither can I.",
     "sources": [
       "232",
       "233"
@@ -1786,7 +1786,7 @@
     "titleEn": "Three-Part Phrasal Verbs",
     "level": "B2",
     "category": "verbs",
-    "summary": "Ставим дополнение после частицы и предлога, даже если это местоимение: put up with it, run out of milk.",
+    "summary": "Три слова вместе, «что» и it — в конце: put up with it, run out of milk.",
     "sources": [
       "57"
     ]
@@ -1811,7 +1811,7 @@
   },
   {
     "id": "modal-passive",
-    "title": "Пассив после модального глагола",
+    "title": "Нужно или можно сделать: must be done",
     "titleEn": "Modal Passives with Be",
     "level": "B2",
     "category": "passive",
@@ -1861,20 +1861,20 @@
   },
   {
     "id": "absolute-clauses",
-    "title": "Причастный оборот со своим подлежащим",
+    "title": "Начало со своим «кто»: the lights having gone out",
     "titleEn": "Absolute Clauses",
     "level": "C1",
     "category": "clauses",
-    "summary": "Добавляем обстоятельство, называя в обороте отдельное подлежащее: Weather permitting, we’ll eat outside.",
+    "summary": "Короткое начало со своим «кто» для причины или фона: Weather permitting, we’ll eat outside.",
     "sources": []
   },
   {
     "id": "negative-adverb-inversion",
-    "title": "Инверсия после never, rarely, little",
+    "title": "Never have I: порядок как в вопросе",
     "titleEn": "Inversion after Negative and Restrictive Adverbs",
     "level": "C1",
     "category": "other",
-    "summary": "Выносим наречие вперёд и ставим вспомогательный глагол перед подлежащим: Never have I seen that. Little did I know.",
+    "summary": "Never, rarely, little в начале — дальше порядок как в вопросе: Never have I seen that. Little did I know.",
     "sources": [
       "36",
       "234"
@@ -1893,7 +1893,7 @@
   },
   {
     "id": "only-not-until-inversion",
-    "title": "Инверсия с only after и not until",
+    "title": "Only then did I: порядок как в вопросе",
     "titleEn": "Inversion with Only and Not Until",
     "level": "C1",
     "category": "other",
@@ -1917,7 +1917,7 @@
     "titleEn": "Inverted Conditionals with Had, Were and Should",
     "level": "C1",
     "category": "conditionals",
-    "summary": "Заменяем if инверсией с had, were или should: Had I known, I’d have called. Should you need help, call me.",
+    "summary": "Официально if убирают и ставят had, were, should вперёд: Had I known, I’d have called. Should you need help, call.",
     "sources": [
       "224",
       "225",
@@ -1979,11 +1979,11 @@
   },
   {
     "id": "ellipsis-auxiliaries",
-    "title": "Как убрать повтор с помощью вспомогательного глагола",
+    "title": "Чтобы не повторять: I can, and she can too",
     "titleEn": "Verb Phrase Ellipsis with Auxiliaries",
     "level": "C1",
     "category": "other",
-    "summary": "Оставляем вспомогательный глагол, когда действие уже названо: I can swim and my sister can too. I haven’t, but she has.",
+    "summary": "Оставляем только глагол-помощник, когда действие уже названо: I haven’t, but she has.",
     "sources": []
   },
   {
@@ -2004,7 +2004,7 @@
     "titleEn": "Mandative Subjunctive",
     "level": "C1",
     "category": "clauses",
-    "summary": "Сохраняем начальную форму или выбираем should в придаточном после требования: They insisted that he be present.",
+    "summary": "После требования или совета + that — начальная форма для всех: They insisted that he be present.",
     "sources": [
       "217",
       "217-1"
@@ -2024,11 +2024,11 @@
   },
   {
     "id": "perfect-infinitives",
-    "title": "Перфектный инфинитив: to have done",
+    "title": "Похоже, уже сделал: to have done",
     "titleEn": "Perfect Infinitives",
     "level": "C1",
     "category": "verbs",
-    "summary": "Ставим инфинитив действия, которое произошло раньше, в активе и пассиве: seems to have left, seems to have been moved.",
+    "summary": "To have + третья форма — действие было раньше: seems to have left, seems to have been moved.",
     "sources": [
       "90",
       "92"

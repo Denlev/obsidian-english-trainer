@@ -23,7 +23,7 @@
     {"type":"order","words":["carry","it","I'll"],"answer":"I'll carry it.","explain":"После I'll ставим carry, когда предлагаем понести вещь.","ru":"Я это понесу."},
     {"type":"order","words":["they","tomorrow","Will","come"],"answer":"Will they come tomorrow?","explain":"Общий вопрос о завтрашнем приходе начинаем с Will перед they.","ru":"Они придут завтра?"},
     {"type":"order","words":["cake","burn","The","won't"],"answer":"The cake won't burn.","explain":"После the cake ставим won't burn, чтобы предсказать, что торт не подгорит.","ru":"Торт не подгорит."},
-    {"type":"fix","q":"I think she will calls tonight.","wrong":"calls","correct":"I think she will call tonight.","explain":"После will нужна форма call без -s, даже когда подлежащее she.","ru":"Думаю, она позвонит сегодня вечером."},
+    {"type":"fix","q":"I think she will calls tonight.","wrong":"calls","correct":"I think she will call tonight.","explain":"После will — call без -s, даже с she.","ru":"Думаю, она позвонит сегодня вечером."},
     {"type":"fix","q":"Will you to wait here?","wrong":"to","correct":"Will you wait here?","explain":"В вопросе после will и you ставим wait без to.","ru":"Ты подождёшь здесь?"},
     {"type":"fix","q":"We willn't need a taxi.","wrong":"willn't","correct":"We won't need a taxi.","explain":"В отрицательном прогнозе о такси сокращаем will not до won't.","ru":"Нам не понадобится такси."}
   ]
