@@ -15,6 +15,7 @@ import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { dueLabel } from "../srs.ts";
 import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, plural, progressBar, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
+import { addHints } from "./hints.ts";
 
 interface PracticeItem {
   index: number;
@@ -243,12 +244,12 @@ export class GrammarView extends View {
       h("section", { cls: "ew-gr-hero" }, [
         h("h2", { cls: "ew-title", text: topic.title }),
         topic.titleEn ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: topic.titleEn, attr: { lang: "en" } }) : null,
-        inline(topic.summary, "ew-subtitle", "p"),
+        addHints(inline(topic.summary, "ew-subtitle", "p")),
       ]),
       article,
       h("section", { cls: "ew-card ew-gr-key" }, [
         h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: "Главное" })]),
-        h("ul", {}, topic.keyPoints.map((k) => h("li", {}, [inline(k)]))),
+        addHints(h("ul", {}, topic.keyPoints.map((k) => h("li", {}, [inline(k)])))),
       ]),
       h("section", { cls: "ew-card ew-start ew-gr-cta" }, [
         h("p", { cls: "ew-strong", text: `Практика: ${n} ${plural(n, "задание", "задания", "заданий")}` }),
@@ -264,6 +265,7 @@ export class GrammarView extends View {
     this.focus();
     this.articleCleanup?.();
     this.articleCleanup = await this.ctx.renderMarkdown(topic.article, article);
+    addHints(article);
   }
 
   private openTopic(t: GrammarTopic): void {

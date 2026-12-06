@@ -1,5 +1,6 @@
 import { checkInput, checkOrder, exerciseText, finalPunct, fixTokens, GAP, isWrongToken, orderTokens, type Exercise } from "../grammar.ts";
 import { button, h, icon } from "./dom.ts";
+import { addHints } from "./hints.ts";
 
 export const EXERCISE_LABEL: Record<Exercise["type"], string> = {
   choice: "Выберите вариант",
@@ -241,13 +242,14 @@ export class ExerciseCard {
     const ex = this.ex;
     const right = this.result === true;
     const showSentence = ex.type === "fix" || ex.type === "order" || !right;
+    const explain = addHints(h("div", { cls: "ew-ex-explain" }, [icon("lightbulb"), h("span", { text: ex.explain })]));
     return h("section", { cls: `ew-card ew-reveal ew-ex-feedback is-${right ? "correct" : "wrong"}`, attr: { role: "status" } }, [
       h("div", { cls: "ew-reveal-head" }, [
         h("span", { cls: "ew-verdict" }, [icon(right ? "check-circle-2" : "x-circle"), h("span", { text: right ? "Верно!" : "Неверно" })]),
       ]),
       showSentence ? h("div", { cls: "ew-ex-answer", text: exerciseText(ex), attr: { lang: "en" } }) : null,
       ex.ru && (ex.type === "choice" || ex.type === "fix") ? h("div", { cls: "ew-muted", text: ex.ru }) : null,
-      h("div", { cls: "ew-ex-explain" }, [icon("lightbulb"), h("span", { text: ex.explain })]),
+      explain,
     ]);
   }
 }

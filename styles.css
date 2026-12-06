@@ -3588,3 +3588,51 @@
 .ew-mat-item > .ew-mat-figure img {
   max-width: min(100%, 170px);
 }
+
+/* ---------- parts-of-speech tap-hints (src/ui/hints.ts) ---------- */
+button.ew-term,
+span.ew-term {
+  all: unset;
+  display: inline;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--text-muted);
+  text-underline-offset: 3px;
+  cursor: help;
+  border-radius: 3px;
+  -webkit-tap-highlight-color: transparent;
+}
+button.ew-term:hover,
+button.ew-term[aria-expanded="true"] {
+  text-decoration-color: var(--ew-accent);
+  background: var(--ew-hover);
+}
+button.ew-term:focus-visible {
+  outline: 2px solid var(--ew-accent);
+  outline-offset: 1px;
+}
+.ew-term-tip {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  max-width: min(320px, calc(100vw - 16px));
+  padding: 8px 10px;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--font-ui-small, 13px);
+  line-height: 1.4;
+  color: var(--text-normal);
+  background: var(--background-primary);
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius-s);
+  box-shadow: var(--shadow-s, 0 4px 14px rgba(0, 0, 0, 0.15));
+}
+.ew-term-tip:popover-open {
+  display: flex;
+}
+.ew-term-tip strong {
+  color: var(--ew-accent);
+  font-weight: 600;
+}
