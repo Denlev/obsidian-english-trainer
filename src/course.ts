@@ -183,7 +183,8 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
         else err(`${w}.parts[${j}]`, "a part is {md} or {img}");
       });
     });
-  if (!Array.isArray(unit.exercises) || unit.exercises.length === 0) err("unit", "exercises: at least one");
+  // Reference units (the book's appendices) have rules only: exercises may be empty.
+  if (!Array.isArray(unit.exercises)) err("unit", "exercises must be a list (empty for a reference unit)");
   else {
     const ids = new Set<string>();
     unit.exercises.forEach((ex, i) => {

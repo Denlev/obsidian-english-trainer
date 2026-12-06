@@ -223,7 +223,9 @@ export class MaterialsView extends View {
       p.exCount = unit.exercises.length;
       this.ctx.persist();
     }
-    const tabs = h("div", { cls: "ew-seg-ctl ew-mat-tabs", attr: { role: "tablist" } }, [
+    const hasEx = unit.exercises.length > 0;
+    if (!hasEx) tab = "rules";
+    const tabs = !hasEx ? null : h("div", { cls: "ew-seg-ctl ew-mat-tabs", attr: { role: "tablist" } }, [
       this.tabButton("Правила", "book-open", tab === "rules", () => this.go({ kind: "unit", course, ref, tab: "rules" })),
       this.tabButton(`Упражнения ${unit.exercises.length}`, "pencil", tab === "exercises", () => this.go({ kind: "unit", course, ref, tab: "exercises" })),
     ]);
@@ -260,7 +262,7 @@ export class MaterialsView extends View {
     const prev = i > 0 ? ready[i - 1] : null;
     const next = i >= 0 && i < ready.length - 1 ? ready[i + 1] : null;
     return h("div", { cls: "ew-mat-foot" }, [
-      tab === "rules" ? button(`К упражнениям (${unit.exercises.length})`, () => this.go({ kind: "unit", course, ref, tab: "exercises" }), { cls: "ew-btn-primary", icon: "pencil" }) : null,
+      tab === "rules" && unit.exercises.length ? button(`К упражнениям (${unit.exercises.length})`, () => this.go({ kind: "unit", course, ref, tab: "exercises" }), { cls: "ew-btn-primary", icon: "pencil" }) : null,
       h("div", { cls: "ew-mat-pager" }, [
         prev ? button(`${prev.number}. ${prev.title}`, () => this.go({ kind: "unit", course, ref: prev, tab: "rules" }), { cls: "ew-btn-ghost", icon: "arrow-left" }) : h("span"),
         next ? button(`${next.number}. ${next.title}`, () => this.go({ kind: "unit", course, ref: next, tab: "rules" }), { cls: "ew-btn-ghost", iconAfter: "arrow-right" }) : h("span"),
