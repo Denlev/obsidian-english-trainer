@@ -3282,7 +3282,8 @@
   left: 4px;
   bottom: 4px;
   background: var(--ew-lv);
-  color: #fff;
+  /* Dark text: readable on the yellow, green and red of both light and dark themes. */
+  color: #1a1a1a;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
 }
 .ew-mat-course-sub {
