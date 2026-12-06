@@ -80,6 +80,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async onload(): Promise<void> {
     this.data = mergeData(await this.loadData());
     this.srs = await Srs.create();
+    this.loadVoices();
 
     this.registerView(VIEW_TYPE, (leaf) => new EnglishWordsView(leaf, this));
     this.addRibbonIcon("languages", "English Words", () => this.open("home"));
@@ -372,6 +373,19 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.save();
   }
 
+  /**
+   * The system loads its voice list lazily: right after start getVoices() is often empty, and the
+   * first phrase would go out in the default voice. Ask for the list as soon as the plugin loads.
+   */
+  private loadVoices(): void {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    synth.getVoices();
+    const onChange = () => synth.getVoices();
+    synth.addEventListener("voiceschanged", onChange);
+    this.register(() => synth.removeEventListener("voiceschanged", onChange));
+  }
+
   speak(text: string, slow = false): void {
     const synth = window.speechSynthesis;
     if (!synth) {
@@ -379,15 +393,32 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
       return;
     }
     synth.cancel();
-    const u = new SpeechSynthesisUtterance(text);
     const voices = synth.getVoices();
+    // A voice is chosen but the list isn't loaded yet: wait for it (briefly) instead of the default voice.
+    if (!voices.length && this.data.settings.ttsVoice) {
+      let done = false;
+      const go = () => {
+        if (done) return;
+        done = true;
+        synth.removeEventListener("voiceschanged", go);
+        this.say(synth, text, slow, synth.getVoices());
+      };
+      synth.addEventListener("voiceschanged", go);
+      window.setTimeout(go, 1000);
+      return;
+    }
+    this.say(synth, text, slow, voices);
+  }
+
+  private say(synth: SpeechSynthesis, text: string, slow: boolean, voices: SpeechSynthesisVoice[]): void {
+    const u = new SpeechSynthesisUtterance(text);
     const chosen = this.data.settings.ttsVoice;
     u.voice =
       (chosen ? voices.find((v) => v.voiceURI === chosen) : undefined) ??
       voices.find((v) => v.lang === "en-US" && v.localService) ??
       voices.find((v) => v.lang.startsWith("en")) ??
       null;
-    u.lang = "en-US";
+    u.lang = u.voice?.lang ?? "en-US";
     u.rate = slow ? Math.min(0.7, this.data.settings.ttsRate) : this.data.settings.ttsRate;
     synth.speak(u);
   }
