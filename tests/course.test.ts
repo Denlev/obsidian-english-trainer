@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { test } from "node:test";
-import { answerMatches, askedCount, normalizeAnswer, recordExercise, unitScore, validateCourse, validateUnit, type CourseUnit, type MaterialsProgress } from "../src/course.ts";
+import { answerMatches, askedCount, boldOpensInWord, normalizeAnswer, recordExercise, unitScore, validateCourse, validateUnit, type CourseUnit, type MaterialsProgress } from "../src/course.ts";
 
 const dir = new URL("../harness/sample-course/", import.meta.url);
 const read = (p: string) => JSON.parse(fs.readFileSync(new URL(p, dir), "utf8"));
@@ -41,4 +41,12 @@ test("course: progress keeps the best result and counts asked items", () => {
   assert.equal(p.sample.u1.ex?.["1.1"].correct, 3);
   recordExercise(p, "sample", "u1", "1.2", 2, 2);
   assert.deepEqual(unitScore(u, p.sample.u1), { done: 2, total: 4, correct: 5, asked: 6 });
+});
+
+test("course: bold check flags only a pair that opens inside a word", () => {
+  assert.ok(boldOpensInWord("She**’s driving**"));
+  assert.ok(boldOpensInWord("**I** know. I**’m** sure."));
+  assert.ok(!boldOpensInWord("We say ‘I’d better **do**’ (not to do)."));
+  assert.ok(!boldOpensInWord("**She’s driving**"));
+  assert.ok(!boldOpensInWord("a **friend**’s\n\nShe said **yes**’"));
 });

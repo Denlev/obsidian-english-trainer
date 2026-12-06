@@ -178,7 +178,7 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
         if ("md" in p) {
           if (!str(p.md)) err(`${w}.parts[${j}]`, "md is empty");
           if (/!\[[^\]]*\]\(|<img/i.test(p.md)) err(`${w}.parts[${j}]`, "put pictures in {img} parts, not in Markdown");
-          if (/[\w)]\*\*['’]/.test(p.md)) err(`${w}.parts[${j}]`, "bold must not start inside a word (She**’s x** shows raw asterisks): bold the whole form");
+          if (boldOpensInWord(p.md)) err(`${w}.parts[${j}]`, "bold must not start inside a word (She**’s x** shows raw asterisks): bold the whole form");
         } else if ("img" in p) img(`${w}.parts[${j}]`, p.img);
         else err(`${w}.parts[${j}]`, "a part is {md} or {img}");
       });
@@ -258,4 +258,19 @@ export function validateCourse(c: unknown, hasUnit: (id: string) => boolean, has
     }
   }
   return errs;
+}
+
+/**
+ * True when a bold pair opens right after a letter and before an apostrophe ("She**’s x**"),
+ * which Markdown shows as raw asterisks. A pair that closes there ("**do**’") is fine, so
+ * only opening markers (the 1st, 3rd, … "**" of a paragraph) count.
+ */
+export function boldOpensInWord(md: string): boolean {
+  return md.split(/\n\s*\n/).some((line) => {
+    let n = 0;
+    for (const m of line.matchAll(/\*\*/g)) {
+      if (n++ % 2 === 0 && /[\w)]$/.test(line.slice(0, m.index)) && /^['’]/.test(line.slice(m.index + 2))) return true;
+    }
+    return false;
+  });
 }

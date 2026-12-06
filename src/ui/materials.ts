@@ -12,7 +12,7 @@ import {
   type CourseUnitRef,
   type RuleBlock,
 } from "../course.ts";
-import { button, h, icon, plural, progressBar, View } from "./dom.ts";
+import { button, h, icon, inline, plural, progressBar, View } from "./dom.ts";
 
 type Screen =
   | { kind: "list" }
@@ -349,7 +349,7 @@ class ExerciseBlock {
       ]),
       ex.box?.length ? h("div", { cls: "ew-mat-box", attr: { lang: "en" } }, ex.box.map((w) => h("span", { cls: "ew-chip", text: w }))) : null,
       ex.image ? this.picture(ex.image) : null,
-      ex.text ? h("div", { cls: "ew-mat-text", text: ex.text, attr: { lang: "en" } }) : null,
+      ex.text ? withLang(inline(ex.text, "ew-mat-text", "div")) : null,
       this.list,
       this.foot,
     ]);
@@ -431,11 +431,11 @@ class ExerciseBlock {
       });
       return b;
     }));
-    return h("div", { cls: "ew-mat-choice" }, [h("div", { cls: "ew-mat-sentence", text: it.text, attr: { lang: "en" } }), options]);
+    return h("div", { cls: "ew-mat-choice" }, [withLang(inline(it.text, "ew-mat-sentence", "div")), options]);
   }
 
   private writeEl(it: Extract<CourseItem, { type: "write" }>, i: number, marks?: Mark[]): HTMLElement {
-    const box = h("div", { cls: "ew-mat-write" }, [h("div", { cls: "ew-mat-sentence", text: it.prompt, attr: { lang: "en" } })]);
+    const box = h("div", { cls: "ew-mat-write" }, [withLang(inline(it.prompt, "ew-mat-sentence", "div"))]);
     if (it.example) {
       box.append(h("div", { cls: "ew-mat-filled ew-mat-filled-line", text: it.answers[0], attr: { lang: "en" } }));
       return box;
@@ -546,4 +546,10 @@ function breakAfterSlash(root: HTMLElement): void {
       if (t.data.includes("/")) t.data = t.data.replace(/\/(?!\u200b)/g, "/\u200b");
     }
   }
+}
+
+/** Marks a book sentence as English text, as the plain h() elements here are. */
+function withLang(el: HTMLElement): HTMLElement {
+  el.setAttribute("lang", "en");
+  return el;
 }
