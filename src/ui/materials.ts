@@ -304,7 +304,7 @@ export class MaterialsView extends View {
 
   private picture(course: CourseInfo, path: string, alt = "", width?: number): HTMLElement {
     return h("figure", { cls: "ew-mat-figure" }, [
-      h("img", { attr: { src: this.ctx.courseFileUrl(course.id, path), alt, loading: "lazy" }, style: width ? { "max-width": `${width}px` } : {} }),
+      h("img", { attr: { src: this.ctx.courseFileUrl(course.id, path), alt, loading: "lazy" }, style: width ? { "max-width": `min(${width}px, 100%)` } : {} }),
     ]);
   }
 

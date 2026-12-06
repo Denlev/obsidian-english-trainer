@@ -3636,3 +3636,31 @@ button.ew-term:focus-visible {
   color: var(--ew-accent);
   font-weight: 600;
 }
+
+/* Phone: the previous / next buttons go one under the other, full width, with the whole title. */
+.is-mobile .ew-mat-pager,
+.is-mobile .ew-gr-pager {
+  flex-direction: column;
+  align-items: stretch;
+}
+.is-mobile .ew-mat-pager > span:empty,
+.is-mobile .ew-gr-pager > span:empty {
+  display: none;
+}
+.is-mobile .ew-mat-pager .ew-btn,
+.is-mobile .ew-gr-pager .ew-btn {
+  max-width: none;
+  width: 100%;
+  height: auto;
+  min-height: var(--input-height, 36px);
+  padding-block: 8px;
+  justify-content: space-between;
+  text-align: left;
+  white-space: normal;
+}
+.is-mobile .ew-mat-pager .ew-btn span:not(.ew-icon),
+.is-mobile .ew-gr-pager .ew-btn span:not(.ew-icon) {
+  flex: 1;
+  overflow: visible;
+  white-space: normal;
+}
