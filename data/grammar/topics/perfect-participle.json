@@ -1,220 +1,29 @@
 {
   "id": "perfect-participle",
-  "article": "### Когда используем\n\nОборот с **having done** показывает, что одно действие уже завершилось к началу другого. Например, человек запер дверь и лишь потом ушёл. По-русски здесь естественно сказать «заперев дверь» или «после того как он запер дверь». В английском having подчёркивает эту последовательность. Оборот может заодно объяснять причину: если человек уже прочитал договор, понятно, почему он готов его подписать.\n\n### Как образуется\n\nНачинаем с **having + третья форма**. Если действие выполнили над человеком или предметом, ставим **having been + третья форма**. В отрицании **not** идёт перед having. Время основного события передаёт сказуемое в главной части: оборот указывает, что первое действие было раньше, а когда произошли оба события, узнаём из остального предложения.\n\nПодлежащее главной части должно подходить и к обороту. Если having locked относится к человеку, сразу после оборота называем этого человека или ставим подходящее местоимение. Начальный оборот отделяем запятой. Иногда пояснение ставят в конце в скобках, если это попутное замечание.\n\n### Примеры\n\n- **Having locked** the door, she left. — Заперев дверь, она ушла.\n- **Having read** the contract, I’m ready to sign it. — Я прочитал договор и теперь готов его подписать.\n- **Having been warned** about delays, we left before dawn. — Нас предупредили о задержках, поэтому мы выехали до рассвета.\n- **Not having seen** the first film, I missed the reference. — Я не смотрел первый фильм, поэтому не понял отсылку.\n\n### Частые ошибки\n\n- ❌ **Having took** a wrong turn, we ended up at the harbour. → ✅ **Having taken** a wrong turn, we ended up at the harbour. — После having нужна третья форма taken.\n- ❌ **Having been send** the wrong link, I missed the call. → ✅ **Having been sent** the wrong link, I missed the call. — Мне прислали ссылку, поэтому после having been ставим sent.\n- ❌ **Having checked** the figures, the spreadsheet was ready. → ✅ **Having checked** the figures, I saved the spreadsheet. — Оборот должен относиться к тому, кто проверил цифры.",
+  "article": "### Сделав это, …\n\n**Having + третья форма** = «сделав», «после того как сделал». Показывает: **сначала** одно, **потом** другое.\n\n- **Having locked** the door, she left. — Заперев дверь, она ушла.\n- **Having read** the contract, I’m ready to sign it. — Я прочитал договор и готов подписать.\n- **Having been warned** about delays, we left before dawn. — Нас предупредили о задержках, и мы выехали до рассвета.\n- **Not having seen** the first film, I missed the joke. — Не видев первый фильм, я не понял шутку.\n\n### Формула\n\n| Смысл | Формула | Пример |\n| --- | --- | --- |\n| сделав | having + 3-я форма | **Having taken** a wrong turn, … |\n| после того как со мной сделали | having been + 3-я форма | **Having been sent** the wrong link, … |\n| не сделав | not having + 3-я форма | **Not having seen** it, … |\n\nЧасто это ещё и **причина**: прочитал договор → **поэтому** готов подписать.\n\n### Тот же человек\n\nКак во всех таких началах: кто «сделав», тот и после запятой.\n\n| ❌ | ✅ |\n| --- | --- |\n| Having checked the figures, **the spreadsheet** was ready. | Having checked the figures, **I** saved the spreadsheet. |\n\n### Как запомнить\n\n- **Having done = «сделав» — сначала это, потом остальное.**\n- **После having — третья форма (taken, не took).**\n\n### Частые ошибки\n\n- ❌ Having took a wrong turn… → ✅ **Having taken** … — Третья форма.\n- ❌ Having been send the wrong link… → ✅ **Having been sent** … — Третья форма sent.\n- ❌ Having checked the figures, the spreadsheet was ready. → ✅ …, **I** saved it. — Проверял я.",
   "keyPoints": [
-    "Having и третья форма показывают действие, завершившееся раньше основного.",
-    "Для пассива ставьте having been и третью форму.",
-    "Подлежащее главной части должно подходить и к обороту."
+    "Having + третья форма = «сделав»: Having locked the door, she left.",
+    "Со мной сделали — having been + третья форма; «не сделав» — not having.",
+    "Кто «сделав», тот и стоит после запятой."
   ],
   "exercises": [
-    {
-      "type": "choice",
-      "q": "Having ___ the measurements, Bea ordered the blinds.",
-      "options": [
-        "take",
-        "took",
-        "taken"
-      ],
-      "answer": 2,
-      "explain": "Беа сначала сняла мерки, поэтому после having нужна третья форма taken.",
-      "ru": "Сняв мерки, Беа заказала жалюзи."
-    },
-    {
-      "type": "choice",
-      "q": "Having ___ told about the closure, we chose another route.",
-      "options": [
-        "been",
-        "be",
-        "being"
-      ],
-      "answer": 0,
-      "explain": "О перекрытии предупредили нас, поэтому используем пассивное having been told.",
-      "ru": "Узнав о перекрытии, мы выбрали другой маршрут."
-    },
-    {
-      "type": "choice",
-      "q": "___ having backed up the file, I lost the only copy.",
-      "options": [
-        "No",
-        "Not",
-        "Didn't"
-      ],
-      "answer": 1,
-      "explain": "Отсутствие заранее сделанной копии выражаем через not перед having.",
-      "ru": "Я не сделал резервную копию файла и потерял единственный экземпляр."
-    },
-    {
-      "type": "choice",
-      "q": "Having weighed the parcel, ___ printed the postage label.",
-      "options": [
-        "the label",
-        "the parcel",
-        "the clerk"
-      ],
-      "answer": 2,
-      "explain": "Посылку перед печатью этикетки взвесил сотрудник, поэтому он и служит подлежащим.",
-      "ru": "Взвесив посылку, сотрудник распечатал почтовую этикетку."
-    },
-    {
-      "type": "choice",
-      "q": "Having ___ enough seats for everyone, we confirmed the booking.",
-      "options": [
-        "found",
-        "find",
-        "finding"
-      ],
-      "answer": 0,
-      "explain": "Сначала мы нашли места для всех, поэтому в обороте нужна третья форма found.",
-      "ru": "Найдя места для всех, мы подтвердили бронь."
-    },
-    {
-      "type": "choice",
-      "q": "Having been ___ twice, the parcel finally reached us.",
-      "options": [
-        "redirect",
-        "redirected",
-        "redirecting"
-      ],
-      "answer": 1,
-      "explain": "Посылку дважды перенаправили до доставки, поэтому после having been ставим redirected.",
-      "ru": "Посылку дважды перенаправляли, но в итоге она до нас дошла."
-    },
-    {
-      "type": "choice",
-      "q": "Having ___ the last slice, Tom washed the plate.",
-      "options": [
-        "eat",
-        "ate",
-        "eaten"
-      ],
-      "answer": 2,
-      "explain": "Том до мытья тарелки съел последний кусок, поэтому ставим having eaten.",
-      "ru": "Съев последний кусок, Том вымыл тарелку."
-    },
-    {
-      "type": "choice",
-      "q": "Having ___ the wrong code three times, I had to reset my password.",
-      "options": [
-        "entered",
-        "enter",
-        "entering"
-      ],
-      "answer": 0,
-      "explain": "Три попытки ввода предшествовали сбросу пароля, поэтому в обороте нужна форма entered.",
-      "ru": "Трижды введя неверный код, я был вынужден сбросить пароль."
-    },
-    {
-      "type": "input",
-      "q": "___ the leak, we turned the water back on.",
-      "hint": "having / fix",
-      "answers": [
-        "having fixed"
-      ],
-      "explain": "Воду включили только после ремонта, поэтому подходит having fixed.",
-      "ru": "Устранив протечку, мы снова включили воду."
-    },
-    {
-      "type": "input",
-      "q": "___ a seat near the exit, I could leave quietly.",
-      "hint": "having been / give",
-      "answers": [
-        "having been given"
-      ],
-      "explain": "Место у выхода мне дали заранее, поэтому используем пассивное having been given.",
-      "ru": "Мне дали место рядом с выходом, и я смог тихо уйти."
-    },
-    {
-      "type": "input",
-      "q": "Not ___ the message, I turned up an hour early.",
-      "hint": "having / see",
-      "answers": [
-        "having seen"
-      ],
-      "explain": "Не прочитанное заранее сообщение объясняет, почему я пришёл раньше.",
-      "ru": "Я не видел сообщения и пришёл на час раньше."
-    },
-    {
-      "type": "input",
-      "q": "Having ___ the tent, they took shelter from the wind.",
-      "hint": "put up",
-      "answers": [
-        "put up"
-      ],
-      "explain": "Они поставили палатку до того, как укрылись в ней, поэтому после having нужна третья форма put up.",
-      "ru": "Поставив палатку, они укрылись от ветра."
-    },
-    {
-      "type": "order",
-      "words": [
-        "bus",
-        "home",
-        "having",
-        "the",
-        "missed",
-        "walked",
-        "She"
-      ],
-      "answer": "She walked home, having missed the bus.",
-      "explain": "Уточнение в скобках показывает, что она опоздала на автобус до того, как пошла домой.",
-      "ru": "Она пошла домой пешком (потому что опоздала на автобус)."
-    },
-    {
-      "type": "order",
-      "words": [
-        "off",
-        "We",
-        "having",
-        "slept",
-        "turned",
-        "in",
-        "alarms",
-        "our"
-      ],
-      "answer": "We slept in, having turned our alarms off.",
-      "explain": "Форма having turned показывает, что будильники выключили ещё до того, как проспали.",
-      "ru": "Мы проспали (потому что выключили будильники)."
-    },
-    {
-      "type": "order",
-      "words": [
-        "shade",
-        "tea",
-        "ordered",
-        "chosen",
-        "having",
-        "Mina",
-        "a",
-        "in",
-        "seat",
-        "the"
-      ],
-      "answer": "Mina ordered tea, having chosen a seat in the shade.",
-      "explain": "Оборот having chosen говорит, что Мина сначала выбрала место, а потом заказала чай.",
-      "ru": "Мина заказала чай (предварительно выбрав место в тени)."
-    },
-    {
-      "type": "fix",
-      "q": "Having drove all night, Sami went straight to bed.",
-      "wrong": "drove",
-      "correct": "Having driven all night, Sami went straight to bed.",
-      "explain": "Поездка предшествовала сну, поэтому после having нужна третья форма driven.",
-      "ru": "Проведя всю ночь за рулём, Сами сразу лёг спать."
-    },
-    {
-      "type": "fix",
-      "q": "Having be offered a lift, I left my bike at work.",
-      "wrong": "be",
-      "correct": "Having been offered a lift, I left my bike at work.",
-      "explain": "Меня предложили подвезти, поэтому в пассивном обороте после having ставим been.",
-      "ru": "Мне предложили подвезти меня, поэтому я оставил велосипед на работе."
-    },
-    {
-      "type": "fix",
-      "q": "Having take out the bins, Lara washed her hands.",
-      "wrong": "take",
-      "correct": "Having taken out the bins, Lara washed her hands.",
-      "explain": "Лара вымыла руки после того, как вынесла мусор, поэтому нужно having taken.",
-      "ru": "Вынеся мусор, Лара вымыла руки."
-    }
+    {"type":"choice","q":"Having ___ the measurements, Bea ordered the blinds.","options":["take","took","taken"],"answer":2,"explain":"Беа сначала сняла мерки, поэтому после having нужна третья форма taken.","ru":"Сняв мерки, Беа заказала жалюзи."},
+    {"type":"choice","q":"Having ___ told about the closure, we chose another route.","options":["been","be","being"],"answer":0,"explain":"О перекрытии предупредили нас, поэтому используем пассивное having been told.","ru":"Узнав о перекрытии, мы выбрали другой маршрут."},
+    {"type":"choice","q":"___ having backed up the file, I lost the only copy.","options":["No","Not","Didn't"],"answer":1,"explain":"Отсутствие заранее сделанной копии выражаем через not перед having.","ru":"Я не сделал резервную копию файла и потерял единственный экземпляр."},
+    {"type":"choice","q":"Having weighed the parcel, ___ printed the postage label.","options":["the label","the parcel","the clerk"],"answer":2,"explain":"Посылку взвесил сотрудник — он же и печатает этикетку, поэтому он после запятой.","ru":"Взвесив посылку, сотрудник распечатал почтовую этикетку."},
+    {"type":"choice","q":"Having ___ enough seats for everyone, we confirmed the booking.","options":["found","find","finding"],"answer":0,"explain":"Сначала мы нашли места для всех, поэтому в обороте нужна третья форма found.","ru":"Найдя места для всех, мы подтвердили бронь."},
+    {"type":"choice","q":"Having been ___ twice, the parcel finally reached us.","options":["redirect","redirected","redirecting"],"answer":1,"explain":"Посылку дважды перенаправили до доставки, поэтому после having been ставим redirected.","ru":"Посылку дважды перенаправляли, но в итоге она до нас дошла."},
+    {"type":"choice","q":"Having ___ the last slice, Tom washed the plate.","options":["eat","ate","eaten"],"answer":2,"explain":"Том до мытья тарелки съел последний кусок, поэтому ставим having eaten.","ru":"Съев последний кусок, Том вымыл тарелку."},
+    {"type":"choice","q":"Having ___ the wrong code three times, I had to reset my password.","options":["entered","enter","entering"],"answer":0,"explain":"Три попытки ввода предшествовали сбросу пароля, поэтому в обороте нужна форма entered.","ru":"Трижды введя неверный код, я был вынужден сбросить пароль."},
+    {"type":"input","q":"___ the leak, we turned the water back on.","hint":"having / fix","answers":["having fixed"],"explain":"Воду включили только после ремонта, поэтому подходит having fixed.","ru":"Устранив протечку, мы снова включили воду."},
+    {"type":"input","q":"___ a seat near the exit, I could leave quietly.","hint":"having been / give","answers":["having been given"],"explain":"Место у выхода мне дали заранее, поэтому используем пассивное having been given.","ru":"Мне дали место рядом с выходом, и я смог тихо уйти."},
+    {"type":"input","q":"Not ___ the message, I turned up an hour early.","hint":"having / see","answers":["having seen"],"explain":"Не прочитанное заранее сообщение объясняет, почему я пришёл раньше.","ru":"Я не видел сообщения и пришёл на час раньше."},
+    {"type":"input","q":"Having ___ the tent, they took shelter from the wind.","hint":"put up","answers":["put up"],"explain":"Они поставили палатку до того, как укрылись в ней, поэтому после having нужна третья форма put up.","ru":"Поставив палатку, они укрылись от ветра."},
+    {"type":"order","words":["bus","home","having","the","missed","walked","She"],"answer":"She walked home, having missed the bus.","explain":"Уточнение в скобках показывает, что она опоздала на автобус до того, как пошла домой.","ru":"Она пошла домой пешком (потому что опоздала на автобус)."},
+    {"type":"order","words":["off","We","having","slept","turned","in","alarms","our"],"answer":"We slept in, having turned our alarms off.","explain":"Форма having turned показывает, что будильники выключили ещё до того, как проспали.","ru":"Мы проспали (потому что выключили будильники)."},
+    {"type":"order","words":["shade","tea","ordered","chosen","having","Mina","a","in","seat","the"],"answer":"Mina ordered tea, having chosen a seat in the shade.","explain":"Оборот having chosen говорит, что Мина сначала выбрала место, а потом заказала чай.","ru":"Мина заказала чай (предварительно выбрав место в тени)."},
+    {"type":"fix","q":"Having drove all night, Sami went straight to bed.","wrong":"drove","correct":"Having driven all night, Sami went straight to bed.","explain":"Поездка предшествовала сну, поэтому после having нужна третья форма driven.","ru":"Проведя всю ночь за рулём, Сами сразу лёг спать."},
+    {"type":"fix","q":"Having be offered a lift, I left my bike at work.","wrong":"be","correct":"Having been offered a lift, I left my bike at work.","explain":"Меня предложили подвезти, поэтому в пассивном обороте после having ставим been.","ru":"Мне предложили подвезти меня, поэтому я оставил велосипед на работе."},
+    {"type":"fix","q":"Having take out the bins, Lara washed her hands.","wrong":"take","correct":"Having taken out the bins, Lara washed her hands.","explain":"Лара вымыла руки после того, как вынесла мусор, поэтому нужно having taken.","ru":"Вынеся мусор, Лара вымыла руки."}
   ]
 }

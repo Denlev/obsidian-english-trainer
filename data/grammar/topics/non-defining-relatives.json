@@ -1,211 +1,29 @@
 {
   "id": "non-defining-relatives",
-  "article": "### Когда используем\n\nКогда собеседник уже понимает, о ком или о чём речь, можно добавить к названию небольшое пояснение. В предложении «Лео, который живёт через дорогу, согласился помочь» имя уже называет человека. Информация о том, где он живёт, просто помогает представить ситуацию. Если убрать пояснение, останется та же основная мысль о том же Лео. По-английски такое придаточное называется non-defining relative clause.\n\n### Как образуется\n\nДля человека обычно выбираем **who**, для предмета — **which**, для принадлежности — **whose**. Если уточняем место, подойдёт **where**. Слово, которое вводит придаточное, обязательно, даже когда оно служит дополнением. **That** в таком придаточном не употребляется. Если придаточное стоит внутри основного предложения, обособляем его с двух сторон. В конце предложения достаточно запятой перед уточнением. Иногда вместо запятых можно взять пояснение в скобки, если оно звучит как отдельное замечание.\n\n### Примеры\n\n- Leo, **who lives across the street**, offered to help. — Лео, который живёт через дорогу, предложил помочь.\n- We spent the weekend in York, **where my aunt lives**. — Мы провели выходные в Йорке, где живёт моя тётя.\n- Ella, **whose kitchen is being renovated**, ordered takeaway. — Элла, у которой ремонтируют кухню, заказала еду навынос.\n- I found my old camera, **which I hadn’t used for years**. — Я нашёл свой старый фотоаппарат, которым много лет не пользовался.\n\n### Частые ошибки\n\n- ❌ Ava, **that runs the bakery**, is on holiday. → ✅ Ava, **who runs the bakery**, is on holiday. — После запятой такое пояснение о человеке вводим через who.\n- ❌ My bike, **I bought last month**, needs a new chain. → ✅ My bike, **which I bought last month**, needs a new chain. — Which сохраняем, хотя оно отвечает на вопрос «что я купил?».\n- ❌ Leo, **who lives nearby** offered to help. → ✅ Leo, **who lives nearby**, offered to help. — В середине предложения нужны две запятые.",
+  "article": "### Пояснение в запятых\n\nСравните:\n\n| Без запятых — уточняем «какой» | В запятых — просто добавляем |\n| --- | --- |\n| The neighbour **who lives across the street** helped. | Leo, **who lives across the street**, helped. |\n| Какой сосед? Тот, что напротив. | Лео и так понятно кто; где живёт — попутно. |\n\nПояснение в запятых **можно выкинуть** — смысл не пострадает: Leo helped.\n\n- Leo, **who lives across the street**, offered to help. — Лео, который живёт напротив, предложил помочь.\n- We spent the weekend in York, **where my aunt lives**. — Мы провели выходные в Йорке, где живёт тётя.\n- Ella, **whose kitchen is being renovated**, ordered takeaway. — Элла, у которой ремонт на кухне, заказала еду.\n- I found my old camera, **which I hadn’t used for years**. — Я нашёл старый фотоаппарат, которым не пользовался годами.\n\n### Три правила\n\n1. **Запятые с двух сторон** (если в середине) или одна перед (если в конце).\n2. **That нельзя** — только who (люди), which (вещи), whose (чей), where (где).\n3. **Who / which не выкидываем** никогда — даже если дальше идёт «кто» (I bought).\n\n### Как запомнить\n\n- **Запятые = «кстати». В «кстати» нет that.**\n\n### Частые ошибки\n\n- ❌ Ava, that runs the bakery, is on holiday. → ✅ Ava, **who runs the bakery**, … — В запятых that нельзя.\n- ❌ My bike, I bought last month, needs a chain. → ✅ My bike, **which I bought last month**, … — Which не выкидываем.\n- ❌ Leo, who lives nearby offered to help. → ✅ Leo, **who lives nearby**, offered … — Нужна вторая запятая.",
   "keyPoints": [
-    "Уточнение добавляет сведения об уже известном человеке, месте или предмете.",
-    "Ставьте запятые по краям уточнения, а в конце предложения — перед ним.",
-    "В уточнении нельзя использовать that или опускать относительное слово."
+    "Пояснение в запятых — «кстати»: Leo, who lives nearby, helped.",
+    "That в запятых нельзя: только who, which, whose, where.",
+    "Who и which здесь не выкидываем; в середине — две запятые."
   ],
   "exercises": [
-    {
-      "type": "choice",
-      "q": "Nora, ___ runs the community garden, lent me a spade.",
-      "options": [
-        "that",
-        "who",
-        "which"
-      ],
-      "answer": 1,
-      "explain": "Пояснение о Норе обособлено запятыми и начинается с who.",
-      "ru": "Нора, которая ведёт общественный сад, одолжила мне лопату."
-    },
-    {
-      "type": "choice",
-      "q": "My suitcase, ___ I left in the hall, has a broken handle.",
-      "options": [
-        "that",
-        "where",
-        "which"
-      ],
-      "answer": 2,
-      "explain": "Which относится к чемодану и остаётся в пояснении как дополнение к left.",
-      "ru": "У моего чемодана, который я оставил в прихожей, сломана ручка."
-    },
-    {
-      "type": "choice",
-      "q": "Mia, ___ appointment was cancelled, came for coffee instead.",
-      "options": [
-        "whose",
-        "who",
-        "which"
-      ],
-      "answer": 0,
-      "explain": "Whose связывает отменённую запись с Мией.",
-      "ru": "У Мии отменили приём, и вместо этого она пришла выпить кофе."
-    },
-    {
-      "type": "choice",
-      "q": "We stopped in Bath, ___ my sister works.",
-      "options": [
-        "that",
-        "where",
-        "which"
-      ],
-      "answer": 1,
-      "explain": "Where вводит дополнительную информацию о работе сестры в Бате.",
-      "ru": "Мы остановились в Бате, где работает моя сестра."
-    },
-    {
-      "type": "choice",
-      "q": "Ben, ___ just moved upstairs, brought us some bread.",
-      "options": [
-        "which",
-        "whose",
-        "who"
-      ],
-      "answer": 2,
-      "explain": "Who служит подлежащим в уточнении о Бене.",
-      "ru": "Бен, который только что поселился этажом выше, принёс нам хлеб."
-    },
-    {
-      "type": "choice",
-      "q": "The fountain, ___ hasn't worked for months, is finally being repaired.",
-      "options": [
-        "which",
-        "that",
-        "who"
-      ],
-      "answer": 0,
-      "explain": "Сведения о неисправности фонтана добавляем через which после запятой.",
-      "ru": "Фонтан, который не работал несколько месяцев, наконец ремонтируют."
-    },
-    {
-      "type": "choice",
-      "q": "Alec, ___ brother drives the team bus, forgot his boots.",
-      "options": [
-        "who's",
-        "whose",
-        "whom"
-      ],
-      "answer": 1,
-      "explain": "Перед brother нужно притяжательное whose, поскольку речь о брате Алека.",
-      "ru": "Алек, чей брат водит автобус команды, забыл бутсы."
-    },
-    {
-      "type": "choice",
-      "q": "We picked up my spare monitor, ___ was still in its box.",
-      "options": [
-        "what",
-        "that",
-        "which"
-      ],
-      "answer": 2,
-      "explain": "Which вводит попутное замечание о запасном мониторе.",
-      "ru": "Мы забрали мой запасной монитор, который всё ещё был в коробке."
-    },
-    {
-      "type": "input",
-      "q": "Rina, ___ dog has just had puppies, sent me a photo.",
-      "hint": "относительное слово со значением «чья»",
-      "answers": [
-        "whose"
-      ],
-      "explain": "Щенки появились у собаки Рины, поэтому перед dog ставим whose.",
-      "ru": "Рина, у которой собака только что ощенилась, прислала мне фотографию."
-    },
-    {
-      "type": "input",
-      "q": "The ice rink, ___ opens at ten, lends out skates.",
-      "hint": "подлежащее придаточного о предмете",
-      "answers": [
-        "which"
-      ],
-      "explain": "Which относится к катку и служит подлежащим при opens.",
-      "ru": "Каток, который открывается в десять, выдаёт коньки напрокат."
-    },
-    {
-      "type": "input",
-      "q": "My uncle, ___ has a van, helped us move.",
-      "hint": "подлежащее придаточного о человеке",
-      "answers": [
-        "who"
-      ],
-      "explain": "Who добавляет сведения о дяде и выполняет роль подлежащего при has.",
-      "ru": "Мой дядя, у которого есть фургон, помог нам переехать."
-    },
-    {
-      "type": "input",
-      "q": "We ended up in Leeds, ___ I used to study.",
-      "hint": "относительное слово со значением «где»",
-      "answers": [
-        "where"
-      ],
-      "explain": "Where связывает Лидс с местом моей прежней учёбы.",
-      "ru": "В итоге мы оказались в Лидсе, где я раньше учился."
-    },
-    {
-      "type": "order",
-      "words": [
-        "mine",
-        "broke",
-        "which",
-        "The",
-        "was",
-        "kettle"
-      ],
-      "answer": "The kettle, which was mine, broke.",
-      "explain": "Уточнение which was mine относится к чайнику и стоит сразу после kettle.",
-      "ru": "Чайник (он был мой) сломался."
-    },
-    {
-      "type": "order",
-      "words": [
-        "Sam",
-        "here",
-        "who",
-        "called",
-        "lives"
-      ],
-      "answer": "Sam, who lives here, called.",
-      "explain": "Уточнение who lives here в скобках даёт дополнительную информацию о Сэме.",
-      "ru": "Сэм (он здесь живёт) позвонил."
-    },
-    {
-      "type": "order",
-      "words": [
-        "whose",
-        "left",
-        "bag",
-        "Pia",
-        "disappeared"
-      ],
-      "answer": "Pia, whose bag disappeared, left.",
-      "explain": "Whose bag disappeared относится к Пии и помещается сразу после её имени.",
-      "ru": "Пиа (у неё пропала сумка) ушла."
-    },
-    {
-      "type": "fix",
-      "q": "Omar, that used to work here, dropped by on Monday.",
-      "wrong": "that",
-      "correct": "Omar, who used to work here, dropped by on Monday.",
-      "explain": "Уточнение в запятых о человеке Омаре начинается с who.",
-      "ru": "Омар, который раньше здесь работал, заглянул в понедельник."
-    },
-    {
-      "type": "fix",
-      "q": "My bike, who has a new chain, is out in the yard.",
-      "wrong": "who",
-      "correct": "My bike, which has a new chain, is out in the yard.",
-      "explain": "Новую цепь описываем в уточнении о велосипеде, поэтому употребляем which.",
-      "ru": "Мой велосипед, у которого новая цепь, стоит во дворе."
-    },
-    {
-      "type": "fix",
-      "q": "Zoe, who's car was towed, took the bus.",
-      "wrong": "who's",
-      "correct": "Zoe, whose car was towed, took the bus.",
-      "explain": "Whose car указывает, что эвакуировали машину Зои.",
-      "ru": "Зои, чью машину эвакуировали, поехала на автобусе."
-    }
+    {"type":"choice","q":"Nora, ___ runs the community garden, lent me a spade.","options":["that","who","which"],"answer":1,"explain":"Пояснение о Норе обособлено запятыми и начинается с who.","ru":"Нора, которая ведёт общественный сад, одолжила мне лопату."},
+    {"type":"choice","q":"My suitcase, ___ I left in the hall, has a broken handle.","options":["that","where","which"],"answer":2,"explain":"Чемодан — вещь, значит which; в запятых его не выкидываем, хоть оставил его я.","ru":"У моего чемодана, который я оставил в прихожей, сломана ручка."},
+    {"type":"choice","q":"Mia, ___ appointment was cancelled, came for coffee instead.","options":["whose","who","which"],"answer":0,"explain":"Whose связывает отменённую запись с Мией.","ru":"У Мии отменили приём, и вместо этого она пришла выпить кофе."},
+    {"type":"choice","q":"We stopped in Bath, ___ my sister works.","options":["that","where","which"],"answer":1,"explain":"Where вводит дополнительную информацию о работе сестры в Бате.","ru":"Мы остановились в Бате, где работает моя сестра."},
+    {"type":"choice","q":"Ben, ___ just moved upstairs, brought us some bread.","options":["which","whose","who"],"answer":2,"explain":"Бен — человек, и переехал он сам: who just moved.","ru":"Бен, который только что поселился этажом выше, принёс нам хлеб."},
+    {"type":"choice","q":"The fountain, ___ hasn't worked for months, is finally being repaired.","options":["which","that","who"],"answer":0,"explain":"Сведения о неисправности фонтана добавляем через which после запятой.","ru":"Фонтан, который не работал несколько месяцев, наконец ремонтируют."},
+    {"type":"choice","q":"Alec, ___ brother drives the team bus, forgot his boots.","options":["who's","whose","whom"],"answer":1,"explain":"Перед brother нужно притяжательное whose, поскольку речь о брате Алека.","ru":"Алек, чей брат водит автобус команды, забыл бутсы."},
+    {"type":"choice","q":"We picked up my spare monitor, ___ was still in its box.","options":["what","that","which"],"answer":2,"explain":"Which вводит попутное замечание о запасном мониторе.","ru":"Мы забрали мой запасной монитор, который всё ещё был в коробке."},
+    {"type":"input","q":"Rina, ___ dog has just had puppies, sent me a photo.","hint":"относительное слово со значением «чья»","answers":["whose"],"explain":"Щенки появились у собаки Рины, поэтому перед dog ставим whose.","ru":"Рина, у которой собака только что ощенилась, прислала мне фотографию."},
+    {"type":"input","q":"The ice rink, ___ opens at ten, lends out skates.","hint":"который — о предмете","answers":["which"],"explain":"Каток — не человек, и открывается он сам: which opens.","ru":"Каток, который открывается в десять, выдаёт коньки напрокат."},
+    {"type":"input","q":"My uncle, ___ has a van, helped us move.","hint":"который — о человеке","answers":["who"],"explain":"Дядя — человек, у него есть фургон: who has a van.","ru":"Мой дядя, у которого есть фургон, помог нам переехать."},
+    {"type":"input","q":"We ended up in Leeds, ___ I used to study.","hint":"относительное слово со значением «где»","answers":["where"],"explain":"Where связывает Лидс с местом моей прежней учёбы.","ru":"В итоге мы оказались в Лидсе, где я раньше учился."},
+    {"type":"order","words":["mine","broke","which","The","was","kettle"],"answer":"The kettle, which was mine, broke.","explain":"Уточнение which was mine относится к чайнику и стоит сразу после kettle.","ru":"Чайник (он был мой) сломался."},
+    {"type":"order","words":["Sam","here","who","called","lives"],"answer":"Sam, who lives here, called.","explain":"Уточнение who lives here в скобках даёт дополнительную информацию о Сэме.","ru":"Сэм (он здесь живёт) позвонил."},
+    {"type":"order","words":["whose","left","bag","Pia","disappeared"],"answer":"Pia, whose bag disappeared, left.","explain":"Whose bag disappeared относится к Пии и помещается сразу после её имени.","ru":"Пиа (у неё пропала сумка) ушла."},
+    {"type":"fix","q":"Omar, that used to work here, dropped by on Monday.","wrong":"that","correct":"Omar, who used to work here, dropped by on Monday.","explain":"Уточнение в запятых о человеке Омаре начинается с who.","ru":"Омар, который раньше здесь работал, заглянул в понедельник."},
+    {"type":"fix","q":"My bike, who has a new chain, is out in the yard.","wrong":"who","correct":"My bike, which has a new chain, is out in the yard.","explain":"Новую цепь описываем в уточнении о велосипеде, поэтому употребляем which.","ru":"Мой велосипед, у которого новая цепь, стоит во дворе."},
+    {"type":"fix","q":"Zoe, who's car was towed, took the bus.","wrong":"who's","correct":"Zoe, whose car was towed, took the bus.","explain":"Whose car указывает, что эвакуировали машину Зои.","ru":"Зои, чью машину эвакуировали, поехала на автобусе."}
   ]
 }
