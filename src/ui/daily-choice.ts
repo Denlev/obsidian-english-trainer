@@ -21,17 +21,14 @@ export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan):
   const left = (p: Pack) => remainingWords(p, ctx.data, studyKeys);
   let close = () => {};
   const option = (p: Pack) => {
-    const unlocked = ctx.isUnlocked(p);
     const n = left(p);
     return sheetOption({
       lead: p.emoji,
       title: p.title,
-      sub: unlocked ? `осталось ${n} ${plural(n, "слово", "слова", "слов")}` : "в полной версии",
+      sub: `осталось ${n} ${plural(n, "слово", "слова", "слов")}`,
       active: p.id === current?.id,
-      locked: !unlocked,
       onPick: () => {
         close();
-        if (!unlocked) return ctx.showUnlock();
         ctx.data.settings.dailyPack = p.id;
         ctx.persist();
         ctx.open("learn", { daily: true, pack: p.id });
@@ -40,8 +37,7 @@ export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan):
   };
   const usable = (p: Pack) => p.id !== current?.id && left(p) > 0;
   const mine = own.filter(usable);
-  const open = ctx.packs.filter((p) => usable(p) && ctx.isUnlocked(p));
-  const locked = ctx.packs.filter((p) => !ctx.isUnlocked(p));
+  const open = ctx.packs.filter(usable);
   close = openSheet(host, {
     title: "Новые слова",
     subtitle: `Откуда их взять? Слова пойдут, пока не найдётся ${plan.toFind} ${plural(plan.toFind, "незнакомое", "незнакомых", "незнакомых")}.`,
@@ -52,38 +48,24 @@ export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan):
       ...mine.map(option),
       open.length ? group("Словари") : null,
       ...open.map(option),
-      locked.length
-        ? sheetOption({
-            lead: "🔒",
-            title: `Ещё ${locked.length} ${plural(locked.length, "словарь", "словаря", "словарей")}`,
-            sub: "в полной версии",
-            onPick: () => {
-              close();
-              ctx.showUnlock();
-            },
-          })
-        : null,
     ],
   });
 }
 
 /** Step 3: which new grammar topic to learn: the next one in order, or any new topic of any level. */
 export function chooseTopic(ctx: Ctx, host: HTMLElement): void {
-  const suggested = dailyTopic(ctx.grammar, ctx.data, (t) => ctx.isTopicUnlocked(t));
+  const suggested = dailyTopic(ctx.grammar, ctx.data);
   const fresh = ctx.grammar.filter((t) => !ctx.data.grammar[t.id]?.practicedAt && t.id !== suggested?.id);
   const levels = LEVELS.filter((l) => fresh.some((t) => t.level === l));
   let close = () => {};
   const option = (t: GrammarTopic) => {
-    const unlocked = ctx.isTopicUnlocked(t);
     return sheetOption({
       lead: levelChip(t.level),
       title: t.title,
-      sub: unlocked ? CATEGORY_LABEL[t.category] : "в полной версии",
+      sub: CATEGORY_LABEL[t.category],
       active: t.id === suggested?.id,
-      locked: !unlocked,
       onPick: () => {
         close();
-        if (!unlocked) return ctx.showUnlock();
         ctx.data.settings.dailyTopic = t.id;
         ctx.persist();
         ctx.open("grammar", { daily: true, topic: t.id });

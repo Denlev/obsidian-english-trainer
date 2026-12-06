@@ -7,7 +7,7 @@ import { PACKS } from "../src/packs/index.ts";
 import { rowsToPack } from "../src/own.ts";
 import { Srs, type StoredCard } from "../src/srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
-import type { Grade, Pack, WordEntry } from "../src/types.ts";
+import type { Grade, WordEntry } from "../src/types.ts";
 import { isShellPage, Shell } from "../src/ui/shell.ts";
 
 const USER_ROWS = `| **copper** | 1) медь | A reddish-brown metal used especially for electrical wires and pipes.<br>(Красновато-коричневый металл, часто используемый для проводов и труб.) | 1) The wires are made of copper.<br>(Провода сделаны из меди.)<br>2) Copper conducts electricity very well.<br>(Медь очень хорошо проводит электричество.) | 502 |
@@ -67,15 +67,12 @@ async function boot() {
 
   const listeners = new Set<() => void>();
   const emit = () => listeners.forEach((l) => l());
-  let unlocked = params.get("unlocked") === "1";
   const host = document.getElementById("page")!;
 
   const ctx: Ctx = {
     data,
     packs: PACKS,
-    isUnlocked: (p: Pack) => p.free || unlocked,
     grammar: GRAMMAR,
-    isTopicUnlocked: (t) => t.level === "A1" || unlocked,
     renderMarkdown: async (markdown, el) => {
       el.innerHTML = await marked.parse(markdown);
       return () => {};
@@ -92,6 +89,14 @@ async function boot() {
       (data.grammar[id] ??= { review: on }).review = on;
       emit();
     },
+    // Courses are served from dist/materials (build.mjs writes index.json with the folder names).
+    listCourses: async () => {
+      const ids: string[] = await fetch("materials/index.json").then((r) => (r.ok ? r.json() : []), () => []);
+      const courses = await Promise.all(ids.map((id) => fetch(`materials/${id}/course.json`).then((r) => (r.ok ? r.json() : null), () => null)));
+      return courses.filter(Boolean).sort((a, b) => a.title.localeCompare(b.title));
+    },
+    readCourseUnit: (courseId, unitId) => fetch(`materials/${courseId}/units/${unitId}.json`).then((r) => (r.ok ? r.json() : null), () => null),
+    courseFileUrl: (courseId, path) => `materials/${courseId}/${path}`,
     readStudyRows: async () => parseStudyTable(md),
     readTrainRows: async () => [...parseStudyTable(md), ...parseStudyTable(ownMd).filter((r) => data.trainOwn.includes(normalizeWord(r.word)))],
     addToTraining: async (word: string) => {
@@ -146,12 +151,6 @@ async function boot() {
     },
     open: (page: Page, intent?: PageIntent) => show(page, intent),
     openSettings: () => console.log("settings"),
-    showUnlock: () => {
-      if (confirm("Harness: unlock all packs?")) {
-        unlocked = true;
-        shell.navigate(shell.page, true);
-      }
-    },
     notice: (m: string) => console.log("notice", m),
     onChange: (cb: () => void) => {
       listeners.add(cb);

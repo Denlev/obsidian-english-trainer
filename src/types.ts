@@ -30,9 +30,7 @@ export interface Pack {
   title: string;
   emoji: string;
   description: string;
-  /** Free packs are always available; the rest open with the one-time purchase. */
-  free: boolean;
-  /** A word table from the user's own note (always free, words are already in the study list). */
+  /** A word table from the user's own note (words are already in the study list). */
   own?: boolean;
   words: WordEntry[];
 }

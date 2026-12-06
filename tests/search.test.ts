@@ -4,7 +4,7 @@ import { searchWords } from "../src/search.ts";
 import type { Pack, WordEntry } from "../src/types.ts";
 
 const w = (word: string, ...translations: string[]): WordEntry => ({ word, translations, senses: [], examples: [] });
-const pack = (id: string, words: WordEntry[]): Pack => ({ id, title: id, emoji: "", description: "", free: true, words });
+const pack = (id: string, words: WordEntry[]): Pack => ({ id, title: id, emoji: "", description: "", words });
 
 const a = pack("a", [w("run", "бежать", "управлять"), w("runner", "бегун"), w("brunch", "поздний завтрак"), w("hedgehog", "ёж")]);
 const b = pack("b", [w("run", "пробег"), w("rerun", "повтор")]);

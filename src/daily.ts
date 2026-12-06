@@ -59,23 +59,23 @@ export function remainingWords(pack: Pack, data: PluginData, studyKeys: Set<stri
   }).length;
 }
 
-/** The dictionary the user chose or worked on last, or the first open one with words left. */
-export function dailyPack(packs: Pack[], data: PluginData, studyKeys: Set<string>, isUnlocked: (p: Pack) => boolean): Pack | null {
-  const usable = (p: Pack | undefined): p is Pack => !!p && isUnlocked(p) && remainingWords(p, data, studyKeys) > 0;
+/** The dictionary the user chose or worked on last, or the first one with words left. */
+export function dailyPack(packs: Pack[], data: PluginData, studyKeys: Set<string>): Pack | null {
+  const usable = (p: Pack | undefined): p is Pack => !!p && remainingWords(p, data, studyKeys) > 0;
   const last = packs.find((p) => p.id === data.settings.dailyPack);
   if (usable(last)) return last;
   return packs.find(usable) ?? null;
 }
 
-/** Grammar topics that can be the next new one: open, not practised yet, of the chosen levels. */
-export function newTopics(grammar: GrammarTopic[], data: PluginData, isTopicUnlocked: (t: GrammarTopic) => boolean): GrammarTopic[] {
+/** Grammar topics that can be the next new one: not practised yet, of the chosen levels. */
+export function newTopics(grammar: GrammarTopic[], data: PluginData): GrammarTopic[] {
   const levels = new Set(data.settings.grammarLevels ?? LEVELS);
-  return grammar.filter((t) => levels.has(t.level) && isTopicUnlocked(t) && !data.grammar[t.id]?.practicedAt);
+  return grammar.filter((t) => levels.has(t.level) && !data.grammar[t.id]?.practicedAt);
 }
 
 /** The chosen topic if it is still new, otherwise the next one in order. */
-export function dailyTopic(grammar: GrammarTopic[], data: PluginData, isTopicUnlocked: (t: GrammarTopic) => boolean): GrammarTopic | null {
-  const list = newTopics(grammar, data, isTopicUnlocked);
+export function dailyTopic(grammar: GrammarTopic[], data: PluginData): GrammarTopic | null {
+  const list = newTopics(grammar, data);
   return list.find((t) => t.id === data.settings.dailyTopic) ?? list[0] ?? null;
 }
 
@@ -85,8 +85,6 @@ export function dailyPlan(input: {
   studyRows: StudyRow[];
   packs: Pack[];
   grammar: GrammarTopic[];
-  isUnlocked: (p: Pack) => boolean;
-  isTopicUnlocked?: (t: GrammarTopic) => boolean;
   now?: Date;
 }): DailyPlan {
   const { data, trainRows } = input;
@@ -104,7 +102,7 @@ export function dailyPlan(input: {
   const grammar = Math.min(REVIEW_TOPICS_PER_SESSION, dueTopics(input.grammar, data.grammar, now).length);
 
   const studyKeys = new Set(input.studyRows.map((r) => normalizeWord(r.word)));
-  const pack = dailyPack(input.packs, data, studyKeys, input.isUnlocked);
+  const pack = dailyPack(input.packs, data, studyKeys);
   const findGoal = data.settings.dailyFind ?? 10;
   const found = day.found ?? 0;
   const wordsDone = !pack || found >= findGoal || (day.quizzed ?? 0) >= DAILY_MAX_QUESTIONS;
@@ -116,7 +114,7 @@ export function dailyPlan(input: {
   const yesterday = new Date(now);
   yesterday.setDate(yesterday.getDate() - 1);
   const dueToday = mode === "daily" || (mode === "every2" && !data.days[dayKey(yesterday)]?.grammarNew);
-  const topic = mode !== "off" && !grammarDone && dueToday ? dailyTopic(input.grammar, data, input.isTopicUnlocked ?? (() => true)) : null;
+  const topic = mode !== "off" && !grammarDone && dueToday ? dailyTopic(input.grammar, data) : null;
   const grammarStep = mode !== "off" && (grammarDone || !!topic);
 
   const reviewDone = reviews + fresh + grammar === 0;
@@ -150,8 +148,6 @@ export async function loadDailyPlan(ctx: Ctx): Promise<DailyPlan> {
     // Built-in dictionaries first, then the user's own tables.
     packs: [...ctx.packs, ...own],
     grammar: ctx.grammar,
-    isUnlocked: (p) => ctx.isUnlocked(p),
-    isTopicUnlocked: (t) => ctx.isTopicUnlocked(t),
   });
 }
 

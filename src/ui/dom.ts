@@ -88,11 +88,11 @@ export function openSheet(host: HTMLElement, opts: { title: string; subtitle?: s
 }
 
 /** A row of a sheet list: emoji or chip, title, a short note, and a mark for the current choice. */
-export function sheetOption(opts: { lead: string | HTMLElement | null; title: string; sub?: string; active?: boolean; locked?: boolean; onPick: () => void }): HTMLButtonElement {
-  const b = h("button", { cls: `ew-sheet-option ${opts.active ? "is-active" : ""} ${opts.locked ? "is-locked" : ""}`, attr: { type: "button" } }, [
+export function sheetOption(opts: { lead: string | HTMLElement | null; title: string; sub?: string; active?: boolean; onPick: () => void }): HTMLButtonElement {
+  const b = h("button", { cls: `ew-sheet-option ${opts.active ? "is-active" : ""}`, attr: { type: "button" } }, [
     typeof opts.lead === "string" ? h("span", { cls: "ew-sheet-lead", text: opts.lead }) : opts.lead,
     h("span", { cls: "ew-sheet-option-text" }, [h("span", { cls: "ew-sheet-option-title", text: opts.title }), opts.sub ? h("span", { cls: "ew-sheet-option-sub", text: opts.sub }) : null]),
-    opts.locked ? icon("lock") : opts.active ? icon("check") : icon("chevron-right", "ew-icon ew-sheet-chevron"),
+    opts.active ? icon("check") : icon("chevron-right", "ew-icon ew-sheet-chevron"),
   ]);
   b.addEventListener("click", opts.onPick);
   return b;

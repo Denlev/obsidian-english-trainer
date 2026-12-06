@@ -37,7 +37,6 @@ export function rowsToPack(path: string, rows: StudyRow[]): Pack {
     title: tableTitle(path),
     emoji: "📒",
     description: "Слова из вашей заметки",
-    free: true,
     own: true,
     words,
   };

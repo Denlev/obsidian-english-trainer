@@ -7,13 +7,14 @@ import { h, icon, keepFieldInView } from "./dom.ts";
 import { GrammarView } from "./grammar.ts";
 import { HomeView } from "./home.ts";
 import { LearnView } from "./learn.ts";
+import { MaterialsView } from "./materials.ts";
 import { TrainView } from "./train.ts";
 import { WordsView } from "./words.ts";
 
-export type ShellPage = "home" | "learn" | "grammar" | "train" | "words";
+export type ShellPage = "home" | "learn" | "grammar" | "train" | "words" | "materials";
 
 export function isShellPage(value: unknown): value is ShellPage {
-  return value === "home" || value === "learn" || value === "grammar" || value === "train" || value === "words";
+  return value === "home" || value === "learn" || value === "grammar" || value === "train" || value === "words" || value === "materials";
 }
 
 const TABS: { page: ShellPage; label: string; icon: string }[] = [
@@ -56,7 +57,14 @@ export class Shell {
     ]);
     study.addEventListener("click", () => this.navigate("words"));
     this.tabs.set("words", study);
-    nav.append(h("span", { cls: "ew-tabs-spacer" }), study);
+    // Extra materials (textbooks) stay apart from the main sections.
+    const materials = h("button", { cls: "ew-tab ew-tab-study", attr: { type: "button", role: "tab", title: "Материалы" } }, [
+      icon("library"),
+      h("span", { cls: "ew-tab-label", text: "Материалы" }),
+    ]);
+    materials.addEventListener("click", () => this.navigate("materials"));
+    this.tabs.set("materials", materials);
+    nav.append(h("span", { cls: "ew-tabs-spacer" }), study, materials);
 
     this.host = h("div", { cls: "ew-page" });
     this.root = h("div", { cls: "ew-shell" }, [nav, this.host]);
@@ -91,7 +99,9 @@ export class Shell {
             ? new TrainView(this.ctx, intent)
             : page === "words"
               ? new WordsView(this.ctx)
-              : new HomeView(this.ctx);
+              : page === "materials"
+                ? new MaterialsView(this.ctx, intent)
+                : new HomeView(this.ctx);
     this.current.mount(this.host);
     this.root.parentElement?.scrollTo?.({ top: 0 });
     this.onPage(page);

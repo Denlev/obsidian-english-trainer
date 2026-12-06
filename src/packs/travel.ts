@@ -6,7 +6,6 @@ export const travelPack: Pack = {
   title: "Путешествия",
   emoji: "✈️",
   description: "Аэропорт, отель, транспорт, город и ресторан",
-  free: false,
   words: [
     w("itinerary", "aɪˈtɪnərəri", "noun", ["маршрут", "план поездки"],
       [["A detailed plan of a journey.", "Подробный план поездки."]],

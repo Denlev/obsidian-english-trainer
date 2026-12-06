@@ -1,0 +1,63 @@
+{
+  "id": "u1",
+  "number": "1",
+  "title": "Present continuous (I am doing)",
+  "ru": "Как сказать, что действие идёт прямо сейчас.",
+  "rules": [
+    {
+      "label": "A",
+      "title": "Happening now",
+      "ru": "am / is / are + глагол с -ing — действие идёт в момент речи.",
+      "parts": [
+        { "md": "We use **am / is / are + -ing** for something that is happening at the time of speaking.\n\n| | |\n|---|---|\n| I | **am** working |\n| he / she / it | **is** working |\n| we / you / they | **are** working |" },
+        { "img": "img/now.svg", "alt": "A time line with 'now' in the middle", "width": 320 }
+      ]
+    },
+    {
+      "label": "B",
+      "title": "Around now",
+      "ru": "Не обязательно в эту секунду — в нынешний период.",
+      "parts": [{ "md": "- *Kate is learning Spanish this year.*\n- *Are you reading anything interesting at the moment?*" }]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "1.1",
+      "instruction": "Complete the sentences. Use am / is / are + one of these verbs.",
+      "ru": "Вставьте am / is / are и глагол из рамки.",
+      "box": ["build", "cook", "rain", "wait"],
+      "items": [
+        { "type": "gap", "text": "Please be quiet. I ___ for a call.", "answers": [["am waiting", "'m waiting"]], "example": true },
+        { "type": "gap", "text": "Take an umbrella. It ___.", "answers": [["is raining", "'s raining"]] },
+        { "type": "gap", "text": "They ___ a new bridge across the river.", "answers": [["are building", "'re building"]] },
+        { "type": "gap", "text": "Something smells good. What ___ you ___?", "answers": [["are"], ["cooking"]] }
+      ]
+    },
+    {
+      "id": "1.2",
+      "instruction": "Choose the right form.",
+      "ru": "Выберите правильный вариант.",
+      "items": [
+        { "type": "choice", "text": "Listen! The baby ___.", "options": ["cries", "is crying"], "answer": 1 },
+        { "type": "choice", "text": "I ___ to work by bus this week.", "options": ["am going", "go"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "1.3",
+      "instruction": "Write sentences about yourself. What are you doing now?",
+      "ru": "Напишите о себе: что вы делаете сейчас.",
+      "image": "img/now.svg",
+      "items": [
+        { "type": "write", "prompt": "(read / a book?)", "answers": ["I'm reading a book.", "I'm not reading a book."] }
+      ]
+    },
+    {
+      "id": "1.4",
+      "instruction": "Match the beginnings and the endings.",
+      "ru": "Соедините начало и конец.",
+      "items": [
+        { "type": "match", "left": ["Look! It's", "Why are you", "We aren't"], "right": ["watching TV now.", "snowing.", "laughing?"], "answer": [1, 2, 0], "example": [0] }
+      ]
+    }
+  ]
+}

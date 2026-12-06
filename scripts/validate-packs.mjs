@@ -66,7 +66,6 @@ for (const file of files) {
 
   if (pack.id !== id) errors.push(`${file}: id must be "${id}"`);
   for (const f of ["title", "emoji", "description"]) if (typeof pack[f] !== "string" || !pack[f]) errors.push(`${id}: missing ${f}`);
-  if (typeof pack.free !== "boolean") errors.push(`${id}: free must be boolean`);
   if (!Array.isArray(pack.words)) errors.push(`${id}: words must be an array`);
 
   const n = Number(id.split("-")[1]);

@@ -6,7 +6,6 @@ export const programmingPack: Pack = {
   title: "Программирование",
   emoji: "💻",
   description: "Слова из кода, документации, тикетов и созвонов команды",
-  free: false,
   words: [
     w("deploy", "dɪˈplɔɪ", "verb", ["развёртывать", "выкатывать"],
       [["To put new code or an application on a server so people can use it.", "Размещать новый код или приложение на сервере, чтобы им могли пользоваться."]],

@@ -59,9 +59,9 @@ export class GrammarView extends View {
     const topic = intent.topic
       ? ctx.grammar.find((t) => t.id === intent.topic)
       : this.daily
-        ? dailyTopic(ctx.grammar, ctx.data, (t) => ctx.isTopicUnlocked(t)) ?? undefined
+        ? dailyTopic(ctx.grammar, ctx.data) ?? undefined
         : undefined;
-    if (topic && ctx.isTopicUnlocked(topic)) this.screen = { kind: "topic", topic };
+    if (topic) this.screen = { kind: "topic", topic };
   }
 
   render(): void {
@@ -106,7 +106,7 @@ export class GrammarView extends View {
         (!q || `${t.title} ${t.titleEn} ${t.summary}`.toLowerCase().includes(q)),
     );
     const due = dueTopics(all, this.ctx.data.grammar);
-    const next = all.find((t) => levels.has(t.level) && this.ctx.isTopicUnlocked(t) && !this.progress(t.id)?.practicedAt);
+    const next = all.find((t) => levels.has(t.level) && !this.progress(t.id)?.practicedAt);
 
     const search = h("input", { cls: "ew-input ew-search", attr: { type: "search", placeholder: "Поиск темы…", "aria-label": "Поиск темы" } });
     search.value = this.query;
@@ -137,7 +137,6 @@ export class GrammarView extends View {
       ]);
     });
 
-    const locked = all.filter((t) => !this.ctx.isTopicUnlocked(t)).length;
     this.setContent(
       this.listHeader(),
       due.length
@@ -168,16 +167,6 @@ export class GrammarView extends View {
       }),
       h("div", { cls: "ew-gr-filters" }, [search, chips]),
       ...(shown.length ? sections : [h("p", { cls: "ew-muted ew-center", text: "Ничего не найдено." })]),
-      locked
-        ? h("div", { cls: "ew-banner" }, [
-            icon("sparkles"),
-            h("div", { cls: "ew-banner-text" }, [
-              h("strong", { text: "Вся грамматика и все словари — одним платежом" }),
-              h("span", { cls: "ew-muted", text: `Темы A1 бесплатны. Ещё ${locked} ${plural(locked, "тема", "темы", "тем")} A2–C1 в полной версии.` }),
-            ]),
-            button("Открыть", () => this.ctx.showUnlock(), { cls: "ew-btn-primary" }),
-          ])
-        : null,
     );
   }
 
@@ -212,18 +201,17 @@ export class GrammarView extends View {
   }
 
   private topicRow(t: GrammarTopic): HTMLElement {
-    const unlocked = this.ctx.isTopicUnlocked(t);
     const p = this.progress(t.id);
     const st = topicStatus(p);
-    const b = h("button", { cls: `ew-gr-row is-${st} ${unlocked ? "" : "is-locked"}`, attr: { type: "button" } }, [
-      h("span", { cls: "ew-gr-status", attr: { title: { new: "Новая", read: "Прочитана", practiced: "Пройдена", due: "Пора повторить" }[st] } }, [icon(unlocked ? STATUS_ICON[st] : "lock")]),
+    const b = h("button", { cls: `ew-gr-row is-${st}`, attr: { type: "button" } }, [
+      h("span", { cls: "ew-gr-status", attr: { title: { new: "Новая", read: "Прочитана", practiced: "Пройдена", due: "Пора повторить" }[st] } }, [icon(STATUS_ICON[st])]),
       h("span", { cls: "ew-gr-text" }, [
         h("span", { cls: "ew-gr-title" }, [h("span", { text: t.title }), t.titleEn && t.titleEn !== t.title ? h("span", { cls: "ew-gr-en", text: t.titleEn, attr: { lang: "en" } }) : null]),
         inline(t.summary, "ew-gr-summary"),
       ]),
       h("span", { cls: "ew-gr-side ew-small", text: this.statusText(t, p) }),
     ]);
-    b.addEventListener("click", () => (unlocked ? this.go({ kind: "topic", topic: t }) : this.ctx.showUnlock()));
+    b.addEventListener("click", () => this.go({ kind: "topic", topic: t }));
     return b;
   }
 
@@ -279,8 +267,7 @@ export class GrammarView extends View {
   }
 
   private openTopic(t: GrammarTopic): void {
-    if (this.ctx.isTopicUnlocked(t)) this.go({ kind: "topic", topic: t });
-    else this.ctx.showUnlock();
+    this.go({ kind: "topic", topic: t });
   }
 
   /** "Лучший результат 90% · повторение через 3 дн." with the review switch. */

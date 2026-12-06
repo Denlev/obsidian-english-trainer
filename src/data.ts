@@ -1,3 +1,4 @@
+import type { MaterialsProgress } from "./course.ts";
 import type { GrammarProgress } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
 import type { Level } from "./types.ts";
@@ -45,13 +46,6 @@ export interface DayStat {
   grammarNew?: string;
 }
 
-export interface LicenseState {
-  key: string;
-  instanceId: string;
-  valid: boolean;
-  checkedAt: number;
-}
-
 export interface PluginData {
   version: 1;
   initialized: boolean;
@@ -64,13 +58,14 @@ export interface PluginData {
   known: string[];
   /** Activity per local date (YYYY-MM-DD). */
   days: Record<string, DayStat>;
-  license: LicenseState | null;
   /** Words from the user's own tables sent to training (their rows stay in the user's notes). */
   trainOwn: string[];
   /** Known-words count per day (YYYY-MM-DD), for the growth chart. */
   knownHistory: Record<string, number>;
   /** Grammar topics: reading, practice scores and the review schedule. */
   grammar: Record<string, GrammarProgress>;
+  /** Extra materials (textbooks): reading and exercise scores; separate from training. */
+  materials: MaterialsProgress;
 }
 
 export const DEFAULT_STUDY_FILE = "EnglishWords/Таблица слов.md";
@@ -99,10 +94,10 @@ export function defaultData(): PluginData {
     seen: {},
     known: [],
     days: {},
-    license: null,
     knownHistory: {},
     trainOwn: [],
     grammar: {},
+    materials: {},
   };
 }
 
@@ -119,10 +114,10 @@ export function mergeData(raw: unknown): PluginData {
     seen: r.seen ?? {},
     known: r.known ?? [],
     days: r.days ?? {},
-    license: r.license ?? null,
     knownHistory: r.knownHistory ?? {},
     trainOwn: r.trainOwn ?? [],
     grammar: r.grammar ?? {},
+    materials: r.materials ?? {},
   };
 }
 

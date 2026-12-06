@@ -8,13 +8,12 @@ import { Srs } from "../src/srs.ts";
 import type { StudyRow } from "../src/types.ts";
 
 const row = (word: string): StudyRow => ({ word, translations: ["перевод"], explanation: [], examples: [], n: null });
-const open = () => true;
 const now = new Date("2026-12-04T10:00:00Z");
 
 test("daily plan: new user gets new cards, unknown words to find and a grammar topic", () => {
   const data = defaultData();
   const rows = Array.from({ length: 30 }, (_, i) => row(`word${i}`));
-  const plan = dailyPlan({ data, trainRows: rows, studyRows: rows, packs: PACKS, grammar: GRAMMAR, isUnlocked: open, now });
+  const plan = dailyPlan({ data, trainRows: rows, studyRows: rows, packs: PACKS, grammar: GRAMMAR, now });
   assert.equal(plan.reviews, 0);
   assert.equal(plan.fresh, data.settings.dailyNewLimit);
   assert.equal(plan.toFind, 10);
@@ -30,15 +29,15 @@ test("step 2 counts unknown words only and stops at the question limit", () => {
   data.settings.dailyGrammar = "off";
   const key = dayKey(now);
   data.days[key] = { reviewed: 0, correct: 0, newWords: 0, added: 0, quizzed: 30, found: 4 };
-  let plan = dailyPlan({ data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, isUnlocked: open, now });
+  let plan = dailyPlan({ data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, now });
   assert.equal(plan.toFind, 6);
   assert.equal(plan.wordsDone, false);
   data.days[key].found = 10;
-  plan = dailyPlan({ data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, isUnlocked: open, now });
+  plan = dailyPlan({ data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, now });
   assert.equal(plan.wordsDone, true);
   assert.equal(plan.done, true);
   data.days[key] = { reviewed: 0, correct: 0, newWords: 0, added: 0, quizzed: DAILY_MAX_QUESTIONS, found: 1 };
-  plan = dailyPlan({ data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, isUnlocked: open, now });
+  plan = dailyPlan({ data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, now });
   assert.equal(plan.wordsDone, true);
 });
 
@@ -47,7 +46,7 @@ test("grammar step: every other day, the chosen topic, done after practice", () 
   const yesterday = new Date(now.getTime() - 86400000);
   data.days[dayKey(yesterday)] = { reviewed: 5, correct: 5, newWords: 0, added: 0, grammarNew: GRAMMAR[0].id };
   data.grammar[GRAMMAR[0].id] = { review: true, practicedAt: yesterday.toISOString() };
-  const input = { data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, isUnlocked: open, now };
+  const input = { data, trainRows: [], studyRows: [], packs: PACKS, grammar: GRAMMAR, now };
   assert.equal(dailyPlan(input).grammarStep, false);
   data.settings.dailyGrammar = "daily";
   data.settings.dailyTopic = GRAMMAR[3].id;
@@ -68,15 +67,16 @@ test("daily plan: due reviews are counted", async () => {
   data.cards["alpha"] = { ...srs.review(undefined, "good", past), dueAt: new Date(now.getTime() - 1000).toISOString() };
   data.cards["beta"] = srs.review(undefined, "good", now);
   const rows = [row("alpha"), row("beta")];
-  const plan = dailyPlan({ data, trainRows: rows, studyRows: rows, packs: [], grammar: [], isUnlocked: open, now });
+  const plan = dailyPlan({ data, trainRows: rows, studyRows: rows, packs: [], grammar: [], now });
   assert.equal(plan.reviews, 1);
   assert.equal(plan.fresh, 0);
   assert.equal(plan.reviewDone, false);
 });
 
-test("daily pack: keeps the chosen dictionary, skips locked ones", () => {
+test("daily pack: keeps the chosen dictionary, skips one with no words left", () => {
   const data = defaultData();
   data.settings.dailyPack = PACKS[1].id;
-  assert.equal(dailyPack(PACKS, data, new Set(), open)?.id, PACKS[1].id);
-  assert.equal(dailyPack(PACKS, data, new Set(), (p) => p.id !== PACKS[1].id)?.id, PACKS[0].id);
+  assert.equal(dailyPack(PACKS, data, new Set())?.id, PACKS[1].id);
+  data.known = PACKS[1].words.map((w) => w.word.toLowerCase());
+  assert.equal(dailyPack(PACKS, data, new Set())?.id, PACKS[0].id);
 });

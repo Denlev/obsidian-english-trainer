@@ -107,7 +107,6 @@ export class LearnView extends View {
     const rows = await this.ctx.readStudyRows();
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     this.own = await this.ctx.readOwnPacks();
-    const locked = this.ctx.packs.filter((p) => !this.ctx.isUnlocked(p));
     const sections = this.packSections();
     const ownCards = this.own.length
       ? this.own.map((pack) => this.topicCard(pack))
@@ -154,16 +153,6 @@ export class LearnView extends View {
       ]),
       h("div", { cls: "ew-topic-grid" }, ownCards),
       ...sections,
-      locked.length
-        ? h("div", { cls: "ew-banner" }, [
-            icon("sparkles"),
-            h("div", { cls: "ew-banner-text" }, [
-              h("strong", { text: "Все словари — одним платежом" }),
-              h("span", { cls: "ew-muted", text: `${locked.map((p) => p.title).join(", ")} и новые темы в будущих версиях.` }),
-            ]),
-            button("Открыть", () => this.ctx.showUnlock(), { cls: "ew-btn-primary" }),
-          ])
-        : "",
     );
     update();
   }
@@ -171,8 +160,8 @@ export class LearnView extends View {
   // ---------- word search ----------
 
   private searchResults(): HTMLElement[] {
-    // The user's tables first, then open dictionaries, then the rest: a word shows from the first one.
-    const packs = [...this.own, ...this.ctx.packs.filter((p) => this.ctx.isUnlocked(p)), ...this.ctx.packs.filter((p) => !this.ctx.isUnlocked(p))];
+    // The user's tables first, then the dictionaries: a word shows from the first one.
+    const packs = [...this.own, ...this.ctx.packs];
     const found = searchWords(packs, this.query);
     if (!found.length) return [h("div", { cls: "ew-empty ew-muted", text: "Такого слова нет в словарях" })];
     return found.map((f) => this.foundCard(f));
@@ -181,7 +170,6 @@ export class LearnView extends View {
   /** A found word: translation, meaning, example and a button to study it. */
   private foundCard(f: Found): HTMLElement {
     const { entry, pack } = f;
-    const unlocked = this.ctx.isUnlocked(pack);
     const ex = entry.examples[0];
     const meaning = entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ");
     const foot = h("div", { cls: "ew-find-foot" });
@@ -195,8 +183,8 @@ export class LearnView extends View {
         posLabel(entry.pos) ? h("span", { cls: "ew-chip", text: posLabel(entry.pos) }) : null,
       ]),
       h("div", { cls: "ew-find-tr", text: entry.translations.join(", ") }),
-      unlocked && meaning ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null,
-      unlocked && ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null,
+      meaning ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null,
+      ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null,
       foot,
     ]);
     const fill = () => {
@@ -205,7 +193,6 @@ export class LearnView extends View {
       const source = h("span", { cls: "ew-muted ew-small", text: `${pack.emoji} ${pack.title}` });
       let action: HTMLElement;
       if (inStudy) action = h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: pack.own ? "В тренировке" : "В таблице слов" })]);
-      else if (!unlocked) action = button("Полная версия", () => this.ctx.showUnlock(), { cls: "ew-btn-ghost", icon: "lock" });
       else
         action = button("Добавить для изучения", async () => {
           (action as HTMLButtonElement).disabled = true;
@@ -266,16 +253,14 @@ export class LearnView extends View {
   }
 
   private topicCard(pack: Pack): HTMLButtonElement {
-    const unlocked = this.ctx.isUnlocked(pack);
     const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
     const known = new Set(this.ctx.data.known);
     const words = byLevels(pack.words, this.ctx.data.settings.levels);
     const done = words.filter((w) => this.isDone(pack, w.word, seen, known)).length;
     const empty = words.length === 0;
-    const card = h("button", { cls: `ew-topic ${unlocked ? "" : "is-locked"} ${empty ? "is-empty" : ""}`, attr: { type: "button" } }, [
+    const card = h("button", { cls: `ew-topic ${empty ? "is-empty" : ""}`, attr: { type: "button" } }, [
       h("div", { cls: "ew-topic-head" }, [
         h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
-        unlocked ? null : h("span", { cls: "ew-chip ew-chip-lock" }, [icon("lock"), h("span", { text: "Полная версия" })]),
       ]),
       h("div", { cls: "ew-topic-title", text: pack.title }),
       h("div", { cls: "ew-topic-desc", text: pack.own ? `${pack.words.length} ${plural(pack.words.length, "слово", "слова", "слов")} из вашей заметки` : pack.description }),
@@ -285,7 +270,7 @@ export class LearnView extends View {
       ]),
     ]);
     if (empty) card.disabled = true;
-    card.addEventListener("click", () => (unlocked ? void this.start(pack) : this.ctx.showUnlock()));
+    card.addEventListener("click", () => void this.start(pack));
     return card;
   }
 

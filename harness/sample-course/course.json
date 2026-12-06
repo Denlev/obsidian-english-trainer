@@ -1,0 +1,20 @@
+{
+  "id": "sample",
+  "title": "Sample course",
+  "subtitle": "Demo for the harness",
+  "description": "Короткий пример курса: формат юнитов, правила и упражнения всех типов.",
+  "sections": [
+    {
+      "title": "Present",
+      "ru": "Настоящее время",
+      "units": [
+        { "id": "u1", "number": "1", "title": "Present continuous (I am doing)", "ru": "Действие прямо сейчас", "ready": true },
+        { "id": "u2", "number": "2", "title": "Present simple (I do)", "ru": "Привычки и факты" }
+      ]
+    },
+    {
+      "title": "Appendix",
+      "units": [{ "id": "app1", "number": "App. 1", "title": "Spelling", "ru": "Правописание окончаний" }]
+    }
+  ]
+}

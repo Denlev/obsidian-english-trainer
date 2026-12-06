@@ -1,9 +1,9 @@
-import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, Modal, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
+import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
 import { GRAMMAR } from "./grammar-data.ts";
-import { activateLicense, deactivateLicense, LICENSE_CONFIG, purchaseConfigured, REVALIDATE_MS, validateLicense } from "./license.ts";
 import { rowsToPack } from "./own.ts";
 import { PACKS } from "./packs/index.ts";
 import { Srs, type StoredCard } from "./srs.ts";
@@ -88,6 +88,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.addCommand({ id: "open-grammar", name: "Грамматика", callback: () => this.open("grammar") });
     this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
     this.addCommand({ id: "open-study", name: "Таблица слов", callback: () => this.open("words") });
+    this.addCommand({ id: "open-materials", name: "Материалы", callback: () => this.open("materials") });
     this.addCommand({ id: "open-study-file", name: "Таблица слов: открыть заметку", callback: () => this.open("study") });
     this.addSettingTab(new SettingsTab(this.app, this));
 
@@ -122,7 +123,6 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
         await this.saveNow();
         await this.activateView("home");
       }
-      void this.revalidateLicense();
     });
   }
 
@@ -142,7 +142,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     if (!leaf) {
       leaf = workspace.getLeaf("tab");
       await leaf.setViewState({ type: VIEW_TYPE, active: true, state: { page } });
-      if (intent.daily || intent.words) (leaf.view as EnglishWordsView).navigate(page, intent);
+      if (intent.daily || intent.words || intent.course) (leaf.view as EnglishWordsView).navigate(page, intent);
     } else {
       (leaf.view as EnglishWordsView).navigate(page, intent);
     }
@@ -180,14 +180,6 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   // ---------- Ctx ----------
 
-  isUnlocked(pack: Pack): boolean {
-    return pack.free || !!this.data.license?.valid;
-  }
-
-  isTopicUnlocked(topic: GrammarTopic): boolean {
-    return topic.level === "A1" || !!this.data.license?.valid;
-  }
-
   async renderMarkdown(markdown: string, el: HTMLElement): Promise<() => void> {
     const component = new Component();
     component.load();
@@ -216,6 +208,40 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   /** The word table plus the user's own tables; a word listed twice is kept once (first wins). */
+  // ---------- materials ----------
+
+  private materialsDir(): string {
+    return normalizePath(`${this.manifest.dir ?? `${this.app.vault.configDir}/plugins/${this.manifest.id}`}/materials`);
+  }
+
+  async listCourses(): Promise<CourseInfo[]> {
+    const adapter = this.app.vault.adapter;
+    const root = this.materialsDir();
+    if (!(await adapter.exists(root))) return [];
+    const courses: CourseInfo[] = [];
+    for (const folder of (await adapter.list(root)).folders) {
+      try {
+        const course = JSON.parse(await adapter.read(`${folder}/course.json`)) as CourseInfo;
+        if (course?.id && Array.isArray(course.sections)) courses.push(course);
+      } catch {
+        // Not a course folder or a broken file: skip it.
+      }
+    }
+    return courses.sort((x, y) => x.title.localeCompare(y.title));
+  }
+
+  async readCourseUnit(courseId: string, unitId: string): Promise<CourseUnit | null> {
+    try {
+      return JSON.parse(await this.app.vault.adapter.read(`${this.materialsDir()}/${courseId}/units/${unitId}.json`)) as CourseUnit;
+    } catch {
+      return null;
+    }
+  }
+
+  courseFileUrl(courseId: string, path: string): string {
+    return this.app.vault.adapter.getResourcePath(normalizePath(`${this.materialsDir()}/${courseId}/${path}`));
+  }
+
   async readStudyRows(): Promise<StudyRow[]> {
     const rows: StudyRow[] = [];
     const seen = new Set<string>();
@@ -377,10 +403,6 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     setting.openTabById(this.manifest.id);
   }
 
-  showUnlock(): void {
-    new UnlockModal(this.app, this).open();
-  }
-
   notice(message: string): void {
     new Notice(message);
   }
@@ -415,85 +437,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.emit();
   }
 
-  // ---------- license ----------
 
-  async activate(key: string): Promise<{ ok: boolean; message: string }> {
-    const res = await activateLicense(key, `Obsidian · ${this.app.vault.getName()}`);
-    if (res.ok) {
-      this.data.license = { key: key.trim(), instanceId: res.instanceId ?? "", valid: true, checkedAt: Date.now() };
-      await this.saveNow();
-    }
-    return res;
-  }
-
-  async deactivate(): Promise<void> {
-    const lic = this.data.license;
-    if (lic) await deactivateLicense(lic.key, lic.instanceId);
-    this.data.license = null;
-    await this.saveNow();
-  }
-
-  private async revalidateLicense(): Promise<void> {
-    const lic = this.data.license;
-    if (!lic || Date.now() - lic.checkedAt < REVALIDATE_MS) return;
-    const valid = await validateLicense(lic.key, lic.instanceId);
-    if (valid === null) return; // offline: keep access
-    lic.valid = valid;
-    lic.checkedAt = Date.now();
-    await this.saveNow();
-  }
-}
-
-class UnlockModal extends Modal {
-  private plugin: EnglishWordsPlugin;
-  constructor(app: App, plugin: EnglishWordsPlugin) {
-    super(app);
-    this.plugin = plugin;
-  }
-
-  onOpen(): void {
-    const { contentEl } = this;
-    contentEl.addClass("ew-root", "ew-unlock");
-    this.titleEl.setText("Все словари English Words");
-    const locked = this.plugin.packs.filter((p) => !p.free);
-    contentEl.createEl("p", { cls: "ew-muted", text: "Один платёж — все темы навсегда, включая новые в будущих версиях. Без подписки." });
-    const list = contentEl.createDiv({ cls: "ew-unlock-list" });
-    for (const p of locked) {
-      const row = list.createDiv({ cls: "ew-unlock-item" });
-      row.createSpan({ cls: "ew-topic-emoji", text: p.emoji });
-      row.createSpan({ text: p.title });
-      row.createSpan({ cls: "ew-muted ew-small", text: `${p.words.length} слов` });
-    }
-    if (this.plugin.data.license?.valid) {
-      contentEl.createEl("p", { cls: "ew-strong", text: "Полная версия уже активна. Спасибо за поддержку!" });
-      return;
-    }
-    if (purchaseConfigured()) {
-      const buy = contentEl.createEl("a", { cls: "ew-btn ew-btn-primary ew-btn-lg", text: "Купить полную версию", href: LICENSE_CONFIG.buyUrl });
-      buy.setAttr("target", "_blank");
-    } else {
-      contentEl.createEl("p", { cls: "ew-hint", text: "Покупка скоро будет доступна." });
-    }
-    const form = contentEl.createDiv({ cls: "ew-type-row" });
-    const input = form.createEl("input", { cls: "ew-input", attr: { type: "text", placeholder: "Лицензионный ключ", "aria-label": "Лицензионный ключ" } });
-    const btn = form.createEl("button", { cls: "ew-btn ew-btn-secondary", text: "Активировать" });
-    const msg = contentEl.createEl("p", { cls: "ew-small" });
-    const submit = async () => {
-      btn.disabled = true;
-      msg.setText("Проверяем ключ…");
-      const res = await this.plugin.activate(input.value);
-      btn.disabled = false;
-      msg.setText(res.message);
-      msg.toggleClass("ew-text-wrong", !res.ok);
-      if (res.ok) window.setTimeout(() => this.close(), 900);
-    };
-    btn.addEventListener("click", () => void submit());
-    input.addEventListener("keydown", (e) => e.key === "Enter" && void submit());
-  }
-
-  onClose(): void {
-    this.contentEl.empty();
-  }
 }
 
 /** Picks a Markdown note to use as a word table. */
@@ -656,23 +600,6 @@ class SettingsTab extends PluginSettingTab {
         s.ttsRate = v;
         this.plugin.save();
       }));
-
-    new Setting(containerEl).setName("Полная версия").setHeading();
-    const lic = this.plugin.data.license;
-    if (lic?.valid) {
-      new Setting(containerEl)
-        .setName("Активна")
-        .setDesc(`Ключ ${lic.key.slice(0, 4)}…${lic.key.slice(-4)}`)
-        .addButton((b) => b.setButtonText("Отвязать от этого устройства").onClick(async () => {
-          await this.plugin.deactivate();
-          this.display();
-        }));
-    } else {
-      new Setting(containerEl)
-        .setName("Открыть все словари")
-        .setDesc("Один платёж, без подписки. Для проверки ключа нужен интернет.")
-        .addButton((b) => b.setCta().setButtonText("Ввести ключ").onClick(() => this.plugin.showUnlock()));
-    }
 
     new Setting(containerEl).setName("Данные").setHeading();
     new Setting(containerEl)

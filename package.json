@@ -16,6 +16,7 @@
     "install-vault": "npm run build && node scripts/install.mjs",
     "grammar": "node scripts/validate-grammar.mjs --partial --write --quiet",
     "validate:grammar": "node scripts/validate-grammar.mjs",
+    "validate:course": "node --experimental-strip-types scripts/validate-course.ts",
     "phrasal": "node scripts/build-phrasal.mjs"
   },
   "license": "UNLICENSED",

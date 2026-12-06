@@ -6,7 +6,6 @@ export const topPack: Pack = {
   title: "Подборка B1–B2",
   emoji: "⭐",
   description: "50 полезных слов уровня B1–B2 для старта",
-  free: true,
   words: [
     w("achieve", "əˈtʃiːv", "verb", ["достигать", "добиваться"],
       [["To succeed in doing or getting something after a lot of effort.", "Добиться чего-то после больших усилий."]],

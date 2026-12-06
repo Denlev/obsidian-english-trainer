@@ -1,0 +1,260 @@
+/**
+ * Extra materials: textbooks turned into courses (units with rules and exercises).
+ * A course is a folder of JSON files and pictures inside the plugin folder, not part of the
+ * plugin build: materials/<course>/course.json, units/<unit>.json, img/*.
+ * Progress lives in data.materials and never goes into training or the daily lesson.
+ */
+
+export interface CourseInfo {
+  id: string;
+  title: string;
+  subtitle?: string;
+  /** A line in Russian about what the course is. */
+  description?: string;
+  /** Picture for the course card, relative to the course folder. */
+  cover?: string;
+  sections: CourseSection[];
+}
+
+export interface CourseSection {
+  title: string;
+  ru?: string;
+  units: CourseUnitRef[];
+}
+
+export interface CourseUnitRef {
+  id: string;
+  /** Number as printed in the book, e.g. "1" or "App. 2". */
+  number: string;
+  title: string;
+  ru?: string;
+  /** "ready" units have a file in units/; the rest are listed but not converted yet. */
+  ready?: boolean;
+}
+
+export interface CourseUnit {
+  id: string;
+  number: string;
+  title: string;
+  /** What the unit is about, in Russian, 1–2 sentences. */
+  ru?: string;
+  rules: RuleBlock[];
+  exercises: CourseExercise[];
+}
+
+/** A rules section of a unit (A, B, C… in the book). */
+export interface RuleBlock {
+  label?: string;
+  title?: string;
+  /** 1–2 sentences in Russian: what this part says. */
+  ru?: string;
+  /** Text and pictures in book order. Markdown without images. */
+  parts: RulePart[];
+}
+
+export type RulePart = { md: string } | { img: string; alt?: string; width?: number };
+
+export interface CourseExercise {
+  id: string;
+  /** The book's instruction, in English. */
+  instruction: string;
+  /** The instruction in Russian. */
+  ru?: string;
+  /** Words to choose from, a picture or a text shared by all items. */
+  box?: string[];
+  image?: string;
+  text?: string;
+  items: CourseItem[];
+}
+
+/**
+ * Exercise items. `example: true` is the book's worked example: shown filled in, not asked.
+ * Typed answers are checked against the key; when they differ, the key is shown and the user
+ * can still count their own answer as right (keys don't list every correct variant).
+ */
+export type CourseItem =
+  /** `text` has one "___" per gap; answers[i] are the accepted variants for gap i. */
+  | { type: "gap"; text: string; answers: string[][]; hint?: string; image?: string; example?: boolean }
+  | { type: "choice"; text: string; options: string[]; answer: number; image?: string; example?: boolean }
+  /** A free sentence: `prompt` is what to write about, answers are the key's variants. */
+  | { type: "write"; prompt: string; answers: string[]; image?: string; example?: boolean }
+  /** Match left to right: answer[i] is the index in `right` for left[i]. */
+  | { type: "match"; left: string[]; right: string[]; answer: number[]; example?: number[] };
+
+export interface ExerciseResult {
+  correct: number;
+  total: number;
+  at: string;
+}
+
+export interface UnitProgress {
+  readAt?: string;
+  /** Number of exercises in the unit, saved when it is opened: tells when the unit is finished. */
+  exCount?: number;
+  /** Best result per exercise id. */
+  ex?: Record<string, ExerciseResult>;
+}
+
+/** Progress per course, per unit. */
+export type MaterialsProgress = Record<string, Record<string, UnitProgress>>;
+
+export const GAP = "___";
+
+/** Lower case, one kind of apostrophe and dash, single spaces, no final punctuation. */
+export function normalizeAnswer(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/[’‘`´]/g, "'")
+    .replace(/[–—]/g, "-")
+    .replace(/\s+/g, " ")
+    .replace(/[\s"“”.!?,;:]+$/g, "")
+    .replace(/^[\s"“”]+/g, "")
+    .trim();
+}
+
+export function answerMatches(typed: string, variants: string[]): boolean {
+  const t = normalizeAnswer(typed);
+  return t.length > 0 && variants.some((v) => normalizeAnswer(v) === t);
+}
+
+/** Items that are asked (examples are shown filled in). A match counts each pair. */
+export function askedCount(ex: CourseExercise): number {
+  let n = 0;
+  for (const it of ex.items) {
+    if (it.type === "match") n += it.left.length - (it.example?.length ?? 0);
+    else if (!it.example) n += it.type === "gap" ? it.answers.length : 1;
+  }
+  return n;
+}
+
+export function unitScore(unit: CourseUnit, p: UnitProgress | undefined): { done: number; total: number; correct: number; asked: number } {
+  let correct = 0;
+  let asked = 0;
+  let done = 0;
+  for (const ex of unit.exercises) {
+    const r = p?.ex?.[ex.id];
+    if (!r) continue;
+    done++;
+    correct += r.correct;
+    asked += r.total;
+  }
+  return { done, total: unit.exercises.length, correct, asked };
+}
+
+export function recordExercise(progress: MaterialsProgress, courseId: string, unitId: string, exId: string, correct: number, total: number, now = new Date()): ExerciseResult {
+  const unit = ((progress[courseId] ??= {})[unitId] ??= {});
+  const ex = (unit.ex ??= {});
+  const prev = ex[exId];
+  const next = { correct, total, at: now.toISOString() };
+  // Keep the best score; a later equal score updates the date.
+  if (!prev || correct / Math.max(1, total) >= prev.correct / Math.max(1, prev.total)) ex[exId] = next;
+  return ex[exId];
+}
+
+/**
+ * Checks a unit file. `hasFile` tells whether a path relative to the course folder exists.
+ * Returns readable problems; an empty list means the unit is fine.
+ */
+export function validateUnit(u: unknown, hasFile: (path: string) => boolean): string[] {
+  const errs: string[] = [];
+  const err = (where: string, msg: string) => errs.push(`${where}: ${msg}`);
+  const str = (v: unknown) => typeof v === "string" && v.trim().length > 0;
+  const img = (where: string, path: unknown) => {
+    if (!str(path)) return err(where, "image path must be a string");
+    if (/^[/\\]|\.\.|^[a-z]+:/i.test(path as string)) return err(where, `image path must be relative to the course folder: ${path}`);
+    if (!hasFile(path as string)) err(where, `missing image file ${path}`);
+  };
+  if (!u || typeof u !== "object") return ["unit: not an object"];
+  const unit = u as CourseUnit;
+  if (!str(unit.id)) err("unit", "id is required");
+  if (!str(unit.number)) err("unit", "number must be a non-empty string");
+  if (!str(unit.title)) err("unit", "title is required");
+  if (!Array.isArray(unit.rules) || unit.rules.length === 0) err("unit", "rules: at least one block");
+  else
+    unit.rules.forEach((b, i) => {
+      const w = `rules[${i}]`;
+      if (!Array.isArray(b.parts) || b.parts.length === 0) return err(w, "parts: at least one");
+      b.parts.forEach((p, j) => {
+        if ("md" in p) {
+          if (!str(p.md)) err(`${w}.parts[${j}]`, "md is empty");
+          if (/!\[[^\]]*\]\(|<img/i.test(p.md)) err(`${w}.parts[${j}]`, "put pictures in {img} parts, not in Markdown");
+          if (/[\w)]\*\*['’]/.test(p.md)) err(`${w}.parts[${j}]`, "bold must not start inside a word (She**’s x** shows raw asterisks): bold the whole form");
+        } else if ("img" in p) img(`${w}.parts[${j}]`, p.img);
+        else err(`${w}.parts[${j}]`, "a part is {md} or {img}");
+      });
+    });
+  if (!Array.isArray(unit.exercises) || unit.exercises.length === 0) err("unit", "exercises: at least one");
+  else {
+    const ids = new Set<string>();
+    unit.exercises.forEach((ex, i) => {
+      const w = `exercises[${i}] ${ex?.id ?? ""}`.trim();
+      if (!str(ex.id)) err(w, "id is required");
+      else if (ids.has(ex.id)) err(w, "duplicate id");
+      else ids.add(ex.id);
+      if (!str(ex.instruction)) err(w, "instruction is required");
+      if (ex.image !== undefined) img(w, ex.image);
+      if (ex.box !== undefined && (!Array.isArray(ex.box) || !ex.box.every(str))) err(w, "box must be a list of strings");
+      if (!Array.isArray(ex.items) || ex.items.length === 0) return err(w, "items: at least one");
+      ex.items.forEach((it, j) => {
+        const iw = `${w} items[${j}]`;
+        if ("image" in it && it.image !== undefined) img(iw, it.image);
+        switch (it.type) {
+          case "gap": {
+            const gaps = (it.text ?? "").split(GAP).length - 1;
+            if (gaps < 1) err(iw, `text needs at least one ${GAP}`);
+            if (!Array.isArray(it.answers) || it.answers.length !== gaps) err(iw, `answers must have one list per gap (${gaps})`);
+            else it.answers.forEach((a, k) => (!Array.isArray(a) || a.length === 0 || !a.every(str)) && err(iw, `answers[${k}] must be a non-empty list of strings`));
+            break;
+          }
+          case "choice":
+            if (!str(it.text)) err(iw, "text is required");
+            if (!Array.isArray(it.options) || it.options.length < 2 || !it.options.every(str)) err(iw, "options: 2 or more strings");
+            else if (!Number.isInteger(it.answer) || it.answer < 0 || it.answer >= it.options.length) err(iw, "answer must be an option index");
+            break;
+          case "write":
+            if (!str(it.prompt)) err(iw, "prompt is required");
+            if (!Array.isArray(it.answers) || it.answers.length === 0 || !it.answers.every(str)) err(iw, "answers: at least one string from the key");
+            break;
+          case "match": {
+            const okList = (l: unknown) => Array.isArray(l) && l.length > 0 && l.every(str);
+            if (!okList(it.left) || !okList(it.right)) err(iw, "left and right: non-empty lists of strings");
+            else if (!Array.isArray(it.answer) || it.answer.length !== it.left.length || !it.answer.every((a) => Number.isInteger(a) && a >= 0 && a < it.right.length))
+              err(iw, "answer: one right index per left item");
+            if (it.example !== undefined && (!Array.isArray(it.example) || !it.example.every((k) => Number.isInteger(k) && k >= 0 && k < (it.left?.length ?? 0))))
+              err(iw, "example: indexes of left items shown as solved");
+            break;
+          }
+          default:
+            err(iw, `unknown type ${(it as { type?: string }).type}`);
+        }
+      });
+      if (askedCount(ex) === 0) err(w, "nothing to answer: every item is an example");
+    });
+  }
+  return errs;
+}
+
+/** Checks course.json: sections list units with unique ids; ready units need a file. */
+export function validateCourse(c: unknown, hasUnit: (id: string) => boolean, hasFile: (path: string) => boolean): string[] {
+  const errs: string[] = [];
+  if (!c || typeof c !== "object") return ["course: not an object"];
+  const course = c as CourseInfo;
+  if (!course.id || !course.title) errs.push("course: id and title are required");
+  if (course.cover && !hasFile(course.cover)) errs.push(`course: missing cover ${course.cover}`);
+  if (!Array.isArray(course.sections) || course.sections.length === 0) return [...errs, "course: sections are required"];
+  const seen = new Set<string>();
+  for (const s of course.sections) {
+    if (!s.title || !Array.isArray(s.units)) {
+      errs.push("section: title and units are required");
+      continue;
+    }
+    for (const u of s.units) {
+      if (!u.id || !u.number || !u.title) errs.push(`section ${s.title}: unit needs id, number and title`);
+      if (seen.has(u.id)) errs.push(`unit ${u.id}: listed twice`);
+      seen.add(u.id);
+      if (u.ready && !hasUnit(u.id)) errs.push(`unit ${u.id}: marked ready but units/${u.id}.json is missing`);
+      if (!u.ready && hasUnit(u.id)) errs.push(`unit ${u.id}: has a file but is not marked ready`);
+    }
+  }
+  return errs;
+}

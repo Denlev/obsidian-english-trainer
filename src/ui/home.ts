@@ -34,7 +34,7 @@ export class HomeView extends View {
     for (const r of rows) counts[wordStatus(data.cards[rowKey(r)])]++;
     const days = streak(data, now);
     const acc = accuracy(data, 7, now);
-    const plan = dailyPlan({ data, trainRows: rows, studyRows, packs: [...this.ctx.packs, ...own], grammar: this.ctx.grammar, isUnlocked: (p) => this.ctx.isUnlocked(p), isTopicUnlocked: (t) => this.ctx.isTopicUnlocked(t), now });
+    const plan = dailyPlan({ data, trainRows: rows, studyRows, packs: [...this.ctx.packs, ...own], grammar: this.ctx.grammar, now });
     const vocab = countKnown({ packs: this.ctx.packs, seen: data.seen, known: data.known, cards: data.cards, rows });
 
     this.setContent(
@@ -55,6 +55,7 @@ export class HomeView extends View {
         this.grammarNav(now),
         this.navItem("words", "table", "Таблица слов", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в тренировке`),
         this.navItem("train", "dumbbell", "Тренировка", plan.reviews ? `${plan.reviews} ${plural(plan.reviews, "карточка", "карточки", "карточек")} к повторению` : "Повторения на сегодня нет", plan.reviews),
+        this.navItem("materials", "library", "Материалы", "Учебники: правила и упражнения"),
       ]),
       this.details([
         h("section", { cls: "ew-card" }, [
@@ -371,9 +372,6 @@ export class HomeView extends View {
           h("span", { text: "Темы" }),
           h("button", { cls: "ew-levels-link", text: `· ${levelsLabel(this.ctx.data.settings.levels)}`, attr: { type: "button", title: "Выбрать уровень слов" }, on: { click: () => this.ctx.open("learn") } }),
         ]),
-        this.ctx.packs.some((p) => !this.ctx.isUnlocked(p))
-          ? button("Открыть все словари", () => this.ctx.showUnlock(), { cls: "ew-btn-ghost ew-btn-sm", icon: "lock-open" })
-          : h("span", { cls: "ew-chip ew-chip-ok" }, [icon("badge-check"), h("span", { text: "Полная версия" })]),
       ]),
       h("div", { cls: "ew-topic-list" }, [...own, ...this.ctx.packs].map((pack) => {
         const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
@@ -382,16 +380,15 @@ export class HomeView extends View {
           const k = normalizeWord(w.word);
           return seen.has(k) || known.has(k) || (!pack.own && inStudy.has(k));
         }).length;
-        const unlocked = this.ctx.isUnlocked(pack);
         const rowEl = h("button", { cls: "ew-topic-row", attr: { type: "button" } }, [
           h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
           h("span", { cls: "ew-topic-row-main" }, [
-            h("span", { cls: "ew-topic-row-title" }, [h("span", { text: pack.title }), unlocked ? null : icon("lock", "ew-icon ew-muted")]),
+            h("span", { cls: "ew-topic-row-title" }, [h("span", { text: pack.title })]),
             progressBar(done, words.length),
           ]),
           h("span", { cls: "ew-muted ew-small ew-nowrap", text: `${done} / ${words.length}` }),
         ]);
-        rowEl.addEventListener("click", () => (unlocked ? this.ctx.open("learn") : this.ctx.showUnlock()));
+        rowEl.addEventListener("click", () => this.ctx.open("learn"));
         return rowEl;
       })),
     ]);

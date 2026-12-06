@@ -1,5 +1,5 @@
 import esbuild from "esbuild";
-import { copyFileSync, mkdirSync } from "node:fs";
+import { copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url));
@@ -16,4 +16,10 @@ await esbuild.build({
 });
 copyFileSync(here("../styles.css"), here("./dist/styles.css"));
 copyFileSync(here("./index.html"), here("./dist/index.html"));
+// Courses: the sample course from the repo, plus any course folders already put into dist/materials
+// by hand (book content is never in git). index.json lists the folders.
+const mat = here("./dist/materials");
+cpSync(here("./sample-course"), `${mat}/sample`, { recursive: true });
+const ids = readdirSync(mat, { withFileTypes: true }).filter((d) => d.isDirectory() && existsSync(`${mat}/${d.name}/course.json`)).map((d) => d.name);
+writeFileSync(`${mat}/index.json`, JSON.stringify(ids));
 console.log("harness built");

@@ -14,11 +14,10 @@ How grammar is remembered: the plugin uses the methods with the strongest eviden
 
 The window follows your theme (light/dark, any accent colour). Pronunciation uses your system's text-to-speech and works offline.
 
-## Pricing and disclosures
+## Disclosures
 
-- **Payment is required for full access.** The "Popular words" topic, Топ 1–500, "Ещё слова A1–A2", the first 50 phrasal verbs and A1 grammar are free. A one-time purchase (no subscription) unlocks all other topics and all grammar, including topics added in later versions.
-- **Network use:** only to activate and re-check a license key with Lemon Squeezy (`api.lemonsqueezy.com`), at most once a week. Nothing else is sent. If the server can't be reached, an activated license keeps working.
-- No telemetry, no ads, no account.
+- Free and personal: every dictionary and every grammar topic is open, there is no paid version.
+- **No network use.** Nothing is sent anywhere: no telemetry, no ads, no account.
 
 ## Files and data
 
@@ -31,7 +30,7 @@ The only note the plugin creates is `EnglishWords/Таблица слов.md` (p
 ```bash
 npm install
 npm run dev        # watch build to main.js
-npm run build:dev  # one-off dev build (accepts the test key DEV-UNLOCK)
+npm run build:dev  # one-off dev build
 npm run build      # production build
 npm test           # logic tests: table parsing, quiz options, FSRS, streaks, grammar
 npm run validate:grammar  # checks every grammar topic (build merges valid ones into data/grammar.json)
@@ -39,8 +38,6 @@ npm run harness    # builds harness/dist: the real views in a browser with a stu
 ```
 
 Copy `main.js`, `manifest.json` and `styles.css` to `<vault>/.obsidian/plugins/english-words-trainer/`.
-
-Before selling: create the product in Lemon Squeezy and fill `LICENSE_CONFIG` in `src/license.ts` (store id, product id, checkout URL).
 
 ## Word data
 
