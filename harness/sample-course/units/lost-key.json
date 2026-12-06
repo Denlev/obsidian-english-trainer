@@ -1,0 +1,42 @@
+{
+  "id": "lost-key",
+  "number": "3",
+  "title": "The Key at the Window",
+  "kind": "story",
+  "ru": "Под окном закрытого музея Лена находит улику.",
+  "glossary": [
+    { "word": "foghorn", "en": "A loud signal that warns ships in fog.", "ru": "туманный гудок" },
+    { "word": "windowsill", "en": "The flat ledge at the bottom of a window.", "ru": "подоконник" },
+    { "word": "drainpipe", "en": "A pipe that carries rainwater down from a roof." }
+  ],
+  "rules": [
+    {
+      "title": "The empty case",
+      "parts": [
+        { "md": "Lena walked to the museum just as the *foghorn* sounded. The guard stood at the window. Someone had taken the copper key from its glass case. On the *windowsill*, Lena saw a wet ticket with one word on it: FLINDLE.\n\n‘The key was here at six,’ said the guard. Lena drew a timeline. The guard had heard the horn just before he found the empty case." },
+        { "img": "img/now.svg", "alt": "A timeline marking the past, present and future", "width": 320 }
+      ]
+    },
+    {
+      "parts": [
+        { "md": "The guard gave up when the rain began. But Lena followed a thin red string from the window to the *drainpipe*. The key was still tied to the end.\n\nThe back of the ticket explained everything. Flindle was the name of a dog. A visitor had tied the key to his dog's lead by mistake. The dog ran to the window when the horn sounded, and the key slipped out." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3.1",
+      "instruction": "Before you read: make a prediction from the title.",
+      "items": [
+        { "type": "open", "prompt": "Who do you think left the key at the window, and why?", "sample": "I think a visitor left it there so that a friend could find it." }
+      ]
+    },
+    {
+      "id": "3.2",
+      "instruction": "After you read: complete the sentence.",
+      "items": [
+        { "type": "gap", "text": "Lena followed a thin red ___ to find the key.", "answers": [["string"]] }
+      ]
+    }
+  ]
+}

@@ -3518,8 +3518,16 @@
   flex-direction: column;
   gap: 4px;
 }
+.ew-mat-sample summary {
+  color: var(--ew-accent);
+  cursor: pointer;
+}
 .ew-root .ew-mat-line {
   width: 100%;
+}
+.ew-root .ew-mat-open-answer {
+  height: auto;
+  resize: vertical;
 }
 .ew-mat-options {
   display: flex;
@@ -3664,6 +3672,44 @@ button.ew-term:focus-visible {
 .ew-term-tip strong {
   color: var(--ew-accent);
   font-weight: 600;
+}
+
+/* ---------- word lookup in materials ---------- */
+.ew-mat-md {
+  user-select: text;
+  -webkit-user-select: text;
+}
+.ew-lookup-word.is-active {
+  background: var(--ew-hover);
+  border-radius: 3px;
+}
+.ew-lookup-tip {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  max-width: min(320px, calc(100vw - 16px));
+  max-height: calc(100dvh - 16px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  padding: 10px 12px;
+  gap: 4px;
+  color: var(--text-normal);
+  background: var(--background-primary);
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius-s);
+  box-shadow: var(--shadow-s);
+  font-size: var(--font-ui-small, 13px);
+  line-height: 1.4;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.ew-lookup-tip:popover-open {
+  display: flex;
+  flex-direction: column;
+}
+.ew-lookup-tip [hidden] {
+  display: none;
 }
 
 /* Phone: the previous / next buttons go one under the other, full width, with the whole title. */

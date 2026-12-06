@@ -2,7 +2,7 @@
   "id": "sample",
   "title": "Sample course",
   "subtitle": "Demo for the harness",
-  "description": "Короткий пример курса: формат юнитов, правила и упражнения всех типов.",
+  "description": "Короткие примеры правил, рассказа и заданий.",
   "sections": [
     {
       "title": "Present",
@@ -10,6 +10,13 @@
       "units": [
         { "id": "u1", "number": "1", "title": "Present continuous (I am doing)", "ru": "Действие прямо сейчас", "ready": true },
         { "id": "u2", "number": "2", "title": "Present simple (I do)", "ru": "Привычки и факты" }
+      ]
+    },
+    {
+      "title": "Stories",
+      "ru": "Рассказы",
+      "units": [
+        { "id": "lost-key", "number": "3", "title": "The Key at the Window", "ru": "Детективная история о пропавшем ключе", "ready": true }
       ]
     },
     {

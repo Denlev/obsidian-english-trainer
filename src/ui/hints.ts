@@ -13,7 +13,7 @@ import { h } from "./dom.ts";
 const SKIP = "code, pre, a, button, h1, h2, h3, h4, h5, h6, [lang='en'], .ew-term, .ew-term-tip";
 let seq = 0;
 
-const hasPopover = (): boolean => typeof HTMLElement !== "undefined" && "showPopover" in HTMLElement.prototype;
+export const hasPopover = (): boolean => typeof HTMLElement !== "undefined" && "showPopover" in HTMLElement.prototype;
 const canHover = (): boolean => window.matchMedia?.("(hover: hover) and (pointer: fine)").matches ?? false;
 
 /** Turns parts-of-speech names inside `root` into tap-hints and returns `root`. Safe to call twice. */
@@ -55,11 +55,15 @@ function termHint(word: string, term: GlossaryTerm): Node[] {
   tip.addEventListener("beforetoggle", (e) => {
     if ((e as Event & { newState?: string }).newState === "open") tip.style.visibility = "hidden";
   });
+  let stopOnScroll: (() => void) | undefined;
   tip.addEventListener("toggle", (e) => {
     const open = (e as Event & { newState?: string }).newState === "open";
     btn.setAttribute("aria-expanded", String(open));
+    stopOnScroll?.();
+    stopOnScroll = undefined;
     if (!open) return;
-    place(tip, btn);
+    placePopover(tip, btn.getBoundingClientRect());
+    stopOnScroll = closePopoverOnScroll(tip);
     tip.style.visibility = "";
   });
   if (canHover()) hoverOpen(btn, tip);
@@ -67,8 +71,7 @@ function termHint(word: string, term: GlossaryTerm): Node[] {
 }
 
 /** Puts the popover under the term (above it when there is no room), inside the window. */
-function place(tip: HTMLElement, anchor: HTMLElement): void {
-  const r = anchor.getBoundingClientRect();
+export function placePopover(tip: HTMLElement, r: DOMRect): void {
   const w = tip.offsetWidth;
   const th = tip.offsetHeight;
   const left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, window.innerWidth - w - 8));
@@ -76,9 +79,18 @@ function place(tip: HTMLElement, anchor: HTMLElement): void {
   const top = below + th > window.innerHeight - 8 ? Math.max(8, r.top - th - 6) : below;
   tip.style.left = `${left}px`;
   tip.style.top = `${top}px`;
-  // The popover is fixed on screen: close it when the page scrolls away from the term.
-  const close = () => tip.matches(":popover-open") && tip.hidePopover();
-  window.addEventListener("scroll", close, { capture: true, once: true, passive: true });
+}
+
+/** Close a fixed popover when the page scrolls away from its anchor. */
+export function closePopoverOnScroll(tip: HTMLElement): () => void {
+  const stop = () => window.removeEventListener("scroll", close, true);
+  const close = (e: Event) => {
+    if (e.target instanceof Node && tip.contains(e.target)) return;
+    stop();
+    if (tip.matches(":popover-open")) tip.hidePopover();
+  };
+  window.addEventListener("scroll", close, { capture: true, passive: true });
+  return stop;
 }
 
 /** On a computer the hint also opens while the mouse is over the term. */

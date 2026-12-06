@@ -36,13 +36,21 @@ export interface CourseUnit {
   id: string;
   number: string;
   title: string;
+  kind?: "story";
   /** What the unit is about, in Russian, 1–2 sentences. */
   ru?: string;
   rules: RuleBlock[];
+  glossary?: CourseGlossaryEntry[];
   exercises: CourseExercise[];
 }
 
-/** A rules section of a unit (A, B, C… in the book). */
+export interface CourseGlossaryEntry {
+  word: string;
+  en: string;
+  ru?: string;
+}
+
+/** A rules section (A, B, C… in the book) or part of a story. */
 export interface RuleBlock {
   label?: string;
   title?: string;
@@ -78,6 +86,8 @@ export type CourseItem =
   | { type: "choice"; text: string; options: string[]; answer: number; image?: string; example?: boolean }
   /** A free sentence: `prompt` is what to write about, answers are the key's variants. */
   | { type: "write"; prompt: string; answers: string[]; image?: string; example?: boolean }
+  /** A discussion or project prompt with an optional sample answer. */
+  | { type: "open"; prompt: string; sample?: string; image?: string }
   /** Match left to right: answer[i] is the index in `right` for left[i]. */
   | { type: "match"; left: string[]; right: string[]; answer: number[]; example?: number[] };
 
@@ -89,7 +99,7 @@ export interface ExerciseResult {
 
 export interface UnitProgress {
   readAt?: string;
-  /** Number of exercises in the unit, saved when it is opened: tells when the unit is finished. */
+  /** Number of scored exercises, saved when the unit is opened. */
   exCount?: number;
   /** Best result per exercise id. */
   ex?: Record<string, ExerciseResult>;
@@ -117,10 +127,11 @@ export function answerMatches(typed: string, variants: string[]): boolean {
   return t.length > 0 && variants.some((v) => normalizeAnswer(v) === t);
 }
 
-/** Items that are asked (examples are shown filled in). A match counts each pair. */
+/** Counts checked answers. A match counts each pair. */
 export function askedCount(ex: CourseExercise): number {
   let n = 0;
   for (const it of ex.items) {
+    if (it.type === "open") continue;
     if (it.type === "match") n += it.left.length - (it.example?.length ?? 0);
     else if (!it.example) n += it.type === "gap" ? it.answers.length : 1;
   }
@@ -131,14 +142,17 @@ export function unitScore(unit: CourseUnit, p: UnitProgress | undefined): { done
   let correct = 0;
   let asked = 0;
   let done = 0;
+  let total = 0;
   for (const ex of unit.exercises) {
+    if (askedCount(ex) === 0) continue;
+    total++;
     const r = p?.ex?.[ex.id];
     if (!r) continue;
     done++;
     correct += r.correct;
     asked += r.total;
   }
-  return { done, total: unit.exercises.length, correct, asked };
+  return { done, total, correct, asked };
 }
 
 export function recordExercise(progress: MaterialsProgress, courseId: string, unitId: string, exId: string, correct: number, total: number, now = new Date()): ExerciseResult {
@@ -169,6 +183,17 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
   if (!str(unit.id)) err("unit", "id is required");
   if (!str(unit.number)) err("unit", "number must be a non-empty string");
   if (!str(unit.title)) err("unit", "title is required");
+  if (unit.kind !== undefined && unit.kind !== "story") err("unit", 'kind must be "story" when present');
+  if (unit.glossary !== undefined) {
+    if (!Array.isArray(unit.glossary)) err("unit", "glossary must be a list");
+    else unit.glossary.forEach((entry, i) => {
+      const w = `glossary[${i}]`;
+      if (!entry || typeof entry !== "object") return err(w, "entry must be an object");
+      if (!str(entry.word)) err(w, "word is required");
+      if (!str(entry.en)) err(w, "en is required");
+      if (entry.ru !== undefined && !str(entry.ru)) err(w, "ru must be a non-empty string");
+    });
+  }
   if (!Array.isArray(unit.rules) || unit.rules.length === 0) err("unit", "rules: at least one block");
   else
     unit.rules.forEach((b, i) => {
@@ -196,8 +221,10 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
       if (ex.image !== undefined) img(w, ex.image);
       if (ex.box !== undefined && (!Array.isArray(ex.box) || !ex.box.every(str))) err(w, "box must be a list of strings");
       if (!Array.isArray(ex.items) || ex.items.length === 0) return err(w, "items: at least one");
+      const errorsBeforeItems = errs.length;
       ex.items.forEach((it, j) => {
         const iw = `${w} items[${j}]`;
+        if (!it || typeof it !== "object") return err(iw, "item must be an object");
         if ("image" in it && it.image !== undefined) img(iw, it.image);
         switch (it.type) {
           case "gap": {
@@ -216,6 +243,10 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
             if (!str(it.prompt)) err(iw, "prompt is required");
             if (!Array.isArray(it.answers) || it.answers.length === 0 || !it.answers.every(str)) err(iw, "answers: at least one string from the key");
             break;
+          case "open":
+            if (!str(it.prompt)) err(iw, "prompt is required");
+            if (it.sample !== undefined && !str(it.sample)) err(iw, "sample must be a non-empty string");
+            break;
           case "match": {
             const okList = (l: unknown) => Array.isArray(l) && l.length > 0 && l.every(str);
             if (!okList(it.left) || !okList(it.right)) err(iw, "left and right: non-empty lists of strings");
@@ -229,7 +260,8 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
             err(iw, `unknown type ${(it as { type?: string }).type}`);
         }
       });
-      if (askedCount(ex) === 0) err(w, "nothing to answer: every item is an example");
+      if (errs.length === errorsBeforeItems && !ex.items.some((it) => it.type === "open") && askedCount(ex) === 0)
+        err(w, "nothing to answer: every item is an example");
     });
   }
   return errs;

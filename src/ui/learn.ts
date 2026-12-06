@@ -8,6 +8,7 @@ import { byLevels } from "../levels.ts";
 import { searchWords, type Found } from "../search.ts";
 import type { Pack, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { addFoundToStudy, foundCard, isInStudy, wordStateChip } from "./word-card.ts";
 
 interface Item {
   entry: WordEntry;
@@ -170,42 +171,22 @@ export class LearnView extends View {
   /** A found word: translation, meaning, example and a button to study it. */
   private foundCard(f: Found): HTMLElement {
     const { entry, pack } = f;
-    const ex = entry.examples[0];
-    const meaning = entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ");
     const foot = h("div", { cls: "ew-find-foot" });
-    const card = h("section", { cls: "ew-card ew-find-card" }, [
-      h("div", { cls: "ew-find-head" }, [
-        h("span", { cls: "ew-find-word", text: entry.word, attr: { lang: "en" } }),
-        entry.ipa ? h("span", { cls: "ew-ipa", text: `/${entry.ipa}/` }) : null,
-        speakButton(this.ctx, entry.word),
-        h("span", { cls: "ew-spacer" }),
-        levelChip(entry.level),
-        posLabel(entry.pos) ? h("span", { cls: "ew-chip", text: posLabel(entry.pos) }) : null,
-      ]),
-      h("div", { cls: "ew-find-tr", text: entry.translations.join(", ") }),
-      meaning ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null,
-      ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null,
-      foot,
-    ]);
     const fill = () => {
-      const key = normalizeWord(entry.word);
-      const inStudy = pack.own ? this.ctx.data.trainOwn.includes(key) : this.studyKeys.has(key);
       const source = h("span", { cls: "ew-muted ew-small", text: `${pack.emoji} ${pack.title}` });
       let action: HTMLElement;
-      if (inStudy) action = h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: pack.own ? "В тренировке" : "В таблице слов" })]);
+      if (isInStudy(this.ctx, f, this.studyKeys)) action = wordStateChip(pack.own ? "В тренировке" : "В таблице слов");
       else
         action = button("Добавить для изучения", async () => {
           (action as HTMLButtonElement).disabled = true;
-          if (pack.own) await this.ctx.addToTraining(entry.word);
-          else await this.ctx.addToStudy(entry);
-          await this.ctx.markSeen(pack.id, entry.word);
-          this.studyKeys.add(key);
+          await addFoundToStudy(this.ctx, f);
+          this.studyKeys.add(normalizeWord(entry.word));
           fill();
         }, { cls: "ew-btn-secondary", icon: "bookmark-plus" });
       foot.replaceChildren(source, h("span", { cls: "ew-spacer" }), action);
     };
     fill();
-    return card;
+    return foundCard(this.ctx, f, foot).el;
   }
 
   /** Built-in dictionaries in groups: frequent words, phrasal verbs, topics. */

@@ -18,7 +18,35 @@ test("course: answers match with any apostrophe, case and final dot", () => {
 test("course: the sample course and unit pass the validator", () => {
   const units = fs.readdirSync(new URL("units/", dir)).map((f) => f.replace(/\.json$/, ""));
   assert.deepEqual(validateCourse(read("course.json"), (id) => units.includes(id), has), []);
-  assert.deepEqual(validateUnit(read("units/u1.json"), has), []);
+  for (const id of units) assert.deepEqual(validateUnit(read(`units/${id}.json`), has), []);
+});
+
+test("course: validates story kinds, glossary entries and open items", () => {
+  const unit = read("units/lost-key.json");
+  unit.kind = "reader";
+  unit.glossary = [null, { word: "", en: 12, ru: false }];
+  unit.exercises[0].items[0] = { type: "open", prompt: " ", sample: [], image: "img/missing.png" };
+  const errors = validateUnit(unit, has).join("\n");
+  assert.match(errors, /kind must be "story"/);
+  assert.match(errors, /glossary\[0\]: entry must be an object/);
+  for (const field of ["word", "en", "ru"]) assert.ok(errors.includes(`glossary[1]: ${field}`));
+  for (const message of ["prompt is required", "sample must be a non-empty string", "missing image file"]) assert.ok(errors.includes(message));
+  unit.glossary = {};
+  assert.ok(validateUnit(unit, has).includes("unit: glossary must be a list"));
+});
+
+test("course: open items and open-only exercises stay out of the score", () => {
+  const unit = read("units/lost-key.json") as CourseUnit;
+  const [discussion, practice] = unit.exercises;
+  practice.items.push({ type: "open", prompt: "What happens next?", image: "img/now.svg" });
+  assert.deepEqual(validateUnit(unit, has), []);
+  assert.equal(askedCount(discussion), 0);
+  assert.equal(askedCount(practice), 1);
+  const p: MaterialsProgress = {};
+  recordExercise(p, "sample", unit.id, discussion.id, 1, 1);
+  assert.deepEqual(unitScore(unit, p.sample[unit.id]), { done: 0, total: 1, correct: 0, asked: 0 });
+  recordExercise(p, "sample", unit.id, practice.id, 1, 1);
+  assert.deepEqual(unitScore(unit, p.sample[unit.id]), { done: 1, total: 1, correct: 1, asked: 1 });
 });
 
 test("course: the validator catches broken units", () => {

@@ -13,6 +13,7 @@ import {
   type RuleBlock,
 } from "../course.ts";
 import { button, h, icon, inline, plural, progressBar, View } from "./dom.ts";
+import { attachWordLookup, wrapLookupWords } from "./word-lookup.ts";
 
 type Screen =
   | { kind: "list" }
@@ -24,7 +25,7 @@ type Mark = "right" | "wrong" | "own";
 
 /**
  * Extra materials: textbooks as courses. A list of courses, the units of a course with
- * progress, and a unit with its rules and exercises. Nothing here goes into training.
+ * progress, and a unit with its text and exercises.
  */
 export class MaterialsView extends View {
   private ctx: Ctx;
@@ -47,7 +48,9 @@ export class MaterialsView extends View {
   }
 
   private async load(): Promise<void> {
+    const seq = this.seq;
     this.courses = await this.ctx.listCourses();
+    if (seq !== this.seq) return;
     const { course: cid, unit: uid } = this.intent;
     this.intent = {};
     // The page always opens on the list of materials; a course opens only when asked for by id.
@@ -58,7 +61,6 @@ export class MaterialsView extends View {
 
   private go(screen: Screen): void {
     this.clearMarkdown();
-    this.seq++;
     if (screen.kind === "list") this.renderList();
     else if (screen.kind === "course") this.renderCourse(screen.course);
     else void this.renderUnit(screen.course, screen.ref, screen.tab);
@@ -71,6 +73,7 @@ export class MaterialsView extends View {
   }
 
   private clearMarkdown(): void {
+    this.seq++;
     this.mdCleanups.forEach((fn) => fn());
     this.mdCleanups = [];
   }
@@ -85,7 +88,7 @@ export class MaterialsView extends View {
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
         h("h2", { cls: "ew-title", text: "Материалы" }),
-        h("p", { cls: "ew-subtitle", text: "Учебники с правилами и упражнениями. Отдельно от тренировки: расписание повторений не меняется." }),
+        h("p", { cls: "ew-subtitle", text: "Учебники и рассказы с заданиями." }),
       ]),
     ]);
     if (!this.courses.length) {
@@ -223,21 +226,24 @@ export class MaterialsView extends View {
       return;
     }
     const p = (this.progress(course.id)[unit.id] ??= {});
-    if (!p.readAt || p.exCount !== unit.exercises.length) {
+    const scored = unitScore(unit, p).total;
+    if (!p.readAt || p.exCount !== scored) {
       p.readAt ??= new Date().toISOString();
-      p.exCount = unit.exercises.length;
+      p.exCount = scored;
       this.ctx.persist();
     }
     const hasEx = unit.exercises.length > 0;
     if (!hasEx) tab = "rules";
     const tabs = !hasEx ? null : h("div", { cls: "ew-seg-ctl ew-mat-tabs", attr: { role: "tablist" } }, [
-      this.tabButton("Правила", "book-open", tab === "rules", () => this.go({ kind: "unit", course, ref, tab: "rules" })),
+      this.tabButton(unit.kind === "story" ? "Текст" : "Правила", "book-open", tab === "rules", () => this.go({ kind: "unit", course, ref, tab: "rules" })),
       this.tabButton(`Упражнения ${unit.exercises.length}`, "pencil", tab === "exercises", () => this.go({ kind: "unit", course, ref, tab: "exercises" })),
     ]);
     const body = h("div", { cls: "ew-mat-body" });
     this.setContent(this.unitHeader(course, ref, unit), unit.ru ? h("p", { cls: "ew-mat-unit-ru", text: unit.ru }) : null, tabs, body, this.unitFoot(course, ref, unit, tab));
-    if (tab === "rules") await this.drawRules(course, unit, body, seq);
-    else this.drawExercises(course, unit, body);
+    if (tab === "rules") {
+      this.mdCleanups.push(attachWordLookup(body, this.ctx, unit.glossary));
+      await this.drawRules(course, unit, body, seq);
+    } else this.drawExercises(course, unit, body);
   }
 
   private unitHeader(course: CourseInfo, ref: CourseUnitRef, unit?: CourseUnit): HTMLElement {
@@ -267,7 +273,7 @@ export class MaterialsView extends View {
     const prev = i > 0 ? ready[i - 1] : null;
     const next = i >= 0 && i < ready.length - 1 ? ready[i + 1] : null;
     return h("div", { cls: "ew-mat-foot" }, [
-      tab === "rules" && unit.exercises.length ? button(`К упражнениям (${unit.exercises.length})`, () => this.go({ kind: "unit", course, ref, tab: "exercises" }), { cls: "ew-btn-primary", icon: "pencil" }) : null,
+      tab === "rules" && unit.exercises.length ? button(unit.kind === "story" ? "К заданиям" : `К упражнениям (${unit.exercises.length})`, () => this.go({ kind: "unit", course, ref, tab: "exercises" }), { cls: "ew-btn-primary", icon: "pencil" }) : null,
       h("div", { cls: "ew-mat-pager" }, [
         prev ? button(`${prev.number}. ${prev.title}`, () => this.go({ kind: "unit", course, ref: prev, tab: "rules" }), { cls: "ew-btn-ghost", icon: "arrow-left" }) : h("span"),
         next ? button(`${next.number}. ${next.title}`, () => this.go({ kind: "unit", course, ref: next, tab: "rules" }), { cls: "ew-btn-ghost", iconAfter: "arrow-right" }) : h("span"),
@@ -277,13 +283,13 @@ export class MaterialsView extends View {
 
   private async drawRules(course: CourseInfo, unit: CourseUnit, host: HTMLElement, seq: number): Promise<void> {
     for (const block of unit.rules) {
-      const el = await this.ruleBlock(course, block);
+      const el = await this.ruleBlock(course, block, seq);
       if (seq !== this.seq) return;
       host.append(el);
     }
   }
 
-  private async ruleBlock(course: CourseInfo, block: RuleBlock): Promise<HTMLElement> {
+  private async ruleBlock(course: CourseInfo, block: RuleBlock, seq: number): Promise<HTMLElement> {
     const el = h("section", { cls: "ew-card ew-mat-rule" }, [
       block.label || block.title
         ? h("h3", { cls: "ew-mat-rule-head" }, [block.label ? h("span", { cls: "ew-mat-label", text: block.label }) : null, block.title ? h("span", { text: block.title }) : null])
@@ -296,8 +302,14 @@ export class MaterialsView extends View {
       } else {
         const md = h("div", { cls: "ew-mat-md ew-article markdown-rendered", attr: { lang: "en" } });
         el.append(md);
-        this.mdCleanups.push(await this.ctx.renderMarkdown(part.md, md));
+        const cleanup = await this.ctx.renderMarkdown(part.md, md);
+        if (seq !== this.seq) {
+          cleanup();
+          break;
+        }
+        this.mdCleanups.push(cleanup);
         breakAfterSlash(md);
+        wrapLookupWords(md);
       }
     }
     return el;
@@ -324,7 +336,7 @@ class ExerciseBlock {
   private unit: CourseUnit;
   private ex: CourseExercise;
   private picture: (path: string) => HTMLElement;
-  /** Typed or chosen answers per item: gaps → strings, choice → index, write → string, match → indexes. */
+  /** Typed or chosen answers per item: gaps → strings, choice → index, write/open → string, match → indexes. */
   private answers: unknown[] = [];
   private marks: Mark[][] | null = null;
   private list = h("ol", { cls: "ew-mat-items" });
@@ -351,7 +363,7 @@ class ExerciseBlock {
       ex.image ? this.picture(ex.image) : null,
       ex.text ? withLang(inline(ex.text, "ew-mat-text", "div")) : null,
       this.list,
-      this.foot,
+      askedCount(ex) > 0 ? this.foot : null,
     ]);
     this.draw();
   }
@@ -367,6 +379,7 @@ class ExerciseBlock {
   }
 
   private drawFoot(): void {
+    if (!this.foot.parentElement) return;
     if (!this.marks) {
       this.foot.replaceChildren(button("Проверить", () => this.check(), { cls: "ew-btn-primary", icon: "check" }));
       return;
@@ -383,12 +396,13 @@ class ExerciseBlock {
 
   private itemEl(it: CourseItem, i: number): HTMLElement {
     const marks = this.marks?.[i];
-    const example = it.type !== "match" && !!it.example;
+    const example = "example" in it && it.type !== "match" && !!it.example;
     const li = h("li", { cls: `ew-mat-item ${example ? "is-example" : ""}` });
     if ("image" in it && it.image) li.append(this.picture(it.image));
     if (it.type === "gap") li.append(this.gapEl(it, i, marks));
     else if (it.type === "choice") li.append(this.choiceEl(it, i, marks));
     else if (it.type === "write") li.append(this.writeEl(it, i, marks));
+    else if (it.type === "open") li.append(this.openEl(it, i));
     else li.append(this.matchEl(it, i, marks));
     return li;
   }
@@ -450,6 +464,20 @@ class ExerciseBlock {
     return box;
   }
 
+  private openEl(it: Extract<CourseItem, { type: "open" }>, i: number): HTMLElement {
+    const input = h("textarea", { cls: "ew-input ew-mat-line ew-mat-open-answer", attr: { rows: "3", lang: "en", "aria-label": "Ваш ответ" } });
+    input.value = this.answers[i] as string;
+    input.addEventListener("input", () => (this.answers[i] = input.value));
+    return h("div", { cls: "ew-mat-write" }, [
+      withLang(inline(it.prompt, "ew-mat-sentence", "div")),
+      input,
+      it.sample ? h("details", { cls: "ew-mat-sample" }, [
+        h("summary", { text: "Пример ответа" }),
+        withLang(inline(it.sample, "ew-mat-sentence", "div")),
+      ]) : null,
+    ]);
+  }
+
   private matchEl(it: Extract<CourseItem, { type: "match" }>, i: number, marks?: Mark[]): HTMLElement {
     const picked = this.answers[i] as number[];
     const letters = it.right.map((_, k) => String.fromCharCode(97 + k));
@@ -497,6 +525,7 @@ class ExerciseBlock {
       if (it.type === "gap") return it.example ? [] : it.answers.map((variants, k) => (answerMatches((a as string[])[k], variants) ? "right" : "wrong"));
       if (it.type === "choice") return it.example ? [] : [(a as number) === it.answer ? "right" : "wrong"];
       if (it.type === "write") return it.example ? [] : [answerMatches(a as string, it.answers) ? "right" : "wrong"];
+      if (it.type === "open") return [];
       return it.left.map((_, k) => (it.example?.includes(k) ? "right" : (a as number[])[k] === it.answer[k] ? "right" : "wrong"));
     });
     this.save();
