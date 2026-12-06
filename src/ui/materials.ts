@@ -297,6 +297,7 @@ export class MaterialsView extends View {
         const md = h("div", { cls: "ew-mat-md ew-article markdown-rendered", attr: { lang: "en" } });
         el.append(md);
         this.mdCleanups.push(await this.ctx.renderMarkdown(part.md, md));
+        breakAfterSlash(md);
       }
     }
     return el;
@@ -531,4 +532,18 @@ class ExerciseBlock {
 
 function allUnits(course: CourseInfo): CourseUnitRef[] {
   return course.sections.flatMap((s) => s.units);
+}
+
+/**
+ * Book tables pair forms with a slash ("secretary/secretaries"). Lets such a cell wrap after
+ * the slash on a narrow screen, so the table fits instead of scrolling sideways.
+ */
+function breakAfterSlash(root: HTMLElement): void {
+  for (const cell of Array.from(root.querySelectorAll("td, th"))) {
+    const walker = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const t = walker.currentNode as Text;
+      if (t.data.includes("/")) t.data = t.data.replace(/\/(?!\u200b)/g, "/\u200b");
+    }
+  }
 }

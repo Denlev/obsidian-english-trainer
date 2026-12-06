@@ -2046,6 +2046,35 @@
 .ew-article th {
   background: var(--ew-surface-2);
 }
+/* Tables stay inside the screen. Obsidian gives every column at least 6ch, so a book table
+   with six columns is wider than a phone; drop that minimum, and a table that is still too
+   wide scrolls sideways by itself, never the whole page. */
+.ew-article.markdown-rendered th,
+.ew-article.markdown-rendered td {
+  min-width: 0;
+}
+.ew-article table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.is-mobile .ew-article table {
+  font-size: 0.85em;
+}
+/* A long word or a slash pair ("myself/yourself/themselves") wraps instead of widening the page. */
+.is-mobile .ew-mat-head,
+.is-mobile .ew-mat-rule,
+.is-mobile .ew-mat-body {
+  overflow-wrap: anywhere;
+}
+.is-mobile .ew-article table {
+  overflow-wrap: normal;
+}
+.is-mobile .ew-article th,
+.is-mobile .ew-article td {
+  padding: 4px 6px;
+}
 .ew-article ul {
   padding-left: 1.3em;
 }
