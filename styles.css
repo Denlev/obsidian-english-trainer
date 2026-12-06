@@ -3235,10 +3235,11 @@
 }
 .ew-mat-cover {
   flex: none;
-  width: 56px;
-  height: 72px;
+  width: 84px;
+  height: 112px;
   border-radius: var(--ew-radius-s);
   object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
 }
 .ew-mat-cover-icon {
   display: flex;

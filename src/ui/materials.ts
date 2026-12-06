@@ -50,7 +50,8 @@ export class MaterialsView extends View {
     this.courses = await this.ctx.listCourses();
     const { course: cid, unit: uid } = this.intent;
     this.intent = {};
-    const course = cid ? this.courses.find((c) => c.id === cid) : this.courses.length === 1 ? this.courses[0] : undefined;
+    // The page always opens on the list of materials; a course opens only when asked for by id.
+    const course = cid ? this.courses.find((c) => c.id === cid) : undefined;
     const ref = course && uid ? allUnits(course).find((u) => u.id === uid) : undefined;
     this.go(ref && course ? { kind: "unit", course, ref, tab: "rules" } : course ? { kind: "course", course } : { kind: "list" });
   }
@@ -61,8 +62,12 @@ export class MaterialsView extends View {
     if (screen.kind === "list") this.renderList();
     else if (screen.kind === "course") this.renderCourse(screen.course);
     else void this.renderUnit(screen.course, screen.ref, screen.tab);
-    this.root.parentElement?.closest(".ew-view, .view-content")?.scrollTo?.({ top: 0 });
-    this.root.scrollIntoView?.({ block: "start" });
+    // The first screen keeps the page where it is; later ones start from the top.
+    if (this.seq > 1) {
+      // To the very top, so the tabs and the screen's header with its back button are in view.
+      this.root.closest(".view-content")?.scrollTo?.({ top: 0 });
+      if (!this.root.closest(".view-content")) window.scrollTo({ top: 0 });
+    }
   }
 
   private clearMarkdown(): void {
@@ -149,7 +154,7 @@ export class MaterialsView extends View {
     this.setContent(
       h("header", { cls: "ew-header" }, [
         h("div", { cls: "ew-mat-head" }, [
-          this.courses.length > 1 ? button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: "Все материалы" }) : null,
+          button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: "Все материалы" }),
           h("div", {}, [
             h("h2", { cls: "ew-title", text: course.title }),
             h("p", { cls: "ew-subtitle", text: `${course.subtitle ? `${course.subtitle} · ` : ""}начато ${started} из ${units.length}` }),
