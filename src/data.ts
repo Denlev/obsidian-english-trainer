@@ -71,6 +71,7 @@ export interface PluginData {
   grammar: Record<string, GrammarProgress>;
   /** Extra materials (textbooks): reading and exercise scores; separate from training. */
   materials: MaterialsProgress;
+  vocabTests: { at: string; estimate: number }[];
 }
 
 export const DEFAULT_STUDY_FILE = "EnglishWords/Таблица слов.md";
@@ -106,6 +107,7 @@ export function defaultData(): PluginData {
     trainOwn: [],
     grammar: {},
     materials: {},
+    vocabTests: [],
   };
 }
 
@@ -128,6 +130,7 @@ export function mergeData(raw: unknown): PluginData {
     trainOwn: r.trainOwn ?? [],
     grammar: r.grammar ?? {},
     materials: r.materials ?? {},
+    vocabTests: r.vocabTests?.slice(-20) ?? [],
   };
 }
 

@@ -868,6 +868,74 @@
   opacity: 0.45;
 }
 
+/* ---------- vocabulary size test ---------- */
+
+.ew-vocab-promo {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ew-vocab-promo-copy {
+  display: flex;
+  flex: 1 1 240px;
+  flex-direction: column;
+  min-width: 0;
+  gap: 4px;
+}
+
+.ew-vocab-test {
+  width: 100%;
+  padding: 0;
+}
+
+.ew-vocab-top .ew-quiz-meta {
+  min-width: 0;
+  align-items: flex-start;
+}
+
+.ew-vocab-test .ew-word {
+  margin: 0;
+  max-width: 100%;
+}
+
+.ew-vocab-test .ew-option {
+  min-width: 0;
+}
+
+.ew-vocab-test .ew-option-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ew-vocab-test .ew-option:is(.is-correct, .is-wrong) {
+  animation: none;
+  transition-duration: 80ms;
+}
+
+.ew-vocab-bands {
+  display: grid;
+  gap: 6px;
+}
+
+.ew-vocab-band {
+  display: grid;
+  grid-template-columns: 8em minmax(0, 1fr) 3em;
+  align-items: center;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ew-vocab-band > :last-child {
+  text-align: right;
+}
+
+.ew-vocab-actions .ew-btn {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .ew-auto {
   height: 3px;
   border-radius: 999px;

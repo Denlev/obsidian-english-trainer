@@ -9,25 +9,31 @@ import { byLevels, LEVEL_INFO, LEVELS, levelsLabel } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Level, Pack, StudyRow } from "../types.ts";
 import { countKnown, nextMilestone } from "../vocab.ts";
+import { vocabBands, type VocabBand } from "../vocab-test.ts";
 import { button, h, icon, plural, progressBar, View } from "./dom.ts";
+import { vocabTestCard, VocabTestView } from "./vocab-test.ts";
 
 const WEEKDAYS = ["вс", "пн", "вт", "ср", "чт", "пт", "сб"];
 
 export class HomeView extends View {
   private ctx: Ctx;
+  private vocabBands: VocabBand[];
+  private vocabTest: VocabTestView | null = null;
 
   constructor(ctx: Ctx) {
     super("ew-home");
     this.ctx = ctx;
-    this.cleanups.push(ctx.onChange(() => this.render()));
+    this.vocabBands = vocabBands(ctx.packs);
+    this.cleanups.push(ctx.onChange(() => this.render()), () => this.vocabTest?.destroy());
   }
 
   render(): void {
-    void this.draw();
+    if (!this.vocabTest) void this.draw();
   }
 
   private async draw(): Promise<void> {
     const [rows, studyRows, own] = await Promise.all([this.ctx.readTrainRows(), this.ctx.readStudyRows(), this.ctx.readOwnPacks()]);
+    if (this.vocabTest || !this.root.isConnected) return;
     const data = this.ctx.data;
     const now = new Date();
     const counts = { new: 0, learning: 0, learned: 0 };
@@ -50,6 +56,7 @@ export class HomeView extends View {
       ]),
       this.dailyCard(plan, today(data, now), days),
       h("div", { cls: "ew-home-row" }, [this.vocabCard(vocab), this.activityCard(now)]),
+      vocabTestCard(this.ctx, this.vocabBands, () => this.startVocabTest()),
       h("nav", { cls: "ew-nav", attr: { "aria-label": "Разделы" } }, [
         this.navItem("learn", "sparkles", "Новые слова", "Тесты по словарям и темам"),
         this.grammarNav(now),
@@ -76,6 +83,18 @@ export class HomeView extends View {
         this.topics(rows, own),
       ]),
     );
+  }
+
+  private startVocabTest(): void {
+    this.vocabTest = new VocabTestView(this.ctx, this.vocabBands, () => {
+      this.vocabTest?.destroy();
+      this.vocabTest = null;
+      this.setContent();
+      this.render();
+    });
+    this.setContent();
+    this.vocabTest.mount(this.root);
+    this.root.closest(".ew-view")?.scrollTo({ top: 0 });
   }
 
   // ---------- daily lesson ----------
