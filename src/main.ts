@@ -4,11 +4,13 @@ import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
 import { GRAMMAR } from "./grammar-data.ts";
+import { trainingDueCounts } from "./history.ts";
 import { rowsToPack } from "./own.ts";
 import { PACKS } from "./packs/index.ts";
 import { Srs, type StoredCard } from "./srs.ts";
 import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "./table.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
+import { plural } from "./ui/dom.ts";
 import { isShellPage, Shell, type ShellPage } from "./ui/shell.ts";
 import { englishVoices, voiceLabel } from "./voices.ts";
 
@@ -124,7 +126,24 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
         await this.saveNow();
         await this.activateView("home");
       }
+      await this.remindTraining();
     });
+  }
+
+  private async remindTraining(): Promise<void> {
+    const now = new Date();
+    const day = dayKey(now);
+    if (!this.data.settings.trainingReminder || this.data.lastTrainingReminder === day) return;
+    const rows = await this.readTrainRows();
+    const { words, grammar } = trainingDueCounts(this.data, rows, this.grammar, now);
+    if (words + grammar === 0) return;
+    this.data.lastTrainingReminder = day;
+    const parts = [
+      words ? `${words} ${plural(words, "слово", "слова", "слов")}` : "",
+      grammar ? `${grammar} ${plural(grammar, "тему", "темы", "тем")} грамматики` : "",
+    ].filter(Boolean);
+    this.notice(`English Words: пора повторить ${parts.join(" и ")}.`);
+    await this.saveNow();
   }
 
   onunload(): void {
@@ -143,7 +162,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     if (!leaf) {
       leaf = workspace.getLeaf("tab");
       await leaf.setViewState({ type: VIEW_TYPE, active: true, state: { page } });
-      if (intent.daily || intent.words || intent.course) (leaf.view as EnglishWordsView).navigate(page, intent);
+      if (Object.keys(intent).length) (leaf.view as EnglishWordsView).navigate(page, intent);
     } else {
       (leaf.view as EnglishWordsView).navigate(page, intent);
     }
@@ -284,8 +303,11 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   async addToTraining(word: string): Promise<void> {
     const key = normalizeWord(word);
-    if (!this.data.trainOwn.includes(key)) this.data.trainOwn.push(key);
-    today(this.data).added++;
+    if (this.data.trainOwn.includes(key)) return;
+    this.data.trainOwn.push(key);
+    const now = new Date();
+    if (!Object.hasOwn(this.data.added, key)) this.data.added[key] = now.toISOString();
+    today(this.data, now).added++;
     this.save();
   }
 
@@ -319,7 +341,10 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
       return next;
     });
     if (status === "added") {
-      today(this.data).added++;
+      const key = normalizeWord(entry.word);
+      const now = new Date();
+      if (!Object.hasOwn(this.data.added, key)) this.data.added[key] = now.toISOString();
+      today(this.data, now).added++;
       this.save();
     }
     return status;
@@ -610,6 +635,13 @@ class SettingsTab extends PluginSettingTab {
             this.plugin.save();
           }),
       );
+    new Setting(containerEl)
+      .setName("Напоминать о тренировке")
+      .setDesc("Раз в день при запуске Obsidian: сколько слов и тем грамматики пора повторить.")
+      .addToggle((t) => t.setValue(s.trainingReminder).onChange((v) => {
+        s.trainingReminder = v;
+        this.plugin.save();
+      }));
     new Setting(containerEl)
       .setName("Пауза после верного ответа")
       .setDesc("В Learn New Words: через сколько миллисекунд показать следующее слово.")

@@ -34,6 +34,10 @@ export interface CourseUnitRef {
   ready?: boolean;
 }
 
+export function allUnits(course: CourseInfo): CourseUnitRef[] {
+  return course.sections.flatMap((section) => section.units);
+}
+
 export interface CourseUnit {
   id: string;
   number: string;
@@ -96,6 +100,7 @@ export type CourseItem =
 export interface ExerciseResult {
   correct: number;
   total: number;
+  /** Date of the latest attempt, even if an earlier score was better. */
   at: string;
 }
 
@@ -162,8 +167,9 @@ export function recordExercise(progress: MaterialsProgress, courseId: string, un
   const ex = (unit.ex ??= {});
   const prev = ex[exId];
   const next = { correct, total, at: now.toISOString() };
-  // Keep the best score; a later equal score updates the date.
-  if (!prev || correct / Math.max(1, total) >= prev.correct / Math.max(1, prev.total)) ex[exId] = next;
+  // Keep the best score and the latest attempt date.
+  const best = !prev || correct / Math.max(1, total) >= prev.correct / Math.max(1, prev.total) ? next : prev;
+  ex[exId] = { ...best, at: prev && prev.at > next.at ? prev.at : next.at };
   return ex[exId];
 }
 

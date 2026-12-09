@@ -5,14 +5,16 @@ import type { StoredCard } from "./srs.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 
 /** "words" is the word table inside the plugin; "study" opens its note. */
-export type Page = "home" | "learn" | "grammar" | "words" | "study" | "train" | "materials";
+export type Page = "home" | "learn" | "grammar" | "words" | "study" | "train" | "history" | "materials";
 
-/** How a page opens: as a step of the daily lesson. */
+/** What to open within a page. */
 export interface PageIntent {
   /** Opened as a step of "Занятие на сегодня". */
   daily?: boolean;
   /** Grammar: open this topic. */
   topic?: string;
+  /** Grammar: start the topic's practice immediately. */
+  practice?: boolean;
   /** Learn New Words (daily lesson): start with this dictionary. */
   pack?: string;
   /** Training: train just these words (keys from rowKey), e.g. a filter of the word table. */
@@ -20,6 +22,8 @@ export interface PageIntent {
   /** Materials: open this course (and unit). */
   course?: string;
   unit?: string;
+  /** Materials: show the unit's exercises. */
+  exercises?: boolean;
 }
 
 /** What the views need from the plugin. The browser harness implements it in memory. */

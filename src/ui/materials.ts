@@ -1,5 +1,6 @@
 import type { Ctx, PageIntent } from "../controller.ts";
 import {
+  allUnits,
   answerMatches,
   askedCount,
   GAP,
@@ -51,12 +52,12 @@ export class MaterialsView extends View {
     const seq = this.seq;
     this.courses = await this.ctx.listCourses();
     if (seq !== this.seq) return;
-    const { course: cid, unit: uid } = this.intent;
+    const { course: cid, unit: uid, exercises } = this.intent;
     this.intent = {};
     // The page always opens on the list of materials; a course opens only when asked for by id.
     const course = cid ? this.courses.find((c) => c.id === cid) : undefined;
     const ref = course && uid ? allUnits(course).find((u) => u.id === uid) : undefined;
-    this.go(ref && course ? { kind: "unit", course, ref, tab: "rules" } : course ? { kind: "course", course } : { kind: "list" });
+    this.go(ref && course ? { kind: "unit", course, ref, tab: exercises ? "exercises" : "rules" } : course ? { kind: "course", course } : { kind: "list" });
   }
 
   private go(screen: Screen): void {
@@ -560,10 +561,6 @@ class ExerciseBlock {
     recordExercise(this.ctx.data.materials, this.course.id, this.unit.id, this.ex.id, correct, total);
     this.ctx.persist();
   }
-}
-
-function allUnits(course: CourseInfo): CourseUnitRef[] {
-  return course.sections.flatMap((s) => s.units);
 }
 
 /**

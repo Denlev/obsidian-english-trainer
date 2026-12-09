@@ -62,7 +62,7 @@ export class GrammarView extends View {
       : this.daily
         ? dailyTopic(ctx.grammar, ctx.data) ?? undefined
         : undefined;
-    if (topic) this.screen = { kind: "topic", topic };
+    if (topic) this.screen = intent.practice ? this.practiceScreen(topic) : { kind: "topic", topic };
   }
 
   render(): void {
@@ -290,8 +290,12 @@ export class GrammarView extends View {
   // ---------- practice ----------
 
   private startPractice(topic: GrammarTopic): void {
+    this.go(this.practiceScreen(topic));
+  }
+
+  private practiceScreen(topic: GrammarTopic): Screen {
     const queue = pickPractice(topic).map((index) => ({ index, retry: false, card: null }));
-    this.go({ kind: "practice", practice: { topic, queue, pos: 0, correct: 0, total: 0, shown: queue.map((q) => q.index) } });
+    return { kind: "practice", practice: { topic, queue, pos: 0, correct: 0, total: 0, shown: queue.map((q) => q.index) } };
   }
 
   private get practice(): Practice | null {

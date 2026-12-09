@@ -1351,7 +1351,7 @@
   display: flex;
   align-items: center;
   gap: 4px;
-  padding: 8px max(12px, calc((100% - 760px) / 2));
+  padding: 8px max(12px, calc((100% - 900px) / 2));
   background: var(--background-primary);
   border-bottom: 1px solid var(--background-modifier-border);
   font-family: var(--font-interface);
@@ -1425,7 +1425,13 @@
   flex-shrink: 0;
 }
 
-@container (max-width: 560px) {
+@container (max-width: 900px) {
+  .ew-tabs .ew-tab-study .ew-tab-label {
+    display: none;
+  }
+}
+
+@container (max-width: 740px) {
   .ew-tabs .ew-tab-label {
     display: none;
   }
@@ -1433,9 +1439,104 @@
   .ew-tabs .ew-tab {
     padding: 0 10px;
   }
+}
 
+@container (max-width: 560px) {
   .ew-page {
     padding: 8px 10px 24px;
+  }
+}
+
+/* ---------- history ---------- */
+
+.ew-history-list,
+.ew-history-day {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ew-history-list {
+  gap: 16px;
+}
+
+.ew-history-date {
+  margin: 0;
+  font-size: var(--font-ui-medium);
+  color: var(--text-muted);
+}
+
+.ew-history-row {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.ew-history-copy {
+  display: grid;
+  gap: 4px;
+  flex: 1 1 14rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ew-history-title {
+  margin: 0;
+  font-size: var(--font-ui-medium);
+}
+
+.ew-history-title .ew-chip {
+  margin-inline-end: 6px;
+}
+
+.ew-history .ew-history-disclosure {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: auto;
+  max-width: 100%;
+  padding: 6px 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-normal);
+  font: inherit;
+  text-align: start;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.ew-history-disclosure[aria-expanded="true"] .ew-icon {
+  transform: rotate(90deg);
+}
+
+.ew-history-words {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ew-history-word {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+  padding-block: 8px;
+  border-top: 1px solid var(--ew-border);
+}
+
+.ew-history-word .ew-dot {
+  margin-top: 6px;
+}
+
+.ew-history .ew-history-row > .ew-btn {
+  max-width: 100%;
+  white-space: normal;
+}
+
+@container (max-width: 400px) {
+  .ew-history-row > .ew-history-copy {
+    flex-basis: 100%;
   }
 }
 

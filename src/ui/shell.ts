@@ -1,20 +1,19 @@
 import type { Ctx, PageIntent } from "../controller.ts";
-import { dueTopics } from "../grammar.ts";
-import { rowKey } from "../quiz.ts";
-import { isDue } from "../srs.ts";
+import { trainingDueCounts } from "../history.ts";
 import type { View } from "./dom.ts";
 import { h, icon, keepFieldInView } from "./dom.ts";
 import { GrammarView } from "./grammar.ts";
+import { HistoryView, type HistoryFilter } from "./history.ts";
 import { HomeView } from "./home.ts";
 import { LearnView } from "./learn.ts";
 import { MaterialsView } from "./materials.ts";
 import { TrainView } from "./train.ts";
 import { WordsView } from "./words.ts";
 
-export type ShellPage = "home" | "learn" | "grammar" | "train" | "words" | "materials";
+export type ShellPage = "home" | "learn" | "grammar" | "train" | "history" | "words" | "materials";
 
 export function isShellPage(value: unknown): value is ShellPage {
-  return value === "home" || value === "learn" || value === "grammar" || value === "train" || value === "words" || value === "materials";
+  return TABS.some(({ page }) => page === value) || value === "words" || value === "materials";
 }
 
 const TABS: { page: ShellPage; label: string; icon: string }[] = [
@@ -22,6 +21,7 @@ const TABS: { page: ShellPage; label: string; icon: string }[] = [
   { page: "learn", label: "Новые слова", icon: "sparkles" },
   { page: "grammar", label: "Грамматика", icon: "book-open" },
   { page: "train", label: "Тренировка", icon: "dumbbell" },
+  { page: "history", label: "История", icon: "history" },
 ];
 
 /** One window for the whole plugin: a tab bar on top and the current page below. */
@@ -32,6 +32,7 @@ export class Shell {
   private host: HTMLElement;
   private tabs = new Map<ShellPage, HTMLButtonElement>();
   private badge: HTMLElement;
+  private historyFilter: HistoryFilter = "all";
   private current: View | null = null;
   private onPage: (page: ShellPage) => void;
   private unsubscribe: () => void;
@@ -97,11 +98,13 @@ export class Shell {
           ? new GrammarView(this.ctx, intent)
           : page === "train"
             ? new TrainView(this.ctx, intent)
-            : page === "words"
-              ? new WordsView(this.ctx)
-              : page === "materials"
-                ? new MaterialsView(this.ctx, intent)
-                : new HomeView(this.ctx);
+            : page === "history"
+              ? new HistoryView(this.ctx, this.historyFilter, (filter) => { this.historyFilter = filter; })
+              : page === "words"
+                ? new WordsView(this.ctx)
+                : page === "materials"
+                  ? new MaterialsView(this.ctx, intent)
+                  : new HomeView(this.ctx);
     this.current.mount(this.host);
     this.root.parentElement?.scrollTo?.({ top: 0 });
     this.onPage(page);
@@ -110,11 +113,8 @@ export class Shell {
 
   private async updateBadge(): Promise<void> {
     const rows = await this.ctx.readTrainRows();
-    const now = new Date();
-    const due = rows.filter((r) => {
-      const card = this.ctx.data.cards[rowKey(r)];
-      return isDue(card, now) && (card?.reps ?? 0) > 0;
-    }).length + dueTopics(this.ctx.grammar, this.ctx.data.grammar, now).length;
+    const { words, grammar } = trainingDueCounts(this.ctx.data, rows, this.ctx.grammar);
+    const due = words + grammar;
     this.badge.textContent = due ? String(due) : "";
     this.badge.toggleAttribute("hidden", !due);
   }

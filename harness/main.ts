@@ -1,5 +1,6 @@
 import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
+import { recordExercise } from "../src/course.ts";
 import { dayKey, defaultData, today } from "../src/data.ts";
 import { recordGrammar } from "../src/grammar.ts";
 import { GRAMMAR } from "../src/grammar-data.ts";
@@ -20,14 +21,20 @@ async function boot() {
   if (params.has("mobile")) document.body.classList.add("is-mobile");
   const srs = await Srs.create();
   const data = defaultData();
-  let md = `${TABLE_HEADER}\n${USER_ROWS}\n`;
+  const seeded = params.get("empty") !== "1";
+  let md = `${TABLE_HEADER}\n${seeded ? USER_ROWS : ""}\n`;
   // A sample of the user's own table, in their format.
   let ownMd = `${TABLE_HEADER}\n${USER_ROWS}\n`;
   for (const w of PACKS.find((p) => p.id === "travel")?.words.slice(0, 14) ?? []) ownMd = appendEntry(ownMd, w) ?? ownMd;
-  if (params.get("empty") !== "1") {
+  if (seeded) {
     for (const w of PACKS[0].words.slice(0, 14)) md = appendEntry(md, w) ?? md;
     // History: a few reviewed words and two weeks of activity.
     const now = new Date();
+    const date = (offset: number) => {
+      const at = new Date(now);
+      at.setDate(at.getDate() + offset);
+      return at;
+    };
     const rows = parseStudyTable(md);
     rows.slice(0, 9).forEach((r, i) => {
       let card: StoredCard | undefined;
@@ -39,6 +46,9 @@ async function boot() {
       if (i % 3 === 0 && card) card = { ...card, dueAt: new Date(now.getTime() - 3600000).toISOString() };
       data.cards[normalizeWord(r.word)] = card!;
     });
+    rows.slice(0, 12).forEach((row, i) => {
+      data.added[normalizeWord(row.word)] = date(-Math.ceil(i / 4)).toISOString();
+    });
     for (let i = 13; i >= 1; i--) {
       if (i === 5 || i === 9) continue;
       const d = new Date(now);
@@ -46,6 +56,13 @@ async function boot() {
       const reviewed = Math.round(6 + 14 * Math.abs(Math.sin(i)));
       data.days[dayKey(d)] = { reviewed, correct: Math.round(reviewed * 0.8), newWords: 3, added: 2 };
     }
+    GRAMMAR.slice(0, 3).forEach((topic, i) => {
+      const progress = recordGrammar(data, srs, topic, { correct: 9 - i, total: 10, shown: [0, 1, 2], practice: true }, date(-i));
+      if (progress.card) progress.card.dueAt = i === 0 ? now.toISOString() : date(i + 1).toISOString();
+      if (i === 2) progress.review = false;
+    });
+    data.materials.sample = { u1: { readAt: date(-4).toISOString() } };
+    recordExercise(data.materials, "sample", "u1", "1.1", 3, 4, date(-1));
     // Learn New Words answers: more of the frequent packs, fewer of the later ones.
     PACKS.forEach((p, i) => {
       data.seen[p.id] = p.words.slice(0, Math.max(0, 70 - i * 15)).map((w) => normalizeWord(w.word));
@@ -57,12 +74,6 @@ async function boot() {
       d.setDate(d.getDate() - i);
       data.knownHistory[dayKey(d)] = Math.max(0, Math.round((30 - i) * 2.2 + Math.sin(i) * 2));
     }
-  }
-
-  if (params.get("empty") !== "1" && GRAMMAR.length) {
-    const t = GRAMMAR[0];
-    const p = recordGrammar(data, srs, t, { correct: 9, total: 10, shown: [0, 1, 2], practice: true }, new Date(Date.now() - 5 * 86400000));
-    if (p.card) p.card.dueAt = new Date(Date.now() - 3600000).toISOString();
   }
 
   const listeners = new Set<() => void>();
@@ -98,9 +109,21 @@ async function boot() {
     readCourseUnit: (courseId, unitId) => fetch(`materials/${courseId}/units/${unitId}.json`).then((r) => (r.ok ? r.json() : null), () => null),
     courseFileUrl: (courseId, path) => `materials/${courseId}/${path}`,
     readStudyRows: async () => parseStudyTable(md),
-    readTrainRows: async () => [...parseStudyTable(md), ...parseStudyTable(ownMd).filter((r) => data.trainOwn.includes(normalizeWord(r.word)))],
+    readTrainRows: async () => {
+      const rows = parseStudyTable(md);
+      const have = new Set(rows.map((row) => normalizeWord(row.word)));
+      return [...rows, ...parseStudyTable(ownMd).filter((row) => {
+        const key = normalizeWord(row.word);
+        return !have.has(key) && data.trainOwn.includes(key);
+      })];
+    },
     addToTraining: async (word: string) => {
-      data.trainOwn.push(normalizeWord(word));
+      const key = normalizeWord(word);
+      if (data.trainOwn.includes(key)) return;
+      data.trainOwn.push(key);
+      const now = new Date();
+      if (!Object.hasOwn(data.added, key)) data.added[key] = now.toISOString();
+      today(data, now).added++;
       emit();
     },
     readOwnPacks: async () => [rowsToPack("Home/English/Words 💬 (пример).md", parseStudyTable(ownMd))],
@@ -108,7 +131,10 @@ async function boot() {
       const next = appendEntry(md, entry);
       if (next === null) return "exists";
       md = next;
-      today(data).added++;
+      const key = normalizeWord(entry.word);
+      const now = new Date();
+      if (!Object.hasOwn(data.added, key)) data.added[key] = now.toISOString();
+      today(data, now).added++;
       emit();
       return "added";
     },

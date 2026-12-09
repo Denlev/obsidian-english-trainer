@@ -7,6 +7,7 @@ export interface Settings {
   /** Vault path of the word table. It can point to an existing word table. */
   studyFile: string;
   dailyNewLimit: number;
+  trainingReminder: boolean;
   autoAdvanceMs: number;
   tts: boolean;
   ttsRate: number;
@@ -52,6 +53,10 @@ export interface PluginData {
   settings: Settings;
   /** FSRS state per word (lower-case). */
   cards: Record<string, StoredCard>;
+  /** When a word joined study, by row key. */
+  added: Record<string, string>;
+  /** Local day (YYYY-MM-DD) when the startup reminder was shown. */
+  lastTrainingReminder: string | null;
   /** Words already answered in Learn New Words, per pack. */
   seen: Record<string, string[]>;
   /** Words marked "I know this word". */
@@ -79,6 +84,7 @@ export function defaultData(): PluginData {
       tables: [],
       ownOrder: "sequential",
       dailyNewLimit: 20,
+      trainingReminder: true,
       autoAdvanceMs: 900,
       tts: true,
       ttsRate: 0.9,
@@ -91,6 +97,8 @@ export function defaultData(): PluginData {
       dailyTopic: null,
     },
     cards: {},
+    added: {},
+    lastTrainingReminder: null,
     seen: {},
     known: [],
     days: {},
@@ -111,6 +119,8 @@ export function mergeData(raw: unknown): PluginData {
     version: 1,
     settings: { ...base.settings, ...(r.settings ?? {}) },
     cards: r.cards ?? {},
+    added: r.added ?? {},
+    lastTrainingReminder: r.lastTrainingReminder ?? null,
     seen: r.seen ?? {},
     known: r.known ?? [],
     days: r.days ?? {},
