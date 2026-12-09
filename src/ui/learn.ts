@@ -42,6 +42,10 @@ export class LearnView extends View {
   private own: Pack[] = [];
   /** Word search on the dictionary list. */
   private query = "";
+  /** The open topic's word list is shown instead of the current question. */
+  private listOpen = false;
+  /** Filter typed in the topic's word list. */
+  private listQuery = "";
 
   private daily: boolean;
   /** Daily lesson, step 2: the dictionary picked in the "Новые слова" window. */
@@ -55,7 +59,8 @@ export class LearnView extends View {
   }
 
   render(): void {
-    if (this.session) this.renderQuiz();
+    if (this.session && this.listOpen) this.renderPackList();
+    else if (this.session) this.renderQuiz();
     else if (this.daily) void this.startDaily();
     else void this.renderTopics();
   }
@@ -440,6 +445,7 @@ export class LearnView extends View {
             ? h("span", { cls: "ew-muted ew-small", text: `незнакомых ${Math.min(found, s.findGoal)} из ${s.findGoal}` })
             : h("span", { cls: "ew-muted ew-small", text: `${position} / ${total}` }),
         ]),
+        button("", () => this.openList(), { cls: "ew-btn-icon", icon: "list", title: "Все слова темы" }),
         button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: "К темам" }),
       ]),
       s.daily ? progressBar(found, Math.max(s.findGoal, 1), "ew-bar-thin") : progressBar(position - (done ? 0 : 1), Math.max(total, 1), "ew-bar-thin"),
@@ -494,6 +500,94 @@ export class LearnView extends View {
     );
   }
 
+  // ---------- the open topic's word list ----------
+
+  private openList(): void {
+    this.cancel(this.autoTimer);
+    this.autoTimer = null;
+    this.listOpen = true;
+    this.renderPackList();
+  }
+
+  private closeList(): void {
+    this.listOpen = false;
+    this.renderQuiz();
+  }
+
+  /** Where a word of the topic stands for the user. */
+  private wordState(pack: Pack, word: string, seen: Set<string>, known: Set<string>): { dot: string; label: string } {
+    const key = normalizeWord(word);
+    if (pack.own ? this.ctx.data.trainOwn.includes(key) : this.studyKeys.has(key)) return { dot: "learning", label: "Изучаю" };
+    if (known.has(key)) return { dot: "learned", label: "Знаю" };
+    if (seen.has(key)) return { dot: "new", label: "Пройдено" };
+    return { dot: "new", label: "Новое" };
+  }
+
+  /** All words of the open topic as a table: word, translation, status. */
+  private renderPackList(): void {
+    const s = this.session;
+    if (!s) return;
+    const pack = s.pack;
+    const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
+    const known = new Set(this.ctx.data.known);
+    const rows = pack.words.map((entry) => ({ entry, state: this.wordState(pack, entry.word, seen, known) }));
+    const studying = rows.filter((r) => r.state.label === "Изучаю").length;
+    const knownCount = rows.filter((r) => r.state.label === "Знаю").length;
+
+    const body = h("tbody");
+    const none = h("p", { cls: "ew-muted ew-words-none", text: "Ничего не найдено." });
+    const fold = (t: string) => t.toLowerCase().replace(/ё/g, "е");
+    const draw = () => {
+      const q = fold(this.listQuery.trim());
+      const shown = q ? rows.filter((r) => fold(r.entry.word).includes(q) || r.entry.translations.some((t) => fold(t).includes(q))) : rows;
+      none.hidden = shown.length > 0;
+      body.replaceChildren(...shown.map(({ entry, state }) =>
+        h("tr", { cls: "ew-words-row ew-pack-row" }, [
+          h("td", { cls: "ew-words-word" }, [
+            h("span", { cls: "ew-words-en", text: entry.word, attr: { lang: "en" } }),
+            levelChip(entry.level),
+            speakButton(this.ctx, entry.word),
+          ]),
+          h("td", { cls: "ew-words-tr", text: entry.translations.join(", ") }),
+          h("td", { cls: "ew-words-status" }, [
+            h("span", { cls: "ew-words-state" }, [h("span", { cls: `ew-dot ew-dot-${state.dot}` }), h("span", { text: state.label })]),
+          ]),
+        ]),
+      ));
+    };
+    const search = h("input", {
+      cls: "ew-input ew-search",
+      attr: { type: "search", placeholder: "Найти в теме: слово или перевод", "aria-label": "Поиск слова в теме" },
+    });
+    search.value = this.listQuery;
+    search.addEventListener("input", () => {
+      this.listQuery = search.value;
+      draw();
+    });
+    draw();
+
+    this.setContent(
+      h("header", { cls: "ew-quiz-top" }, [
+        button("", () => this.closeList(), { cls: "ew-btn-icon", icon: "arrow-left", title: "К словам" }),
+        h("div", { cls: "ew-quiz-meta" }, [
+          h("span", { cls: "ew-quiz-topic", text: `${pack.emoji} ${pack.title}` }),
+          h("span", { cls: "ew-muted ew-small", text: `${pack.words.length} ${plural(pack.words.length, "слово", "слова", "слов")} · изучаю ${studying} · знаю ${knownCount}` }),
+        ]),
+        button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: "К темам" }),
+      ]),
+      search,
+      h("table", { cls: "ew-words-table" }, [
+        h("thead", {}, [h("tr", {}, [h("th", { text: "Слово" }), h("th", { text: "Перевод" }), h("th", { text: "Статус" })])]),
+        body,
+      ]),
+      none,
+      h("footer", { cls: "ew-actions" }, [
+        h("span", { cls: "ew-spacer" }),
+        button("К словам", () => this.closeList(), { cls: "ew-btn-primary", icon: "sparkles" }),
+      ]),
+    );
+  }
+
   private async restart(pack: Pack): Promise<void> {
     await this.ctx.resetPack(pack.id);
     await this.start(pack);
@@ -503,12 +597,14 @@ export class LearnView extends View {
     this.cancel(this.autoTimer);
     this.autoTimer = null;
     this.session = null;
+    this.listOpen = false;
+    this.listQuery = "";
     void this.renderTopics();
   }
 
   protected onKey(e: KeyboardEvent): void {
     const it = this.item;
-    if (!this.session || !it || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!this.session || !it || this.listOpen || e.metaKey || e.ctrlKey || e.altKey) return;
     if (/^[1-4]$/.test(e.key) && !this.answered(it)) {
       e.preventDefault();
       void this.choose(Number(e.key) - 1);

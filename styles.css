@@ -3058,6 +3058,11 @@
   cursor: pointer;
 }
 
+/* The topic's word list in Learn: rows are read-only. */
+.ew-words-row.ew-pack-row {
+  cursor: default;
+}
+
 .ew-words-row:hover,
 .ew-words-row.is-open {
   background: var(--ew-hover);
