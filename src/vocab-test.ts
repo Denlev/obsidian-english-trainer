@@ -34,7 +34,7 @@ export function vocabBands(packs: Pack[]): VocabBand[] {
     if (pack) bands.push({ label: `${number.format((i - 1) * 500 + 1)}–${number.format(i * 500)}`, words: unique(pack.words) });
   }
   const more = packs.filter((p) => /^more-[1-5]$/.test(p.id)).flatMap((p) => p.words);
-  bands.push({ label: "5000+", words: unique(more) });
+  bands.push({ label: "5 000+", words: unique(more) });
   return bands.filter((band) => band.words.length > 0);
 }
 

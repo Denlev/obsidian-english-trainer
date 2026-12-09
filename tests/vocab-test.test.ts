@@ -47,7 +47,7 @@ test("samples four distinct words per frequency band with four options each", ()
     return seed / 2 ** 32;
   });
   assert.equal(bands.length, 11);
-  assert.equal(bands.at(-1)?.label, "5000+");
+  assert.equal(bands.at(-1)?.label, "5 000+");
   assert.equal(questions.length, 44);
   assert.equal(new Set(questions.map(({ entry }) => normalizeWord(entry.word))).size, questions.length);
   for (const band of bands) assert.equal(questions.filter((q) => q.band === band).length, 4, band.label);
