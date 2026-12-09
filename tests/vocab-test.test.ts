@@ -26,9 +26,9 @@ test("weights guess-corrected shares by band size and rounds to 50", () => {
   assert.equal(result.unknown, 3);
 });
 
-test("all correct reaches about 5800 words", () => {
+test("all correct reaches the test ceiling (Top 7500 plus «Ещё слова»)", () => {
   const result = estimateVocab(bands, bands.flatMap((band) => answersFor(band, "right", "right", "right", "right")));
-  assert.equal(result.estimate, 5800);
+  assert.equal(result.estimate, 8300);
   assert.ok(result.bands.every((band) => band.share === 1));
   assert.equal(result.unknown, 0);
 });
@@ -37,20 +37,20 @@ test("all unknown estimates zero words", () => {
   const result = estimateVocab(bands, bands.flatMap((band) => answersFor(band, "unknown", "unknown", "unknown", "unknown")));
   assert.equal(result.estimate, 0);
   assert.ok(result.bands.every((band) => band.share === 0));
-  assert.equal(result.unknown, 44);
+  assert.equal(result.unknown, bands.length * 4);
 });
 
-test("samples four distinct words per frequency band with four options each", () => {
+test("samples three distinct words per frequency band with four options each", () => {
   let seed = 42;
   const questions = sampleVocabQuestions(bands, () => {
     seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
     return seed / 2 ** 32;
   });
-  assert.equal(bands.length, 11);
+  assert.equal(bands.length, 16);
   assert.equal(bands.at(-1)?.label, "Ещё слова");
-  assert.equal(questions.length, 44);
+  assert.equal(questions.length, 48);
   assert.equal(new Set(questions.map(({ entry }) => normalizeWord(entry.word))).size, questions.length);
-  for (const band of bands) assert.equal(questions.filter((q) => q.band === band).length, 4, band.label);
+  for (const band of bands) assert.equal(questions.filter((q) => q.band === band).length, 3, band.label);
   for (const question of questions) assert.equal(new Set(question.options).size, 4, question.entry.word);
 });
 
