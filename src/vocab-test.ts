@@ -29,16 +29,20 @@ export function vocabBands(packs: Pack[]): VocabBand[] {
   });
 
   const bands: VocabBand[] = [];
-  for (let i = 1; i <= 10; i++) {
-    const pack = packs.find((p) => p.id === `core-${i}`);
-    if (pack) bands.push({ label: `${number.format((i - 1) * 500 + 1)}–${number.format(i * 500)}`, words: unique(pack.words) });
+  // Every "Топ" pack is a band of 500 words, in frequency order (core-1 … core-15).
+  const core = packs.filter((p) => /^core-\d+$/.test(p.id)).sort((a, b) => Number(a.id.slice(5)) - Number(b.id.slice(5)));
+  for (const pack of core) {
+    const i = Number(pack.id.slice(5));
+    if (pack.words.length) bands.push({ label: `${number.format((i - 1) * 500 + 1)}–${number.format(i * 500)}`, words: unique(pack.words) });
   }
   const more = packs.filter((p) => /^more-[1-5]$/.test(p.id)).flatMap((p) => p.words);
-  bands.push({ label: "5 000+", words: unique(more) });
+  bands.push({ label: "Ещё слова", words: unique(more) });
   return bands.filter((band) => band.words.length > 0);
 }
 
 export function sampleVocabQuestions(bands: VocabBand[], rng: Rng = Math.random): VocabQuestion[] {
+  // About 44 questions in all: 4 per band for 11 bands, 3 per band once there are more.
+  const perBand = Math.max(3, Math.round(44 / Math.max(1, bands.length)));
   const questions = bands.flatMap((band, index) => {
     const others = bands.filter((b) => b !== band).flatMap((b) => b.words);
     const sampled: { question: VocabQuestion; order: number }[] = [];
@@ -48,7 +52,7 @@ export function sampleVocabQuestions(bands: VocabBand[], rng: Rng = Math.random)
       if (choice.options.length < 4) continue;
       // Jitter overlaps nearby bands while keeping the broad easy-to-hard progression.
       sampled.push({ question: { band, entry, ...choice }, order: index + rng() * 2 });
-      if (sampled.length === 4) break;
+      if (sampled.length === perBand) break;
     }
     return sampled;
   });

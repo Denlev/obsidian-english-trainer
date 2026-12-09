@@ -3,7 +3,7 @@
 // (via github.com/openlanguageprofiles/olp-en-cefrj; free for research and commercial use with citation).
 // CEFR-J covers A1–B2; words it doesn't list are marked C1 (shown as "C1+").
 // Usage: node scripts/assign-levels.mjs
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { programmingPack } from "../src/packs/programming.ts";
 import { topPack } from "../src/packs/top.ts";
 import { travelPack } from "../src/packs/travel.ts";
@@ -42,7 +42,7 @@ for (const line of readFileSync("data/source/levels-topics.txt", "utf8").split("
 // Every CEFR-J headword gets a level too, so words from the user's own tables have one.
 const words = [
   ...cefr.keys(),
-  ...readFileSync("data/wordlist-5000.txt", "utf8").split("\n").map((w) => w.trim()).filter(Boolean),
+  ...readFileSync(existsSync("data/wordlist-7500.txt") ? "data/wordlist-7500.txt" : "data/wordlist-5000.txt", "utf8").split("\n").map((w) => w.trim()).filter(Boolean),
   ...[topPack, programmingPack, travelPack].flatMap((p) => p.words.map((w) => w.word.toLowerCase())),
   // Frequent-word and topic packs (phrasal verbs carry their own levels).
   ...readdirSync("data/packs")

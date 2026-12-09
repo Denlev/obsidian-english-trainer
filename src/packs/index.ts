@@ -10,6 +10,11 @@ import core7 from "../../data/packs/core-7.json" with { type: "json" };
 import core8 from "../../data/packs/core-8.json" with { type: "json" };
 import core9 from "../../data/packs/core-9.json" with { type: "json" };
 import core10 from "../../data/packs/core-10.json" with { type: "json" };
+import core11 from "../../data/packs/core-11.json" with { type: "json" };
+import core12 from "../../data/packs/core-12.json" with { type: "json" };
+import core13 from "../../data/packs/core-13.json" with { type: "json" };
+import core14 from "../../data/packs/core-14.json" with { type: "json" };
+import core15 from "../../data/packs/core-15.json" with { type: "json" };
 import more1 from "../../data/packs/more-1.json" with { type: "json" };
 import more2 from "../../data/packs/more-2.json" with { type: "json" };
 import more3 from "../../data/packs/more-3.json" with { type: "json" };
@@ -35,7 +40,7 @@ import { topPack } from "./top.ts";
 import { travelPack } from "./travel.ts";
 
 /** Frequency packs (data/packs/*.json, generated and checked by scripts/validate-packs.mjs). */
-export const CORE_PACKS = [core1, core2, core3, core4, core5, core6, core7, core8, core9, core10] as Pack[];
+export const CORE_PACKS = [core1, core2, core3, core4, core5, core6, core7, core8, core9, core10, core11, core12, core13, core14, core15] as Pack[];
 
 /** "Ещё слова": Oxford 3000/5000 words that the frequency Top misses (data/wordlist-more.txt). */
 export const MORE_PACKS = [more1, more2, more3, more4, more5] as Pack[];

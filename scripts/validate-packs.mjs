@@ -16,8 +16,8 @@ const args = process.argv.slice(2);
 const only = args.includes("--pack") ? args[args.indexOf("--pack") + 1] : null;
 const partial = args.includes("--partial");
 
-// The longest word list: data/wordlist-5000.txt starts with the same 2500 words as wordlist-2500.txt.
-const LIST = ["data/wordlist-5000.txt", "data/wordlist-2500.txt"].find((p) => existsSync(p));
+// The longest word list; each starts with the words of the shorter ones (7500 ⊃ 5000 ⊃ 2500).
+const LIST = ["data/wordlist-7500.txt", "data/wordlist-5000.txt", "data/wordlist-2500.txt"].find((p) => existsSync(p));
 const LIST_SIZE = LIST ? Number(LIST.match(/(\d+)\.txt$/)[1]) : 0;
 const wordlist = LIST ? readFileSync(LIST, "utf8").split("\n").map((w) => w.trim()).filter(Boolean) : null;
 

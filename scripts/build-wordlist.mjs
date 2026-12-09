@@ -2,9 +2,10 @@
 // Sources: data/source/top_english_words_{lower_10000,mixed_20000}.txt (Google Books Ngrams via
 // github.com/david47k/top-english-wordlists, CC BY 3.0), lemmas by wink-lemmatizer (MIT),
 // validity check against WordNet lemmas from wink-lexicon (MIT) plus a closed list of function words.
-// Usage: node scripts/build-wordlist.mjs [--report] [--target 5000]
+// Usage: node scripts/build-wordlist.mjs [--report] [--target 5000|7500]
 // --target 5000 writes data/wordlist-5000.txt; its first 2500 lines must equal data/wordlist-2500.txt.
-import { readFileSync, writeFileSync } from "node:fs";
+// --target 7500 writes data/wordlist-7500.txt; its first 5000 lines must equal data/wordlist-5000.txt.
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import lemmatizer from "wink-lemmatizer";
 
@@ -16,8 +17,12 @@ const TARGET = tIdx > 0 ? Number(process.argv[tIdx + 1]) : 2500;
 const report = process.argv.includes("--report");
 const read = (p) => readFileSync(p, "utf8").split("\n").map((w) => w.trim()).filter(Boolean);
 
-const lower = read("data/source/top_english_words_lower_10000.txt");
+const lower10k = read("data/source/top_english_words_lower_10000.txt");
 const mixed = read("data/source/top_english_words_mixed_20000.txt");
+// Past the 10 000 lower-case forms (about 5150 lemmas), continue with the lower-case words of the
+// mixed-case 20 000 list in its order, so a target above 5000 keeps the first 5000 unchanged.
+const inLower = new Set(lower10k);
+const lower = [...lower10k, ...mixed.filter((w) => w === w.toLowerCase() && !inLower.has(w))];
 // Pronouns, determiners, prepositions, conjunctions and other closed-class words WordNet doesn't list.
 const FUNCTION = new Set(
   ("of and to in that for as it with on by this he or from at his which but you they their we all can her there if when she would will " +
@@ -82,6 +87,12 @@ function lemma(word) {
   return word;
 }
 
+// Words of the "Ещё слова" (data/wordlist-more.txt) and topic packs.
+const TAUGHT = new Set(read("data/wordlist-more.txt").filter((l) => !l.startsWith("#")).map((l) => l.split("\t")[1]));
+for (const f of readdirSync("data/packs").filter((f) => f.startsWith("topic-"))) {
+  for (const w of JSON.parse(readFileSync(`data/packs/${f}`, "utf8")).words) TAUGHT.add(w.word.toLowerCase());
+}
+
 const out = [];
 const used = new Set();
 const skipped = [];
@@ -105,6 +116,11 @@ for (const word of lower) {
   }
   if (l !== word) mapped.push(`${word}→${l}`);
   if (used.has(l)) continue;
+  // Past Top 5000: words the "Ещё слова" and topic packs already teach go to no Top pack.
+  if (out.length >= 5000 && TAUGHT.has(l)) {
+    skipped.push(`${word}(in-pack)`);
+    continue;
+  }
   used.add(l);
   out.push(l);
 }

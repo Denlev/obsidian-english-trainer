@@ -8,7 +8,8 @@ const date = new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long" })
 const shortDate = new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "short" });
 
 function estimateLabel(estimate: number, ceiling: number, approximate = true): string {
-  if (ceiling > 0 && estimate >= ceiling) return "5 000+";
+  // At the top of the test: it cannot tell more, so say "at least".
+  if (ceiling > 0 && estimate >= ceiling) return `${number.format(Math.floor(ceiling / 500) * 500)}+`;
   return `${approximate ? "~" : ""}${number.format(estimate)}`;
 }
 
