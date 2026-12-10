@@ -1872,31 +1872,68 @@
   margin: 0;
 }
 
-/* A foldable section title («По уровням» in Learn). */
-.ew-root .ew-section-toggle {
-  display: inline-flex;
+/* «Все слова по уровню» in Learn: one row per CEFR level. */
+.ew-level-sets {
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+}
+
+.ew-root .ew-level-set {
+  display: grid;
+  grid-template-columns: 3.2em minmax(0, 1fr) minmax(60px, 160px) 7.5em auto;
   align-items: center;
-  gap: 6px;
+  gap: 12px;
   height: auto;
-  padding: 2px 0;
+  padding: 12px;
+  border: none;
+  border-radius: var(--ew-radius-s);
   background: transparent;
   box-shadow: none;
-  border: none;
-  color: inherit;
+  color: var(--text-normal);
+  font: inherit;
+  text-align: left;
   cursor: pointer;
 }
 
-.ew-section-toggle .ew-icon {
-  color: var(--text-muted);
-  transition: transform 0.15s;
+.ew-root .ew-level-set + .ew-level-set {
+  border-top: 1px solid var(--ew-border);
+  border-radius: 0;
 }
 
-.ew-section-toggle[aria-expanded="true"] .ew-icon {
-  transform: rotate(90deg);
+.ew-root .ew-level-set:hover {
+  background: var(--ew-hover);
 }
 
-.ew-topic-grid[hidden] {
-  display: none;
+.ew-level-set .ew-chip {
+  justify-self: start;
+}
+
+.ew-level-set-name {
+  font-weight: 600;
+}
+
+.ew-level-set-count {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ew-level-set-go {
+  color: var(--text-faint);
+}
+
+/* Phones: the bar moves under the name. */
+@container (max-width: 520px) {
+  .ew-root .ew-level-set {
+    grid-template-columns: 3.2em minmax(0, 1fr) 7.5em auto;
+    row-gap: 6px;
+  }
+
+  .ew-level-set-bar {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
 }
 
 .ew-seg-ctl {
@@ -3961,4 +3998,10 @@ button.ew-term:focus-visible {
   flex: 1;
   overflow: visible;
   white-space: normal;
+}
+
+/* Keeps a header title centred when there is a button on one side only. */
+.ew-btn-icon-spacer {
+  width: 36px;
+  min-width: 36px;
 }

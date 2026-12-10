@@ -36,9 +36,6 @@ interface Session {
 
 const LEVEL_EMOJI: Record<Level, string> = { A1: "🌱", A2: "🌿", B1: "🌳", B2: "⛰️", C1: "🚀" };
 
-/** «По уровням» is open (folded at first). */
-let levelsOpen = false;
-
 /** A «По уровням» set (built in Learn, not a dictionary of its own). */
 function isLevelPack(pack: Pack): boolean {
   return pack.id.startsWith("level-");
@@ -56,6 +53,8 @@ export class LearnView extends View {
   private listOpen = false;
   /** Filter typed in the topic's word list. */
   private listQuery = "";
+  /** The list of level sets is open (from the «Все слова по уровню» card). */
+  private levelsOpen = false;
   /** «По уровням» sets, built once from the dictionaries. */
   private levelSets: Pack[] | null = null;
   /** Word → ids of the built-in dictionaries that have it. */
@@ -76,6 +75,7 @@ export class LearnView extends View {
     if (this.session && this.listOpen) this.renderPackList();
     else if (this.session) this.renderQuiz();
     else if (this.daily) void this.startDaily();
+    else if (this.levelsOpen) this.renderLevels();
     else void this.renderTopics();
   }
 
@@ -239,41 +239,84 @@ export class LearnView extends View {
   }
 
   private packSections(): HTMLElement[] {
-    // Folded by default; stays as the user left it while Obsidian runs.
-    const grid = h("div", { cls: "ew-topic-grid" }, this.levelPacks().map((pack) => this.topicCard(pack)));
-    const toggle = h("button", { cls: "ew-section-toggle", attr: { type: "button" } }, [
-      icon("chevron-right"),
-      h("h3", { cls: "ew-section-title", text: "По уровням" }),
-    ]);
-    const draw = () => {
-      toggle.setAttribute("aria-expanded", String(levelsOpen));
-      grid.hidden = !levelsOpen;
-    };
-    toggle.addEventListener("click", () => {
-      levelsOpen = !levelsOpen;
-      draw();
-    });
-    draw();
-    const levelHead = h("div", { cls: "ew-section-head" }, [
-      toggle,
-      h("span", { cls: "ew-muted ew-small", text: "Все слова уровня из всех словарей, от частых к редким" }),
-    ]);
-    const levels = [levelHead, grid];
     const groups: { title: string; hint: string; test: (p: Pack) => boolean }[] = [
       { title: "Частые слова", hint: "Самые нужные слова английского, от частых к редким", test: (p) => p.id.startsWith("core-") || p.id.startsWith("more-") },
       { title: "Фразовые глаголы", hint: "give up, look after, run out… Учатся так же, как слова", test: (p) => p.id.startsWith("phrasal-") },
       { title: "Темы", hint: "Слова для работы, поездок и хобби", test: () => true },
     ];
     const used = new Set<string>();
-    return [...levels, ...groups.flatMap((g) => {
+    return groups.flatMap((g, i) => {
       const packs = this.ctx.packs.filter((p) => !used.has(p.id) && g.test(p));
       packs.forEach((p) => used.add(p.id));
       if (!packs.length) return [];
       return [
         h("div", { cls: "ew-section-head" }, [h("h3", { cls: "ew-section-title", text: g.title }), h("span", { cls: "ew-muted ew-small", text: g.hint })]),
-        h("div", { cls: "ew-topic-grid" }, packs.map((pack) => this.topicCard(pack))),
+        // «Все слова по уровню» opens the first group.
+        h("div", { cls: "ew-topic-grid" }, [i === 0 ? this.levelsCard() : null, ...packs.map((pack) => this.topicCard(pack))]),
       ];
-    })];
+    });
+  }
+
+  /** Done / total words of a level set (words answered in any dictionary count). */
+  private levelProgress(pack: Pack): { done: number; total: number } {
+    const seen = this.seenFor(pack);
+    const known = new Set(this.ctx.data.known);
+    return { done: pack.words.filter((w) => this.isDone(pack, w.word, seen, known)).length, total: pack.words.length };
+  }
+
+  /** One card for all level sets; it opens the list of levels. */
+  private levelsCard(): HTMLButtonElement {
+    let done = 0;
+    let total = 0;
+    for (const pack of this.levelPacks()) {
+      const p = this.levelProgress(pack);
+      done += p.done;
+      total += p.total;
+    }
+    const card = h("button", { cls: "ew-topic", attr: { type: "button" } }, [
+      h("div", { cls: "ew-topic-head" }, [h("span", { cls: "ew-topic-emoji", text: "📊" })]),
+      h("div", { cls: "ew-topic-title", text: "Все слова по уровню" }),
+      h("div", { cls: "ew-topic-desc", text: "A1 — C1+: слова одного уровня из всех словарей" }),
+      h("div", { cls: "ew-topic-foot" }, [progressBar(done, total), h("span", { cls: "ew-muted ew-small", text: `${done} из ${total}` })]),
+    ]);
+    card.addEventListener("click", () => {
+      this.levelsOpen = true;
+      this.renderLevels();
+    });
+    return card;
+  }
+
+  /** The list of level sets: level, progress, tap to study. */
+  private renderLevels(): void {
+    const rows = this.levelPacks().map((pack, i) => {
+      const level = LEVELS[i];
+      const { done, total } = this.levelProgress(pack);
+      const row = h("button", { cls: "ew-level-set", attr: { type: "button" } }, [
+        h("span", { cls: `ew-chip ew-lv ew-lv-${level.toLowerCase()}`, text: LEVEL_INFO[level].label }),
+        h("span", { cls: "ew-level-set-name", text: LEVEL_INFO[level].name }),
+        h("span", { cls: "ew-level-set-bar" }, [progressBar(done, total)]),
+        h("span", { cls: "ew-muted ew-small ew-level-set-count", text: `${done} из ${total}` }),
+        icon("chevron-right", "ew-icon ew-level-set-go"),
+      ]);
+      row.addEventListener("click", () => void this.start(pack));
+      return row;
+    });
+    this.setContent(
+      h("header", { cls: "ew-quiz-top" }, [
+        button("", () => this.closeLevels(), { cls: "ew-btn-icon", icon: "arrow-left", title: "К словарям" }),
+        h("div", { cls: "ew-quiz-meta" }, [
+          h("span", { cls: "ew-quiz-topic", text: "📊 Все слова по уровню" }),
+          h("span", { cls: "ew-muted ew-small", text: "Слова уровня из всех словарей, от частых к редким" }),
+        ]),
+        h("span", { cls: "ew-btn-icon-spacer" }),
+      ]),
+      h("div", { cls: "ew-card ew-level-sets" }, rows),
+    );
+  }
+
+  private closeLevels(): void {
+    this.levelsOpen = false;
+    void this.renderTopics();
   }
 
   /** "По порядку / Вперемешку" for the user's own tables. */
@@ -702,7 +745,8 @@ export class LearnView extends View {
     this.session = null;
     this.listOpen = false;
     this.listQuery = "";
-    void this.renderTopics();
+    if (this.levelsOpen) this.renderLevels();
+    else void this.renderTopics();
   }
 
   protected onKey(e: KeyboardEvent): void {
