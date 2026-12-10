@@ -58,6 +58,8 @@ export class LearnView extends View {
   private listQuery = "";
   /** «По уровням» sets, built once from the dictionaries. */
   private levelSets: Pack[] | null = null;
+  /** Word → ids of the built-in dictionaries that have it. */
+  private homeIndex: Map<string, string[]> | null = null;
 
   private daily: boolean;
   /** Daily lesson, step 2: the dictionary picked in the "Новые слова" window. */
@@ -407,7 +409,7 @@ export class LearnView extends View {
     const right = i === it.correctIndex;
     if (right) s.correct++;
     else s.wrong++;
-    await this.ctx.markSeen(s.pack.id, it.entry.word);
+    await this.markSeen(s.pack, it.entry.word);
     if (s.pack.own && right) await this.ctx.markKnown(it.entry.word);
     else if (!right) await this.add(it, false);
     if (right && s.pos === s.items.length - 1) {
@@ -435,7 +437,7 @@ export class LearnView extends View {
     this.studyKeys.add(normalizeWord(it.entry.word));
     if (!this.answered(it)) {
       it.revealed = true;
-      await this.ctx.markSeen(s.pack.id, it.entry.word);
+      await this.markSeen(s.pack, it.entry.word);
     }
     if (render) this.renderQuiz();
   }
@@ -444,7 +446,7 @@ export class LearnView extends View {
     const s = this.session;
     if (!s) return;
     await this.ctx.markKnown(it.entry.word);
-    await this.ctx.markSeen(s.pack.id, it.entry.word);
+    await this.markSeen(s.pack, it.entry.word);
     if (!this.answered(it)) it.revealed = true;
     this.next();
   }
@@ -650,8 +652,48 @@ export class LearnView extends View {
   }
 
   private async restart(pack: Pack): Promise<void> {
-    await this.ctx.resetPack(pack.id);
+    if (isLevelPack(pack)) this.resetLevel(pack);
+    else await this.ctx.resetPack(pack.id);
     await this.start(pack);
+  }
+
+  /** Dictionaries that have a word (built-in only), by its normalised form. */
+  private homePacks(word: string): string[] {
+    if (!this.homeIndex) {
+      this.homeIndex = new Map();
+      for (const p of this.ctx.packs) {
+        for (const w of p.words) {
+          const key = normalizeWord(w.word);
+          const ids = this.homeIndex.get(key);
+          if (ids) ids.push(p.id);
+          else this.homeIndex.set(key, [p.id]);
+        }
+      }
+    }
+    return this.homeIndex.get(normalizeWord(word)) ?? [];
+  }
+
+  /** An answered word. In a level set it counts in every dictionary that has the word. */
+  private async markSeen(pack: Pack, word: string): Promise<void> {
+    const homes = isLevelPack(pack) ? this.homePacks(word) : [];
+    if (!homes.length) return this.ctx.markSeen(pack.id, word);
+    const key = normalizeWord(word);
+    for (const id of homes.slice(1)) {
+      const list = (this.ctx.data.seen[id] ??= []);
+      if (!list.includes(key)) list.push(key);
+    }
+    // One call, so the day's quiz count goes up once.
+    await this.ctx.markSeen(homes[0], word);
+  }
+
+  /** «Пройти заново» for a level set: its words become new again in every dictionary. */
+  private resetLevel(pack: Pack): void {
+    const words = new Set(pack.words.map((w) => normalizeWord(w.word)));
+    const { data } = this.ctx;
+    delete data.seen[pack.id];
+    for (const id of Object.keys(data.seen)) data.seen[id] = data.seen[id].filter((k) => !words.has(k));
+    data.known = data.known.filter((k) => !words.has(k));
+    this.ctx.persist();
   }
 
   private exit(): void {
