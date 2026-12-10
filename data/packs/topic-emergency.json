@@ -1,0 +1,2494 @@
+{
+  "id": "topic-emergency",
+  "title": "Происшествия и безопасность",
+  "emoji": "🚨",
+  "description": "Аварии, пожары, стихийные бедствия, первая помощь и экстренные службы",
+  "free": false,
+  "words": [
+    {
+      "word": "emergency",
+      "ipa": "ɪˈmɜːdʒənsi",
+      "pos": "noun",
+      "translations": [
+        "чрезвычайная ситуация",
+        "экстренный случай"
+      ],
+      "senses": [
+        {
+          "en": "A serious situation that needs immediate action.",
+          "ru": "Серьёзная ситуация, в которой нужно действовать немедленно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lift has a button for use in an emergency.",
+          "ru": "В лифте есть кнопка на случай чрезвычайной ситуации."
+        },
+        {
+          "en": "Police closed the road while they dealt with the emergency.",
+          "ru": "Полиция перекрыла дорогу, пока разбиралась с происшествием."
+        }
+      ]
+    },
+    {
+      "word": "ambulance",
+      "ipa": "ˈæmbjələns",
+      "pos": "noun",
+      "translations": [
+        "скорая помощь",
+        "машина скорой помощи"
+      ],
+      "senses": [
+        {
+          "en": "A vehicle that takes sick or injured people to hospital.",
+          "ru": "Машина, которая доставляет больных или пострадавших в больницу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can someone call an ambulance?",
+          "ru": "Кто-нибудь может вызвать скорую?"
+        },
+        {
+          "en": "The ambulance arrived just as the crowd moved back.",
+          "ru": "Скорая подъехала как раз, когда толпа расступилась."
+        }
+      ]
+    },
+    {
+      "word": "paramedic",
+      "ipa": "ˌpærəˈmedɪk",
+      "pos": "noun",
+      "translations": [
+        "парамедик",
+        "сотрудник скорой"
+      ],
+      "senses": [
+        {
+          "en": "Someone trained to give emergency medical care, often before people reach hospital.",
+          "ru": "Специалист, обученный оказывать экстренную медицинскую помощь, часто до доставки в больницу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A paramedic asked me when the pain had started.",
+          "ru": "Сотрудник скорой спросил меня, когда началась боль."
+        },
+        {
+          "en": "Two paramedics carried the patient out on a stretcher.",
+          "ru": "Двое сотрудников скорой вынесли пациента на носилках."
+        }
+      ]
+    },
+    {
+      "word": "firefighter",
+      "ipa": "ˈfaɪəfaɪtə",
+      "pos": "noun",
+      "translations": [
+        "пожарный"
+      ],
+      "senses": [
+        {
+          "en": "Someone whose job is to put out fires and rescue people.",
+          "ru": "Человек, который тушит пожары и спасает людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A firefighter helped the child down the ladder.",
+          "ru": "Пожарный помог ребёнку спуститься по лестнице."
+        },
+        {
+          "en": "Firefighters checked each flat for anyone left inside.",
+          "ru": "Пожарные проверили каждую квартиру, чтобы убедиться, что внутри никого нет."
+        }
+      ]
+    },
+    {
+      "word": "fire brigade",
+      "ipa": "ˈfaɪə brɪˌɡeɪd",
+      "pos": "noun",
+      "translations": [
+        "пожарная служба",
+        "пожарная команда"
+      ],
+      "senses": [
+        {
+          "en": "The local service that puts out fires and helps in other emergencies.",
+          "ru": "Местная служба, которая тушит пожары и помогает при других происшествиях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our neighbour rang the fire brigade as smoke spread upstairs.",
+          "ru": "Сосед вызвал пожарных, когда дым поднялся на верхний этаж."
+        },
+        {
+          "en": "The fire brigade arrived before the roof collapsed.",
+          "ru": "Пожарная команда приехала до того, как обрушилась крыша."
+        }
+      ]
+    },
+    {
+      "word": "fire engine",
+      "ipa": "ˈfaɪər ˌendʒɪn",
+      "pos": "noun",
+      "translations": [
+        "пожарная машина"
+      ],
+      "senses": [
+        {
+          "en": "A vehicle that carries firefighters and equipment to a fire.",
+          "ru": "Машина, которая доставляет пожарных и оборудование к месту пожара."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The fire engine stopped outside the bakery.",
+          "ru": "Пожарная машина остановилась у пекарни."
+        },
+        {
+          "en": "Drivers pulled over to let the fire engine pass.",
+          "ru": "Водители прижались к обочине, чтобы пропустить пожарную машину."
+        }
+      ]
+    },
+    {
+      "word": "smoke alarm",
+      "ipa": "ˈsməʊk əˌlɑːm",
+      "pos": "noun",
+      "translations": [
+        "датчик дыма",
+        "дымовой извещатель"
+      ],
+      "senses": [
+        {
+          "en": "A device that makes a loud sound when it detects smoke.",
+          "ru": "Устройство, которое издаёт громкий сигнал при обнаружении дыма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The smoke alarm woke everyone on the top floor.",
+          "ru": "Сигнал датчика дыма разбудил всех на верхнем этаже."
+        },
+        {
+          "en": "We replaced the battery in the upstairs smoke alarm.",
+          "ru": "Мы заменили батарейку в датчике дыма наверху."
+        }
+      ]
+    },
+    {
+      "word": "fire extinguisher",
+      "ipa": "ˈfaɪər ɪkˌstɪŋɡwɪʃə",
+      "pos": "noun",
+      "translations": [
+        "огнетушитель"
+      ],
+      "senses": [
+        {
+          "en": "A portable container that sprays something to put out a small fire.",
+          "ru": "Переносная ёмкость, из которой распыляют вещество для тушения небольшого огня."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's a fire extinguisher beside the kitchen door.",
+          "ru": "Рядом с дверью кухни есть огнетушитель."
+        },
+        {
+          "en": "The fire extinguisher had already been used.",
+          "ru": "Огнетушителем уже воспользовались."
+        }
+      ]
+    },
+    {
+      "word": "evacuation",
+      "ipa": "ɪˌvækjuˈeɪʃən",
+      "pos": "noun",
+      "translations": [
+        "эвакуация"
+      ],
+      "senses": [
+        {
+          "en": "Moving people out of a place because it is dangerous.",
+          "ru": "Вывод или вывоз людей из опасного места."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The evacuation began when water reached the ground floor.",
+          "ru": "Эвакуация началась, когда вода дошла до первого этажа."
+        },
+        {
+          "en": "Staff checked the register after the evacuation.",
+          "ru": "После эвакуации сотрудники сверились со списком присутствующих."
+        }
+      ]
+    },
+    {
+      "word": "evacuate",
+      "ipa": "ɪˈvækjueɪt",
+      "pos": "verb",
+      "translations": [
+        "эвакуировать",
+        "эвакуироваться"
+      ],
+      "senses": [
+        {
+          "en": "To leave a dangerous place or move people away from it.",
+          "ru": "Покидать опасное место или вывозить оттуда людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Families had to evacuate as the river rose.",
+          "ru": "Семьям пришлось эвакуироваться из-за подъёма воды в реке."
+        },
+        {
+          "en": "Firefighters evacuated the flats above the shop.",
+          "ru": "Пожарные эвакуировали жильцов квартир над магазином."
+        }
+      ]
+    },
+    {
+      "word": "rescue",
+      "ipa": "ˈreskjuː",
+      "pos": "verb",
+      "translations": [
+        "спасать",
+        "вызволять"
+      ],
+      "senses": [
+        {
+          "en": "To get someone out of danger or a place they cannot escape.",
+          "ru": "Спасать человека от опасности или вызволять из места, откуда он не может выбраться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The crew used a boat to rescue stranded residents.",
+          "ru": "Спасатели на лодке вывезли жителей, отрезанных водой."
+        },
+        {
+          "en": "Firefighters rescued a dog from the flooded basement.",
+          "ru": "Пожарные спасли собаку из затопленного подвала."
+        }
+      ]
+    },
+    {
+      "word": "trapped",
+      "ipa": "træpt",
+      "pos": "adj",
+      "translations": [
+        "запертый",
+        "застрявший"
+      ],
+      "senses": [
+        {
+          "en": "Unable to get out of a place or situation.",
+          "ru": "Не имеющий возможности выбраться из места или ситуации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Three passengers were trapped inside the overturned bus.",
+          "ru": "Трое пассажиров оказались заперты в перевернувшемся автобусе."
+        },
+        {
+          "en": "We heard someone shouting that they were trapped upstairs.",
+          "ru": "Мы услышали, как кто-то кричит, что застрял наверху."
+        }
+      ]
+    },
+    {
+      "word": "unconscious",
+      "ipa": "ʌnˈkɒnʃəs",
+      "pos": "adj",
+      "translations": [
+        "без сознания",
+        "в бессознательном состоянии"
+      ],
+      "senses": [
+        {
+          "en": "Unable to respond or notice what is happening around you.",
+          "ru": "Не воспринимающий происходящее вокруг и не способный на него реагировать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They found the driver unconscious beside the car.",
+          "ru": "Водителя нашли без сознания рядом с машиной."
+        },
+        {
+          "en": "She was still unconscious when the paramedics arrived.",
+          "ru": "Когда приехала скорая, она всё ещё была без сознания."
+        }
+      ]
+    },
+    {
+      "word": "injured",
+      "ipa": "ˈɪndʒəd",
+      "pos": "adj",
+      "translations": [
+        "травмированный",
+        "раненый",
+        "пострадавший"
+      ],
+      "senses": [
+        {
+          "en": "Physically hurt, especially in an accident.",
+          "ru": "Получивший травму, особенно в результате происшествия."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An injured cyclist was waiting for an ambulance.",
+          "ru": "Пострадавший велосипедист ждал скорую."
+        },
+        {
+          "en": "The injured passengers were taken to different hospitals.",
+          "ru": "Пострадавших пассажиров развезли по разным больницам."
+        }
+      ]
+    },
+    {
+      "word": "bleeding",
+      "ipa": "ˈbliːdɪŋ",
+      "pos": "noun",
+      "translations": [
+        "кровотечение",
+        "потеря крови"
+      ],
+      "senses": [
+        {
+          "en": "The loss of blood, often through a cut or other injury.",
+          "ru": "Потеря крови, часто из-за пореза или другой травмы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bleeding had stopped by the time we reached hospital.",
+          "ru": "К тому времени, как мы добрались до больницы, кровь уже остановилась."
+        },
+        {
+          "en": "The paramedic asked when the bleeding had started.",
+          "ru": "Сотрудник скорой спросил, когда началось кровотечение."
+        }
+      ]
+    },
+    {
+      "word": "burn",
+      "ipa": "bɜːn",
+      "pos": "noun",
+      "translations": [
+        "ожог"
+      ],
+      "senses": [
+        {
+          "en": "An injury to the skin caused by heat, chemicals or electricity.",
+          "ru": "Повреждение кожи, вызванное высокой температурой, химикатами или электричеством."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She went to hospital with a burn on her hand.",
+          "ru": "Она обратилась в больницу с ожогом на руке."
+        },
+        {
+          "en": "Two workers were treated for burns after the fire.",
+          "ru": "После пожара двум работникам оказали помощь из-за ожогов."
+        }
+      ]
+    },
+    {
+      "word": "wound",
+      "ipa": "wuːnd",
+      "pos": "noun",
+      "translations": [
+        "рана",
+        "ранение"
+      ],
+      "senses": [
+        {
+          "en": "An injury where the skin or tissue has been cut or torn.",
+          "ru": "Травма, при которой кожа или другие ткани разрезаны или разорваны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The paramedic found a wound just above his ankle.",
+          "ru": "Сотрудник скорой обнаружил рану чуть выше его щиколотки."
+        },
+        {
+          "en": "The broken glass left a deep wound in her arm.",
+          "ru": "Осколок стекла оставил глубокую рану на её руке."
+        }
+      ]
+    },
+    {
+      "word": "apply pressure",
+      "ipa": "əˌplaɪ ˈpreʃə",
+      "pos": "phrase",
+      "translations": [
+        "прижимать",
+        "надавливать"
+      ],
+      "senses": [
+        {
+          "en": "To press firmly on a place, for example on a bleeding wound.",
+          "ru": "Сильно прижимать к определённому месту, например к кровоточащей ране."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The paramedic asked if she could apply pressure to the cut.",
+          "ru": "Сотрудник скорой спросил, может ли она прижать порез."
+        },
+        {
+          "en": "The medic used a clean pad to apply pressure.",
+          "ru": "Медик прижал рану чистой салфеткой."
+        }
+      ]
+    },
+    {
+      "word": "fracture",
+      "ipa": "ˈfræktʃə",
+      "pos": "noun",
+      "translations": [
+        "перелом",
+        "трещина кости"
+      ],
+      "senses": [
+        {
+          "en": "A break or crack in a bone.",
+          "ru": "Перелом или трещина в кости."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The X-ray showed a small fracture near the wrist.",
+          "ru": "На рентгене обнаружили небольшую трещину рядом с запястьем."
+        },
+        {
+          "en": "The cyclist suffered two fractures in the crash.",
+          "ru": "В аварии велосипедист получил два перелома."
+        }
+      ]
+    },
+    {
+      "word": "dislocate",
+      "ipa": "ˈdɪsləkeɪt",
+      "pos": "verb",
+      "translations": [
+        "вывихнуть",
+        "смещать сустав"
+      ],
+      "senses": [
+        {
+          "en": "To force a bone out of its usual position in a joint.",
+          "ru": "Сместить кость из её обычного положения в суставе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did he dislocate his shoulder when he fell?",
+          "ru": "Он вывихнул плечо, когда упал?"
+        },
+        {
+          "en": "She dislocated her knee on the stairs.",
+          "ru": "Она вывихнула колено на лестнице."
+        }
+      ]
+    },
+    {
+      "word": "choke",
+      "ipa": "tʃəʊk",
+      "pos": "verb",
+      "translations": [
+        "подавиться",
+        "задыхаться"
+      ],
+      "senses": [
+        {
+          "en": "To be unable to breathe because something is blocking your throat.",
+          "ru": "Не мочь дышать из-за того, что что-то перекрыло горло."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The toddler began to choke on a piece of bread.",
+          "ru": "Малыш подавился куском хлеба."
+        },
+        {
+          "en": "She was choking by the time I reached the table.",
+          "ru": "Когда я подошёл к столу, она уже задыхалась."
+        }
+      ]
+    },
+    {
+      "word": "call for help",
+      "ipa": "ˌkɔːl fə ˈhelp",
+      "pos": "phrase",
+      "translations": [
+        "звать на помощь",
+        "вызвать помощь"
+      ],
+      "senses": [
+        {
+          "en": "To shout or use a phone to ask for urgent help.",
+          "ru": "Звать на помощь криком или просить о срочной помощи по телефону."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I tried to call for help, but nobody heard me.",
+          "ru": "Я попытался позвать на помощь, но меня никто не услышал."
+        },
+        {
+          "en": "We used the radio to call for help.",
+          "ru": "Мы вызвали помощь по рации."
+        }
+      ]
+    },
+    {
+      "word": "stay calm",
+      "ipa": "ˌsteɪ ˈkɑːm",
+      "pos": "phrase",
+      "translations": [
+        "сохранять спокойствие"
+      ],
+      "senses": [
+        {
+          "en": "To continue thinking clearly without panicking in a difficult situation.",
+          "ru": "Продолжать ясно мыслить и не поддаваться панике в трудной ситуации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The operator told me to stay calm and speak slowly.",
+          "ru": "Оператор попросил меня сохранять спокойствие и говорить медленно."
+        },
+        {
+          "en": "She managed to stay calm until the doors opened.",
+          "ru": "Ей удалось сохранять спокойствие, пока двери не открылись."
+        }
+      ]
+    },
+    {
+      "word": "first aid",
+      "ipa": "ˌfɜːst ˈeɪd",
+      "pos": "noun",
+      "translations": [
+        "первая помощь"
+      ],
+      "senses": [
+        {
+          "en": "Immediate care for an injured or ill person before professional help arrives.",
+          "ru": "Неотложная помощь больному или пострадавшему до прибытия специалистов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A passer-by gave first aid to the injured driver.",
+          "ru": "Прохожий оказал первую помощь пострадавшему водителю."
+        },
+        {
+          "en": "Our office offers first aid training every spring.",
+          "ru": "У нас на работе каждую весну проводят обучение первой помощи."
+        }
+      ]
+    },
+    {
+      "word": "emergency exit",
+      "ipa": "ɪˌmɜːdʒənsi ˈeɡzɪt",
+      "pos": "noun",
+      "translations": [
+        "аварийный выход",
+        "запасной выход"
+      ],
+      "senses": [
+        {
+          "en": "A marked way out that people can use in an emergency.",
+          "ru": "Обозначенный выход, которым можно воспользоваться в чрезвычайной ситуации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The emergency exit is at the end of the corridor.",
+          "ru": "Аварийный выход находится в конце коридора."
+        },
+        {
+          "en": "Someone had left boxes in front of the emergency exit.",
+          "ru": "Кто-то оставил коробки перед аварийным выходом."
+        }
+      ]
+    },
+    {
+      "word": "collapse",
+      "ipa": "kəˈlæps",
+      "pos": "verb",
+      "translations": [
+        "упасть",
+        "потерять сознание",
+        "обрушиться"
+      ],
+      "senses": [
+        {
+          "en": "To fall suddenly because you are very weak, ill or hurt.",
+          "ru": "Внезапно упасть из-за сильной слабости, болезни или травмы."
+        },
+        {
+          "en": "To fall down suddenly, as when a building cannot stay up.",
+          "ru": "Внезапно обрушиться, как здание, которое больше не может стоять."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The guard saw a passenger collapse on the platform.",
+          "ru": "Дежурный увидел, как пассажир упал на платформе."
+        },
+        {
+          "en": "Part of the roof collapsed during the fire.",
+          "ru": "Во время пожара часть крыши обрушилась."
+        }
+      ]
+    },
+    {
+      "word": "black out",
+      "ipa": "ˌblæk ˈaʊt",
+      "pos": "phrase",
+      "translations": [
+        "терять сознание",
+        "отключаться"
+      ],
+      "senses": [
+        {
+          "en": "To lose consciousness for a short time.",
+          "ru": "Ненадолго потерять сознание."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I thought I might black out in the heat.",
+          "ru": "Я подумал, что могу потерять сознание от жары."
+        },
+        {
+          "en": "Did you black out after you hit your head?",
+          "ru": "Ты потерял сознание после того, как ударился головой?"
+        }
+      ]
+    },
+    {
+      "word": "light-headed",
+      "ipa": "ˌlaɪt ˈhedɪd",
+      "pos": "adj",
+      "translations": [
+        "с ощущением головокружения",
+        "предобморочный"
+      ],
+      "senses": [
+        {
+          "en": "Feeling weak and as if you might faint.",
+          "ru": "Ощущающий слабость и близость обморока."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He felt light-headed and sat down on the kerb.",
+          "ru": "У него закружилась голова, и он сел на бордюр."
+        },
+        {
+          "en": "Tell the paramedic if you still feel light-headed.",
+          "ru": "Скажи сотруднику скорой, если голова всё ещё кружится."
+        }
+      ]
+    },
+    {
+      "word": "dizziness",
+      "ipa": "ˈdɪzinəs",
+      "pos": "noun",
+      "translations": [
+        "головокружение"
+      ],
+      "senses": [
+        {
+          "en": "A feeling that things are spinning or you might lose your balance.",
+          "ru": "Ощущение, что всё вокруг кружится или что можно потерять равновесие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dizziness started after she fell and hit her head.",
+          "ru": "Головокружение началось после того, как она упала и ударилась головой."
+        },
+        {
+          "en": "The paramedic asked whether the dizziness had passed.",
+          "ru": "Сотрудник скорой спросил, прошло ли головокружение."
+        }
+      ]
+    },
+    {
+      "word": "vital signs",
+      "ipa": "ˌvaɪtəl ˈsaɪnz",
+      "pos": "noun",
+      "translations": [
+        "жизненные показатели",
+        "основные показатели организма"
+      ],
+      "senses": [
+        {
+          "en": "Measurements such as breathing rate and pulse that show how the body is working.",
+          "ru": "Показатели, например частота дыхания и пульс, по которым судят о работе организма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The crew checked his vital signs in the ambulance.",
+          "ru": "Бригада проверила его жизненные показатели в машине скорой помощи."
+        },
+        {
+          "en": "Her vital signs were stable when she reached hospital.",
+          "ru": "К моменту поступления в больницу её жизненные показатели были стабильны."
+        }
+      ]
+    },
+    {
+      "word": "cardiac arrest",
+      "ipa": "ˌkɑːdiæk əˈrest",
+      "pos": "noun",
+      "translations": [
+        "остановка сердца"
+      ],
+      "senses": [
+        {
+          "en": "A medical emergency in which the heart stops pumping blood.",
+          "ru": "Неотложное состояние, при котором сердце перестаёт перекачивать кровь."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The paramedics arrived minutes after the cardiac arrest.",
+          "ru": "Скорая приехала через несколько минут после остановки сердца."
+        },
+        {
+          "en": "The patient went into cardiac arrest at the station.",
+          "ru": "У пациента остановилось сердце на станции."
+        }
+      ]
+    },
+    {
+      "word": "breathing",
+      "ipa": "ˈbriːðɪŋ",
+      "pos": "noun",
+      "translations": [
+        "дыхание"
+      ],
+      "senses": [
+        {
+          "en": "The movement of air into and out of your lungs.",
+          "ru": "Движение воздуха в лёгкие и обратно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The operator asked if his breathing sounded normal.",
+          "ru": "Оператор спросил, нормально ли звучит его дыхание."
+        },
+        {
+          "en": "Her breathing grew steadier on the way to hospital.",
+          "ru": "По дороге в больницу её дыхание стало ровнее."
+        }
+      ]
+    },
+    {
+      "word": "casualty",
+      "ipa": "ˈkæʒuəlti",
+      "pos": "noun",
+      "translations": [
+        "пострадавший",
+        "жертва"
+      ],
+      "senses": [
+        {
+          "en": "A person injured or killed in an accident, attack or disaster.",
+          "ru": "Человек, получивший травму или погибший при аварии, нападении или бедствии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fortunately, there was only one casualty in the fire.",
+          "ru": "К счастью, при пожаре пострадал только один человек."
+        },
+        {
+          "en": "The first casualty was brought out on a stretcher.",
+          "ru": "Первого пострадавшего вынесли на носилках."
+        }
+      ]
+    },
+    {
+      "word": "stretcher",
+      "ipa": "ˈstretʃə",
+      "pos": "noun",
+      "translations": [
+        "носилки"
+      ],
+      "senses": [
+        {
+          "en": "A frame used to carry someone who is hurt or ill.",
+          "ru": "Приспособление для переноски больного или пострадавшего."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The rescuers lowered the stretcher down the slope.",
+          "ru": "Спасатели спустили носилки по склону."
+        },
+        {
+          "en": "The patient was lifted onto a stretcher.",
+          "ru": "Пациента переложили на носилки."
+        }
+      ]
+    },
+    {
+      "word": "splint",
+      "ipa": "splɪnt",
+      "pos": "noun",
+      "translations": [
+        "фиксирующая шина",
+        "шина"
+      ],
+      "senses": [
+        {
+          "en": "A firm support that keeps an injured body part from moving.",
+          "ru": "Жёсткая опора, которая удерживает травмированную часть тела неподвижной."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The nurse fitted a splint to his injured finger.",
+          "ru": "Медсестра наложила шину на его травмированный палец."
+        },
+        {
+          "en": "She arrived with her wrist in a splint.",
+          "ru": "Она приехала с шиной на запястье."
+        }
+      ]
+    },
+    {
+      "word": "sterile",
+      "ipa": "ˈsteraɪl",
+      "pos": "adj",
+      "translations": [
+        "стерильный"
+      ],
+      "senses": [
+        {
+          "en": "Completely free of living germs.",
+          "ru": "Полностью свободный от живых микроорганизмов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The medic opened a packet of sterile pads.",
+          "ru": "Медик открыл упаковку стерильных салфеток."
+        },
+        {
+          "en": "The first aid kit contains sterile gloves.",
+          "ru": "В аптечке первой помощи есть стерильные перчатки."
+        }
+      ]
+    },
+    {
+      "word": "gauze",
+      "ipa": "ɡɔːz",
+      "pos": "noun",
+      "translations": [
+        "марля"
+      ],
+      "senses": [
+        {
+          "en": "Thin cloth with small holes, often used to cover wounds.",
+          "ru": "Тонкая сетчатая ткань, которой часто закрывают раны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The nurse covered the wound with clean gauze.",
+          "ru": "Медсестра закрыла рану чистой марлей."
+        },
+        {
+          "en": "There was a roll of gauze in the kit.",
+          "ru": "В аптечке был рулон марли."
+        }
+      ]
+    },
+    {
+      "word": "abrasion",
+      "ipa": "əˈbreɪʒən",
+      "pos": "noun",
+      "translations": [
+        "ссадина",
+        "потёртость"
+      ],
+      "senses": [
+        {
+          "en": "A small injury where the top layer of skin has rubbed off.",
+          "ru": "Небольшая травма, при которой стёрся верхний слой кожи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She had a shallow abrasion on her left elbow.",
+          "ru": "На левом локте у неё была неглубокая ссадина."
+        },
+        {
+          "en": "The fall left an abrasion just below his knee.",
+          "ru": "После падения у него осталась ссадина чуть ниже колена."
+        }
+      ]
+    },
+    {
+      "word": "bruising",
+      "ipa": "ˈbruːzɪŋ",
+      "pos": "noun",
+      "translations": [
+        "кровоподтёки",
+        "синяки"
+      ],
+      "senses": [
+        {
+          "en": "Dark marks under the skin that appear after a knock or injury.",
+          "ru": "Тёмные пятна под кожей, которые появляются после удара или травмы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The doctor noticed bruising around his shoulder.",
+          "ru": "Врач заметил кровоподтёки в области плеча."
+        },
+        {
+          "en": "The seat belt left some bruising across her chest.",
+          "ru": "Ремень безопасности оставил у неё на груди синяки."
+        }
+      ]
+    },
+    {
+      "word": "scald",
+      "ipa": "skɔːld",
+      "pos": "noun",
+      "translations": [
+        "ожог горячей жидкостью",
+        "ожог паром"
+      ],
+      "senses": [
+        {
+          "en": "A burn caused by hot liquid or steam.",
+          "ru": "Ожог, вызванный горячей жидкостью или паром."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The child had a scald from spilled tea.",
+          "ru": "Ребёнок получил ожог от пролитого чая."
+        },
+        {
+          "en": "The nurse checked the scald on his wrist.",
+          "ru": "Медсестра осмотрела ожог от кипятка на его запястье."
+        }
+      ]
+    },
+    {
+      "word": "poisoning",
+      "ipa": "ˈpɔɪzənɪŋ",
+      "pos": "noun",
+      "translations": [
+        "отравление"
+      ],
+      "senses": [
+        {
+          "en": "Illness or harm caused by a substance that gets into the body.",
+          "ru": "Недомогание или повреждение организма из-за попавшего в него вредного вещества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The family was treated for carbon monoxide poisoning.",
+          "ru": "Семье оказали помощь при отравлении угарным газом."
+        },
+        {
+          "en": "Doctors suspected food poisoning after several guests fell ill.",
+          "ru": "Когда несколько гостей заболели, врачи заподозрили пищевое отравление."
+        }
+      ]
+    },
+    {
+      "word": "overdose",
+      "ipa": "ˈəʊvədəʊs",
+      "pos": "noun",
+      "translations": [
+        "передозировка",
+        "чрезмерная доза"
+      ],
+      "senses": [
+        {
+          "en": "Taking enough of a drug or medicine to cause serious harm.",
+          "ru": "Приём такого количества лекарства или наркотика, которое может серьёзно навредить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She called an ambulance after a suspected overdose.",
+          "ru": "Она вызвала скорую из-за подозрения на передозировку."
+        },
+        {
+          "en": "He was taken to hospital after an accidental overdose.",
+          "ru": "Его доставили в больницу после случайной передозировки."
+        }
+      ]
+    },
+    {
+      "word": "heatstroke",
+      "ipa": "ˈhiːtstrəʊk",
+      "pos": "noun",
+      "translations": [
+        "тепловой удар"
+      ],
+      "senses": [
+        {
+          "en": "A serious illness that happens when the body gets dangerously hot.",
+          "ru": "Тяжёлое состояние, которое возникает при опасном перегреве организма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Several runners were treated for heatstroke after the race.",
+          "ru": "После забега нескольким бегунам оказали помощь при тепловом ударе."
+        },
+        {
+          "en": "The medic suspected heatstroke when the hiker became confused.",
+          "ru": "Когда турист стал путаться, медик заподозрил тепловой удар."
+        }
+      ]
+    },
+    {
+      "word": "frostbite",
+      "ipa": "ˈfrɒstbaɪt",
+      "pos": "noun",
+      "translations": [
+        "обморожение",
+        "отморожение"
+      ],
+      "senses": [
+        {
+          "en": "Damage to skin and other parts of the body from extreme cold.",
+          "ru": "Повреждение кожи или других тканей организма из-за сильного холода."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two climbers suffered frostbite on their toes.",
+          "ru": "Двое альпинистов обморозили пальцы ног."
+        },
+        {
+          "en": "The doctor checked her fingertips for frostbite.",
+          "ru": "Врач осмотрел кончики её пальцев, чтобы проверить, нет ли обморожения."
+        }
+      ]
+    },
+    {
+      "word": "hypothermia",
+      "ipa": "ˌhaɪpəˈθɜːmiə",
+      "pos": "noun",
+      "translations": [
+        "переохлаждение",
+        "гипотермия"
+      ],
+      "senses": [
+        {
+          "en": "A dangerous condition in which the body's temperature falls too low.",
+          "ru": "Опасное состояние, при котором температура тела падает слишком низко."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The fisherman was treated for hypothermia after his rescue.",
+          "ru": "После спасения рыбаку оказали помощь при переохлаждении."
+        },
+        {
+          "en": "Rescuers worried about hypothermia after hours in the rain.",
+          "ru": "После нескольких часов под дождём спасатели опасались переохлаждения."
+        }
+      ]
+    },
+    {
+      "word": "suffocate",
+      "ipa": "ˈsʌfəkeɪt",
+      "pos": "verb",
+      "translations": [
+        "задыхаться",
+        "задохнуться"
+      ],
+      "senses": [
+        {
+          "en": "To be unable to breathe and become seriously ill or die.",
+          "ru": "Лишиться возможности дышать и из-за этого тяжело пострадать или погибнуть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Without air, the trapped workers could suffocate.",
+          "ru": "Без воздуха оказавшиеся в ловушке рабочие могли задохнуться."
+        },
+        {
+          "en": "The firefighters reached him before he could suffocate.",
+          "ru": "Пожарные добрались до него прежде, чем он задохнулся."
+        }
+      ]
+    },
+    {
+      "word": "responsive",
+      "ipa": "rɪˈspɒnsɪv",
+      "pos": "adj",
+      "translations": [
+        "реагирующий",
+        "откликающийся"
+      ],
+      "senses": [
+        {
+          "en": "Able to react to a voice, touch or other signal.",
+          "ru": "Способный реагировать на голос, прикосновение или другой сигнал."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The patient was responsive when the ambulance arrived.",
+          "ru": "Когда приехала скорая, пациент реагировал на обращение."
+        },
+        {
+          "en": "The dispatcher asked whether the driver was still responsive.",
+          "ru": "Диспетчер спросил, реагирует ли водитель на обращение."
+        }
+      ]
+    },
+    {
+      "word": "regain consciousness",
+      "ipa": "rɪˌɡeɪn ˈkɒnʃəsnəs",
+      "pos": "phrase",
+      "translations": [
+        "прийти в сознание",
+        "очнуться"
+      ],
+      "senses": [
+        {
+          "en": "To become aware of what is happening again after being unconscious.",
+          "ru": "Снова начать воспринимать происходящее после потери сознания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She didn't regain consciousness until she reached hospital.",
+          "ru": "Она пришла в сознание только в больнице."
+        },
+        {
+          "en": "Did he regain consciousness before the ambulance arrived?",
+          "ru": "Он пришёл в сознание до приезда скорой?"
+        }
+      ]
+    },
+    {
+      "word": "stop the bleeding",
+      "ipa": "ˌstɒp ðə ˈbliːdɪŋ",
+      "pos": "phrase",
+      "translations": [
+        "остановить кровотечение",
+        "остановить кровь"
+      ],
+      "senses": [
+        {
+          "en": "To prevent any more blood from coming out of a wound.",
+          "ru": "Сделать так, чтобы из раны больше не шла кровь."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The medic managed to stop the bleeding in the ambulance.",
+          "ru": "Медику удалось остановить кровотечение в машине скорой помощи."
+        },
+        {
+          "en": "The nurse asked what helped stop the bleeding.",
+          "ru": "Медсестра спросила, что помогло остановить кровь."
+        }
+      ]
+    },
+    {
+      "word": "lose consciousness",
+      "ipa": "ˌluːz ˈkɒnʃəsnəs",
+      "pos": "phrase",
+      "translations": [
+        "потерять сознание",
+        "лишиться чувств"
+      ],
+      "senses": [
+        {
+          "en": "To stop being awake and aware of what is happening.",
+          "ru": "Перестать воспринимать происходящее и впасть в бессознательное состояние."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did you lose consciousness after the fall?",
+          "ru": "Ты потерял сознание после падения?"
+        },
+        {
+          "en": "The cyclist looked as though he might lose consciousness.",
+          "ru": "Казалось, что велосипедист вот-вот потеряет сознание."
+        }
+      ]
+    },
+    {
+      "word": "collision",
+      "ipa": "kəˈlɪʒən",
+      "pos": "noun",
+      "translations": [
+        "столкновение"
+      ],
+      "senses": [
+        {
+          "en": "An accident in which moving things hit each other.",
+          "ru": "Происшествие, при котором движущиеся предметы ударяются друг о друга."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The collision blocked both lanes of the road.",
+          "ru": "Из-за столкновения оказались перекрыты обе полосы дороги."
+        },
+        {
+          "en": "Nobody was injured in the collision with the van.",
+          "ru": "При столкновении с фургоном никто не пострадал."
+        }
+      ]
+    },
+    {
+      "word": "car accident",
+      "ipa": "ˈkɑːr ˌæksɪdənt",
+      "pos": "noun",
+      "translations": [
+        "автомобильная авария",
+        "ДТП"
+      ],
+      "senses": [
+        {
+          "en": "An event in which a car hits something or goes out of control.",
+          "ru": "Происшествие, при котором автомобиль во что-то врезается или выходит из-под контроля."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She broke her wrist in a car accident.",
+          "ru": "Она сломала запястье в автомобильной аварии."
+        },
+        {
+          "en": "A car accident caused delays near the roundabout.",
+          "ru": "Из-за автомобильной аварии возле кольца образовалась пробка."
+        }
+      ]
+    },
+    {
+      "word": "wreck",
+      "ipa": "rek",
+      "pos": "noun",
+      "translations": [
+        "разбитая машина",
+        "обломки судна"
+      ],
+      "senses": [
+        {
+          "en": "A badly damaged vehicle or ship left after an accident.",
+          "ru": "Сильно повреждённый автомобиль или судно, оставшиеся после аварии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Firefighters pulled the driver from the wreck.",
+          "ru": "Пожарные вытащили водителя из разбитой машины."
+        },
+        {
+          "en": "Divers searched the wreck for survivors.",
+          "ru": "Водолазы обследовали затонувшее судно в поисках выживших."
+        }
+      ]
+    },
+    {
+      "word": "pile-up",
+      "ipa": "ˈpaɪl ʌp",
+      "pos": "noun",
+      "translations": [
+        "массовое ДТП",
+        "массовое столкновение"
+      ],
+      "senses": [
+        {
+          "en": "A road accident involving several vehicles crashing into each other.",
+          "ru": "Дорожная авария, в которой сталкиваются несколько машин."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Heavy fog led to a pile-up on the motorway.",
+          "ru": "Из-за густого тумана на автомагистрали столкнулось несколько машин."
+        },
+        {
+          "en": "The pile-up involved six cars and a lorry.",
+          "ru": "В массовом ДТП столкнулись шесть легковых машин и грузовик."
+        }
+      ]
+    },
+    {
+      "word": "skid",
+      "ipa": "skɪd",
+      "pos": "verb",
+      "translations": [
+        "идти юзом",
+        "скользить",
+        "заносить"
+      ],
+      "senses": [
+        {
+          "en": "To slide without control because the wheels cannot grip the road.",
+          "ru": "Скользить без контроля, когда колёса теряют сцепление с дорогой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I felt the back wheels skid on the ice.",
+          "ru": "Я почувствовал, как задние колёса заскользили по льду."
+        },
+        {
+          "en": "The van skidded into a hedge.",
+          "ru": "Фургон занесло, и он врезался в живую изгородь."
+        }
+      ]
+    },
+    {
+      "word": "rollover",
+      "ipa": "ˈrəʊləʊvə",
+      "pos": "noun",
+      "translations": [
+        "опрокидывание автомобиля",
+        "переворот машины"
+      ],
+      "senses": [
+        {
+          "en": "An accident in which a vehicle turns onto its side or roof.",
+          "ru": "Авария, при которой машина переворачивается набок или на крышу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two people were injured in the rollover.",
+          "ru": "При опрокидывании автомобиля пострадали два человека."
+        },
+        {
+          "en": "The rollover left the van blocking the inside lane.",
+          "ru": "Опрокинувшийся фургон перекрыл полосу у обочины."
+        }
+      ]
+    },
+    {
+      "word": "roadblock",
+      "ipa": "ˈrəʊdblɒk",
+      "pos": "noun",
+      "translations": [
+        "заграждение на дороге",
+        "дорожный кордон"
+      ],
+      "senses": [
+        {
+          "en": "A barrier used to stop vehicles going along a road.",
+          "ru": "Заграждение, которое преграждает движение транспорта по дороге."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police set up a roadblock near the fallen bridge.",
+          "ru": "Полиция перекрыла дорогу у обрушившегося моста."
+        },
+        {
+          "en": "Only emergency vehicles could get through the roadblock.",
+          "ru": "Через заграждение могли проехать только машины экстренных служб."
+        }
+      ]
+    },
+    {
+      "word": "hard shoulder",
+      "ipa": "ˌhɑːd ˈʃəʊldə",
+      "pos": "noun",
+      "translations": [
+        "аварийная полоса",
+        "укреплённая обочина"
+      ],
+      "senses": [
+        {
+          "en": "A paved strip beside a motorway where vehicles can stop in an emergency.",
+          "ru": "Асфальтированная полоса вдоль автомагистрали, где можно остановиться в экстренном случае."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lorry pulled onto the hard shoulder with a puncture.",
+          "ru": "Грузовик с проколотой шиной съехал на аварийную полосу."
+        },
+        {
+          "en": "An ambulance was waiting on the hard shoulder.",
+          "ru": "На аварийной полосе стояла машина скорой помощи."
+        }
+      ]
+    },
+    {
+      "word": "roadside",
+      "ipa": "ˈrəʊdsaɪd",
+      "pos": "noun",
+      "translations": [
+        "обочина",
+        "край дороги"
+      ],
+      "senses": [
+        {
+          "en": "The ground immediately beside a road.",
+          "ru": "Участок земли непосредственно у дороги."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both drivers waited by the roadside for help.",
+          "ru": "Оба водителя ждали помощи у обочины."
+        },
+        {
+          "en": "The paramedics treated him at the roadside.",
+          "ru": "Сотрудники скорой оказали ему помощь прямо на обочине."
+        }
+      ]
+    },
+    {
+      "word": "seat belt",
+      "ipa": "ˈsiːt belt",
+      "pos": "noun",
+      "translations": [
+        "ремень безопасности"
+      ],
+      "senses": [
+        {
+          "en": "A strap that holds you in your seat during a sudden stop.",
+          "ru": "Ремень, который удерживает человека в кресле при резкой остановке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The seat belt kept her in place during the crash.",
+          "ru": "Ремень безопасности удержал её на месте во время аварии."
+        },
+        {
+          "en": "The driver checked that the child's seat belt was fastened.",
+          "ru": "Водитель проверил, застёгнут ли ремень безопасности у ребёнка."
+        }
+      ]
+    },
+    {
+      "word": "airbag",
+      "ipa": "ˈeəbæɡ",
+      "pos": "noun",
+      "translations": [
+        "подушка безопасности"
+      ],
+      "senses": [
+        {
+          "en": "A bag in a vehicle that quickly fills with air during a crash.",
+          "ru": "Подушка в автомобиле, которая быстро наполняется воздухом при столкновении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The airbag went off when the car hit the wall.",
+          "ru": "Подушка безопасности сработала, когда машина врезалась в стену."
+        },
+        {
+          "en": "Both front airbags opened on impact.",
+          "ru": "При ударе сработали обе передние подушки безопасности."
+        }
+      ]
+    },
+    {
+      "word": "near miss",
+      "ipa": "ˌnɪə ˈmɪs",
+      "pos": "noun",
+      "translations": [
+        "почти случившаяся авария",
+        "едва предотвращённая авария"
+      ],
+      "senses": [
+        {
+          "en": "An event in which an accident or injury almost happens.",
+          "ru": "Случай, когда аварии или травмы едва удалось избежать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There was a near miss at the pedestrian crossing.",
+          "ru": "На пешеходном переходе едва не произошло ДТП."
+        },
+        {
+          "en": "The driver reported a near miss involving a cyclist.",
+          "ru": "Водитель сообщил, что едва не столкнулся с велосипедистом."
+        }
+      ]
+    },
+    {
+      "word": "tow",
+      "ipa": "təʊ",
+      "pos": "verb",
+      "translations": [
+        "буксировать",
+        "взять на буксир"
+      ],
+      "senses": [
+        {
+          "en": "To pull a vehicle or boat behind another vehicle or boat.",
+          "ru": "Тянуть транспортное средство или судно за другим транспортным средством или судном."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They had to tow the car to a garage.",
+          "ru": "Им пришлось отбуксировать машину в автосервис."
+        },
+        {
+          "en": "A rescue boat towed the damaged yacht back to harbour.",
+          "ru": "Спасательный катер отбуксировал повреждённую яхту обратно в гавань."
+        }
+      ]
+    },
+    {
+      "word": "tow truck",
+      "ipa": "ˈtəʊ trʌk",
+      "pos": "noun",
+      "translations": [
+        "эвакуатор",
+        "буксировщик"
+      ],
+      "senses": [
+        {
+          "en": "A vehicle that takes away cars that cannot be driven.",
+          "ru": "Машина для перевозки автомобилей, которые не могут ехать своим ходом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The tow truck arrived half an hour later.",
+          "ru": "Эвакуатор приехал через полчаса."
+        },
+        {
+          "en": "A tow truck cleared the damaged van from the junction.",
+          "ru": "Эвакуатор убрал повреждённый фургон с перекрёстка."
+        }
+      ]
+    },
+    {
+      "word": "hazard",
+      "ipa": "ˈhæzəd",
+      "pos": "noun",
+      "translations": [
+        "опасность",
+        "источник опасности"
+      ],
+      "senses": [
+        {
+          "en": "Something that could cause an accident or harm.",
+          "ru": "То, что может привести к несчастному случаю или причинить вред."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The council removed a fallen branch that posed a hazard.",
+          "ru": "Местные власти убрали упавшую ветку, которая представляла опасность."
+        },
+        {
+          "en": "The inspector called the blocked doorway a fire hazard.",
+          "ru": "Инспектор заявил, что загромождённый проход опасен при пожаре."
+        }
+      ]
+    },
+    {
+      "word": "hazardous",
+      "ipa": "ˈhæzədəs",
+      "pos": "adj",
+      "translations": [
+        "опасный",
+        "вредный"
+      ],
+      "senses": [
+        {
+          "en": "Likely to cause harm, injury or damage.",
+          "ru": "Способный причинить вред, привести к травме или нанести ущерб."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ice made driving hazardous before dawn.",
+          "ru": "Перед рассветом из-за гололёда ездить было опасно."
+        },
+        {
+          "en": "Crews blocked the road after a hazardous chemical spilled.",
+          "ru": "Бригады перекрыли дорогу после разлива опасного химиката."
+        }
+      ]
+    },
+    {
+      "word": "flammable",
+      "ipa": "ˈflæməbəl",
+      "pos": "adj",
+      "translations": [
+        "легковоспламеняющийся",
+        "горючий"
+      ],
+      "senses": [
+        {
+          "en": "Able to catch fire easily.",
+          "ru": "Способный легко загореться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A warning label said the liquid was flammable.",
+          "ru": "На предупреждающей наклейке было указано, что жидкость горючая."
+        },
+        {
+          "en": "Firefighters moved the flammable containers away from the blaze.",
+          "ru": "Пожарные убрали ёмкости с горючим подальше от огня."
+        }
+      ]
+    },
+    {
+      "word": "smoke",
+      "ipa": "sməʊk",
+      "pos": "noun",
+      "translations": [
+        "дым"
+      ],
+      "senses": [
+        {
+          "en": "The cloud of gas and tiny particles produced when something burns.",
+          "ru": "Облако газа и мелких частиц, которое образуется при горении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Smoke was pouring from a window above the shop.",
+          "ru": "Из окна над магазином валил дым."
+        },
+        {
+          "en": "Thick smoke filled the stairwell within minutes.",
+          "ru": "За несколько минут лестничную клетку заполнил густой дым."
+        }
+      ]
+    },
+    {
+      "word": "blaze",
+      "ipa": "bleɪz",
+      "pos": "noun",
+      "translations": [
+        "сильный пожар",
+        "пламя"
+      ],
+      "senses": [
+        {
+          "en": "A large, fierce fire that burns brightly.",
+          "ru": "Сильный пожар с ярким пламенем."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The blaze spread to the building next door.",
+          "ru": "Пожар перекинулся на соседнее здание."
+        },
+        {
+          "en": "Crews battled the blaze through the night.",
+          "ru": "Пожарные боролись с огнём всю ночь."
+        }
+      ]
+    },
+    {
+      "word": "fire blanket",
+      "ipa": "ˈfaɪə ˌblæŋkɪt",
+      "pos": "noun",
+      "translations": [
+        "противопожарное полотно",
+        "противопожарное покрывало"
+      ],
+      "senses": [
+        {
+          "en": "A blanket made to cover and put out a small fire.",
+          "ru": "Покрывало, которым накрывают и тушат небольшой очаг возгорания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The fire blanket hangs beside the kitchen door.",
+          "ru": "Противопожарное полотно висит рядом с дверью кухни."
+        },
+        {
+          "en": "The instructor showed us where the fire blanket was kept.",
+          "ru": "Инструктор показал нам, где хранится противопожарное полотно."
+        }
+      ]
+    },
+    {
+      "word": "fire drill",
+      "ipa": "ˈfaɪə drɪl",
+      "pos": "noun",
+      "translations": [
+        "учебная эвакуация",
+        "противопожарная тренировка"
+      ],
+      "senses": [
+        {
+          "en": "A practice session for leaving a building safely in a fire.",
+          "ru": "Тренировка по безопасному выходу из здания при пожаре."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We stood in the playground during the fire drill.",
+          "ru": "Во время учебной эвакуации мы стояли на школьной площадке."
+        },
+        {
+          "en": "The fire drill showed that one exit was too narrow.",
+          "ru": "Учебная эвакуация показала, что один выход слишком узкий."
+        }
+      ]
+    },
+    {
+      "word": "fire escape",
+      "ipa": "ˈfaɪər ɪˌskeɪp",
+      "pos": "noun",
+      "translations": [
+        "пожарная лестница",
+        "эвакуационная лестница"
+      ],
+      "senses": [
+        {
+          "en": "A staircase, often outside a building, used to escape a fire.",
+          "ru": "Лестница, часто снаружи здания, по которой можно спуститься при пожаре."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The family got out using the fire escape.",
+          "ru": "Семья выбралась по пожарной лестнице."
+        },
+        {
+          "en": "The inspector found boxes blocking the fire escape.",
+          "ru": "Инспектор обнаружил, что пожарная лестница загромождена коробками."
+        }
+      ]
+    },
+    {
+      "word": "escape route",
+      "ipa": "ɪˈskeɪp ruːt",
+      "pos": "noun",
+      "translations": [
+        "путь эвакуации",
+        "путь отхода"
+      ],
+      "senses": [
+        {
+          "en": "A way to get away safely from danger.",
+          "ru": "Путь, по которому можно безопасно покинуть опасное место."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The map on the wall shows the nearest escape route.",
+          "ru": "На плане на стене показан ближайший путь эвакуации."
+        },
+        {
+          "en": "Smoke filled the corridor and cut off their escape route.",
+          "ru": "Дым заполнил коридор и отрезал им путь отхода."
+        }
+      ]
+    },
+    {
+      "word": "sound the alarm",
+      "ipa": "ˌsaʊnd ði əˈlɑːm",
+      "pos": "phrase",
+      "translations": [
+        "поднять тревогу",
+        "подать сигнал тревоги"
+      ],
+      "senses": [
+        {
+          "en": "To warn people of danger, usually by making a loud sound.",
+          "ru": "Предупредить людей об опасности, обычно громким сигналом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cook ran into the hall to sound the alarm.",
+          "ru": "Повар выбежал в коридор, чтобы подать сигнал тревоги."
+        },
+        {
+          "en": "Staff knew how to sound the alarm in an emergency.",
+          "ru": "Сотрудники знали, как подать сигнал тревоги в экстренной ситуации."
+        }
+      ]
+    },
+    {
+      "word": "clear the area",
+      "ipa": "ˌklɪə ði ˈeəriə",
+      "pos": "phrase",
+      "translations": [
+        "освободить территорию",
+        "вывести людей"
+      ],
+      "senses": [
+        {
+          "en": "To leave a place or move everyone away from it.",
+          "ru": "Покинуть место или вывести оттуда всех людей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police asked everyone to clear the area around the bus.",
+          "ru": "Полиция попросила всех отойти от автобуса."
+        },
+        {
+          "en": "It took several minutes to clear the area.",
+          "ru": "Потребовалось несколько минут, чтобы вывести людей из опасной зоны."
+        }
+      ]
+    },
+    {
+      "word": "wildfire",
+      "ipa": "ˈwaɪldfaɪə",
+      "pos": "noun",
+      "translations": [
+        "природный пожар",
+        "лесной пожар"
+      ],
+      "senses": [
+        {
+          "en": "A fire that spreads out of control through grass, bushes or trees.",
+          "ru": "Неконтролируемый пожар, который распространяется по траве, кустарникам или деревьям."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Strong winds pushed the wildfire towards the village.",
+          "ru": "Сильный ветер погнал лесной пожар в сторону деревни."
+        },
+        {
+          "en": "The road reopened two days after the wildfire.",
+          "ru": "Дорогу открыли через два дня после лесного пожара."
+        }
+      ]
+    },
+    {
+      "word": "flood",
+      "ipa": "flʌd",
+      "pos": "noun",
+      "translations": [
+        "наводнение",
+        "паводок"
+      ],
+      "senses": [
+        {
+          "en": "A large amount of water covering land that is normally dry.",
+          "ru": "Большое количество воды, затопившее участок суши, который обычно сухой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The flood reached the steps of the town hall.",
+          "ru": "Вода при наводнении дошла до ступеней ратуши."
+        },
+        {
+          "en": "Many families needed temporary housing after the flood.",
+          "ru": "После наводнения многим семьям понадобилось временное жильё."
+        }
+      ]
+    },
+    {
+      "word": "flash flood",
+      "ipa": "ˌflæʃ ˈflʌd",
+      "pos": "noun",
+      "translations": [
+        "внезапное наводнение",
+        "стремительный паводок"
+      ],
+      "senses": [
+        {
+          "en": "A flood that begins very quickly, often after heavy rain.",
+          "ru": "Наводнение, которое начинается очень быстро, часто после ливня."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A flash flood swept through the campsite.",
+          "ru": "По палаточному лагерю пронеслась волна паводка."
+        },
+        {
+          "en": "The bridge was washed away in a flash flood.",
+          "ru": "Мост смыло при внезапном наводнении."
+        }
+      ]
+    },
+    {
+      "word": "landslide",
+      "ipa": "ˈlændslaɪd",
+      "pos": "noun",
+      "translations": [
+        "оползень"
+      ],
+      "senses": [
+        {
+          "en": "A sudden fall of a large amount of earth or rock down a slope.",
+          "ru": "Внезапное обрушение большой массы земли или камней вниз по склону."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A landslide cut off the village's only road.",
+          "ru": "Оползень перекрыл единственную дорогу в деревню."
+        },
+        {
+          "en": "Engineers inspected the hillside after the landslide.",
+          "ru": "После оползня инженеры осмотрели склон."
+        }
+      ]
+    },
+    {
+      "word": "mudslide",
+      "ipa": "ˈmʌdslaɪd",
+      "pos": "noun",
+      "translations": [
+        "грязевой поток",
+        "селевой поток"
+      ],
+      "senses": [
+        {
+          "en": "A large mass of wet earth that slides quickly downhill.",
+          "ru": "Большая масса мокрой земли, которая быстро сходит вниз по склону."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mudslide buried several cars at the foot of the hill.",
+          "ru": "Грязевой поток завалил несколько машин у подножия холма."
+        },
+        {
+          "en": "The railway closed after a mudslide covered the tracks.",
+          "ru": "Железную дорогу закрыли после того, как грязевой поток залил пути."
+        }
+      ]
+    },
+    {
+      "word": "avalanche",
+      "ipa": "ˈævəlɑːnʃ",
+      "pos": "noun",
+      "translations": [
+        "лавина",
+        "снежная лавина"
+      ],
+      "senses": [
+        {
+          "en": "A large amount of snow that suddenly slides down a mountain.",
+          "ru": "Большая масса снега, внезапно сходящая с горы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An avalanche covered part of the ski run.",
+          "ru": "Лавина накрыла часть лыжной трассы."
+        },
+        {
+          "en": "The avalanche came down just after midday.",
+          "ru": "Лавина сошла вскоре после полудня."
+        }
+      ]
+    },
+    {
+      "word": "earthquake",
+      "ipa": "ˈɜːθkweɪk",
+      "pos": "noun",
+      "translations": [
+        "землетрясение"
+      ],
+      "senses": [
+        {
+          "en": "A sudden shaking of the ground caused by movement inside the Earth.",
+          "ru": "Внезапное сотрясение земли из-за движения пород в её недрах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The earthquake woke us just before dawn.",
+          "ru": "Землетрясение разбудило нас перед самым рассветом."
+        },
+        {
+          "en": "Water pipes burst during the earthquake.",
+          "ru": "Во время землетрясения лопнули водопроводные трубы."
+        }
+      ]
+    },
+    {
+      "word": "aftershock",
+      "ipa": "ˈɑːftəʃɒk",
+      "pos": "noun",
+      "translations": [
+        "повторный подземный толчок",
+        "афтершок"
+      ],
+      "senses": [
+        {
+          "en": "A smaller earthquake that follows a stronger one in the same area.",
+          "ru": "Более слабое землетрясение, которое происходит вслед за сильным в том же районе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An aftershock knocked more tiles off the roof.",
+          "ru": "После повторного толчка с крыши упало ещё несколько черепиц."
+        },
+        {
+          "en": "Residents felt a strong aftershock that evening.",
+          "ru": "В тот вечер жители почувствовали сильный повторный толчок."
+        }
+      ]
+    },
+    {
+      "word": "tsunami",
+      "ipa": "tsuːˈnɑːmi",
+      "pos": "noun",
+      "translations": [
+        "цунами"
+      ],
+      "senses": [
+        {
+          "en": "A series of large sea waves, usually caused by an underwater earthquake.",
+          "ru": "Серия больших морских волн, обычно вызванных подводным землетрясением."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The tsunami reached the coast before dawn.",
+          "ru": "Цунами достигло побережья ещё до рассвета."
+        },
+        {
+          "en": "A tsunami warning sent residents to higher ground.",
+          "ru": "После предупреждения о цунами жители ушли на возвышенность."
+        }
+      ]
+    },
+    {
+      "word": "hurricane",
+      "ipa": "ˈhʌrɪkən",
+      "pos": "noun",
+      "translations": [
+        "ураган",
+        "тропический ураган"
+      ],
+      "senses": [
+        {
+          "en": "A powerful tropical storm with very strong winds in the Atlantic or eastern Pacific.",
+          "ru": "Мощный тропический шторм с очень сильным ветром в Атлантике или восточной части Тихого океана."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hurricane tore roofs off houses along the coast.",
+          "ru": "Ураган сорвал крыши с домов вдоль побережья."
+        },
+        {
+          "en": "The island lost power when the hurricane struck.",
+          "ru": "Когда налетел ураган, остров остался без электричества."
+        }
+      ]
+    },
+    {
+      "word": "tornado",
+      "ipa": "tɔːˈneɪdəʊ",
+      "pos": "noun",
+      "translations": [
+        "торнадо",
+        "смерч"
+      ],
+      "senses": [
+        {
+          "en": "A rapidly spinning column of air that reaches from a cloud to the ground.",
+          "ru": "Быстро вращающийся столб воздуха, который тянется от облака до земли."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The tornado damaged houses on just one side of town.",
+          "ru": "Торнадо повредил дома только в одной части города."
+        },
+        {
+          "en": "A tornado crossed the field behind the school.",
+          "ru": "Смерч прошёл через поле позади школы."
+        }
+      ]
+    },
+    {
+      "word": "cyclone",
+      "ipa": "ˈsaɪkləʊn",
+      "pos": "noun",
+      "translations": [
+        "тропический циклон",
+        "циклон"
+      ],
+      "senses": [
+        {
+          "en": "A large storm with strong winds spinning around its centre, especially in tropical areas.",
+          "ru": "Крупный шторм с сильными ветрами, вращающимися вокруг его центра, особенно в тропиках."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cyclone brought heavy rain to the coast.",
+          "ru": "Циклон принёс на побережье проливные дожди."
+        },
+        {
+          "en": "Supply flights resumed after the cyclone passed.",
+          "ru": "После того как циклон прошёл, рейсы с грузами возобновились."
+        }
+      ]
+    },
+    {
+      "word": "storm surge",
+      "ipa": "ˈstɔːm sɜːdʒ",
+      "pos": "noun",
+      "translations": [
+        "штормовой нагон",
+        "штормовой подъём воды"
+      ],
+      "senses": [
+        {
+          "en": "An unusual rise in sea level caused by a storm.",
+          "ru": "Необычный подъём уровня моря, вызванный штормом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The storm surge flooded the streets around the harbour.",
+          "ru": "Из-за штормового подъёма воды улицы вокруг гавани затопило."
+        },
+        {
+          "en": "A storm surge pushed seawater into the village.",
+          "ru": "Из-за штормового нагона морская вода хлынула в деревню."
+        }
+      ]
+    },
+    {
+      "word": "lightning strike",
+      "ipa": "ˈlaɪtnɪŋ straɪk",
+      "pos": "noun",
+      "translations": [
+        "удар молнии",
+        "попадание молнии"
+      ],
+      "senses": [
+        {
+          "en": "An event in which lightning hits a person, place or object.",
+          "ru": "Случай, когда молния попадает в человека, предмет или определённое место."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A lightning strike started a fire in the barn.",
+          "ru": "От удара молнии в сарае начался пожар."
+        },
+        {
+          "en": "The tower was damaged by a lightning strike.",
+          "ru": "Башня пострадала от удара молнии."
+        }
+      ]
+    },
+    {
+      "word": "debris",
+      "ipa": "ˈdebriː",
+      "pos": "noun",
+      "translations": [
+        "обломки",
+        "остатки",
+        "мусор"
+      ],
+      "senses": [
+        {
+          "en": "Pieces left behind when something breaks or is destroyed.",
+          "ru": "Куски, которые остаются, когда что-либо ломается или разрушается."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Debris from the damaged roof covered the pavement.",
+          "ru": "Обломки повреждённой крыши покрыли тротуар."
+        },
+        {
+          "en": "Crews removed debris from the road after the storm.",
+          "ru": "После бури рабочие расчистили дорогу от обломков."
+        }
+      ]
+    },
+    {
+      "word": "rubble",
+      "ipa": "ˈrʌbəl",
+      "pos": "noun",
+      "translations": [
+        "строительные обломки",
+        "завалы"
+      ],
+      "senses": [
+        {
+          "en": "Broken bricks, stones and other pieces left when a building falls down.",
+          "ru": "Кирпичи, камни и другие обломки, оставшиеся после обрушения здания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rescuers heard a voice beneath the rubble.",
+          "ru": "Спасатели услышали голос под завалами."
+        },
+        {
+          "en": "A pile of rubble blocked the entrance.",
+          "ru": "Вход перекрыла груда обломков."
+        }
+      ]
+    },
+    {
+      "word": "blackout",
+      "ipa": "ˈblækaʊt",
+      "pos": "noun",
+      "translations": [
+        "отключение электричества",
+        "массовое обесточивание"
+      ],
+      "senses": [
+        {
+          "en": "A time when electricity is unavailable in a building or area.",
+          "ru": "Период, когда в здании или районе нет электричества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The blackout left the whole town without street lights.",
+          "ru": "Из-за отключения электричества весь город остался без уличного освещения."
+        },
+        {
+          "en": "The hospital used generators during the blackout.",
+          "ru": "Во время отключения электричества больница работала на генераторах."
+        }
+      ]
+    },
+    {
+      "word": "power cut",
+      "ipa": "ˈpaʊə kʌt",
+      "pos": "noun",
+      "translations": [
+        "отключение света",
+        "перебой с электричеством"
+      ],
+      "senses": [
+        {
+          "en": "A period when the electricity supply stops.",
+          "ru": "Период, когда прекращается подача электричества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lift stopped between floors during the power cut.",
+          "ru": "Когда отключился свет, лифт застрял между этажами."
+        },
+        {
+          "en": "A fallen tree caused a power cut in our street.",
+          "ru": "Из-за упавшего дерева на нашей улице отключилось электричество."
+        }
+      ]
+    },
+    {
+      "word": "gas leak",
+      "ipa": "ˈɡæs liːk",
+      "pos": "noun",
+      "translations": [
+        "утечка газа"
+      ],
+      "senses": [
+        {
+          "en": "An escape of gas from a pipe, container or appliance.",
+          "ru": "Выход газа из трубы, ёмкости или прибора."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The school was evacuated after a suspected gas leak.",
+          "ru": "Школу эвакуировали из-за подозрения на утечку газа."
+        },
+        {
+          "en": "Engineers traced the gas leak to a damaged pipe.",
+          "ru": "Специалисты установили, что газ утекал из повреждённой трубы."
+        }
+      ]
+    },
+    {
+      "word": "spill",
+      "ipa": "spɪl",
+      "pos": "noun",
+      "translations": [
+        "разлив",
+        "пролитая жидкость"
+      ],
+      "senses": [
+        {
+          "en": "An accidental escape of liquid, especially one that causes harm or danger.",
+          "ru": "Случайный разлив жидкости, особенно если он причиняет вред или создаёт опасность."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The oil spill reached the river before dawn.",
+          "ru": "Разлившаяся нефть попала в реку перед рассветом."
+        },
+        {
+          "en": "The crew contained the spill inside the warehouse.",
+          "ru": "Бригаде удалось локализовать разлив внутри склада."
+        }
+      ]
+    },
+    {
+      "word": "chemical leak",
+      "ipa": "ˈkemɪkəl liːk",
+      "pos": "noun",
+      "translations": [
+        "утечка химикатов",
+        "утечка химического вещества"
+      ],
+      "senses": [
+        {
+          "en": "An accidental escape of a chemical from a container or system.",
+          "ru": "Случайный выход химического вещества из ёмкости или системы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The factory closed after a chemical leak.",
+          "ru": "Завод закрыли после утечки химикатов."
+        },
+        {
+          "en": "The chemical leak was reported shortly before midnight.",
+          "ru": "Об утечке химикатов сообщили незадолго до полуночи."
+        }
+      ]
+    },
+    {
+      "word": "dispatcher",
+      "ipa": "dɪˈspætʃə",
+      "pos": "noun",
+      "translations": [
+        "диспетчер",
+        "оператор экстренной службы"
+      ],
+      "senses": [
+        {
+          "en": "Someone who receives urgent calls and sends the right crew to help.",
+          "ru": "Сотрудник, который принимает экстренные звонки и направляет нужную бригаду на помощь."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dispatcher asked for the nearest street name.",
+          "ru": "Диспетчер спросил, как называется ближайшая улица."
+        },
+        {
+          "en": "A dispatcher sent an ambulance to the flat.",
+          "ru": "Диспетчер направил скорую по адресу квартиры."
+        }
+      ]
+    },
+    {
+      "word": "emergency services",
+      "ipa": "ɪˌmɜːdʒənsi ˈsɜːvɪsɪz",
+      "pos": "noun",
+      "translations": [
+        "экстренные службы",
+        "аварийно-спасательные службы"
+      ],
+      "senses": [
+        {
+          "en": "Organisations such as the police and fire service that respond to emergencies.",
+          "ru": "Службы, например полиция и пожарные, которые реагируют на чрезвычайные ситуации."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The emergency services reached the village by boat.",
+          "ru": "Экстренные службы добрались до деревни на лодке."
+        },
+        {
+          "en": "A neighbour called the emergency services from the pavement.",
+          "ru": "Сосед вызвал экстренные службы, стоя на тротуаре."
+        }
+      ]
+    },
+    {
+      "word": "search party",
+      "ipa": "ˈsɜːtʃ ˌpɑːti",
+      "pos": "noun",
+      "translations": [
+        "поисковая группа",
+        "поисковый отряд"
+      ],
+      "senses": [
+        {
+          "en": "A group of people looking together for someone who is missing.",
+          "ru": "Группа людей, которые вместе ищут пропавшего человека."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A search party set out at first light.",
+          "ru": "Поисковая группа отправилась на рассвете."
+        },
+        {
+          "en": "The search party found the hiker near a stream.",
+          "ru": "Поисковый отряд нашёл туриста возле ручья."
+        }
+      ]
+    },
+    {
+      "word": "take shelter",
+      "ipa": "ˌteɪk ˈʃeltə",
+      "pos": "phrase",
+      "translations": [
+        "укрыться",
+        "найти укрытие"
+      ],
+      "senses": [
+        {
+          "en": "To go somewhere that protects you from danger or bad weather.",
+          "ru": "Перейти в место, защищающее от опасности или непогоды."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We had to take shelter in the railway station.",
+          "ru": "Нам пришлось укрыться на вокзале."
+        },
+        {
+          "en": "Residents were told to take shelter before the storm hit.",
+          "ru": "Жителям велели укрыться до прихода бури."
+        }
+      ]
+    }
+  ]
+}

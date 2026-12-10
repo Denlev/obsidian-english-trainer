@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mergeData } from "../src/data.ts";
 import { PACKS } from "../src/packs/index.ts";
 import { normalizeWord } from "../src/table.ts";
-import { estimateVocab, sampleVocabQuestions, vocabBands, type VocabAnswer, type VocabBand } from "../src/vocab-test.ts";
+import { estimateVocab, vocabTestCeiling, sampleVocabQuestions, vocabBands, type VocabAnswer, type VocabBand } from "../src/vocab-test.ts";
 
 const bands = vocabBands(PACKS);
 
@@ -19,7 +19,8 @@ test("weights guess-corrected shares by band size and rounds to 50", () => {
     ...answersFor(second, "wrong", "wrong", "wrong", "wrong"),
     ...answersFor(extra, "right", "wrong", "unknown", "unknown"),
   ]);
-  assert.equal(result.estimate, 350);
+  // Shares 5/12 and 1/6 times the real band sizes, rounded to 50.
+  assert.equal(result.estimate, Math.round((first.words.length * 5 / 12 + extra.words.length / 6) / 50) * 50);
   assert.ok(Math.abs(result.bands[0].share - 5 / 12) < 1e-10);
   assert.equal(result.bands[1].share, 0);
   assert.ok(Math.abs(result.bands[2].share - 1 / 6) < 1e-10);
@@ -28,7 +29,8 @@ test("weights guess-corrected shares by band size and rounds to 50", () => {
 
 test("all correct reaches the test ceiling (Top 7500 plus «Ещё слова»)", () => {
   const result = estimateVocab(bands, bands.flatMap((band) => answersFor(band, "right", "right", "right", "right")));
-  assert.equal(result.estimate, 8300);
+  assert.equal(result.estimate, vocabTestCeiling(bands));
+  assert.ok(result.estimate > 9000);
   assert.ok(result.bands.every((band) => band.share === 1));
   assert.equal(result.unknown, 0);
 });

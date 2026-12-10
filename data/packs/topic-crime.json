@@ -1,0 +1,2504 @@
+{
+  "id": "topic-crime",
+  "title": "Преступления и закон",
+  "emoji": "🚓",
+  "description": "Преступления, полиция, суд, наказания и права",
+  "free": false,
+  "words": [
+    {
+      "word": "criminal case",
+      "ipa": "ˈkrɪmɪnəl keɪs",
+      "pos": "noun",
+      "translations": [
+        "уголовное дело"
+      ],
+      "senses": [
+        {
+          "en": "A matter dealt with in court because someone may have committed a crime.",
+          "ru": "Дело, которое рассматривают в суде в связи с возможным преступлением."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The criminal case took two years to reach court.",
+          "ru": "Уголовное дело дошло до суда через два года."
+        },
+        {
+          "en": "Several witnesses spoke during the criminal case.",
+          "ru": "При рассмотрении уголовного дела выступили несколько свидетелей."
+        }
+      ]
+    },
+    {
+      "word": "thief",
+      "ipa": "θiːf",
+      "pos": "noun",
+      "translations": [
+        "вор",
+        "похититель"
+      ],
+      "senses": [
+        {
+          "en": "Someone who takes something that belongs to another person.",
+          "ru": "Тот, кто крадёт чужое имущество."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The thief took my bike from outside the library.",
+          "ru": "Вор украл мой велосипед, стоявший у библиотеки."
+        },
+        {
+          "en": "A camera caught the thief as he left the shop.",
+          "ru": "Камера засняла вора, когда он выходил из магазина."
+        }
+      ]
+    },
+    {
+      "word": "stolen goods",
+      "ipa": "ˌstəʊlən ˈɡʊdz",
+      "pos": "noun",
+      "translations": [
+        "краденое",
+        "краденые вещи"
+      ],
+      "senses": [
+        {
+          "en": "Items that someone has taken illegally from their owners.",
+          "ru": "Вещи, которые кто-то незаконно забрал у владельцев."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The stolen goods were returned to their owners.",
+          "ru": "Краденые вещи вернули владельцам."
+        },
+        {
+          "en": "Police found stolen goods in the van.",
+          "ru": "Полиция обнаружила в фургоне краденое."
+        }
+      ]
+    },
+    {
+      "word": "steal",
+      "ipa": "stiːl",
+      "pos": "verb",
+      "translations": [
+        "красть",
+        "украсть"
+      ],
+      "senses": [
+        {
+          "en": "To take something that belongs to someone else without permission.",
+          "ru": "Брать чужое без разрешения владельца."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Someone tried to steal my bike outside the station.",
+          "ru": "Кто-то попытался украсть мой велосипед, припаркованный у станции."
+        },
+        {
+          "en": "People kept stealing parcels from the lobby.",
+          "ru": "Из вестибюля то и дело крали посылки."
+        }
+      ]
+    },
+    {
+      "word": "robbery",
+      "ipa": "ˈrɒbəri",
+      "pos": "noun",
+      "translations": [
+        "ограбление",
+        "разбой"
+      ],
+      "senses": [
+        {
+          "en": "The crime of taking things from people by force or threats.",
+          "ru": "Преступление, при котором у людей отбирают имущество силой или угрозами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bank closed for the day after the robbery.",
+          "ru": "После ограбления банк закрылся до конца дня."
+        },
+        {
+          "en": "Police are investigating a robbery at the petrol station.",
+          "ru": "Полиция расследует ограбление автозаправки."
+        }
+      ]
+    },
+    {
+      "word": "rob",
+      "ipa": "rɒb",
+      "pos": "verb",
+      "translations": [
+        "грабить",
+        "ограбить"
+      ],
+      "senses": [
+        {
+          "en": "To take money or belongings from a person or place by force or threats.",
+          "ru": "Отбирать деньги или вещи у человека или из организации силой или угрозами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A man tried to rob the corner shop last night.",
+          "ru": "Вчера вечером мужчина попытался ограбить магазин на углу."
+        },
+        {
+          "en": "The same gang robbed two banks that summer.",
+          "ru": "Тем летом одна и та же банда ограбила два банка."
+        }
+      ]
+    },
+    {
+      "word": "burglar",
+      "ipa": "ˈbɜːɡlə",
+      "pos": "noun",
+      "translations": [
+        "вор-взломщик",
+        "домушник"
+      ],
+      "senses": [
+        {
+          "en": "Someone who enters a building illegally to steal things.",
+          "ru": "Тот, кто незаконно проникает в здание с целью кражи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A burglar got into the house while we were away.",
+          "ru": "Пока нас не было, в дом проник вор."
+        },
+        {
+          "en": "The burglar left muddy footprints in the hall.",
+          "ru": "Вор оставил в прихожей грязные следы."
+        }
+      ]
+    },
+    {
+      "word": "burglary",
+      "ipa": "ˈbɜːɡləri",
+      "pos": "noun",
+      "translations": [
+        "кража со взломом"
+      ],
+      "senses": [
+        {
+          "en": "The crime of entering a building illegally, usually to steal something.",
+          "ru": "Незаконное проникновение в здание, обычно с целью кражи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We reported a burglary at our neighbour's house.",
+          "ru": "Мы сообщили о краже со взломом в доме соседа."
+        },
+        {
+          "en": "The family changed the locks after the burglary.",
+          "ru": "После кражи со взломом семья поменяла замки."
+        }
+      ]
+    },
+    {
+      "word": "shoplifting",
+      "ipa": "ˈʃɒplɪftɪŋ",
+      "pos": "noun",
+      "translations": [
+        "кража в магазине",
+        "магазинная кража"
+      ],
+      "senses": [
+        {
+          "en": "Taking goods from a shop without paying for them.",
+          "ru": "Кража товара из магазина без оплаты."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two teenagers were stopped on suspicion of shoplifting.",
+          "ru": "Двух подростков остановили по подозрению в магазинной краже."
+        },
+        {
+          "en": "The supermarket reported a rise in shoplifting.",
+          "ru": "Супермаркет сообщил, что кражи участились."
+        }
+      ]
+    },
+    {
+      "word": "apprehend",
+      "ipa": "ˌæprɪˈhend",
+      "pos": "verb",
+      "translations": [
+        "задержать",
+        "поймать"
+      ],
+      "senses": [
+        {
+          "en": "To catch someone suspected of breaking the law.",
+          "ru": "Задержать человека, которого подозревают в нарушении закона."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police hoped to apprehend the suspect before nightfall.",
+          "ru": "Полиция надеялась задержать подозреваемого до темноты."
+        },
+        {
+          "en": "Officers apprehended the man outside his home.",
+          "ru": "Полицейские задержали мужчину у его дома."
+        }
+      ]
+    },
+    {
+      "word": "tip-off",
+      "ipa": "ˈtɪp ɒf",
+      "pos": "noun",
+      "translations": [
+        "наводка",
+        "конфиденциальное сообщение"
+      ],
+      "senses": [
+        {
+          "en": "Information given privately to help the police or someone else act.",
+          "ru": "Сведения, которые передают полиции или другим людям в частном порядке, чтобы те могли принять меры."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police searched the warehouse after an anonymous tip-off.",
+          "ru": "Полиция обыскала склад после анонимной наводки."
+        },
+        {
+          "en": "A tip-off led officers to the missing painting.",
+          "ru": "Благодаря наводке полиция нашла пропавшую картину."
+        }
+      ]
+    },
+    {
+      "word": "cross-examine",
+      "ipa": "ˌkrɒs ɪɡˈzæmɪn",
+      "pos": "verb",
+      "translations": [
+        "перекрёстно допрашивать"
+      ],
+      "senses": [
+        {
+          "en": "To question a witness called by the other side in court.",
+          "ru": "Задавать вопросы в суде свидетелю, которого вызвала другая сторона."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The defence waited until Tuesday to cross-examine the witness.",
+          "ru": "Защита провела перекрёстный допрос свидетеля во вторник."
+        },
+        {
+          "en": "The lawyer cross-examined the officer about his notes.",
+          "ru": "На перекрёстном допросе адвокат расспросил полицейского о его записях."
+        }
+      ]
+    },
+    {
+      "word": "proof",
+      "ipa": "pruːf",
+      "pos": "noun",
+      "translations": [
+        "доказательство",
+        "подтверждение"
+      ],
+      "senses": [
+        {
+          "en": "Facts or information that show something is true.",
+          "ru": "Факты или сведения, которые подтверждают, что что-либо верно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The police found no proof that she was involved.",
+          "ru": "Полиция не нашла доказательств её причастности."
+        },
+        {
+          "en": "The lawyer asked for proof of the payment.",
+          "ru": "Адвокат попросил подтвердить оплату."
+        }
+      ]
+    },
+    {
+      "word": "unlawful",
+      "ipa": "ʌnˈlɔːfəl",
+      "pos": "adj",
+      "translations": [
+        "противозаконный",
+        "неправомерный"
+      ],
+      "senses": [
+        {
+          "en": "Against the law.",
+          "ru": "Запрещённый законом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The court ruled that the search was unlawful.",
+          "ru": "Суд признал обыск незаконным."
+        },
+        {
+          "en": "The ruling found their detention unlawful.",
+          "ru": "Согласно решению суда, их задержание было неправомерным."
+        }
+      ]
+    },
+    {
+      "word": "wrongfully",
+      "ipa": "ˈrɒŋfəli",
+      "pos": "adv",
+      "translations": [
+        "незаконно",
+        "необоснованно"
+      ],
+      "senses": [
+        {
+          "en": "In a way that is unfair or against the law.",
+          "ru": "Несправедливо или с нарушением закона."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She was wrongfully convicted and later cleared.",
+          "ru": "Её ошибочно осудили, а позднее оправдали."
+        },
+        {
+          "en": "The court found that he had been wrongfully detained.",
+          "ru": "Суд установил, что его задержали незаконно."
+        }
+      ]
+    },
+    {
+      "word": "courtroom",
+      "ipa": "ˈkɔːtruːm",
+      "pos": "noun",
+      "translations": [
+        "зал суда"
+      ],
+      "senses": [
+        {
+          "en": "A room where a judge hears cases.",
+          "ru": "Зал, где судья рассматривает дела."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Phones were switched off before we entered the courtroom.",
+          "ru": "Перед входом в зал суда мы выключили телефоны."
+        },
+        {
+          "en": "The courtroom fell silent when the judge returned.",
+          "ru": "Когда судья вернулся, в зале наступила тишина."
+        }
+      ]
+    },
+    {
+      "word": "magistrate",
+      "ipa": "ˈmædʒɪstrət",
+      "pos": "noun",
+      "translations": [
+        "мировой судья"
+      ],
+      "senses": [
+        {
+          "en": "A judge who usually deals with less serious cases.",
+          "ru": "Судья, который обычно рассматривает дела о менее серьёзных правонарушениях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A magistrate heard the case on Monday morning.",
+          "ru": "Мировой судья рассмотрел дело в понедельник утром."
+        },
+        {
+          "en": "The magistrate asked why she had missed the hearing.",
+          "ru": "Мировой судья спросил, почему она пропустила заседание."
+        }
+      ]
+    },
+    {
+      "word": "punishable",
+      "ipa": "ˈpʌnɪʃəbəl",
+      "pos": "adj",
+      "translations": [
+        "наказуемый",
+        "караемый"
+      ],
+      "senses": [
+        {
+          "en": "Able to be punished under a law or rule.",
+          "ru": "Подлежащий наказанию по закону или правилам."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The offence is punishable by a fine.",
+          "ru": "За это правонарушение предусмотрен штраф."
+        },
+        {
+          "en": "The notice said that damaging the monument was punishable.",
+          "ru": "В объявлении говорилось, что за повреждение памятника предусмотрено наказание."
+        }
+      ]
+    },
+    {
+      "word": "prison",
+      "ipa": "ˈprɪzən",
+      "pos": "noun",
+      "translations": [
+        "тюрьма",
+        "место заключения"
+      ],
+      "senses": [
+        {
+          "en": "A place where people are kept as punishment or while awaiting trial.",
+          "ru": "Место, где людей держат в наказание или в ожидании суда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He spent three years in prison for robbery.",
+          "ru": "Он провёл три года в тюрьме за ограбление."
+        },
+        {
+          "en": "The prison allows family visits on Saturdays.",
+          "ru": "По субботам в тюрьме разрешены свидания с родственниками."
+        }
+      ]
+    },
+    {
+      "word": "jail term",
+      "ipa": "ˈdʒeɪl tɜːm",
+      "pos": "noun",
+      "translations": [
+        "тюремный срок",
+        "срок заключения"
+      ],
+      "senses": [
+        {
+          "en": "A period someone is ordered to spend in prison.",
+          "ru": "Срок, который человек должен провести в тюрьме по решению суда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge imposed a six-month jail term.",
+          "ru": "Судья назначил шесть месяцев тюрьмы."
+        },
+        {
+          "en": "Her jail term ended just before Christmas.",
+          "ru": "Срок её заключения закончился перед самым Рождеством."
+        }
+      ]
+    },
+    {
+      "word": "ruling",
+      "ipa": "ˈruːlɪŋ",
+      "pos": "noun",
+      "translations": [
+        "судебное решение",
+        "постановление"
+      ],
+      "senses": [
+        {
+          "en": "An official decision made by a judge or court.",
+          "ru": "Официальное решение, принятое судьёй или судом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The ruling allowed the family to keep their home.",
+          "ru": "Решение суда позволило семье сохранить дом."
+        },
+        {
+          "en": "Both lawyers were in court for the ruling.",
+          "ru": "Оба адвоката присутствовали в суде при оглашении решения."
+        }
+      ]
+    },
+    {
+      "word": "lawyer",
+      "ipa": "ˈlɔːjə",
+      "pos": "noun",
+      "translations": [
+        "адвокат",
+        "юрист"
+      ],
+      "senses": [
+        {
+          "en": "Someone trained to give legal advice or represent people in court.",
+          "ru": "Специалист, который даёт юридические советы или представляет людей в суде."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I spoke to a lawyer before signing the statement.",
+          "ru": "Прежде чем подписать заявление, я поговорил с адвокатом."
+        },
+        {
+          "en": "Her lawyer asked to see the security footage.",
+          "ru": "Её адвокат попросил показать запись с камер наблюдения."
+        }
+      ]
+    },
+    {
+      "word": "victim",
+      "ipa": "ˈvɪktɪm",
+      "pos": "noun",
+      "translations": [
+        "жертва",
+        "потерпевший"
+      ],
+      "senses": [
+        {
+          "en": "A person who is harmed by a crime.",
+          "ru": "Человек, пострадавший в результате преступления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The victim described what happened outside the station.",
+          "ru": "Потерпевший рассказал, что произошло у станции."
+        },
+        {
+          "en": "The charity helps victims of domestic abuse.",
+          "ru": "Благотворительная организация помогает жертвам домашнего насилия."
+        }
+      ]
+    },
+    {
+      "word": "face charges",
+      "ipa": "ˌfeɪs ˈtʃɑːdʒɪz",
+      "pos": "phrase",
+      "translations": [
+        "проходить обвиняемым",
+        "официально обвиняться"
+      ],
+      "senses": [
+        {
+          "en": "To be formally accused of committing a crime.",
+          "ru": "Быть официально обвинённым в совершении преступления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Both men face charges over the warehouse fire.",
+          "ru": "Обоим мужчинам предъявлены обвинения в связи с пожаром на складе."
+        },
+        {
+          "en": "She could face charges for using a stolen card.",
+          "ru": "Ей могут предъявить обвинение за использование украденной карты."
+        }
+      ]
+    },
+    {
+      "word": "plead guilty",
+      "ipa": "ˌpliːd ˈɡɪlti",
+      "pos": "phrase",
+      "translations": [
+        "признать себя виновным"
+      ],
+      "senses": [
+        {
+          "en": "To say officially in court that you committed the crime.",
+          "ru": "Официально признать в суде, что совершил преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "His lawyer said he intended to plead guilty.",
+          "ru": "Его адвокат заявил, что тот намерен признать вину."
+        },
+        {
+          "en": "She decided to plead guilty at the first hearing.",
+          "ru": "Она решила признать вину на первом заседании."
+        }
+      ]
+    },
+    {
+      "word": "con artist",
+      "ipa": "ˈkɒn ˌɑːtɪst",
+      "pos": "noun",
+      "translations": [
+        "мошенник",
+        "аферист"
+      ],
+      "senses": [
+        {
+          "en": "Someone who tricks people into giving them money or valuables.",
+          "ru": "Человек, который обманом выманивает у людей деньги или ценности."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The con artist claimed to work for the bank.",
+          "ru": "Мошенник уверял, что работает в банке."
+        },
+        {
+          "en": "Police warned that a con artist was approaching pensioners.",
+          "ru": "Полиция предупредила, что мошенник обращается к пенсионерам."
+        }
+      ]
+    },
+    {
+      "word": "identity theft",
+      "ipa": "aɪˈdentəti θeft",
+      "pos": "noun",
+      "translations": [
+        "кража персональных данных"
+      ],
+      "senses": [
+        {
+          "en": "Using someone else's personal details to pretend to be them illegally.",
+          "ru": "Незаконное использование чужих персональных данных, чтобы выдать себя за другого человека."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She reported identity theft after finding accounts in her name.",
+          "ru": "Она сообщила о краже персональных данных, обнаружив счета на своё имя."
+        },
+        {
+          "en": "The police investigated the complaint as identity theft.",
+          "ru": "Полиция расследовала жалобу как случай кражи персональных данных."
+        }
+      ]
+    },
+    {
+      "word": "pickpocket",
+      "ipa": "ˈpɪkpɒkɪt",
+      "pos": "noun",
+      "translations": [
+        "карманник",
+        "карманный вор"
+      ],
+      "senses": [
+        {
+          "en": "Someone who quietly steals things from people's pockets or bags.",
+          "ru": "Вор, который незаметно вытаскивает вещи из чужих карманов или сумок."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A pickpocket took my phone on the tram.",
+          "ru": "Карманник вытащил у меня телефон в трамвае."
+        },
+        {
+          "en": "Police caught a pickpocket near the market entrance.",
+          "ru": "Полиция поймала карманника у входа на рынок."
+        }
+      ]
+    },
+    {
+      "word": "mugging",
+      "ipa": "ˈmʌɡɪŋ",
+      "pos": "noun",
+      "translations": [
+        "уличное ограбление",
+        "нападение с ограблением"
+      ],
+      "senses": [
+        {
+          "en": "An attack on someone in public to steal from them.",
+          "ru": "Нападение на человека в общественном месте с целью ограбления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A witness called the police after the mugging.",
+          "ru": "После уличного ограбления очевидец вызвал полицию."
+        },
+        {
+          "en": "There was a mugging near the station last night.",
+          "ru": "Вчера вечером у станции произошло ограбление."
+        }
+      ]
+    },
+    {
+      "word": "assault",
+      "ipa": "əˈsɔːlt",
+      "pos": "noun",
+      "translations": [
+        "нападение",
+        "физическое нападение"
+      ],
+      "senses": [
+        {
+          "en": "A physical attack on another person.",
+          "ru": "Применение физической силы против другого человека."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police are investigating an assault outside the pub.",
+          "ru": "Полиция расследует нападение у паба."
+        },
+        {
+          "en": "The victim reported the assault the following morning.",
+          "ru": "Потерпевший сообщил о нападении на следующее утро."
+        }
+      ]
+    },
+    {
+      "word": "vandalism",
+      "ipa": "ˈvændəlɪzəm",
+      "pos": "noun",
+      "translations": [
+        "вандализм",
+        "порча имущества"
+      ],
+      "senses": [
+        {
+          "en": "Deliberately damaging property that belongs to someone else or the public.",
+          "ru": "Умышленная порча чужого или общественного имущества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Vandalism left several park benches unusable.",
+          "ru": "Из-за вандализма несколько скамеек в парке пришли в негодность."
+        },
+        {
+          "en": "The broken shelter was the latest act of vandalism.",
+          "ru": "Разгромленный навес на остановке стал последним случаем вандализма."
+        }
+      ]
+    },
+    {
+      "word": "trespass",
+      "ipa": "ˈtrespəs",
+      "pos": "verb",
+      "translations": [
+        "проникать без разрешения"
+      ],
+      "senses": [
+        {
+          "en": "To go onto someone else's land without permission.",
+          "ru": "Заходить на чужой участок без разрешения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hikers didn't mean to trespass on private land.",
+          "ru": "Туристы не собирались заходить на частную территорию без разрешения."
+        },
+        {
+          "en": "He admitted trespassing in the fenced yard.",
+          "ru": "Он признал, что без разрешения проник в огороженный двор."
+        }
+      ]
+    },
+    {
+      "word": "kidnapping",
+      "ipa": "ˈkɪdnæpɪŋ",
+      "pos": "noun",
+      "translations": [
+        "похищение человека"
+      ],
+      "senses": [
+        {
+          "en": "The crime of taking someone away and holding them against their will.",
+          "ru": "Преступление, при котором человека похищают и удерживают против его воли."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Detectives questioned two people about the kidnapping.",
+          "ru": "Детективы допросили двух человек по делу о похищении."
+        },
+        {
+          "en": "The kidnapping was reported the same evening.",
+          "ru": "О похищении сообщили в тот же вечер."
+        }
+      ]
+    },
+    {
+      "word": "smuggling",
+      "ipa": "ˈsmʌɡlɪŋ",
+      "pos": "noun",
+      "translations": [
+        "контрабанда"
+      ],
+      "senses": [
+        {
+          "en": "Moving people or goods across a border in secret and against the law.",
+          "ru": "Тайная незаконная перевозка людей или товаров через границу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Customs officers uncovered a smuggling operation at the port.",
+          "ru": "Таможенники раскрыли схему контрабанды в порту."
+        },
+        {
+          "en": "He was questioned about the smuggling of rare birds.",
+          "ru": "Его допросили по делу о контрабанде редких птиц."
+        }
+      ]
+    },
+    {
+      "word": "bribery",
+      "ipa": "ˈbraɪbəri",
+      "pos": "noun",
+      "translations": [
+        "взяточничество",
+        "подкуп"
+      ],
+      "senses": [
+        {
+          "en": "Offering money or gifts to make someone do something dishonest.",
+          "ru": "Предложение денег или подарков, чтобы склонить человека к нечестному поступку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The official resigned after an investigation into bribery.",
+          "ru": "Чиновник ушёл в отставку после расследования по делу о взятках."
+        },
+        {
+          "en": "The contractor was charged with bribery.",
+          "ru": "Подрядчику предъявили обвинение в подкупе."
+        }
+      ]
+    },
+    {
+      "word": "blackmail",
+      "ipa": "ˈblækmeɪl",
+      "pos": "noun",
+      "translations": [
+        "шантаж"
+      ],
+      "senses": [
+        {
+          "en": "Threatening to reveal a secret unless someone pays or does what you want.",
+          "ru": "Угроза раскрыть тайну, если человек не заплатит или не выполнит требование."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She reported the blackmail after receiving another threatening message.",
+          "ru": "Получив очередное сообщение с угрозами, она заявила о шантаже."
+        },
+        {
+          "en": "The messages were central to the blackmail case.",
+          "ru": "Эти сообщения сыграли ключевую роль в деле о шантаже."
+        }
+      ]
+    },
+    {
+      "word": "arson",
+      "ipa": "ˈɑːsən",
+      "pos": "noun",
+      "translations": [
+        "умышленный поджог",
+        "поджог"
+      ],
+      "senses": [
+        {
+          "en": "The crime of deliberately setting fire to property.",
+          "ru": "Умышленное уничтожение или повреждение имущества огнём как преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police suspect arson in the fire at the warehouse.",
+          "ru": "Полиция подозревает, что пожар на складе устроили намеренно."
+        },
+        {
+          "en": "A teenager was charged with arson after the fire.",
+          "ru": "После пожара подростку предъявили обвинение в поджоге."
+        }
+      ]
+    },
+    {
+      "word": "murder",
+      "ipa": "ˈmɜːdə",
+      "pos": "noun",
+      "translations": [
+        "убийство",
+        "умышленное убийство"
+      ],
+      "senses": [
+        {
+          "en": "The crime of intentionally killing another person.",
+          "ru": "Умышленное лишение жизни другого человека как преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Detectives reopened the murder case after ten years.",
+          "ru": "Детективы возобновили расследование убийства спустя десять лет."
+        },
+        {
+          "en": "The jury found him guilty of murder.",
+          "ru": "Присяжные признали его виновным в убийстве."
+        }
+      ]
+    },
+    {
+      "word": "manslaughter",
+      "ipa": "ˈmænslɔːtə",
+      "pos": "noun",
+      "translations": [
+        "непредумышленное убийство"
+      ],
+      "senses": [
+        {
+          "en": "Unlawfully causing someone's death in circumstances that do not amount to murder.",
+          "ru": "Противоправное причинение смерти человеку при обстоятельствах, которые не позволяют квалифицировать деяние как умышленное убийство."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The driver was tried for manslaughter after the fatal collision.",
+          "ru": "После смертельного столкновения водителя судили за непредумышленное убийство."
+        },
+        {
+          "en": "The jury returned a verdict of manslaughter.",
+          "ru": "Присяжные вынесли вердикт о непредумышленном убийстве."
+        }
+      ]
+    },
+    {
+      "word": "misdemeanour",
+      "ipa": "ˌmɪsdɪˈmiːnə",
+      "pos": "noun",
+      "translations": [
+        "мелкое правонарушение",
+        "проступок"
+      ],
+      "senses": [
+        {
+          "en": "An offence that the law treats as less serious.",
+          "ru": "Правонарушение, которое по закону относится к менее серьёзным."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lawyer explained that the charge was a misdemeanour.",
+          "ru": "Адвокат объяснил, что обвинение касается мелкого правонарушения."
+        },
+        {
+          "en": "A misdemeanour still appeared on his record.",
+          "ru": "В его досье всё равно осталась запись о мелком правонарушении."
+        }
+      ]
+    },
+    {
+      "word": "offender",
+      "ipa": "əˈfendə",
+      "pos": "noun",
+      "translations": [
+        "правонарушитель",
+        "преступник"
+      ],
+      "senses": [
+        {
+          "en": "A person who has broken the law.",
+          "ru": "Человек, нарушивший закон."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The offender apologised to the shop owner in court.",
+          "ru": "Правонарушитель извинился перед владельцем магазина в суде."
+        },
+        {
+          "en": "The judge took the offender's age into account.",
+          "ru": "Судья учёл возраст правонарушителя."
+        }
+      ]
+    },
+    {
+      "word": "criminal",
+      "ipa": "ˈkrɪmɪnəl",
+      "pos": "noun",
+      "translations": [
+        "преступник"
+      ],
+      "senses": [
+        {
+          "en": "A person who has committed a crime.",
+          "ru": "Человек, совершивший преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The photo helped police identify the criminal.",
+          "ru": "Фотография помогла полиции опознать преступника."
+        },
+        {
+          "en": "The gang recruited criminals with experience in fraud.",
+          "ru": "Банда вербовала преступников с опытом мошенничества."
+        }
+      ]
+    },
+    {
+      "word": "detective",
+      "ipa": "dɪˈtektɪv",
+      "pos": "noun",
+      "translations": [
+        "детектив",
+        "сыщик"
+      ],
+      "senses": [
+        {
+          "en": "Someone whose job is to find out how a crime happened.",
+          "ru": "Специалист, который выясняет обстоятельства преступления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The detective interviewed everyone who had seen the car.",
+          "ru": "Детектив опросил всех, кто видел машину."
+        },
+        {
+          "en": "Two detectives knocked on our door this morning.",
+          "ru": "Сегодня утром к нам постучались два детектива."
+        }
+      ]
+    },
+    {
+      "word": "officer",
+      "ipa": "ˈɒfɪsə",
+      "pos": "noun",
+      "translations": [
+        "полицейский",
+        "сотрудник полиции"
+      ],
+      "senses": [
+        {
+          "en": "A member of the police.",
+          "ru": "Сотрудник полиции."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An officer took down my name and phone number.",
+          "ru": "Полицейский записал моё имя и номер телефона."
+        },
+        {
+          "en": "Two officers checked the shop's security cameras.",
+          "ru": "Двое полицейских проверили камеры наблюдения в магазине."
+        }
+      ]
+    },
+    {
+      "word": "patrol",
+      "ipa": "pəˈtrəʊl",
+      "pos": "noun",
+      "translations": [
+        "патруль",
+        "патрулирование"
+      ],
+      "senses": [
+        {
+          "en": "A regular trip around an area to check that it is safe.",
+          "ru": "Регулярный обход или объезд территории для проверки безопасности."
+        },
+        {
+          "en": "A group of people sent to check an area.",
+          "ru": "Группа людей, направленная для обхода или объезда территории."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Officers found the abandoned bike on their evening patrol.",
+          "ru": "Во время вечернего патрулирования полицейские нашли брошенный велосипед."
+        },
+        {
+          "en": "A police patrol stopped beside the damaged shopfront.",
+          "ru": "У повреждённой витрины остановился полицейский патруль."
+        }
+      ]
+    },
+    {
+      "word": "mugshot",
+      "ipa": "ˈmʌɡʃɒt",
+      "pos": "noun",
+      "translations": [
+        "полицейская фотография",
+        "снимок задержанного"
+      ],
+      "senses": [
+        {
+          "en": "A police photograph of someone who has been arrested.",
+          "ru": "Фотография человека, сделанная полицией после задержания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The newspaper printed a mugshot of the suspect.",
+          "ru": "Газета опубликовала полицейскую фотографию подозреваемого."
+        },
+        {
+          "en": "The police released his mugshot on Tuesday.",
+          "ru": "Во вторник полиция обнародовала фотографию задержанного."
+        }
+      ]
+    },
+    {
+      "word": "alibi",
+      "ipa": "ˈæləbaɪ",
+      "pos": "noun",
+      "translations": [
+        "алиби"
+      ],
+      "senses": [
+        {
+          "en": "Proof or a claim that you were elsewhere when a crime happened.",
+          "ru": "Доказательство или заявление, что в момент преступления вы были в другом месте."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The detective checked his alibi against the train times.",
+          "ru": "Детектив проверил его алиби по расписанию поездов."
+        },
+        {
+          "en": "Three friends confirmed her alibi.",
+          "ru": "Трое друзей подтвердили её алиби."
+        }
+      ]
+    },
+    {
+      "word": "commit a crime",
+      "ipa": "kəˌmɪt ə ˈkraɪm",
+      "pos": "phrase",
+      "translations": [
+        "совершить преступление"
+      ],
+      "senses": [
+        {
+          "en": "To do something that the law treats as a crime.",
+          "ru": "Сделать то, что закон признаёт преступлением."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She insisted that she would never commit a crime.",
+          "ru": "Она настаивала, что никогда не совершила бы преступления."
+        },
+        {
+          "en": "A person can commit a crime without hurting anyone physically.",
+          "ru": "Можно совершить преступление, не причинив никому физического вреда."
+        }
+      ]
+    },
+    {
+      "word": "break into",
+      "ipa": "ˌbreɪk ˈɪntə",
+      "pos": "phrase",
+      "translations": [
+        "вламываться",
+        "проникать со взломом"
+      ],
+      "senses": [
+        {
+          "en": "To enter a building or vehicle by force and without permission.",
+          "ru": "Проникать в здание или транспортное средство силой и без разрешения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Someone tried to break into our garage last night.",
+          "ru": "Вчера ночью кто-то пытался взломать наш гараж."
+        },
+        {
+          "en": "This is the second attempt to break into the shop.",
+          "ru": "Это уже вторая попытка проникнуть в магазин со взломом."
+        }
+      ]
+    },
+    {
+      "word": "turn yourself in",
+      "ipa": "ˌtɜːn jəˌself ˈɪn",
+      "pos": "phrase",
+      "translations": [
+        "сдаться полиции",
+        "явиться с повинной"
+      ],
+      "senses": [
+        {
+          "en": "To go to the police voluntarily so they can arrest you.",
+          "ru": "Добровольно явиться в полицию, чтобы сдаться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "If you're wanted, you can turn yourself in.",
+          "ru": "Если тебя разыскивают, ты можешь сам сдаться полиции."
+        },
+        {
+          "en": "When did you decide to turn yourself in?",
+          "ru": "Когда ты решил сдаться полиции?"
+        }
+      ]
+    },
+    {
+      "word": "prosecution",
+      "ipa": "ˌprɒsɪˈkjuːʃən",
+      "pos": "noun",
+      "translations": [
+        "обвинение",
+        "уголовное преследование"
+      ],
+      "senses": [
+        {
+          "en": "The people in court who try to show that someone committed a crime.",
+          "ru": "Сторона в суде, которая пытается доказать, что человек совершил преступление."
+        },
+        {
+          "en": "The process of bringing a criminal case against someone.",
+          "ru": "Процесс привлечения человека к уголовной ответственности через суд."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The prosecution called its final witness on Friday.",
+          "ru": "В пятницу обвинение вызвало своего последнего свидетеля."
+        },
+        {
+          "en": "The investigation ended without a prosecution.",
+          "ru": "Расследование завершилось без уголовного преследования."
+        }
+      ]
+    },
+    {
+      "word": "prosecutor",
+      "ipa": "ˈprɒsɪkjuːtə",
+      "pos": "noun",
+      "translations": [
+        "прокурор",
+        "государственный обвинитель"
+      ],
+      "senses": [
+        {
+          "en": "A lawyer who tries to prove in court that someone committed a crime.",
+          "ru": "Юрист, который в суде доказывает, что человек совершил преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The prosecutor asked the witness to describe the car.",
+          "ru": "Прокурор попросил свидетеля описать машину."
+        },
+        {
+          "en": "The prosecutor showed the jury a series of photographs.",
+          "ru": "Прокурор показал присяжным несколько фотографий."
+        }
+      ]
+    },
+    {
+      "word": "defence",
+      "ipa": "dɪˈfens",
+      "pos": "noun",
+      "translations": [
+        "защита",
+        "сторона защиты"
+      ],
+      "senses": [
+        {
+          "en": "The people and arguments that support someone accused of a crime in court.",
+          "ru": "Люди, выступающие в суде в защиту обвиняемого, и их доводы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The defence asked for more time to review the documents.",
+          "ru": "Защита попросила больше времени на изучение документов."
+        },
+        {
+          "en": "Her lawyer prepared a defence based on the camera footage.",
+          "ru": "Её адвокат выстроил защиту на основе записи с камер."
+        }
+      ]
+    },
+    {
+      "word": "the accused",
+      "ipa": "ði əˈkjuːzd",
+      "pos": "noun",
+      "translations": [
+        "обвиняемый",
+        "подсудимый"
+      ],
+      "senses": [
+        {
+          "en": "The person or people formally charged with a crime.",
+          "ru": "Человек или группа людей, которым официально предъявили обвинение в преступлении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The accused sat beside her lawyer throughout the hearing.",
+          "ru": "Обвиняемая сидела рядом с адвокатом всё заседание."
+        },
+        {
+          "en": "The witness said she had never met the accused.",
+          "ru": "Свидетельница сказала, что никогда не встречала обвиняемого."
+        }
+      ]
+    },
+    {
+      "word": "juror",
+      "ipa": "ˈdʒʊərə",
+      "pos": "noun",
+      "translations": [
+        "присяжный",
+        "присяжный заседатель"
+      ],
+      "senses": [
+        {
+          "en": "A member of a group that listens to a court case and decides facts.",
+          "ru": "Участник группы, которая заслушивает дело в суде и устанавливает обстоятельства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "One juror asked to see the photograph again.",
+          "ru": "Один из присяжных попросил ещё раз показать фотографию."
+        },
+        {
+          "en": "Each juror heard the same recording in court.",
+          "ru": "Каждый из присяжных прослушал одну и ту же запись в суде."
+        }
+      ]
+    },
+    {
+      "word": "retrial",
+      "ipa": "ˈriːtraɪəl",
+      "pos": "noun",
+      "translations": [
+        "повторное рассмотрение дела",
+        "повторный процесс"
+      ],
+      "senses": [
+        {
+          "en": "A new trial of a case that a court has heard before.",
+          "ru": "Новое судебное разбирательство по делу, которое уже рассматривалось."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The court ordered a retrial after finding a serious error.",
+          "ru": "Суд назначил повторное разбирательство, обнаружив серьёзную ошибку."
+        },
+        {
+          "en": "Two witnesses were recalled for the retrial.",
+          "ru": "На повторное слушание вновь вызвали двух свидетелей."
+        }
+      ]
+    },
+    {
+      "word": "hearing",
+      "ipa": "ˈhɪərɪŋ",
+      "pos": "noun",
+      "translations": [
+        "слушание",
+        "судебное заседание"
+      ],
+      "senses": [
+        {
+          "en": "A meeting where a court listens to facts and arguments.",
+          "ru": "Заседание, на котором суд изучает факты и выслушивает доводы сторон."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hearing lasted just under an hour.",
+          "ru": "Слушание длилось чуть меньше часа."
+        },
+        {
+          "en": "The judge moved the hearing to next Thursday.",
+          "ru": "Судья перенёс заседание на следующий четверг."
+        }
+      ]
+    },
+    {
+      "word": "testify",
+      "ipa": "ˈtestɪfaɪ",
+      "pos": "verb",
+      "translations": [
+        "давать показания",
+        "свидетельствовать"
+      ],
+      "senses": [
+        {
+          "en": "To tell a court what you know about a case.",
+          "ru": "Сообщать суду то, что известно по рассматриваемому делу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two neighbours agreed to testify about what they saw.",
+          "ru": "Двое соседей согласились дать показания о том, что видели."
+        },
+        {
+          "en": "The officer will testify at the hearing tomorrow.",
+          "ru": "Полицейский даст показания на завтрашнем заседании."
+        }
+      ]
+    },
+    {
+      "word": "witness statement",
+      "ipa": "ˈwɪtnəs ˌsteɪtmənt",
+      "pos": "noun",
+      "translations": [
+        "показания свидетеля",
+        "свидетельские показания"
+      ],
+      "senses": [
+        {
+          "en": "A written account of what a witness saw, heard or knows.",
+          "ru": "Письменное изложение того, что свидетель видел, слышал или знает."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She signed her witness statement at the police station.",
+          "ru": "Она подписала свои показания в полицейском участке."
+        },
+        {
+          "en": "The lawyer read the witness statement aloud in court.",
+          "ru": "Адвокат зачитал в суде показания свидетеля."
+        }
+      ]
+    },
+    {
+      "word": "warrant",
+      "ipa": "ˈwɒrənt",
+      "pos": "noun",
+      "translations": [
+        "ордер",
+        "судебное разрешение"
+      ],
+      "senses": [
+        {
+          "en": "An official document allowing police to make an arrest or search a place.",
+          "ru": "Официальный документ, разрешающий полиции задержать человека или провести обыск."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The officers had a warrant to search the flat.",
+          "ru": "У полицейских был ордер на обыск квартиры."
+        },
+        {
+          "en": "A judge issued a warrant for his arrest.",
+          "ru": "Судья выдал ордер на его арест."
+        }
+      ]
+    },
+    {
+      "word": "bail",
+      "ipa": "beɪl",
+      "pos": "noun",
+      "translations": [
+        "освобождение под залог",
+        "залог"
+      ],
+      "senses": [
+        {
+          "en": "Permission to stay out of prison while waiting for a court hearing.",
+          "ru": "Разрешение оставаться на свободе в ожидании судебного заседания."
+        },
+        {
+          "en": "Money paid as a promise to return to court.",
+          "ru": "Деньги, внесённые в качестве гарантии явки в суд."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She was released on bail until the next hearing.",
+          "ru": "Её освободили под залог до следующего заседания."
+        },
+        {
+          "en": "His family raised enough money to post bail.",
+          "ru": "Его семья собрала достаточно денег, чтобы внести залог."
+        }
+      ]
+    },
+    {
+      "word": "custody",
+      "ipa": "ˈkʌstədi",
+      "pos": "noun",
+      "translations": [
+        "содержание под стражей",
+        "заключение под стражу"
+      ],
+      "senses": [
+        {
+          "en": "The state of being held by the police or in prison.",
+          "ru": "Нахождение под стражей в полиции или в тюрьме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The suspect remained in police custody overnight.",
+          "ru": "Подозреваемый провёл ночь под стражей в полиции."
+        },
+        {
+          "en": "She was taken into custody after the hearing.",
+          "ru": "После заседания её взяли под стражу."
+        }
+      ]
+    },
+    {
+      "word": "plead not guilty",
+      "ipa": "ˌpliːd nɒt ˈɡɪlti",
+      "pos": "phrase",
+      "translations": [
+        "не признавать вину"
+      ],
+      "senses": [
+        {
+          "en": "To tell a court formally that you deny the charge.",
+          "ru": "Официально заявить суду, что не признаёшь себя виновным по предъявленному обвинению."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her lawyer said she would plead not guilty.",
+          "ru": "Её адвокат заявил, что она не признает вину."
+        },
+        {
+          "en": "All three men chose to plead not guilty.",
+          "ru": "Все трое мужчин решили не признавать себя виновными."
+        }
+      ]
+    },
+    {
+      "word": "conviction",
+      "ipa": "kənˈvɪkʃən",
+      "pos": "noun",
+      "translations": [
+        "обвинительный приговор",
+        "судимость"
+      ],
+      "senses": [
+        {
+          "en": "An official decision that someone is guilty of a crime.",
+          "ru": "Официальное решение суда о виновности человека в преступлении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "New evidence led the court to overturn her conviction.",
+          "ru": "Из-за новых доказательств суд отменил вынесенный ей обвинительный приговор."
+        },
+        {
+          "en": "He has a previous conviction for burglary.",
+          "ru": "У него уже есть судимость за кражу со взломом."
+        }
+      ]
+    },
+    {
+      "word": "exonerate",
+      "ipa": "ɪɡˈzɒnəreɪt",
+      "pos": "verb",
+      "translations": [
+        "оправдать",
+        "снять обвинения"
+      ],
+      "senses": [
+        {
+          "en": "To show officially that someone is innocent or wrongly blamed.",
+          "ru": "Официально подтвердить, что человек невиновен или что его обвинили ошибочно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lawyer hoped the footage would exonerate her client.",
+          "ru": "Адвокат надеялась, что запись докажет невиновность её клиента."
+        },
+        {
+          "en": "New evidence exonerated a man jailed for robbery.",
+          "ru": "Новые доказательства подтвердили невиновность мужчины, осуждённого за ограбление."
+        }
+      ]
+    },
+    {
+      "word": "acquittal",
+      "ipa": "əˈkwɪtəl",
+      "pos": "noun",
+      "translations": [
+        "оправдательный приговор",
+        "оправдание"
+      ],
+      "senses": [
+        {
+          "en": "A court decision that someone is not guilty of a charge.",
+          "ru": "Решение суда о том, что человек невиновен по предъявленному обвинению."
+        }
+      ],
+      "examples": [
+        {
+          "en": "His acquittal ended months of uncertainty for the family.",
+          "ru": "Оправдательный приговор положил конец нескольким месяцам неопределённости для семьи."
+        },
+        {
+          "en": "The judge announced the acquittal shortly after noon.",
+          "ru": "Судья огласил оправдательный приговор вскоре после полудня."
+        }
+      ]
+    },
+    {
+      "word": "overturn",
+      "ipa": "ˌəʊvəˈtɜːn",
+      "pos": "verb",
+      "translations": [
+        "отменить решение",
+        "отменить приговор"
+      ],
+      "senses": [
+        {
+          "en": "To officially reverse a decision made by a court or authority.",
+          "ru": "Официально отменить решение суда или другого органа власти."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her lawyers asked the court to overturn the ruling.",
+          "ru": "Её адвокаты попросили суд отменить решение."
+        },
+        {
+          "en": "The appeal court overturned his conviction last year.",
+          "ru": "В прошлом году апелляционный суд отменил его обвинительный приговор."
+        }
+      ]
+    },
+    {
+      "word": "uphold",
+      "ipa": "ʌpˈhəʊld",
+      "pos": "verb",
+      "translations": [
+        "оставить в силе",
+        "подтвердить"
+      ],
+      "senses": [
+        {
+          "en": "To decide that an earlier official decision should still apply.",
+          "ru": "Решить, что ранее принятое официальное решение остаётся в силе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The higher court chose to uphold the decision.",
+          "ru": "Вышестоящий суд решил оставить решение в силе."
+        },
+        {
+          "en": "The court will uphold the ban on contacting the witness.",
+          "ru": "Суд оставит в силе запрет на контакты со свидетелем."
+        }
+      ]
+    },
+    {
+      "word": "drop the charges",
+      "ipa": "ˌdrɒp ðə ˈtʃɑːdʒɪz",
+      "pos": "phrase",
+      "translations": [
+        "снять обвинения"
+      ],
+      "senses": [
+        {
+          "en": "To stop pursuing formal accusations against someone.",
+          "ru": "Отказаться от дальнейшего преследования по предъявленным обвинениям."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Prosecutors agreed to drop the charges after reviewing the footage.",
+          "ru": "Изучив запись, прокуроры согласились снять обвинения."
+        },
+        {
+          "en": "Her lawyer asked them to drop the charges immediately.",
+          "ru": "Её адвокат попросил немедленно снять обвинения."
+        }
+      ]
+    },
+    {
+      "word": "sue",
+      "ipa": "suː",
+      "pos": "verb",
+      "translations": [
+        "подать в суд",
+        "предъявить иск"
+      ],
+      "senses": [
+        {
+          "en": "To take someone to court, usually to ask for money for harm done.",
+          "ru": "Обратиться в суд с иском, обычно с требованием возместить причинённый ущерб."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She plans to sue the landlord over the unsafe stairs.",
+          "ru": "Она собирается подать в суд на хозяина жилья из-за опасной лестницы."
+        },
+        {
+          "en": "The cyclist sued the driver for the cost of treatment.",
+          "ru": "Велосипедист подал иск к водителю о возмещении расходов на лечение."
+        }
+      ]
+    },
+    {
+      "word": "legal dispute",
+      "ipa": "ˌliːɡəl dɪˈspjuːt",
+      "pos": "noun",
+      "translations": [
+        "правовой спор",
+        "юридический спор"
+      ],
+      "senses": [
+        {
+          "en": "A disagreement about rights or duties that may go to court.",
+          "ru": "Спор о правах или обязанностях, который может быть передан в суд."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A legal dispute delayed the sale of the house.",
+          "ru": "Правовой спор задержал продажу дома."
+        },
+        {
+          "en": "The neighbours settled their legal dispute without a hearing.",
+          "ru": "Соседи урегулировали спор без судебного заседания."
+        }
+      ]
+    },
+    {
+      "word": "lawful",
+      "ipa": "ˈlɔːfəl",
+      "pos": "adj",
+      "translations": [
+        "законный",
+        "правомерный"
+      ],
+      "senses": [
+        {
+          "en": "Allowed by law.",
+          "ru": "Разрешённый законом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He argued that the search was lawful.",
+          "ru": "Он утверждал, что обыск был законным."
+        },
+        {
+          "en": "The owner had a lawful reason to refuse entry.",
+          "ru": "У владельца было законное основание отказать во входе."
+        }
+      ]
+    },
+    {
+      "word": "illegal",
+      "ipa": "ɪˈliːɡəl",
+      "pos": "adj",
+      "translations": [
+        "незаконный",
+        "нелегальный"
+      ],
+      "senses": [
+        {
+          "en": "Forbidden by law.",
+          "ru": "Запрещённый законом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The officers seized illegal copies of the software.",
+          "ru": "Полицейские изъяли нелегальные копии программы."
+        },
+        {
+          "en": "The council is investigating illegal dumping near the river.",
+          "ru": "Местные власти расследуют незаконный сброс отходов у реки."
+        }
+      ]
+    },
+    {
+      "word": "summon",
+      "ipa": "ˈsʌmən",
+      "pos": "verb",
+      "translations": [
+        "вызвать в суд",
+        "вызвать повесткой"
+      ],
+      "senses": [
+        {
+          "en": "To officially order someone to appear in court.",
+          "ru": "Официально потребовать, чтобы человек явился в суд."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge decided to summon a second witness.",
+          "ru": "Судья решил вызвать второго свидетеля."
+        },
+        {
+          "en": "Both drivers were summoned to court in June.",
+          "ru": "Обоих водителей вызвали в суд в июне."
+        }
+      ]
+    },
+    {
+      "word": "serve a sentence",
+      "ipa": "ˌsɜːv ə ˈsentəns",
+      "pos": "phrase",
+      "translations": [
+        "отбывать наказание",
+        "отбывать срок"
+      ],
+      "senses": [
+        {
+          "en": "To spend the time under punishment that a court has ordered.",
+          "ru": "Отбывать назначенное судом наказание в течение установленного срока."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He returned to Britain to serve a sentence there.",
+          "ru": "Он вернулся в Великобританию, чтобы отбыть наказание там."
+        },
+        {
+          "en": "She must serve a sentence of three months.",
+          "ru": "Она должна отбыть трёхмесячный срок."
+        }
+      ]
+    },
+    {
+      "word": "forgery",
+      "ipa": "ˈfɔːdʒəri",
+      "pos": "noun",
+      "translations": [
+        "подделка",
+        "подлог"
+      ],
+      "senses": [
+        {
+          "en": "Making a false copy, signature or document in order to deceive people.",
+          "ru": "Изготовление поддельной копии, подписи или документа с целью обмана."
+        },
+        {
+          "en": "A false copy made to look real.",
+          "ru": "Поддельная копия, которую выдают за настоящую."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He was charged with forgery after the bank investigated.",
+          "ru": "После проверки банка ему предъявили обвинение в подделке документов."
+        },
+        {
+          "en": "Experts agreed that the will was a forgery.",
+          "ru": "Эксперты сошлись во мнении, что завещание было поддельным."
+        }
+      ]
+    },
+    {
+      "word": "counterfeit",
+      "ipa": "ˈkaʊntəfɪt",
+      "pos": "adj",
+      "translations": [
+        "поддельный",
+        "фальшивый"
+      ],
+      "senses": [
+        {
+          "en": "Made to look real so people will mistake it for the real thing.",
+          "ru": "Изготовленный так, чтобы люди приняли его за подлинник."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cashier noticed a counterfeit note in the till.",
+          "ru": "Кассир заметил в кассе фальшивую купюру."
+        },
+        {
+          "en": "Police seized hundreds of counterfeit watches at the market.",
+          "ru": "Полиция изъяла на рынке сотни поддельных часов."
+        }
+      ]
+    },
+    {
+      "word": "extortion",
+      "ipa": "ɪkˈstɔːʃən",
+      "pos": "noun",
+      "translations": [
+        "вымогательство"
+      ],
+      "senses": [
+        {
+          "en": "Getting money or things from someone by using threats or force.",
+          "ru": "Получение денег или имущества с помощью угроз или силы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The shopkeeper reported the extortion to police.",
+          "ru": "Владелец магазина сообщил полиции о вымогательстве."
+        },
+        {
+          "en": "Two members of the gang were jailed for extortion.",
+          "ru": "Двое участников банды попали в тюрьму за вымогательство."
+        }
+      ]
+    },
+    {
+      "word": "harassment",
+      "ipa": "həˈræsmənt",
+      "pos": "noun",
+      "translations": [
+        "преследование",
+        "домогательства",
+        "травля"
+      ],
+      "senses": [
+        {
+          "en": "Repeated unwanted behaviour that upsets or frightens another person.",
+          "ru": "Повторяющиеся нежелательные действия, которые причиняют человеку страдания или пугают его."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She kept the messages as evidence of harassment.",
+          "ru": "Она сохранила сообщения как доказательство преследования."
+        },
+        {
+          "en": "Police investigated a complaint of harassment by a neighbour.",
+          "ru": "Полиция расследовала жалобу на преследование со стороны соседа."
+        }
+      ]
+    },
+    {
+      "word": "stalk",
+      "ipa": "stɔːk",
+      "pos": "verb",
+      "translations": [
+        "преследовать",
+        "навязчиво следить"
+      ],
+      "senses": [
+        {
+          "en": "To follow or watch someone repeatedly in a way that frightens them.",
+          "ru": "Постоянно ходить за человеком или следить за ним, вызывая у него страх."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She told police that her ex had started to stalk her.",
+          "ru": "Она сказала полиции, что бывший начал её преследовать."
+        },
+        {
+          "en": "He was convicted of stalking his former colleague.",
+          "ru": "Его признали виновным в преследовании бывшей коллеги."
+        }
+      ]
+    },
+    {
+      "word": "threaten",
+      "ipa": "ˈθretən",
+      "pos": "verb",
+      "translations": [
+        "угрожать",
+        "грозить"
+      ],
+      "senses": [
+        {
+          "en": "To tell someone that you may harm them or do something against them.",
+          "ru": "Говорить человеку, что можешь причинить ему вред или принять меры против него."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did anyone threaten you before the hearing?",
+          "ru": "Кто-нибудь угрожал тебе перед заседанием?"
+        },
+        {
+          "en": "The caller threatened to damage the shop.",
+          "ru": "Звонивший пригрозил разгромить магазин."
+        }
+      ]
+    },
+    {
+      "word": "raid",
+      "ipa": "reɪd",
+      "pos": "noun",
+      "translations": [
+        "полицейский рейд",
+        "облава"
+      ],
+      "senses": [
+        {
+          "en": "A sudden police visit to search a place or arrest someone.",
+          "ru": "Внезапное появление полиции для обыска или задержания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police found stolen paintings during the raid.",
+          "ru": "Во время рейда полиция нашла украденные картины."
+        },
+        {
+          "en": "The police raid took place early on Friday morning.",
+          "ru": "Полицейский рейд прошёл рано утром в пятницу."
+        }
+      ]
+    },
+    {
+      "word": "seize",
+      "ipa": "siːz",
+      "pos": "verb",
+      "translations": [
+        "изымать",
+        "накладывать арест"
+      ],
+      "senses": [
+        {
+          "en": "To take property away using official or legal power.",
+          "ru": "Забирать имущество, пользуясь официальными полномочиями."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Officers seized several phones from the flat.",
+          "ru": "Полицейские изъяли из квартиры несколько телефонов."
+        },
+        {
+          "en": "The court authorised police to seize the documents.",
+          "ru": "Суд разрешил полиции изъять документы."
+        }
+      ]
+    },
+    {
+      "word": "confiscate",
+      "ipa": "ˈkɒnfɪskeɪt",
+      "pos": "verb",
+      "translations": [
+        "конфисковать",
+        "изымать"
+      ],
+      "senses": [
+        {
+          "en": "To officially take something away because a law or rule was broken.",
+          "ru": "Официально изымать что-либо в связи с нарушением закона или правила."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Officers confiscated the counterfeit goods.",
+          "ru": "Сотрудники полиции конфисковали поддельный товар."
+        },
+        {
+          "en": "The court ordered officials to confiscate the seized cash.",
+          "ru": "Суд распорядился конфисковать изъятые наличные."
+        }
+      ]
+    },
+    {
+      "word": "handcuffs",
+      "ipa": "ˈhændkʌfs",
+      "pos": "noun",
+      "translations": [
+        "наручники"
+      ],
+      "senses": [
+        {
+          "en": "Two linked metal rings that lock around someone's wrists.",
+          "ru": "Два соединённых металлических кольца, которые запираются на запястьях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The suspect arrived at court in handcuffs.",
+          "ru": "Подозреваемого привезли в суд в наручниках."
+        },
+        {
+          "en": "An officer removed the handcuffs before the interview.",
+          "ru": "Перед допросом полицейский снял наручники."
+        }
+      ]
+    },
+    {
+      "word": "prison cell",
+      "ipa": "ˈprɪzən sel",
+      "pos": "noun",
+      "translations": [
+        "тюремная камера",
+        "камера"
+      ],
+      "senses": [
+        {
+          "en": "A room in a prison where one or more prisoners are held.",
+          "ru": "Помещение в тюрьме, где содержат одного или нескольких заключённых."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The prison cell contained two beds and a sink.",
+          "ru": "В тюремной камере стояли две кровати и раковина."
+        },
+        {
+          "en": "He shared a prison cell with another inmate.",
+          "ru": "Он делил камеру с другим заключённым."
+        }
+      ]
+    },
+    {
+      "word": "parole",
+      "ipa": "pəˈrəʊl",
+      "pos": "noun",
+      "translations": [
+        "условно-досрочное освобождение",
+        "досрочное освобождение"
+      ],
+      "senses": [
+        {
+          "en": "Permission for a prisoner to leave early if they follow certain rules.",
+          "ru": "Разрешение заключённому выйти на свободу раньше срока при соблюдении определённых правил."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He applied for parole after serving six years.",
+          "ru": "Отбыв шесть лет, он подал прошение об условно-досрочном освобождении."
+        },
+        {
+          "en": "She was released on parole in September.",
+          "ru": "В сентябре её освободили условно-досрочно."
+        }
+      ]
+    },
+    {
+      "word": "suspended sentence",
+      "ipa": "səˌspendɪd ˈsentəns",
+      "pos": "noun",
+      "translations": [
+        "условный срок",
+        "условное наказание"
+      ],
+      "senses": [
+        {
+          "en": "A prison sentence that only takes effect if certain conditions are broken.",
+          "ru": "Тюремный срок, который придётся отбыть только при нарушении установленных условий."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge gave him a suspended sentence for the offence.",
+          "ru": "Судья назначил ему условный срок за это правонарушение."
+        },
+        {
+          "en": "She received a suspended sentence and had to pay compensation.",
+          "ru": "Она получила условный срок и должна была выплатить компенсацию."
+        }
+      ]
+    },
+    {
+      "word": "inmate",
+      "ipa": "ˈɪnmeɪt",
+      "pos": "noun",
+      "translations": [
+        "заключённый",
+        "узник"
+      ],
+      "senses": [
+        {
+          "en": "A person who is being held in a prison.",
+          "ru": "Человек, которого содержат в тюрьме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An inmate wrote to the court asking for a review.",
+          "ru": "Один из заключённых написал в суд с просьбой пересмотреть дело."
+        },
+        {
+          "en": "Several inmates took part in the literacy programme.",
+          "ru": "Несколько заключённых участвовали в программе обучения грамоте."
+        }
+      ]
+    },
+    {
+      "word": "jail",
+      "ipa": "dʒeɪl",
+      "pos": "noun",
+      "translations": [
+        "тюрьма",
+        "место заключения"
+      ],
+      "senses": [
+        {
+          "en": "A place where people are held by law, often for short periods.",
+          "ru": "Место, где людей держат под стражей, часто на короткий срок."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He spent two nights in jail before the hearing.",
+          "ru": "До заседания он провёл две ночи под стражей."
+        },
+        {
+          "en": "The judge warned that another offence could mean jail.",
+          "ru": "Судья предупредил, что за повторное нарушение грозит тюрьма."
+        }
+      ]
+    },
+    {
+      "word": "accuse",
+      "ipa": "əˈkjuːz",
+      "pos": "verb",
+      "translations": [
+        "обвинять",
+        "обвинить"
+      ],
+      "senses": [
+        {
+          "en": "To say that someone has done something wrong or illegal.",
+          "ru": "Утверждать, что человек поступил неправильно или нарушил закон."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Police accused him of selling counterfeit tickets.",
+          "ru": "Полиция обвинила его в продаже поддельных билетов."
+        },
+        {
+          "en": "The shopkeeper didn't want to accuse anyone without proof.",
+          "ru": "Владелец магазина не хотел никого обвинять без доказательств."
+        }
+      ]
+    },
+    {
+      "word": "solitary confinement",
+      "ipa": "ˌsɒlɪtəri kənˈfaɪnmənt",
+      "pos": "noun",
+      "translations": [
+        "одиночное заключение",
+        "одиночное содержание"
+      ],
+      "senses": [
+        {
+          "en": "Keeping a prisoner alone and away from other prisoners.",
+          "ru": "Содержание заключённого в одиночестве, отдельно от других заключённых."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The inmate spent a week in solitary confinement.",
+          "ru": "Заключённый провёл неделю в одиночной камере."
+        },
+        {
+          "en": "The report criticised the prison's use of solitary confinement.",
+          "ru": "В докладе раскритиковали практику одиночного заключения в этой тюрьме."
+        }
+      ]
+    },
+    {
+      "word": "life sentence",
+      "ipa": "ˈlaɪf ˌsentəns",
+      "pos": "noun",
+      "translations": [
+        "пожизненное заключение",
+        "пожизненный срок"
+      ],
+      "senses": [
+        {
+          "en": "A prison sentence that can last for the rest of someone's life.",
+          "ru": "Тюремный срок, который может продлиться до конца жизни."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The judge imposed a life sentence for murder.",
+          "ru": "Судья приговорил обвиняемого к пожизненному заключению за убийство."
+        },
+        {
+          "en": "He is serving a life sentence in a high-security prison.",
+          "ru": "Он отбывает пожизненный срок в тюрьме строгого режима."
+        }
+      ]
+    },
+    {
+      "word": "community service",
+      "ipa": "kəˌmjuːnəti ˈsɜːvɪs",
+      "pos": "noun",
+      "translations": [
+        "общественные работы",
+        "обязательные работы"
+      ],
+      "senses": [
+        {
+          "en": "Unpaid work for the community that a court orders as punishment.",
+          "ru": "Бесплатный труд на благо общества, назначенный судом в качестве наказания."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The court ordered him to do community service.",
+          "ru": "Суд назначил ему общественные работы."
+        },
+        {
+          "en": "She completed her community service at a charity shop.",
+          "ru": "Она отработала положенные часы в благотворительном магазине."
+        }
+      ]
+    },
+    {
+      "word": "restraining order",
+      "ipa": "rɪˈstreɪnɪŋ ˌɔːdə",
+      "pos": "noun",
+      "translations": [
+        "судебный запрет",
+        "охранный ордер"
+      ],
+      "senses": [
+        {
+          "en": "A court order stopping someone from contacting or going near another person.",
+          "ru": "Судебное предписание, запрещающее связываться с другим человеком или приближаться к нему."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She applied for a restraining order after repeated threats.",
+          "ru": "После неоднократных угроз она обратилась в суд за охранным ордером."
+        },
+        {
+          "en": "He was arrested for breaching the restraining order.",
+          "ru": "Его задержали за нарушение судебного запрета."
+        }
+      ]
+    },
+    {
+      "word": "legal aid",
+      "ipa": "ˌliːɡəl ˈeɪd",
+      "pos": "noun",
+      "translations": [
+        "государственная юридическая помощь"
+      ],
+      "senses": [
+        {
+          "en": "Public help with legal costs for people who cannot afford them.",
+          "ru": "Помощь государства с юридическими расходами тем, кто не может их оплатить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The adviser helped her apply for legal aid.",
+          "ru": "Консультант помог ей подать заявление на государственную юридическую помощь."
+        },
+        {
+          "en": "He couldn't afford a lawyer without legal aid.",
+          "ru": "Без государственной юридической помощи он не мог оплатить услуги адвоката."
+        }
+      ]
+    },
+    {
+      "word": "civil liberties",
+      "ipa": "ˌsɪvəl ˈlɪbətiz",
+      "pos": "noun",
+      "translations": [
+        "гражданские свободы"
+      ],
+      "senses": [
+        {
+          "en": "Basic freedoms that protect people from unfair control by the government.",
+          "ru": "Основные свободы, которые защищают людей от произвольного вмешательства властей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lawyers said the ban threatened civil liberties.",
+          "ru": "Юристы заявили, что запрет угрожает гражданским свободам."
+        },
+        {
+          "en": "The group brought the case to defend civil liberties.",
+          "ru": "Организация подала иск в защиту гражданских свобод."
+        }
+      ]
+    },
+    {
+      "word": "self-defence",
+      "ipa": "ˌself dɪˈfens",
+      "pos": "noun",
+      "translations": [
+        "самооборона",
+        "защита от нападения"
+      ],
+      "senses": [
+        {
+          "en": "Protecting yourself when someone attacks you or is about to attack.",
+          "ru": "Защита себя в момент нападения или при непосредственной угрозе нападения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She told the court she had acted in self-defence.",
+          "ru": "Она сказала суду, что действовала в порядке самообороны."
+        },
+        {
+          "en": "The jury accepted his claim of self-defence.",
+          "ru": "Присяжные согласились с его доводом о самообороне."
+        }
+      ]
+    },
+    {
+      "word": "pay a fine",
+      "ipa": "ˌpeɪ ə ˈfaɪn",
+      "pos": "phrase",
+      "translations": [
+        "платить штраф",
+        "заплатить штраф"
+      ],
+      "senses": [
+        {
+          "en": "To pay money as punishment for breaking a law or rule.",
+          "ru": "Вносить деньги в качестве наказания за нарушение закона или правила."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He had to pay a fine for driving without insurance.",
+          "ru": "Ему пришлось заплатить штраф за вождение без страховки."
+        },
+        {
+          "en": "The shop owner agreed to pay a fine.",
+          "ru": "Владелец магазина согласился заплатить штраф."
+        }
+      ]
+    },
+    {
+      "word": "report a crime",
+      "ipa": "rɪˌpɔːt ə ˈkraɪm",
+      "pos": "phrase",
+      "translations": [
+        "сообщить о преступлении"
+      ],
+      "senses": [
+        {
+          "en": "To tell the police that a crime has happened.",
+          "ru": "Сообщить полиции, что произошло преступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'd like to report a crime that happened yesterday.",
+          "ru": "Я хочу сообщить о преступлении, которое произошло вчера."
+        },
+        {
+          "en": "She went to the police station to report a crime.",
+          "ru": "Она пошла в полицейский участок, чтобы сообщить о преступлении."
+        }
+      ]
+    }
+  ]
+}

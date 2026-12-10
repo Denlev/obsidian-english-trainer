@@ -1,0 +1,2453 @@
+{
+  "id": "topic-animals",
+  "title": "Животные и питомцы",
+  "emoji": "🐾",
+  "description": "Домашние и дикие животные, птицы, насекомые, уход за питомцем",
+  "free": false,
+  "words": [
+    {
+      "word": "pet",
+      "ipa": "pet",
+      "pos": "noun",
+      "translations": [
+        "питомец",
+        "домашний любимец"
+      ],
+      "senses": [
+        {
+          "en": "An animal you keep at home for company.",
+          "ru": "Животное, которое держат дома, чтобы оно составляло компанию."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our landlord lets us keep one small pet.",
+          "ru": "Хозяин квартиры разрешает нам держать одного небольшого питомца."
+        },
+        {
+          "en": "Which pet would suit a family with young children?",
+          "ru": "Какой питомец подойдёт семье с маленькими детьми?"
+        }
+      ]
+    },
+    {
+      "word": "puppy",
+      "ipa": "ˈpʌpi",
+      "pos": "noun",
+      "translations": [
+        "щенок"
+      ],
+      "senses": [
+        {
+          "en": "A young dog.",
+          "ru": "Детёныш собаки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The puppy fell asleep beside my slippers.",
+          "ru": "Щенок уснул рядом с моими тапочками."
+        },
+        {
+          "en": "Their new puppy chews everything it can reach.",
+          "ru": "Их новый щенок грызёт всё, до чего дотянется."
+        }
+      ]
+    },
+    {
+      "word": "kitten",
+      "ipa": "ˈkɪtən",
+      "pos": "noun",
+      "translations": [
+        "котёнок"
+      ],
+      "senses": [
+        {
+          "en": "A young cat.",
+          "ru": "Детёныш кошки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A kitten was hiding behind the washing machine.",
+          "ru": "За стиральной машиной прятался котёнок."
+        },
+        {
+          "en": "Both kittens chased the same piece of string.",
+          "ru": "Оба котёнка гонялись за одной и той же верёвочкой."
+        }
+      ]
+    },
+    {
+      "word": "breed",
+      "ipa": "briːd",
+      "pos": "noun",
+      "translations": [
+        "порода"
+      ],
+      "senses": [
+        {
+          "en": "A type of animal with features that pass from parents to young.",
+          "ru": "Разновидность животных с признаками, которые передаются от родителей потомству."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This breed needs plenty of exercise.",
+          "ru": "Собакам этой породы нужно много двигаться."
+        },
+        {
+          "en": "What breed is the pony in the corner?",
+          "ru": "Какой породы пони в углу?"
+        }
+      ]
+    },
+    {
+      "word": "leash",
+      "ipa": "liːʃ",
+      "pos": "noun",
+      "translations": [
+        "поводок"
+      ],
+      "senses": [
+        {
+          "en": "A long strap used to control an animal on walks.",
+          "ru": "Длинный ремешок, на котором водят животное на прогулке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Keep your dog on a leash near the sheep.",
+          "ru": "Рядом с овцами держите собаку на поводке."
+        },
+        {
+          "en": "The puppy grabbed its leash and ran to the door.",
+          "ru": "Щенок схватил свой поводок и побежал к двери."
+        }
+      ]
+    },
+    {
+      "word": "collar",
+      "ipa": "ˈkɒlə",
+      "pos": "noun",
+      "translations": [
+        "ошейник"
+      ],
+      "senses": [
+        {
+          "en": "A band that goes around the neck of an animal.",
+          "ru": "Ремешок, который надевают на шею животному."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our phone number is on the dog's collar.",
+          "ru": "На ошейнике собаки указан наш номер телефона."
+        },
+        {
+          "en": "The cat came home without her collar.",
+          "ru": "Кошка вернулась домой без ошейника."
+        }
+      ]
+    },
+    {
+      "word": "vet",
+      "ipa": "vet",
+      "pos": "noun",
+      "translations": [
+        "ветеринар"
+      ],
+      "senses": [
+        {
+          "en": "A person trained to treat sick or injured animals.",
+          "ru": "Специалист, который лечит больных и травмированных животных."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The vet checked the lump behind my rabbit's ear.",
+          "ru": "Ветеринар осмотрел шишку за ухом моего кролика."
+        },
+        {
+          "en": "Our cat hates going to the vet.",
+          "ru": "Наша кошка терпеть не может ходить к ветеринару."
+        }
+      ]
+    },
+    {
+      "word": "whisker",
+      "ipa": "ˈwɪskə",
+      "pos": "noun",
+      "translations": [
+        "ус животного",
+        "вибрисса"
+      ],
+      "senses": [
+        {
+          "en": "One of the long hairs around an animal's nose or mouth.",
+          "ru": "Один из длинных волосков вокруг носа или рта у животного."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The kitten had a drop of milk on one whisker.",
+          "ru": "На одном усике у котёнка висела капля молока."
+        },
+        {
+          "en": "The seal's whiskers twitched as it lifted its head.",
+          "ru": "Тюлень поднял голову, и его усы дрогнули."
+        }
+      ]
+    },
+    {
+      "word": "snout",
+      "ipa": "snaʊt",
+      "pos": "noun",
+      "translations": [
+        "морда",
+        "рыло"
+      ],
+      "senses": [
+        {
+          "en": "The part of an animal's face that sticks out around its nose.",
+          "ru": "Выступающая часть морды животного вокруг носа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The pig pushed its snout under the straw.",
+          "ru": "Свинья сунула рыло под солому."
+        },
+        {
+          "en": "A wet snout appeared through the gap in the gate.",
+          "ru": "В щели между створками ворот показалась мокрая собачья морда."
+        }
+      ]
+    },
+    {
+      "word": "tail",
+      "ipa": "teɪl",
+      "pos": "noun",
+      "translations": [
+        "хвост"
+      ],
+      "senses": [
+        {
+          "en": "The part that extends from the back of an animal's body.",
+          "ru": "Часть тела животного, выступающая сзади."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The fox curled its tail around its feet.",
+          "ru": "Лиса обернула хвост вокруг лап."
+        },
+        {
+          "en": "My cat's tail sticks straight up when I come home.",
+          "ru": "Когда я прихожу домой, моя кошка поднимает хвост трубой."
+        }
+      ]
+    },
+    {
+      "word": "hoof",
+      "ipa": "huːf",
+      "pos": "noun",
+      "translations": [
+        "копыто"
+      ],
+      "senses": [
+        {
+          "en": "The hard part at the bottom of a horse's or similar animal's foot.",
+          "ru": "Твёрдая нижняя часть ноги лошади или похожего животного."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A stone was stuck in the horse's front hoof.",
+          "ru": "В переднем копыте лошади застрял камешек."
+        },
+        {
+          "en": "One hoof slipped on the wet paving.",
+          "ru": "Одно копыто скользнуло по мокрой брусчатке."
+        }
+      ]
+    },
+    {
+      "word": "fang",
+      "ipa": "fæŋ",
+      "pos": "noun",
+      "translations": [
+        "клык",
+        "ядовитый зуб"
+      ],
+      "senses": [
+        {
+          "en": "A long, sharp tooth in an animal's mouth.",
+          "ru": "Длинный острый зуб у животного."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The vet found a crack in one fang.",
+          "ru": "Ветеринар обнаружил трещину в одном клыке."
+        },
+        {
+          "en": "The snake's fangs were visible when it opened its mouth.",
+          "ru": "Когда змея раскрыла пасть, показались её ядовитые зубы."
+        }
+      ]
+    },
+    {
+      "word": "antler",
+      "ipa": "ˈæntlə",
+      "pos": "noun",
+      "translations": [
+        "олений рог"
+      ],
+      "senses": [
+        {
+          "en": "One of the hard, branching growths on a deer's head.",
+          "ru": "Один из твёрдых ветвистых выростов на голове оленя."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We found a deer antler beside the path.",
+          "ru": "Рядом с тропинкой мы нашли олений рог."
+        },
+        {
+          "en": "The deer rubbed its antlers against a tree.",
+          "ru": "Олень потёрся рогами о дерево."
+        }
+      ]
+    },
+    {
+      "word": "wing",
+      "ipa": "wɪŋ",
+      "pos": "noun",
+      "translations": [
+        "крыло"
+      ],
+      "senses": [
+        {
+          "en": "One of the body parts that birds and many insects use to fly.",
+          "ru": "Одна из частей тела, с помощью которых летают птицы и многие насекомые."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The pigeon couldn't fly with its injured wing.",
+          "ru": "Голубь не мог летать из-за травмированного крыла."
+        },
+        {
+          "en": "A swan stretched its wings in the sun.",
+          "ru": "Лебедь расправил крылья на солнце."
+        }
+      ]
+    },
+    {
+      "word": "cage",
+      "ipa": "keɪdʒ",
+      "pos": "noun",
+      "translations": [
+        "клетка"
+      ],
+      "senses": [
+        {
+          "en": "A space with bars or wire for keeping an animal inside.",
+          "ru": "Ограждение из прутьев или проволоки, в котором держат животное."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The parrot climbed to the top of its cage.",
+          "ru": "Попугай забрался под самый верх клетки."
+        },
+        {
+          "en": "This cage is too small for two guinea pigs.",
+          "ru": "Эта клетка слишком мала для двух морских свинок."
+        }
+      ]
+    },
+    {
+      "word": "litter tray",
+      "ipa": "ˈlɪtə treɪ",
+      "pos": "phrase",
+      "translations": [
+        "кошачий лоток",
+        "лоток"
+      ],
+      "senses": [
+        {
+          "en": "A shallow container where a cat goes to the toilet indoors.",
+          "ru": "Неглубокая ёмкость, в которую кошка ходит в туалет дома."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you clean the litter tray before dinner?",
+          "ru": "Можешь почистить лоток до ужина?"
+        },
+        {
+          "en": "The kitten is learning to use the litter tray.",
+          "ru": "Котёнок учится ходить в лоток."
+        }
+      ]
+    },
+    {
+      "word": "guinea pig",
+      "ipa": "ˈɡɪni pɪɡ",
+      "pos": "noun",
+      "translations": [
+        "морская свинка"
+      ],
+      "senses": [
+        {
+          "en": "A small animal with a round body, often kept as a pet.",
+          "ru": "Небольшой зверёк с округлым телом, которого часто держат дома."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our guinea pig squeaks whenever I open the fridge.",
+          "ru": "Наша морская свинка пищит всякий раз, когда я открываю холодильник."
+        },
+        {
+          "en": "The guinea pigs spent the afternoon nibbling hay.",
+          "ru": "Морские свинки весь день жевали сено."
+        }
+      ]
+    },
+    {
+      "word": "hamster",
+      "ipa": "ˈhæmstə",
+      "pos": "noun",
+      "translations": [
+        "хомяк",
+        "хомячок"
+      ],
+      "senses": [
+        {
+          "en": "A small animal that carries food inside its cheeks.",
+          "ru": "Маленький зверёк, который переносит еду за щеками."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hamster stuffed sunflower seeds into its cheeks.",
+          "ru": "Хомяк набил щёки семечками подсолнуха."
+        },
+        {
+          "en": "My hamster runs on its wheel after dark.",
+          "ru": "Мой хомяк бегает в колесе с наступлением темноты."
+        }
+      ]
+    },
+    {
+      "word": "rabbit",
+      "ipa": "ˈræbɪt",
+      "pos": "noun",
+      "translations": [
+        "кролик"
+      ],
+      "senses": [
+        {
+          "en": "A small animal with long ears and strong back legs.",
+          "ru": "Небольшой зверёк с длинными ушами и сильными задними лапами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A wild rabbit darted across the garden.",
+          "ru": "Дикий кролик промчался через сад."
+        },
+        {
+          "en": "Our rabbit likes to sit inside a cardboard box.",
+          "ru": "Наш кролик любит сидеть в картонной коробке."
+        }
+      ]
+    },
+    {
+      "word": "parrot",
+      "ipa": "ˈpærət",
+      "pos": "noun",
+      "translations": [
+        "попугай"
+      ],
+      "senses": [
+        {
+          "en": "A bird with a curved bill that can often copy sounds.",
+          "ru": "Птица с изогнутым клювом, часто способная подражать звукам."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Their parrot can copy the sound of the doorbell.",
+          "ru": "Их попугай умеет подражать звуку дверного звонка."
+        },
+        {
+          "en": "A green parrot landed on the balcony railing.",
+          "ru": "На перила балкона сел зелёный попугай."
+        }
+      ]
+    },
+    {
+      "word": "stray",
+      "ipa": "streɪ",
+      "pos": "adj",
+      "translations": [
+        "бездомный",
+        "бродячий"
+      ],
+      "senses": [
+        {
+          "en": "Living outside without a home or anyone to look after it.",
+          "ru": "Живущий на улице, без дома и хозяина."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A stray cat sleeps under our garden bench.",
+          "ru": "Под нашей садовой скамейкой спит бездомная кошка."
+        },
+        {
+          "en": "The shelter took in three stray dogs last week.",
+          "ru": "На прошлой неделе приют принял трёх бродячих собак."
+        }
+      ]
+    },
+    {
+      "word": "tame",
+      "ipa": "teɪm",
+      "pos": "adj",
+      "translations": [
+        "ручной",
+        "приручённый"
+      ],
+      "senses": [
+        {
+          "en": "Used to people and willing to let them come close.",
+          "ru": "Привыкший к людям и подпускающий их к себе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This pony is tame enough for children to brush.",
+          "ru": "Этот пони настолько ручной, что его могут расчёсывать дети."
+        },
+        {
+          "en": "The tame crow took a nut from her hand.",
+          "ru": "Ручная ворона взяла орех у неё из рук."
+        }
+      ]
+    },
+    {
+      "word": "pet food",
+      "ipa": "ˈpet fuːd",
+      "pos": "noun",
+      "translations": [
+        "корм для питомцев"
+      ],
+      "senses": [
+        {
+          "en": "Food made for animals that people keep at home.",
+          "ru": "Корм для животных, которых держат дома."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The shop delivers pet food every Friday.",
+          "ru": "Магазин доставляет корм для питомцев каждую пятницу."
+        },
+        {
+          "en": "Please store the pet food in a sealed container.",
+          "ru": "Пожалуйста, храни корм в плотно закрытом контейнере."
+        }
+      ]
+    },
+    {
+      "word": "walk the dog",
+      "ipa": "ˌwɔːk ðə ˈdɒɡ",
+      "pos": "phrase",
+      "translations": [
+        "выгуливать собаку",
+        "гулять с собакой"
+      ],
+      "senses": [
+        {
+          "en": "To take a dog outside for exercise or a toilet break.",
+          "ru": "Выводить собаку на прогулку или чтобы она сходила в туалет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I walk the dog before breakfast on weekdays.",
+          "ru": "По будням я выгуливаю собаку перед завтраком."
+        },
+        {
+          "en": "Can you walk the dog while I cook?",
+          "ru": "Можешь погулять с собакой, пока я готовлю?"
+        }
+      ]
+    },
+    {
+      "word": "feed the cat",
+      "ipa": "ˌfiːd ðə ˈkæt",
+      "pos": "phrase",
+      "translations": [
+        "кормить кошку"
+      ],
+      "senses": [
+        {
+          "en": "To give a cat its food.",
+          "ru": "Давать кошке корм."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please feed the cat before you leave for work.",
+          "ru": "Пожалуйста, покорми кошку, прежде чем уйдёшь на работу."
+        },
+        {
+          "en": "I usually feed the cat as soon as she wakes.",
+          "ru": "Я обычно кормлю кошку, как только она просыпается."
+        }
+      ]
+    },
+    {
+      "word": "animal shelter",
+      "ipa": "ˈænɪməl ˌʃeltə",
+      "pos": "noun",
+      "translations": [
+        "приют для животных"
+      ],
+      "senses": [
+        {
+          "en": "A place that cares for animals that have no home.",
+          "ru": "Место, где ухаживают за животными, у которых нет дома."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We brought spare blankets to the animal shelter.",
+          "ru": "Мы отнесли лишние одеяла в приют для животных."
+        },
+        {
+          "en": "The animal shelter is looking for weekend volunteers.",
+          "ru": "Приют для животных ищет волонтёров на выходные."
+        }
+      ]
+    },
+    {
+      "word": "adopt a pet",
+      "ipa": "əˌdɒpt ə ˈpet",
+      "pos": "phrase",
+      "translations": [
+        "взять питомца"
+      ],
+      "senses": [
+        {
+          "en": "To give an animal a permanent home as your pet.",
+          "ru": "Взять животное к себе домой и заботиться о нём как о питомце."
+        }
+      ],
+      "examples": [
+        {
+          "en": "They're hoping to adopt a pet from the local shelter.",
+          "ru": "Они надеются взять питомца из местного приюта."
+        },
+        {
+          "en": "Before you adopt a pet, check whether your landlord agrees.",
+          "ru": "Прежде чем брать питомца, узнай, согласен ли хозяин квартиры."
+        }
+      ]
+    },
+    {
+      "word": "microchip",
+      "ipa": "ˈmaɪkrəʊtʃɪp",
+      "pos": "verb",
+      "translations": [
+        "чипировать",
+        "вживлять микрочип"
+      ],
+      "senses": [
+        {
+          "en": "To put a tiny device under an animal's skin to identify it.",
+          "ru": "Вживлять животному под кожу крошечное устройство, по которому его можно опознать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We asked the vet to microchip both kittens.",
+          "ru": "Мы попросили ветеринара чипировать обоих котят."
+        },
+        {
+          "en": "The shelter microchips every dog before it leaves.",
+          "ru": "В приюте чипируют каждую собаку перед тем, как отдать её новым хозяевам."
+        }
+      ]
+    },
+    {
+      "word": "scratch",
+      "ipa": "skrætʃ",
+      "pos": "verb",
+      "translations": [
+        "царапать",
+        "чесаться"
+      ],
+      "senses": [
+        {
+          "en": "To rub or cut a surface with claws or nails.",
+          "ru": "Тереть или повреждать поверхность когтями или ногтями."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The kitten likes to scratch the arm of the sofa.",
+          "ru": "Котёнок любит царапать подлокотник дивана."
+        },
+        {
+          "en": "The dog keeps scratching behind its left ear.",
+          "ru": "Пёс всё чешется за левым ухом."
+        }
+      ]
+    },
+    {
+      "word": "bark",
+      "ipa": "bɑːk",
+      "pos": "verb",
+      "translations": [
+        "лаять",
+        "гавкать"
+      ],
+      "senses": [
+        {
+          "en": "To make the short, loud sound that a dog makes.",
+          "ru": "Издавать короткий громкий звук, характерный для собаки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dogs bark whenever a delivery van stops outside.",
+          "ru": "Собаки лают каждый раз, когда у дома останавливается фургон доставки."
+        },
+        {
+          "en": "My spaniel only barks at the vacuum cleaner.",
+          "ru": "Мой спаниель лает только на пылесос."
+        }
+      ]
+    },
+    {
+      "word": "howl",
+      "ipa": "haʊl",
+      "pos": "verb",
+      "translations": [
+        "выть"
+      ],
+      "senses": [
+        {
+          "en": "To make a long, loud cry, like a wolf.",
+          "ru": "Издавать долгий громкий звук, как волк."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We heard wolves howl across the valley.",
+          "ru": "Мы услышали, как по другую сторону долины воют волки."
+        },
+        {
+          "en": "Their dog howls when it hears a siren.",
+          "ru": "Их собака воет, когда слышит сирену."
+        }
+      ]
+    },
+    {
+      "word": "growl",
+      "ipa": "ɡraʊl",
+      "pos": "verb",
+      "translations": [
+        "рычать"
+      ],
+      "senses": [
+        {
+          "en": "To make a low warning sound in the throat.",
+          "ru": "Издавать низкий горловой звук в знак предупреждения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dog began to growl when I touched its bowl.",
+          "ru": "Пёс зарычал, когда я дотронулся до его миски."
+        },
+        {
+          "en": "Our puppy growls at its own reflection.",
+          "ru": "Наш щенок рычит на своё отражение."
+        }
+      ]
+    },
+    {
+      "word": "purr",
+      "ipa": "pɜː",
+      "pos": "verb",
+      "translations": [
+        "мурлыкать",
+        "мурчать"
+      ],
+      "senses": [
+        {
+          "en": "To make a low, steady sound, as a relaxed cat often does.",
+          "ru": "Издавать тихий ровный звук, как часто делает довольная кошка."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cat began to purr on my lap.",
+          "ru": "Кошка замурлыкала у меня на коленях."
+        },
+        {
+          "en": "She purrs whenever you rub her chin.",
+          "ru": "Она мурлычет, когда ей чешут подбородок."
+        }
+      ]
+    },
+    {
+      "word": "wag",
+      "ipa": "wæɡ",
+      "pos": "verb",
+      "translations": [
+        "вилять",
+        "махать"
+      ],
+      "senses": [
+        {
+          "en": "To move a tail from side to side several times.",
+          "ru": "Двигать хвостом из стороны в сторону."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The puppy started to wag its tail at the gate.",
+          "ru": "У калитки щенок завилял хвостом."
+        },
+        {
+          "en": "Their dog wags his tail when he sees a tennis ball.",
+          "ru": "Их пёс виляет хвостом, когда видит теннисный мячик."
+        }
+      ]
+    },
+    {
+      "word": "chew",
+      "ipa": "tʃuː",
+      "pos": "verb",
+      "translations": [
+        "грызть",
+        "жевать"
+      ],
+      "senses": [
+        {
+          "en": "To bite something again and again with your teeth.",
+          "ru": "Многократно сжимать что-либо зубами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Give the puppy something safe to chew.",
+          "ru": "Дай щенку что-нибудь безопасное погрызть."
+        },
+        {
+          "en": "The rabbit chewed through the cardboard divider.",
+          "ru": "Кролик прогрыз картонную перегородку."
+        }
+      ]
+    },
+    {
+      "word": "moult",
+      "ipa": "məʊlt",
+      "pos": "verb",
+      "translations": [
+        "линять"
+      ],
+      "senses": [
+        {
+          "en": "To lose old feathers, hair or skin as new ones grow.",
+          "ru": "Сбрасывать старые перья, шерсть или кожу по мере роста новых."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our hens usually moult in autumn.",
+          "ru": "Наши куры обычно линяют осенью."
+        },
+        {
+          "en": "The budgie is moulting and has lost several tail feathers.",
+          "ru": "Волнистый попугайчик линяет и уже потерял несколько перьев из хвоста."
+        }
+      ]
+    },
+    {
+      "word": "sting",
+      "ipa": "stɪŋ",
+      "pos": "verb",
+      "translations": [
+        "жалить",
+        "ужалить"
+      ],
+      "senses": [
+        {
+          "en": "To hurt someone using a sharp body part, as a bee does.",
+          "ru": "Причинять боль острым отростком, как это делает пчела."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Wasps can sting more than once.",
+          "ru": "Осы могут жалить несколько раз."
+        },
+        {
+          "en": "Will that bee sting me if I stand still?",
+          "ru": "Эта пчела ужалит меня, если я не буду двигаться?"
+        }
+      ]
+    },
+    {
+      "word": "bite",
+      "ipa": "baɪt",
+      "pos": "verb",
+      "translations": [
+        "кусать",
+        "укусить"
+      ],
+      "senses": [
+        {
+          "en": "To close your teeth hard on someone or something.",
+          "ru": "С силой сжимать зубы на ком-либо или чём-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Does your rabbit ever bite when you pick it up?",
+          "ru": "Твой кролик кусается, когда его берут на руки?"
+        },
+        {
+          "en": "The goose tried to bite my trouser leg.",
+          "ru": "Гусь попытался ухватить меня за штанину."
+        }
+      ]
+    },
+    {
+      "word": "kitten food",
+      "ipa": "ˈkɪtən fuːd",
+      "pos": "noun",
+      "translations": [
+        "корм для котят"
+      ],
+      "senses": [
+        {
+          "en": "Food made for cats that are still growing.",
+          "ru": "Корм, предназначенный для котят, которые ещё растут."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We're running low on kitten food again.",
+          "ru": "У нас опять заканчивается корм для котят."
+        },
+        {
+          "en": "The vet suggested switching to wet kitten food.",
+          "ru": "Ветеринар посоветовал перейти на влажный корм для котят."
+        }
+      ]
+    },
+    {
+      "word": "kennel",
+      "ipa": "ˈkenəl",
+      "pos": "noun",
+      "translations": [
+        "будка",
+        "гостиница для собак"
+      ],
+      "senses": [
+        {
+          "en": "A small outdoor shelter where a dog can sleep.",
+          "ru": "Небольшое укрытие на улице, где может спать собака."
+        },
+        {
+          "en": "A place that looks after dogs while their owners are away.",
+          "ru": "Место, где присматривают за собаками, пока хозяева в отъезде."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We put a blanket inside the kennel on cold nights.",
+          "ru": "В холодные ночи мы кладём в будку одеяло."
+        },
+        {
+          "en": "They booked a kennel for their dog during the holidays.",
+          "ru": "Они забронировали место для собаки в гостинице на время отпуска."
+        }
+      ]
+    },
+    {
+      "word": "fish tank",
+      "ipa": "ˈfɪʃ tæŋk",
+      "pos": "noun",
+      "translations": [
+        "аквариум"
+      ],
+      "senses": [
+        {
+          "en": "A clear container filled with water for keeping fish.",
+          "ru": "Прозрачная ёмкость с водой, в которой держат рыб."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The children watched a snail climb the fish tank glass.",
+          "ru": "Дети смотрели, как улитка ползёт по стеклу аквариума."
+        },
+        {
+          "en": "There's room for a fish tank beside the bookcase.",
+          "ru": "Рядом с книжным шкафом есть место для аквариума."
+        }
+      ]
+    },
+    {
+      "word": "guard dog",
+      "ipa": "ˈɡɑːd dɒɡ",
+      "pos": "noun",
+      "translations": [
+        "сторожевая собака"
+      ],
+      "senses": [
+        {
+          "en": "A dog trained to protect a place or warn of strangers.",
+          "ru": "Собака, обученная охранять территорию или предупреждать о появлении незнакомцев."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A guard dog patrols the yard at night.",
+          "ru": "Ночью двор обходит сторожевая собака."
+        },
+        {
+          "en": "The guard dog barked when the gate opened.",
+          "ru": "Когда ворота открылись, сторожевая собака залаяла."
+        }
+      ]
+    },
+    {
+      "word": "guide dog",
+      "ipa": "ˈɡaɪd dɒɡ",
+      "pos": "noun",
+      "translations": [
+        "собака-поводырь"
+      ],
+      "senses": [
+        {
+          "en": "A dog trained to help a blind person get around safely.",
+          "ru": "Собака, обученная помогать незрячему человеку безопасно передвигаться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her guide dog stopped at the edge of the pavement.",
+          "ru": "Её собака-поводырь остановилась у края тротуара."
+        },
+        {
+          "en": "Ask before you stroke a guide dog.",
+          "ru": "Спроси разрешения, прежде чем погладить собаку-поводыря."
+        }
+      ]
+    },
+    {
+      "word": "flea",
+      "ipa": "fliː",
+      "pos": "noun",
+      "translations": [
+        "блоха"
+      ],
+      "senses": [
+        {
+          "en": "A tiny jumping insect that bites animals and drinks their blood.",
+          "ru": "Крошечное прыгучее насекомое, которое кусает животных и питается их кровью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I spotted a flea on the dog's belly.",
+          "ru": "Я заметил блоху на животе у собаки."
+        },
+        {
+          "en": "The vet gave our cat a flea treatment.",
+          "ru": "Ветеринар обработал нашу кошку от блох."
+        }
+      ]
+    },
+    {
+      "word": "tick",
+      "ipa": "tɪk",
+      "pos": "noun",
+      "translations": [
+        "клещ"
+      ],
+      "senses": [
+        {
+          "en": "A tiny creature that attaches to skin and feeds on blood.",
+          "ru": "Крошечное существо, которое присасывается к коже и питается кровью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I found a tick behind the dog's ear.",
+          "ru": "Я нашёл клеща за ухом собаки."
+        },
+        {
+          "en": "Check your dog for ticks after walks in long grass.",
+          "ru": "После прогулок в высокой траве проверяйте собаку на клещей."
+        }
+      ]
+    },
+    {
+      "word": "worm",
+      "ipa": "wɜːm",
+      "pos": "noun",
+      "translations": [
+        "червь",
+        "глист"
+      ],
+      "senses": [
+        {
+          "en": "A soft animal with a long body and no legs.",
+          "ru": "Мягкотелое животное с длинным телом без ног."
+        },
+        {
+          "en": "A small creature of this type that lives inside an animal.",
+          "ru": "Небольшой червь, обитающий внутри животного."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A blackbird pulled a worm out of the soil.",
+          "ru": "Чёрный дрозд вытащил из земли червя."
+        },
+        {
+          "en": "The vet gave the puppy medicine for worms.",
+          "ru": "Ветеринар дал щенку лекарство от глистов."
+        }
+      ]
+    },
+    {
+      "word": "perch",
+      "ipa": "pɜːtʃ",
+      "pos": "noun",
+      "translations": [
+        "жёрдочка",
+        "насест"
+      ],
+      "senses": [
+        {
+          "en": "A branch or bar where a bird can sit.",
+          "ru": "Ветка или перекладина, на которую может сесть птица."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The parrot slept on the highest perch in its cage.",
+          "ru": "Попугай спал на самой высокой жёрдочке в клетке."
+        },
+        {
+          "en": "The hens jumped down from their perch at dawn.",
+          "ru": "На рассвете куры спрыгнули с насеста."
+        }
+      ]
+    },
+    {
+      "word": "brood",
+      "ipa": "bruːd",
+      "pos": "noun",
+      "translations": [
+        "выводок"
+      ],
+      "senses": [
+        {
+          "en": "A group of young birds that hatched at about the same time.",
+          "ru": "Группа птенцов, вылупившихся примерно в одно время."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The duck led her brood down to the pond.",
+          "ru": "Утка повела свой выводок к пруду."
+        },
+        {
+          "en": "The hen kept her brood close as we passed.",
+          "ru": "Когда мы проходили мимо, наседка держала цыплят рядом с собой."
+        }
+      ]
+    },
+    {
+      "word": "shoal",
+      "ipa": "ʃəʊl",
+      "pos": "noun",
+      "translations": [
+        "косяк рыб",
+        "стая рыб"
+      ],
+      "senses": [
+        {
+          "en": "A group of fish swimming together.",
+          "ru": "Группа рыб, плывущих вместе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A shoal of tiny fish swam past my feet.",
+          "ru": "Мимо моих ног проплыл косяк мелких рыбёшек."
+        },
+        {
+          "en": "The dolphin circled the shoal before diving.",
+          "ru": "Дельфин описал круг вокруг косяка и нырнул."
+        }
+      ]
+    },
+    {
+      "word": "pack",
+      "ipa": "pæk",
+      "pos": "noun",
+      "translations": [
+        "стая"
+      ],
+      "senses": [
+        {
+          "en": "A group of animals, such as wolves, that live or hunt together.",
+          "ru": "Группа животных, например волков, которые живут или охотятся вместе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A pack of wolves crossed the road at dawn.",
+          "ru": "На рассвете дорогу пересекла волчья стая."
+        },
+        {
+          "en": "The stray dogs usually move around in a pack.",
+          "ru": "Бродячие собаки обычно ходят стаей."
+        }
+      ]
+    },
+    {
+      "word": "cub",
+      "ipa": "kʌb",
+      "pos": "noun",
+      "translations": [
+        "детёныш"
+      ],
+      "senses": [
+        {
+          "en": "A young bear, lion, fox or similar wild animal.",
+          "ru": "Детёныш медведя, льва, лисы или другого похожего дикого животного."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A fox cub squeezed through a gap in our fence.",
+          "ru": "Лисёнок пролез через щель в нашем заборе."
+        },
+        {
+          "en": "The bear waited while her cub climbed down.",
+          "ru": "Медведица подождала, пока медвежонок спустится."
+        }
+      ]
+    },
+    {
+      "word": "duck",
+      "ipa": "dʌk",
+      "pos": "noun",
+      "translations": [
+        "утка"
+      ],
+      "senses": [
+        {
+          "en": "A bird with a wide, flat bill that swims well.",
+          "ru": "Птица с широким плоским клювом, которая хорошо плавает."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A duck swam past with six ducklings behind her.",
+          "ru": "Мимо проплыла утка, а за ней шесть утят."
+        },
+        {
+          "en": "The ducks waddled across the path towards the pond.",
+          "ru": "Утки вперевалку перешли через тропинку к пруду."
+        }
+      ]
+    },
+    {
+      "word": "lamb",
+      "ipa": "læm",
+      "pos": "noun",
+      "translations": [
+        "ягнёнок"
+      ],
+      "senses": [
+        {
+          "en": "A young sheep.",
+          "ru": "Детёныш овцы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The farmer carried a newborn lamb into the barn.",
+          "ru": "Фермер отнёс новорождённого ягнёнка в сарай."
+        },
+        {
+          "en": "Two lambs raced each other along the fence.",
+          "ru": "Два ягнёнка наперегонки побежали вдоль забора."
+        }
+      ]
+    },
+    {
+      "word": "foal",
+      "ipa": "fəʊl",
+      "pos": "noun",
+      "translations": [
+        "жеребёнок"
+      ],
+      "senses": [
+        {
+          "en": "A young horse or donkey.",
+          "ru": "Детёныш лошади или осла."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The foal struggled to stand on its long legs.",
+          "ru": "Жеребёнок с трудом встал на свои длинные ноги."
+        },
+        {
+          "en": "Our mare had a foal last night.",
+          "ru": "Вчера ночью у нашей кобылы родился жеребёнок."
+        }
+      ]
+    },
+    {
+      "word": "pony",
+      "ipa": "ˈpəʊni",
+      "pos": "noun",
+      "translations": [
+        "пони"
+      ],
+      "senses": [
+        {
+          "en": "A horse that is naturally small even when fully grown.",
+          "ru": "Лошадь, которая остаётся маленькой даже во взрослом возрасте."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ella learnt to ride on a gentle grey pony.",
+          "ru": "Элла научилась ездить верхом на спокойном сером пони."
+        },
+        {
+          "en": "The pony stopped to nibble the grass.",
+          "ru": "Пони остановился пощипать траву."
+        }
+      ]
+    },
+    {
+      "word": "goat",
+      "ipa": "ɡəʊt",
+      "pos": "noun",
+      "translations": [
+        "коза",
+        "козёл"
+      ],
+      "senses": [
+        {
+          "en": "A climbing animal with short horns, sometimes kept for its milk.",
+          "ru": "Животное с короткими рогами, которое хорошо лазает и иногда содержится ради молока."
+        }
+      ],
+      "examples": [
+        {
+          "en": "One goat climbed onto the roof of the shed.",
+          "ru": "Одна коза забралась на крышу сарая."
+        },
+        {
+          "en": "The farmer milks her goats every morning.",
+          "ru": "Фермерша доит коз каждое утро."
+        }
+      ]
+    },
+    {
+      "word": "donkey",
+      "ipa": "ˈdɒŋki",
+      "pos": "noun",
+      "translations": [
+        "осёл"
+      ],
+      "senses": [
+        {
+          "en": "An animal like a small horse with long ears.",
+          "ru": "Животное с длинными ушами, похожее на небольшую лошадь."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The donkey carried baskets of apples down the hill.",
+          "ru": "Осёл нёс корзины с яблоками вниз по склону."
+        },
+        {
+          "en": "A donkey brayed as we walked past the field.",
+          "ru": "Когда мы проходили мимо поля, осёл громко заревел."
+        }
+      ]
+    },
+    {
+      "word": "piglet",
+      "ipa": "ˈpɪɡlət",
+      "pos": "noun",
+      "translations": [
+        "поросёнок"
+      ],
+      "senses": [
+        {
+          "en": "A young pig.",
+          "ru": "Детёныш свиньи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The smallest piglet squeezed between its brothers.",
+          "ru": "Самый маленький поросёнок протиснулся между братьями."
+        },
+        {
+          "en": "Three piglets were fast asleep in the straw.",
+          "ru": "Три поросёнка крепко спали в соломе."
+        }
+      ]
+    },
+    {
+      "word": "hen",
+      "ipa": "hen",
+      "pos": "noun",
+      "translations": [
+        "курица",
+        "самка птицы"
+      ],
+      "senses": [
+        {
+          "en": "An adult female chicken or other bird.",
+          "ru": "Взрослая самка курицы или другой птицы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The brown hen lays an egg most days.",
+          "ru": "Рыжая курица несёт по яйцу почти каждый день."
+        },
+        {
+          "en": "Our hens peck at seeds near the fence.",
+          "ru": "Наши куры клюют семена у забора."
+        }
+      ]
+    },
+    {
+      "word": "cockerel",
+      "ipa": "ˈkɒkərəl",
+      "pos": "noun",
+      "translations": [
+        "петух",
+        "петушок"
+      ],
+      "senses": [
+        {
+          "en": "A young male chicken, or sometimes any male chicken.",
+          "ru": "Молодой петух, а иногда и взрослый петух."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cockerel started crowing before sunrise.",
+          "ru": "Петух запел ещё до восхода солнца."
+        },
+        {
+          "en": "Our neighbour keeps one cockerel and six hens.",
+          "ru": "У нашего соседа один петух и шесть кур."
+        }
+      ]
+    },
+    {
+      "word": "duckling",
+      "ipa": "ˈdʌklɪŋ",
+      "pos": "noun",
+      "translations": [
+        "утёнок"
+      ],
+      "senses": [
+        {
+          "en": "A young duck.",
+          "ru": "Детёныш утки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The last duckling struggled to climb the bank.",
+          "ru": "Последний утёнок с трудом взобрался на берег."
+        },
+        {
+          "en": "We counted eight ducklings behind their mother.",
+          "ru": "Мы насчитали восемь утят, плывших за мамой."
+        }
+      ]
+    },
+    {
+      "word": "goose",
+      "ipa": "ɡuːs",
+      "pos": "noun",
+      "translations": [
+        "гусь",
+        "гусыня"
+      ],
+      "senses": [
+        {
+          "en": "A large water bird with a long neck and a flat bill.",
+          "ru": "Крупная водоплавающая птица с длинной шеей и плоским клювом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A goose hissed at us near the gate.",
+          "ru": "У ворот на нас зашипел гусь."
+        },
+        {
+          "en": "The white goose guards the pond like a dog.",
+          "ru": "Белый гусь охраняет пруд, как собака."
+        }
+      ]
+    },
+    {
+      "word": "swan",
+      "ipa": "swɒn",
+      "pos": "noun",
+      "translations": [
+        "лебедь"
+      ],
+      "senses": [
+        {
+          "en": "A large water bird with a very long neck.",
+          "ru": "Крупная водоплавающая птица с очень длинной шеей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A swan glided past the reeds.",
+          "ru": "Лебедь плавно проплыл мимо камышей."
+        },
+        {
+          "en": "Two swans had built a nest by the footbridge.",
+          "ru": "Два лебедя устроили гнездо у пешеходного мостика."
+        }
+      ]
+    },
+    {
+      "word": "woodpecker",
+      "ipa": "ˈwʊdpekə",
+      "pos": "noun",
+      "translations": [
+        "дятел"
+      ],
+      "senses": [
+        {
+          "en": "A bird that makes holes in trees with its bill.",
+          "ru": "Птица, которая пробивает отверстия в деревьях клювом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We heard a woodpecker tapping on a dead branch.",
+          "ru": "Мы услышали, как дятел стучит по сухой ветке."
+        },
+        {
+          "en": "A woodpecker clung to the tree trunk.",
+          "ru": "Дятел уцепился за ствол дерева."
+        }
+      ]
+    },
+    {
+      "word": "pigeon",
+      "ipa": "ˈpɪdʒɪn",
+      "pos": "noun",
+      "translations": [
+        "голубь"
+      ],
+      "senses": [
+        {
+          "en": "A bird with a small head that is common in cities.",
+          "ru": "Птица с небольшой головой, которую часто можно встретить в городах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A pigeon landed on the café table.",
+          "ru": "Голубь сел на столик в кафе."
+        },
+        {
+          "en": "The pigeons scattered when the bus pulled in.",
+          "ru": "Когда подъехал автобус, голуби разлетелись."
+        }
+      ]
+    },
+    {
+      "word": "crow",
+      "ipa": "krəʊ",
+      "pos": "noun",
+      "translations": [
+        "ворона",
+        "ворон"
+      ],
+      "senses": [
+        {
+          "en": "A large, usually black bird with a loud, rough call.",
+          "ru": "Крупная, обычно чёрная птица с громким хриплым голосом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A crow dropped a walnut onto the road.",
+          "ru": "Ворона бросила грецкий орех на дорогу."
+        },
+        {
+          "en": "Two crows called to each other from the rooftops.",
+          "ru": "Две вороны перекликались с крыш."
+        }
+      ]
+    },
+    {
+      "word": "sparrow",
+      "ipa": "ˈspærəʊ",
+      "pos": "noun",
+      "translations": [
+        "воробей"
+      ],
+      "senses": [
+        {
+          "en": "A small brownish bird often found near houses.",
+          "ru": "Небольшая буроватая птица, которая часто живёт рядом с домами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A sparrow hopped through the gap in the hedge.",
+          "ru": "Воробей пропрыгал через просвет в живой изгороди."
+        },
+        {
+          "en": "The sparrows picked up crumbs under our table.",
+          "ru": "Воробьи подбирали крошки под нашим столом."
+        }
+      ]
+    },
+    {
+      "word": "seagull",
+      "ipa": "ˈsiːɡʌl",
+      "pos": "noun",
+      "translations": [
+        "чайка"
+      ],
+      "senses": [
+        {
+          "en": "A grey or white bird often seen near the sea.",
+          "ru": "Серая или белая птица, которую часто можно встретить у моря."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A seagull snatched a chip from my tray.",
+          "ru": "Чайка утащила картошку фри с моего подноса."
+        },
+        {
+          "en": "The seagulls followed the fishing boat into the harbour.",
+          "ru": "Чайки полетели за рыбацкой лодкой в гавань."
+        }
+      ]
+    },
+    {
+      "word": "fox",
+      "ipa": "fɒks",
+      "pos": "noun",
+      "translations": [
+        "лиса",
+        "лисица"
+      ],
+      "senses": [
+        {
+          "en": "A wild animal like a small dog with a thick tail.",
+          "ru": "Дикое животное, похожее на небольшую собаку с пушистым хвостом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A fox crossed our street just before dawn.",
+          "ru": "Перед самым рассветом лиса перебежала нашу улицу."
+        },
+        {
+          "en": "We saw a fox disappear under the shed.",
+          "ru": "Мы увидели, как лиса скрылась под сараем."
+        }
+      ]
+    },
+    {
+      "word": "wolf",
+      "ipa": "wʊlf",
+      "pos": "noun",
+      "translations": [
+        "волк"
+      ],
+      "senses": [
+        {
+          "en": "A wild animal like a large dog that often hunts in groups.",
+          "ru": "Дикое животное, похожее на крупную собаку, которое часто охотится стаей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A lone wolf crossed the snowy clearing.",
+          "ru": "Одинокий волк пересёк заснеженную поляну."
+        },
+        {
+          "en": "The wolf raised its head and howled.",
+          "ru": "Волк поднял голову и завыл."
+        }
+      ]
+    },
+    {
+      "word": "deer",
+      "ipa": "dɪə",
+      "pos": "noun",
+      "translations": [
+        "олень",
+        "олениха"
+      ],
+      "senses": [
+        {
+          "en": "A wild animal with long legs that often has antlers.",
+          "ru": "Дикое длинноногое животное, у которого часто бывают ветвистые рога."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A deer stopped at the edge of the road.",
+          "ru": "Олень остановился у обочины."
+        },
+        {
+          "en": "Three deer were feeding in the meadow.",
+          "ru": "На лугу паслись три оленя."
+        }
+      ]
+    },
+    {
+      "word": "raccoon",
+      "ipa": "rəˈkuːn",
+      "pos": "noun",
+      "translations": [
+        "енот"
+      ],
+      "senses": [
+        {
+          "en": "A small American animal with dark marks around its eyes.",
+          "ru": "Небольшой американский зверёк с тёмными отметинами вокруг глаз."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A raccoon lifted the lid of our bin.",
+          "ru": "Енот поднял крышку нашего мусорного бака."
+        },
+        {
+          "en": "The raccoon washed its paws in the stream.",
+          "ru": "Енот помыл лапы в ручье."
+        }
+      ]
+    },
+    {
+      "word": "chipmunk",
+      "ipa": "ˈtʃɪpmʌŋk",
+      "pos": "noun",
+      "translations": [
+        "бурундук"
+      ],
+      "senses": [
+        {
+          "en": "A small animal like a squirrel with stripes along its back.",
+          "ru": "Небольшой зверёк, похожий на белку, с полосами вдоль спины."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A chipmunk vanished into a hole beside the steps.",
+          "ru": "Бурундук юркнул в норку рядом со ступеньками."
+        },
+        {
+          "en": "The chipmunk carried a seed in its cheek.",
+          "ru": "Бурундук нёс семечко за щекой."
+        }
+      ]
+    },
+    {
+      "word": "bat",
+      "ipa": "bæt",
+      "pos": "noun",
+      "translations": [
+        "летучая мышь"
+      ],
+      "senses": [
+        {
+          "en": "A small animal with wings that usually flies at night.",
+          "ru": "Небольшое крылатое животное, которое обычно летает ночью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A bat flew across the garden at dusk.",
+          "ru": "В сумерках над садом пролетела летучая мышь."
+        },
+        {
+          "en": "Several bats spend the winter in that cave.",
+          "ru": "В той пещере зимует несколько летучих мышей."
+        }
+      ]
+    },
+    {
+      "word": "badger",
+      "ipa": "ˈbædʒə",
+      "pos": "noun",
+      "translations": [
+        "барсук"
+      ],
+      "senses": [
+        {
+          "en": "A strong, short-legged animal that digs tunnels to live in.",
+          "ru": "Крепкий зверь с короткими лапами, который роет подземные ходы для жилья."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We saw a badger nosing around the compost heap.",
+          "ru": "Мы видели, как барсук обнюхивал компостную кучу."
+        },
+        {
+          "en": "The badger disappeared into a hole beneath the roots.",
+          "ru": "Барсук исчез в норе под корнями."
+        }
+      ]
+    },
+    {
+      "word": "otter",
+      "ipa": "ˈɒtə",
+      "pos": "noun",
+      "translations": [
+        "выдра"
+      ],
+      "senses": [
+        {
+          "en": "A long-bodied animal that swims well and mainly eats fish.",
+          "ru": "Животное с длинным телом, которое хорошо плавает и питается в основном рыбой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An otter slid into the river without a splash.",
+          "ru": "Выдра бесшумно скользнула в реку."
+        },
+        {
+          "en": "We watched two otters playing on the bank.",
+          "ru": "Мы смотрели, как две выдры играют на берегу."
+        }
+      ]
+    },
+    {
+      "word": "seal",
+      "ipa": "siːl",
+      "pos": "noun",
+      "translations": [
+        "тюлень"
+      ],
+      "senses": [
+        {
+          "en": "A sea animal with flippers that often rests on land.",
+          "ru": "Морское животное с ластами, которое часто отдыхает на суше."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A seal poked its head above the waves.",
+          "ru": "Из волн показалась голова тюленя."
+        },
+        {
+          "en": "Several seals lay on the rocks below the cliff.",
+          "ru": "На камнях под обрывом лежало несколько тюленей."
+        }
+      ]
+    },
+    {
+      "word": "dolphin",
+      "ipa": "ˈdɒlfɪn",
+      "pos": "noun",
+      "translations": [
+        "дельфин"
+      ],
+      "senses": [
+        {
+          "en": "An intelligent sea animal that breathes air and often swims in groups.",
+          "ru": "Умное морское животное, которое дышит воздухом и часто плавает вместе с сородичами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A dolphin surfaced beside the boat.",
+          "ru": "Дельфин вынырнул рядом с лодкой."
+        },
+        {
+          "en": "We could see the dolphins from the beach.",
+          "ru": "Мы видели дельфинов прямо с пляжа."
+        }
+      ]
+    },
+    {
+      "word": "whale",
+      "ipa": "weɪl",
+      "pos": "noun",
+      "translations": [
+        "кит"
+      ],
+      "senses": [
+        {
+          "en": "A very large sea animal that comes to the surface to breathe.",
+          "ru": "Очень крупное морское животное, которое всплывает на поверхность, чтобы дышать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The whale lifted its tail and slipped underwater.",
+          "ru": "Кит поднял хвост и скрылся под водой."
+        },
+        {
+          "en": "We saw a whale spout in the distance.",
+          "ru": "Вдалеке мы увидели, как кит выпустил фонтан."
+        }
+      ]
+    },
+    {
+      "word": "shark",
+      "ipa": "ʃɑːk",
+      "pos": "noun",
+      "translations": [
+        "акула"
+      ],
+      "senses": [
+        {
+          "en": "A fish with rough skin and several rows of teeth.",
+          "ru": "Рыба с шероховатой кожей и несколькими рядами зубов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A small shark swam past the divers.",
+          "ru": "Мимо дайверов проплыла небольшая акула."
+        },
+        {
+          "en": "We watched a shark circle the aquarium tank.",
+          "ru": "Мы смотрели, как акула кружит в аквариуме."
+        }
+      ]
+    },
+    {
+      "word": "turtle",
+      "ipa": "ˈtɜːtəl",
+      "pos": "noun",
+      "translations": [
+        "черепаха",
+        "водная черепаха"
+      ],
+      "senses": [
+        {
+          "en": "An animal with a hard shell that usually lives in water.",
+          "ru": "Животное с твёрдым панцирем, обычно обитающее в воде."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A turtle climbed onto a log to warm itself.",
+          "ru": "Черепаха забралась на бревно, чтобы погреться."
+        },
+        {
+          "en": "Newly hatched turtles crawled towards the sea.",
+          "ru": "Только что вылупившиеся черепашки поползли к морю."
+        }
+      ]
+    },
+    {
+      "word": "frog",
+      "ipa": "frɒɡ",
+      "pos": "noun",
+      "translations": [
+        "лягушка"
+      ],
+      "senses": [
+        {
+          "en": "A small animal with smooth skin and long legs for jumping.",
+          "ru": "Небольшое животное с гладкой кожей и длинными лапами для прыжков."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A frog jumped into the pond as I approached.",
+          "ru": "Лягушка прыгнула в пруд, когда я подошёл."
+        },
+        {
+          "en": "The frogs were loud after the rain.",
+          "ru": "После дождя лягушки громко квакали."
+        }
+      ]
+    },
+    {
+      "word": "lizard",
+      "ipa": "ˈlɪzəd",
+      "pos": "noun",
+      "translations": [
+        "ящерица"
+      ],
+      "senses": [
+        {
+          "en": "An animal with dry skin, a long tail and usually four legs.",
+          "ru": "Животное с сухой кожей, длинным хвостом и, как правило, четырьмя лапами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A lizard warmed itself on the sunny wall.",
+          "ru": "Ящерица грелась на стене, освещённой солнцем."
+        },
+        {
+          "en": "The cat watched a lizard slip between the stones.",
+          "ru": "Кошка смотрела, как ящерица юркнула между камнями."
+        }
+      ]
+    },
+    {
+      "word": "snake",
+      "ipa": "sneɪk",
+      "pos": "noun",
+      "translations": [
+        "змея"
+      ],
+      "senses": [
+        {
+          "en": "An animal with a long, thin body that moves without legs.",
+          "ru": "Животное с длинным тонким телом, которое передвигается без ног."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A snake slid quietly through the long grass.",
+          "ru": "Змея бесшумно проползла через высокую траву."
+        },
+        {
+          "en": "The snake curled up beneath a warm rock.",
+          "ru": "Змея свернулась кольцом под тёплым камнем."
+        }
+      ]
+    },
+    {
+      "word": "crocodile",
+      "ipa": "ˈkrɒkədaɪl",
+      "pos": "noun",
+      "translations": [
+        "крокодил"
+      ],
+      "senses": [
+        {
+          "en": "A large animal with rough skin and powerful jaws that lives near water.",
+          "ru": "Крупное животное с грубой кожей и мощными челюстями, которое живёт у воды."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Only the crocodile's eyes showed above the water.",
+          "ru": "Над водой виднелись только глаза крокодила."
+        },
+        {
+          "en": "A crocodile lay still on the muddy bank.",
+          "ru": "Крокодил неподвижно лежал на илистом берегу."
+        }
+      ]
+    },
+    {
+      "word": "bee",
+      "ipa": "biː",
+      "pos": "noun",
+      "translations": [
+        "пчела"
+      ],
+      "senses": [
+        {
+          "en": "A flying insect that visits flowers and can sting.",
+          "ru": "Летающее насекомое, которое садится на цветы и может ужалить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A bee landed on the lavender beside my chair.",
+          "ru": "Пчела села на лаванду рядом с моим стулом."
+        },
+        {
+          "en": "Bees are already visiting the apple blossoms.",
+          "ru": "Пчёлы уже прилетают на цветущие яблони."
+        }
+      ]
+    },
+    {
+      "word": "wasp",
+      "ipa": "wɒsp",
+      "pos": "noun",
+      "translations": [
+        "оса"
+      ],
+      "senses": [
+        {
+          "en": "A flying insect, often yellow and black, that can sting.",
+          "ru": "Летающее насекомое, часто жёлто-чёрное, которое может ужалить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A wasp crawled into the open jam jar.",
+          "ru": "Оса заползла в открытую банку с вареньем."
+        },
+        {
+          "en": "There were wasps buzzing around the fallen pears.",
+          "ru": "Вокруг упавших груш жужжали осы."
+        }
+      ]
+    },
+    {
+      "word": "butterfly",
+      "ipa": "ˈbʌtəflaɪ",
+      "pos": "noun",
+      "translations": [
+        "бабочка"
+      ],
+      "senses": [
+        {
+          "en": "An insect with broad, often colourful wings that usually flies by day.",
+          "ru": "Насекомое с широкими, часто яркими крыльями, которое обычно летает днём."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A butterfly rested on the edge of her hat.",
+          "ru": "Бабочка села на край её шляпы."
+        },
+        {
+          "en": "These flowers attract butterflies all summer.",
+          "ru": "Эти цветы привлекают бабочек всё лето."
+        }
+      ]
+    },
+    {
+      "word": "moth",
+      "ipa": "mɒθ",
+      "pos": "noun",
+      "translations": [
+        "ночная бабочка",
+        "мотылёк",
+        "моль"
+      ],
+      "senses": [
+        {
+          "en": "An insect like a butterfly that usually flies at night.",
+          "ru": "Насекомое, похожее на бабочку, которое обычно летает ночью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A moth kept circling the porch light.",
+          "ru": "Мотылёк всё кружил вокруг фонаря на крыльце."
+        },
+        {
+          "en": "A clothes moth flew out of the wardrobe.",
+          "ru": "Из шкафа вылетела платяная моль."
+        }
+      ]
+    },
+    {
+      "word": "beetle",
+      "ipa": "ˈbiːtəl",
+      "pos": "noun",
+      "translations": [
+        "жук"
+      ],
+      "senses": [
+        {
+          "en": "An insect with hard covers over its wings.",
+          "ru": "Насекомое с твёрдыми надкрыльями, под которыми складываются крылья."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A shiny black beetle crawled under a leaf.",
+          "ru": "Блестящий чёрный жук заполз под лист."
+        },
+        {
+          "en": "We turned over a stone and found two beetles.",
+          "ru": "Мы перевернули камень и нашли двух жуков."
+        }
+      ]
+    },
+    {
+      "word": "ant",
+      "ipa": "ænt",
+      "pos": "noun",
+      "translations": [
+        "муравей"
+      ],
+      "senses": [
+        {
+          "en": "A small insect that lives in large groups and works with others.",
+          "ru": "Мелкое насекомое, которое живёт большими группами и трудится сообща с сородичами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An ant carried a crumb across the picnic blanket.",
+          "ru": "Муравей тащил крошку по покрывалу для пикника."
+        },
+        {
+          "en": "A trail of ants led straight to the sugar bowl.",
+          "ru": "Цепочка муравьёв вела прямо к сахарнице."
+        }
+      ]
+    },
+    {
+      "word": "spider",
+      "ipa": "ˈspaɪdə",
+      "pos": "noun",
+      "translations": [
+        "паук"
+      ],
+      "senses": [
+        {
+          "en": "A small animal with eight legs that often spins a web.",
+          "ru": "Небольшое животное с восемью ногами, которое часто плетёт паутину."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A spider spun a web across the window.",
+          "ru": "Паук сплёл паутину поперёк окна."
+        },
+        {
+          "en": "The spider ran across the bathroom floor.",
+          "ru": "Паук пробежал по полу ванной."
+        }
+      ]
+    },
+    {
+      "word": "snail",
+      "ipa": "sneɪl",
+      "pos": "noun",
+      "translations": [
+        "улитка"
+      ],
+      "senses": [
+        {
+          "en": "A soft, slow animal that carries a shell on its back.",
+          "ru": "Мягкотелое медлительное животное, которое носит на спине раковину."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The snail left a shiny trail across the path.",
+          "ru": "Улитка оставила блестящий след поперёк дорожки."
+        },
+        {
+          "en": "Several snails hid under the flowerpot during the day.",
+          "ru": "Днём несколько улиток прятались под цветочным горшком."
+        }
+      ]
+    },
+    {
+      "word": "furry",
+      "ipa": "ˈfɜːri",
+      "pos": "adj",
+      "translations": [
+        "пушистый",
+        "покрытый шерстью"
+      ],
+      "senses": [
+        {
+          "en": "Covered with soft animal hair.",
+          "ru": "Покрытый мягкой шерстью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A furry little head poked out of the basket.",
+          "ru": "Из корзины выглянула маленькая пушистая мордочка."
+        },
+        {
+          "en": "The rabbit's furry feet were muddy.",
+          "ru": "Пушистые лапы кролика были в грязи."
+        }
+      ]
+    },
+    {
+      "word": "venomous",
+      "ipa": "ˈvenəməs",
+      "pos": "adj",
+      "translations": [
+        "ядовитый"
+      ],
+      "senses": [
+        {
+          "en": "Able to put poison into another animal by biting or stinging.",
+          "ru": "Способный впрыскивать яд при укусе или ужалении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is that snake venomous?",
+          "ru": "Эта змея ядовитая?"
+        },
+        {
+          "en": "The sign warns visitors about venomous spiders.",
+          "ru": "Табличка предупреждает посетителей о ядовитых пауках."
+        }
+      ]
+    },
+    {
+      "word": "carnivore",
+      "ipa": "ˈkɑːnɪvɔː",
+      "pos": "noun",
+      "translations": [
+        "плотоядное животное",
+        "хищник"
+      ],
+      "senses": [
+        {
+          "en": "An animal that mainly eats other animals.",
+          "ru": "Животное, которое питается главным образом другими животными."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A wildcat is a small carnivore.",
+          "ru": "Дикая кошка — небольшой хищник."
+        },
+        {
+          "en": "The fox is a carnivore that sometimes eats fruit.",
+          "ru": "Лиса — хищник, который иногда ест фрукты."
+        }
+      ]
+    },
+    {
+      "word": "herbivore",
+      "ipa": "ˈhɜːbɪvɔː",
+      "pos": "noun",
+      "translations": [
+        "травоядное животное",
+        "травоядное"
+      ],
+      "senses": [
+        {
+          "en": "An animal that feeds on plants.",
+          "ru": "Животное, которое питается растениями."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A rabbit is a herbivore.",
+          "ru": "Кролик — травоядное животное."
+        },
+        {
+          "en": "The largest herbivore in the park is the elephant.",
+          "ru": "Самое крупное травоядное животное в парке — слон."
+        }
+      ]
+    },
+    {
+      "word": "keep a pet",
+      "ipa": "ˌkiːp ə ˈpet",
+      "pos": "phrase",
+      "translations": [
+        "держать питомца"
+      ],
+      "senses": [
+        {
+          "en": "To have an animal at home and look after it.",
+          "ru": "Держать дома животное и заботиться о нём."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Are you allowed to keep a pet in this flat?",
+          "ru": "В этой квартире можно держать питомца?"
+        },
+        {
+          "en": "We decided to keep a pet after moving house.",
+          "ru": "После переезда мы решили завести питомца."
+        }
+      ]
+    },
+    {
+      "word": "lay eggs",
+      "ipa": "ˌleɪ ˈeɡz",
+      "pos": "phrase",
+      "translations": [
+        "откладывать яйца",
+        "нести яйца"
+      ],
+      "senses": [
+        {
+          "en": "To produce eggs and release them from the body.",
+          "ru": "Производить яйца и выводить их из организма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our hens lay eggs even in winter.",
+          "ru": "Наши куры несутся даже зимой."
+        },
+        {
+          "en": "These butterflies lay eggs on the underside of leaves.",
+          "ru": "Эти бабочки откладывают яйца на нижней стороне листьев."
+        }
+      ]
+    },
+    {
+      "word": "shed fur",
+      "ipa": "ˌʃed ˈfɜː",
+      "pos": "phrase",
+      "translations": [
+        "линять",
+        "сбрасывать шерсть"
+      ],
+      "senses": [
+        {
+          "en": "To lose some hair naturally as new hair grows.",
+          "ru": "Терять часть шерсти естественным образом по мере роста новой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Some dogs shed fur throughout the year.",
+          "ru": "Некоторые собаки линяют круглый год."
+        },
+        {
+          "en": "Our rabbits shed fur as the weather gets warmer.",
+          "ru": "Наши кролики начинают линять, когда теплеет."
+        }
+      ]
+    }
+  ]
+}

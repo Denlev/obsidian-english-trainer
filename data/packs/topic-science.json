@@ -1,0 +1,2452 @@
+{
+  "id": "topic-science",
+  "title": "Наука и космос",
+  "emoji": "🔬",
+  "description": "Эксперименты, открытия, физика, химия, биология и космос",
+  "free": false,
+  "words": [
+    {
+      "word": "experiment",
+      "ipa": "ɪkˈsperɪmənt",
+      "pos": "noun",
+      "translations": [
+        "эксперимент",
+        "опыт"
+      ],
+      "senses": [
+        {
+          "en": "A test you carry out to discover or check something.",
+          "ru": "Опыт, который проводят, чтобы что-то выяснить или проверить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our experiment compared how quickly two liquids cooled.",
+          "ru": "В нашем опыте мы сравнили, как быстро остывают две жидкости."
+        },
+        {
+          "en": "The first experiment worked better than we expected.",
+          "ru": "Первый эксперимент прошёл лучше, чем мы ожидали."
+        }
+      ]
+    },
+    {
+      "word": "discovery",
+      "ipa": "dɪˈskʌvəri",
+      "pos": "noun",
+      "translations": [
+        "открытие"
+      ],
+      "senses": [
+        {
+          "en": "Something found or learnt that people did not know about before.",
+          "ru": "То, что удалось найти или узнать впервые."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The discovery of water ice on the Moon surprised researchers.",
+          "ru": "Открытие водяного льда на Луне удивило исследователей."
+        },
+        {
+          "en": "Her team announced the discovery of a new planet.",
+          "ru": "Её команда объявила об открытии новой планеты."
+        }
+      ]
+    },
+    {
+      "word": "laboratory",
+      "ipa": "ləˈbɒrətri",
+      "pos": "noun",
+      "translations": [
+        "лаборатория"
+      ],
+      "senses": [
+        {
+          "en": "A room or building equipped for scientific tests and research.",
+          "ru": "Помещение или здание, оборудованное для научных опытов и исследований."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The samples are already at the laboratory.",
+          "ru": "Образцы уже в лаборатории."
+        },
+        {
+          "en": "Visitors must wear goggles in the laboratory.",
+          "ru": "Посетители лаборатории должны надевать защитные очки."
+        }
+      ]
+    },
+    {
+      "word": "scientist",
+      "ipa": "ˈsaɪəntɪst",
+      "pos": "noun",
+      "translations": [
+        "учёный"
+      ],
+      "senses": [
+        {
+          "en": "Someone who studies the natural or physical world as their job.",
+          "ru": "Человек, который профессионально занимается изучением природы и физических явлений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A scientist explained why the sky looks blue.",
+          "ru": "Учёный объяснил, почему небо кажется голубым."
+        },
+        {
+          "en": "The scientists found tiny fossils in the rock.",
+          "ru": "Учёные нашли в камне крошечные окаменелости."
+        }
+      ]
+    },
+    {
+      "word": "researcher",
+      "ipa": "rɪˈsɜːtʃə",
+      "pos": "noun",
+      "translations": [
+        "исследователь",
+        "научный сотрудник"
+      ],
+      "senses": [
+        {
+          "en": "Someone who studies a subject carefully to find out more about it.",
+          "ru": "Человек, который тщательно изучает какую-либо тему, чтобы узнать о ней больше."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The researcher checked the temperature every hour.",
+          "ru": "Исследователь проверял температуру каждый час."
+        },
+        {
+          "en": "Researchers tracked the birds for five years.",
+          "ru": "Исследователи наблюдали за перемещениями птиц пять лет."
+        }
+      ]
+    },
+    {
+      "word": "physics",
+      "ipa": "ˈfɪzɪks",
+      "pos": "noun",
+      "translations": [
+        "физика"
+      ],
+      "senses": [
+        {
+          "en": "The science of matter, energy, and how things move and interact.",
+          "ru": "Наука о веществе, энергии, движении и взаимодействии тел."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We learnt about magnets in physics today.",
+          "ru": "Сегодня на физике мы изучали магниты."
+        },
+        {
+          "en": "This ride is a good way to demonstrate some basic physics.",
+          "ru": "На этом аттракционе удобно показывать основные законы физики."
+        }
+      ]
+    },
+    {
+      "word": "chemistry",
+      "ipa": "ˈkemɪstri",
+      "pos": "noun",
+      "translations": [
+        "химия"
+      ],
+      "senses": [
+        {
+          "en": "The science of substances and how they change when they react.",
+          "ru": "Наука о веществах и о том, как они изменяются при реакциях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our first chemistry lesson was about acids.",
+          "ru": "Наш первый урок химии был посвящён кислотам."
+        },
+        {
+          "en": "Baking bread involves some interesting chemistry.",
+          "ru": "При выпечке хлеба происходят интересные химические процессы."
+        }
+      ]
+    },
+    {
+      "word": "biology",
+      "ipa": "baɪˈɒlədʒi",
+      "pos": "noun",
+      "translations": [
+        "биология"
+      ],
+      "senses": [
+        {
+          "en": "The science of living things and how they work.",
+          "ru": "Наука о живых организмах и о том, как они устроены."
+        }
+      ],
+      "examples": [
+        {
+          "en": "In biology, we looked at a leaf through a microscope.",
+          "ru": "На биологии мы рассматривали лист под микроскопом."
+        },
+        {
+          "en": "She's interested in the biology of deep-sea fish.",
+          "ru": "Её интересует биология глубоководных рыб."
+        }
+      ]
+    },
+    {
+      "word": "hypothesis",
+      "ipa": "haɪˈpɒθəsɪs",
+      "pos": "noun",
+      "translations": [
+        "гипотеза",
+        "предположение"
+      ],
+      "senses": [
+        {
+          "en": "An idea about how something works that you can test.",
+          "ru": "Предположение о том, как что-то устроено, которое можно проверить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our hypothesis was that the seedlings needed more light.",
+          "ru": "Мы предположили, что сеянцам нужно больше света."
+        },
+        {
+          "en": "The new data didn't support her hypothesis.",
+          "ru": "Новые данные не подтвердили её гипотезу."
+        }
+      ]
+    },
+    {
+      "word": "theory",
+      "ipa": "ˈθɪəri",
+      "pos": "noun",
+      "translations": [
+        "научная теория",
+        "теория"
+      ],
+      "senses": [
+        {
+          "en": "An explanation of how something works, supported by scientific evidence.",
+          "ru": "Объяснение того, как что-либо устроено, подкреплённое научными данными."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Einstein's theory explains how gravity affects light.",
+          "ru": "Теория Эйнштейна объясняет, как гравитация влияет на свет."
+        },
+        {
+          "en": "The theory of evolution helps explain similarities between animals.",
+          "ru": "Теория эволюции помогает объяснить сходство между животными."
+        }
+      ]
+    },
+    {
+      "word": "observe",
+      "ipa": "əbˈzɜːv",
+      "pos": "verb",
+      "translations": [
+        "наблюдать",
+        "отслеживать"
+      ],
+      "senses": [
+        {
+          "en": "To watch something carefully to find out what happens.",
+          "ru": "Внимательно следить за чем-либо, чтобы выяснить, что происходит."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We observed the ants without disturbing their nest.",
+          "ru": "Мы наблюдали за муравьями, не тревожа муравейник."
+        },
+        {
+          "en": "You can observe Jupiter with a small telescope.",
+          "ru": "Юпитер можно наблюдать в небольшой телескоп."
+        }
+      ]
+    },
+    {
+      "word": "sample",
+      "ipa": "ˈsɑːmpəl",
+      "pos": "noun",
+      "translations": [
+        "образец",
+        "проба"
+      ],
+      "senses": [
+        {
+          "en": "A small amount taken from something larger so you can test it.",
+          "ru": "Небольшое количество вещества, взятое для проверки или анализа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We took a water sample from the pond.",
+          "ru": "Мы взяли пробу воды из пруда."
+        },
+        {
+          "en": "The soil sample contained tiny pieces of shell.",
+          "ru": "В образце почвы оказались крошечные кусочки раковин."
+        }
+      ]
+    },
+    {
+      "word": "measurement",
+      "ipa": "ˈmeʒəmənt",
+      "pos": "noun",
+      "translations": [
+        "измерение",
+        "результат измерения"
+      ],
+      "senses": [
+        {
+          "en": "A number that tells you the size, amount or level of something.",
+          "ru": "Число, показывающее размер, количество или уровень чего-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My second measurement was two millimetres smaller.",
+          "ru": "При втором измерении получилось на два миллиметра меньше."
+        },
+        {
+          "en": "The measurements showed a steady rise in temperature.",
+          "ru": "Измерения показали, что температура постепенно повышалась."
+        }
+      ]
+    },
+    {
+      "word": "analyse",
+      "ipa": "ˈænəlaɪz",
+      "pos": "verb",
+      "translations": [
+        "анализировать",
+        "исследовать"
+      ],
+      "senses": [
+        {
+          "en": "To examine something closely to understand it or find out what's in it.",
+          "ru": "Тщательно изучать что-либо, чтобы понять это или выяснить состав."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lab will analyse the pond water tomorrow.",
+          "ru": "Завтра в лаборатории проведут анализ воды из пруда."
+        },
+        {
+          "en": "We analysed the numbers and noticed a clear pattern.",
+          "ru": "Мы проанализировали цифры и заметили чёткую закономерность."
+        }
+      ]
+    },
+    {
+      "word": "findings",
+      "ipa": "ˈfaɪndɪŋz",
+      "pos": "noun",
+      "translations": [
+        "результаты исследования",
+        "выводы"
+      ],
+      "senses": [
+        {
+          "en": "What you find out after studying or testing something.",
+          "ru": "То, что выясняется в ходе исследования или проверки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Their findings appeared in a science journal.",
+          "ru": "Результаты их исследования опубликовали в научном журнале."
+        },
+        {
+          "en": "Our findings suggest that the lake is getting warmer.",
+          "ru": "Наши результаты указывают на то, что вода в озере теплеет."
+        }
+      ]
+    },
+    {
+      "word": "accurate",
+      "ipa": "ˈækjərət",
+      "pos": "adj",
+      "translations": [
+        "точный",
+        "правильный"
+      ],
+      "senses": [
+        {
+          "en": "Very close to the real value or correct in detail.",
+          "ru": "Очень близкий к истинному значению или верный в деталях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is this scale accurate enough to weigh the sample?",
+          "ru": "Достаточно ли точны эти весы, чтобы взвесить образец?"
+        },
+        {
+          "en": "A steady camera gives us more accurate readings.",
+          "ru": "Если камера неподвижна, показания получаются точнее."
+        }
+      ]
+    },
+    {
+      "word": "detect",
+      "ipa": "dɪˈtekt",
+      "pos": "verb",
+      "translations": [
+        "обнаруживать",
+        "улавливать"
+      ],
+      "senses": [
+        {
+          "en": "To notice or find something that is difficult to see or measure.",
+          "ru": "Замечать или обнаруживать то, что трудно увидеть или измерить."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sensor can detect very small changes in temperature.",
+          "ru": "Датчик улавливает очень небольшие изменения температуры."
+        },
+        {
+          "en": "Astronomers detected a weak signal from a distant star.",
+          "ru": "Астрономы обнаружили слабый сигнал от далёкой звезды."
+        }
+      ]
+    },
+    {
+      "word": "prove",
+      "ipa": "pruːv",
+      "pos": "verb",
+      "translations": [
+        "доказывать"
+      ],
+      "senses": [
+        {
+          "en": "To show that something is true using facts or a clear argument.",
+          "ru": "Показывать, что нечто верно, с помощью фактов или чётких доводов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "One result isn't enough to prove the claim.",
+          "ru": "Одного результата недостаточно, чтобы доказать это утверждение."
+        },
+        {
+          "en": "Can you prove that those two angles are equal?",
+          "ru": "Можешь доказать, что эти два угла равны?"
+        }
+      ]
+    },
+    {
+      "word": "disprove",
+      "ipa": "dɪsˈpruːv",
+      "pos": "verb",
+      "translations": [
+        "опровергать"
+      ],
+      "senses": [
+        {
+          "en": "To show that an idea or claim is wrong.",
+          "ru": "Показывать, что идея или утверждение ошибочны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Even one clear exception can disprove a general rule.",
+          "ru": "Даже одно явное исключение может опровергнуть общее правило."
+        },
+        {
+          "en": "New measurements helped disprove the original explanation.",
+          "ru": "Новые измерения помогли опровергнуть первоначальное объяснение."
+        }
+      ]
+    },
+    {
+      "word": "record the results",
+      "ipa": "rɪˌkɔːd ðə rɪˈzʌlts",
+      "pos": "phrase",
+      "translations": [
+        "записать результаты"
+      ],
+      "senses": [
+        {
+          "en": "To write down or save what a test showed.",
+          "ru": "Записать или сохранить то, что показал опыт."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Use this table to record the results.",
+          "ru": "Запишите результаты в эту таблицу."
+        },
+        {
+          "en": "Did you record the results before you cleared the display?",
+          "ru": "Ты записал результаты, прежде чем очистить экран?"
+        }
+      ]
+    },
+    {
+      "word": "collect data",
+      "ipa": "kəˌlekt ˈdeɪtə",
+      "pos": "phrase",
+      "translations": [
+        "собирать данные"
+      ],
+      "senses": [
+        {
+          "en": "To gather facts or measurements for a study.",
+          "ru": "Собирать факты или результаты измерений для исследования."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We collect data on rainfall every morning.",
+          "ru": "Каждое утро мы собираем данные об осадках."
+        },
+        {
+          "en": "The students went to the beach to collect data.",
+          "ru": "Студенты отправились на пляж собирать данные."
+        }
+      ]
+    },
+    {
+      "word": "microscope",
+      "ipa": "ˈmaɪkrəskəʊp",
+      "pos": "noun",
+      "translations": [
+        "микроскоп"
+      ],
+      "senses": [
+        {
+          "en": "An instrument that lets you see things too small for your eyes alone.",
+          "ru": "Прибор, позволяющий увидеть то, что слишком мало для невооружённого глаза."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Adjust the microscope until the outline is clear.",
+          "ru": "Настрой микроскоп так, чтобы контур был чётким."
+        },
+        {
+          "en": "I could see the cells through the microscope.",
+          "ru": "В микроскоп мне были видны клетки."
+        }
+      ]
+    },
+    {
+      "word": "test tube",
+      "ipa": "ˈtest tjuːb",
+      "pos": "noun",
+      "translations": [
+        "пробирка"
+      ],
+      "senses": [
+        {
+          "en": "A thin glass container, closed at one end, used in experiments.",
+          "ru": "Узкий стеклянный сосуд, закрытый с одного конца и используемый в опытах."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Label each test tube before you start.",
+          "ru": "Прежде чем начать, подпишите каждую пробирку."
+        },
+        {
+          "en": "Tiny bubbles appeared in the test tube.",
+          "ru": "В пробирке появились крошечные пузырьки."
+        }
+      ]
+    },
+    {
+      "word": "control group",
+      "ipa": "kənˈtrəʊl ɡruːp",
+      "pos": "noun",
+      "translations": [
+        "контрольная группа"
+      ],
+      "senses": [
+        {
+          "en": "A group used for comparison that does not receive the treatment being tested.",
+          "ru": "Группа для сравнения, на которую не воздействуют проверяемым способом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The control group got plain water instead of fertiliser.",
+          "ru": "Растения в контрольной группе поливали обычной водой без удобрения."
+        },
+        {
+          "en": "Why did the seedlings in the control group grow faster?",
+          "ru": "Почему сеянцы в контрольной группе росли быстрее?"
+        }
+      ]
+    },
+    {
+      "word": "variable",
+      "ipa": "ˈveəriəbəl",
+      "pos": "noun",
+      "translations": [
+        "переменная",
+        "переменный фактор"
+      ],
+      "senses": [
+        {
+          "en": "Something that can change and affect the result of an experiment.",
+          "ru": "Параметр, который может меняться и влиять на результат эксперимента."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Temperature was the only variable we changed.",
+          "ru": "Температура была единственной переменной, которую мы меняли."
+        },
+        {
+          "en": "Try changing one variable at a time.",
+          "ru": "Попробуйте менять только по одной переменной за раз."
+        }
+      ]
+    },
+    {
+      "word": "telescope",
+      "ipa": "ˈtelɪskəʊp",
+      "pos": "noun",
+      "translations": [
+        "телескоп"
+      ],
+      "senses": [
+        {
+          "en": "An instrument that lets you see distant objects, especially in the sky.",
+          "ru": "Прибор, в который можно разглядеть далёкие объекты, особенно на небе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I see Saturn's rings with this telescope?",
+          "ru": "В этот телескоп можно увидеть кольца Сатурна?"
+        },
+        {
+          "en": "They pointed the telescope just above the horizon.",
+          "ru": "Они направили телескоп чуть выше горизонта."
+        }
+      ]
+    },
+    {
+      "word": "astronomy",
+      "ipa": "əˈstrɒnəmi",
+      "pos": "noun",
+      "translations": [
+        "астрономия"
+      ],
+      "senses": [
+        {
+          "en": "The science of stars, planets and other objects in space.",
+          "ru": "Наука о звёздах, планетах и других объектах в космосе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our astronomy club meets on clear nights.",
+          "ru": "Наш астрономический кружок собирается по вечерам, когда небо ясное."
+        },
+        {
+          "en": "I got interested in astronomy after seeing a comet.",
+          "ru": "Я увлёкся астрономией после того, как увидел комету."
+        }
+      ]
+    },
+    {
+      "word": "astronomer",
+      "ipa": "əˈstrɒnəmə",
+      "pos": "noun",
+      "translations": [
+        "астроном"
+      ],
+      "senses": [
+        {
+          "en": "Someone who studies stars, planets or other objects in space.",
+          "ru": "Человек, который изучает звёзды, планеты или другие космические объекты."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An amateur astronomer spotted the comet first.",
+          "ru": "Комету первым заметил астроном-любитель."
+        },
+        {
+          "en": "Astronomers can tell what stars contain by studying their light.",
+          "ru": "Астрономы могут определить состав звёзд, изучая их свет."
+        }
+      ]
+    },
+    {
+      "word": "planet",
+      "ipa": "ˈplænɪt",
+      "pos": "noun",
+      "translations": [
+        "планета"
+      ],
+      "senses": [
+        {
+          "en": "A large, nearly round object that moves around a star.",
+          "ru": "Крупный, почти круглый объект, который движется вокруг звезды."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Which planet is closest to the Sun?",
+          "ru": "Какая планета ближе всего к Солнцу?"
+        },
+        {
+          "en": "The planet takes just three days to orbit its star.",
+          "ru": "Планета облетает свою звезду всего за три дня."
+        }
+      ]
+    },
+    {
+      "word": "star",
+      "ipa": "stɑː",
+      "pos": "noun",
+      "translations": [
+        "звезда"
+      ],
+      "senses": [
+        {
+          "en": "A huge ball of hot gas in space that gives out light.",
+          "ru": "Огромный шар горячего газа в космосе, который излучает свет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The Sun is the closest star to Earth.",
+          "ru": "Солнце — ближайшая к Земле звезда."
+        },
+        {
+          "en": "Some stars are too faint to see without a telescope.",
+          "ru": "Некоторые звёзды так тусклы, что без телескопа их не видно."
+        }
+      ]
+    },
+    {
+      "word": "solar system",
+      "ipa": "ˈsəʊlə ˌsɪstəm",
+      "pos": "noun",
+      "translations": [
+        "Солнечная система",
+        "планетная система"
+      ],
+      "senses": [
+        {
+          "en": "The Sun and all the planets and other objects that move around it.",
+          "ru": "Солнце и все планеты и другие объекты, которые движутся вокруг него."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Jupiter is the largest planet in our solar system.",
+          "ru": "Юпитер — самая большая планета Солнечной системы."
+        },
+        {
+          "en": "The class built a scale model of the solar system.",
+          "ru": "Класс построил модель Солнечной системы в масштабе."
+        }
+      ]
+    },
+    {
+      "word": "orbit",
+      "ipa": "ˈɔːbɪt",
+      "pos": "noun",
+      "translations": [
+        "орбита"
+      ],
+      "senses": [
+        {
+          "en": "The path an object follows around a planet, star or moon.",
+          "ru": "Путь, по которому объект движется вокруг планеты, звезды или спутника."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The satellite is now in orbit around Earth.",
+          "ru": "Спутник уже находится на орбите Земли."
+        },
+        {
+          "en": "Mars has a wider orbit than Earth.",
+          "ru": "Орбита Марса больше земной."
+        }
+      ]
+    },
+    {
+      "word": "satellite",
+      "ipa": "ˈsætəlaɪt",
+      "pos": "noun",
+      "translations": [
+        "спутник"
+      ],
+      "senses": [
+        {
+          "en": "An object that moves around a planet, either naturally or because people launched it.",
+          "ru": "Объект на орбите планеты, естественный или запущенный человеком."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A weather satellite took this image of the storm.",
+          "ru": "Этот снимок шторма сделал метеорологический спутник."
+        },
+        {
+          "en": "The Moon is Earth's only natural satellite.",
+          "ru": "Луна — единственный естественный спутник Земли."
+        }
+      ]
+    },
+    {
+      "word": "astronaut",
+      "ipa": "ˈæstrənɔːt",
+      "pos": "noun",
+      "translations": [
+        "космонавт",
+        "астронавт"
+      ],
+      "senses": [
+        {
+          "en": "Someone who is trained to travel and work in space.",
+          "ru": "Человек, которого готовят к полётам и работе в космосе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The astronauts spent six months in orbit.",
+          "ru": "Космонавты провели на орбите шесть месяцев."
+        },
+        {
+          "en": "Every astronaut practises getting out of the spacecraft safely.",
+          "ru": "Каждый космонавт отрабатывает безопасный выход из корабля."
+        }
+      ]
+    },
+    {
+      "word": "rocket",
+      "ipa": "ˈrɒkɪt",
+      "pos": "noun",
+      "translations": [
+        "ракета"
+      ],
+      "senses": [
+        {
+          "en": "A vehicle with a powerful engine used to carry things into space.",
+          "ru": "Летательный аппарат с мощным двигателем для доставки грузов в космос."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We watched the rocket lift off from the coast.",
+          "ru": "Мы смотрели с побережья, как взлетает ракета."
+        },
+        {
+          "en": "The rocket carried two satellites into orbit.",
+          "ru": "Ракета вывела на орбиту два спутника."
+        }
+      ]
+    },
+    {
+      "word": "spacecraft",
+      "ipa": "ˈspeɪskrɑːft",
+      "pos": "noun",
+      "translations": [
+        "космический аппарат",
+        "космический корабль"
+      ],
+      "senses": [
+        {
+          "en": "A vehicle designed to travel through space.",
+          "ru": "Аппарат, предназначенный для полётов в космосе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The spacecraft sent back pictures of Mars.",
+          "ru": "Космический аппарат передал на Землю снимки Марса."
+        },
+        {
+          "en": "The spacecraft docked with the space station overnight.",
+          "ru": "Космический корабль пристыковался к станции ночью."
+        }
+      ]
+    },
+    {
+      "word": "spacesuit",
+      "ipa": "ˈspeɪssuːt",
+      "pos": "noun",
+      "translations": [
+        "скафандр"
+      ],
+      "senses": [
+        {
+          "en": "Special clothing that protects astronauts and lets them breathe in space.",
+          "ru": "Специальный костюм, который защищает космонавтов и позволяет им дышать в космосе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "How long does it take to put on a spacesuit?",
+          "ru": "Сколько времени нужно, чтобы надеть скафандр?"
+        },
+        {
+          "en": "The museum displays a spacesuit worn on a spacewalk.",
+          "ru": "В музее выставлен скафандр, в котором выходили в открытый космос."
+        }
+      ]
+    },
+    {
+      "word": "space station",
+      "ipa": "ˈspeɪs ˌsteɪʃən",
+      "pos": "noun",
+      "translations": [
+        "космическая станция",
+        "орбитальная станция"
+      ],
+      "senses": [
+        {
+          "en": "A large structure in space where people can live and work.",
+          "ru": "Большое сооружение в космосе, на котором люди могут жить и работать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We saw the space station pass overhead last night.",
+          "ru": "Вчера вечером мы видели, как над нами пролетела космическая станция."
+        },
+        {
+          "en": "Plants are growing in a small chamber aboard the space station.",
+          "ru": "На борту космической станции в небольшой камере выращивают растения."
+        }
+      ]
+    },
+    {
+      "word": "launch into space",
+      "ipa": "ˌlɔːntʃ ˌɪntə ˈspeɪs",
+      "pos": "phrase",
+      "translations": [
+        "запускать в космос"
+      ],
+      "senses": [
+        {
+          "en": "To leave Earth on a rocket or be sent beyond its atmosphere.",
+          "ru": "Покинуть Землю на ракете или быть запущенным за пределы её атмосферы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The craft will launch into space on Sunday.",
+          "ru": "Космический аппарат запустят в воскресенье."
+        },
+        {
+          "en": "This telescope is small enough to launch into space.",
+          "ru": "Этот телескоп достаточно мал, чтобы запустить его в космос."
+        }
+      ]
+    },
+    {
+      "word": "land on the moon",
+      "ipa": "ˌlænd ɒn ðə ˈmuːn",
+      "pos": "phrase",
+      "translations": [
+        "высадиться на Луне",
+        "прилуниться"
+      ],
+      "senses": [
+        {
+          "en": "To reach the Moon's surface in a spacecraft.",
+          "ru": "Достичь поверхности Луны на космическом аппарате."
+        }
+      ],
+      "examples": [
+        {
+          "en": "When did humans first land on the Moon?",
+          "ru": "Когда люди впервые высадились на Луне?"
+        },
+        {
+          "en": "The probe is due to land on the Moon tomorrow.",
+          "ru": "Ожидается, что зонд прилунится завтра."
+        }
+      ]
+    },
+    {
+      "word": "gravity",
+      "ipa": "ˈɡrævəti",
+      "pos": "noun",
+      "translations": [
+        "гравитация",
+        "сила тяжести"
+      ],
+      "senses": [
+        {
+          "en": "The force that pulls objects with mass towards one another.",
+          "ru": "Сила, с которой тела, обладающие массой, притягиваются друг к другу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The Moon's gravity is weaker than Earth's.",
+          "ru": "Притяжение Луны слабее земного."
+        },
+        {
+          "en": "Gravity pulls the ball down as soon as you release it.",
+          "ru": "Сила тяжести тянет мяч вниз, как только его отпускаешь."
+        }
+      ]
+    },
+    {
+      "word": "galaxy",
+      "ipa": "ˈɡæləksi",
+      "pos": "noun",
+      "translations": [
+        "галактика"
+      ],
+      "senses": [
+        {
+          "en": "A huge group of stars, gas and dust held together by gravity.",
+          "ru": "Огромное скопление звёзд, газа и пыли, удерживаемое гравитацией."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our galaxy is called the Milky Way.",
+          "ru": "Наша галактика называется Млечный Путь."
+        },
+        {
+          "en": "That photo shows a galaxy with bright spiral arms.",
+          "ru": "На снимке видна галактика с яркими спиральными рукавами."
+        }
+      ]
+    },
+    {
+      "word": "universe",
+      "ipa": "ˈjuːnɪvɜːs",
+      "pos": "noun",
+      "translations": [
+        "Вселенная"
+      ],
+      "senses": [
+        {
+          "en": "All of space and everything in it.",
+          "ru": "Всё пространство и всё, что в нём находится."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The universe is still expanding.",
+          "ru": "Вселенная продолжает расширяться."
+        },
+        {
+          "en": "How do scientists estimate the age of the universe?",
+          "ru": "Как учёные оценивают возраст Вселенной?"
+        }
+      ]
+    },
+    {
+      "word": "black hole",
+      "ipa": "ˌblæk ˈhəʊl",
+      "pos": "noun",
+      "translations": [
+        "чёрная дыра"
+      ],
+      "senses": [
+        {
+          "en": "A region in space where gravity is so strong that even light cannot escape.",
+          "ru": "Область пространства, где притяжение настолько сильное, что даже свет не может вырваться."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A black hole sits at the centre of our galaxy.",
+          "ru": "В центре нашей галактики находится чёрная дыра."
+        },
+        {
+          "en": "The image shows bright gas around a black hole.",
+          "ru": "На снимке видно, как светится газ вокруг чёрной дыры."
+        }
+      ]
+    },
+    {
+      "word": "eclipse",
+      "ipa": "ɪˈklɪps",
+      "pos": "noun",
+      "translations": [
+        "затмение"
+      ],
+      "senses": [
+        {
+          "en": "An event when the Sun or Moon is hidden, fully or partly, from view.",
+          "ru": "Явление, при котором Солнце или Луна полностью либо частично скрываются из виду."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We watched the solar eclipse through special glasses.",
+          "ru": "Мы смотрели на солнечное затмение через специальные очки."
+        },
+        {
+          "en": "Clouds hid the Moon during most of the eclipse.",
+          "ru": "Большую часть затмения Луна была скрыта облаками."
+        }
+      ]
+    },
+    {
+      "word": "comet",
+      "ipa": "ˈkɒmɪt",
+      "pos": "noun",
+      "translations": [
+        "комета"
+      ],
+      "senses": [
+        {
+          "en": "An icy object that orbits the Sun and may develop a bright tail.",
+          "ru": "Ледяной объект, который обращается вокруг Солнца и может образовывать яркий хвост."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We could see the comet just after sunset.",
+          "ru": "Мы увидели комету сразу после заката."
+        },
+        {
+          "en": "The comet's tail grew longer as it approached the Sun.",
+          "ru": "Хвост кометы удлинился по мере её приближения к Солнцу."
+        }
+      ]
+    },
+    {
+      "word": "asteroid",
+      "ipa": "ˈæstərɔɪd",
+      "pos": "noun",
+      "translations": [
+        "астероид"
+      ],
+      "senses": [
+        {
+          "en": "A rocky object, smaller than a planet, that orbits the Sun.",
+          "ru": "Каменистый объект меньше планеты, который движется вокруг Солнца."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The probe collected dust from the surface of an asteroid.",
+          "ru": "Зонд собрал пыль с поверхности астероида."
+        },
+        {
+          "en": "Astronomers have calculated the orbit of the asteroid.",
+          "ru": "Астрономы рассчитали орбиту астероида."
+        }
+      ]
+    },
+    {
+      "word": "crater",
+      "ipa": "ˈkreɪtə",
+      "pos": "noun",
+      "translations": [
+        "кратер"
+      ],
+      "senses": [
+        {
+          "en": "A round hollow, often left when a rock from space hits a surface.",
+          "ru": "Круглое углубление, которое часто образуется при ударе космического тела о поверхность."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The Moon's craters are easy to see through binoculars.",
+          "ru": "Лунные кратеры хорошо видны в бинокль."
+        },
+        {
+          "en": "The rover stopped at the edge of a crater.",
+          "ru": "Марсоход остановился у края кратера."
+        }
+      ]
+    },
+    {
+      "word": "lunar",
+      "ipa": "ˈluːnə",
+      "pos": "adj",
+      "translations": [
+        "лунный"
+      ],
+      "senses": [
+        {
+          "en": "Connected with the Moon.",
+          "ru": "Связанный с Луной."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We stayed up late to watch the lunar eclipse.",
+          "ru": "Мы поздно легли спать, чтобы посмотреть лунное затмение."
+        },
+        {
+          "en": "Fine dust covers much of the lunar surface.",
+          "ru": "Мелкая пыль покрывает значительную часть поверхности Луны."
+        }
+      ]
+    },
+    {
+      "word": "solar",
+      "ipa": "ˈsəʊlə",
+      "pos": "adj",
+      "translations": [
+        "солнечный"
+      ],
+      "senses": [
+        {
+          "en": "Connected with the Sun or powered by its light.",
+          "ru": "Связанный с Солнцем или работающий за счёт солнечного света."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A solar storm can affect radio signals.",
+          "ru": "Солнечная буря может влиять на радиосигналы."
+        },
+        {
+          "en": "The rover gets its power from solar panels.",
+          "ru": "Марсоход получает энергию от солнечных панелей."
+        }
+      ]
+    },
+    {
+      "word": "element",
+      "ipa": "ˈelɪmənt",
+      "pos": "noun",
+      "translations": [
+        "химический элемент"
+      ],
+      "senses": [
+        {
+          "en": "A substance made up of just one kind of atom.",
+          "ru": "Вещество, состоящее из атомов только одного вида."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Iron is one of the elements found in this rock.",
+          "ru": "Железо — один из элементов, обнаруженных в этой породе."
+        },
+        {
+          "en": "Which element has the symbol O?",
+          "ru": "Какой элемент обозначают буквой «О»?"
+        }
+      ]
+    },
+    {
+      "word": "atom",
+      "ipa": "ˈætəm",
+      "pos": "noun",
+      "translations": [
+        "атом"
+      ],
+      "senses": [
+        {
+          "en": "The smallest unit of a chemical element.",
+          "ru": "Наименьшая единица химического элемента."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Atoms are far too small to see with this microscope.",
+          "ru": "Атомы слишком малы, чтобы их можно было увидеть в этот микроскоп."
+        },
+        {
+          "en": "An iron atom is heavier than a carbon atom.",
+          "ru": "Атом железа тяжелее атома углерода."
+        }
+      ]
+    },
+    {
+      "word": "molecule",
+      "ipa": "ˈmɒlɪkjuːl",
+      "pos": "noun",
+      "translations": [
+        "молекула"
+      ],
+      "senses": [
+        {
+          "en": "A group of two or more atoms held together by chemical bonds.",
+          "ru": "Группа из двух или более атомов, соединённых химическими связями."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A water molecule contains three atoms.",
+          "ru": "Молекула воды состоит из трёх атомов."
+        },
+        {
+          "en": "The picture shows how the two molecules fit together.",
+          "ru": "На рисунке показано, как две молекулы соединяются друг с другом."
+        }
+      ]
+    },
+    {
+      "word": "particle",
+      "ipa": "ˈpɑːtɪkəl",
+      "pos": "noun",
+      "translations": [
+        "частица",
+        "частичка"
+      ],
+      "senses": [
+        {
+          "en": "A very small piece or unit of matter.",
+          "ru": "Очень маленькая часть или единица вещества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The filter catches tiny particles of dust.",
+          "ru": "Фильтр задерживает крошечные частицы пыли."
+        },
+        {
+          "en": "The particles in a gas move in all directions.",
+          "ru": "Частицы газа движутся во всех направлениях."
+        }
+      ]
+    },
+    {
+      "word": "compound",
+      "ipa": "ˈkɒmpaʊnd",
+      "pos": "noun",
+      "translations": [
+        "химическое соединение",
+        "соединение"
+      ],
+      "senses": [
+        {
+          "en": "A substance formed when atoms of different elements join chemically.",
+          "ru": "Вещество, образующееся, когда атомы разных элементов соединяются химически."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Water is a compound of hydrogen and oxygen.",
+          "ru": "Вода — соединение водорода и кислорода."
+        },
+        {
+          "en": "This compound gives the glass its green colour.",
+          "ru": "Это соединение придаёт стеклу зелёный цвет."
+        }
+      ]
+    },
+    {
+      "word": "chemical",
+      "ipa": "ˈkemɪkəl",
+      "pos": "noun",
+      "translations": [
+        "химическое вещество",
+        "реактив"
+      ],
+      "senses": [
+        {
+          "en": "A substance made or used in a chemical process.",
+          "ru": "Вещество, полученное или используемое в химическом процессе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This chemical turns bright pink in an alkaline solution.",
+          "ru": "В щелочном растворе этот реактив становится ярко-розовым."
+        },
+        {
+          "en": "Never pour unknown chemicals down the lab sink.",
+          "ru": "Никогда не выливайте неизвестные химические вещества в раковину в лаборатории."
+        }
+      ]
+    },
+    {
+      "word": "reaction",
+      "ipa": "riˈækʃən",
+      "pos": "noun",
+      "translations": [
+        "химическая реакция",
+        "реакция"
+      ],
+      "senses": [
+        {
+          "en": "A change in which one or more substances form new substances.",
+          "ru": "Изменение, при котором из одного или нескольких веществ образуются новые."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The reaction gave off enough heat to warm the beaker.",
+          "ru": "При реакции выделилось достаточно тепла, чтобы нагреть лабораторный стакан."
+        },
+        {
+          "en": "Adding vinegar to baking soda starts a reaction.",
+          "ru": "Если добавить уксус к пищевой соде, начнётся реакция."
+        }
+      ]
+    },
+    {
+      "word": "react",
+      "ipa": "riˈækt",
+      "pos": "verb",
+      "translations": [
+        "реагировать",
+        "вступать в реакцию"
+      ],
+      "senses": [
+        {
+          "en": "To change chemically, often when combined with another substance.",
+          "ru": "Претерпевать химическое изменение, часто при взаимодействии с другим веществом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Iron reacts with oxygen to form rust.",
+          "ru": "Железо реагирует с кислородом, образуя ржавчину."
+        },
+        {
+          "en": "The two liquids reacted as soon as they touched.",
+          "ru": "Жидкости вступили в реакцию, как только соприкоснулись."
+        }
+      ]
+    },
+    {
+      "word": "mixture",
+      "ipa": "ˈmɪkstʃə",
+      "pos": "noun",
+      "translations": [
+        "смесь"
+      ],
+      "senses": [
+        {
+          "en": "Two or more substances together without forming a new substance.",
+          "ru": "Два или несколько веществ, смешанных без образования нового вещества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you separate a mixture of sand and salt?",
+          "ru": "Можно ли разделить смесь песка и соли?"
+        },
+        {
+          "en": "The powder turned out to be a mixture of two minerals.",
+          "ru": "Порошок оказался смесью двух минералов."
+        }
+      ]
+    },
+    {
+      "word": "substance",
+      "ipa": "ˈsʌbstəns",
+      "pos": "noun",
+      "translations": [
+        "вещество"
+      ],
+      "senses": [
+        {
+          "en": "A particular kind of material with its own properties.",
+          "ru": "Определённый вид материала со своими свойствами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The white substance at the bottom was salt.",
+          "ru": "Белое вещество на дне оказалось солью."
+        },
+        {
+          "en": "Some substances change colour when heated.",
+          "ru": "Некоторые вещества меняют цвет при нагревании."
+        }
+      ]
+    },
+    {
+      "word": "liquid",
+      "ipa": "ˈlɪkwɪd",
+      "pos": "noun",
+      "translations": [
+        "жидкость"
+      ],
+      "senses": [
+        {
+          "en": "A material that flows and takes the shape of its container.",
+          "ru": "Вещество, которое течёт и принимает форму сосуда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The liquid at the top was a different colour.",
+          "ru": "Жидкость в верхнем слое была другого цвета."
+        },
+        {
+          "en": "Water becomes a liquid when ice melts.",
+          "ru": "Когда лёд тает, вода переходит в жидкое состояние."
+        }
+      ]
+    },
+    {
+      "word": "solid",
+      "ipa": "ˈsɒlɪd",
+      "pos": "noun",
+      "translations": [
+        "твёрдое тело",
+        "твёрдое вещество"
+      ],
+      "senses": [
+        {
+          "en": "A substance that has a shape of its own and does not flow.",
+          "ru": "Вещество, которое сохраняет собственную форму и не течёт."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ice and sugar are both solids at this temperature.",
+          "ru": "При этой температуре и лёд, и сахар находятся в твёрдом состоянии."
+        },
+        {
+          "en": "The liquid turns into a solid as it cools.",
+          "ru": "При охлаждении жидкость затвердевает."
+        }
+      ]
+    },
+    {
+      "word": "vapour",
+      "ipa": "ˈveɪpə",
+      "pos": "noun",
+      "translations": [
+        "пар",
+        "испарения"
+      ],
+      "senses": [
+        {
+          "en": "The gas that forms when a liquid or solid changes state.",
+          "ru": "Газ, который образуется при переходе жидкости или твёрдого вещества в газообразное состояние."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Warm air can contain more water vapour than cool air.",
+          "ru": "В тёплом воздухе может содержаться больше водяного пара, чем в холодном."
+        },
+        {
+          "en": "The vapour cooled inside the tube and formed drops.",
+          "ru": "Пар остыл внутри трубки и превратился в капли."
+        }
+      ]
+    },
+    {
+      "word": "dissolve",
+      "ipa": "dɪˈzɒlv",
+      "pos": "verb",
+      "translations": [
+        "растворяться",
+        "растворять"
+      ],
+      "senses": [
+        {
+          "en": "To mix completely into a liquid so the original material is no longer visible.",
+          "ru": "Полностью смешиваться с жидкостью, так что исходное вещество перестаёт быть видимым."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The salt dissolved faster in warm water.",
+          "ru": "В тёплой воде соль растворилась быстрее."
+        },
+        {
+          "en": "How much sugar can you dissolve in one cup of water?",
+          "ru": "Сколько сахара можно растворить в чашке воды?"
+        }
+      ]
+    },
+    {
+      "word": "evaporate",
+      "ipa": "ɪˈvæpəreɪt",
+      "pos": "verb",
+      "translations": [
+        "испаряться"
+      ],
+      "senses": [
+        {
+          "en": "To change from a liquid into a gas at the surface.",
+          "ru": "Переходить из жидкого состояния в газообразное с поверхности жидкости."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The water evaporated, leaving salt in the dish.",
+          "ru": "Вода испарилась, оставив соль на блюдце."
+        },
+        {
+          "en": "Why does water evaporate faster on windy days?",
+          "ru": "Почему в ветреные дни вода испаряется быстрее?"
+        }
+      ]
+    },
+    {
+      "word": "boil",
+      "ipa": "bɔɪl",
+      "pos": "verb",
+      "translations": [
+        "кипеть",
+        "кипятить"
+      ],
+      "senses": [
+        {
+          "en": "To get hot enough to form bubbles of gas throughout a liquid.",
+          "ru": "Нагреваться до температуры, при которой во всём объёме жидкости образуются пузырьки газа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Water boils at a lower temperature high in the mountains.",
+          "ru": "Высоко в горах вода кипит при более низкой температуре."
+        },
+        {
+          "en": "Note the temperature when the liquid starts to boil.",
+          "ru": "Запишите температуру, когда жидкость закипит."
+        }
+      ]
+    },
+    {
+      "word": "condense",
+      "ipa": "kənˈdens",
+      "pos": "verb",
+      "translations": [
+        "конденсироваться",
+        "сгущаться"
+      ],
+      "senses": [
+        {
+          "en": "To turn from a gas into a liquid, usually as it cools.",
+          "ru": "Переходить из газообразного состояния в жидкое, обычно при охлаждении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Water vapour condensed on the cold glass.",
+          "ru": "Водяной пар сконденсировался на холодном стекле."
+        },
+        {
+          "en": "The vapour will condense into tiny drops.",
+          "ru": "Пар сконденсируется и образует крошечные капли."
+        }
+      ]
+    },
+    {
+      "word": "boiling point",
+      "ipa": "ˈbɔɪlɪŋ pɔɪnt",
+      "pos": "noun",
+      "translations": [
+        "температура кипения",
+        "точка кипения"
+      ],
+      "senses": [
+        {
+          "en": "The temperature at which a liquid starts to boil.",
+          "ru": "Температура, при которой жидкость начинает кипеть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We measured the boiling point of pure water.",
+          "ru": "Мы измерили температуру кипения чистой воды."
+        },
+        {
+          "en": "Lower air pressure reduces the boiling point of water.",
+          "ru": "При пониженном давлении воздуха вода закипает при более низкой температуре."
+        }
+      ]
+    },
+    {
+      "word": "pressure",
+      "ipa": "ˈpreʃə",
+      "pos": "noun",
+      "translations": [
+        "давление"
+      ],
+      "senses": [
+        {
+          "en": "The amount of force applied to each unit of a surface's area.",
+          "ru": "Сила, действующая на единицу площади поверхности."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Water pressure increases as you go deeper.",
+          "ru": "С глубиной давление воды растёт."
+        },
+        {
+          "en": "The balloon burst when the pressure inside got too high.",
+          "ru": "Шарик лопнул, когда давление внутри стало слишком высоким."
+        }
+      ]
+    },
+    {
+      "word": "density",
+      "ipa": "ˈdensəti",
+      "pos": "noun",
+      "translations": [
+        "плотность"
+      ],
+      "senses": [
+        {
+          "en": "How much mass a material has for its size.",
+          "ru": "Масса вещества в единице объёма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Oil floats on water because it has a lower density.",
+          "ru": "Масло плавает на поверхности воды, потому что его плотность ниже."
+        },
+        {
+          "en": "We calculated the density of a small block of wood.",
+          "ru": "Мы рассчитали плотность небольшого деревянного бруска."
+        }
+      ]
+    },
+    {
+      "word": "volume",
+      "ipa": "ˈvɒljuːm",
+      "pos": "noun",
+      "translations": [
+        "объём"
+      ],
+      "senses": [
+        {
+          "en": "The amount of space that something takes up or can hold.",
+          "ru": "Количество пространства, которое что-либо занимает или вмещает."
+        }
+      ],
+      "examples": [
+        {
+          "en": "How can we measure the volume of this stone?",
+          "ru": "Как измерить объём этого камня?"
+        },
+        {
+          "en": "The volume of gas decreased as it cooled.",
+          "ru": "Объём газа уменьшался по мере его охлаждения."
+        }
+      ]
+    },
+    {
+      "word": "mass",
+      "ipa": "mæs",
+      "pos": "noun",
+      "translations": [
+        "масса"
+      ],
+      "senses": [
+        {
+          "en": "The amount of matter in an object.",
+          "ru": "Количество вещества, содержащегося в теле."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The Moon has less mass than Earth.",
+          "ru": "Масса Луны меньше массы Земли."
+        },
+        {
+          "en": "The two blocks have the same mass but different sizes.",
+          "ru": "У двух брусков одинаковая масса, но разные размеры."
+        }
+      ]
+    },
+    {
+      "word": "friction",
+      "ipa": "ˈfrɪkʃən",
+      "pos": "noun",
+      "translations": [
+        "трение",
+        "сила трения"
+      ],
+      "senses": [
+        {
+          "en": "A force between surfaces that makes it harder for them to slide past each other.",
+          "ru": "Сила между поверхностями, которая мешает им скользить друг по другу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Friction slowed the block as it slid across the table.",
+          "ru": "Трение замедлило брусок, когда он скользил по столу."
+        },
+        {
+          "en": "Rub your hands together and feel the heat from friction.",
+          "ru": "Потрите ладони друг о друга и почувствуйте тепло от трения."
+        }
+      ]
+    },
+    {
+      "word": "magnet",
+      "ipa": "ˈmæɡnət",
+      "pos": "noun",
+      "translations": [
+        "магнит"
+      ],
+      "senses": [
+        {
+          "en": "An object that attracts iron and some other metals.",
+          "ru": "Предмет, который притягивает железо и некоторые другие металлы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A magnet picked up the steel paper clips.",
+          "ru": "Магнит притянул стальные скрепки."
+        },
+        {
+          "en": "Turn one magnet around and the two magnets push apart.",
+          "ru": "Разверни один магнит, и магниты будут отталкиваться."
+        }
+      ]
+    },
+    {
+      "word": "magnetic",
+      "ipa": "mæɡˈnetɪk",
+      "pos": "adj",
+      "translations": [
+        "магнитный",
+        "намагничивающийся"
+      ],
+      "senses": [
+        {
+          "en": "Connected with magnets or able to be attracted by a magnet.",
+          "ru": "Связанный с магнитами или способный притягиваться магнитом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A compass follows Earth's magnetic field.",
+          "ru": "Стрелка компаса ориентируется по магнитному полю Земли."
+        },
+        {
+          "en": "This piece of iron is magnetic, but the copper isn't.",
+          "ru": "Этот кусок железа притягивается магнитом, а медь — нет."
+        }
+      ]
+    },
+    {
+      "word": "conduct",
+      "ipa": "kənˈdʌkt",
+      "pos": "verb",
+      "translations": [
+        "проводить",
+        "пропускать"
+      ],
+      "senses": [
+        {
+          "en": "To allow heat or electricity to pass through.",
+          "ru": "Пропускать тепло или электрический ток."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Copper conducts electricity better than iron.",
+          "ru": "Медь проводит электричество лучше железа."
+        },
+        {
+          "en": "This handle doesn't conduct heat well.",
+          "ru": "Эта ручка плохо проводит тепло."
+        }
+      ]
+    },
+    {
+      "word": "radiation",
+      "ipa": "ˌreɪdiˈeɪʃən",
+      "pos": "noun",
+      "translations": [
+        "излучение",
+        "радиация"
+      ],
+      "senses": [
+        {
+          "en": "Energy that travels as waves or as moving particles.",
+          "ru": "Энергия, распространяющаяся в виде волн или движущихся частиц."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The instrument measures radiation from the Sun.",
+          "ru": "Прибор измеряет солнечное излучение."
+        },
+        {
+          "en": "Some materials absorb more radiation than others.",
+          "ru": "Одни материалы поглощают больше излучения, чем другие."
+        }
+      ]
+    },
+    {
+      "word": "visible",
+      "ipa": "ˈvɪzəbəl",
+      "pos": "adj",
+      "translations": [
+        "видимый",
+        "заметный"
+      ],
+      "senses": [
+        {
+          "en": "Able to be seen by the human eye.",
+          "ru": "Различимый человеческим глазом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mars is visible just above the horizon tonight.",
+          "ru": "Сегодня вечером Марс виден чуть выше горизонта."
+        },
+        {
+          "en": "Visible light makes up only part of the spectrum.",
+          "ru": "Видимый свет составляет лишь часть спектра."
+        }
+      ]
+    },
+    {
+      "word": "transparent",
+      "ipa": "trænˈspærənt",
+      "pos": "adj",
+      "translations": [
+        "прозрачный"
+      ],
+      "senses": [
+        {
+          "en": "Allowing light through so that objects behind it can be seen clearly.",
+          "ru": "Пропускающий свет так, что находящиеся за ним предметы отчётливо видны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We used a transparent lid to watch the ice melt.",
+          "ru": "Мы взяли прозрачную крышку, чтобы видеть, как тает лёд."
+        },
+        {
+          "en": "Some minerals are transparent when cut thin enough.",
+          "ru": "Некоторые минералы становятся прозрачными, если сделать достаточно тонкий срез."
+        }
+      ]
+    },
+    {
+      "word": "reflect",
+      "ipa": "rɪˈflekt",
+      "pos": "verb",
+      "translations": [
+        "отражать"
+      ],
+      "senses": [
+        {
+          "en": "To send light, heat or sound back from a surface.",
+          "ru": "Отбрасывать свет, тепло или звук от поверхности."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The Moon reflects light from the Sun.",
+          "ru": "Луна отражает солнечный свет."
+        },
+        {
+          "en": "A smooth metal surface reflects the beam clearly.",
+          "ru": "Гладкая металлическая поверхность хорошо отражает луч."
+        }
+      ]
+    },
+    {
+      "word": "absorb",
+      "ipa": "əbˈzɔːb",
+      "pos": "verb",
+      "translations": [
+        "поглощать",
+        "впитывать"
+      ],
+      "senses": [
+        {
+          "en": "To take in a liquid, gas, or energy such as light.",
+          "ru": "Вбирать в себя жидкость, газ или энергию, например свет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The black card absorbs more light than the white one.",
+          "ru": "Чёрная карточка поглощает больше света, чем белая."
+        },
+        {
+          "en": "The roots absorb water from the soil.",
+          "ru": "Корни впитывают воду из почвы."
+        }
+      ]
+    },
+    {
+      "word": "wavelength",
+      "ipa": "ˈweɪvleŋθ",
+      "pos": "noun",
+      "translations": [
+        "длина волны"
+      ],
+      "senses": [
+        {
+          "en": "The distance from the top of one wave to the next.",
+          "ru": "Расстояние между соседними гребнями волны."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Red light has a longer wavelength than blue light.",
+          "ru": "У красного света длина волны больше, чем у синего."
+        },
+        {
+          "en": "The instrument measures light at several different wavelengths.",
+          "ru": "Прибор измеряет свет на нескольких разных длинах волн."
+        }
+      ]
+    },
+    {
+      "word": "spectrum",
+      "ipa": "ˈspektrəm",
+      "pos": "noun",
+      "translations": [
+        "спектр"
+      ],
+      "senses": [
+        {
+          "en": "The range of colours or wavelengths that make up light or other radiation.",
+          "ru": "Диапазон цветов или длин волн, из которых состоит свет или другое излучение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A prism spreads white light into a spectrum of colours.",
+          "ru": "Призма раскладывает белый свет в цветной спектр."
+        },
+        {
+          "en": "The star's spectrum can tell us what gases it contains.",
+          "ru": "По спектру звезды можно выяснить, какие газы в ней содержатся."
+        }
+      ]
+    },
+    {
+      "word": "cell",
+      "ipa": "sel",
+      "pos": "noun",
+      "translations": [
+        "клетка"
+      ],
+      "senses": [
+        {
+          "en": "The smallest living unit of a plant, animal or other organism.",
+          "ru": "Наименьшая живая единица растения, животного или другого организма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can see the edge of each cell here.",
+          "ru": "Здесь видна граница каждой клетки."
+        },
+        {
+          "en": "Most cells are too small to see without a microscope.",
+          "ru": "Большинство клеток слишком малы, чтобы увидеть их без микроскопа."
+        }
+      ]
+    },
+    {
+      "word": "organism",
+      "ipa": "ˈɔːɡənɪzəm",
+      "pos": "noun",
+      "translations": [
+        "организм",
+        "живое существо"
+      ],
+      "senses": [
+        {
+          "en": "An individual living thing, even one made of a single cell.",
+          "ru": "Отдельное живое существо, даже если оно состоит из одной клетки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Some organisms can live without sunlight.",
+          "ru": "Некоторые организмы могут жить без солнечного света."
+        },
+        {
+          "en": "We found several kinds of tiny organisms in the pond.",
+          "ru": "Мы нашли в пруду несколько видов крошечных организмов."
+        }
+      ]
+    },
+    {
+      "word": "evolution",
+      "ipa": "ˌiːvəˈluːʃən",
+      "pos": "noun",
+      "translations": [
+        "эволюция"
+      ],
+      "senses": [
+        {
+          "en": "The gradual change in groups of living things over many generations.",
+          "ru": "Постепенное изменение групп живых организмов на протяжении многих поколений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fossils tell us about the evolution of life on Earth.",
+          "ru": "Окаменелости помогают узнать об эволюции жизни на Земле."
+        },
+        {
+          "en": "The display traces the evolution of whales.",
+          "ru": "Экспозиция показывает, как шла эволюция китов."
+        }
+      ]
+    },
+    {
+      "word": "evolve",
+      "ipa": "ɪˈvɒlv",
+      "pos": "verb",
+      "translations": [
+        "эволюционировать",
+        "развиваться"
+      ],
+      "senses": [
+        {
+          "en": "To change gradually over many generations.",
+          "ru": "Постепенно изменяться на протяжении многих поколений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Birds evolved from a group of dinosaurs.",
+          "ru": "Птицы произошли от одной из групп динозавров."
+        },
+        {
+          "en": "These plants evolved in a dry climate.",
+          "ru": "Эти растения эволюционировали в сухом климате."
+        }
+      ]
+    },
+    {
+      "word": "adapt",
+      "ipa": "əˈdæpt",
+      "pos": "verb",
+      "translations": [
+        "приспосабливаться",
+        "адаптироваться"
+      ],
+      "senses": [
+        {
+          "en": "To change in a way that helps you live in different conditions.",
+          "ru": "Меняться так, чтобы выживать в других условиях."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Some animals adapt well to life in cities.",
+          "ru": "Некоторые животные хорошо приспосабливаются к жизни в городах."
+        },
+        {
+          "en": "These plants have adapted to long periods without rain.",
+          "ru": "Эти растения приспособились к длительным периодам без дождя."
+        }
+      ]
+    },
+    {
+      "word": "fossil",
+      "ipa": "ˈfɒsəl",
+      "pos": "noun",
+      "translations": [
+        "окаменелость",
+        "ископаемый остаток"
+      ],
+      "senses": [
+        {
+          "en": "The remains or mark of an ancient living thing preserved in rock.",
+          "ru": "Остатки или след древнего организма, сохранившиеся в горной породе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I found a fossil of a shell on the beach.",
+          "ru": "На пляже я нашёл окаменевшую раковину."
+        },
+        {
+          "en": "The fossil still shows the pattern of the leaf.",
+          "ru": "На окаменелости всё ещё виден рисунок листа."
+        }
+      ]
+    },
+    {
+      "word": "gene",
+      "ipa": "dʒiːn",
+      "pos": "noun",
+      "translations": [
+        "ген"
+      ],
+      "senses": [
+        {
+          "en": "A section of DNA that carries information passed from parents to offspring.",
+          "ru": "Участок ДНК, который несёт информацию, передающуюся от родителей потомству."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Several genes help determine a person's eye colour.",
+          "ru": "На цвет глаз человека влияет несколько генов."
+        },
+        {
+          "en": "Each parent passes on a copy of the gene.",
+          "ru": "Каждый из родителей передаёт одну копию гена."
+        }
+      ]
+    },
+    {
+      "word": "genetic",
+      "ipa": "dʒəˈnetɪk",
+      "pos": "adj",
+      "translations": [
+        "генетический",
+        "наследственный"
+      ],
+      "senses": [
+        {
+          "en": "Connected with genes or passed from parents to their young through genes.",
+          "ru": "Связанный с генами или передающийся от родителей потомству через гены."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Identical twins usually have nearly identical genetic information.",
+          "ru": "У однояйцевых близнецов генетическая информация обычно почти одинаковая."
+        },
+        {
+          "en": "Some differences in coat colour are genetic.",
+          "ru": "Некоторые различия в окрасе шерсти обусловлены генами."
+        }
+      ]
+    },
+    {
+      "word": "inherit",
+      "ipa": "ɪnˈherɪt",
+      "pos": "verb",
+      "translations": [
+        "наследовать",
+        "унаследовать"
+      ],
+      "senses": [
+        {
+          "en": "To receive genes or features from your biological parents.",
+          "ru": "Получать гены или признаки от биологических родителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We inherit genes from both biological parents.",
+          "ru": "Мы наследуем гены от обоих биологических родителей."
+        },
+        {
+          "en": "The kittens inherited their mother’s short tails.",
+          "ru": "Котята унаследовали короткие хвосты от матери."
+        }
+      ]
+    },
+    {
+      "word": "photosynthesis",
+      "ipa": "ˌfəʊtəʊˈsɪnθəsɪs",
+      "pos": "noun",
+      "translations": [
+        "фотосинтез"
+      ],
+      "senses": [
+        {
+          "en": "The process plants use to make sugars from water and carbon dioxide using light.",
+          "ru": "Процесс, при котором растения на свету образуют сахара из воды и углекислого газа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Most photosynthesis happens in the leaves.",
+          "ru": "Фотосинтез происходит главным образом в листьях."
+        },
+        {
+          "en": "Plants release oxygen during photosynthesis.",
+          "ru": "Во время фотосинтеза растения выделяют кислород."
+        }
+      ]
+    },
+    {
+      "word": "oxygen",
+      "ipa": "ˈɒksɪdʒən",
+      "pos": "noun",
+      "translations": [
+        "кислород"
+      ],
+      "senses": [
+        {
+          "en": "A gas in the air that humans and most animals need to breathe.",
+          "ru": "Газ в составе воздуха, необходимый для дыхания людям и большинству животных."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Fish take in oxygen through their gills.",
+          "ru": "Рыбы получают кислород через жабры."
+        },
+        {
+          "en": "The sealed jar contained very little oxygen.",
+          "ru": "В герметично закрытой банке было очень мало кислорода."
+        }
+      ]
+    },
+    {
+      "word": "under the microscope",
+      "ipa": "ˌʌndə ðə ˈmaɪkrəskəʊp",
+      "pos": "phrase",
+      "translations": [
+        "под микроскопом"
+      ],
+      "senses": [
+        {
+          "en": "Seen or examined using a microscope.",
+          "ru": "Рассматриваемый или изучаемый с помощью микроскопа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Look at the onion skin under the microscope.",
+          "ru": "Рассмотрите кожицу лука под микроскопом."
+        },
+        {
+          "en": "The crystals look like tiny stars under the microscope.",
+          "ru": "Под микроскопом кристаллы похожи на крошечные звёзды."
+        }
+      ]
+    },
+    {
+      "word": "light year",
+      "ipa": "ˈlaɪt jɪə",
+      "pos": "noun",
+      "translations": [
+        "световой год"
+      ],
+      "senses": [
+        {
+          "en": "The distance light travels in one year.",
+          "ru": "Расстояние, которое свет проходит за один год."
+        }
+      ],
+      "examples": [
+        {
+          "en": "That star is about four light years away.",
+          "ru": "До той звезды примерно четыре световых года."
+        },
+        {
+          "en": "A light year measures distance rather than time.",
+          "ru": "Световой год — единица измерения расстояния."
+        }
+      ]
+    },
+    {
+      "word": "constellation",
+      "ipa": "ˌkɒnstəˈleɪʃən",
+      "pos": "noun",
+      "translations": [
+        "созвездие"
+      ],
+      "senses": [
+        {
+          "en": "A named group of stars that appears to form a shape.",
+          "ru": "Группа звёзд с названием, образующая на небе узнаваемую фигуру."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you find this constellation without a star map?",
+          "ru": "Можешь найти это созвездие без звёздной карты?"
+        },
+        {
+          "en": "Orion is my favourite constellation to look for.",
+          "ru": "Больше всего мне нравится искать на небе созвездие Ориона."
+        }
+      ]
+    },
+    {
+      "word": "weightless",
+      "ipa": "ˈweɪtləs",
+      "pos": "adj",
+      "translations": [
+        "в невесомости",
+        "невесомый"
+      ],
+      "senses": [
+        {
+          "en": "Having no apparent weight, as when falling freely or travelling in orbit.",
+          "ru": "Не ощущающий веса, например в свободном падении или на орбите."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The astronauts felt weightless as their spacecraft entered orbit.",
+          "ru": "Космонавты ощутили невесомость, когда корабль вышел на орбиту."
+        },
+        {
+          "en": "We were weightless for a few seconds during the flight.",
+          "ru": "Во время полёта мы на несколько секунд оказались в невесомости."
+        }
+      ]
+    },
+    {
+      "word": "atmosphere",
+      "ipa": "ˈætməsfɪə",
+      "pos": "noun",
+      "translations": [
+        "атмосфера",
+        "газовая оболочка"
+      ],
+      "senses": [
+        {
+          "en": "The layer of gases around a planet or moon.",
+          "ru": "Слой газов вокруг планеты или спутника."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The meteor burned up in Earth's atmosphere.",
+          "ru": "Метеор сгорел в атмосфере Земли."
+        },
+        {
+          "en": "Mars has a much thinner atmosphere than Earth.",
+          "ru": "Атмосфера Марса гораздо более разрежённая, чем земная."
+        }
+      ]
+    },
+    {
+      "word": "draw a conclusion",
+      "ipa": "ˌdrɔː ə kənˈkluːʒən",
+      "pos": "phrase",
+      "translations": [
+        "сделать вывод"
+      ],
+      "senses": [
+        {
+          "en": "To decide what the facts or results suggest.",
+          "ru": "Определить, на что указывают факты или результаты."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We need more observations before we can draw a conclusion.",
+          "ru": "Нужно больше наблюдений, прежде чем мы сможем сделать вывод."
+        },
+        {
+          "en": "Can you draw a conclusion from this graph alone?",
+          "ru": "Можно ли сделать вывод по одному этому графику?"
+        }
+      ]
+    }
+  ]
+}

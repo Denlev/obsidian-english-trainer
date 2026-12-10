@@ -1,0 +1,2488 @@
+{
+  "id": "topic-art",
+  "title": "Искусство и творчество",
+  "emoji": "🎨",
+  "description": "Живопись, музеи, театр, фотография, дизайн и рукоделие",
+  "free": false,
+  "words": [
+    {
+      "word": "artist",
+      "ipa": "ˈɑːtɪst",
+      "pos": "noun",
+      "translations": [
+        "художник"
+      ],
+      "senses": [
+        {
+          "en": "Someone who creates pictures, sculptures or other works of art.",
+          "ru": "Человек, который создаёт картины, скульптуры или другие произведения искусства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The artist drew the whole scene from memory.",
+          "ru": "Художник нарисовал всю сцену по памяти."
+        },
+        {
+          "en": "You can meet the artists at the gallery on Friday.",
+          "ru": "В пятницу в галерее можно будет познакомиться с художниками."
+        }
+      ]
+    },
+    {
+      "word": "artwork",
+      "ipa": "ˈɑːtwɜːk",
+      "pos": "noun",
+      "translations": [
+        "произведение искусства",
+        "художественная работа"
+      ],
+      "senses": [
+        {
+          "en": "A work of art, or the pictures and designs made for a project.",
+          "ru": "Произведение искусства либо изображения и оформление, созданные для проекта."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Each artwork has a short label beside it.",
+          "ru": "Рядом с каждой работой есть краткая подпись."
+        },
+        {
+          "en": "Who created the artwork for the album cover?",
+          "ru": "Кто сделал иллюстрацию для обложки альбома?"
+        }
+      ]
+    },
+    {
+      "word": "painting",
+      "ipa": "ˈpeɪntɪŋ",
+      "pos": "noun",
+      "translations": [
+        "картина",
+        "живопись"
+      ],
+      "senses": [
+        {
+          "en": "A picture made with paint.",
+          "ru": "Изображение, написанное красками."
+        },
+        {
+          "en": "The activity of making pictures with paint.",
+          "ru": "Создание изображений красками."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The painting shows a woman reading by a window.",
+          "ru": "На картине женщина читает у окна."
+        },
+        {
+          "en": "I took up painting when I retired.",
+          "ru": "Я занялся живописью, когда вышел на пенсию."
+        }
+      ]
+    },
+    {
+      "word": "portrait",
+      "ipa": "ˈpɔːtrət",
+      "pos": "noun",
+      "translations": [
+        "портрет"
+      ],
+      "senses": [
+        {
+          "en": "A painting, drawing or photograph of a person, especially their face.",
+          "ru": "Картина, рисунок или фотография человека, на которых обычно видно его лицо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She painted a portrait of her grandmother.",
+          "ru": "Она написала портрет своей бабушки."
+        },
+        {
+          "en": "The photographer used natural light for the portrait.",
+          "ru": "Фотограф снимал портрет при естественном свете."
+        }
+      ]
+    },
+    {
+      "word": "landscape",
+      "ipa": "ˈlændskeɪp",
+      "pos": "noun",
+      "translations": [
+        "пейзаж"
+      ],
+      "senses": [
+        {
+          "en": "A picture or photo that shows a wide view of the land.",
+          "ru": "Картина или фотография с изображением обширной местности."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The landscape shows hills disappearing into the mist.",
+          "ru": "На пейзаже холмы скрываются в тумане."
+        },
+        {
+          "en": "She paints landscapes from the hills above her village.",
+          "ru": "Она пишет пейзажи на холмах над своей деревней."
+        }
+      ]
+    },
+    {
+      "word": "drawing",
+      "ipa": "ˈdrɔːɪŋ",
+      "pos": "noun",
+      "translations": [
+        "рисунок"
+      ],
+      "senses": [
+        {
+          "en": "A picture made with lines and marks, usually in pencil or ink.",
+          "ru": "Изображение из линий и штрихов, обычно выполненное карандашом или тушью."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I framed my daughter's drawing of our cat.",
+          "ru": "Я вставил в рамку рисунок дочки, на котором наш кот."
+        },
+        {
+          "en": "This drawing was the starting point for the mural.",
+          "ru": "Этот рисунок лёг в основу настенной росписи."
+        }
+      ]
+    },
+    {
+      "word": "museum",
+      "ipa": "mjuˈziːəm",
+      "pos": "noun",
+      "translations": [
+        "музей"
+      ],
+      "senses": [
+        {
+          "en": "A place that looks after important objects and shows them to visitors.",
+          "ru": "Место, где хранят важные экспонаты и показывают их посетителям."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The museum stays open late on Fridays.",
+          "ru": "По пятницам музей работает допоздна."
+        },
+        {
+          "en": "Our local museum has a room full of old photographs.",
+          "ru": "В нашем музее есть целый зал старых фотографий."
+        }
+      ]
+    },
+    {
+      "word": "gallery",
+      "ipa": "ˈɡæləri",
+      "pos": "noun",
+      "translations": [
+        "галерея",
+        "выставочный зал"
+      ],
+      "senses": [
+        {
+          "en": "A room or building where works of art are shown.",
+          "ru": "Помещение или здание, в котором выставляют произведения искусства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A new gallery opened beside the station.",
+          "ru": "Рядом с вокзалом открылась новая галерея."
+        },
+        {
+          "en": "Turn left for the gallery with the drawings.",
+          "ru": "Поверните налево, чтобы попасть в зал рисунка."
+        }
+      ]
+    },
+    {
+      "word": "art show",
+      "ipa": "ˈɑːt ʃəʊ",
+      "pos": "noun",
+      "translations": [
+        "выставка искусства",
+        "художественная выставка"
+      ],
+      "senses": [
+        {
+          "en": "An event where people can come and see works of art.",
+          "ru": "Мероприятие, на котором посетители могут посмотреть произведения искусства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our town holds an art show every summer.",
+          "ru": "В нашем городе каждое лето проходит художественная выставка."
+        },
+        {
+          "en": "Three of his prints are in the art show.",
+          "ru": "На выставке представлены три его гравюры."
+        }
+      ]
+    },
+    {
+      "word": "theatre",
+      "ipa": "ˈθɪətə",
+      "pos": "noun",
+      "translations": [
+        "театр"
+      ],
+      "senses": [
+        {
+          "en": "A building where people watch plays and other live performances.",
+          "ru": "Здание, в котором зрители смотрят пьесы и другие живые выступления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The theatre was full for the Friday performance.",
+          "ru": "В пятницу на спектакле в театре был полный зал."
+        },
+        {
+          "en": "We went straight to the theatre after dinner.",
+          "ru": "После ужина мы сразу пошли в театр."
+        }
+      ]
+    },
+    {
+      "word": "performance",
+      "ipa": "pəˈfɔːməns",
+      "pos": "noun",
+      "translations": [
+        "спектакль",
+        "выступление",
+        "игра актёра"
+      ],
+      "senses": [
+        {
+          "en": "An occasion when people act, sing or dance for others to watch.",
+          "ru": "Представление, на котором перед зрителями играют, поют или танцуют."
+        },
+        {
+          "en": "The way an actor, musician or dancer performs.",
+          "ru": "То, как играет актёр или музыкант либо как танцует артист."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The afternoon performance is already sold out.",
+          "ru": "На дневной спектакль уже проданы все билеты."
+        },
+        {
+          "en": "Her performance in the final scene moved me to tears.",
+          "ru": "Её игра в последней сцене тронула меня до слёз."
+        }
+      ]
+    },
+    {
+      "word": "photographer",
+      "ipa": "fəˈtɒɡrəfə",
+      "pos": "noun",
+      "translations": [
+        "фотограф"
+      ],
+      "senses": [
+        {
+          "en": "Someone who takes photographs, especially as a job or an art.",
+          "ru": "Человек, который занимается фотографией профессионально или как видом искусства."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The photographer waited until the fog lifted.",
+          "ru": "Фотограф подождал, пока рассеется туман."
+        },
+        {
+          "en": "A local photographer took these pictures of the old town.",
+          "ru": "Эти снимки старого города сделал местный фотограф."
+        }
+      ]
+    },
+    {
+      "word": "canvas",
+      "ipa": "ˈkænvəs",
+      "pos": "noun",
+      "translations": [
+        "холст",
+        "полотно"
+      ],
+      "senses": [
+        {
+          "en": "Strong cloth used as a surface for painting, usually stretched over wood.",
+          "ru": "Прочная ткань для живописи, которую обычно натягивают на деревянный подрамник."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She started with a thin wash of blue across the canvas.",
+          "ru": "Сначала она нанесла на весь холст тонкий слой голубой краски."
+        },
+        {
+          "en": "The canvas is too wide for this frame.",
+          "ru": "Холст слишком широк для этой рамы."
+        }
+      ]
+    },
+    {
+      "word": "paintbrush",
+      "ipa": "ˈpeɪntbrʌʃ",
+      "pos": "noun",
+      "translations": [
+        "кисть для рисования",
+        "кисть"
+      ],
+      "senses": [
+        {
+          "en": "A brush used to put paint on a surface.",
+          "ru": "Кисть, которой наносят краску на поверхность."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Use a small paintbrush for the eyes.",
+          "ru": "Для глаз возьмите маленькую кисть."
+        },
+        {
+          "en": "Rinse your paintbrush before you switch colours.",
+          "ru": "Промой кисть, прежде чем взять краску другого цвета."
+        }
+      ]
+    },
+    {
+      "word": "sketchbook",
+      "ipa": "ˈsketʃbʊk",
+      "pos": "noun",
+      "translations": [
+        "альбом для набросков",
+        "скетчбук"
+      ],
+      "senses": [
+        {
+          "en": "A book of blank pages used for quick drawings.",
+          "ru": "Альбом с чистыми листами для быстрых рисунков."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I take my sketchbook to the park at weekends.",
+          "ru": "По выходным я беру с собой в парк альбом для набросков."
+        },
+        {
+          "en": "Her sketchbook is full of drawings of hands.",
+          "ru": "В её альбоме полно набросков рук."
+        }
+      ]
+    },
+    {
+      "word": "still life",
+      "ipa": "ˌstɪl ˈlaɪf",
+      "pos": "noun",
+      "translations": [
+        "натюрморт"
+      ],
+      "senses": [
+        {
+          "en": "A picture of arranged objects, such as fruit or flowers.",
+          "ru": "Изображение композиции из предметов, например фруктов или цветов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We painted a still life with apples and a jug.",
+          "ru": "Мы написали натюрморт с яблоками и кувшином."
+        },
+        {
+          "en": "That still life looks better in natural light.",
+          "ru": "Этот натюрморт лучше смотрится при естественном свете."
+        }
+      ]
+    },
+    {
+      "word": "self-portrait",
+      "ipa": "ˌself ˈpɔːtrət",
+      "pos": "noun",
+      "translations": [
+        "автопортрет"
+      ],
+      "senses": [
+        {
+          "en": "A picture an artist makes of themselves.",
+          "ru": "Изображение, на котором художник изобразил себя."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She used a mirror to paint her self-portrait.",
+          "ru": "Она писала автопортрет, глядя в зеркало."
+        },
+        {
+          "en": "This self-portrait was drawn on the back of an envelope.",
+          "ru": "Этот автопортрет нарисовали на обороте конверта."
+        }
+      ]
+    },
+    {
+      "word": "mural",
+      "ipa": "ˈmjʊərəl",
+      "pos": "noun",
+      "translations": [
+        "настенная роспись",
+        "мурал"
+      ],
+      "senses": [
+        {
+          "en": "A large piece of art made directly on a wall.",
+          "ru": "Большое произведение искусства, выполненное непосредственно на стене."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Volunteers painted a colourful mural beside the playground.",
+          "ru": "Волонтёры расписали стену у детской площадки яркими красками."
+        },
+        {
+          "en": "The mural tells the story of the neighbourhood.",
+          "ru": "Настенная роспись рассказывает историю района."
+        }
+      ]
+    },
+    {
+      "word": "oil paint",
+      "ipa": "ˈɔɪl peɪnt",
+      "pos": "noun",
+      "translations": [
+        "масляная краска"
+      ],
+      "senses": [
+        {
+          "en": "Paint made with oil that usually dries quite slowly.",
+          "ru": "Краска на основе масла, которая обычно сохнет довольно медленно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's still wet oil paint on the edge.",
+          "ru": "По краю масляная краска ещё не высохла."
+        },
+        {
+          "en": "I used oil paint to get those soft shadows.",
+          "ru": "Я взял масляную краску, чтобы получились такие мягкие тени."
+        }
+      ]
+    },
+    {
+      "word": "acrylic",
+      "ipa": "əˈkrɪlɪk",
+      "pos": "noun",
+      "translations": [
+        "акрил",
+        "акриловая краска"
+      ],
+      "senses": [
+        {
+          "en": "A quick-drying paint that can be mixed with water before it dries.",
+          "ru": "Быстросохнущая краска, которую до высыхания можно смешивать с водой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She works mostly in acrylic on wood.",
+          "ru": "Она в основном пишет акрилом по дереву."
+        },
+        {
+          "en": "The acrylic dried before I could blend the colours.",
+          "ru": "Акрил высох раньше, чем я успел смешать цвета."
+        }
+      ]
+    },
+    {
+      "word": "palette",
+      "ipa": "ˈpælət",
+      "pos": "noun",
+      "translations": [
+        "палитра",
+        "набор цветов"
+      ],
+      "senses": [
+        {
+          "en": "A flat surface on which an artist mixes paint.",
+          "ru": "Плоская поверхность, на которой художник смешивает краски."
+        },
+        {
+          "en": "The particular set of colours used in a piece of work.",
+          "ru": "Набор цветов, использованных в конкретной работе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I mixed the green on a small ceramic palette.",
+          "ru": "Я смешал зелёную краску на маленькой керамической палитре."
+        },
+        {
+          "en": "The designer chose a palette of muted blues and greys.",
+          "ru": "Дизайнер выбрал палитру приглушённых синих и серых оттенков."
+        }
+      ]
+    },
+    {
+      "word": "easel",
+      "ipa": "ˈiːzəl",
+      "pos": "noun",
+      "translations": [
+        "мольберт"
+      ],
+      "senses": [
+        {
+          "en": "A stand that holds a picture upright while you paint or draw.",
+          "ru": "Подставка, которая держит картину вертикально во время работы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She set up her easel by the river.",
+          "ru": "Она поставила мольберт у реки."
+        },
+        {
+          "en": "There's a half-finished portrait on the easel.",
+          "ru": "На мольберте стоит недописанный портрет."
+        }
+      ]
+    },
+    {
+      "word": "outline",
+      "ipa": "ˈaʊtlaɪn",
+      "pos": "noun",
+      "translations": [
+        "контур",
+        "очертание"
+      ],
+      "senses": [
+        {
+          "en": "A line that shows the outer shape of something.",
+          "ru": "Линия, обозначающая внешние границы предмета."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Draw the outline lightly before adding any detail.",
+          "ru": "Сначала слегка наметьте контур, а потом добавляйте детали."
+        },
+        {
+          "en": "I could make out the outline of a bird.",
+          "ru": "Я смог различить очертания птицы."
+        }
+      ]
+    },
+    {
+      "word": "abstract",
+      "ipa": "ˈæbstrækt",
+      "pos": "adj",
+      "translations": [
+        "абстрактный"
+      ],
+      "senses": [
+        {
+          "en": "Using shapes and colours without trying to show things realistically.",
+          "ru": "Использующий формы и цвета без стремления реалистично изображать предметы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The gallery has a whole room of abstract paintings.",
+          "ru": "В галерее целый зал абстрактной живописи."
+        },
+        {
+          "en": "Her latest work is much more abstract.",
+          "ru": "Её последняя работа гораздо более абстрактная."
+        }
+      ]
+    },
+    {
+      "word": "sculpture",
+      "ipa": "ˈskʌlptʃə",
+      "pos": "noun",
+      "translations": [
+        "скульптура",
+        "изваяние"
+      ],
+      "senses": [
+        {
+          "en": "A work of art with a solid shape, made from materials like stone.",
+          "ru": "Объёмное произведение искусства из камня или другого материала."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A bronze sculpture stands at the museum entrance.",
+          "ru": "У входа в музей стоит бронзовая скульптура."
+        },
+        {
+          "en": "Walk around the sculpture to see it from behind.",
+          "ru": "Обойдите скульптуру, чтобы посмотреть на неё сзади."
+        }
+      ]
+    },
+    {
+      "word": "shading",
+      "ipa": "ˈʃeɪdɪŋ",
+      "pos": "noun",
+      "translations": [
+        "штриховка",
+        "передача светотени"
+      ],
+      "senses": [
+        {
+          "en": "The darker marks that show shadows or give a drawing depth.",
+          "ru": "Более тёмные участки рисунка, которые передают тени или создают ощущение объёма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The shading makes the ball look round.",
+          "ru": "Штриховка придаёт мячу объём."
+        },
+        {
+          "en": "Add a little shading under the chin.",
+          "ru": "Добавь немного тени под подбородком."
+        }
+      ]
+    },
+    {
+      "word": "brushstroke",
+      "ipa": "ˈbrʌʃstrəʊk",
+      "pos": "noun",
+      "translations": [
+        "мазок"
+      ],
+      "senses": [
+        {
+          "en": "A mark made by moving a paintbrush across a surface once.",
+          "ru": "След, который остаётся на поверхности от одного движения кисти."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can see every brushstroke in the thick paint.",
+          "ru": "В густой краске виден каждый мазок."
+        },
+        {
+          "en": "A single white brushstroke suggests a breaking wave.",
+          "ru": "Один белый мазок передаёт пену разбивающейся волны."
+        }
+      ]
+    },
+    {
+      "word": "charcoal",
+      "ipa": "ˈtʃɑːkəʊl",
+      "pos": "noun",
+      "translations": [
+        "уголь для рисования",
+        "рисовальный уголь"
+      ],
+      "senses": [
+        {
+          "en": "Soft black material made from burnt wood and used for drawing.",
+          "ru": "Мягкий чёрный материал из обожжённой древесины, которым рисуют."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I drew the face in charcoal.",
+          "ru": "Я нарисовал лицо углём."
+        },
+        {
+          "en": "Charcoal rubbed off on my fingers as I drew.",
+          "ru": "Пока я рисовал, пальцы испачкались углём."
+        }
+      ]
+    },
+    {
+      "word": "ink",
+      "ipa": "ɪŋk",
+      "pos": "noun",
+      "translations": [
+        "тушь",
+        "чернила"
+      ],
+      "senses": [
+        {
+          "en": "A coloured liquid used for writing, printing or drawing.",
+          "ru": "Цветная жидкость для письма, печати или рисования."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The artist drew the houses in black ink.",
+          "ru": "Художник нарисовал дома чёрной тушью."
+        },
+        {
+          "en": "The ink spread where the paper was wet.",
+          "ru": "Тушь растеклась там, где бумага была мокрой."
+        }
+      ]
+    },
+    {
+      "word": "pastel",
+      "ipa": "ˈpæstəl",
+      "pos": "noun",
+      "translations": [
+        "пастель",
+        "пастельный мелок"
+      ],
+      "senses": [
+        {
+          "en": "A soft coloured stick used for drawing.",
+          "ru": "Мягкий цветной мелок для рисования."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I used a white pastel to brighten the clouds.",
+          "ru": "Я высветлил облака белым пастельным мелком."
+        },
+        {
+          "en": "She blended the pastels with her fingers.",
+          "ru": "Она растушевала пастель пальцами."
+        }
+      ]
+    },
+    {
+      "word": "blend",
+      "ipa": "blend",
+      "pos": "verb",
+      "translations": [
+        "смешивать",
+        "растушёвывать"
+      ],
+      "senses": [
+        {
+          "en": "To mix colours so they join smoothly without a clear edge.",
+          "ru": "Смешивать цвета так, чтобы между ними не было резкой границы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Blend the two blues with a clean brush.",
+          "ru": "Смешай два оттенка синего чистой кистью."
+        },
+        {
+          "en": "The pink blends into orange near the horizon.",
+          "ru": "У горизонта розовый плавно переходит в оранжевый."
+        }
+      ]
+    },
+    {
+      "word": "foreground",
+      "ipa": "ˈfɔːɡraʊnd",
+      "pos": "noun",
+      "translations": [
+        "передний план"
+      ],
+      "senses": [
+        {
+          "en": "The part of a picture that looks closest to you.",
+          "ru": "Часть изображения, которая кажется ближе всего к зрителю."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A red bicycle stands in the foreground.",
+          "ru": "На переднем плане стоит красный велосипед."
+        },
+        {
+          "en": "Add something dark in the foreground to create depth.",
+          "ru": "Добавь что-нибудь тёмное на передний план, чтобы создать глубину."
+        }
+      ]
+    },
+    {
+      "word": "background",
+      "ipa": "ˈbækɡraʊnd",
+      "pos": "noun",
+      "translations": [
+        "фон",
+        "задний план"
+      ],
+      "senses": [
+        {
+          "en": "The part of a picture behind the main person or object.",
+          "ru": "Часть изображения позади главной фигуры или предмета."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I kept the background plain so the face would stand out.",
+          "ru": "Я оставил фон однотонным, чтобы лицо выделялось."
+        },
+        {
+          "en": "There are mountains in the background of the photo.",
+          "ru": "На заднем плане снимка видны горы."
+        }
+      ]
+    },
+    {
+      "word": "sculptor",
+      "ipa": "ˈskʌlptə",
+      "pos": "noun",
+      "translations": [
+        "скульптор"
+      ],
+      "senses": [
+        {
+          "en": "An artist who makes works from materials like stone, metal or clay.",
+          "ru": "Художник, который создаёт объёмные работы из камня, металла, глины и других материалов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sculptor made a horse from scrap metal.",
+          "ru": "Скульптор сделал лошадь из металлолома."
+        },
+        {
+          "en": "We visited the sculptor in her studio.",
+          "ru": "Мы навестили скульптора в её мастерской."
+        }
+      ]
+    },
+    {
+      "word": "carve",
+      "ipa": "kɑːv",
+      "pos": "verb",
+      "translations": [
+        "вырезать",
+        "высекать"
+      ],
+      "senses": [
+        {
+          "en": "To make a shape or pattern by cutting away wood, stone or another material.",
+          "ru": "Создавать форму или узор, удаляя часть дерева, камня или другого материала."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He carved a little bird from a piece of wood.",
+          "ru": "Он вырезал маленькую птицу из куска дерева."
+        },
+        {
+          "en": "The artist carved leaves into the stone border.",
+          "ru": "Художник вырезал узор из листьев на каменной окантовке."
+        }
+      ]
+    },
+    {
+      "word": "clay",
+      "ipa": "kleɪ",
+      "pos": "noun",
+      "translations": [
+        "глина"
+      ],
+      "senses": [
+        {
+          "en": "Soft earth that can be shaped and made hard by heating.",
+          "ru": "Мягкий природный материал, которому можно придать форму и который твердеет при обжиге."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Roll the clay flat before cutting out the shapes.",
+          "ru": "Раскатай глину, прежде чем вырезать фигурки."
+        },
+        {
+          "en": "The clay cracked while the bowl was drying.",
+          "ru": "Глина потрескалась, пока миска сохла."
+        }
+      ]
+    },
+    {
+      "word": "ceramics",
+      "ipa": "səˈræmɪks",
+      "pos": "noun",
+      "translations": [
+        "керамика",
+        "керамические изделия"
+      ],
+      "senses": [
+        {
+          "en": "Objects made from clay or similar materials and hardened by heat.",
+          "ru": "Изделия из глины или подобных материалов, затвердевшие после обжига."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The shop sells ceramics made by local artists.",
+          "ru": "В магазине продают керамику местных мастеров."
+        },
+        {
+          "en": "My favourite ceramics are the small blue bowls.",
+          "ru": "Из всех керамических изделий мне больше всего нравятся маленькие синие миски."
+        }
+      ]
+    },
+    {
+      "word": "glaze",
+      "ipa": "ɡleɪz",
+      "pos": "noun",
+      "translations": [
+        "глазурь"
+      ],
+      "senses": [
+        {
+          "en": "A coating put on clay objects that becomes hard when heated.",
+          "ru": "Покрытие глиняных изделий, которое затвердевает при обжиге."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We chose a dark green glaze for the mug.",
+          "ru": "Для кружки мы выбрали тёмно-зелёную глазурь."
+        },
+        {
+          "en": "The glaze made the bowl waterproof.",
+          "ru": "Благодаря глазури чашка перестала пропускать воду."
+        }
+      ]
+    },
+    {
+      "word": "collection",
+      "ipa": "kəˈlekʃən",
+      "pos": "noun",
+      "translations": [
+        "коллекция",
+        "собрание"
+      ],
+      "senses": [
+        {
+          "en": "A group of artworks or objects kept together by someone or by a museum.",
+          "ru": "Группа произведений или экспонатов, собранных человеком или музеем."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The museum has a fine collection of Japanese prints.",
+          "ru": "В музее прекрасное собрание японских гравюр."
+        },
+        {
+          "en": "Only part of the collection is on view today.",
+          "ru": "Сегодня выставлена только часть собрания."
+        }
+      ]
+    },
+    {
+      "word": "curator",
+      "ipa": "kjʊəˈreɪtə",
+      "pos": "noun",
+      "translations": [
+        "куратор выставки",
+        "музейный хранитель"
+      ],
+      "senses": [
+        {
+          "en": "Someone who looks after a museum collection or plans an exhibition.",
+          "ru": "Специалист, который отвечает за музейное собрание или готовит выставку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The curator chose these photographs for the front room.",
+          "ru": "Куратор выбрал эти фотографии для первого зала."
+        },
+        {
+          "en": "Ask the curator how the museum acquired the painting.",
+          "ru": "Спроси у хранителя, как картина попала в музей."
+        }
+      ]
+    },
+    {
+      "word": "exhibit",
+      "ipa": "ɪɡˈzɪbɪt",
+      "pos": "verb",
+      "translations": [
+        "выставлять",
+        "показывать публике"
+      ],
+      "senses": [
+        {
+          "en": "To show an object or artwork publicly so people can see it.",
+          "ru": "Выставлять предмет или произведение искусства на всеобщее обозрение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She exhibited her pottery at the local arts centre.",
+          "ru": "Она выставила свои гончарные изделия в местном центре искусств."
+        },
+        {
+          "en": "The gallery rarely exhibits photographs.",
+          "ru": "В этой галерее редко выставляют фотографии."
+        }
+      ]
+    },
+    {
+      "word": "masterpiece",
+      "ipa": "ˈmɑːstəpiːs",
+      "pos": "noun",
+      "translations": [
+        "шедевр"
+      ],
+      "senses": [
+        {
+          "en": "An outstanding work of art, often an artist's greatest achievement.",
+          "ru": "Выдающееся произведение искусства, часто лучшее из созданных художником."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Many people consider this painting her masterpiece.",
+          "ru": "Многие считают эту картину её шедевром."
+        },
+        {
+          "en": "We came all this way to see one masterpiece.",
+          "ru": "Мы проделали весь этот путь, чтобы увидеть один шедевр."
+        }
+      ]
+    },
+    {
+      "word": "original",
+      "ipa": "əˈrɪdʒənəl",
+      "pos": "noun",
+      "translations": [
+        "оригинал",
+        "подлинник"
+      ],
+      "senses": [
+        {
+          "en": "The actual work made by the artist before any copies were made.",
+          "ru": "Подлинное произведение, созданное художником, с которого затем сделали копии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The original is too fragile to travel.",
+          "ru": "Подлинник слишком хрупкий для перевозки."
+        },
+        {
+          "en": "It's easier to see the brush marks on the original.",
+          "ru": "На оригинале мазки заметнее."
+        }
+      ]
+    },
+    {
+      "word": "reproduction",
+      "ipa": "ˌriːprəˈdʌkʃən",
+      "pos": "noun",
+      "translations": [
+        "репродукция",
+        "копия"
+      ],
+      "senses": [
+        {
+          "en": "A copy of an artwork, usually made as a print or photograph.",
+          "ru": "Копия произведения искусства, обычно в виде отпечатка или фотографии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A reproduction of the painting hangs in our hallway.",
+          "ru": "В нашем коридоре висит репродукция этой картины."
+        },
+        {
+          "en": "This reproduction makes the reds look too bright.",
+          "ru": "На этой репродукции красные оттенки выглядят слишком яркими."
+        }
+      ]
+    },
+    {
+      "word": "display",
+      "ipa": "dɪˈspleɪ",
+      "pos": "verb",
+      "translations": [
+        "выставлять",
+        "размещать"
+      ],
+      "senses": [
+        {
+          "en": "To put something in a place where people can look at it.",
+          "ru": "Размещать что-либо там, где это смогут посмотреть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We displayed the prints along the corridor.",
+          "ru": "Мы развесили гравюры вдоль коридора."
+        },
+        {
+          "en": "The museum displays jewellery in glass cases.",
+          "ru": "В музее украшения выставлены в стеклянных витринах."
+        }
+      ]
+    },
+    {
+      "word": "go on display",
+      "ipa": "ˌɡəʊ ɒn dɪˈspleɪ",
+      "pos": "phrase",
+      "translations": [
+        "поступать в экспозицию",
+        "выставляться"
+      ],
+      "senses": [
+        {
+          "en": "To be put somewhere for the public to see.",
+          "ru": "Быть выставленным для посетителей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her early drawings go on display tomorrow.",
+          "ru": "Её ранние рисунки можно будет увидеть на выставке с завтрашнего дня."
+        },
+        {
+          "en": "Will the restored painting go on display this year?",
+          "ru": "Отреставрированную картину выставят в этом году?"
+        }
+      ]
+    },
+    {
+      "word": "on loan",
+      "ipa": "ɒn ˈləʊn",
+      "pos": "phrase",
+      "translations": [
+        "во временном пользовании",
+        "временно предоставленный"
+      ],
+      "senses": [
+        {
+          "en": "Borrowed for a limited time, often by a museum or gallery.",
+          "ru": "Предоставленный на ограниченный срок, часто музею или галерее."
+        }
+      ],
+      "examples": [
+        {
+          "en": "This portrait is on loan from a museum in Leeds.",
+          "ru": "Этот портрет временно предоставлен музеем из Лидса."
+        },
+        {
+          "en": "Two of our sculptures are currently on loan.",
+          "ru": "Две наши скульптуры сейчас временно переданы для другой выставки."
+        }
+      ]
+    },
+    {
+      "word": "frame",
+      "ipa": "freɪm",
+      "pos": "noun",
+      "translations": [
+        "рама",
+        "рамка"
+      ],
+      "senses": [
+        {
+          "en": "A border that holds and protects a picture or photograph.",
+          "ru": "Обрамление, которое удерживает и защищает картину или фотографию."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The gold frame is older than the painting.",
+          "ru": "Золотая рама старше картины."
+        },
+        {
+          "en": "I bought a plain wooden frame for the print.",
+          "ru": "Я купил простую деревянную рамку для гравюры."
+        }
+      ]
+    },
+    {
+      "word": "installation",
+      "ipa": "ˌɪnstəˈleɪʃən",
+      "pos": "noun",
+      "translations": [
+        "инсталляция"
+      ],
+      "senses": [
+        {
+          "en": "A work of art arranged in a space, often using objects, sound or light.",
+          "ru": "Произведение искусства, устроенное в определённом пространстве, часто с предметами, звуком или светом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can walk through the light installation.",
+          "ru": "По световой инсталляции можно пройти насквозь."
+        },
+        {
+          "en": "The installation fills the museum's entire entrance hall.",
+          "ru": "Инсталляция занимает весь вестибюль музея."
+        }
+      ]
+    },
+    {
+      "word": "art critic",
+      "ipa": "ˈɑːt ˌkrɪtɪk",
+      "pos": "noun",
+      "translations": [
+        "художественный критик",
+        "арт-критик"
+      ],
+      "senses": [
+        {
+          "en": "Someone who gives opinions about art, usually in writing or on air.",
+          "ru": "Человек, который оценивает искусство, обычно в статьях или эфире."
+        }
+      ],
+      "examples": [
+        {
+          "en": "An art critic reviewed her show in the local paper.",
+          "ru": "Художественный критик написал о её выставке в местной газете."
+        },
+        {
+          "en": "The art critic praised the artist's use of colour.",
+          "ru": "Критик похвалил то, как художник работает с цветом."
+        }
+      ]
+    },
+    {
+      "word": "admission fee",
+      "ipa": "ədˈmɪʃən fiː",
+      "pos": "noun",
+      "translations": [
+        "плата за вход",
+        "стоимость входа"
+      ],
+      "senses": [
+        {
+          "en": "The amount you pay to enter a place or event.",
+          "ru": "Сумма, которую платят за вход в какое-либо место или на мероприятие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is the sculpture garden included in the admission fee?",
+          "ru": "Входит ли посещение сада скульптур в стоимость билета?"
+        },
+        {
+          "en": "The museum waives its admission fee on Sundays.",
+          "ru": "По воскресеньям вход в музей бесплатный."
+        }
+      ]
+    },
+    {
+      "word": "guided tour",
+      "ipa": "ˌɡaɪdɪd ˈtʊə",
+      "pos": "noun",
+      "translations": [
+        "экскурсия с гидом"
+      ],
+      "senses": [
+        {
+          "en": "A visit led by someone who shows you around and explains things.",
+          "ru": "Посещение места с человеком, который показывает его и рассказывает о нём."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We took a guided tour of the theatre.",
+          "ru": "Мы сходили на экскурсию по театру."
+        },
+        {
+          "en": "The guided tour starts beside the information desk.",
+          "ru": "Экскурсия начинается у стойки информации."
+        }
+      ]
+    },
+    {
+      "word": "opening night",
+      "ipa": "ˌəʊpənɪŋ ˈnaɪt",
+      "pos": "noun",
+      "translations": [
+        "вечер премьеры",
+        "первый показ"
+      ],
+      "senses": [
+        {
+          "en": "The first evening a play or show is performed for the public.",
+          "ru": "Вечер, когда спектакль или шоу впервые показывают публике."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We got seats near the front for opening night.",
+          "ru": "Нам достались места у сцены на премьеру."
+        },
+        {
+          "en": "The actors were nervous before opening night.",
+          "ru": "Актёры нервничали перед премьерой."
+        }
+      ]
+    },
+    {
+      "word": "lead role",
+      "ipa": "ˌliːd ˈrəʊl",
+      "pos": "noun",
+      "translations": [
+        "главная роль"
+      ],
+      "senses": [
+        {
+          "en": "One of the most important parts in a play or film.",
+          "ru": "Одна из самых важных ролей в спектакле или фильме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Nina got the lead role in the school play.",
+          "ru": "Нина получила главную роль в школьном спектакле."
+        },
+        {
+          "en": "Who played the lead role in the original production?",
+          "ru": "Кто играл главную роль в первой постановке?"
+        }
+      ]
+    },
+    {
+      "word": "rehearse",
+      "ipa": "rɪˈhɜːs",
+      "pos": "verb",
+      "translations": [
+        "репетировать"
+      ],
+      "senses": [
+        {
+          "en": "To practise all or part of a performance before showing it publicly.",
+          "ru": "Разучивать выступление целиком или частями перед показом зрителям."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We need to rehearse the final scene again.",
+          "ru": "Нам нужно ещё раз отрепетировать последнюю сцену."
+        },
+        {
+          "en": "They rehearsed upstairs while the stage was being painted.",
+          "ru": "Пока красили сцену, они репетировали этажом выше."
+        }
+      ]
+    },
+    {
+      "word": "script",
+      "ipa": "skrɪpt",
+      "pos": "noun",
+      "translations": [
+        "сценарий",
+        "текст пьесы"
+      ],
+      "senses": [
+        {
+          "en": "The written words and instructions for a play or film.",
+          "ru": "Текст реплик и указаний для постановки пьесы или съёмок фильма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you bring two copies of the script tomorrow?",
+          "ru": "Можешь завтра принести два экземпляра сценария?"
+        },
+        {
+          "en": "The actors crossed out a line in the script.",
+          "ru": "Актёры вычеркнули реплику из текста пьесы."
+        }
+      ]
+    },
+    {
+      "word": "playwright",
+      "ipa": "ˈpleɪraɪt",
+      "pos": "noun",
+      "translations": [
+        "драматург"
+      ],
+      "senses": [
+        {
+          "en": "A person who writes plays for the theatre.",
+          "ru": "Человек, который пишет пьесы для театра."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The playwright answered questions after the show.",
+          "ru": "После спектакля драматург ответил на вопросы."
+        },
+        {
+          "en": "A local playwright wrote the comedy we're rehearsing.",
+          "ru": "Комедию, которую мы репетируем, написал местный драматург."
+        }
+      ]
+    },
+    {
+      "word": "monologue",
+      "ipa": "ˈmɒnəlɒɡ",
+      "pos": "noun",
+      "translations": [
+        "монолог"
+      ],
+      "senses": [
+        {
+          "en": "A long speech spoken by one person, especially in a play.",
+          "ru": "Длинная речь одного человека, особенно в пьесе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She chose a funny monologue for her audition.",
+          "ru": "Для прослушивания она выбрала смешной монолог."
+        },
+        {
+          "en": "The play ends with a monologue about his childhood.",
+          "ru": "Пьеса заканчивается монологом о его детстве."
+        }
+      ]
+    },
+    {
+      "word": "costume",
+      "ipa": "ˈkɒstjuːm",
+      "pos": "noun",
+      "translations": [
+        "сценический костюм",
+        "костюм"
+      ],
+      "senses": [
+        {
+          "en": "Clothes a performer wears to look like a particular character.",
+          "ru": "Одежда, в которой исполнитель изображает определённого персонажа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I only have a minute to change my costume.",
+          "ru": "У меня всего минута, чтобы переодеться."
+        },
+        {
+          "en": "The museum has the original costume from the play.",
+          "ru": "В музее хранится подлинный сценический костюм из спектакля."
+        }
+      ]
+    },
+    {
+      "word": "prop",
+      "ipa": "prɒp",
+      "pos": "noun",
+      "translations": [
+        "предмет реквизита",
+        "реквизит"
+      ],
+      "senses": [
+        {
+          "en": "An object used by actors during a play or film.",
+          "ru": "Предмет, который актёры используют в спектакле или фильме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The phone was a prop and didn't actually work.",
+          "ru": "Телефон был реквизитом и на самом деле не работал."
+        },
+        {
+          "en": "We keep all the props on a table backstage.",
+          "ru": "Весь реквизит у нас лежит на столе за кулисами."
+        }
+      ]
+    },
+    {
+      "word": "scenery",
+      "ipa": "ˈsiːnəri",
+      "pos": "noun",
+      "translations": [
+        "декорации"
+      ],
+      "senses": [
+        {
+          "en": "The painted or built parts of a stage that show the setting.",
+          "ru": "Нарисованное или сооружённое оформление сцены, показывающее место действия."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The scenery changes from a kitchen to a garden.",
+          "ru": "Смена декораций переносит действие из кухни в сад."
+        },
+        {
+          "en": "Volunteers built the scenery out of old doors.",
+          "ru": "Волонтёры собрали декорации из старых дверей."
+        }
+      ]
+    },
+    {
+      "word": "backstage",
+      "ipa": "ˌbækˈsteɪdʒ",
+      "pos": "adv",
+      "translations": [
+        "за кулисами",
+        "за кулисы"
+      ],
+      "senses": [
+        {
+          "en": "In or towards the area behind the stage where performers get ready.",
+          "ru": "В пространстве за сценой, где готовятся артисты, или по направлению туда."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We waited backstage for our cue.",
+          "ru": "Мы ждали за кулисами сигнала к выходу."
+        },
+        {
+          "en": "After the show, we went backstage to meet the actors.",
+          "ru": "После спектакля мы пошли за кулисы познакомиться с актёрами."
+        }
+      ]
+    },
+    {
+      "word": "applaud",
+      "ipa": "əˈplɔːd",
+      "pos": "verb",
+      "translations": [
+        "аплодировать",
+        "хлопать"
+      ],
+      "senses": [
+        {
+          "en": "To clap your hands to show you liked a performance.",
+          "ru": "Хлопать в ладоши, показывая, что выступление понравилось."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The audience applauded as the dancers left the stage.",
+          "ru": "Зрители аплодировали, когда танцоры уходили со сцены."
+        },
+        {
+          "en": "Everyone stood up to applaud the young pianist.",
+          "ru": "Все встали, чтобы поаплодировать юному пианисту."
+        }
+      ]
+    },
+    {
+      "word": "matinee",
+      "ipa": "ˈmætɪneɪ",
+      "pos": "noun",
+      "translations": [
+        "дневной спектакль",
+        "дневной сеанс"
+      ],
+      "senses": [
+        {
+          "en": "A performance or film showing in the afternoon.",
+          "ru": "Спектакль или кинопоказ, который проходит днём."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We booked the Saturday matinee so the children could come.",
+          "ru": "Мы взяли билеты на субботний дневной спектакль, чтобы дети могли пойти с нами."
+        },
+        {
+          "en": "The matinee finishes just before five.",
+          "ru": "Дневной спектакль заканчивается незадолго до пяти."
+        }
+      ]
+    },
+    {
+      "word": "interval",
+      "ipa": "ˈɪntəvəl",
+      "pos": "noun",
+      "translations": [
+        "антракт",
+        "перерыв"
+      ],
+      "senses": [
+        {
+          "en": "A short break between parts of a live show.",
+          "ru": "Короткий перерыв между частями представления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We bought a programme during the interval.",
+          "ru": "В антракте мы купили программку."
+        },
+        {
+          "en": "Is there an interval in this production?",
+          "ru": "В этом спектакле есть антракт?"
+        }
+      ]
+    },
+    {
+      "word": "spotlight",
+      "ipa": "ˈspɒtlaɪt",
+      "pos": "noun",
+      "translations": [
+        "прожектор",
+        "луч прожектора"
+      ],
+      "senses": [
+        {
+          "en": "A bright light that shines on a small area, especially on a stage.",
+          "ru": "Яркий фонарь или луч, освещающий небольшую область, особенно на сцене."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A single spotlight followed her across the stage.",
+          "ru": "Луч одного прожектора следовал за ней по сцене."
+        },
+        {
+          "en": "The actors stepped out of the spotlight.",
+          "ru": "Актёры вышли из круга света."
+        }
+      ]
+    },
+    {
+      "word": "dress rehearsal",
+      "ipa": "ˌdres rɪˈhɜːsəl",
+      "pos": "noun",
+      "translations": [
+        "генеральная репетиция"
+      ],
+      "senses": [
+        {
+          "en": "A practice performance using the costumes and equipment for the real show.",
+          "ru": "Репетиция с костюмами и оборудованием, которые будут использоваться на представлении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dress rehearsal revealed a problem with the lights.",
+          "ru": "На генеральной репетиции обнаружилась проблема со светом."
+        },
+        {
+          "en": "We invited a few friends to the dress rehearsal.",
+          "ru": "Мы пригласили нескольких друзей на генеральную репетицию."
+        }
+      ]
+    },
+    {
+      "word": "take a bow",
+      "ipa": "ˌteɪk ə ˈbaʊ",
+      "pos": "phrase",
+      "translations": [
+        "поклониться публике",
+        "выйти на поклон"
+      ],
+      "senses": [
+        {
+          "en": "To bend forward to thank the audience after performing.",
+          "ru": "Наклониться вперёд, чтобы поблагодарить зрителей после выступления."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The whole company came back to take a bow.",
+          "ru": "Вся труппа вернулась на сцену, чтобы поклониться."
+        },
+        {
+          "en": "Come out and take a bow with the dancers.",
+          "ru": "Выходи на поклон вместе с танцорами."
+        }
+      ]
+    },
+    {
+      "word": "lens",
+      "ipa": "lenz",
+      "pos": "noun",
+      "translations": [
+        "объектив",
+        "линза"
+      ],
+      "senses": [
+        {
+          "en": "The part of a camera that directs light to form an image.",
+          "ru": "Часть камеры, направляющая свет так, чтобы получилось изображение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I need a wider lens for this room.",
+          "ru": "Для съёмки в этой комнате мне нужен более широкоугольный объектив."
+        },
+        {
+          "en": "Wipe the lens before you take another photo.",
+          "ru": "Протри объектив, прежде чем сделать следующий снимок."
+        }
+      ]
+    },
+    {
+      "word": "focus",
+      "ipa": "ˈfəʊkəs",
+      "pos": "verb",
+      "translations": [
+        "фокусировать",
+        "наводить резкость"
+      ],
+      "senses": [
+        {
+          "en": "To adjust a camera so the part you want looks sharp.",
+          "ru": "Настроить камеру так, чтобы нужная часть изображения была резкой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Focus on the eyes when you shoot a portrait.",
+          "ru": "При съёмке портрета наводи резкость на глаза."
+        },
+        {
+          "en": "The camera focused on the fence behind the bird.",
+          "ru": "Камера сфокусировалась на заборе позади птицы."
+        }
+      ]
+    },
+    {
+      "word": "tripod",
+      "ipa": "ˈtraɪpɒd",
+      "pos": "noun",
+      "translations": [
+        "штатив",
+        "тренога"
+      ],
+      "senses": [
+        {
+          "en": "A stand with three legs that keeps a camera still.",
+          "ru": "Подставка на трёх ножках, которая удерживает камеру неподвижно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I set the tripod on a flat rock.",
+          "ru": "Я поставил штатив на плоский камень."
+        },
+        {
+          "en": "You'll need a tripod to photograph the stars.",
+          "ru": "Чтобы сфотографировать звёзды, тебе понадобится штатив."
+        }
+      ]
+    },
+    {
+      "word": "flash",
+      "ipa": "flæʃ",
+      "pos": "noun",
+      "translations": [
+        "вспышка",
+        "фотовспышка"
+      ],
+      "senses": [
+        {
+          "en": "A brief, bright light used when taking a photo.",
+          "ru": "Краткий яркий свет, который используют при фотосъёмке."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please turn off the flash in the gallery.",
+          "ru": "Пожалуйста, выключите вспышку в галерее."
+        },
+        {
+          "en": "The flash reflected in the window and ruined the shot.",
+          "ru": "Вспышка отразилась в окне и испортила кадр."
+        }
+      ]
+    },
+    {
+      "word": "exposure",
+      "ipa": "ɪkˈspəʊʒə",
+      "pos": "noun",
+      "translations": [
+        "экспозиция"
+      ],
+      "senses": [
+        {
+          "en": "The amount of light that reaches the camera sensor or film during a shot.",
+          "ru": "Количество света, попадающего на матрицу камеры или плёнку во время съёмки кадра."
+        }
+      ],
+      "examples": [
+        {
+          "en": "A longer exposure made the waterfall look smooth.",
+          "ru": "При более длительной экспозиции вода на снимке получилась гладкой."
+        },
+        {
+          "en": "Check the exposure before photographing the white dress.",
+          "ru": "Проверь экспозицию, прежде чем фотографировать белое платье."
+        }
+      ]
+    },
+    {
+      "word": "shutter",
+      "ipa": "ˈʃʌtə",
+      "pos": "noun",
+      "translations": [
+        "затвор"
+      ],
+      "senses": [
+        {
+          "en": "The camera part that controls how long light reaches the sensor or film.",
+          "ru": "Часть камеры, регулирующая время попадания света на матрицу или плёнку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I heard the shutter click just as she smiled.",
+          "ru": "Я услышал щелчок затвора как раз в тот момент, когда она улыбнулась."
+        },
+        {
+          "en": "The shutter stayed open for several seconds.",
+          "ru": "Затвор оставался открытым несколько секунд."
+        }
+      ]
+    },
+    {
+      "word": "compose",
+      "ipa": "kəmˈpəʊz",
+      "pos": "verb",
+      "translations": [
+        "выстраивать композицию",
+        "компоновать кадр"
+      ],
+      "senses": [
+        {
+          "en": "To decide where the different parts of an image should go.",
+          "ru": "Определять, где будут расположены разные элементы изображения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I composed the shot with the bridge on the left.",
+          "ru": "Я выстроил кадр так, чтобы мост оказался слева."
+        },
+        {
+          "en": "Take a moment to compose the picture before you shoot.",
+          "ru": "Прежде чем снимать, удели немного времени композиции кадра."
+        }
+      ]
+    },
+    {
+      "word": "crop",
+      "ipa": "krɒp",
+      "pos": "verb",
+      "translations": [
+        "кадрировать",
+        "обрезать"
+      ],
+      "senses": [
+        {
+          "en": "To remove the outer parts of an image to change its size or composition.",
+          "ru": "Убирать края изображения, чтобы изменить его размер или композицию."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I cropped the photo to remove the empty sky.",
+          "ru": "Я обрезал снимок, чтобы убрать пустой участок неба."
+        },
+        {
+          "en": "Could you crop the image a little tighter?",
+          "ru": "Можешь чуть сильнее обрезать изображение по краям?"
+        }
+      ]
+    },
+    {
+      "word": "take a photo",
+      "ipa": "ˌteɪk ə ˈfəʊtəʊ",
+      "pos": "phrase",
+      "translations": [
+        "сделать снимок",
+        "сфотографировать"
+      ],
+      "senses": [
+        {
+          "en": "To use a camera to capture an image.",
+          "ru": "Запечатлеть изображение с помощью камеры."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I take a photo of this painting?",
+          "ru": "Можно сфотографировать эту картину?"
+        },
+        {
+          "en": "Let's take a photo while the light is still soft.",
+          "ru": "Давай сделаем снимок, пока свет ещё мягкий."
+        }
+      ]
+    },
+    {
+      "word": "out of focus",
+      "ipa": "ˌaʊt əv ˈfəʊkəs",
+      "pos": "phrase",
+      "translations": [
+        "не в фокусе",
+        "нерезкий"
+      ],
+      "senses": [
+        {
+          "en": "Looking unclear because a camera or lens is not focused on it.",
+          "ru": "Нечёткий из-за того, что резкость наведена на другой участок."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her face is slightly out of focus in this shot.",
+          "ru": "На этом снимке её лицо слегка размыто."
+        },
+        {
+          "en": "I left the trees out of focus on purpose.",
+          "ru": "Я специально оставил деревья не в фокусе."
+        }
+      ]
+    },
+    {
+      "word": "close-up",
+      "ipa": "ˈkləʊs ʌp",
+      "pos": "noun",
+      "translations": [
+        "крупный план"
+      ],
+      "senses": [
+        {
+          "en": "A photo or film shot that shows a person or object very close.",
+          "ru": "Фотография или кадр, на которых человек или предмет показан совсем близко."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I took a close-up of the cracked paint.",
+          "ru": "Я снял потрескавшуюся краску крупным планом."
+        },
+        {
+          "en": "The film opens with a close-up of her hands.",
+          "ru": "Фильм начинается с крупного плана её рук."
+        }
+      ]
+    },
+    {
+      "word": "snapshot",
+      "ipa": "ˈsnæpʃɒt",
+      "pos": "noun",
+      "translations": [
+        "быстрый снимок",
+        "любительский снимок"
+      ],
+      "senses": [
+        {
+          "en": "An informal photograph taken quickly, without much planning.",
+          "ru": "Непостановочная фотография, сделанная на скорую руку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I found a snapshot of my parents at the seaside.",
+          "ru": "Я нашёл любительский снимок родителей на море."
+        },
+        {
+          "en": "The artist turned a holiday snapshot into a large painting.",
+          "ru": "Художник написал большую картину по фотографии из отпуска."
+        }
+      ]
+    },
+    {
+      "word": "silhouette",
+      "ipa": "ˌsɪluˈet",
+      "pos": "noun",
+      "translations": [
+        "силуэт"
+      ],
+      "senses": [
+        {
+          "en": "A dark shape seen against a lighter background, with few details visible.",
+          "ru": "Тёмная фигура на светлом фоне, на которой почти не видны детали."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The photograph shows her silhouette against the evening sky.",
+          "ru": "На фотографии виден её силуэт на фоне вечернего неба."
+        },
+        {
+          "en": "We cut silhouettes from sheets of black paper.",
+          "ru": "Мы вырезали силуэты из листов чёрной бумаги."
+        }
+      ]
+    },
+    {
+      "word": "design",
+      "ipa": "dɪˈzaɪn",
+      "pos": "verb",
+      "translations": [
+        "разрабатывать",
+        "проектировать",
+        "создавать оформление"
+      ],
+      "senses": [
+        {
+          "en": "To plan how something will look or work before making it.",
+          "ru": "Заранее продумывать, как что-либо будет выглядеть или работать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She designed the posters for our art fair.",
+          "ru": "Она разработала оформление афиш для нашей художественной ярмарки."
+        },
+        {
+          "en": "Could you design a cover for my sketchbook?",
+          "ru": "Можешь придумать оформление обложки для моего альбома?"
+        }
+      ]
+    },
+    {
+      "word": "layout",
+      "ipa": "ˈleɪaʊt",
+      "pos": "noun",
+      "translations": [
+        "компоновка",
+        "макет"
+      ],
+      "senses": [
+        {
+          "en": "The way the parts of a page, image or space are arranged.",
+          "ru": "Расположение элементов на странице, на изображении или в помещении."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The new layout leaves more room for photos.",
+          "ru": "В новом макете больше места для фотографий."
+        },
+        {
+          "en": "I moved the title to balance the layout.",
+          "ru": "Я передвинул заголовок, чтобы композиция стала более уравновешенной."
+        }
+      ]
+    },
+    {
+      "word": "pattern",
+      "ipa": "ˈpætən",
+      "pos": "noun",
+      "translations": [
+        "узор",
+        "орнамент"
+      ],
+      "senses": [
+        {
+          "en": "An arrangement of lines, shapes or colours that often repeats.",
+          "ru": "Расположение линий, фигур или цветов, которые часто повторяются."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She printed a pattern of leaves on the fabric.",
+          "ru": "Она напечатала на ткани узор из листьев."
+        },
+        {
+          "en": "The wallpaper pattern is made up of tiny birds.",
+          "ru": "Узор на обоях состоит из крошечных птичек."
+        }
+      ]
+    },
+    {
+      "word": "texture",
+      "ipa": "ˈtekstʃə",
+      "pos": "noun",
+      "translations": [
+        "фактура",
+        "текстура"
+      ],
+      "senses": [
+        {
+          "en": "The way a surface feels or looks, such as rough or smooth.",
+          "ru": "Вид поверхности или ощущение от неё, например шероховатость или гладкость."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The rough paper gives the drawing more texture.",
+          "ru": "Шероховатая бумага придаёт рисунку более выраженную фактуру."
+        },
+        {
+          "en": "I used thick paint to create the texture of bark.",
+          "ru": "Я использовал густую краску, чтобы передать фактуру коры."
+        }
+      ]
+    },
+    {
+      "word": "symmetry",
+      "ipa": "ˈsɪmətri",
+      "pos": "noun",
+      "translations": [
+        "симметрия"
+      ],
+      "senses": [
+        {
+          "en": "A balance created when opposite sides match or look like mirror images.",
+          "ru": "Соразмерность, при которой противоположные стороны совпадают или зеркально отражают друг друга."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The symmetry of the doorway drew my eye.",
+          "ru": "Симметрия дверного проёма привлекла моё внимание."
+        },
+        {
+          "en": "She broke the symmetry by moving one shape down.",
+          "ru": "Она нарушила симметрию, сдвинув одну фигуру вниз."
+        }
+      ]
+    },
+    {
+      "word": "contrast",
+      "ipa": "ˈkɒntrɑːst",
+      "pos": "noun",
+      "translations": [
+        "контраст"
+      ],
+      "senses": [
+        {
+          "en": "A strong difference between colours, tones or shapes placed together.",
+          "ru": "Резкое различие между цветами, тонами или фигурами, расположенными рядом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Increase the contrast to make the shadows darker.",
+          "ru": "Увеличь контраст, чтобы тени стали темнее."
+        },
+        {
+          "en": "The orange chairs create a contrast with the blue walls.",
+          "ru": "Оранжевые стулья контрастируют с синими стенами."
+        }
+      ]
+    },
+    {
+      "word": "logo",
+      "ipa": "ˈləʊɡəʊ",
+      "pos": "noun",
+      "translations": [
+        "логотип",
+        "эмблема"
+      ],
+      "senses": [
+        {
+          "en": "A symbol or design that helps people recognise a company or organisation.",
+          "ru": "Знак, по которому узнают компанию или организацию."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The logo must be easy to read at small sizes.",
+          "ru": "Логотип должен хорошо читаться даже в небольшом размере."
+        },
+        {
+          "en": "We tried three colours for the festival logo.",
+          "ru": "Мы опробовали три цвета для логотипа фестиваля."
+        }
+      ]
+    },
+    {
+      "word": "illustration",
+      "ipa": "ˌɪləˈstreɪʃən",
+      "pos": "noun",
+      "translations": [
+        "иллюстрация",
+        "рисунок"
+      ],
+      "senses": [
+        {
+          "en": "A picture that goes with a story or helps explain something.",
+          "ru": "Изображение, которое сопровождает рассказ или помогает объяснить что-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The book opens with a full-page illustration.",
+          "ru": "Книга открывается иллюстрацией во всю страницу."
+        },
+        {
+          "en": "Each illustration shows a different part of the castle.",
+          "ru": "На каждой иллюстрации показана отдельная часть замка."
+        }
+      ]
+    },
+    {
+      "word": "illustrate",
+      "ipa": "ˈɪləstreɪt",
+      "pos": "verb",
+      "translations": [
+        "иллюстрировать",
+        "снабжать рисунками"
+      ],
+      "senses": [
+        {
+          "en": "To create or add pictures for a book, article or other text.",
+          "ru": "Создавать или добавлять изображения для книги, статьи или другого текста."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My sister illustrated a book about garden birds.",
+          "ru": "Моя сестра проиллюстрировала книгу о садовых птицах."
+        },
+        {
+          "en": "Would you like to illustrate the cover story?",
+          "ru": "Хочешь проиллюстрировать главный материал номера?"
+        }
+      ]
+    },
+    {
+      "word": "collage",
+      "ipa": "ˈkɒlɑːʒ",
+      "pos": "noun",
+      "translations": [
+        "коллаж"
+      ],
+      "senses": [
+        {
+          "en": "A picture made by sticking pieces of paper, photos or fabric together.",
+          "ru": "Изображение, составленное из наклеенных кусочков бумаги, фотографий или ткани."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We made a collage from old maps and tickets.",
+          "ru": "Мы сделали коллаж из старых карт и билетов."
+        },
+        {
+          "en": "The collage includes a photo of her childhood home.",
+          "ru": "В коллаже есть фотография дома, где она выросла."
+        }
+      ]
+    },
+    {
+      "word": "craft",
+      "ipa": "krɑːft",
+      "pos": "noun",
+      "translations": [
+        "ремесло",
+        "рукоделие"
+      ],
+      "senses": [
+        {
+          "en": "An activity that uses skill to make things by hand.",
+          "ru": "Занятие, требующее умения изготавливать вещи вручную."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Basket weaving is a craft you can learn at home.",
+          "ru": "Плетение корзин — ремесло, которое можно освоить дома."
+        },
+        {
+          "en": "The fair has a tent for traditional crafts.",
+          "ru": "На ярмарке есть шатёр, посвящённый традиционным ремёслам."
+        }
+      ]
+    },
+    {
+      "word": "handmade",
+      "ipa": "ˌhændˈmeɪd",
+      "pos": "adj",
+      "translations": [
+        "ручной работы"
+      ],
+      "senses": [
+        {
+          "en": "Made by hand, especially as an individual piece.",
+          "ru": "Изготовленный вручную, обычно как отдельное изделие."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I bought a handmade bowl at the market.",
+          "ru": "Я купил на рынке миску ручной работы."
+        },
+        {
+          "en": "Every handmade card in the shop is slightly different.",
+          "ru": "Каждая открытка ручной работы в магазине немного отличается от других."
+        }
+      ]
+    },
+    {
+      "word": "make by hand",
+      "ipa": "ˌmeɪk baɪ ˈhænd",
+      "pos": "phrase",
+      "translations": [
+        "делать вручную",
+        "изготавливать вручную"
+      ],
+      "senses": [
+        {
+          "en": "To create something using your hands and simple tools.",
+          "ru": "Изготавливать что-либо руками, используя простые инструменты."
+        }
+      ],
+      "examples": [
+        {
+          "en": "These bowls are surprisingly easy to make by hand.",
+          "ru": "Такие миски на удивление легко сделать вручную."
+        },
+        {
+          "en": "Paper flowers are fun to make by hand.",
+          "ru": "Бумажные цветы интересно делать своими руками."
+        }
+      ]
+    },
+    {
+      "word": "knit",
+      "ipa": "nɪt",
+      "pos": "verb",
+      "translations": [
+        "вязать спицами",
+        "вязать"
+      ],
+      "senses": [
+        {
+          "en": "To make fabric or clothes by joining loops of yarn with needles.",
+          "ru": "Изготавливать полотно или одежду, соединяя петли пряжи с помощью спиц."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My aunt knitted me a warm scarf.",
+          "ru": "Тётя связала мне тёплый шарф."
+        },
+        {
+          "en": "I can knit a hat in a weekend.",
+          "ru": "Я могу связать шапку за выходные."
+        }
+      ]
+    },
+    {
+      "word": "quilt",
+      "ipa": "kwɪlt",
+      "pos": "noun",
+      "translations": [
+        "стёганое одеяло",
+        "лоскутное одеяло"
+      ],
+      "senses": [
+        {
+          "en": "A warm cover made of layers of fabric stitched together.",
+          "ru": "Тёплое покрывало из нескольких простёганных слоёв ткани."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We made a quilt from squares of old shirts.",
+          "ru": "Мы сшили лоскутное одеяло из квадратов, вырезанных из старых рубашек."
+        },
+        {
+          "en": "The quilt has a pattern of blue and white stars.",
+          "ru": "На одеяле узор из синих и белых звёзд."
+        }
+      ]
+    },
+    {
+      "word": "sewing machine",
+      "ipa": "ˈsəʊɪŋ məˌʃiːn",
+      "pos": "noun",
+      "translations": [
+        "швейная машина",
+        "швейная машинка"
+      ],
+      "senses": [
+        {
+          "en": "A machine that moves a needle and thread to join fabric.",
+          "ru": "Машина, которая двигает иглу с ниткой, чтобы сшить ткань."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you show me how to thread this sewing machine?",
+          "ru": "Покажешь, как заправить нитку в эту швейную машинку?"
+        },
+        {
+          "en": "I used a sewing machine to finish the bag.",
+          "ru": "Я дошила сумку на машинке."
+        }
+      ]
+    },
+    {
+      "word": "stitch",
+      "ipa": "stɪtʃ",
+      "pos": "noun",
+      "translations": [
+        "стежок",
+        "петля"
+      ],
+      "senses": [
+        {
+          "en": "A single pass of thread through fabric, or a single loop in knitting.",
+          "ru": "Один проход нитки через ткань или одна петля при вязании."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Use small stitches around the edge of the patch.",
+          "ru": "Пришей заплатку по краю мелкими стежками."
+        },
+        {
+          "en": "I dropped a stitch halfway through the row.",
+          "ru": "Я спустил петлю на середине ряда."
+        }
+      ]
+    },
+    {
+      "word": "embroidery",
+      "ipa": "ɪmˈbrɔɪdəri",
+      "pos": "noun",
+      "translations": [
+        "вышивка",
+        "вышивание"
+      ],
+      "senses": [
+        {
+          "en": "Decorating fabric with patterns sewn in thread, or the decoration itself.",
+          "ru": "Украшение ткани узорами из ниток или сам вышитый узор."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She added blue embroidery to the collar.",
+          "ru": "Она украсила воротник синей вышивкой."
+        },
+        {
+          "en": "I learnt embroidery from my grandmother.",
+          "ru": "Вышивать меня научила бабушка."
+        }
+      ]
+    },
+    {
+      "word": "yarn",
+      "ipa": "jɑːn",
+      "pos": "noun",
+      "translations": [
+        "пряжа"
+      ],
+      "senses": [
+        {
+          "en": "Thread made from fibres such as wool or cotton, used for knitting or weaving.",
+          "ru": "Нить из шерсти, хлопка или других волокон, используемая для вязания или ткачества."
+        }
+      ],
+      "examples": [
+        {
+          "en": "One ball of yarn was enough for the hat.",
+          "ru": "На шапку хватило одного мотка пряжи."
+        },
+        {
+          "en": "I chose a soft cotton yarn for the blanket.",
+          "ru": "Для пледа я выбрала мягкую хлопковую пряжу."
+        }
+      ]
+    }
+  ]
+}

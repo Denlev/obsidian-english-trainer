@@ -35,7 +35,7 @@ export function vocabBands(packs: Pack[]): VocabBand[] {
     const i = Number(pack.id.slice(5));
     if (pack.words.length) bands.push({ label: `${number.format((i - 1) * 500 + 1)}–${number.format(i * 500)}`, words: unique(pack.words) });
   }
-  const more = packs.filter((p) => /^more-[1-5]$/.test(p.id)).flatMap((p) => p.words);
+  const more = packs.filter((p) => /^more-\d+$/.test(p.id)).flatMap((p) => p.words);
   bands.push({ label: "Ещё слова", words: unique(more) });
   return bands.filter((band) => band.words.length > 0);
 }

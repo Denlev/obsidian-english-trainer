@@ -1,0 +1,2477 @@
+{
+  "id": "topic-education",
+  "title": "Учёба и экзамены",
+  "emoji": "🎓",
+  "description": "Школа, университет, курсы, экзамены и оценки",
+  "free": false,
+  "words": [
+    {
+      "word": "classroom",
+      "ipa": "ˈklɑːsruːm",
+      "pos": "noun",
+      "translations": [
+        "класс",
+        "учебный кабинет"
+      ],
+      "senses": [
+        {
+          "en": "A room where students have lessons.",
+          "ru": "Помещение, в котором проходят занятия."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our classroom is next to the library.",
+          "ru": "Наш класс находится рядом с библиотекой."
+        },
+        {
+          "en": "Please leave your bags outside the classroom.",
+          "ru": "Пожалуйста, оставьте сумки у входа в класс."
+        }
+      ]
+    },
+    {
+      "word": "homework",
+      "ipa": "ˈhəʊmwɜːk",
+      "pos": "noun",
+      "translations": [
+        "домашнее задание",
+        "домашняя работа"
+      ],
+      "senses": [
+        {
+          "en": "Work a teacher asks students to do outside class.",
+          "ru": "Задания, которые преподаватель просит выполнить вне занятий."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did we get any homework for Monday?",
+          "ru": "Нам что-нибудь задали на понедельник?"
+        },
+        {
+          "en": "I left my maths homework on the bus.",
+          "ru": "Я оставил домашнюю работу по математике в автобусе."
+        }
+      ]
+    },
+    {
+      "word": "assignment",
+      "ipa": "əˈsaɪnmənt",
+      "pos": "noun",
+      "translations": [
+        "задание",
+        "учебная работа"
+      ],
+      "senses": [
+        {
+          "en": "A piece of work you have to complete for a course.",
+          "ru": "Работа, которую нужно выполнить в рамках курса."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The first assignment is a short essay.",
+          "ru": "Первое задание — короткое эссе."
+        },
+        {
+          "en": "I need another day to finish this assignment.",
+          "ru": "Мне нужен ещё один день, чтобы закончить это задание."
+        }
+      ]
+    },
+    {
+      "word": "grade",
+      "ipa": "ɡreɪd",
+      "pos": "noun",
+      "translations": [
+        "оценка",
+        "балл"
+      ],
+      "senses": [
+        {
+          "en": "A letter or number showing how well a student did.",
+          "ru": "Буква или число, показывающие, насколько хорошо справился учащийся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "What grade did you get in chemistry?",
+          "ru": "Какую оценку ты получил по химии?"
+        },
+        {
+          "en": "The essay counts towards your final grade.",
+          "ru": "Эссе учитывается при выставлении итоговой оценки."
+        }
+      ]
+    },
+    {
+      "word": "exam",
+      "ipa": "ɪɡˈzæm",
+      "pos": "noun",
+      "translations": [
+        "экзамен"
+      ],
+      "senses": [
+        {
+          "en": "A formal test of what someone knows or can do.",
+          "ru": "Официальная проверка знаний или умений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The exam starts at nine sharp.",
+          "ru": "Экзамен начинается ровно в девять."
+        },
+        {
+          "en": "We can use a calculator in the exam.",
+          "ru": "На экзамене можно пользоваться калькулятором."
+        }
+      ]
+    },
+    {
+      "word": "subject",
+      "ipa": "ˈsʌbdʒɪkt",
+      "pos": "noun",
+      "translations": [
+        "учебный предмет",
+        "дисциплина"
+      ],
+      "senses": [
+        {
+          "en": "An area of knowledge taught at school or university.",
+          "ru": "Область знаний, которую изучают в школе или университете."
+        }
+      ],
+      "examples": [
+        {
+          "en": "History was my favourite subject at school.",
+          "ru": "История была моим любимым предметом в школе."
+        },
+        {
+          "en": "Which subjects are you taking next year?",
+          "ru": "Какие предметы ты будешь изучать в следующем году?"
+        }
+      ]
+    },
+    {
+      "word": "coursework",
+      "ipa": "ˈkɔːswɜːk",
+      "pos": "noun",
+      "translations": [
+        "работы по курсу",
+        "учебные задания"
+      ],
+      "senses": [
+        {
+          "en": "Work you do during a course that may count towards your grade.",
+          "ru": "Работы, которые выполняют в течение курса и могут включать в итоговую оценку."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Half the marks come from coursework.",
+          "ru": "Половину баллов дают за работы по курсу."
+        },
+        {
+          "en": "Maya spent Sunday catching up on coursework.",
+          "ru": "Майя в воскресенье доделывала учебные задания."
+        }
+      ]
+    },
+    {
+      "word": "lecture",
+      "ipa": "ˈlektʃə",
+      "pos": "noun",
+      "translations": [
+        "лекция"
+      ],
+      "senses": [
+        {
+          "en": "A talk given to teach a group about a subject.",
+          "ru": "Выступление, на котором преподаватель объясняет слушателям какую-либо тему."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lecture on climate change was packed.",
+          "ru": "На лекции об изменении климата был полный зал."
+        },
+        {
+          "en": "I missed the first ten minutes of the lecture.",
+          "ru": "Я пропустил первые десять минут лекции."
+        }
+      ]
+    },
+    {
+      "word": "degree",
+      "ipa": "dɪˈɡriː",
+      "pos": "noun",
+      "translations": [
+        "университетская степень",
+        "диплом"
+      ],
+      "senses": [
+        {
+          "en": "A qualification you earn by completing a university course.",
+          "ru": "Квалификация, которую получают по окончании университетской программы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She has a degree in history.",
+          "ru": "У неё диплом историка."
+        },
+        {
+          "en": "How long does a nursing degree take?",
+          "ru": "Сколько лет учатся на медсестру?"
+        }
+      ]
+    },
+    {
+      "word": "textbook",
+      "ipa": "ˈtekstbʊk",
+      "pos": "noun",
+      "translations": [
+        "учебник"
+      ],
+      "senses": [
+        {
+          "en": "A book used to study a subject in class or at home.",
+          "ru": "Книга, по которой изучают предмет на занятиях или дома."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Open your textbook at page forty.",
+          "ru": "Откройте учебник на сороковой странице."
+        },
+        {
+          "en": "I bought a second-hand physics textbook.",
+          "ru": "Я купил подержанный учебник по физике."
+        }
+      ]
+    },
+    {
+      "word": "classmate",
+      "ipa": "ˈklɑːsmeɪt",
+      "pos": "noun",
+      "translations": [
+        "одноклассник",
+        "одногруппник"
+      ],
+      "senses": [
+        {
+          "en": "Someone who studies in the same class as you.",
+          "ru": "Человек, который учится с вами в одном классе или группе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My classmate lent me her notes.",
+          "ru": "Одногруппница одолжила мне свой конспект."
+        },
+        {
+          "en": "Each pupil interviewed a classmate for the project.",
+          "ru": "Для проекта каждый ученик взял интервью у одноклассника."
+        }
+      ]
+    },
+    {
+      "word": "timetable",
+      "ipa": "ˈtaɪmteɪbl",
+      "pos": "noun",
+      "translations": [
+        "расписание занятий",
+        "расписание"
+      ],
+      "senses": [
+        {
+          "en": "A list showing when lessons or other activities happen.",
+          "ru": "Список, в котором указано время уроков или других занятий."
+        }
+      ],
+      "examples": [
+        {
+          "en": "There's a mistake on my timetable.",
+          "ru": "В моём расписании ошибка."
+        },
+        {
+          "en": "The new timetable gives us Fridays off.",
+          "ru": "По новому расписанию по пятницам у нас нет занятий."
+        }
+      ]
+    },
+    {
+      "word": "term",
+      "ipa": "tɜːm",
+      "pos": "noun",
+      "translations": [
+        "учебный период",
+        "четверть",
+        "триместр"
+      ],
+      "senses": [
+        {
+          "en": "One of the periods a school or university year is divided into.",
+          "ru": "Одна из частей учебного года в школе или университете."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The autumn term ends just before Christmas.",
+          "ru": "Осенний триместр заканчивается прямо перед Рождеством."
+        },
+        {
+          "en": "We've got swimming lessons every Friday this term.",
+          "ru": "В этой четверти у нас по пятницам занятия по плаванию."
+        }
+      ]
+    },
+    {
+      "word": "lesson",
+      "ipa": "ˈlesən",
+      "pos": "noun",
+      "translations": [
+        "урок",
+        "занятие"
+      ],
+      "senses": [
+        {
+          "en": "A period of time when someone teaches you a subject or skill.",
+          "ru": "Отрезок времени, в течение которого вас учат чему-либо."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We have our first French lesson tomorrow.",
+          "ru": "Завтра у нас первый урок французского."
+        },
+        {
+          "en": "The lesson ended with a game about fractions.",
+          "ru": "Урок закончился игрой на тему дробей."
+        }
+      ]
+    },
+    {
+      "word": "revise",
+      "ipa": "rɪˈvaɪz",
+      "pos": "verb",
+      "translations": [
+        "повторять материал",
+        "готовиться к экзамену"
+      ],
+      "senses": [
+        {
+          "en": "To study something again so you remember it for a test.",
+          "ru": "Заново просматривать изученное, чтобы вспомнить его перед проверкой знаний."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm going to revise chemistry after dinner.",
+          "ru": "После ужина я буду повторять химию."
+        },
+        {
+          "en": "We revised for the exam together in the library.",
+          "ru": "Мы вместе готовились к экзамену в библиотеке."
+        }
+      ]
+    },
+    {
+      "word": "graduate",
+      "ipa": "ˈɡrædʒueɪt",
+      "pos": "verb",
+      "translations": [
+        "окончить университет",
+        "получить диплом"
+      ],
+      "senses": [
+        {
+          "en": "To finish a university course and earn a degree.",
+          "ru": "Завершить обучение в университете и получить диплом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My sister graduates from university in July.",
+          "ru": "Моя сестра окончит университет в июле."
+        },
+        {
+          "en": "He was the first in his family to graduate.",
+          "ru": "Он первым в семье окончил университет."
+        }
+      ]
+    },
+    {
+      "word": "campus",
+      "ipa": "ˈkæmpəs",
+      "pos": "noun",
+      "translations": [
+        "кампус",
+        "университетский городок"
+      ],
+      "senses": [
+        {
+          "en": "The buildings and land used by a university or college.",
+          "ru": "Здания и территория университета или колледжа."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can first-year students live on campus?",
+          "ru": "Могут ли первокурсники жить в кампусе?"
+        },
+        {
+          "en": "The campus is ten minutes from the station.",
+          "ru": "Кампус находится в десяти минутах от вокзала."
+        }
+      ]
+    },
+    {
+      "word": "tuition",
+      "ipa": "tjuˈɪʃən",
+      "pos": "noun",
+      "translations": [
+        "обучение",
+        "занятия"
+      ],
+      "senses": [
+        {
+          "en": "Teaching given to a person or a small group.",
+          "ru": "Обучение одного человека или небольшой группы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She gets extra tuition in maths on Saturdays.",
+          "ru": "По субботам она дополнительно занимается математикой."
+        },
+        {
+          "en": "The centre offers one-to-one tuition for adults.",
+          "ru": "Центр предлагает взрослым индивидуальные занятия."
+        }
+      ]
+    },
+    {
+      "word": "scholarship",
+      "ipa": "ˈskɒləʃɪp",
+      "pos": "noun",
+      "translations": [
+        "стипендия"
+      ],
+      "senses": [
+        {
+          "en": "Money given to a student to help pay for their studies.",
+          "ru": "Деньги, которые выделяют учащемуся на оплату учёбы или связанных с ней расходов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "He won a scholarship to study engineering.",
+          "ru": "Он получил стипендию на обучение инженерному делу."
+        },
+        {
+          "en": "The scholarship covers books and rent.",
+          "ru": "Стипендия покрывает расходы на книги и жильё."
+        }
+      ]
+    },
+    {
+      "word": "enrol",
+      "ipa": "ɪnˈrəʊl",
+      "pos": "verb",
+      "translations": [
+        "записаться",
+        "зачислить"
+      ],
+      "senses": [
+        {
+          "en": "To officially join a course or add someone to its list of students.",
+          "ru": "Официально записаться на курс или зачислить кого-либо на него."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I enrol on the evening course online?",
+          "ru": "Можно ли записаться на вечерний курс через интернет?"
+        },
+        {
+          "en": "We enrolled our daughter in the local school.",
+          "ru": "Мы записали дочь в местную школу."
+        }
+      ]
+    },
+    {
+      "word": "semester",
+      "ipa": "sɪˈmestə",
+      "pos": "noun",
+      "translations": [
+        "семестр"
+      ],
+      "senses": [
+        {
+          "en": "One of the two main teaching periods in an academic year.",
+          "ru": "Один из двух основных учебных периодов в году."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm taking four modules this semester.",
+          "ru": "В этом семестре я прохожу четыре модуля."
+        },
+        {
+          "en": "The library stays open later during the semester.",
+          "ru": "Во время семестра библиотека работает допоздна."
+        }
+      ]
+    },
+    {
+      "word": "diploma",
+      "ipa": "dɪˈpləʊmə",
+      "pos": "noun",
+      "translations": [
+        "диплом",
+        "свидетельство"
+      ],
+      "senses": [
+        {
+          "en": "A document or qualification you receive after completing a course.",
+          "ru": "Документ или квалификация, которые получают по окончании обучения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She did a diploma in childcare.",
+          "ru": "Она получила диплом специалиста по уходу за детьми."
+        },
+        {
+          "en": "His diploma arrived in the post last week.",
+          "ru": "Его диплом пришёл по почте на прошлой неделе."
+        }
+      ]
+    },
+    {
+      "word": "curriculum",
+      "ipa": "kəˈrɪkjələm",
+      "pos": "noun",
+      "translations": [
+        "учебная программа",
+        "учебный план"
+      ],
+      "senses": [
+        {
+          "en": "The subjects and material students are expected to study.",
+          "ru": "Предметы и материал, которые должны изучить учащиеся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Music is still part of the school curriculum.",
+          "ru": "Музыка по-прежнему входит в школьную программу."
+        },
+        {
+          "en": "The new curriculum includes basic cooking skills.",
+          "ru": "Новая учебная программа включает основы кулинарии."
+        }
+      ]
+    },
+    {
+      "word": "take an exam",
+      "ipa": "teɪk ən ɪɡˈzæm",
+      "pos": "phrase",
+      "translations": [
+        "сдавать экзамен"
+      ],
+      "senses": [
+        {
+          "en": "To do a formal test of your knowledge or skills.",
+          "ru": "Проходить официальную проверку знаний или умений."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do I have to take an exam in June?",
+          "ru": "Мне нужно сдавать экзамен в июне?"
+        },
+        {
+          "en": "You can take an exam at a nearby centre.",
+          "ru": "Экзамен можно сдать в ближайшем экзаменационном центре."
+        }
+      ]
+    },
+    {
+      "word": "attendance",
+      "ipa": "əˈtendəns",
+      "pos": "noun",
+      "translations": [
+        "посещаемость",
+        "присутствие"
+      ],
+      "senses": [
+        {
+          "en": "Being present at a lesson, or how regularly someone comes to class.",
+          "ru": "Присутствие на уроке или регулярность посещения занятий."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The school records attendance every morning.",
+          "ru": "В школе каждое утро отмечают присутствующих."
+        },
+        {
+          "en": "His attendance improved after he changed classes.",
+          "ru": "Он стал реже пропускать занятия после перевода в другой класс."
+        }
+      ]
+    },
+    {
+      "word": "absent",
+      "ipa": "ˈæbsənt",
+      "pos": "adj",
+      "translations": [
+        "отсутствующий"
+      ],
+      "senses": [
+        {
+          "en": "Not present in class when you are expected to be there.",
+          "ru": "Не присутствующий на занятии, на котором должен быть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Ella was absent from school with a cold.",
+          "ru": "Элла не была в школе из-за простуды."
+        },
+        {
+          "en": "If you're absent tomorrow, ask someone for their notes.",
+          "ru": "Если завтра тебя не будет, попроси у кого-нибудь конспект."
+        }
+      ]
+    },
+    {
+      "word": "hand in",
+      "ipa": "ˌhænd ˈɪn",
+      "pos": "phrase",
+      "translations": [
+        "сдавать работу",
+        "подавать"
+      ],
+      "senses": [
+        {
+          "en": "To give a piece of work to the person who will mark it.",
+          "ru": "Передать выполненную работу тому, кто будет её проверять."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Where do we hand in our essays?",
+          "ru": "Куда сдавать эссе?"
+        },
+        {
+          "en": "You can hand in the form at reception.",
+          "ru": "Бланк можно сдать на стойке регистрации."
+        }
+      ]
+    },
+    {
+      "word": "resit",
+      "ipa": "ˌriːˈsɪt",
+      "pos": "verb",
+      "translations": [
+        "пересдавать"
+      ],
+      "senses": [
+        {
+          "en": "To take an exam again, usually because you failed it.",
+          "ru": "Сдавать экзамен повторно, обычно после неудачной попытки."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I have to resit my maths exam in August.",
+          "ru": "В августе мне нужно пересдать экзамен по математике."
+        },
+        {
+          "en": "Can I resit just the speaking part?",
+          "ru": "Можно пересдать только устную часть?"
+        }
+      ]
+    },
+    {
+      "word": "mark",
+      "ipa": "mɑːk",
+      "pos": "noun",
+      "translations": [
+        "балл",
+        "отметка"
+      ],
+      "senses": [
+        {
+          "en": "A number or letter that shows how well you did on some work.",
+          "ru": "Число или буква, которыми оценивают выполненную работу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I lost a mark for spelling my surname wrong.",
+          "ru": "С меня сняли балл за ошибку в собственной фамилии."
+        },
+        {
+          "en": "Jay got full marks on the spelling test.",
+          "ru": "Джей получил высший балл за проверочную по правописанию."
+        }
+      ]
+    },
+    {
+      "word": "pass mark",
+      "ipa": "ˈpɑːs mɑːk",
+      "pos": "noun",
+      "translations": [
+        "проходной балл"
+      ],
+      "senses": [
+        {
+          "en": "The lowest score you need to pass an exam.",
+          "ru": "Минимальное количество баллов, необходимое для сдачи экзамена."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The pass mark for this paper is sixty per cent.",
+          "ru": "Чтобы сдать эту экзаменационную работу, нужно набрать шестьдесят процентов."
+        },
+        {
+          "en": "My score was just below the pass mark.",
+          "ru": "Мне чуть-чуть не хватило до проходного балла."
+        }
+      ]
+    },
+    {
+      "word": "fail",
+      "ipa": "feɪl",
+      "pos": "verb",
+      "translations": [
+        "не сдать",
+        "провалить"
+      ],
+      "senses": [
+        {
+          "en": "To get too low a score to pass a test or course.",
+          "ru": "Набрать слишком мало баллов для сдачи экзамена или зачёта по курсу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I failed the exam by two marks.",
+          "ru": "Мне не хватило двух баллов, чтобы сдать экзамен."
+        },
+        {
+          "en": "What happens if I fail this module?",
+          "ru": "Что будет, если я не сдам этот модуль?"
+        }
+      ]
+    },
+    {
+      "word": "oral",
+      "ipa": "ˈɔːrəl",
+      "pos": "adj",
+      "translations": [
+        "устный"
+      ],
+      "senses": [
+        {
+          "en": "Done by speaking, as in an exam or presentation.",
+          "ru": "Выполняемый в устной форме, как экзамен или выступление."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My oral exam lasted just fifteen minutes.",
+          "ru": "Мой устный экзамен длился всего пятнадцать минут."
+        },
+        {
+          "en": "Each group will give a short oral report.",
+          "ru": "Каждая группа выступит с коротким устным отчётом."
+        }
+      ]
+    },
+    {
+      "word": "written",
+      "ipa": "ˈrɪtən",
+      "pos": "adj",
+      "translations": [
+        "письменный"
+      ],
+      "senses": [
+        {
+          "en": "Done in writing, as in a test or an assignment.",
+          "ru": "Выполняемый письменно, как контрольная или задание."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We have a written test every Friday.",
+          "ru": "Каждую пятницу у нас письменная контрольная."
+        },
+        {
+          "en": "The tutor added written comments to my essay.",
+          "ru": "Преподаватель оставил письменные замечания к моему эссе."
+        }
+      ]
+    },
+    {
+      "word": "worksheet",
+      "ipa": "ˈwɜːkʃiːt",
+      "pos": "noun",
+      "translations": [
+        "лист с заданиями",
+        "рабочий лист"
+      ],
+      "senses": [
+        {
+          "en": "A sheet with questions or activities for students to work through.",
+          "ru": "Лист с вопросами или упражнениями для учащихся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Complete the first section of the worksheet in pairs.",
+          "ru": "Выполните первую часть заданий на листе в парах."
+        },
+        {
+          "en": "There are spare worksheets by the door.",
+          "ru": "У двери лежат запасные листы с заданиями."
+        }
+      ]
+    },
+    {
+      "word": "notebook",
+      "ipa": "ˈnəʊtbʊk",
+      "pos": "noun",
+      "translations": [
+        "тетрадь",
+        "блокнот"
+      ],
+      "senses": [
+        {
+          "en": "A book of blank or lined paper for writing notes.",
+          "ru": "Сшитые чистые или разлинованные листы для записей."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I need a separate notebook for French vocabulary.",
+          "ru": "Мне нужна отдельная тетрадь для французских слов."
+        },
+        {
+          "en": "She sketched the diagram in her notebook.",
+          "ru": "Она набросала схему в тетради."
+        }
+      ]
+    },
+    {
+      "word": "whiteboard",
+      "ipa": "ˈwaɪtbɔːd",
+      "pos": "noun",
+      "translations": [
+        "маркерная доска",
+        "белая доска"
+      ],
+      "senses": [
+        {
+          "en": "A smooth white board you write on with special pens.",
+          "ru": "Гладкая белая доска, на которой пишут специальными маркерами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you wipe the whiteboard before you leave?",
+          "ru": "Можешь вытереть доску перед уходом?"
+        },
+        {
+          "en": "Our teacher drew a timeline on the whiteboard.",
+          "ru": "Учитель нарисовал на доске шкалу времени."
+        }
+      ]
+    },
+    {
+      "word": "locker",
+      "ipa": "ˈlɒkə",
+      "pos": "noun",
+      "translations": [
+        "запирающийся шкафчик",
+        "шкафчик"
+      ],
+      "senses": [
+        {
+          "en": "A small cupboard you can lock to keep your belongings safe.",
+          "ru": "Небольшой шкаф, который запирают, чтобы хранить в нём личные вещи."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My PE kit is still in my locker.",
+          "ru": "Моя форма для физкультуры всё ещё в шкафчике."
+        },
+        {
+          "en": "I forgot the code for my locker again.",
+          "ru": "Я снова забыл код от шкафчика."
+        }
+      ]
+    },
+    {
+      "word": "canteen",
+      "ipa": "kænˈtiːn",
+      "pos": "noun",
+      "translations": [
+        "столовая"
+      ],
+      "senses": [
+        {
+          "en": "A place in a school or workplace where people get meals.",
+          "ru": "Место в школе или на работе, где можно поесть."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's meet in the canteen at lunch.",
+          "ru": "Давай встретимся в столовой в обед."
+        },
+        {
+          "en": "The school canteen serves soup on Thursdays.",
+          "ru": "По четвергам в школьной столовой подают суп."
+        }
+      ]
+    },
+    {
+      "word": "headteacher",
+      "ipa": "ˌhedˈtiːtʃə",
+      "pos": "noun",
+      "translations": [
+        "директор школы"
+      ],
+      "senses": [
+        {
+          "en": "The person in charge of a school.",
+          "ru": "Человек, который руководит школой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The headteacher welcomed the new pupils at assembly.",
+          "ru": "Директор школы поприветствовал новых учеников на общем собрании."
+        },
+        {
+          "en": "We asked the headteacher about the uniform rules.",
+          "ru": "Мы спросили директора о требованиях к школьной форме."
+        }
+      ]
+    },
+    {
+      "word": "pupil",
+      "ipa": "ˈpjuːpəl",
+      "pos": "noun",
+      "translations": [
+        "ученик",
+        "школьник"
+      ],
+      "senses": [
+        {
+          "en": "A child who goes to school.",
+          "ru": "Ребёнок, который учится в школе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Each pupil chose a book to take home.",
+          "ru": "Каждый ученик выбрал книгу, чтобы взять её домой."
+        },
+        {
+          "en": "Older pupils help out in the school library.",
+          "ru": "Старшеклассники помогают в школьной библиотеке."
+        }
+      ]
+    },
+    {
+      "word": "kindergarten",
+      "ipa": "ˈkɪndəɡɑːtən",
+      "pos": "noun",
+      "translations": [
+        "детский сад",
+        "подготовительный класс"
+      ],
+      "senses": [
+        {
+          "en": "A class or school for children around the age of five.",
+          "ru": "Класс или учреждение для детей примерно пяти лет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My son starts kindergarten in September.",
+          "ru": "Мой сын пойдёт в подготовительный класс в сентябре."
+        },
+        {
+          "en": "They learnt that song in kindergarten.",
+          "ru": "Эту песню они выучили в детском саду."
+        }
+      ]
+    },
+    {
+      "word": "nursery",
+      "ipa": "ˈnɜːsəri",
+      "pos": "noun",
+      "translations": [
+        "ясли",
+        "детский сад"
+      ],
+      "senses": [
+        {
+          "en": "A place that looks after young children before they start school.",
+          "ru": "Место, где присматривают за маленькими детьми до поступления в школу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I pick my daughter up from nursery at three.",
+          "ru": "Я забираю дочку из садика в три часа."
+        },
+        {
+          "en": "The nursery has a sandpit and a vegetable patch.",
+          "ru": "В детском саду есть песочница и грядка с овощами."
+        }
+      ]
+    },
+    {
+      "word": "preschool",
+      "ipa": "ˈpriːskuːl",
+      "pos": "noun",
+      "translations": [
+        "дошкольное учреждение",
+        "детский сад"
+      ],
+      "senses": [
+        {
+          "en": "A place where young children learn and play before starting school.",
+          "ru": "Место, где маленькие дети учатся и играют до поступления в школу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "At preschool, Leo learnt to recognise his own name.",
+          "ru": "В детском саду Лео научился узнавать своё имя на письме."
+        },
+        {
+          "en": "The preschool holds a story session every morning.",
+          "ru": "В детском саду каждое утро читают детям сказки."
+        }
+      ]
+    },
+    {
+      "word": "primary school",
+      "ipa": "ˈpraɪməri skuːl",
+      "pos": "noun",
+      "translations": [
+        "начальная школа"
+      ],
+      "senses": [
+        {
+          "en": "A school for children from about five to eleven in Britain.",
+          "ru": "Школа для детей примерно от пяти до одиннадцати лет в Великобритании."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I met Ben in primary school.",
+          "ru": "Я познакомился с Беном в начальной школе."
+        },
+        {
+          "en": "There's a primary school at the end of our street.",
+          "ru": "В конце нашей улицы есть начальная школа."
+        }
+      ]
+    },
+    {
+      "word": "secondary school",
+      "ipa": "ˈsekəndəri skuːl",
+      "pos": "noun",
+      "translations": [
+        "средняя школа"
+      ],
+      "senses": [
+        {
+          "en": "A school that children go to after primary school.",
+          "ru": "Школа, в которую дети переходят после начальной."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our twins start secondary school this autumn.",
+          "ru": "Наши близнецы этой осенью пойдут в среднюю школу."
+        },
+        {
+          "en": "Their secondary school has a small theatre.",
+          "ru": "В их средней школе есть небольшой театр."
+        }
+      ]
+    },
+    {
+      "word": "boarding school",
+      "ipa": "ˈbɔːdɪŋ skuːl",
+      "pos": "noun",
+      "translations": [
+        "школа-интернат",
+        "пансион"
+      ],
+      "senses": [
+        {
+          "en": "A school where pupils live as well as study.",
+          "ru": "Школа, в которой ученики живут и учатся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She went to boarding school at the age of thirteen.",
+          "ru": "Она поступила в школу-интернат в тринадцать лет."
+        },
+        {
+          "en": "Their boarding school lets pupils go home at weekends.",
+          "ru": "В их школе-интернате ученикам разрешают ездить домой на выходные."
+        }
+      ]
+    },
+    {
+      "word": "detention",
+      "ipa": "dɪˈtenʃən",
+      "pos": "noun",
+      "translations": [
+        "наказание после уроков"
+      ],
+      "senses": [
+        {
+          "en": "A punishment that makes a pupil stay at school after lessons.",
+          "ru": "Наказание, при котором ученик должен остаться в школе после уроков."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I got detention for throwing paper in class.",
+          "ru": "Меня оставили после уроков за то, что я бросался бумажками."
+        },
+        {
+          "en": "Sam had to miss football practice because of detention.",
+          "ru": "Сэму пришлось пропустить футбольную тренировку, потому что его оставили после уроков."
+        }
+      ]
+    },
+    {
+      "word": "bullying",
+      "ipa": "ˈbʊliɪŋ",
+      "pos": "noun",
+      "translations": [
+        "травля",
+        "издевательства"
+      ],
+      "senses": [
+        {
+          "en": "Repeatedly frightening or hurting someone who finds it hard to defend themselves.",
+          "ru": "Систематическое запугивание или притеснение человека, которому трудно защитить себя."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Who should parents speak to about bullying at school?",
+          "ru": "К кому родителям обращаться по поводу травли в школе?"
+        },
+        {
+          "en": "The pupils made a short film about online bullying.",
+          "ru": "Ученики сняли короткий фильм о травле в интернете."
+        }
+      ]
+    },
+    {
+      "word": "school uniform",
+      "ipa": "skuːl ˈjuːnɪfɔːm",
+      "pos": "noun",
+      "translations": [
+        "школьная форма"
+      ],
+      "senses": [
+        {
+          "en": "The clothes pupils at a particular school are expected to wear.",
+          "ru": "Одежда, которую должны носить ученики определённой школы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Where can I buy a second-hand school uniform?",
+          "ru": "Где можно купить школьную форму с рук?"
+        },
+        {
+          "en": "We didn't have to wear school uniform on the trip.",
+          "ru": "В поездке школьную форму можно было не носить."
+        }
+      ]
+    },
+    {
+      "word": "assessment",
+      "ipa": "əˈsesmənt",
+      "pos": "noun",
+      "translations": [
+        "проверка знаний",
+        "оценивание"
+      ],
+      "senses": [
+        {
+          "en": "A task or process used to find out how well someone is learning.",
+          "ru": "Задание или процедура, позволяющие определить, насколько хорошо человек усваивает материал."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The final assessment includes a short interview.",
+          "ru": "Итоговая проверка знаний включает короткое собеседование."
+        },
+        {
+          "en": "Regular assessment helps teachers spot gaps early.",
+          "ru": "Регулярная проверка знаний помогает учителям вовремя заметить пробелы."
+        }
+      ]
+    },
+    {
+      "word": "tutorial",
+      "ipa": "tjuːˈtɔːriəl",
+      "pos": "noun",
+      "translations": [
+        "занятие с преподавателем",
+        "практическое занятие"
+      ],
+      "senses": [
+        {
+          "en": "A lesson with a teacher for one student or a small group.",
+          "ru": "Занятие с преподавателем для одного студента или небольшой группы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We discuss our essays in the weekly tutorial.",
+          "ru": "Мы обсуждаем свои эссе на занятии, которое проходит раз в неделю."
+        },
+        {
+          "en": "My tutorial clashes with the chemistry lecture.",
+          "ru": "Моё практическое занятие совпадает по времени с лекцией по химии."
+        }
+      ]
+    },
+    {
+      "word": "seminar",
+      "ipa": "ˈsemɪnɑː",
+      "pos": "noun",
+      "translations": [
+        "семинар"
+      ],
+      "senses": [
+        {
+          "en": "A class where a group discusses a topic in detail.",
+          "ru": "Занятие, на котором группа подробно обсуждает тему."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Read the first chapter before Thursday's seminar.",
+          "ru": "Прочитайте первую главу к семинару в четверг."
+        },
+        {
+          "en": "We debated that question in our history seminar.",
+          "ru": "Мы спорили об этом вопросе на семинаре по истории."
+        }
+      ]
+    },
+    {
+      "word": "tutor",
+      "ipa": "ˈtjuːtə",
+      "pos": "noun",
+      "translations": [
+        "репетитор",
+        "наставник",
+        "преподаватель"
+      ],
+      "senses": [
+        {
+          "en": "A teacher who helps one student or a small group.",
+          "ru": "Преподаватель, который занимается с одним учеником или небольшой группой."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I found a maths tutor for my son.",
+          "ru": "Я нашёл сыну репетитора по математике."
+        },
+        {
+          "en": "My tutor showed me how to plan an essay.",
+          "ru": "Преподаватель показал мне, как составлять план эссе."
+        }
+      ]
+    },
+    {
+      "word": "lecturer",
+      "ipa": "ˈlektʃərə",
+      "pos": "noun",
+      "translations": [
+        "преподаватель вуза",
+        "лектор"
+      ],
+      "senses": [
+        {
+          "en": "Someone whose job is to teach at a university or college.",
+          "ru": "Человек, который преподаёт в университете или колледже."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lecturer posted her slides online after class.",
+          "ru": "После занятия преподаватель выложила свои слайды в интернет."
+        },
+        {
+          "en": "I asked the lecturer for a reading list.",
+          "ru": "Я попросил у преподавателя список литературы."
+        }
+      ]
+    },
+    {
+      "word": "undergraduate",
+      "ipa": "ˌʌndəˈɡrædʒuət",
+      "pos": "noun",
+      "translations": [
+        "студент бакалавриата"
+      ],
+      "senses": [
+        {
+          "en": "A university student who is studying for their first degree.",
+          "ru": "Студент университета, который получает своё первое высшее образование."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I worked in the library as an undergraduate.",
+          "ru": "Когда я учился на бакалавриате, я работал в библиотеке."
+        },
+        {
+          "en": "The lab takes on two undergraduates each summer.",
+          "ru": "Каждое лето лаборатория принимает двух студентов бакалавриата."
+        }
+      ]
+    },
+    {
+      "word": "postgraduate",
+      "ipa": "ˌpəʊstˈɡrædʒuət",
+      "pos": "noun",
+      "translations": [
+        "магистрант",
+        "аспирант"
+      ],
+      "senses": [
+        {
+          "en": "A student doing further university study after their first degree.",
+          "ru": "Студент, который продолжает учиться в университете после получения первой степени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The reading room is reserved for postgraduates.",
+          "ru": "Этот читальный зал предназначен для магистрантов и аспирантов."
+        },
+        {
+          "en": "The department pairs each postgraduate with a mentor.",
+          "ru": "На кафедре каждому магистранту назначают наставника."
+        }
+      ]
+    },
+    {
+      "word": "dissertation",
+      "ipa": "ˌdɪsəˈteɪʃən",
+      "pos": "noun",
+      "translations": [
+        "дипломная работа",
+        "диссертация"
+      ],
+      "senses": [
+        {
+          "en": "A long piece of writing based on research for a degree.",
+          "ru": "Объёмная письменная работа на основе исследования для получения университетской степени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm writing my dissertation on children's reading habits.",
+          "ru": "Я пишу дипломную работу о том, как дети читают."
+        },
+        {
+          "en": "Her dissertation is due at the end of May.",
+          "ru": "Её дипломную работу нужно сдать в конце мая."
+        }
+      ]
+    },
+    {
+      "word": "thesis",
+      "ipa": "ˈθiːsɪs",
+      "pos": "noun",
+      "translations": [
+        "диссертация"
+      ],
+      "senses": [
+        {
+          "en": "A long piece of original research written for an advanced degree.",
+          "ru": "Большая самостоятельная исследовательская работа для получения учёной степени."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Her doctoral thesis looks at how children learn verbs.",
+          "ru": "В докторской диссертации она изучает, как дети усваивают глаголы."
+        },
+        {
+          "en": "I spent a year collecting data for my thesis.",
+          "ru": "Я год собирал данные для диссертации."
+        }
+      ]
+    },
+    {
+      "word": "vocational",
+      "ipa": "vəʊˈkeɪʃənəl",
+      "pos": "adj",
+      "translations": [
+        "профессиональный",
+        "практико-ориентированный"
+      ],
+      "senses": [
+        {
+          "en": "Preparing people to do a particular kind of job.",
+          "ru": "Готовящий к работе по определённой профессии."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The college runs vocational courses in plumbing.",
+          "ru": "Колледж предлагает курсы подготовки сантехников."
+        },
+        {
+          "en": "He chose vocational training after leaving school.",
+          "ru": "После школы он решил получить профессиональное образование."
+        }
+      ]
+    },
+    {
+      "word": "placement",
+      "ipa": "ˈpleɪsmənt",
+      "pos": "noun",
+      "translations": [
+        "практика",
+        "стажировка"
+      ],
+      "senses": [
+        {
+          "en": "A period spent working somewhere to gain experience during a course.",
+          "ru": "Период работы в организации для получения опыта в рамках обучения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My teaching placement starts at a local primary school tomorrow.",
+          "ru": "Завтра у меня начинается педагогическая практика в местной начальной школе."
+        },
+        {
+          "en": "We have to arrange our own work placements.",
+          "ru": "Мы должны сами найти себе места для практики."
+        }
+      ]
+    },
+    {
+      "word": "module",
+      "ipa": "ˈmɒdjuːl",
+      "pos": "noun",
+      "translations": [
+        "учебный модуль",
+        "раздел курса"
+      ],
+      "senses": [
+        {
+          "en": "One part of a course that covers a specific topic.",
+          "ru": "Часть курса, посвящённая отдельной теме."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I chose a module on modern poetry.",
+          "ru": "Я выбрал учебный модуль по современной поэзии."
+        },
+        {
+          "en": "You'll get a new reading list for each module.",
+          "ru": "К каждому модулю вы получите новый список литературы."
+        }
+      ]
+    },
+    {
+      "word": "elective",
+      "ipa": "ɪˈlektɪv",
+      "pos": "noun",
+      "translations": [
+        "предмет по выбору",
+        "факультатив"
+      ],
+      "senses": [
+        {
+          "en": "A class you choose from several options on your course.",
+          "ru": "Занятие, которое выбирают из нескольких вариантов в учебной программе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I picked photography as my elective this year.",
+          "ru": "В этом году из предметов по выбору я взял фотографию."
+        },
+        {
+          "en": "All students take two electives in their final year.",
+          "ru": "На последнем курсе все студенты изучают два предмета по выбору."
+        }
+      ]
+    },
+    {
+      "word": "compulsory",
+      "ipa": "kəmˈpʌlsəri",
+      "pos": "adj",
+      "translations": [
+        "обязательный"
+      ],
+      "senses": [
+        {
+          "en": "Something everyone must do because of a rule.",
+          "ru": "Такой, который все должны выполнять по правилам."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Maths is compulsory in the first year.",
+          "ru": "На первом курсе математика обязательна."
+        },
+        {
+          "en": "There's a compulsory safety session before we use the lab.",
+          "ru": "Перед работой в лаборатории нужно пройти обязательный инструктаж по безопасности."
+        }
+      ]
+    },
+    {
+      "word": "optional",
+      "ipa": "ˈɒpʃənəl",
+      "pos": "adj",
+      "translations": [
+        "необязательный",
+        "по желанию"
+      ],
+      "senses": [
+        {
+          "en": "Available if you want it, with no rule saying you must choose it.",
+          "ru": "Доступный по желанию, без требования его выбирать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The extra reading is optional this week.",
+          "ru": "Дополнительное чтение на этой неделе необязательно."
+        },
+        {
+          "en": "We can take an optional class in coding.",
+          "ru": "Мы можем записаться на необязательный курс по программированию."
+        }
+      ]
+    },
+    {
+      "word": "prerequisite",
+      "ipa": "ˌpriːˈrekwɪzɪt",
+      "pos": "noun",
+      "translations": [
+        "предварительное требование",
+        "необходимое условие"
+      ],
+      "senses": [
+        {
+          "en": "Something you must have or do before you can start a course.",
+          "ru": "То, что нужно иметь или сделать до начала курса."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Basic algebra is a prerequisite for this module.",
+          "ru": "Для этого модуля нужно знать основы алгебры."
+        },
+        {
+          "en": "Are there any prerequisites for the evening course?",
+          "ru": "Есть ли предварительные требования для записи на вечерний курс?"
+        }
+      ]
+    },
+    {
+      "word": "syllabus",
+      "ipa": "ˈsɪləbəs",
+      "pos": "noun",
+      "translations": [
+        "программа курса",
+        "программа экзамена"
+      ],
+      "senses": [
+        {
+          "en": "A list of the topics covered in a course or exam.",
+          "ru": "Перечень тем, которые изучают на курсе или проверяют на экзамене."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do we need to know everything on the syllabus?",
+          "ru": "Нам нужно знать всё, что есть в программе?"
+        },
+        {
+          "en": "The new syllabus puts more emphasis on speaking.",
+          "ru": "В новой программе больше внимания уделяют разговорной речи."
+        }
+      ]
+    },
+    {
+      "word": "prospectus",
+      "ipa": "prəˈspektəs",
+      "pos": "noun",
+      "translations": [
+        "буклет для абитуриентов"
+      ],
+      "senses": [
+        {
+          "en": "A booklet that tells future students about a school or university.",
+          "ru": "Буклет, который знакомит будущих учащихся со школой или университетом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The prospectus lists all the part-time courses.",
+          "ru": "В буклете перечислены все программы с неполной учебной нагрузкой."
+        },
+        {
+          "en": "Could you send me a copy of the college prospectus?",
+          "ru": "Не могли бы вы прислать мне буклет колледжа?"
+        }
+      ]
+    },
+    {
+      "word": "open day",
+      "ipa": "ˈəʊpən deɪ",
+      "pos": "phrase",
+      "translations": [
+        "день открытых дверей"
+      ],
+      "senses": [
+        {
+          "en": "A day when visitors can look around a place and ask questions.",
+          "ru": "День, когда посетители могут осмотреть учреждение и задать вопросы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I met two engineering students at the open day.",
+          "ru": "На дне открытых дверей я познакомился с двумя студентами инженерного факультета."
+        },
+        {
+          "en": "Do we need to book for the open day?",
+          "ru": "Нужно ли записываться на день открытых дверей?"
+        }
+      ]
+    },
+    {
+      "word": "admission",
+      "ipa": "ədˈmɪʃən",
+      "pos": "noun",
+      "translations": [
+        "приём",
+        "поступление"
+      ],
+      "senses": [
+        {
+          "en": "Permission to join a school or course, or the process of giving it.",
+          "ru": "Разрешение учиться в учебном заведении или на курсе либо процедура приёма."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Admission to the course depends on your exam results.",
+          "ru": "Приём на курс зависит от результатов экзаменов."
+        },
+        {
+          "en": "We applied for admission to three different colleges.",
+          "ru": "Мы подали заявления на поступление в три разных колледжа."
+        }
+      ]
+    },
+    {
+      "word": "enrolment",
+      "ipa": "ɪnˈrəʊlmənt",
+      "pos": "noun",
+      "translations": [
+        "запись",
+        "зачисление"
+      ],
+      "senses": [
+        {
+          "en": "The process of putting your name on the official list of students.",
+          "ru": "Процедура внесения вашего имени в официальный список учащихся."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Enrolment for evening classes opens on Monday.",
+          "ru": "Запись на вечерние занятия открывается в понедельник."
+        },
+        {
+          "en": "Bring proof of your address to enrolment.",
+          "ru": "Для зачисления принесите документ, подтверждающий ваш адрес."
+        }
+      ]
+    },
+    {
+      "word": "apply for a place",
+      "ipa": "əˌplaɪ fər ə ˈpleɪs",
+      "pos": "phrase",
+      "translations": [
+        "подать заявление"
+      ],
+      "senses": [
+        {
+          "en": "To ask officially to join a school, university or course.",
+          "ru": "Официально обратиться с просьбой принять вас в учебное заведение или на курс."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You can apply for a place through the college website.",
+          "ru": "Подать заявление можно через сайт колледжа."
+        },
+        {
+          "en": "Can I apply for a place before I get my results?",
+          "ru": "Могу ли я подать заявление до получения результатов экзаменов?"
+        }
+      ]
+    },
+    {
+      "word": "bursary",
+      "ipa": "ˈbɜːsəri",
+      "pos": "noun",
+      "translations": [
+        "материальная помощь",
+        "социальная стипендия"
+      ],
+      "senses": [
+        {
+          "en": "Money given to a student who needs help paying for their studies.",
+          "ru": "Деньги, которые выделяют учащемуся, нуждающемуся в помощи с оплатой учёбы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The bursary helped me pay for my train fares.",
+          "ru": "Благодаря материальной помощи я смог оплачивать поездки на поезде."
+        },
+        {
+          "en": "Ask the college whether you qualify for a bursary.",
+          "ru": "Узнайте в колледже, полагается ли вам материальная помощь."
+        }
+      ]
+    },
+    {
+      "word": "student loan",
+      "ipa": "ˈstjuːdənt ləʊn",
+      "pos": "noun",
+      "translations": [
+        "образовательный кредит",
+        "студенческий кредит"
+      ],
+      "senses": [
+        {
+          "en": "Money you borrow to pay for your studies or living costs as a student.",
+          "ru": "Деньги, которые берут взаймы на оплату учёбы или расходы во время обучения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I took out a student loan to cover my fees.",
+          "ru": "Я взял образовательный кредит, чтобы оплатить обучение."
+        },
+        {
+          "en": "When will I have to repay my student loan?",
+          "ru": "Когда мне нужно будет возвращать образовательный кредит?"
+        }
+      ]
+    },
+    {
+      "word": "tuition fees",
+      "ipa": "tjuˈɪʃən fiːz",
+      "pos": "noun",
+      "translations": [
+        "плата за обучение"
+      ],
+      "senses": [
+        {
+          "en": "The money a school, college or university charges for its teaching.",
+          "ru": "Деньги, которые школа, колледж или университет берут за обучение."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can we pay the tuition fees in instalments?",
+          "ru": "Можно ли вносить плату за обучение частями?"
+        },
+        {
+          "en": "The scholarship pays half her tuition fees.",
+          "ru": "Стипендия покрывает половину стоимости её обучения."
+        }
+      ]
+    },
+    {
+      "word": "grant",
+      "ipa": "ɡrɑːnt",
+      "pos": "noun",
+      "translations": [
+        "грант",
+        "субсидия"
+      ],
+      "senses": [
+        {
+          "en": "Money given by an organisation for a specific purpose, such as studying.",
+          "ru": "Деньги, которые организация выделяет на конкретную цель, например на учёбу."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She received a grant to study abroad.",
+          "ru": "Она получила грант на учёбу за рубежом."
+        },
+        {
+          "en": "The grant pays for course materials and travel.",
+          "ru": "Грант покрывает расходы на учебные материалы и проезд."
+        }
+      ]
+    },
+    {
+      "word": "hall of residence",
+      "ipa": "ˌhɔːl əv ˈrezɪdəns",
+      "pos": "noun",
+      "translations": [
+        "студенческое общежитие",
+        "общежитие"
+      ],
+      "senses": [
+        {
+          "en": "A university building where students live during the academic year.",
+          "ru": "Здание университета, в котором студенты живут во время учебного года."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I shared a kitchen in my hall of residence.",
+          "ru": "В общежитии я пользовался общей кухней."
+        },
+        {
+          "en": "Is there a laundry in your hall of residence?",
+          "ru": "В вашем общежитии есть прачечная?"
+        }
+      ]
+    },
+    {
+      "word": "fall behind",
+      "ipa": "ˌfɔːl bɪˈhaɪnd",
+      "pos": "phrase",
+      "translations": [
+        "отставать",
+        "не успевать"
+      ],
+      "senses": [
+        {
+          "en": "To make less progress in your studies than expected.",
+          "ru": "Продвигаться в учёбе медленнее, чем нужно."
+        }
+      ],
+      "examples": [
+        {
+          "en": "It's easy to fall behind if you miss lectures.",
+          "ru": "Если пропускать лекции, легко отстать."
+        },
+        {
+          "en": "Ask for help if you fall behind in maths.",
+          "ru": "Попроси помощи, если начнёшь отставать по математике."
+        }
+      ]
+    },
+    {
+      "word": "alumni",
+      "ipa": "əˈlʌmnaɪ",
+      "pos": "noun",
+      "translations": [
+        "выпускники"
+      ],
+      "senses": [
+        {
+          "en": "People who used to study at a particular school or university.",
+          "ru": "Люди, которые раньше учились в определённой школе или университете."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Several alumni came back to speak at careers day.",
+          "ru": "Несколько выпускников вернулись, чтобы выступить на дне профориентации."
+        },
+        {
+          "en": "The new library was paid for by former pupils and alumni.",
+          "ru": "Новую библиотеку оплатили бывшие ученики и выпускники."
+        }
+      ]
+    },
+    {
+      "word": "field trip",
+      "ipa": "ˈfiːld trɪp",
+      "pos": "noun",
+      "translations": [
+        "учебная экскурсия"
+      ],
+      "senses": [
+        {
+          "en": "A visit away from school or college to learn about something in person.",
+          "ru": "Поездка за пределы учебного заведения, чтобы на месте изучить какую-либо тему."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We're going on a field trip to the coast.",
+          "ru": "Мы едем на учебную экскурсию на побережье."
+        },
+        {
+          "en": "Bring waterproof shoes for the geography field trip.",
+          "ru": "Возьмите непромокаемую обувь на экскурсию по географии."
+        }
+      ]
+    },
+    {
+      "word": "extracurricular",
+      "ipa": "ˌekstrəkəˈrɪkjələ",
+      "pos": "adj",
+      "translations": [
+        "внеклассный",
+        "внеучебный"
+      ],
+      "senses": [
+        {
+          "en": "Organised for students but outside the normal school or college programme.",
+          "ru": "Организованный для учащихся за рамками основной учебной программы."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Chess is our most popular extracurricular activity.",
+          "ru": "Шахматы — наше самое популярное внеклассное занятие."
+        },
+        {
+          "en": "Does the school offer any extracurricular music clubs?",
+          "ru": "В школе есть музыкальные кружки?"
+        }
+      ]
+    },
+    {
+      "word": "literacy",
+      "ipa": "ˈlɪtərəsi",
+      "pos": "noun",
+      "translations": [
+        "грамотность"
+      ],
+      "senses": [
+        {
+          "en": "The ability to read and write.",
+          "ru": "Умение читать и писать."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The library runs literacy classes for adults.",
+          "ru": "В библиотеке взрослых учат читать и писать."
+        },
+        {
+          "en": "The school teaches literacy through songs and stories.",
+          "ru": "В школе детей учат грамоте с помощью песен и сказок."
+        }
+      ]
+    },
+    {
+      "word": "numeracy",
+      "ipa": "ˈnjuːmərəsi",
+      "pos": "noun",
+      "translations": [
+        "умение считать",
+        "математическая грамотность"
+      ],
+      "senses": [
+        {
+          "en": "The ability to understand and use numbers in everyday situations.",
+          "ru": "Умение понимать числа и пользоваться ими в повседневной жизни."
+        }
+      ],
+      "examples": [
+        {
+          "en": "We practise numeracy by counting change in a pretend shop.",
+          "ru": "Мы учимся считать, отсчитывая сдачу в игрушечном магазине."
+        },
+        {
+          "en": "The college offers a free numeracy course for adults.",
+          "ru": "Колледж предлагает взрослым бесплатный курс по основам счёта."
+        }
+      ]
+    },
+    {
+      "word": "fluency",
+      "ipa": "ˈfluːənsi",
+      "pos": "noun",
+      "translations": [
+        "беглость речи",
+        "свободное владение"
+      ],
+      "senses": [
+        {
+          "en": "The ability to speak a language easily and smoothly.",
+          "ru": "Умение говорить на языке легко и без запинок."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Regular conversation practice can improve your fluency.",
+          "ru": "Регулярная разговорная практика помогает говорить более бегло."
+        },
+        {
+          "en": "The speaking test assesses fluency as well as accuracy.",
+          "ru": "На устном экзамене оценивают и беглость, и правильность речи."
+        }
+      ]
+    },
+    {
+      "word": "proficiency",
+      "ipa": "prəˈfɪʃənsi",
+      "pos": "noun",
+      "translations": [
+        "владение",
+        "уровень владения"
+      ],
+      "senses": [
+        {
+          "en": "The ability to do something well, especially to use a language.",
+          "ru": "Умение хорошо делать что-либо, особенно пользоваться языком."
+        }
+      ],
+      "examples": [
+        {
+          "en": "You need proof of English proficiency to enrol.",
+          "ru": "Для зачисления нужно подтвердить уровень владения английским."
+        },
+        {
+          "en": "The course helped me develop proficiency in academic writing.",
+          "ru": "Курс помог мне освоить академическое письмо."
+        }
+      ]
+    },
+    {
+      "word": "beginner",
+      "ipa": "bɪˈɡɪnə",
+      "pos": "noun",
+      "translations": [
+        "новичок",
+        "начинающий"
+      ],
+      "senses": [
+        {
+          "en": "Someone who has only just started learning a skill or subject.",
+          "ru": "Человек, который только начал осваивать навык или изучать предмет."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is this French class suitable for complete beginners?",
+          "ru": "Этот курс французского подходит для тех, кто начинает с нуля?"
+        },
+        {
+          "en": "As a beginner, I needed help with every exercise.",
+          "ru": "Я был новичком, и мне нужна была помощь с каждым упражнением."
+        }
+      ]
+    },
+    {
+      "word": "intermediate",
+      "ipa": "ˌɪntəˈmiːdiət",
+      "pos": "adj",
+      "translations": [
+        "среднего уровня"
+      ],
+      "senses": [
+        {
+          "en": "Between beginner and advanced in level.",
+          "ru": "По уровню между начальным и продвинутым."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm taking an intermediate Spanish course this summer.",
+          "ru": "Этим летом я прохожу курс испанского среднего уровня."
+        },
+        {
+          "en": "The placement test put me in the intermediate group.",
+          "ru": "По результатам теста меня определили в группу среднего уровня."
+        }
+      ]
+    },
+    {
+      "word": "bilingual",
+      "ipa": "baɪˈlɪŋɡwəl",
+      "pos": "adj",
+      "translations": [
+        "двуязычный"
+      ],
+      "senses": [
+        {
+          "en": "Able to use two languages, or using two languages.",
+          "ru": "Владеющий двумя языками или использующий два языка."
+        }
+      ],
+      "examples": [
+        {
+          "en": "My daughter is bilingual and reads in both languages.",
+          "ru": "Моя дочь двуязычная и читает на обоих языках."
+        },
+        {
+          "en": "The bilingual school teaches science in French.",
+          "ru": "В двуязычной школе естественные науки преподают на французском."
+        }
+      ]
+    },
+    {
+      "word": "memorise",
+      "ipa": "ˈmeməraɪz",
+      "pos": "verb",
+      "translations": [
+        "заучивать",
+        "запоминать"
+      ],
+      "senses": [
+        {
+          "en": "To learn something so that you can remember it exactly.",
+          "ru": "Выучить что-либо так, чтобы точно это воспроизвести."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do we have to memorise the whole poem?",
+          "ru": "Нам нужно выучить всё стихотворение наизусть?"
+        },
+        {
+          "en": "I memorised the formulas by writing them on cards.",
+          "ru": "Я запомнил формулы, записав их на карточках."
+        }
+      ]
+    },
+    {
+      "word": "recite",
+      "ipa": "rɪˈsaɪt",
+      "pos": "verb",
+      "translations": [
+        "читать наизусть",
+        "декламировать"
+      ],
+      "senses": [
+        {
+          "en": "To say a poem or another text aloud from memory.",
+          "ru": "Произносить вслух стихотворение или другой текст по памяти."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Each pupil had to recite a verse from memory.",
+          "ru": "Каждый ученик должен был прочитать строфу наизусть."
+        },
+        {
+          "en": "The children recited the poem at the school assembly.",
+          "ru": "Дети прочитали стихотворение наизусть на школьном собрании."
+        }
+      ]
+    },
+    {
+      "word": "paraphrase",
+      "ipa": "ˈpærəfreɪz",
+      "pos": "verb",
+      "translations": [
+        "перефразировать",
+        "изложить своими словами"
+      ],
+      "senses": [
+        {
+          "en": "To express the same idea in different words.",
+          "ru": "Выразить ту же мысль другими словами."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you paraphrase the author's main point?",
+          "ru": "Можешь своими словами изложить основную мысль автора?"
+        },
+        {
+          "en": "I paraphrased the passage and cited the source.",
+          "ru": "Я пересказал отрывок своими словами и указал источник."
+        }
+      ]
+    },
+    {
+      "word": "plagiarism",
+      "ipa": "ˈpleɪdʒərɪzəm",
+      "pos": "noun",
+      "translations": [
+        "плагиат"
+      ],
+      "senses": [
+        {
+          "en": "Using someone else's work or ideas as if they were your own.",
+          "ru": "Использование чужой работы или идей под видом собственных."
+        }
+      ],
+      "examples": [
+        {
+          "en": "Copying a paragraph without naming the author is plagiarism.",
+          "ru": "Копировать абзац без указания автора — это плагиат."
+        },
+        {
+          "en": "The university checks all dissertations for plagiarism.",
+          "ru": "Университет проверяет все дипломные работы на плагиат."
+        }
+      ]
+    },
+    {
+      "word": "cheat sheet",
+      "ipa": "ˈtʃiːt ʃiːt",
+      "pos": "noun",
+      "translations": [
+        "шпаргалка",
+        "краткая памятка"
+      ],
+      "senses": [
+        {
+          "en": "A short list of facts or steps that helps you remember them.",
+          "ru": "Краткий список фактов или шагов, который помогает вспомнить нужное."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I made a cheat sheet for irregular verbs.",
+          "ru": "Я составил шпаргалку по неправильным глаголам."
+        },
+        {
+          "en": "We're allowed one cheat sheet in the statistics exam.",
+          "ru": "На экзамен по статистике можно взять одну шпаргалку."
+        }
+      ]
+    },
+    {
+      "word": "mock exam",
+      "ipa": "ˌmɒk ɪɡˈzæm",
+      "pos": "noun",
+      "translations": [
+        "пробный экзамен"
+      ],
+      "senses": [
+        {
+          "en": "A practice test that is similar to the real exam.",
+          "ru": "Тренировочная работа, похожая на настоящий экзамен."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The mock exam showed me what to revise.",
+          "ru": "Пробный экзамен показал, что мне нужно повторить."
+        },
+        {
+          "en": "We have a mock exam under timed conditions tomorrow.",
+          "ru": "Завтра у нас пробный экзамен с ограничением по времени."
+        }
+      ]
+    },
+    {
+      "word": "multiple choice",
+      "ipa": "ˌmʌltɪpəl ˈtʃɔɪs",
+      "pos": "adj",
+      "translations": [
+        "с вариантами ответа"
+      ],
+      "senses": [
+        {
+          "en": "Requiring you to choose an answer from a list of options.",
+          "ru": "Предполагающий выбор ответа из нескольких предложенных вариантов."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The first section of the test is multiple choice.",
+          "ru": "В первой части теста нужно выбирать ответы из предложенных вариантов."
+        },
+        {
+          "en": "Our weekly quiz is always multiple choice.",
+          "ru": "В нашей еженедельной проверочной всегда есть варианты ответа."
+        }
+      ]
+    },
+    {
+      "word": "cram",
+      "ipa": "kræm",
+      "pos": "verb",
+      "translations": [
+        "зубрить",
+        "усиленно готовиться"
+      ],
+      "senses": [
+        {
+          "en": "To study a lot very quickly, usually just before an exam.",
+          "ru": "За короткое время учить много материала, обычно непосредственно перед экзаменом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I used to cram the night before every exam.",
+          "ru": "Раньше я зубрил в ночь перед каждым экзаменом."
+        },
+        {
+          "en": "If you revise regularly, you won't need to cram.",
+          "ru": "Если регулярно повторять материал, не придётся зубрить в последний момент."
+        }
+      ]
+    },
+    {
+      "word": "drop out",
+      "ipa": "ˌdrɒp ˈaʊt",
+      "pos": "phrase",
+      "translations": [
+        "бросить учёбу",
+        "уйти с курса"
+      ],
+      "senses": [
+        {
+          "en": "To leave a course or school before you finish it.",
+          "ru": "Уйти с курса или из учебного заведения до окончания обучения."
+        }
+      ],
+      "examples": [
+        {
+          "en": "I nearly decided to drop out after my first term.",
+          "ru": "После первого триместра я чуть не бросил учёбу."
+        },
+        {
+          "en": "Why do so many students drop out of this course?",
+          "ru": "Почему столько студентов бросают этот курс?"
+        }
+      ]
+    },
+    {
+      "word": "academic",
+      "ipa": "ˌækəˈdemɪk",
+      "pos": "adj",
+      "translations": [
+        "учебный",
+        "академический"
+      ],
+      "senses": [
+        {
+          "en": "Connected with education, especially study at school or university.",
+          "ru": "Связанный с образованием, особенно с учёбой в школе или университете."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The academic year begins in September.",
+          "ru": "Учебный год начинается в сентябре."
+        },
+        {
+          "en": "The course includes a workshop on academic writing.",
+          "ru": "В курс входит практическое занятие по академическому письму."
+        }
+      ]
+    },
+    {
+      "word": "schooling",
+      "ipa": "ˈskuːlɪŋ",
+      "pos": "noun",
+      "translations": [
+        "школьное образование",
+        "обучение в школе"
+      ],
+      "senses": [
+        {
+          "en": "The education a person receives at school.",
+          "ru": "Образование, которое человек получает в школе."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She received most of her schooling in Scotland.",
+          "ru": "Бо́льшую часть школьного образования она получила в Шотландии."
+        },
+        {
+          "en": "Moving abroad interrupted his schooling for a few months.",
+          "ru": "Из-за переезда за границу он несколько месяцев не ходил в школу."
+        }
+      ]
+    },
+    {
+      "word": "expel",
+      "ipa": "ɪkˈspel",
+      "pos": "verb",
+      "translations": [
+        "исключить",
+        "отчислить"
+      ],
+      "senses": [
+        {
+          "en": "To make someone leave a school or college, usually for breaking rules.",
+          "ru": "Исключить кого-либо из школы или колледжа, обычно за нарушение правил."
+        }
+      ],
+      "examples": [
+        {
+          "en": "The head can expel pupils for serious misconduct.",
+          "ru": "Директор может исключить учеников за серьёзные нарушения."
+        },
+        {
+          "en": "They expelled him for bringing a weapon to school.",
+          "ru": "Его исключили за то, что он принёс в школу оружие."
+        }
+      ]
+    },
+    {
+      "word": "gap year",
+      "ipa": "ˈɡæp jɪə",
+      "pos": "noun",
+      "translations": [
+        "годичный перерыв"
+      ],
+      "senses": [
+        {
+          "en": "A year away from studying, often between school and university.",
+          "ru": "Годичный перерыв в учёбе, часто между школой и университетом."
+        }
+      ],
+      "examples": [
+        {
+          "en": "She worked in a bakery during her gap year.",
+          "ru": "Во время перерыва в учёбе она работала в пекарне."
+        },
+        {
+          "en": "I'm taking a gap year before starting university.",
+          "ru": "Перед поступлением в университет я беру годичный перерыв."
+        }
+      ]
+    }
+  ]
+}
