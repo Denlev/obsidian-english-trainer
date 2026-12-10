@@ -4,9 +4,9 @@ import { openStep } from "./daily-choice.ts";
 import { today } from "../data.ts";
 import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
-import { byLevels } from "../levels.ts";
+import { byLevels, LEVEL_INFO, LEVELS } from "../levels.ts";
 import { searchWords, type Found } from "../search.ts";
-import type { Pack, WordEntry } from "../types.ts";
+import type { Level, Pack, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { addFoundToStudy, foundCard, isInStudy, wordStateChip } from "./word-card.ts";
 
@@ -34,6 +34,16 @@ interface Session {
   findGoal: number;
 }
 
+const LEVEL_EMOJI: Record<Level, string> = { A1: "🌱", A2: "🌿", B1: "🌳", B2: "⛰️", C1: "🚀" };
+
+/** «По уровням» is open (folded at first). */
+let levelsOpen = false;
+
+/** A «По уровням» set (built in Learn, not a dictionary of its own). */
+function isLevelPack(pack: Pack): boolean {
+  return pack.id.startsWith("level-");
+}
+
 export class LearnView extends View {
   private ctx: Ctx;
   private session: Session | null = null;
@@ -46,6 +56,8 @@ export class LearnView extends View {
   private listOpen = false;
   /** Filter typed in the topic's word list. */
   private listQuery = "";
+  /** «По уровням» sets, built once from the dictionaries. */
+  private levelSets: Pack[] | null = null;
 
   private daily: boolean;
   /** Daily lesson, step 2: the dictionary picked in the "Новые слова" window. */
@@ -195,14 +207,63 @@ export class LearnView extends View {
   }
 
   /** Built-in dictionaries in groups: frequent words, phrasal verbs, topics. */
+  /** Words already answered: a level set counts answers given in any dictionary. */
+  private seenFor(pack: Pack): Set<string> {
+    if (!isLevelPack(pack)) return new Set(this.ctx.data.seen[pack.id] ?? []);
+    return new Set(Object.values(this.ctx.data.seen).flat());
+  }
+
+  /** One set per CEFR level: every built-in word of that level, most frequent first. */
+  private levelPacks(): Pack[] {
+    if (this.levelSets) return this.levelSets;
+    const byLevel = new Map<Level, WordEntry[]>(LEVELS.map((l) => [l, []]));
+    const taken = new Set<string>();
+    for (const pack of this.ctx.packs) {
+      for (const w of pack.words) {
+        const key = normalizeWord(w.word);
+        if (taken.has(key)) continue;
+        taken.add(key);
+        byLevel.get(w.level ?? "C1")!.push(w);
+      }
+    }
+    this.levelSets = LEVELS.map((level) => ({
+      id: `level-${level.toLowerCase()}`,
+      title: `Уровень ${LEVEL_INFO[level].label}`,
+      emoji: LEVEL_EMOJI[level],
+      description: `${LEVEL_INFO[level].name}: все слова этого уровня из словарей`,
+      words: byLevel.get(level)!,
+    }));
+    return this.levelSets;
+  }
+
   private packSections(): HTMLElement[] {
+    // Folded by default; stays as the user left it while Obsidian runs.
+    const grid = h("div", { cls: "ew-topic-grid" }, this.levelPacks().map((pack) => this.topicCard(pack)));
+    const toggle = h("button", { cls: "ew-section-toggle", attr: { type: "button" } }, [
+      icon("chevron-right"),
+      h("h3", { cls: "ew-section-title", text: "По уровням" }),
+    ]);
+    const draw = () => {
+      toggle.setAttribute("aria-expanded", String(levelsOpen));
+      grid.hidden = !levelsOpen;
+    };
+    toggle.addEventListener("click", () => {
+      levelsOpen = !levelsOpen;
+      draw();
+    });
+    draw();
+    const levelHead = h("div", { cls: "ew-section-head" }, [
+      toggle,
+      h("span", { cls: "ew-muted ew-small", text: "Все слова уровня из всех словарей, от частых к редким" }),
+    ]);
+    const levels = [levelHead, grid];
     const groups: { title: string; hint: string; test: (p: Pack) => boolean }[] = [
       { title: "Частые слова", hint: "Самые нужные слова английского, от частых к редким", test: (p) => p.id.startsWith("core-") || p.id.startsWith("more-") },
       { title: "Фразовые глаголы", hint: "give up, look after, run out… Учатся так же, как слова", test: (p) => p.id.startsWith("phrasal-") },
       { title: "Темы", hint: "Слова для работы, поездок и хобби", test: () => true },
     ];
     const used = new Set<string>();
-    return groups.flatMap((g) => {
+    return [...levels, ...groups.flatMap((g) => {
       const packs = this.ctx.packs.filter((p) => !used.has(p.id) && g.test(p));
       packs.forEach((p) => used.add(p.id));
       if (!packs.length) return [];
@@ -210,7 +271,7 @@ export class LearnView extends View {
         h("div", { cls: "ew-section-head" }, [h("h3", { cls: "ew-section-title", text: g.title }), h("span", { cls: "ew-muted ew-small", text: g.hint })]),
         h("div", { cls: "ew-topic-grid" }, packs.map((pack) => this.topicCard(pack))),
       ];
-    });
+    })];
   }
 
   /** "По порядку / Вперемешку" for the user's own tables. */
@@ -239,9 +300,9 @@ export class LearnView extends View {
   }
 
   private topicCard(pack: Pack): HTMLButtonElement {
-    const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
+    const seen = this.seenFor(pack);
     const known = new Set(this.ctx.data.known);
-    const words = byLevels(pack.words, this.ctx.data.settings.levels);
+    const words = isLevelPack(pack) ? pack.words : byLevels(pack.words, this.ctx.data.settings.levels);
     const done = words.filter((w) => this.isDone(pack, w.word, seen, known)).length;
     const empty = words.length === 0;
     const card = h("button", { cls: `ew-topic ${empty ? "is-empty" : ""}`, attr: { type: "button" } }, [
@@ -262,15 +323,15 @@ export class LearnView extends View {
 
   private async start(pack: Pack, opts: { limit?: number; daily?: boolean; steps?: number; findGoal?: number } = {}): Promise<void> {
     // The dictionary opened last is where the daily lesson takes new words from.
-    if (this.ctx.data.settings.dailyPack !== pack.id) {
+    if (!isLevelPack(pack) && this.ctx.data.settings.dailyPack !== pack.id) {
       this.ctx.data.settings.dailyPack = pack.id;
       this.ctx.persist();
     }
     const rows = await this.ctx.readStudyRows();
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
-    const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
+    const seen = this.seenFor(pack);
     const known = new Set(this.ctx.data.known);
-    const fresh = byLevels(pack.words, this.ctx.data.settings.levels).filter((w) => !this.isDone(pack, w.word, seen, known));
+    const fresh = (isLevelPack(pack) ? pack.words : byLevels(pack.words, this.ctx.data.settings.levels)).filter((w) => !this.isDone(pack, w.word, seen, known));
     // Own tables: in the order of the note, or shuffled, as the user chose.
     const ordered = pack.own && this.ctx.data.settings.ownOrder === "random" ? shuffle(fresh) : fresh;
     const queue = opts.limit ? ordered.slice(0, opts.limit) : ordered;
@@ -528,7 +589,7 @@ export class LearnView extends View {
     const s = this.session;
     if (!s) return;
     const pack = s.pack;
-    const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
+    const seen = this.seenFor(pack);
     const known = new Set(this.ctx.data.known);
     const rows = pack.words.map((entry) => ({ entry, state: this.wordState(pack, entry.word, seen, known) }));
     const studying = rows.filter((r) => r.state.label === "Изучаю").length;

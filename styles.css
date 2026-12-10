@@ -1872,6 +1872,33 @@
   margin: 0;
 }
 
+/* A foldable section title («По уровням» in Learn). */
+.ew-root .ew-section-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: auto;
+  padding: 2px 0;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.ew-section-toggle .ew-icon {
+  color: var(--text-muted);
+  transition: transform 0.15s;
+}
+
+.ew-section-toggle[aria-expanded="true"] .ew-icon {
+  transform: rotate(90deg);
+}
+
+.ew-topic-grid[hidden] {
+  display: none;
+}
+
 .ew-seg-ctl {
   display: inline-flex;
   padding: 3px;
