@@ -4011,3 +4011,17 @@ button.ew-term:focus-visible {
   width: 36px;
   min-width: 36px;
 }
+
+/* Dictation */
+.ew-mat-listen {
+  align-items: flex-start;
+  margin: 8px 0 12px;
+}
+.ew-mat-listen .ew-listen-play {
+  width: 52px;
+  height: 52px;
+}
+.ew-mat-listen .ew-listen-play svg {
+  width: 24px;
+  height: 24px;
+}

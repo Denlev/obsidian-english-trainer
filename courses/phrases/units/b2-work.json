@@ -1,0 +1,269 @@
+{
+  "id": "b2-work",
+  "number": "14",
+  "title": "Work and school",
+  "ru": "B2: 18 коротких фраз по теме «работа и школа» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *Don't hesitate to ask your teacher a question.* | Не стесняйся задавать своему учителю вопрос. |\n| *The teachers are trying to motivate their students.* | Учителя пытаются мотивировать своих студентов. |\n| *The computer screen has a very high resolution.* | Компьютерный экран имеет очень высокое разрешение. |\n| *You need to be more attentive in class.* | Тебе надо быть внимательнее в классе. |\n| *Write your remarks on a sheet of paper.* | Напишите свои замечания на листе бумаги. |\n| *The company manufactures a variety of paper goods.* | Компания производит широкий ассортимент изделий из бумаги. |\n| *I gave her a comic book to read.* | Я дал ей почитать комикс. |\n| *How many pupils are there in your school?* | Сколько у вас в школе учеников? |\n| *Are you able to read the book attentively?* | Ты можешь читать книгу внимательно? |\n| *He attended the meeting as the company representative.* | Он присутствовал на встрече в качестве представителя компании. |\n| *The boss praised you for your good work.* | Босс похвалил тебя за хорошую работу. |\n| *He regrets not having worked harder at school.* | Он жалеет, что не занимался в школе усерднее. |\n| *She has a remarkable capacity for learning languages.* | У неё удивительные способности к изучению языков. |\n| *I've been seeking an answer to your question.* | Я искал ответ на ваш вопрос. |\n| *He cancelled the meeting at the last minute.* | Он отменил встречу в последний момент. |\n| *I'm learning the language from a self-study textbook.* | Я учу язык по самоучителю. |\n| *He wrote a prompt answer to my letter.* | Он дал быстрый ответ на моё письмо. |\n| *My boss assigned the hard job to me.* | Мой начальник дал эту тяжелую работу мне. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "14.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "The boss praised you for your good work.",
+          "options": [
+            "Босс похвалил тебя за хорошую работу.",
+            "У неё удивительные способности к изучению языков.",
+            "Мой начальник дал эту тяжелую работу мне."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "He regrets not having worked harder at school.",
+          "options": [
+            "Напишите свои замечания на листе бумаги.",
+            "Он жалеет, что не занимался в школе усерднее.",
+            "Он отменил встречу в последний момент."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "She has a remarkable capacity for learning languages.",
+          "options": [
+            "Босс похвалил тебя за хорошую работу.",
+            "Компьютерный экран имеет очень высокое разрешение.",
+            "У неё удивительные способности к изучению языков."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I've been seeking an answer to your question.",
+          "options": [
+            "Он присутствовал на встрече в качестве представителя компании.",
+            "Он дал быстрый ответ на моё письмо.",
+            "Я искал ответ на ваш вопрос."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "He cancelled the meeting at the last minute.",
+          "options": [
+            "Я дал ей почитать комикс.",
+            "Тебе надо быть внимательнее в классе.",
+            "Он отменил встречу в последний момент."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "14.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Компьютерный экран имеет очень высокое разрешение.",
+          "options": [
+            "She has a remarkable capacity for learning languages.",
+            "The computer screen has a very high resolution.",
+            "He regrets not having worked harder at school."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Тебе надо быть внимательнее в классе.",
+          "options": [
+            "Don't hesitate to ask your teacher a question.",
+            "You need to be more attentive in class.",
+            "The teachers are trying to motivate their students."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Напишите свои замечания на листе бумаги.",
+          "options": [
+            "Don't hesitate to ask your teacher a question.",
+            "Write your remarks on a sheet of paper.",
+            "My boss assigned the hard job to me."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Компания производит широкий ассортимент изделий из бумаги.",
+          "options": [
+            "I gave her a comic book to read.",
+            "How many pupils are there in your school?",
+            "The company manufactures a variety of paper goods."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "14.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**your / teacher / a / question / don't / hesitate / to / ask** — Не стесняйся задавать своему учителю вопрос.",
+          "answers": [
+            "Don't hesitate to ask your teacher a question."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**teachers / the / trying / are / motivate / to / students / their** — Учителя пытаются мотивировать своих студентов.",
+          "answers": [
+            "The teachers are trying to motivate their students."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**has / screen / computer / the / resolution / high / very / a** — Компьютерный экран имеет очень высокое разрешение.",
+          "answers": [
+            "The computer screen has a very high resolution."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**need / to / be / more / attentive / in / class / you** — Тебе надо быть внимательнее в классе.",
+          "answers": [
+            "You need to be more attentive in class."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**a / sheet / of / paper / write / your / remarks / on** — Напишите свои замечания на листе бумаги.",
+          "answers": [
+            "Write your remarks on a sheet of paper."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "The company ___ a variety of paper goods.",
+          "answers": [
+            [
+              "manufactures"
+            ]
+          ],
+          "hint": "Компания производит широкий ассортимент изделий из бумаги."
+        },
+        {
+          "type": "gap",
+          "text": "I gave her a ___ book to read.",
+          "answers": [
+            [
+              "comic"
+            ]
+          ],
+          "hint": "Я дал ей почитать комикс."
+        },
+        {
+          "type": "gap",
+          "text": "How many ___ are there in your school?",
+          "answers": [
+            [
+              "pupils"
+            ]
+          ],
+          "hint": "Сколько у вас в школе учеников?"
+        },
+        {
+          "type": "gap",
+          "text": "Are you able to read the book ___?",
+          "answers": [
+            [
+              "attentively"
+            ]
+          ],
+          "hint": "Ты можешь читать книгу внимательно?"
+        },
+        {
+          "type": "gap",
+          "text": "He attended the meeting as the company ___.",
+          "answers": [
+            [
+              "representative"
+            ]
+          ],
+          "hint": "Он присутствовал на встрече в качестве представителя компании."
+        }
+      ]
+    },
+    {
+      "id": "14.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I've been seeking an answer to your question.",
+          "answers": [
+            "I've been seeking an answer to your question."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He cancelled the meeting at the last minute.",
+          "answers": [
+            "He cancelled the meeting at the last minute."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I'm learning the language from a self-study textbook.",
+          "answers": [
+            "I'm learning the language from a self-study textbook."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He wrote a prompt answer to my letter.",
+          "answers": [
+            "He wrote a prompt answer to my letter."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "My boss assigned the hard job to me.",
+          "answers": [
+            "My boss assigned the hard job to me."
+          ]
+        }
+      ]
+    }
+  ]
+}

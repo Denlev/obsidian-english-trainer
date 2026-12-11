@@ -1,0 +1,269 @@
+{
+  "id": "a2-weather",
+  "number": "7",
+  "title": "Weather and seasons",
+  "ru": "A2: 18 коротких фраз по теме «погода и времена года» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *Spring is just around the corner.* | Весна не за горами. |\n| *A cold north wind is blowing.* | Дует холодный северный ветер. |\n| *When does the rainy season end?* | Когда заканчивается сезон дождей? |\n| *The snow is two metres deep.* | Высота снежного покрова — два метра. |\n| *The sun rises earlier in summer.* | Летом солнце встаёт раньше. |\n| *Many beautiful flowers bloom in spring.* | Весной расцветает много красивых цветов. |\n| *The air is warm and dry.* | Воздух тёплый и сухой. |\n| *The sky's cloudy and it'll rain.* | Небо всё в тучах, будет дождь. |\n| *It is windy in the autumn.* | Осенью ветрено. |\n| *I wish it weren't raining now.* | Не шёл бы сейчас дождь! |\n| *The sun is covered in clouds.* | Солнце скрыто облаками. |\n| *Last summer, the weather was awful.* | Прошлым летом погода была ужасная. |\n| *The temperature went down three degrees.* | Температура снизилась на три градуса. |\n| *It'll soon be the rainy season.* | Скоро сезон дождей. |\n| *The storm prevented me from leaving.* | Из-за бури я не смог выехать. |\n| *I often catch cold in winter.* | Зимой я часто подхватываю простуду. |\n| *Can you lend me your umbrella?* | Можешь одолжить мне свой зонт? |\n| *Did you get your feet wet?* | Ты ноги промочил? |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "7.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "The sun is covered in clouds.",
+          "options": [
+            "Воздух тёплый и сухой.",
+            "Солнце скрыто облаками.",
+            "Небо всё в тучах, будет дождь."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Last summer, the weather was awful.",
+          "options": [
+            "Зимой я часто подхватываю простуду.",
+            "Прошлым летом погода была ужасная.",
+            "Можешь одолжить мне свой зонт?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "The temperature went down three degrees.",
+          "options": [
+            "Прошлым летом погода была ужасная.",
+            "Температура снизилась на три градуса.",
+            "Весной расцветает много красивых цветов."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "It'll soon be the rainy season.",
+          "options": [
+            "Высота снежного покрова — два метра.",
+            "Скоро сезон дождей.",
+            "Зимой я часто подхватываю простуду."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "The storm prevented me from leaving.",
+          "options": [
+            "Скоро сезон дождей.",
+            "Из-за бури я не смог выехать.",
+            "Весна не за горами."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Когда заканчивается сезон дождей?",
+          "options": [
+            "When does the rainy season end?",
+            "The sky's cloudy and it'll rain.",
+            "The sun is covered in clouds."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Высота снежного покрова — два метра.",
+          "options": [
+            "The sky's cloudy and it'll rain.",
+            "The snow is two metres deep.",
+            "When does the rainy season end?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Летом солнце встаёт раньше.",
+          "options": [
+            "It is windy in the autumn.",
+            "Can you lend me your umbrella?",
+            "The sun rises earlier in summer."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Весной расцветает много красивых цветов.",
+          "options": [
+            "When does the rainy season end?",
+            "The snow is two metres deep.",
+            "Many beautiful flowers bloom in spring."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**is / spring / around / just / corner / the** — Весна не за горами.",
+          "answers": [
+            "Spring is just around the corner."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**is / blowing / north / wind / a / cold** — Дует холодный северный ветер.",
+          "answers": [
+            "A cold north wind is blowing."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**rainy / the / does / when / end / season** — Когда заканчивается сезон дождей?",
+          "answers": [
+            "When does the rainy season end?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**snow / is / two / metres / deep / the** — Высота снежного покрова — два метра.",
+          "answers": [
+            "The snow is two metres deep."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**in / summer / rises / earlier / the / sun** — Летом солнце встаёт раньше.",
+          "answers": [
+            "The sun rises earlier in summer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "Many beautiful flowers ___ in spring.",
+          "answers": [
+            [
+              "bloom"
+            ]
+          ],
+          "hint": "Весной расцветает много красивых цветов."
+        },
+        {
+          "type": "gap",
+          "text": "The air is warm and ___.",
+          "answers": [
+            [
+              "dry"
+            ]
+          ],
+          "hint": "Воздух тёплый и сухой."
+        },
+        {
+          "type": "gap",
+          "text": "___ sky's cloudy and it'll rain.",
+          "answers": [
+            [
+              "The"
+            ]
+          ],
+          "hint": "Небо всё в тучах, будет дождь."
+        },
+        {
+          "type": "gap",
+          "text": "It is ___ in the autumn.",
+          "answers": [
+            [
+              "windy"
+            ]
+          ],
+          "hint": "Осенью ветрено."
+        },
+        {
+          "type": "gap",
+          "text": "I ___ it weren't raining now.",
+          "answers": [
+            [
+              "wish"
+            ]
+          ],
+          "hint": "Не шёл бы сейчас дождь!"
+        }
+      ]
+    },
+    {
+      "id": "7.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "It'll soon be the rainy season.",
+          "answers": [
+            "It'll soon be the rainy season."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The storm prevented me from leaving.",
+          "answers": [
+            "The storm prevented me from leaving."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I often catch cold in winter.",
+          "answers": [
+            "I often catch cold in winter."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Can you lend me your umbrella?",
+          "answers": [
+            "Can you lend me your umbrella?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Did you get your feet wet?",
+          "answers": [
+            "Did you get your feet wet?"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "a1-food",
+  "number": "1",
+  "title": "Food and drink",
+  "ru": "A1: 18 коротких фраз по теме «еда и напитки» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *They ate sandwiches for lunch.* | Они поели на обед бутербродов. |\n| *I drink tea without sugar.* | Я пью чай без сахара. |\n| *I like chocolate ice cream!* | Мне нравится шоколадное мороженое. |\n| *Fill the bottle with water.* | Налей воды в бутылку. |\n| *There's no orange juice left.* | Апельсинового сока не осталось. |\n| *They sell fish and meat.* | Они продают рыбу и мясо. |\n| *Do you like fruit salad?* | Ты любишь фруктовый салат? |\n| *We cooked dinner for them.* | Мы приготовили для них ужин. |\n| *Add sugar to the tea.* | Положи сахара в чай. |\n| *Do you like chocolate milk?* | Тебе нравится шоколадное молоко? |\n| *This soup needs more salt.* | Этому супу не хватает соли. |\n| *Butter is made from milk.* | Масло делают из молока. |\n| *Breakfast and lunch are included.* | Завтрак и обед входят в стоимость. |\n| *Eat bread and drink water.* | Ешьте хлеб и пейте воду. |\n| *We cook rice with vegetables.* | Мы готовим рис с овощами. |\n| *Have another cup of coffee.* | Выпейте ещё чашку кофе. |\n| *A cup of coffee, please.* | Чашечку кофе, будьте добры. |\n| *Have you salted the soup?* | Ты суп солил? |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "1.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "This soup needs more salt.",
+          "options": [
+            "Тебе нравится шоколадное молоко?",
+            "Этому супу не хватает соли.",
+            "Масло делают из молока."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Butter is made from milk.",
+          "options": [
+            "Масло делают из молока.",
+            "Ешьте хлеб и пейте воду.",
+            "Положи сахара в чай."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Breakfast and lunch are included.",
+          "options": [
+            "Завтрак и обед входят в стоимость.",
+            "Этому супу не хватает соли.",
+            "Масло делают из молока."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Eat bread and drink water.",
+          "options": [
+            "Ешьте хлеб и пейте воду.",
+            "Апельсинового сока не осталось.",
+            "Выпейте ещё чашку кофе."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "We cook rice with vegetables.",
+          "options": [
+            "Ешьте хлеб и пейте воду.",
+            "Чашечку кофе, будьте добры.",
+            "Мы готовим рис с овощами."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Мне нравится шоколадное мороженое.",
+          "options": [
+            "Fill the bottle with water.",
+            "They sell fish and meat.",
+            "I like chocolate ice cream!"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Налей воды в бутылку.",
+          "options": [
+            "Butter is made from milk.",
+            "Eat bread and drink water.",
+            "Fill the bottle with water."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Апельсинового сока не осталось.",
+          "options": [
+            "They sell fish and meat.",
+            "Butter is made from milk.",
+            "There's no orange juice left."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Они продают рыбу и мясо.",
+          "options": [
+            "They sell fish and meat.",
+            "Add sugar to the tea.",
+            "Have you salted the soup?"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**lunch / for / sandwiches / ate / they** — Они поели на обед бутербродов.",
+          "answers": [
+            "They ate sandwiches for lunch."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**sugar / drink / I / without / tea** — Я пью чай без сахара.",
+          "answers": [
+            "I drink tea without sugar."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**chocolate / ice / I / like / cream** — Мне нравится шоколадное мороженое.",
+          "answers": [
+            "I like chocolate ice cream!"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**bottle / with / fill / the / water** — Налей воды в бутылку.",
+          "answers": [
+            "Fill the bottle with water."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**left / no / there's / juice / orange** — Апельсинового сока не осталось.",
+          "answers": [
+            "There's no orange juice left."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "___ sell fish and meat.",
+          "answers": [
+            [
+              "They"
+            ]
+          ],
+          "hint": "Они продают рыбу и мясо."
+        },
+        {
+          "type": "gap",
+          "text": "Do you like ___ salad?",
+          "answers": [
+            [
+              "fruit"
+            ]
+          ],
+          "hint": "Ты любишь фруктовый салат?"
+        },
+        {
+          "type": "gap",
+          "text": "We ___ dinner for them.",
+          "answers": [
+            [
+              "cooked"
+            ]
+          ],
+          "hint": "Мы приготовили для них ужин."
+        },
+        {
+          "type": "gap",
+          "text": "Add ___ to the tea.",
+          "answers": [
+            [
+              "sugar"
+            ]
+          ],
+          "hint": "Положи сахара в чай."
+        },
+        {
+          "type": "gap",
+          "text": "Do you like ___ milk?",
+          "answers": [
+            [
+              "chocolate"
+            ]
+          ],
+          "hint": "Тебе нравится шоколадное молоко?"
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Eat bread and drink water.",
+          "answers": [
+            "Eat bread and drink water."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "We cook rice with vegetables.",
+          "answers": [
+            "We cook rice with vegetables."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Have another cup of coffee.",
+          "answers": [
+            "Have another cup of coffee."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "A cup of coffee, please.",
+          "answers": [
+            "A cup of coffee, please."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Have you salted the soup?",
+          "answers": [
+            "Have you salted the soup?"
+          ]
+        }
+      ]
+    }
+  ]
+}

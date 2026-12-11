@@ -35,6 +35,21 @@ test("course: validates story kinds, glossary entries and open items", () => {
   assert.ok(validateUnit(unit, has).includes("unit: glossary must be a list"));
 });
 
+test("course: a dictation item keeps the «write» check and needs a non-empty listen text", () => {
+  const unit = read("units/u1.json");
+  const dictation = unit.exercises.find((ex: { id: string }) => ex.id === "1.5");
+  assert.deepEqual(validateUnit(unit, has), []);
+  const item = dictation.items[1];
+  assert.equal(item.type, "write");
+  // Case, final punctuation and the apostrophe style do not matter when checking what was heard.
+  assert.ok(answerMatches("they’re building a new bridge", item.answers));
+  assert.ok(!answerMatches("they are building a bridge", item.answers));
+  item.listen = "  ";
+  assert.match(validateUnit(unit, has).join("\n"), /listen must be a non-empty string/);
+  delete item.listen;
+  assert.deepEqual(validateUnit(unit, has), []);
+});
+
 test("course: open items and open-only exercises stay out of the score", () => {
   const unit = read("units/lost-key.json") as CourseUnit;
   const [discussion, practice] = unit.exercises;
@@ -68,7 +83,7 @@ test("course: progress keeps the best result and counts asked items", () => {
   recordExercise(p, "sample", "u1", "1.1", 1, 4);
   assert.equal(p.sample.u1.ex?.["1.1"].correct, 3);
   recordExercise(p, "sample", "u1", "1.2", 2, 2);
-  assert.deepEqual(unitScore(u, p.sample.u1), { done: 2, total: 4, correct: 5, asked: 6 });
+  assert.deepEqual(unitScore(u, p.sample.u1), { done: 2, total: 5, correct: 5, asked: 6 });
 });
 
 test("course: bold check flags only a pair that opens inside a word", () => {

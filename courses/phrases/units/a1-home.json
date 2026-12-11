@@ -1,0 +1,269 @@
+{
+  "id": "a1-home",
+  "number": "3",
+  "title": "Home and daily life",
+  "ru": "A1: 18 коротких фраз по теме «дом и каждый день» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *This evening we'll go home.* | Этим вечером мы пойдём домой. |\n| *My sister showers every morning.* | Моя сестра принимает душ каждое утро. |\n| *I'm at home every evening.* | Я каждый вечер дома. |\n| *You'll sleep in my room.* | Будешь спать в моей комнате. |\n| *You must clean your room.* | Ты должен убрать свою комнату. |\n| *She lives across the street.* | Она живёт через дорогу. |\n| *I'll phone you tomorrow morning.* | Я позвоню тебе завтра утром. |\n| *Can you clean your bedroom?* | Ты можешь убраться в своей комнате? |\n| *My apartment key isn't working.* | Ключ от моей квартиры не открывает. |\n| *Why's the bedroom door closed?* | Почему дверь в спальню закрыта? |\n| *I'll phone you every night.* | Я буду звонить тебе каждую ночь. |\n| *You never wash the floor.* | Ты никогда не моешь пол. |\n| *I couldn't sleep last night.* | Я не мог заснуть прошлой ночью. |\n| *The bathroom window is open.* | Окно в ванной открыто. |\n| *The street lights went on.* | Зажглись уличные огни. |\n| *This house has two bathrooms.* | В этом доме две ванные. |\n| *He lives in an apartment.* | Он живёт в квартире. |\n| *I lost my house keys.* | Я потерял ключи от дома. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "I'll phone you every night.",
+          "options": [
+            "Я буду звонить тебе каждую ночь.",
+            "Этим вечером мы пойдём домой.",
+            "Окно в ванной открыто."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "You never wash the floor.",
+          "options": [
+            "Я позвоню тебе завтра утром.",
+            "Ты никогда не моешь пол.",
+            "Ты можешь убраться в своей комнате?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "I couldn't sleep last night.",
+          "options": [
+            "Он живёт в квартире.",
+            "Я потерял ключи от дома.",
+            "Я не мог заснуть прошлой ночью."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "The bathroom window is open.",
+          "options": [
+            "Окно в ванной открыто.",
+            "Ты можешь убраться в своей комнате?",
+            "Он живёт в квартире."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "The street lights went on.",
+          "options": [
+            "Этим вечером мы пойдём домой.",
+            "Почему дверь в спальню закрыта?",
+            "Зажглись уличные огни."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Я каждый вечер дома.",
+          "options": [
+            "I'm at home every evening.",
+            "I lost my house keys.",
+            "You'll sleep in my room."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Будешь спать в моей комнате.",
+          "options": [
+            "I'll phone you tomorrow morning.",
+            "You'll sleep in my room.",
+            "I'm at home every evening."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Ты должен убрать свою комнату.",
+          "options": [
+            "Can you clean your bedroom?",
+            "You must clean your room.",
+            "I lost my house keys."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Она живёт через дорогу.",
+          "options": [
+            "She lives across the street.",
+            "The bathroom window is open.",
+            "I'm at home every evening."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**home / go / we'll / evening / this** — Этим вечером мы пойдём домой.",
+          "answers": [
+            "This evening we'll go home."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**sister / showers / every / morning / my** — Моя сестра принимает душ каждое утро.",
+          "answers": [
+            "My sister showers every morning."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**home / every / I'm / at / evening** — Я каждый вечер дома.",
+          "answers": [
+            "I'm at home every evening."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**room / you'll / sleep / in / my** — Будешь спать в моей комнате.",
+          "answers": [
+            "You'll sleep in my room."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**must / clean / your / room / you** — Ты должен убрать свою комнату.",
+          "answers": [
+            "You must clean your room."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "She lives ___ the street.",
+          "answers": [
+            [
+              "across"
+            ]
+          ],
+          "hint": "Она живёт через дорогу."
+        },
+        {
+          "type": "gap",
+          "text": "I'll phone you ___ morning.",
+          "answers": [
+            [
+              "tomorrow"
+            ]
+          ],
+          "hint": "Я позвоню тебе завтра утром."
+        },
+        {
+          "type": "gap",
+          "text": "Can you clean your ___?",
+          "answers": [
+            [
+              "bedroom"
+            ]
+          ],
+          "hint": "Ты можешь убраться в своей комнате?"
+        },
+        {
+          "type": "gap",
+          "text": "My ___ key isn't working.",
+          "answers": [
+            [
+              "apartment"
+            ]
+          ],
+          "hint": "Ключ от моей квартиры не открывает."
+        },
+        {
+          "type": "gap",
+          "text": "Why's the ___ door closed?",
+          "answers": [
+            [
+              "bedroom"
+            ]
+          ],
+          "hint": "Почему дверь в спальню закрыта?"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The bathroom window is open.",
+          "answers": [
+            "The bathroom window is open."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The street lights went on.",
+          "answers": [
+            "The street lights went on."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "This house has two bathrooms.",
+          "answers": [
+            "This house has two bathrooms."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He lives in an apartment.",
+          "answers": [
+            "He lives in an apartment."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I lost my house keys.",
+          "answers": [
+            "I lost my house keys."
+          ]
+        }
+      ]
+    }
+  ]
+}

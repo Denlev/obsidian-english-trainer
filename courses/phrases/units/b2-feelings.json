@@ -1,0 +1,269 @@
+{
+  "id": "b2-feelings",
+  "number": "13",
+  "title": "Feelings and opinions",
+  "ru": "B2: 18 коротких фраз по теме «чувства и мнения» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *I wish you both a lifetime of happiness.* | Я желаю вам обоим счастья на всю жизнь. |\n| *I'm afraid I have addressed the parcel wrongly.* | Я боюсь, что не туда отправил посылку. |\n| *No one comforted her when she was sad.* | Никто не утешал её, когда ей было грустно. |\n| *He threatened me, but I didn't get scared.* | Он угрожал мне, но я не испугалась. |\n| *We felt happy when the examination was over.* | Мы были счастливы, когда экзамен закончился. |\n| *A conflict of opinions arose over the matter.* | По этому вопросу возникли разногласия. |\n| *The cat was scared by an unfamiliar noise.* | Кошка была напугана необычным шумом. |\n| *Trust me, you're going to love it here.* | Поверь мне, тебе здесь очень понравится. |\n| *You should be proud of what you've accomplished.* | Ты должен гордиться тем, чего достиг. |\n| *Blow out the candles and make a wish!* | Задуй свечи и загадай желание! |\n| *I hope you're not going to disappoint me.* | Надеюсь, вы меня не разочаруете. |\n| *I'm sorry, I didn't mean to offend you.* | Прости, я не хотел тебя обидеть. |\n| *I'm afraid that I don't share your enthusiasm.* | Боюсь, что не разделяю твоего энтузиазма. |\n| *I was surprised to hear of his failure.* | Я удивился, узнав, что он потерпел неудачу. |\n| *To put it briefly, I do not agree.* | Короче говоря, я не согласился. |\n| *I feel sorry for whoever doesn't like him.* | Жаль тех, кому он не нравится. |\n| *I hope that I have not offended you.* | Надеюсь, я вас не обидел. |\n| *No one consoled me when I was sad.* | Никто меня не утешал, когда мне было грустно. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "13.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "I hope you're not going to disappoint me.",
+          "options": [
+            "Прости, я не хотел тебя обидеть.",
+            "Надеюсь, вы меня не разочаруете.",
+            "Я боюсь, что не туда отправил посылку."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "I'm sorry, I didn't mean to offend you.",
+          "options": [
+            "Кошка была напугана необычным шумом.",
+            "Ты должен гордиться тем, чего достиг.",
+            "Прости, я не хотел тебя обидеть."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I'm afraid that I don't share your enthusiasm.",
+          "options": [
+            "Надеюсь, вы меня не разочаруете.",
+            "Боюсь, что не разделяю твоего энтузиазма.",
+            "Я боюсь, что не туда отправил посылку."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "I was surprised to hear of his failure.",
+          "options": [
+            "Я удивился, узнав, что он потерпел неудачу.",
+            "Надеюсь, я вас не обидел.",
+            "Прости, я не хотел тебя обидеть."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "To put it briefly, I do not agree.",
+          "options": [
+            "Короче говоря, я не согласился.",
+            "Боюсь, что не разделяю твоего энтузиазма.",
+            "Он угрожал мне, но я не испугалась."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "13.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Никто не утешал её, когда ей было грустно.",
+          "options": [
+            "No one comforted her when she was sad.",
+            "To put it briefly, I do not agree.",
+            "I feel sorry for whoever doesn't like him."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Он угрожал мне, но я не испугалась.",
+          "options": [
+            "He threatened me, but I didn't get scared.",
+            "I'm sorry, I didn't mean to offend you.",
+            "No one comforted her when she was sad."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Мы были счастливы, когда экзамен закончился.",
+          "options": [
+            "We felt happy when the examination was over.",
+            "A conflict of opinions arose over the matter.",
+            "You should be proud of what you've accomplished."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "По этому вопросу возникли разногласия.",
+          "options": [
+            "I feel sorry for whoever doesn't like him.",
+            "I hope that I have not offended you.",
+            "A conflict of opinions arose over the matter."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "13.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**you / both / I / wish / of / happiness / a / lifetime** — Я желаю вам обоим счастья на всю жизнь.",
+          "answers": [
+            "I wish you both a lifetime of happiness."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**afraid / I / have / addressed / the / parcel / wrongly / I'm** — Я боюсь, что не туда отправил посылку.",
+          "answers": [
+            "I'm afraid I have addressed the parcel wrongly."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**one / comforted / her / when / she / was / sad / no** — Никто не утешал её, когда ей было грустно.",
+          "answers": [
+            "No one comforted her when she was sad."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**but / me / threatened / he / scared / get / didn't / I** — Он угрожал мне, но я не испугалась.",
+          "answers": [
+            "He threatened me, but I didn't get scared."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**when / happy / felt / we / over / was / examination / the** — Мы были счастливы, когда экзамен закончился.",
+          "answers": [
+            "We felt happy when the examination was over."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "A ___ of opinions arose over the matter.",
+          "answers": [
+            [
+              "conflict"
+            ]
+          ],
+          "hint": "По этому вопросу возникли разногласия."
+        },
+        {
+          "type": "gap",
+          "text": "The cat was scared by an ___ noise.",
+          "answers": [
+            [
+              "unfamiliar"
+            ]
+          ],
+          "hint": "Кошка была напугана необычным шумом."
+        },
+        {
+          "type": "gap",
+          "text": "___ me, you're going to love it here.",
+          "answers": [
+            [
+              "Trust"
+            ]
+          ],
+          "hint": "Поверь мне, тебе здесь очень понравится."
+        },
+        {
+          "type": "gap",
+          "text": "You should be proud of what you've ___.",
+          "answers": [
+            [
+              "accomplished"
+            ]
+          ],
+          "hint": "Ты должен гордиться тем, чего достиг."
+        },
+        {
+          "type": "gap",
+          "text": "Blow out the ___ and make a wish!",
+          "answers": [
+            [
+              "candles"
+            ]
+          ],
+          "hint": "Задуй свечи и загадай желание!"
+        }
+      ]
+    },
+    {
+      "id": "13.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I was surprised to hear of his failure.",
+          "answers": [
+            "I was surprised to hear of his failure."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "To put it briefly, I do not agree.",
+          "answers": [
+            "To put it briefly, I do not agree."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I feel sorry for whoever doesn't like him.",
+          "answers": [
+            "I feel sorry for whoever doesn't like him."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I hope that I have not offended you.",
+          "answers": [
+            "I hope that I have not offended you."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "No one consoled me when I was sad.",
+          "answers": [
+            "No one consoled me when I was sad."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "a2-shopping",
+  "number": "6",
+  "title": "Shopping and money",
+  "ru": "A2: 18 коротких фраз по теме «покупки и деньги» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *It'll cost at least thirty dollars.* | Это будет стоить минимум тридцать долларов. |\n| *Where did you find my wallet?* | Где ты нашёл мой бумажник? |\n| *Can I pay by credit card?* | Могу ли я расплатиться кредиткой? |\n| *Take it to the repair shop.* | Отнеси его в ремонт. |\n| *What are you saving money for?* | На что ты откладываешь деньги? |\n| *Where did he buy those pants?* | Где он купил эти брюки? |\n| *I'm paying with a credit card.* | Я плачу кредитной картой. |\n| *They sell sugar at the store.* | Они продают сахар в магазине. |\n| *She was wearing a strange hat.* | На ней была странная шляпка. |\n| *My money is in my wallet.* | Мои деньги у меня в кошельке. |\n| *Don't get your new pants dirty.* | Не испачкай новые брюки. |\n| *That bank has a cash machine.* | В том банке есть банкомат. |\n| *That store sells newspapers and magazines.* | В том магазине продают газеты и журналы. |\n| *Put the clothes in the cupboard.* | Сложи одежду в шкаф. |\n| *I bought the wrong size hat.* | Я купил шляпу не того размера. |\n| *What size shoe do you wear?* | Какой у тебя размер обуви? |\n| *It cost three thousand dollars exactly.* | Это стоило ровно три тысячи долларов. |\n| *He helped me tie my shoes.* | Он помог мне завязать туфли. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "6.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Don't get your new pants dirty.",
+          "options": [
+            "Мои деньги у меня в кошельке.",
+            "Не испачкай новые брюки.",
+            "Где он купил эти брюки?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "That bank has a cash machine.",
+          "options": [
+            "В том банке есть банкомат.",
+            "Я плачу кредитной картой.",
+            "Сложи одежду в шкаф."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "That store sells newspapers and magazines.",
+          "options": [
+            "В том магазине продают газеты и журналы.",
+            "Я купил шляпу не того размера.",
+            "Не испачкай новые брюки."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Put the clothes in the cupboard.",
+          "options": [
+            "Это будет стоить минимум тридцать долларов.",
+            "На ней была странная шляпка.",
+            "Сложи одежду в шкаф."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I bought the wrong size hat.",
+          "options": [
+            "Сложи одежду в шкаф.",
+            "Я купил шляпу не того размера.",
+            "Какой у тебя размер обуви?"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Могу ли я расплатиться кредиткой?",
+          "options": [
+            "Don't get your new pants dirty.",
+            "Put the clothes in the cupboard.",
+            "Can I pay by credit card?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Отнеси его в ремонт.",
+          "options": [
+            "They sell sugar at the store.",
+            "He helped me tie my shoes.",
+            "Take it to the repair shop."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "На что ты откладываешь деньги?",
+          "options": [
+            "He helped me tie my shoes.",
+            "Can I pay by credit card?",
+            "What are you saving money for?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Где он купил эти брюки?",
+          "options": [
+            "Where did he buy those pants?",
+            "Put the clothes in the cupboard.",
+            "Take it to the repair shop."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**dollars / thirty / cost / it'll / least / at** — Это будет стоить минимум тридцать долларов.",
+          "answers": [
+            "It'll cost at least thirty dollars."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**my / wallet / where / did / you / find** — Где ты нашёл мой бумажник?",
+          "answers": [
+            "Where did you find my wallet?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**credit / card / can / I / pay / by** — Могу ли я расплатиться кредиткой?",
+          "answers": [
+            "Can I pay by credit card?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**shop / repair / it / take / the / to** — Отнеси его в ремонт.",
+          "answers": [
+            "Take it to the repair shop."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**money / for / you / saving / what / are** — На что ты откладываешь деньги?",
+          "answers": [
+            "What are you saving money for?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "Where did he buy those ___?",
+          "answers": [
+            [
+              "pants"
+            ]
+          ],
+          "hint": "Где он купил эти брюки?"
+        },
+        {
+          "type": "gap",
+          "text": "I'm paying with a ___ card.",
+          "answers": [
+            [
+              "credit"
+            ]
+          ],
+          "hint": "Я плачу кредитной картой."
+        },
+        {
+          "type": "gap",
+          "text": "They sell sugar at the ___.",
+          "answers": [
+            [
+              "store"
+            ]
+          ],
+          "hint": "Они продают сахар в магазине."
+        },
+        {
+          "type": "gap",
+          "text": "She was wearing a ___ hat.",
+          "answers": [
+            [
+              "strange"
+            ]
+          ],
+          "hint": "На ней была странная шляпка."
+        },
+        {
+          "type": "gap",
+          "text": "My money is in my ___.",
+          "answers": [
+            [
+              "wallet"
+            ]
+          ],
+          "hint": "Мои деньги у меня в кошельке."
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Put the clothes in the cupboard.",
+          "answers": [
+            "Put the clothes in the cupboard."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I bought the wrong size hat.",
+          "answers": [
+            "I bought the wrong size hat."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "What size shoe do you wear?",
+          "answers": [
+            "What size shoe do you wear?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "It cost three thousand dollars exactly.",
+          "answers": [
+            "It cost three thousand dollars exactly."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He helped me tie my shoes.",
+          "answers": [
+            "He helped me tie my shoes."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "a1-family",
+  "number": "2",
+  "title": "Family and friends",
+  "ru": "A1: 18 коротких фраз по теме «семья и друзья» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *His wife is my friend.* | Его жена — моя подруга. |\n| *We are husband and wife.* | Мы муж и жена. |\n| *Where are mom and dad?* | Где мама с папой? |\n| *These women are my aunts.* | Эти женщины — мои тёти. |\n| *That man loves my sister.* | Этот человек любит мою сестру. |\n| *My father loves my mother.* | Мой папа любит мою маму. |\n| *Are your parents still married?* | Твои родители ещё женаты? |\n| *This boy is his son.* | Этот мальчик — его сын. |\n| *Which brother did you see?* | Кого из братьев ты видел? |\n| *The mother watches her children.* | Мать следит за детьми. |\n| *This boy is my brother.* | Этот мальчик — мой брат. |\n| *Dad is older than mom.* | Папа старше мамы. |\n| *The baby is a girl.* | Ребёнок — девочка. |\n| *My neighbors are my friends.* | Соседи — мои друзья. |\n| *I am a married man.* | Я женатый мужчина. |\n| *Does your sister have children?* | У твоей сестры есть дети? |\n| *I am like my father.* | Я похож на отца. |\n| *Let me see my daughter.* | Дайте мне увидеться с дочерью. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "This boy is my brother.",
+          "options": [
+            "Этот мальчик — мой брат.",
+            "Мать следит за детьми.",
+            "У твоей сестры есть дети?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Dad is older than mom.",
+          "options": [
+            "Я похож на отца.",
+            "Этот человек любит мою сестру.",
+            "Папа старше мамы."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "The baby is a girl.",
+          "options": [
+            "Я женатый мужчина.",
+            "Мой папа любит мою маму.",
+            "Ребёнок — девочка."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "My neighbors are my friends.",
+          "options": [
+            "Соседи — мои друзья.",
+            "Эти женщины — мои тёти.",
+            "Твои родители ещё женаты?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "I am a married man.",
+          "options": [
+            "Его жена — моя подруга.",
+            "Я женатый мужчина.",
+            "Дайте мне увидеться с дочерью."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Где мама с папой?",
+          "options": [
+            "Which brother did you see?",
+            "Where are mom and dad?",
+            "Let me see my daughter."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Эти женщины — мои тёти.",
+          "options": [
+            "These women are my aunts.",
+            "My neighbors are my friends.",
+            "His wife is my friend."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Этот человек любит мою сестру.",
+          "options": [
+            "Are your parents still married?",
+            "I am like my father.",
+            "That man loves my sister."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Мой папа любит мою маму.",
+          "options": [
+            "This boy is his son.",
+            "The baby is a girl.",
+            "My father loves my mother."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**friend / is / my / his / wife** — Его жена — моя подруга.",
+          "answers": [
+            "His wife is my friend."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**wife / and / husband / are / we** — Мы муж и жена.",
+          "answers": [
+            "We are husband and wife."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**dad / are / where / and / mom** — Где мама с папой?",
+          "answers": [
+            "Where are mom and dad?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**aunts / are / my / these / women** — Эти женщины — мои тёти.",
+          "answers": [
+            "These women are my aunts."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**sister / my / loves / man / that** — Этот человек любит мою сестру.",
+          "answers": [
+            "That man loves my sister."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "My ___ loves my mother.",
+          "answers": [
+            [
+              "father"
+            ]
+          ],
+          "hint": "Мой папа любит мою маму."
+        },
+        {
+          "type": "gap",
+          "text": "Are your ___ still married?",
+          "answers": [
+            [
+              "parents"
+            ]
+          ],
+          "hint": "Твои родители ещё женаты?"
+        },
+        {
+          "type": "gap",
+          "text": "___ boy is his son.",
+          "answers": [
+            [
+              "This"
+            ]
+          ],
+          "hint": "Этот мальчик — его сын."
+        },
+        {
+          "type": "gap",
+          "text": "Which ___ did you see?",
+          "answers": [
+            [
+              "brother"
+            ]
+          ],
+          "hint": "Кого из братьев ты видел?"
+        },
+        {
+          "type": "gap",
+          "text": "The mother watches her ___.",
+          "answers": [
+            [
+              "children"
+            ]
+          ],
+          "hint": "Мать следит за детьми."
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "My neighbors are my friends.",
+          "answers": [
+            "My neighbors are my friends."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I am a married man.",
+          "answers": [
+            "I am a married man."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Does your sister have children?",
+          "answers": [
+            "Does your sister have children?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I am like my father.",
+          "answers": [
+            "I am like my father."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Let me see my daughter.",
+          "answers": [
+            "Let me see my daughter."
+          ]
+        }
+      ]
+    }
+  ]
+}

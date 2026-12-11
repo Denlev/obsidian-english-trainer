@@ -1,0 +1,269 @@
+{
+  "id": "b1-free",
+  "number": "11",
+  "title": "Hobbies and free time",
+  "ru": "B1: 18 коротких фраз по теме «хобби и свободное время» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *A soccer team consists of eleven players.* | Футбольная команда состоит из одиннадцати игроков. |\n| *She was wearing a red swimming costume.* | Она была в красном купальнике. |\n| *The party started soon after his arrival.* | Вечеринка началась вскоре после его прибытия. |\n| *I don't fancy going to the cinema.* | Мне неохота идти в кино. |\n| *I had a leg cramp when swimming.* | У меня свело ногу во время купания. |\n| *This song reminds me of my childhood.* | Эта песня напоминает мне о детстве. |\n| *I'm not a fan of horror movies.* | Я не любитель фильмов ужаса. |\n| *Are you going to the tennis court?* | Ты идёшь на теннисный корт? |\n| *I hardly ever go out on weekends.* | В выходные я почти никуда не выхожу. |\n| *Some were playing tennis on the court.* | Некоторые играли в теннис на теннисном корте. |\n| *Everyone admires the pictures painted by him.* | Все восхищаются написанными им картинами. |\n| *I'd like to paint my nails brown.* | Я хочу накрасить ногти коричневым лаком. |\n| *Why do you only watch horror movies?* | Почему ты смотришь одни фильмы ужасов? |\n| *Can you translate this song for me?* | Можешь перевести для меня эту песню? |\n| *He can dance fairly well, can't he?* | Он весьма неплохо танцует, не так ли? |\n| *These photographs remind me of our holiday.* | Эти фотографии напоминают мне о нашем празднике. |\n| *A football game consists of two halves.* | Футбольный матч состоит из двух таймов. |\n| *Though it was raining, we played football.* | Несмотря на дождь, мы играли в футбол. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "11.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Everyone admires the pictures painted by him.",
+          "options": [
+            "В выходные я почти никуда не выхожу.",
+            "Все восхищаются написанными им картинами.",
+            "Я не любитель фильмов ужаса."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "I'd like to paint my nails brown.",
+          "options": [
+            "Я хочу накрасить ногти коричневым лаком.",
+            "Некоторые играли в теннис на теннисном корте.",
+            "Почему ты смотришь одни фильмы ужасов?"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why do you only watch horror movies?",
+          "options": [
+            "Футбольный матч состоит из двух таймов.",
+            "Почему ты смотришь одни фильмы ужасов?",
+            "Вечеринка началась вскоре после его прибытия."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Can you translate this song for me?",
+          "options": [
+            "Эти фотографии напоминают мне о нашем празднике.",
+            "Можешь перевести для меня эту песню?",
+            "Мне неохота идти в кино."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "He can dance fairly well, can't he?",
+          "options": [
+            "Можешь перевести для меня эту песню?",
+            "Он весьма неплохо танцует, не так ли?",
+            "Все восхищаются написанными им картинами."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Вечеринка началась вскоре после его прибытия.",
+          "options": [
+            "The party started soon after his arrival.",
+            "Why do you only watch horror movies?",
+            "A soccer team consists of eleven players."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Мне неохота идти в кино.",
+          "options": [
+            "I'd like to paint my nails brown.",
+            "I don't fancy going to the cinema.",
+            "A soccer team consists of eleven players."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "У меня свело ногу во время купания.",
+          "options": [
+            "I hardly ever go out on weekends.",
+            "I had a leg cramp when swimming.",
+            "Everyone admires the pictures painted by him."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Эта песня напоминает мне о детстве.",
+          "options": [
+            "She was wearing a red swimming costume.",
+            "A soccer team consists of eleven players.",
+            "This song reminds me of my childhood."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**soccer / a / consists / team / eleven / of / players** — Футбольная команда состоит из одиннадцати игроков.",
+          "answers": [
+            "A soccer team consists of eleven players."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**wearing / a / she / was / costume / red / swimming** — Она была в красном купальнике.",
+          "answers": [
+            "She was wearing a red swimming costume."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**his / after / arrival / party / the / soon / started** — Вечеринка началась вскоре после его прибытия.",
+          "answers": [
+            "The party started soon after his arrival."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**going / fancy / don't / I / cinema / the / to** — Мне неохота идти в кино.",
+          "answers": [
+            "I don't fancy going to the cinema."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**a / leg / I / had / swimming / cramp / when** — У меня свело ногу во время купания.",
+          "answers": [
+            "I had a leg cramp when swimming."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "This song reminds me of my ___.",
+          "answers": [
+            [
+              "childhood"
+            ]
+          ],
+          "hint": "Эта песня напоминает мне о детстве."
+        },
+        {
+          "type": "gap",
+          "text": "I'm not a fan of ___ movies.",
+          "answers": [
+            [
+              "horror"
+            ]
+          ],
+          "hint": "Я не любитель фильмов ужаса."
+        },
+        {
+          "type": "gap",
+          "text": "Are you going to the tennis ___?",
+          "answers": [
+            [
+              "court"
+            ]
+          ],
+          "hint": "Ты идёшь на теннисный корт?"
+        },
+        {
+          "type": "gap",
+          "text": "I ___ ever go out on weekends.",
+          "answers": [
+            [
+              "hardly"
+            ]
+          ],
+          "hint": "В выходные я почти никуда не выхожу."
+        },
+        {
+          "type": "gap",
+          "text": "Some were playing tennis on the ___.",
+          "answers": [
+            [
+              "court"
+            ]
+          ],
+          "hint": "Некоторые играли в теннис на теннисном корте."
+        }
+      ]
+    },
+    {
+      "id": "11.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Can you translate this song for me?",
+          "answers": [
+            "Can you translate this song for me?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He can dance fairly well, can't he?",
+          "answers": [
+            "He can dance fairly well, can't he?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "These photographs remind me of our holiday.",
+          "answers": [
+            "These photographs remind me of our holiday."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "A football game consists of two halves.",
+          "answers": [
+            "A football game consists of two halves."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Though it was raining, we played football.",
+          "answers": [
+            "Though it was raining, we played football."
+          ]
+        }
+      ]
+    }
+  ]
+}

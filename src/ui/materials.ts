@@ -14,6 +14,7 @@ import {
   type RuleBlock,
 } from "../course.ts";
 import { button, h, icon, inline, plural, progressBar, View } from "./dom.ts";
+import { listenControls } from "./listen.ts";
 import { attachWordLookup, wrapLookupWords } from "./word-lookup.ts";
 
 type Screen =
@@ -471,6 +472,7 @@ class ExerciseBlock {
 
   private writeEl(it: Extract<CourseItem, { type: "write" }>, i: number, marks?: Mark[]): HTMLElement {
     const box = h("div", { cls: "ew-mat-write" }, [withLang(inline(it.prompt, "ew-mat-sentence", "div"))]);
+    if (it.listen) box.append(listenControls(this.ctx, it.listen));
     if (it.example) {
       box.append(h("div", { cls: "ew-mat-filled ew-mat-filled-line", text: it.answers[0], attr: { lang: "en" } }));
       return box;

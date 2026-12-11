@@ -1,0 +1,269 @@
+{
+  "id": "b1-work",
+  "number": "9",
+  "title": "Work and school",
+  "ru": "B1: 18 коротких фраз по теме «работа и школа» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *The teacher kicked her out of class.* | Учитель выгнал её из класса. |\n| *It's hard to combine study and work.* | Трудно совмещать учёбу и работу. |\n| *Let's put an ad in the paper.* | Давай подадим объявление в газету. |\n| *Every student has access to the library.* | Каждый студент имеет доступ к библиотеке. |\n| *She was unable to answer my question.* | Она не смогла ответить на мой вопрос. |\n| *I know you're currently writing a book.* | Я знаю, что ты сейчас пишешь книгу. |\n| *You're the smartest one in our class.* | Ты самый умный в нашем классе. |\n| *The meeting began at nine o'clock sharp.* | Встреча началась ровно в девять часов. |\n| *I want you to quit your job.* | Я хочу, чтобы ты бросил работу. |\n| *Unless you study, you won't learn this.* | Если ты не будешь заниматься, ты не научишься этому. |\n| *My secondary school has a great library.* | В моей средней школе отличная библиотека. |\n| *The school supplies the students with books.* | Школа предоставляет ученикам учебники. |\n| *Our meetings hardly ever start on time.* | Наши собрания почти никогда не начинаются вовремя. |\n| *I don't intend to answer any questions.* | Я не намерен отвечать ни на какие вопросы. |\n| *It takes effort to learn another language.* | Изучение другого языка требует усилий. |\n| *I only read the first three chapters.* | Я читал только первые три главы. |\n| *I only write in my native language.* | Я пишу только на родном языке. |\n| *His brother works for a trading company.* | Его брат работает в торговой компании. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "9.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "My secondary school has a great library.",
+          "options": [
+            "В моей средней школе отличная библиотека.",
+            "Она не смогла ответить на мой вопрос.",
+            "Ты самый умный в нашем классе."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "The school supplies the students with books.",
+          "options": [
+            "Школа предоставляет ученикам учебники.",
+            "Трудно совмещать учёбу и работу.",
+            "Она не смогла ответить на мой вопрос."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Our meetings hardly ever start on time.",
+          "options": [
+            "Учитель выгнал её из класса.",
+            "Я знаю, что ты сейчас пишешь книгу.",
+            "Наши собрания почти никогда не начинаются вовремя."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I don't intend to answer any questions.",
+          "options": [
+            "Я знаю, что ты сейчас пишешь книгу.",
+            "Школа предоставляет ученикам учебники.",
+            "Я не намерен отвечать ни на какие вопросы."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "It takes effort to learn another language.",
+          "options": [
+            "Ты самый умный в нашем классе.",
+            "Я пишу только на родном языке.",
+            "Изучение другого языка требует усилий."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Давай подадим объявление в газету.",
+          "options": [
+            "Let's put an ad in the paper.",
+            "Every student has access to the library.",
+            "I only read the first three chapters."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Каждый студент имеет доступ к библиотеке.",
+          "options": [
+            "I know you're currently writing a book.",
+            "I only read the first three chapters.",
+            "Every student has access to the library."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Она не смогла ответить на мой вопрос.",
+          "options": [
+            "His brother works for a trading company.",
+            "She was unable to answer my question.",
+            "I know you're currently writing a book."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Я знаю, что ты сейчас пишешь книгу.",
+          "options": [
+            "The school supplies the students with books.",
+            "It takes effort to learn another language.",
+            "I know you're currently writing a book."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**teacher / kicked / her / out / of / class / the** — Учитель выгнал её из класса.",
+          "answers": [
+            "The teacher kicked her out of class."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**work / study / and / to / combine / it's / hard** — Трудно совмещать учёбу и работу.",
+          "answers": [
+            "It's hard to combine study and work."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**the / in / paper / put / let's / ad / an** — Давай подадим объявление в газету.",
+          "answers": [
+            "Let's put an ad in the paper."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**library / to / the / has / access / every / student** — Каждый студент имеет доступ к библиотеке.",
+          "answers": [
+            "Every student has access to the library."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**question / answer / my / unable / to / she / was** — Она не смогла ответить на мой вопрос.",
+          "answers": [
+            "She was unable to answer my question."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "I know you're ___ writing a book.",
+          "answers": [
+            [
+              "currently"
+            ]
+          ],
+          "hint": "Я знаю, что ты сейчас пишешь книгу."
+        },
+        {
+          "type": "gap",
+          "text": "You're the ___ one in our class.",
+          "answers": [
+            [
+              "smartest"
+            ]
+          ],
+          "hint": "Ты самый умный в нашем классе."
+        },
+        {
+          "type": "gap",
+          "text": "The meeting began at nine o'clock ___.",
+          "answers": [
+            [
+              "sharp"
+            ]
+          ],
+          "hint": "Встреча началась ровно в девять часов."
+        },
+        {
+          "type": "gap",
+          "text": "I want you to ___ your job.",
+          "answers": [
+            [
+              "quit"
+            ]
+          ],
+          "hint": "Я хочу, чтобы ты бросил работу."
+        },
+        {
+          "type": "gap",
+          "text": "___ you study, you won't learn this.",
+          "answers": [
+            [
+              "Unless"
+            ]
+          ],
+          "hint": "Если ты не будешь заниматься, ты не научишься этому."
+        }
+      ]
+    },
+    {
+      "id": "9.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I don't intend to answer any questions.",
+          "answers": [
+            "I don't intend to answer any questions."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "It takes effort to learn another language.",
+          "answers": [
+            "It takes effort to learn another language."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I only read the first three chapters.",
+          "answers": [
+            "I only read the first three chapters."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I only write in my native language.",
+          "answers": [
+            "I only write in my native language."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "His brother works for a trading company.",
+          "answers": [
+            "His brother works for a trading company."
+          ]
+        }
+      ]
+    }
+  ]
+}

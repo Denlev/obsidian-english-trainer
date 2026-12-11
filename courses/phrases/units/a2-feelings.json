@@ -1,0 +1,269 @@
+{
+  "id": "a2-feelings",
+  "number": "8",
+  "title": "Feelings and opinions",
+  "ru": "A2: 18 коротких фраз по теме «чувства и мнения» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *Perhaps you don't love me anymore?* | Может быть, ты меня разлюбил? |\n| *I've been very worried about you.* | Я за тебя очень беспокоюсь. |\n| *I am as surprised as you.* | Я удивлён не меньше вашего. |\n| *Did they agree to your conditions?* | Они согласились с твоими условиями? |\n| *I'm sorry if I scared you.* | Простите, если я вас напугал. |\n| *I'm afraid to go there alone.* | Я боюсь идти туда один. |\n| *Unfortunately, I don't share your opinion.* | К сожалению, я не разделяю твою точку зрения. |\n| *This is my opinion, not yours.* | Это моё мнение, не твоё. |\n| *I feel sorry for your kids.* | Мне жаль твоих детей. |\n| *I wish you a happy birthday.* | Поздравляю тебя с днём рождения. |\n| *I feel nervous about the result.* | Я нервничаю по поводу результата. |\n| *I love movies with happy endings.* | Мне нравятся фильмы со счастливым концом. |\n| *Don't be scared of making mistakes.* | Не бойся делать ошибки. |\n| *I was really worried about you.* | Я действительно волновался за тебя. |\n| *I hope I can fix it.* | Надеюсь, я смогу это исправить. |\n| *I hope you enjoyed our program.* | Надеюсь, вам понравилась наша программа. |\n| *I wish my cat could talk.* | Вот бы мой кот умел говорить! |\n| *I'm as surprised as you are.* | Я удивлён не меньше вашего. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "8.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "I feel nervous about the result.",
+          "options": [
+            "Я за тебя очень беспокоюсь.",
+            "Это моё мнение, не твоё.",
+            "Я нервничаю по поводу результата."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I love movies with happy endings.",
+          "options": [
+            "Надеюсь, вам понравилась наша программа.",
+            "Мне нравятся фильмы со счастливым концом.",
+            "Я удивлён не меньше вашего."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Don't be scared of making mistakes.",
+          "options": [
+            "Я боюсь идти туда один.",
+            "Я удивлён не меньше вашего.",
+            "Не бойся делать ошибки."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I was really worried about you.",
+          "options": [
+            "Не бойся делать ошибки.",
+            "Мне нравятся фильмы со счастливым концом.",
+            "Я действительно волновался за тебя."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "I hope I can fix it.",
+          "options": [
+            "Я удивлён не меньше вашего.",
+            "Надеюсь, я смогу это исправить.",
+            "Я удивлён не меньше вашего."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Я удивлён не меньше вашего.",
+          "options": [
+            "This is my opinion, not yours.",
+            "I am as surprised as you.",
+            "I wish my cat could talk."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Они согласились с твоими условиями?",
+          "options": [
+            "I'm sorry if I scared you.",
+            "I feel nervous about the result.",
+            "Did they agree to your conditions?"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Простите, если я вас напугал.",
+          "options": [
+            "Unfortunately, I don't share your opinion.",
+            "I'm sorry if I scared you.",
+            "I wish you a happy birthday."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Я боюсь идти туда один.",
+          "options": [
+            "I feel nervous about the result.",
+            "I'm afraid to go there alone.",
+            "This is my opinion, not yours."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**you / perhaps / love / don't / anymore / me** — Может быть, ты меня разлюбил?",
+          "answers": [
+            "Perhaps you don't love me anymore?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**you / about / worried / very / been / I've** — Я за тебя очень беспокоюсь.",
+          "answers": [
+            "I've been very worried about you."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**as / you / as / surprised / I / am** — Я удивлён не меньше вашего.",
+          "answers": [
+            "I am as surprised as you."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**conditions / your / to / agree / they / did** — Они согласились с твоими условиями?",
+          "answers": [
+            "Did they agree to your conditions?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**scared / you / if / I / I'm / sorry** — Простите, если я вас напугал.",
+          "answers": [
+            "I'm sorry if I scared you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "I'm afraid to go there ___.",
+          "answers": [
+            [
+              "alone"
+            ]
+          ],
+          "hint": "Я боюсь идти туда один."
+        },
+        {
+          "type": "gap",
+          "text": "___, I don't share your opinion.",
+          "answers": [
+            [
+              "Unfortunately"
+            ]
+          ],
+          "hint": "К сожалению, я не разделяю твою точку зрения."
+        },
+        {
+          "type": "gap",
+          "text": "This is my opinion, not ___.",
+          "answers": [
+            [
+              "yours"
+            ]
+          ],
+          "hint": "Это моё мнение, не твоё."
+        },
+        {
+          "type": "gap",
+          "text": "I feel sorry for your ___.",
+          "answers": [
+            [
+              "kids"
+            ]
+          ],
+          "hint": "Мне жаль твоих детей."
+        },
+        {
+          "type": "gap",
+          "text": "I ___ you a happy birthday.",
+          "answers": [
+            [
+              "wish"
+            ]
+          ],
+          "hint": "Поздравляю тебя с днём рождения."
+        }
+      ]
+    },
+    {
+      "id": "8.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I was really worried about you.",
+          "answers": [
+            "I was really worried about you."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I hope I can fix it.",
+          "answers": [
+            "I hope I can fix it."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I hope you enjoyed our program.",
+          "answers": [
+            "I hope you enjoyed our program."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I wish my cat could talk.",
+          "answers": [
+            "I wish my cat could talk."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I'm as surprised as you are.",
+          "answers": [
+            "I'm as surprised as you are."
+          ]
+        }
+      ]
+    }
+  ]
+}

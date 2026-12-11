@@ -1,0 +1,269 @@
+{
+  "id": "a1-time",
+  "number": "4",
+  "title": "Time and plans",
+  "ru": "A1: 18 коротких фраз по теме «время и планы» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *I'm always ready to help.* | Я всегда готов помочь. |\n| *What are your plans tonight?* | Какие у тебя планы на вечер? |\n| *Can you come early today?* | Ты можешь сегодня прийти пораньше? |\n| *One minute has sixty seconds.* | В минуте шестьдесят секунд. |\n| *Spring is late this year.* | Весна в этом году поздняя. |\n| *My birthday is next week.* | Мой день рождения на следующей неделе. |\n| *I'll be ready next time.* | В следующий раз буду готов. |\n| *You always have a plan.* | У тебя всегда есть план. |\n| *Where were you yesterday afternoon?* | Где вы были вчера днём? |\n| *I have time tomorrow morning.* | У меня есть время завтра утром. |\n| *Are you working late tonight?* | Ты сегодня работаешь допоздна? |\n| *It rained all day yesterday.* | Вчера дождь шёл целый день. |\n| *A year has twelve months.* | В году двенадцать месяцев. |\n| *What day is it today?* | Какой сегодня день недели? |\n| *An hour has sixty minutes.* | В одном часе шестьдесят минут. |\n| *I prefer afternoons or evenings.* | Я предпочитаю день или вечер. |\n| *We're leaving early tomorrow morning.* | Мы уезжаем завтра рано утром. |\n| *Your birthday is coming soon.* | У тебя скоро день рождения. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "4.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Are you working late tonight?",
+          "options": [
+            "В минуте шестьдесят секунд.",
+            "Ты сегодня работаешь допоздна?",
+            "У меня есть время завтра утром."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "It rained all day yesterday.",
+          "options": [
+            "Ты сегодня работаешь допоздна?",
+            "У меня есть время завтра утром.",
+            "Вчера дождь шёл целый день."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "A year has twelve months.",
+          "options": [
+            "Вчера дождь шёл целый день.",
+            "В году двенадцать месяцев.",
+            "У тебя скоро день рождения."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What day is it today?",
+          "options": [
+            "Какой сегодня день недели?",
+            "Какие у тебя планы на вечер?",
+            "У тебя всегда есть план."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "An hour has sixty minutes.",
+          "options": [
+            "В одном часе шестьдесят минут.",
+            "Какие у тебя планы на вечер?",
+            "Мы уезжаем завтра рано утром."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Ты можешь сегодня прийти пораньше?",
+          "options": [
+            "Can you come early today?",
+            "An hour has sixty minutes.",
+            "It rained all day yesterday."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "В минуте шестьдесят секунд.",
+          "options": [
+            "One minute has sixty seconds.",
+            "I'll be ready next time.",
+            "I prefer afternoons or evenings."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Весна в этом году поздняя.",
+          "options": [
+            "You always have a plan.",
+            "Spring is late this year.",
+            "A year has twelve months."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Мой день рождения на следующей неделе.",
+          "options": [
+            "Spring is late this year.",
+            "Are you working late tonight?",
+            "My birthday is next week."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**always / ready / to / help / I'm** — Я всегда готов помочь.",
+          "answers": [
+            "I'm always ready to help."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**are / what / plans / your / tonight** — Какие у тебя планы на вечер?",
+          "answers": [
+            "What are your plans tonight?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**you / come / early / today / can** — Ты можешь сегодня прийти пораньше?",
+          "answers": [
+            "Can you come early today?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**has / sixty / one / minute / seconds** — В минуте шестьдесят секунд.",
+          "answers": [
+            "One minute has sixty seconds."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**year / is / spring / this / late** — Весна в этом году поздняя.",
+          "answers": [
+            "Spring is late this year."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "My ___ is next week.",
+          "answers": [
+            [
+              "birthday"
+            ]
+          ],
+          "hint": "Мой день рождения на следующей неделе."
+        },
+        {
+          "type": "gap",
+          "text": "I'll be ___ next time.",
+          "answers": [
+            [
+              "ready"
+            ]
+          ],
+          "hint": "В следующий раз буду готов."
+        },
+        {
+          "type": "gap",
+          "text": "You ___ have a plan.",
+          "answers": [
+            [
+              "always"
+            ]
+          ],
+          "hint": "У тебя всегда есть план."
+        },
+        {
+          "type": "gap",
+          "text": "Where were you ___ afternoon?",
+          "answers": [
+            [
+              "yesterday"
+            ]
+          ],
+          "hint": "Где вы были вчера днём?"
+        },
+        {
+          "type": "gap",
+          "text": "I have time ___ morning.",
+          "answers": [
+            [
+              "tomorrow"
+            ]
+          ],
+          "hint": "У меня есть время завтра утром."
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "What day is it today?",
+          "answers": [
+            "What day is it today?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "An hour has sixty minutes.",
+          "answers": [
+            "An hour has sixty minutes."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I prefer afternoons or evenings.",
+          "answers": [
+            "I prefer afternoons or evenings."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "We're leaving early tomorrow morning.",
+          "answers": [
+            "We're leaving early tomorrow morning."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Your birthday is coming soon.",
+          "answers": [
+            "Your birthday is coming soon."
+          ]
+        }
+      ]
+    }
+  ]
+}

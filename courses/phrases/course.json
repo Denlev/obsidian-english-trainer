@@ -1,0 +1,138 @@
+{
+  "id": "phrases",
+  "title": "Фразы на каждый день",
+  "subtitle": "Phrases for every day",
+  "description": "Короткие живые фразы с переводом по темам: читайте, составляйте предложения, вставляйте слова и пишите под диктовку. Уровни A1–B2.",
+  "level": "A1–B2",
+  "sections": [
+    {
+      "title": "A1",
+      "ru": "Совсем просто",
+      "units": [
+        {
+          "id": "a1-food",
+          "number": "1",
+          "title": "Food and drink",
+          "ru": "Еда и напитки",
+          "ready": true
+        },
+        {
+          "id": "a1-family",
+          "number": "2",
+          "title": "Family and friends",
+          "ru": "Семья и друзья",
+          "ready": true
+        },
+        {
+          "id": "a1-home",
+          "number": "3",
+          "title": "Home and daily life",
+          "ru": "Дом и каждый день",
+          "ready": true
+        },
+        {
+          "id": "a1-time",
+          "number": "4",
+          "title": "Time and plans",
+          "ru": "Время и планы",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "A2",
+      "ru": "Простые фразы",
+      "units": [
+        {
+          "id": "a2-travel",
+          "number": "5",
+          "title": "Travel and transport",
+          "ru": "Поездки и транспорт",
+          "ready": true
+        },
+        {
+          "id": "a2-shopping",
+          "number": "6",
+          "title": "Shopping and money",
+          "ru": "Покупки и деньги",
+          "ready": true
+        },
+        {
+          "id": "a2-weather",
+          "number": "7",
+          "title": "Weather and seasons",
+          "ru": "Погода и времена года",
+          "ready": true
+        },
+        {
+          "id": "a2-feelings",
+          "number": "8",
+          "title": "Feelings and opinions",
+          "ru": "Чувства и мнения",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "B1",
+      "ru": "Средний уровень",
+      "units": [
+        {
+          "id": "b1-work",
+          "number": "9",
+          "title": "Work and school",
+          "ru": "Работа и школа",
+          "ready": true
+        },
+        {
+          "id": "b1-health",
+          "number": "10",
+          "title": "Health and body",
+          "ru": "Здоровье и тело",
+          "ready": true
+        },
+        {
+          "id": "b1-free",
+          "number": "11",
+          "title": "Hobbies and free time",
+          "ru": "Хобби и свободное время",
+          "ready": true
+        },
+        {
+          "id": "b1-nature",
+          "number": "12",
+          "title": "Places and nature",
+          "ru": "Места и природа",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "B2",
+      "ru": "Выше среднего",
+      "units": [
+        {
+          "id": "b2-feelings",
+          "number": "13",
+          "title": "Feelings and opinions",
+          "ru": "Чувства и мнения",
+          "ready": true
+        },
+        {
+          "id": "b2-work",
+          "number": "14",
+          "title": "Work and school",
+          "ru": "Работа и школа",
+          "ready": true
+        },
+        {
+          "id": "b2-health",
+          "number": "15",
+          "title": "Health and body",
+          "ru": "Здоровье и тело",
+          "ready": true
+        }
+      ]
+    }
+  ]
+}

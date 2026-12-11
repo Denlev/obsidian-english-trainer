@@ -58,6 +58,16 @@
       "items": [
         { "type": "match", "left": ["Look! It's", "Why are you", "We aren't"], "right": ["watching TV now.", "snowing.", "laughing?"], "answer": [1, 2, 0], "example": [0] }
       ]
+    },
+    {
+      "id": "1.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение.",
+      "items": [
+        { "type": "write", "prompt": "Listen and write.", "listen": "It's raining now.", "answers": ["It's raining now."], "example": true },
+        { "type": "write", "prompt": "Listen and write.", "listen": "They are building a new bridge.", "answers": ["They are building a new bridge.", "They're building a new bridge."] },
+        { "type": "write", "prompt": "Listen and write.", "listen": "What are you cooking?", "answers": ["What are you cooking?"] }
+      ]
     }
   ]
 }

@@ -1,0 +1,269 @@
+{
+  "id": "b1-health",
+  "number": "10",
+  "title": "Health and body",
+  "ru": "B1: 18 коротких фраз по теме «здоровье и тело» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *My legs ached after the long walk.* | Мои ноги болели после долгой ходьбы. |\n| *Breathe through your nose, not your mouth.* | Дыши носом, а не ртом. |\n| *I've got some dust in my eyes.* | У меня пыль в глазах. |\n| *The patient was released from the hospital.* | Пациент был выписан из больницы. |\n| *My heart was beating faster and faster.* | Сердце у меня билось всё быстрее. |\n| *I'd like to have my hair trimmed.* | Я хотел бы подстричься. |\n| *I'm tired of being treated like this.* | Мне надоело, что со мной так обращаются. |\n| *I have an ache in my arm.* | У меня боль в руке. |\n| *She advised him to go to hospital.* | Она посоветовала ему пойти в больницу. |\n| *You've got something stuck in your teeth.* | У тебя что-то между зубов застряло. |\n| *The doctor bent over the sick boy.* | Доктор склонился над больным мальчиком. |\n| *Her hands felt as cold as marble.* | Её руки казались холодными, как мрамор. |\n| *I got some sand in my eye.* | У меня песок в глазу. |\n| *This medicine should help you stop coughing.* | Это лекарство должно помочь вам остановить кашель. |\n| *I have an appointment with the doctor.* | У меня назначен приём у врача. |\n| *Cover your mouth when coughing or sneezing.* | Прикрывайте рот, когда кашляете или чихаете. |\n| *I'm sick and tired of your complaints.* | Мне надоели твои жалобы. |\n| *Did you know that mosquitoes have teeth?* | Ты знал, что у комаров есть зубы? |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "10.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "The doctor bent over the sick boy.",
+          "options": [
+            "Доктор склонился над больным мальчиком.",
+            "Я хотел бы подстричься.",
+            "У меня боль в руке."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Her hands felt as cold as marble.",
+          "options": [
+            "Её руки казались холодными, как мрамор.",
+            "Пациент был выписан из больницы.",
+            "Она посоветовала ему пойти в больницу."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "I got some sand in my eye.",
+          "options": [
+            "Это лекарство должно помочь вам остановить кашель.",
+            "У тебя что-то между зубов застряло.",
+            "У меня песок в глазу."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "This medicine should help you stop coughing.",
+          "options": [
+            "Мне надоело, что со мной так обращаются.",
+            "Это лекарство должно помочь вам остановить кашель.",
+            "Сердце у меня билось всё быстрее."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "I have an appointment with the doctor.",
+          "options": [
+            "У меня назначен приём у врача.",
+            "Мне надоело, что со мной так обращаются.",
+            "Я хотел бы подстричься."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "У меня пыль в глазах.",
+          "options": [
+            "I'd like to have my hair trimmed.",
+            "My heart was beating faster and faster.",
+            "I've got some dust in my eyes."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Пациент был выписан из больницы.",
+          "options": [
+            "Breathe through your nose, not your mouth.",
+            "Did you know that mosquitoes have teeth?",
+            "The patient was released from the hospital."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Сердце у меня билось всё быстрее.",
+          "options": [
+            "I got some sand in my eye.",
+            "I'm tired of being treated like this.",
+            "My heart was beating faster and faster."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Я хотел бы подстричься.",
+          "options": [
+            "Did you know that mosquitoes have teeth?",
+            "I'd like to have my hair trimmed.",
+            "I got some sand in my eye."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**legs / ached / after / the / long / walk / my** — Мои ноги болели после долгой ходьбы.",
+          "answers": [
+            "My legs ached after the long walk."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**your / nose / breathe / through / mouth / not / your** — Дыши носом, а не ртом.",
+          "answers": [
+            "Breathe through your nose, not your mouth."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**eyes / my / in / dust / some / got / I've** — У меня пыль в глазах.",
+          "answers": [
+            "I've got some dust in my eyes."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**released / was / patient / the / hospital / the / from** — Пациент был выписан из больницы.",
+          "answers": [
+            "The patient was released from the hospital."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**and / faster / faster / heart / my / beating / was** — Сердце у меня билось всё быстрее.",
+          "answers": [
+            "My heart was beating faster and faster."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "I'd like to have my hair ___.",
+          "answers": [
+            [
+              "trimmed"
+            ]
+          ],
+          "hint": "Я хотел бы подстричься."
+        },
+        {
+          "type": "gap",
+          "text": "I'm tired of being ___ like this.",
+          "answers": [
+            [
+              "treated"
+            ]
+          ],
+          "hint": "Мне надоело, что со мной так обращаются."
+        },
+        {
+          "type": "gap",
+          "text": "I have an ___ in my arm.",
+          "answers": [
+            [
+              "ache"
+            ]
+          ],
+          "hint": "У меня боль в руке."
+        },
+        {
+          "type": "gap",
+          "text": "She ___ him to go to hospital.",
+          "answers": [
+            [
+              "advised"
+            ]
+          ],
+          "hint": "Она посоветовала ему пойти в больницу."
+        },
+        {
+          "type": "gap",
+          "text": "You've got something ___ in your teeth.",
+          "answers": [
+            [
+              "stuck"
+            ]
+          ],
+          "hint": "У тебя что-то между зубов застряло."
+        }
+      ]
+    },
+    {
+      "id": "10.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "This medicine should help you stop coughing.",
+          "answers": [
+            "This medicine should help you stop coughing."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I have an appointment with the doctor.",
+          "answers": [
+            "I have an appointment with the doctor."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Cover your mouth when coughing or sneezing.",
+          "answers": [
+            "Cover your mouth when coughing or sneezing."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I'm sick and tired of your complaints.",
+          "answers": [
+            "I'm sick and tired of your complaints."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Did you know that mosquitoes have teeth?",
+          "answers": [
+            "Did you know that mosquitoes have teeth?"
+          ]
+        }
+      ]
+    }
+  ]
+}

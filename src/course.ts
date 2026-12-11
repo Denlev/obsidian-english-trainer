@@ -90,8 +90,12 @@ export type CourseItem =
   /** `text` has one "___" per gap; answers[i] are the accepted variants for gap i. */
   | { type: "gap"; text: string; answers: string[][]; hint?: string; image?: string; example?: boolean }
   | { type: "choice"; text: string; options: string[]; answer: number; image?: string; example?: boolean }
-  /** A free sentence: `prompt` is what to write about, answers are the key's variants. */
-  | { type: "write"; prompt: string; answers: string[]; image?: string; example?: boolean }
+  /**
+   * A free sentence: `prompt` is what to write about, answers are the key's variants.
+   * With `listen` (the English text) the voice reads it and the learner types what they hear: a
+   * speaker button (normal and slow) is shown with `prompt` as the instruction, and the text is not.
+   */
+  | { type: "write"; prompt: string; answers: string[]; listen?: string; image?: string; example?: boolean }
   /** A discussion or project prompt with an optional sample answer. */
   | { type: "open"; prompt: string; sample?: string; image?: string }
   /** Match left to right: answer[i] is the index in `right` for left[i]. */
@@ -250,6 +254,7 @@ export function validateUnit(u: unknown, hasFile: (path: string) => boolean): st
           case "write":
             if (!str(it.prompt)) err(iw, "prompt is required");
             if (!Array.isArray(it.answers) || it.answers.length === 0 || !it.answers.every(str)) err(iw, "answers: at least one string from the key");
+            if (it.listen !== undefined && !str(it.listen)) err(iw, "listen must be a non-empty string");
             break;
           case "open":
             if (!str(it.prompt)) err(iw, "prompt is required");

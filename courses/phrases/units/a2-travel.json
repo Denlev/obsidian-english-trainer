@@ -1,0 +1,269 @@
+{
+  "id": "a2-travel",
+  "number": "5",
+  "title": "Travel and transport",
+  "ru": "A2: 18 коротких фраз по теме «поездки и транспорт» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *Is this your first trip abroad?* | Это твоя первая поездка за границу? |\n| *The plane flew above the clouds.* | Самолёт летел над облаками. |\n| *Roads are narrow in this town.* | В этом городе узкие улицы. |\n| *Would you like to travel abroad?* | Ты хотел бы поехать за границу? |\n| *She can't ride a bicycle yet.* | Она ещё не умеет ездить на велосипеде. |\n| *I can't drive a car yet.* | Я пока не умею водить машину. |\n| *The bus stopped near the bridge.* | Автобус остановился возле моста. |\n| *She has traveled in foreign countries.* | Она поездила за границей. |\n| *This street leads to the airport.* | Эта улица ведет на аэродром. |\n| *That plane is flying too low.* | Этот самолёт летит слишком низко. |\n| *Dogs aren't allowed in this hotel.* | В эту гостиницу с собаками нельзя. |\n| *She drives a bright-yellow sports car.* | Она ездит на ярко-жёлтом спорткаре. |\n| *Both roads lead to the station.* | Обе дороги ведут на станцию. |\n| *The town is packed with tourists.* | В городе полно туристов. |\n| *The boat passed under the bridge.* | Лодка прошла под мостом. |\n| *He is walking towards the station.* | Он идёт в сторону вокзала. |\n| *Your bike is better than mine.* | Твой велосипед лучше, чем мой. |\n| *I already have a bus ticket.* | У меня уже есть билет на автобус. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "5.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Dogs aren't allowed in this hotel.",
+          "options": [
+            "В эту гостиницу с собаками нельзя.",
+            "Автобус остановился возле моста.",
+            "Самолёт летел над облаками."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "She drives a bright-yellow sports car.",
+          "options": [
+            "У меня уже есть билет на автобус.",
+            "Лодка прошла под мостом.",
+            "Она ездит на ярко-жёлтом спорткаре."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Both roads lead to the station.",
+          "options": [
+            "Обе дороги ведут на станцию.",
+            "Лодка прошла под мостом.",
+            "Я пока не умею водить машину."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "The town is packed with tourists.",
+          "options": [
+            "Она поездила за границей.",
+            "В городе полно туристов.",
+            "Ты хотел бы поехать за границу?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "The boat passed under the bridge.",
+          "options": [
+            "Лодка прошла под мостом.",
+            "Самолёт летел над облаками.",
+            "Эта улица ведет на аэродром."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "В этом городе узкие улицы.",
+          "options": [
+            "The plane flew above the clouds.",
+            "Roads are narrow in this town.",
+            "Dogs aren't allowed in this hotel."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Ты хотел бы поехать за границу?",
+          "options": [
+            "Is this your first trip abroad?",
+            "Would you like to travel abroad?",
+            "I already have a bus ticket."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Она ещё не умеет ездить на велосипеде.",
+          "options": [
+            "She can't ride a bicycle yet.",
+            "Would you like to travel abroad?",
+            "Dogs aren't allowed in this hotel."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Я пока не умею водить машину.",
+          "options": [
+            "The plane flew above the clouds.",
+            "I can't drive a car yet.",
+            "She drives a bright-yellow sports car."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**this / your / first / trip / abroad / is** — Это твоя первая поездка за границу?",
+          "answers": [
+            "Is this your first trip abroad?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**above / flew / plane / the / clouds / the** — Самолёт летел над облаками.",
+          "answers": [
+            "The plane flew above the clouds."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**are / roads / in / narrow / town / this** — В этом городе узкие улицы.",
+          "answers": [
+            "Roads are narrow in this town."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**abroad / travel / you / would / to / like** — Ты хотел бы поехать за границу?",
+          "answers": [
+            "Would you like to travel abroad?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**bicycle / yet / she / can't / ride / a** — Она ещё не умеет ездить на велосипеде.",
+          "answers": [
+            "She can't ride a bicycle yet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "I can't drive a car ___.",
+          "answers": [
+            [
+              "yet"
+            ]
+          ],
+          "hint": "Я пока не умею водить машину."
+        },
+        {
+          "type": "gap",
+          "text": "The bus stopped near the ___.",
+          "answers": [
+            [
+              "bridge"
+            ]
+          ],
+          "hint": "Автобус остановился возле моста."
+        },
+        {
+          "type": "gap",
+          "text": "She has traveled in ___ countries.",
+          "answers": [
+            [
+              "foreign"
+            ]
+          ],
+          "hint": "Она поездила за границей."
+        },
+        {
+          "type": "gap",
+          "text": "This street ___ to the airport.",
+          "answers": [
+            [
+              "leads"
+            ]
+          ],
+          "hint": "Эта улица ведет на аэродром."
+        },
+        {
+          "type": "gap",
+          "text": "That plane is flying too ___.",
+          "answers": [
+            [
+              "low"
+            ]
+          ],
+          "hint": "Этот самолёт летит слишком низко."
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The town is packed with tourists.",
+          "answers": [
+            "The town is packed with tourists."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The boat passed under the bridge.",
+          "answers": [
+            "The boat passed under the bridge."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He is walking towards the station.",
+          "answers": [
+            "He is walking towards the station."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Your bike is better than mine.",
+          "answers": [
+            "Your bike is better than mine."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I already have a bus ticket.",
+          "answers": [
+            "I already have a bus ticket."
+          ]
+        }
+      ]
+    }
+  ]
+}

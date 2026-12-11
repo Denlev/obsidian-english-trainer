@@ -1,0 +1,269 @@
+{
+  "id": "b2-health",
+  "number": "15",
+  "title": "Health and body",
+  "ru": "B2: 18 коротких фраз по теме «здоровье и тело» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *I rested in the shade of a tree.* | Я отдыхал в тени дерева. |\n| *He is seriously ill and unlikely to recover.* | Он серьёзно болен и вряд ли поправится. |\n| *Close your eyes and take a deep breath.* | Закройте глаза и сделайте глубокий вдох. |\n| *Can you recommend a good over-the-counter allergy medicine?* | Вы можете посоветовать хорошее средство против аллергии, которое продаётся без рецепта? |\n| *He has the habit of scratching his head.* | У него есть привычка чесать голову. |\n| *I'm sick and tired of all this bickering.* | Меня уже тошнит от всех этих споров. |\n| *The lion opened its huge mouth and roared.* | Лев раскрыл свою огромную пасть и зарычал. |\n| *A healthy soul lives in a healthy body.* | В здоровом теле здоровый дух. |\n| *One of the pupils put his hand up.* | Один из учеников поднял руку. |\n| *Fever is one of the body's defence mechanisms.* | Лихорадка — один из защитных механизмов организма. |\n| *I'm afraid that I dislocated my right arm.* | Боюсь, я вывихнул правую руку. |\n| *He has had surgery on his left leg.* | Ему сделали операцию на левой ноге. |\n| *I'm so tired that I can barely move.* | Я так устал, что едва могу шевелиться. |\n| *The tears began to gather in her eyes.* | У неё набежали слёзы на глаза. |\n| *I would like to have my teeth straightened.* | Я бы хотел выпрямить свои зубы. |\n| *The doctor put a splint on her arm.* | Врач наложил ей на руку шину. |\n| *I have a cough and a little fever.* | У меня кашель и немного лихорадит. |\n| *She resigned on the grounds of ill health.* | Она ушла в отставку по причине плохого здоровья. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "15.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "I'm afraid that I dislocated my right arm.",
+          "options": [
+            "Меня уже тошнит от всех этих споров.",
+            "Закройте глаза и сделайте глубокий вдох.",
+            "Боюсь, я вывихнул правую руку."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "He has had surgery on his left leg.",
+          "options": [
+            "Закройте глаза и сделайте глубокий вдох.",
+            "Ему сделали операцию на левой ноге.",
+            "Она ушла в отставку по причине плохого здоровья."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "I'm so tired that I can barely move.",
+          "options": [
+            "Я так устал, что едва могу шевелиться.",
+            "Боюсь, я вывихнул правую руку.",
+            "Закройте глаза и сделайте глубокий вдох."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "The tears began to gather in her eyes.",
+          "options": [
+            "У неё набежали слёзы на глаза.",
+            "Боюсь, я вывихнул правую руку.",
+            "Я отдыхал в тени дерева."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "I would like to have my teeth straightened.",
+          "options": [
+            "Я бы хотел выпрямить свои зубы.",
+            "Боюсь, я вывихнул правую руку.",
+            "В здоровом теле здоровый дух."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "15.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Закройте глаза и сделайте глубокий вдох.",
+          "options": [
+            "The doctor put a splint on her arm.",
+            "He has had surgery on his left leg.",
+            "Close your eyes and take a deep breath."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Вы можете посоветовать хорошее средство против аллергии, которое продаётся без рецепта?",
+          "options": [
+            "Can you recommend a good over-the-counter allergy medicine?",
+            "I have a cough and a little fever.",
+            "She resigned on the grounds of ill health."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "У него есть привычка чесать голову.",
+          "options": [
+            "He has the habit of scratching his head.",
+            "She resigned on the grounds of ill health.",
+            "One of the pupils put his hand up."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Меня уже тошнит от всех этих споров.",
+          "options": [
+            "A healthy soul lives in a healthy body.",
+            "The lion opened its huge mouth and roared.",
+            "I'm sick and tired of all this bickering."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "15.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**shade / of / a / tree / I / rested / in / the** — Я отдыхал в тени дерева.",
+          "answers": [
+            "I rested in the shade of a tree."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**unlikely / and / recover / to / is / he / ill / seriously** — Он серьёзно болен и вряд ли поправится.",
+          "answers": [
+            "He is seriously ill and unlikely to recover."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**a / take / breath / deep / your / close / and / eyes** — Закройте глаза и сделайте глубокий вдох.",
+          "answers": [
+            "Close your eyes and take a deep breath."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**you / can / a / recommend / over-the-counter / good / medicine / allergy** — Вы можете посоветовать хорошее средство против аллергии, которое продаётся без рецепта?",
+          "answers": [
+            "Can you recommend a good over-the-counter allergy medicine?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**head / his / scratching / of / habit / the / has / he** — У него есть привычка чесать голову.",
+          "answers": [
+            "He has the habit of scratching his head."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "I'm sick and tired of all this ___.",
+          "answers": [
+            [
+              "bickering"
+            ]
+          ],
+          "hint": "Меня уже тошнит от всех этих споров."
+        },
+        {
+          "type": "gap",
+          "text": "The lion opened its huge mouth and ___.",
+          "answers": [
+            [
+              "roared"
+            ]
+          ],
+          "hint": "Лев раскрыл свою огромную пасть и зарычал."
+        },
+        {
+          "type": "gap",
+          "text": "A healthy ___ lives in a healthy body.",
+          "answers": [
+            [
+              "soul"
+            ]
+          ],
+          "hint": "В здоровом теле здоровый дух."
+        },
+        {
+          "type": "gap",
+          "text": "One of the ___ put his hand up.",
+          "answers": [
+            [
+              "pupils"
+            ]
+          ],
+          "hint": "Один из учеников поднял руку."
+        },
+        {
+          "type": "gap",
+          "text": "Fever is one of the body's defence ___.",
+          "answers": [
+            [
+              "mechanisms"
+            ]
+          ],
+          "hint": "Лихорадка — один из защитных механизмов организма."
+        }
+      ]
+    },
+    {
+      "id": "15.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The tears began to gather in her eyes.",
+          "answers": [
+            "The tears began to gather in her eyes."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I would like to have my teeth straightened.",
+          "answers": [
+            "I would like to have my teeth straightened."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "The doctor put a splint on her arm.",
+          "answers": [
+            "The doctor put a splint on her arm."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "I have a cough and a little fever.",
+          "answers": [
+            "I have a cough and a little fever."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "She resigned on the grounds of ill health.",
+          "answers": [
+            "She resigned on the grounds of ill health."
+          ]
+        }
+      ]
+    }
+  ]
+}

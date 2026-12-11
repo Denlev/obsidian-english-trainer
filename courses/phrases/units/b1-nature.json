@@ -1,0 +1,269 @@
+{
+  "id": "b1-nature",
+  "number": "12",
+  "title": "Places and nature",
+  "ru": "B1: 18 коротких фраз по теме «места и природа» с переводом, затем задания и диктант.",
+  "rules": [
+    {
+      "title": "Phrases",
+      "ru": "Прочитайте фразы вслух и закройте перевод: сможете сказать по-английски?",
+      "parts": [
+        {
+          "md": "| English | Русский |\n|---|---|\n| *The dogs howled at the full moon.* | Собаки выли на полную луну. |\n| *Why is fishing in this river forbidden?* | Почему в этой реке нельзя ловить рыбу? |\n| *The sun is shining in the sky.* | Солнце сияет на небе. |\n| *Stars are shining in the night sky.* | В ночном небе сияют звёзды. |\n| *There are maple trees in this forest.* | В этом лесу есть клёны. |\n| *The prince came on a white horse.* | Принц прискакал на белом коне. |\n| *The countryside is quieter than the city.* | В сельской местности тише, чем в городе. |\n| *The river supplies the city with electricity.* | Река снабжает город электроэнергией. |\n| *He took a shortcut through the forest.* | Он срезал путь через лес. |\n| *The mountains are reflected in the lake.* | Горы отражаются в озере. |\n| *All the flowers in the garden withered.* | Все цветы в саду увяли. |\n| *The cat was stuck in the tree.* | Кот застрял на дереве. |\n| *He exchanged his cow for two horses.* | Он обменял свою корову на двух лошадей. |\n| *Pigs are smarter than dogs and cats.* | Свиньи умнее собак и кошек. |\n| *Let the animals out of their cages.* | Освободите животных из клеток. |\n| *She is keen on birds and flowers.* | Она увлекается птицами и цветами. |\n| *Cows are eating grass in the meadow.* | Коровы едят траву на лугу. |\n| *He came from a tiny mountain town.* | Он пришёл из малюсенького горного городка. |\n\n*Фразы: [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.*"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "12.1",
+      "instruction": "Choose the Russian translation.",
+      "ru": "Выберите перевод на русский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "All the flowers in the garden withered.",
+          "options": [
+            "Она увлекается птицами и цветами.",
+            "Он срезал путь через лес.",
+            "Все цветы в саду увяли."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "The cat was stuck in the tree.",
+          "options": [
+            "Кот застрял на дереве.",
+            "Солнце сияет на небе.",
+            "Он обменял свою корову на двух лошадей."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "He exchanged his cow for two horses.",
+          "options": [
+            "Он срезал путь через лес.",
+            "Он обменял свою корову на двух лошадей.",
+            "В ночном небе сияют звёзды."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Pigs are smarter than dogs and cats.",
+          "options": [
+            "Принц прискакал на белом коне.",
+            "Свиньи умнее собак и кошек.",
+            "Он срезал путь через лес."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Let the animals out of their cages.",
+          "options": [
+            "Освободите животных из клеток.",
+            "Горы отражаются в озере.",
+            "Он пришёл из малюсенького горного городка."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "12.2",
+      "instruction": "Choose the English translation.",
+      "ru": "Выберите перевод на английский.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Солнце сияет на небе.",
+          "options": [
+            "There are maple trees in this forest.",
+            "Stars are shining in the night sky.",
+            "The sun is shining in the sky."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "В ночном небе сияют звёзды.",
+          "options": [
+            "The prince came on a white horse.",
+            "Stars are shining in the night sky.",
+            "He exchanged his cow for two horses."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "В этом лесу есть клёны.",
+          "options": [
+            "Cows are eating grass in the meadow.",
+            "There are maple trees in this forest.",
+            "Why is fishing in this river forbidden?"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Принц прискакал на белом коне.",
+          "options": [
+            "He took a shortcut through the forest.",
+            "The prince came on a white horse.",
+            "The sun is shining in the sky."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "12.3",
+      "instruction": "Put the words in order to make the sentence.",
+      "ru": "Составьте предложение из слов в рамке и напишите его.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "**moon / full / the / at / howled / dogs / the** — Собаки выли на полную луну.",
+          "answers": [
+            "The dogs howled at the full moon."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**forbidden / this / river / fishing / in / why / is** — Почему в этой реке нельзя ловить рыбу?",
+          "answers": [
+            "Why is fishing in this river forbidden?"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**the / in / sky / sun / the / shining / is** — Солнце сияет на небе.",
+          "answers": [
+            "The sun is shining in the sky."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**shining / in / stars / are / sky / the / night** — В ночном небе сияют звёзды.",
+          "answers": [
+            "Stars are shining in the night sky."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "**this / in / forest / are / there / trees / maple** — В этом лесу есть клёны.",
+          "answers": [
+            "There are maple trees in this forest."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12.4",
+      "instruction": "Write the missing word. The translation is in brackets.",
+      "ru": "Впишите пропущенное слово. В скобках — перевод всего предложения.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "The ___ came on a white horse.",
+          "answers": [
+            [
+              "prince"
+            ]
+          ],
+          "hint": "Принц прискакал на белом коне."
+        },
+        {
+          "type": "gap",
+          "text": "The ___ is quieter than the city.",
+          "answers": [
+            [
+              "countryside"
+            ]
+          ],
+          "hint": "В сельской местности тише, чем в городе."
+        },
+        {
+          "type": "gap",
+          "text": "The river ___ the city with electricity.",
+          "answers": [
+            [
+              "supplies"
+            ]
+          ],
+          "hint": "Река снабжает город электроэнергией."
+        },
+        {
+          "type": "gap",
+          "text": "He took a ___ through the forest.",
+          "answers": [
+            [
+              "shortcut"
+            ]
+          ],
+          "hint": "Он срезал путь через лес."
+        },
+        {
+          "type": "gap",
+          "text": "The mountains are ___ in the lake.",
+          "answers": [
+            [
+              "reflected"
+            ]
+          ],
+          "hint": "Горы отражаются в озере."
+        }
+      ]
+    },
+    {
+      "id": "12.5",
+      "instruction": "Dictation: listen and write the sentence you hear.",
+      "ru": "Диктант: послушайте и запишите предложение. Заглавные буквы и точка в конце не важны.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Pigs are smarter than dogs and cats.",
+          "answers": [
+            "Pigs are smarter than dogs and cats."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Let the animals out of their cages.",
+          "answers": [
+            "Let the animals out of their cages."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "She is keen on birds and flowers.",
+          "answers": [
+            "She is keen on birds and flowers."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "Cows are eating grass in the meadow.",
+          "answers": [
+            "Cows are eating grass in the meadow."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Listen and write.",
+          "listen": "He came from a tiny mountain town.",
+          "answers": [
+            "He came from a tiny mountain town."
+          ]
+        }
+      ]
+    }
+  ]
+}
