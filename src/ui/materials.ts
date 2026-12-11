@@ -288,9 +288,26 @@ export class MaterialsView extends View {
   private async drawRules(course: CourseInfo, unit: CourseUnit, host: HTMLElement, seq: number): Promise<void> {
     for (const block of unit.rules) {
       const el = await this.ruleBlock(course, block, seq);
+      if (unit.kind === "story") this.addListen(el);
       if (seq !== this.seq) return;
       host.append(el);
     }
+  }
+
+  /** «Слушать» on a story block: the built-in voice reads its English text; a second tap stops it. */
+  private addListen(block: HTMLElement): void {
+    const text = [...block.querySelectorAll<HTMLElement>(".ew-mat-md")]
+      .flatMap((md) => md.innerText.split(/\n+/))
+      // Russian lines (attribution, notes) are not for the English voice.
+      .filter((line) => line.trim() && !/[а-яё]/i.test(line))
+      .join("\n");
+    if (!text) return;
+    const b = button("Слушать", () => {
+      const synth = window.speechSynthesis;
+      if (synth?.speaking) this.ctx.speak("");
+      else this.ctx.speak(text);
+    }, { cls: "ew-btn-ghost ew-mat-listen", icon: "volume-2", title: "Прослушать этот отрывок" });
+    block.prepend(b);
   }
 
   private async ruleBlock(course: CourseInfo, block: RuleBlock, seq: number): Promise<HTMLElement> {

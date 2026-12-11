@@ -1,5 +1,5 @@
 /*
- * English Words Trainer.
+ * English Trainer.
  * Only Obsidian's theme variables are used, so the pages follow any theme, light or dark.
  * Fallbacks after the comma are for themes that don't define a variable.
  */
@@ -3590,6 +3590,12 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+/* «Слушать» on a story block. */
+.ew-root .ew-mat-listen {
+  align-self: flex-end;
+  margin-bottom: -6px;
 }
 .ew-mat-rule-head {
   display: flex;
