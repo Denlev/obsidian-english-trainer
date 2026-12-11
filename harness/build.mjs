@@ -20,6 +20,13 @@ copyFileSync(here("./index.html"), here("./dist/index.html"));
 // by hand (book content is never in git). index.json lists the folders.
 const mat = here("./dist/materials");
 cpSync(here("./sample-course"), `${mat}/sample`, { recursive: true });
+// Free courses from the repo (courses/<id>/).
+const free = here("../courses");
+if (existsSync(free)) {
+  for (const d of readdirSync(free, { withFileTypes: true })) {
+    if (d.isDirectory() && existsSync(`${free}/${d.name}/course.json`)) cpSync(`${free}/${d.name}`, `${mat}/${d.name}`, { recursive: true });
+  }
+}
 const ids = readdirSync(mat, { withFileTypes: true }).filter((d) => d.isDirectory() && existsSync(`${mat}/${d.name}/course.json`)).map((d) => d.name);
 writeFileSync(`${mat}/index.json`, JSON.stringify(ids));
 console.log("harness built");
