@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="News in simple English: a newspaper and a microphone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e4f9c"/><stop offset="1" stop-color="#3aa0d8"/></linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <!-- newspaper -->
+  <g transform="rotate(-8 130 190)">
+    <rect x="45" y="70" width="170" height="225" rx="6" fill="#fdfdf8"/>
+    <rect x="60" y="88" width="140" height="22" rx="3" fill="#1e2a3a"/>
+    <rect x="60" y="122" width="62" height="52" rx="3" fill="#9cc7ea"/>
+    <path d="M132 126 H200 M132 140 H200 M132 154 H200 M132 168 H186 M60 188 H200 M60 202 H200 M60 216 H180 M60 236 H200 M60 250 H200 M60 264 H150" stroke="#b9bfc8" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- microphone with sound waves -->
+  <rect x="196" y="200" width="44" height="76" rx="22" fill="#ffcc4d" stroke="#1e2a3a" stroke-width="5"/>
+  <path d="M184 252 Q184 300 218 300 Q252 300 252 252" fill="none" stroke="#1e2a3a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M218 300 V330 M196 332 H240" stroke="#1e2a3a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M262 214 Q274 238 262 262 M276 202 Q294 238 276 274" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+</svg>

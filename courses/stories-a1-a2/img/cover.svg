@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Short stories: a tree under the sun and an open book">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3c"/><stop offset="0.6" stop-color="#ffd36b"/><stop offset="1" stop-color="#ffe9a8"/></linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#sky)"/>
+  <circle cx="200" cy="120" r="52" fill="#fff4c2"/>
+  <path d="M0 250 Q80 205 160 235 T300 220 V400 H0Z" fill="#d9822b"/>
+  <path d="M0 285 Q110 250 210 275 T300 265 V400 H0Z" fill="#b8641c"/>
+  <!-- acacia tree -->
+  <path d="M92 262 L98 178 L104 262Z" fill="#5a3517"/>
+  <path d="M97 196 L70 168 M99 190 L128 160" stroke="#5a3517" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="98" cy="158" rx="68" ry="20" fill="#4f6b2a"/>
+  <ellipse cx="70" cy="150" rx="34" ry="12" fill="#5f7f33"/>
+  <ellipse cx="128" cy="148" rx="36" ry="12" fill="#5f7f33"/>
+  <!-- open book (right: the level label sits bottom left) -->
+  <g transform="translate(190 300) scale(0.8) translate(-150 -320)">
+  <path d="M150 360 Q105 335 60 345 V285 Q105 275 150 300Z" fill="#fffaf0" stroke="#7a4a1d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 360 Q195 335 240 345 V285 Q195 275 150 300Z" fill="#fffaf0" stroke="#7a4a1d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M75 300 Q105 292 135 307 M75 315 Q105 307 135 322 M165 307 Q195 292 225 300 M165 322 Q195 307 225 315" stroke="#c9a77a" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

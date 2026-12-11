@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Everyday phrases: two speech bubbles and headphones">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#2fb5a6"/></linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#bg)"/>
+  <!-- English bubble -->
+  <path d="M40 40 H200 a18 18 0 0 1 18 18 V120 a18 18 0 0 1 -18 18 H92 L62 166 L68 138 H40 a18 18 0 0 1 -18 -18 V58 a18 18 0 0 1 18 -18Z" fill="#ffffff"/>
+  <text x="120" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#4b3bb8">Hi!</text>
+  <!-- Russian bubble -->
+  <path d="M100 170 H262 a18 18 0 0 1 18 18 V242 a18 18 0 0 1 -18 18 H240 L246 286 L214 260 H100 a18 18 0 0 1 -18 -18 V188 a18 18 0 0 1 18 -18Z" fill="#ffe066"/>
+  <text x="181" y="228" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#4a3a00">Привет!</text>
+  <!-- headphones (bottom right: the level label sits bottom left) -->
+  <g transform="translate(240 345) scale(0.8) translate(-140 -338)">
+    <path d="M96 362 V340 Q96 300 140 300 Q184 300 184 340 V362" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    <rect x="84" y="336" width="24" height="40" rx="10" fill="#ffffff"/>
+    <rect x="172" y="336" width="24" height="40" rx="10" fill="#ffffff"/>
+  </g>
+</svg>
