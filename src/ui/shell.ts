@@ -41,7 +41,7 @@ export class Shell {
     this.ctx = ctx;
     this.onPage = onPage;
     this.badge = h("span", { cls: "ew-tab-badge" });
-    const nav = h("nav", { cls: "ew-tabs", attr: { role: "tablist", "aria-label": "English Words" } });
+    const nav = h("nav", { cls: "ew-tabs", attr: { role: "tablist", "aria-label": "English Trainer" } });
     for (const tab of TABS) {
       const b = h("button", { cls: "ew-tab", attr: { type: "button", role: "tab", title: tab.label } }, [
         icon(tab.icon),

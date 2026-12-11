@@ -46,7 +46,7 @@ export class HomeView extends View {
     this.setContent(
       h("header", { cls: "ew-header ew-home-header" }, [
         h("div", {}, [
-          h("h2", { cls: "ew-title", text: "English Words" }),
+          h("h2", { cls: "ew-title", text: "English Trainer" }),
           h("p", { cls: "ew-subtitle", text: now.toLocaleDateString("ru-RU", { weekday: "long", day: "numeric", month: "long" }) }),
         ]),
         h("div", { cls: "ew-header-side" }, [

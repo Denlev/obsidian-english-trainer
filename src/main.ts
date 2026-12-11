@@ -32,7 +32,7 @@ class EnglishWordsView extends ItemView {
   }
 
   getDisplayText(): string {
-    return "English Words";
+    return "English Trainer";
   }
 
   getIcon(): string {
@@ -85,8 +85,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.loadVoices();
 
     this.registerView(VIEW_TYPE, (leaf) => new EnglishWordsView(leaf, this));
-    this.addRibbonIcon("languages", "English Words", () => this.open("home"));
-    this.addCommand({ id: "open-home", name: "Открыть English Words", callback: () => this.open("home") });
+    this.addRibbonIcon("languages", "English Trainer", () => this.open("home"));
+    this.addCommand({ id: "open-home", name: "Открыть English Trainer", callback: () => this.open("home") });
     this.addCommand({ id: "open-learn", name: "Новые слова", callback: () => this.open("learn") });
     this.addCommand({ id: "open-grammar", name: "Грамматика", callback: () => this.open("grammar") });
     this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
@@ -142,7 +142,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
       words ? `${words} ${plural(words, "слово", "слова", "слов")}` : "",
       grammar ? `${grammar} ${plural(grammar, "тему", "темы", "тем")} грамматики` : "",
     ].filter(Boolean);
-    this.notice(`English Words: пора повторить ${parts.join(" и ")}.`);
+    this.notice(`English Trainer: пора повторить ${parts.join(" и ")}.`);
     await this.saveNow();
   }
 
@@ -520,7 +520,7 @@ class TablePicker extends FuzzySuggestModal<TFile> {
     void this.app.vault.cachedRead(file).then((md) => {
       const n = parseStudyTable(md).length;
       if (n === 0) new Notice(`В «${file.basename}» не найдено таблицы слов. Нужна таблица с колонками Слово | Перевод | Объяснение | Пример | #.`);
-      else new Notice(`«${file.basename}»: ${n} слов добавлено в English Words.`);
+      else new Notice(`«${file.basename}»: ${n} слов добавлено в English Trainer.`);
       if (n > 0) this.onPick(file);
     });
   }
