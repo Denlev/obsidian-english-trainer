@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { defaultData, dayKey, streak } from "../src/data.ts";
 import { PACKS } from "../src/packs/index.ts";
-import { buildChoice, checkTyped, entryPools, findWordForm, translationLabel } from "../src/quiz.ts";
+import { buildChoice, checkTyped, entryExclude, entryLabel, entryPools, findWordForm, plainTranslation, translationLabel } from "../src/quiz.ts";
 import { isDue, Srs, wordStatus } from "../src/srs.ts";
 import { appendEntry, formatRow, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
 
@@ -84,8 +84,8 @@ test("dictionaries are complete and every word gets 4 distinct options", () => {
       assert.ok(w.translations.length > 0 && w.senses.length > 0 && w.examples.length > 0, `${pack.id}/${w.word}`);
       for (const ex of w.examples) assert.ok(ex.en && ex.ru, `${w.word}: example needs both languages`);
       const { preferred, fallback } = entryPools(w, pack.words, others);
-      const correct = translationLabel(w.translations);
-      const c = buildChoice(correct, preferred, fallback, w.translations);
+      const correct = entryLabel(w);
+      const c = buildChoice(correct, preferred, fallback, entryExclude(w));
       assert.equal(c.options.length, 4, w.word);
       assert.equal(new Set(c.options.map((o) => o.toLowerCase())).size, 4, w.word);
       assert.equal(c.options[c.correctIndex], correct);
@@ -235,4 +235,17 @@ test("a review stamped in the future (clock skew between devices) is still accep
   const card = srs.review(undefined, "good", ahead);
   const next = srs.review(card, "good", now);
   assert.ok(next.reps > card.reps);
+});
+
+test("A1–A2 answer options show one translation without brackets", () => {
+  const base = { senses: [], examples: [] };
+  const of = { ...base, word: "of", level: "A1" as const, translations: ["из (часть)", "чей (принадлежность)"] };
+  const rare = { ...base, word: "modest", level: "B2" as const, translations: ["скромный (о человеке)", "умеренный"] };
+  assert.equal(plainTranslation("в течение (срок)"), "в течение");
+  assert.equal(entryLabel(of), "из");
+  assert.equal(entryLabel(rare), translationLabel(rare.translations));
+  // Other meanings stay out of the distractors, with or without their brackets.
+  const c = buildChoice(entryLabel(of), ["чей", "из", "и", "к", "в"], [], entryExclude(of));
+  assert.ok(!c.options.includes("чей"));
+  assert.equal(c.options.filter((o) => o === "из").length, 1);
 });

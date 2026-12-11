@@ -2,7 +2,7 @@ import type { Ctx, PageIntent } from "../controller.ts";
 import { DAILY_MAX_QUESTIONS, loadDailyPlan, nextStep, stepCount } from "../daily.ts";
 import { openStep } from "./daily-choice.ts";
 import { today } from "../data.ts";
-import { buildChoice, entryPools, shuffle, translationLabel } from "../quiz.ts";
+import { buildChoice, entryExclude, entryLabel, entryPools, shuffle } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
 import { byLevels, LEVEL_INFO, LEVELS } from "../levels.ts";
 import { searchWords, type Found } from "../search.ts";
@@ -398,8 +398,7 @@ export class LearnView extends View {
   private makeItem(entry: WordEntry, pack: Pack): Item {
     const others = this.ctx.packs.filter((p) => p.id !== pack.id).flatMap((p) => p.words);
     const { preferred, fallback } = entryPools(entry, pack.words, others);
-    const correct = translationLabel(entry.translations);
-    const choice = buildChoice(correct, preferred, fallback, entry.translations);
+    const choice = buildChoice(entryLabel(entry), preferred, fallback, entryExclude(entry));
     return { entry, ...choice, chosen: null, added: false, revealed: false };
   }
 

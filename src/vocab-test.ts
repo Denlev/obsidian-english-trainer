@@ -1,4 +1,4 @@
-import { buildChoice, entryPools, shuffle, translationLabel, type Choice, type Rng } from "./quiz.ts";
+import { buildChoice, entryExclude, entryLabel, entryPools, shuffle, type Choice, type Rng } from "./quiz.ts";
 import { normalizeWord } from "./table.ts";
 import type { Pack, WordEntry } from "./types.ts";
 
@@ -23,7 +23,7 @@ export function vocabBands(packs: Pack[]): VocabBand[] {
   const seen = new Set<string>();
   const unique = (entries: WordEntry[]) => entries.filter((entry) => {
     const key = normalizeWord(entry.word);
-    if (!key || seen.has(key) || !translationLabel(entry.translations).trim()) return false;
+    if (!key || seen.has(key) || !entryLabel(entry).trim()) return false;
     seen.add(key);
     return true;
   });
@@ -48,7 +48,7 @@ export function sampleVocabQuestions(bands: VocabBand[], rng: Rng = Math.random)
     const sampled: { question: VocabQuestion; order: number }[] = [];
     for (const entry of shuffle(band.words, rng)) {
       const { preferred, fallback } = entryPools(entry, band.words, others);
-      const choice = buildChoice(translationLabel(entry.translations), preferred, fallback, entry.translations, 4, rng);
+      const choice = buildChoice(entryLabel(entry), preferred, fallback, entryExclude(entry), 4, rng);
       if (choice.options.length < 4) continue;
       // Jitter overlaps nearby bands while keeping the broad easy-to-hard progression.
       sampled.push({ question: { band, entry, ...choice }, order: index + rng() * 2 });

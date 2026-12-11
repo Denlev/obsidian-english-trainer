@@ -67,11 +67,32 @@ export function translationLabel(translations: string[], max = 2): string {
   return translations.slice(0, max).join(", ");
 }
 
+/** A translation without its note in brackets: «из (часть)» → «из». */
+export function plainTranslation(t: string): string {
+  return t.replace(/\s*\([^)]*\)/g, "").trim() || t;
+}
+
+/** A1–A2 words show one plain translation, so a beginner is not overloaded. */
+function isBasic(entry: WordEntry): boolean {
+  return entry.level === "A1" || entry.level === "A2";
+}
+
+/** Answer option text for a dictionary word. */
+export function entryLabel(entry: WordEntry): string {
+  return isBasic(entry) && entry.translations.length ? plainTranslation(entry.translations[0]) : translationLabel(entry.translations);
+}
+
+/** Texts a distractor must not match: the word's other meanings, with and without brackets. */
+export function entryExclude(entry: WordEntry): string[] {
+  return [...entry.translations, ...entry.translations.map(plainTranslation)];
+}
+
 /** Distractor pools for a dictionary word: same pack and part of speech first. */
 export function entryPools(entry: WordEntry, pack: WordEntry[], others: WordEntry[]): { preferred: string[]; fallback: string[] } {
   const key = normalizeWord(entry.word);
   const samePos = (e: WordEntry, pos?: Pos) => !pos || !e.pos || e.pos === pos;
-  const label = (e: WordEntry) => translationLabel(e.translations);
+  // For an A1–A2 word every option is one plain translation, so the answer can't be told by its form.
+  const label = isBasic(entry) ? (e: WordEntry) => plainTranslation(e.translations[0] ?? "") : entryLabel;
   const notSelf = (e: WordEntry) => normalizeWord(e.word) !== key;
   return {
     preferred: pack.filter((e) => notSelf(e) && samePos(e, entry.pos)).map(label),
