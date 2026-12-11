@@ -3592,8 +3592,8 @@
   gap: 10px;
 }
 
-/* «Слушать» on a story block. */
-.ew-root .ew-mat-listen {
+/* «Слушать» on a story block (dictation uses .ew-mat-listen). */
+.ew-root .ew-mat-read {
   align-self: flex-end;
   margin-bottom: -6px;
 }

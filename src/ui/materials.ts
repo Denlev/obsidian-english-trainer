@@ -307,7 +307,7 @@ export class MaterialsView extends View {
       const synth = window.speechSynthesis;
       if (synth?.speaking) this.ctx.speak("");
       else this.ctx.speak(text);
-    }, { cls: "ew-btn-ghost ew-mat-listen", icon: "volume-2", title: "Прослушать этот отрывок" });
+    }, { cls: "ew-btn-ghost ew-mat-read", icon: "volume-2", title: "Прослушать этот отрывок" });
     block.prepend(b);
   }
 
