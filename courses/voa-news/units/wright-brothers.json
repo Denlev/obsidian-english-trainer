@@ -1,0 +1,276 @@
+{
+  "id": "wright-brothers",
+  "number": "1",
+  "title": "Wilbur and Orville Wright: The First Airplane",
+  "kind": "story",
+  "ru": "Как братья Райт построили самолёт с двигателем и в 1903 году совершили первый в мире полёт.",
+  "glossary": [
+    {
+      "word": "glider",
+      "en": "a flying object similar to an airplane but without an engine",
+      "ru": "планёр"
+    },
+    {
+      "word": "inventor",
+      "en": "a person who makes something new for the first time",
+      "ru": "изобретатель"
+    },
+    {
+      "word": "experiment",
+      "en": "to try new things to see what happens",
+      "ru": "экспериментировать"
+    },
+    {
+      "word": "design",
+      "en": "to plan how something will look and work",
+      "ru": "проектировать"
+    },
+    {
+      "word": "engine",
+      "en": "a machine that makes power to move a vehicle",
+      "ru": "двигатель"
+    },
+    {
+      "word": "weigh",
+      "en": "to have a certain weight",
+      "ru": "весить"
+    },
+    {
+      "word": "flight",
+      "en": "the act of flying through the air",
+      "ru": "полёт"
+    },
+    {
+      "word": "demonstration",
+      "en": "a show of how something works",
+      "ru": "показательное выступление"
+    },
+    {
+      "word": "famous",
+      "en": "known by many people",
+      "ru": "знаменитый"
+    },
+    {
+      "word": "height",
+      "en": "how high something is",
+      "ru": "высота"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Братья Райт — американские изобретатели; они увлекались механикой и искали место для испытаний.",
+      "parts": [
+        {
+          "md": "Wilbur and Orville Wright are the American inventors who made a small engine-powered flying machine. They proved that flight without the aid of gas-filled balloons was possible.\n\nWilbur Wright was born in 1867 near Melville, Indiana. His brother Orville was born four years later in Dayton, Ohio.\n\nAs they grew up, the Wright brothers experimented with mechanical things. Later, the Wright brothers began to design their own flying machine. They used ideas they had developed from earlier experiments with a toy helicopter, kites, the printing machine and bicycles.\n\nSoon, they needed a place to test their ideas about flight. The best place with the best wind conditions seemed to be a piece of sandy land in North Carolina along the coast of the Atlantic Ocean. It was called Kill Devil Hill, near the town of Kitty Hawk."
+        }
+      ]
+    },
+    {
+      "ru": "После опытов с планёрами в 1903 году братья построили самолёт с бензиновым двигателем и взлетели на нём.",
+      "parts": [
+        {
+          "md": "The Wright brothers did many tests with gliders at Kitty Hawk. With these tests, they learned how to solve many problems.\n\nBy the autumn of 1903, Wilbur and Orville had designed and built an airplane powered by a gasoline engine. The plane had wings 12 meters across. It weighed about 340 kilograms, including the pilot.\n\nOn December 17th, 1903, they made the world's first flight in a machine that was heavier than air and powered by an engine. Orville flew the plane 36 meters. He was in the air for 12 seconds. The two brothers made three more flights that day.\n\nFour other men watched the Wright brothers' first flights. One of the men took pictures. Few newspapers, however, noted the event."
+        }
+      ]
+    },
+    {
+      "ru": "Слава пришла почти через пять лет; сегодня первый самолёт стоит в музее в Вашингтоне.",
+      "parts": [
+        {
+          "md": "It was almost five years before the Wright brothers became famous. In 1908, Wilbur went to France. He gave demonstration flights at heights of 90 meters. A French company agreed to begin making the Wright brothers' flying machine.\n\nOrville made successful flights in the United States at the time Wilbur was in France. The United States War Department agreed to buy a Wright brothers' plane. Wilbur and Orville suddenly became world heroes. But the brothers were not seeking fame. They returned to Dayton where they continued to improve their airplanes. They taught many others how to fly.\n\nWilbur Wright died of typhoid fever in 1912. Orville Wright continued designing and inventing until he died many years later, in 1948.\n\nToday, the Wright brothers' first airplane is in the Air and Space Museum in Washington, D.C. Visitors to the museum can look at the Wright brothers' small plane. Then they can walk to another area and see space vehicles and a rock collected from the moon. The world has changed a lot since Wilbur and Orville Wright began the modern age of flight over one hundred years ago.\n\n*Источник: [Wilbur and Orville Wright: The First Airplane](https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html), Marilyn Rice Christiano, adapted by John Russell, VOA Learning English, public domain (VOA).*\n\n[🎧 Слушать оригинал](https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "1.1",
+      "instruction": "Choose the correct answer.",
+      "ru": "Выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Where did the Wright brothers test their ideas about flight?",
+          "options": [
+            "In Dayton, Ohio",
+            "At Kitty Hawk, North Carolina",
+            "In France",
+            "In Washington, D.C."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What gave power to the airplane of 1903?",
+          "options": [
+            "A gasoline engine",
+            "A gas-filled balloon",
+            "The wind only",
+            "A toy helicopter"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "How long was Orville's first flight?",
+          "options": [
+            "12 seconds",
+            "36 seconds",
+            "12 minutes",
+            "36 minutes"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why did the brothers become world heroes?",
+          "options": [
+            "Many newspapers wrote about the first flight in 1903.",
+            "Wilbur gave demonstration flights in France, and the U.S. War Department agreed to buy a plane.",
+            "They won a prize at a museum.",
+            "They taught Orville to fly a balloon."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "instruction": "Fill each gap with a word from the box.",
+      "ru": "Вставьте в каждый пропуск слово из рамки.",
+      "box": [
+        "glider",
+        "engine",
+        "weighed",
+        "demonstration",
+        "famous",
+        "inventor"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "The brothers made many tests with a ___ at Kitty Hawk.",
+          "answers": [
+            [
+              "glider"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The plane had a gasoline ___.",
+          "answers": [
+            [
+              "engine"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The first plane was light: it ___ about 340 kilograms.",
+          "answers": [
+            [
+              "weighed"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "In 1908 Wilbur gave a ___ flight in France.",
+          "answers": [
+            [
+              "demonstration"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "After 1908 the brothers were ___ all over the world.",
+          "answers": [
+            [
+              "famous"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "glider",
+            "inventor",
+            "experiment",
+            "height",
+            "design"
+          ],
+          "right": [
+            "how high something is",
+            "a flying object without an engine",
+            "a person who makes something new for the first time",
+            "to plan how something will look and work",
+            "to try new things to see what happens"
+          ],
+          "answer": [
+            1,
+            2,
+            4,
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "instruction": "Answer the questions with a short sentence.",
+      "ru": "Ответьте на вопросы коротким предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "When did the brothers make the first flight in a heavier-than-air machine with an engine?",
+          "answers": [
+            "December 17th, 1903",
+            "On December 17th, 1903",
+            "December 17, 1903",
+            "They made it on December 17th, 1903."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Who flew the plane on that day?",
+          "answers": [
+            "Orville",
+            "Orville Wright",
+            "Orville flew the plane."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Where is the first Wright airplane today?",
+          "answers": [
+            "In the Air and Space Museum in Washington, D.C.",
+            "In the Air and Space Museum",
+            "In a museum in Washington, D.C."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Обсудите или напишите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Would you like to fly in the very first airplane? Why or why not?",
+          "sample": "I would not like to fly in it. It was very small, and the flight lasted only twelve seconds."
+        }
+      ]
+    }
+  ]
+}

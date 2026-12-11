@@ -1,0 +1,103 @@
+{
+  "id": "voa-news",
+  "title": "VOA Learning English: статьи",
+  "subtitle": "News, science and culture in simple English",
+  "description": "Десять статей и радиорассказов VOA Learning English о науке, истории, языке и учёбе. Текст разбит на части с кратким пересказом по-русски, к каждой статье — глоссарий и упражнения. Тексты в общественном достоянии.",
+  "level": "A2–B1",
+  "sections": [
+    {
+      "title": "Science & inventions",
+      "ru": "Наука и изобретения",
+      "units": [
+        {
+          "id": "wright-brothers",
+          "number": "1",
+          "title": "Wilbur and Orville Wright: The First Airplane",
+          "ru": "Первый в мире полёт на самолёте с двигателем",
+          "ready": true
+        },
+        {
+          "id": "robert-goddard",
+          "number": "2",
+          "title": "American Inventors: Rocket Scientist Robert Goddard",
+          "ru": "Отец современных ракет",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "Places & history",
+      "ru": "Места и история",
+      "units": [
+        {
+          "id": "yellowstone",
+          "number": "3",
+          "title": "Yellowstone: The World’s First National Park",
+          "ru": "Гейзеры, каньон и дикие бизоны",
+          "ready": true
+        },
+        {
+          "id": "gettysburg",
+          "number": "4",
+          "title": "American Places – Gettysburg, Pennsylvania",
+          "ru": "Битва и речь Линкольна",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "Words & expressions",
+      "ru": "Слова и выражения",
+      "units": [
+        {
+          "id": "watching-grass-grow",
+          "number": "5",
+          "title": "‘Watching the Grass Grow’ Is Not Fun",
+          "ru": "Выражения «смотреть, как растёт трава»",
+          "ready": true
+        },
+        {
+          "id": "green-expressions",
+          "number": "6",
+          "title": "Green Means Spring and Other Things",
+          "ru": "Выражения со словом green",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "Learning English",
+      "ru": "Учим английский",
+      "units": [
+        {
+          "id": "write-good-email",
+          "number": "7",
+          "title": "How to Write a Good Email",
+          "ru": "Четыре части делового письма",
+          "ready": true
+        },
+        {
+          "id": "ask-questions",
+          "number": "8",
+          "title": "Learning How to Ask Questions",
+          "ru": "Вопросы и критическое мышление",
+          "ready": true
+        },
+        {
+          "id": "images-vocabulary",
+          "number": "9",
+          "title": "Images Can Help You Retain Vocabulary",
+          "ru": "Картинки и мнемоника для слов",
+          "ready": true
+        },
+        {
+          "id": "memory-palace",
+          "number": "10",
+          "title": "Make a Memory Palace to Improve Your English",
+          "ru": "Дворец памяти и ингредиенты пиццы",
+          "ready": true
+        }
+      ]
+    }
+  ]
+}

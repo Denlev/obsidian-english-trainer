@@ -1,0 +1,277 @@
+{
+  "id": "yellowstone",
+  "number": "3",
+  "title": "Yellowstone: The World’s First National Park",
+  "kind": "story",
+  "ru": "Йеллоустон — первый в мире национальный парк: гейзеры, каньон, вулкан под землёй и самое большое стадо диких бизонов.",
+  "glossary": [
+    {
+      "word": "geothermal",
+      "en": "describing geological or volcanic activity that is the result of underground heat",
+      "ru": "геотермальный"
+    },
+    {
+      "word": "geyser",
+      "en": "a hot spring that shoots boiling water high into the air",
+      "ru": "гейзер"
+    },
+    {
+      "word": "plateau",
+      "en": "an area of land that is flat at the top and higher than surrounding land",
+      "ru": "плато"
+    },
+    {
+      "word": "national park",
+      "en": "a large area of land that the government keeps safe for nature",
+      "ru": "национальный парк"
+    },
+    {
+      "word": "volcano",
+      "en": "a mountain that can shoot out hot liquid rock",
+      "ru": "вулкан"
+    },
+    {
+      "word": "erupt",
+      "en": "to shoot out suddenly, like a geyser or a volcano",
+      "ru": "извергаться"
+    },
+    {
+      "word": "canyon",
+      "en": "a deep, narrow valley with steep sides",
+      "ru": "каньон"
+    },
+    {
+      "word": "pressure",
+      "en": "a strong force that pushes on something",
+      "ru": "давление"
+    },
+    {
+      "word": "wildlife",
+      "en": "wild animals and plants",
+      "ru": "дикая природа, дикие животные"
+    },
+    {
+      "word": "bison",
+      "en": "a large wild animal like a cow, with a big head",
+      "ru": "бизон"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Йеллоустон основан в 1872 году; он стоит на древнем супервулкане, и под ним находится озеро горячей породы.",
+      "parts": [
+        {
+          "md": "Yellowstone National Park in the western United States was the world’s first national park.\n\nEstablished in 1872, it is famous for its geothermal activity and wild animals. It includes beautiful mountains, deep canyons, lakes and rivers.\n\nYellowstone is still one of the largest national parks in the U.S. It takes up almost 9,000 square kilometers. Most of the park lies within the western state of Wyoming.\n\nThe park is unusual because of what lies underneath it. It sits on top of an ancient super volcano, known as the Yellowstone Caldera. The caldera remains an active volcano.\n\nA lake of hot liquid rock is about six kilometers under the park. Experts say this lake is under huge amounts of pressure. The pressure and heat cause geysers to shoot hot water out of the ground and mud to boil at Yellowstone."
+        }
+      ]
+    },
+    {
+      "ru": "В парке больше 300 гейзеров; зимой холодно, а в каньоне течёт река с высоким водопадом.",
+      "parts": [
+        {
+          "md": "The park is home to more than 300 geysers. There are more geysers and hot springs in Yellowstone than any other place on Earth. “Old Faithful” is the name of the park’s most famous geyser because it erupts about every 90 minutes.\n\nYellowstone is on a high plateau with an average height of 2,400 meters above sea level. This makes the weather very cold in winter, with January temperatures averaging between -18 degrees and -7 degrees Celsius. However, some areas of the park remain open to visitors throughout the year.\n\nYellowstone Canyon is about 365 meters deep. The Yellowstone River runs through it and drops 93 meters in the Lower Falls. Visitors can walk on a path that brings them very close to the top of the falls. There, they can see and hear the powerful falls.\n\nIn summer of 1988, forest fires burned large areas of the park. Most of those areas are now covered with plants and young trees."
+        }
+      ]
+    },
+    {
+      "ru": "В парке живёт самая большая группа диких животных на юге США, а бизонов — больше всего в мире.",
+      "parts": [
+        {
+          "md": "Yellowstone is home to the largest group of wild animals in the lower 48 United States. These include bison, grizzly bear, elk, deer, moose, fox, beaver, coyote and wolves. In 2024, park officials estimated the bison population to be about 4,500 animals. That makes it the largest group of wild bison in the world.\n\nThere is still a wild west in America…and its name is Yellowstone.\n\n*Источник: [Yellowstone: The World’s First National Park](https://learningenglish.voanews.com/a/yellowstone-the-world-s-first-national-park/7974034.html), Andrew Smith, VOA Learning English, public domain (VOA).*\n\n[🎧 Слушать оригинал](https://learningenglish.voanews.com/a/yellowstone-the-world-s-first-national-park/7974034.html)"
+        }
+      ],
+      "title": "Home to wildlife"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3.1",
+      "instruction": "Choose the correct answer.",
+      "ru": "Выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "When was Yellowstone established?",
+          "options": [
+            "1872",
+            "1903",
+            "1988",
+            "2024"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "In which state does most of the park lie?",
+          "options": [
+            "Wyoming",
+            "Texas",
+            "Alaska",
+            "Florida"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why are there geysers in Yellowstone?",
+          "options": [
+            "Because of the heat and pressure under the park",
+            "Because of the rain",
+            "Because of forest fires",
+            "Because the park is very big"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "How often does Old Faithful erupt?",
+          "options": [
+            "About every 90 minutes",
+            "Every day",
+            "Once a year",
+            "Every 9 hours"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "instruction": "Fill each gap with a word from the box.",
+      "ru": "Вставьте в каждый пропуск слово из рамки.",
+      "box": [
+        "geysers",
+        "plateau",
+        "canyon",
+        "erupts",
+        "wildlife",
+        "pressure"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Yellowstone has more than 300 ___.",
+          "answers": [
+            [
+              "geysers"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The park is on a high ___, so winters are very cold.",
+          "answers": [
+            [
+              "plateau"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Yellowstone River runs through a deep ___.",
+          "answers": [
+            [
+              "canyon"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Old Faithful ___ about every 90 minutes.",
+          "answers": [
+            [
+              "erupts"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Bears, wolves and bison are examples of ___.",
+          "answers": [
+            [
+              "wildlife"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "geothermal",
+            "volcano",
+            "bison",
+            "national park",
+            "pressure"
+          ],
+          "right": [
+            "a large wild animal like a cow, with a big head",
+            "a large area of land that the government keeps safe for nature",
+            "a strong force that pushes on something",
+            "a mountain that can shoot out hot liquid rock",
+            "connected with heat from under the ground"
+          ],
+          "answer": [
+            4,
+            3,
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "instruction": "Answer the questions with a short sentence.",
+      "ru": "Ответьте на вопросы коротким предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What is the name of the most famous geyser in the park?",
+          "answers": [
+            "Old Faithful",
+            "It is Old Faithful."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "How deep is Yellowstone Canyon?",
+          "answers": [
+            "About 365 meters",
+            "365 meters",
+            "It is about 365 meters deep.",
+            "365 metres"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "How many wild bison did park officials estimate in 2024?",
+          "answers": [
+            "About 4,500",
+            "4,500",
+            "About 4,500 animals",
+            "About 4500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Обсудите или напишите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Would you like to visit Yellowstone? What would you like to see there?",
+          "sample": "Yes, I would. I would like to see Old Faithful and the wild bison."
+        }
+      ]
+    }
+  ]
+}

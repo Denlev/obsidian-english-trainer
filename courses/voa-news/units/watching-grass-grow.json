@@ -1,0 +1,274 @@
+{
+  "id": "watching-grass-grow",
+  "number": "5",
+  "title": "‘Watching the Grass Grow’ Is Not Fun",
+  "kind": "story",
+  "ru": "Откуда взялись выражения «like watching grass grow» (очень скучно) и «don't let the grass grow under your feet» (не сидеть без дела).",
+  "glossary": [
+    {
+      "word": "bud",
+      "en": "the beginning of a flower or a leaf on the branch of a plant",
+      "ru": "почка, бутон"
+    },
+    {
+      "word": "shoot",
+      "en": "new plant growth, especially from seeds or close to the ground",
+      "ru": "росток, побег"
+    },
+    {
+      "word": "bloom",
+      "en": "to open, as a flower does",
+      "ru": "цвести"
+    },
+    {
+      "word": "renewal",
+      "en": "a time when something starts again",
+      "ru": "обновление"
+    },
+    {
+      "word": "noticeable",
+      "en": "easy to see",
+      "ru": "заметный"
+    },
+    {
+      "word": "boring",
+      "en": "not interesting",
+      "ru": "скучный"
+    },
+    {
+      "word": "tedious",
+      "en": "tiresome because it takes a long time and is repetitive",
+      "ru": "нудный, утомительный"
+    },
+    {
+      "word": "expression",
+      "en": "a group of words with a special meaning",
+      "ru": "выражение"
+    },
+    {
+      "word": "on-the-go",
+      "en": "having much energy and movement",
+      "ru": "всегда в движении"
+    },
+    {
+      "word": "non-stop",
+      "en": "without stopping",
+      "ru": "без остановки"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Весной растения оживают, но смотреть, как растёт трава, — скучно; отсюда и выражение.",
+      "parts": [
+        {
+          "md": "Springtime is a time of renewal and growth. Many plants end their long winter sleep and form new buds and shoots. Beautiful flowers will soon be showing their bright colors. And the grass will grow thicker and greener again.\n\nSome flowers bloom in a very noticeable way but that is not the case with grass. Imagine you are sitting in a grassy field. And you have only one job – to watch the grass grow. That does not sound very interesting. In fact, it sounds really boring.\n\nThat idea is what gives us the expression “like watching grass grow.” We use this expression to describe an experience that is uninteresting. Another good word to describe it is tedious."
+        }
+      ]
+    },
+    {
+      "ru": "Примеры: скучная двухчасовая речь и долгие спортивные матчи.",
+      "parts": [
+        {
+          "md": "We use this expression in many situations. Here are some examples:\n\nAfter the politician won his campaign, he gave a two-hour long acceptance speech. Two hours! It was as much fun as watching grass grow.\n\nI really don’t like watching long sports games. It’s like watching grass grow."
+        }
+      ]
+    },
+    {
+      "ru": "Про активного человека говорят, что он не даёт траве расти у себя под ногами.",
+      "parts": [
+        {
+          "md": "Now, grass grows on the ground all the time. And usually, we don’t give it much thought. If you stand in one place for a long time, the grass will continue to grow under your feet.\n\nFor people who are always active, always moving, always on-the-go, we can say they don't let grass grow under their feet. We can also say beneath their feet. And sometimes we use this expression as a command.\n\nHere are some examples:\n\nDon’t let the grass grow beneath your feet. Get back to work.\n\nShe certainly doesn’t let the grass grow under her feet. She’s been traveling non-stop for over a year.\n\n*Источник: [‘Watching the Grass Grow’ Is Not Fun](https://learningenglish.voanews.com/a/watching-the-grass-grow-is-not-fun/8003108.html), Anna Matteo, VOA Learning English (Words and Their Stories), public domain (VOA). Adapted.*\n\n[🎧 Слушать оригинал](https://learningenglish.voanews.com/a/watching-the-grass-grow-is-not-fun/8003108.html)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "5.1",
+      "instruction": "Choose the correct answer.",
+      "ru": "Выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "What does “like watching grass grow” describe?",
+          "options": [
+            "Something very boring",
+            "Something very fast",
+            "Something beautiful",
+            "Something dangerous"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Which word means almost the same as “boring” in the story?",
+          "options": [
+            "tedious",
+            "active",
+            "colorful",
+            "loud"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "“She doesn't let the grass grow under her feet.” What does this mean?",
+          "options": [
+            "She is always active and does not waste time.",
+            "She likes to stand in one place.",
+            "She works in a garden.",
+            "She is very tired."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "In which season does the story begin?",
+          "options": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Winter"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "instruction": "Fill each gap with a word from the box.",
+      "ru": "Вставьте в каждый пропуск слово из рамки.",
+      "box": [
+        "bloom",
+        "tedious",
+        "non-stop",
+        "on-the-go",
+        "expression",
+        "bud"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "In spring, flowers ___ and the grass grows thicker.",
+          "answers": [
+            [
+              "bloom"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "A two-hour speech can be very ___.",
+          "answers": [
+            [
+              "tedious"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She has been traveling ___ for over a year.",
+          "answers": [
+            [
+              "non-stop"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "He is always busy and moving: he is really ___.",
+          "answers": [
+            [
+              "on-the-go",
+              "on the go"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“Like watching grass grow” is an English ___.",
+          "answers": [
+            [
+              "expression"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "bud",
+            "shoot",
+            "bloom",
+            "noticeable",
+            "tedious"
+          ],
+          "right": [
+            "to open, as a flower does",
+            "easy to see",
+            "the beginning of a flower or a leaf",
+            "new plant growth",
+            "boring because it takes a long time"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "instruction": "Correct the sentence.",
+      "ru": "Исправьте предложение.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Watching grass grow is very exciting.",
+          "answers": [
+            "Watching grass grow is very boring.",
+            "Watching grass grow is boring.",
+            "Watching grass grow is not exciting."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "People who don't let the grass grow under their feet are lazy.",
+          "answers": [
+            "People who don't let the grass grow under their feet are always active.",
+            "They are always active.",
+            "They are active."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Use the expression: “I really don't like watching long sports games.” Begin: “Watching long sports games is …”",
+          "answers": [
+            "Watching long sports games is like watching grass grow."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Обсудите или напишите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "What is “like watching grass grow” for you? Write one or two sentences.",
+          "sample": "For me, waiting in a long line is like watching grass grow."
+        }
+      ]
+    }
+  ]
+}

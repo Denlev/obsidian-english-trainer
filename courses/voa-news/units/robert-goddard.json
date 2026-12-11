@@ -1,0 +1,272 @@
+{
+  "id": "robert-goddard",
+  "number": "2",
+  "title": "American Inventors: Rocket Scientist Robert Goddard",
+  "kind": "story",
+  "ru": "Роберт Годдард — отец современной ракетной техники: в 1926 году он запустил первую в мире ракету на жидком топливе.",
+  "glossary": [
+    {
+      "word": "mission",
+      "en": "a flight into space aimed at reaching a goal",
+      "ru": "полёт с заданием, миссия"
+    },
+    {
+      "word": "propulsion",
+      "en": "a force that pushes something forward",
+      "ru": "тяга, движущая сила"
+    },
+    {
+      "word": "rocket",
+      "en": "a tube-shaped vehicle that flies into the air or space",
+      "ru": "ракета"
+    },
+    {
+      "word": "fuel",
+      "en": "a material that is burned to make power",
+      "ru": "топливо"
+    },
+    {
+      "word": "liquid",
+      "en": "something that flows, like water",
+      "ru": "жидкость"
+    },
+    {
+      "word": "launch",
+      "en": "to send something up into the air or space",
+      "ru": "запускать"
+    },
+    {
+      "word": "atmosphere",
+      "en": "the layer of air around the Earth",
+      "ru": "атмосфера"
+    },
+    {
+      "word": "prove",
+      "en": "to show that something is true",
+      "ru": "доказывать"
+    },
+    {
+      "word": "dispute",
+      "en": "a big argument about something",
+      "ru": "спор"
+    },
+    {
+      "word": "foolish",
+      "en": "not wise; silly",
+      "ru": "глупый, неразумный"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "В начале XX века полёты в космос казались мечтой, а Годдард сделал многие из этих мечтаний реальностью.",
+      "parts": [
+        {
+          "md": "Today rocket launches and space missions are common. But in the early 1900s, space travel seemed like a dream.\n\nOne of the most influential people in the field of rocket science was American Robert Goddard.\n\nThe American space agency NASA describes Goddard as “the father of modern rocket propulsion.”\n\nRobert Goddard once said that \"the dream of yesterday is the hope of today and the reality of tomorrow.\" His scientific work gave hope to many dreams about space travel. He turned some of those dreams into reality."
+        }
+      ]
+    },
+    {
+      "ru": "Он испытывал ракетные двигатели; в 1926 году запустил первую ракету на жидком топливе.",
+      "parts": [
+        {
+          "md": "More than one hundred years ago, Goddard carried out studies and tests of rocket engines.\n\nHe developed and flew many rockets that got their power from solid fuels: chemicals that formed a hard substance. In 1925, he made and tested the first rocket engine using a soft chemical fuel. The next year, he successfully launched the world's first liquid-fuel rocket.\n\nMany historians consider liquid-fuel rocket flight to be as important as the first airplane flight by the American brothers Orville and Wilbur Wright.\n\nGoddard's work proved that machines could travel outside of Earth's atmosphere and into space."
+        }
+      ]
+    },
+    {
+      "ru": "Смитсоновский институт помогал его работе; идея полёта на Луну тогда казалась многим глупой.",
+      "parts": [
+        {
+          "md": "During his early research, he received money and support from the U.S. Smithsonian Institution. The Smithsonian published several reports about his efforts.\n\nOne publication, called “A Method of Reaching Extreme Altitudes,” wrote about his search for ways to send weather recording instruments higher than balloons could fly. It described how he developed the mathematical theories for rocket flight.\n\nIn that report, Goddard also suggested the possibility of a rocket someday reaching the moon. At the time, there was a big dispute in the press about this claim. Many people thought he was foolish for suggesting something that seemed so impossible.\n\nMany of Goddard’s ideas are still used in rocket development. So, in a way, every rocket that flies today could be considered a Goddard rocket.\n\n*Источник: [American Inventors: Rocket Scientist Robert Goddard](https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html), Shirley Griffith, adapted by Bryan Lynn, VOA Learning English, public domain (VOA).*\n\n[🎧 Слушать оригинал](https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2.1",
+      "instruction": "Choose the correct answer.",
+      "ru": "Выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "What does NASA call Goddard?",
+          "options": [
+            "The first man on the Moon",
+            "The father of modern rocket propulsion",
+            "The first airplane pilot",
+            "A teacher at the Smithsonian"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What did Goddard launch in 1926?",
+          "options": [
+            "The world's first liquid-fuel rocket",
+            "The first airplane",
+            "The first satellite",
+            "The first weather balloon"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Who gave Goddard money for his early research?",
+          "options": [
+            "The U.S. Smithsonian Institution",
+            "NASA",
+            "The Wright brothers",
+            "The newspapers"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why did many people think Goddard was foolish?",
+          "options": [
+            "He wanted to send balloons higher.",
+            "He said a rocket could someday reach the Moon.",
+            "He used soft fuel.",
+            "He did not write reports."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "instruction": "Fill each gap with a word from the box.",
+      "ru": "Вставьте в каждый пропуск слово из рамки.",
+      "box": [
+        "fuel",
+        "prove",
+        "launch",
+        "atmosphere",
+        "mission",
+        "dispute"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Rockets need ___ to fly.",
+          "answers": [
+            [
+              "fuel"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Goddard wanted to ___ that machines could travel into space.",
+          "answers": [
+            [
+              "prove"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The company will ___ a new rocket next week.",
+          "answers": [
+            [
+              "launch"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Earth's ___ is the layer of air around our planet.",
+          "answers": [
+            [
+              "atmosphere"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The space ___ to Mars took many years to prepare.",
+          "answers": [
+            [
+              "mission"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "fuel",
+            "liquid",
+            "launch",
+            "foolish",
+            "dispute"
+          ],
+          "right": [
+            "something that flows, like water",
+            "not wise; silly",
+            "a big argument about something",
+            "to send something up into the air or space",
+            "a material that is burned to make power"
+          ],
+          "answer": [
+            4,
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "instruction": "Answer the questions with a short sentence.",
+      "ru": "Ответьте на вопросы коротким предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Complete Goddard's words: “The dream of yesterday is the hope of today and the ___ of tomorrow.”",
+          "answers": [
+            "reality"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What was the title of the report in which Goddard wrote about reaching the Moon?",
+          "answers": [
+            "A Method of Reaching Extreme Altitudes",
+            "“A Method of Reaching Extreme Altitudes”"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "How long ago did Goddard carry out his first tests of rocket engines?",
+          "answers": [
+            "More than one hundred years ago",
+            "More than 100 years ago",
+            "Over one hundred years ago"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Обсудите или напишите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Do you think space travel is important? Why or why not?",
+          "sample": "I think it is important because we can learn many new things about our planet and about space."
+        }
+      ]
+    }
+  ]
+}
