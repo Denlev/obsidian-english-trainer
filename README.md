@@ -46,3 +46,7 @@ Copy `main.js`, `manifest.json` and `styles.css` to `<vault>/.obsidian/plugins/e
 - Phrasal verbs: the list follows the idea of the PHaVE List (Garnier & Schmitt, 2015: the most frequent phrasal verbs and their main senses); the entries in `data/phrasal/*.txt` were written for this project, levels are the author's estimate in the style of the English Vocabulary Profile. `npm run phrasal` builds `data/packs/phrasal-*.json`.
 - Dictionary entries in `data/packs/` (translations, definitions, examples) were written for this project and are checked by `npm run validate`.
 - Grammar topic list: based on the CEFR-J Grammar Profile Version 20180315 (Tono Laboratory, Tokyo University of Foreign Studies), retrieved from http://www.cefr-j.org/download.html via [olp-en-cefrj](https://github.com/openlanguageprofiles/olp-en-cefrj); free for research and commercial use with citation. Its levels also draw on the British Council / EAQUALS Core Inventory and the English Grammar Profile columns of that file. Articles and exercises in `data/grammar/` were written for this project and are checked by `npm run validate:grammar`.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). Third-party data keeps its own terms, listed above and in each `courses/<id>/SOURCES.md` (CC BY, CC BY-SA, public domain; the Oxford 3000/5000 list is © Oxford University Press). Books used privately in `materials/` are never part of this repository.

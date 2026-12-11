@@ -19,7 +19,7 @@
     "validate:course": "node --experimental-strip-types scripts/validate-course.ts",
     "phrasal": "node scripts/build-phrasal.mjs"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "devDependencies": {
     "@types/node": "^24.0.0",
     "esbuild": "^0.28.2",
