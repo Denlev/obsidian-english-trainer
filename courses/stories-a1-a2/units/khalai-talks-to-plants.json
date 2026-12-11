@@ -1,0 +1,247 @@
+{
+  "id": "khalai-talks-to-plants",
+  "number": "5",
+  "title": "Khalai talks to plants",
+  "kind": "story",
+  "ru": "Семилетняя Халай разговаривает с деревьями, травой и цветами по дороге в школу и домой.",
+  "glossary": [
+    {
+      "word": "ripe",
+      "en": "ready to eat",
+      "ru": "спелый"
+    },
+    {
+      "word": "grass",
+      "en": "a green plant that covers the ground",
+      "ru": "трава"
+    },
+    {
+      "word": "bloom",
+      "en": "to open and show flowers",
+      "ru": "цвести"
+    },
+    {
+      "word": "branch",
+      "en": "an arm of a tree",
+      "ru": "ветка"
+    },
+    {
+      "word": "shade",
+      "en": "a cool place out of the sun",
+      "ru": "тень"
+    },
+    {
+      "word": "hedge",
+      "en": "a row of bushes that makes a wall",
+      "ru": "живая изгородь"
+    },
+    {
+      "word": "compound",
+      "en": "the open ground around school buildings",
+      "ru": "территория, двор"
+    },
+    {
+      "word": "return",
+      "en": "to come back",
+      "ru": "возвращаться"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Халай семь лет; она просит апельсиновое дерево, траву и цветы расти и цвести.",
+      "parts": [
+        {
+          "md": "This is Khalai. She is seven years old. Her name means ‘the good one’ in her language, Lubukusu.\n\nKhalai wakes up and talks to the orange tree. “Please orange tree, grow big and give us lots of *ripe* oranges.”\n\nKhalai walks to school. On the way she talks to the *grass*. “Please grass, grow greener and don’t dry up.”\n\nKhalai passes wild flowers. “Please flowers, keep *blooming* so I can put you in my hair.”"
+        }
+      ]
+    },
+    {
+      "ru": "В школе она говорит с деревом и с живой изгородью, а дома навещает апельсиновое дерево, но апельсины ещё зелёные.",
+      "parts": [
+        {
+          "md": "At school, Khalai talks to the tree in the middle of the *compound*. “Please tree, put out big *branches* so we can read under your *shade*.”\n\nKhalai talks to the *hedge* around her school. “Please grow strong and stop bad people from coming in.”\n\nWhen Khalai *returns* home from school, she visits the orange tree. “Are your oranges ripe yet?” asks Khalai.\n\n“The oranges are still green,” sighs Khalai. “I will see you tomorrow orange tree,” says Khalai. “Perhaps then you will have a ripe orange for me!”"
+        },
+        {
+          "md": "*Источник: [Khalai talks to plants](https://storybooksafricanlanguages.net/stories/en/0089/), Ursula Nafula (African Storybook), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0089/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "5.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "How old is Khalai?",
+          "options": [
+            "Five",
+            "Seven",
+            "Nine"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does Khalai ask the orange tree to do?",
+          "options": [
+            "To give her flowers",
+            "To grow big and give ripe oranges",
+            "To give shade"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Why does Khalai want the school tree to put out big branches?",
+          "options": [
+            "So the children can read under its shade",
+            "So the birds can sit on it",
+            "So the school looks nice"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Are the oranges ripe at the end of the story?",
+          "options": [
+            "Yes, they are.",
+            "No, they are still green.",
+            "Khalai does not know."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "grass",
+        "blooming",
+        "shade",
+        "hedge",
+        "returns"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "On the way to school Khalai talks to the ___.",
+          "answers": [
+            [
+              "grass"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“Please flowers, keep ___ so I can put you in my hair.”",
+          "answers": [
+            [
+              "blooming"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The children can read in the ___ of the big tree.",
+          "answers": [
+            [
+              "shade"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The ___ around the school stops bad people from coming in.",
+          "answers": [
+            [
+              "hedge"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "When Khalai ___ from school, she visits the orange tree.",
+          "answers": [
+            [
+              "returns"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "ripe",
+            "grass",
+            "branch",
+            "shade",
+            "hedge"
+          ],
+          "right": [
+            "a green plant that covers the ground",
+            "a cool place out of the sun",
+            "ready to eat",
+            "an arm of a tree",
+            "a row of bushes that makes a wall"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What does Khalai’s name mean? Write a short answer.",
+          "answers": [
+            "The good one",
+            "It means the good one",
+            "It means ‘the good one’",
+            "‘the good one’"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Who does Khalai talk to when she wakes up? Write a short answer.",
+          "answers": [
+            "The orange tree",
+            "She talks to the orange tree",
+            "To the orange tree"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Do you ever talk to plants or animals? What do you say to them?",
+          "sample": "I talk to my cat. I say, “Good morning! Are you hungry?”"
+        }
+      ]
+    }
+  ]
+}

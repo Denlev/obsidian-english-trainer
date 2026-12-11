@@ -1,0 +1,274 @@
+{
+  "id": "a-tiny-seed",
+  "number": "15",
+  "title": "A Tiny Seed: The Story of Wangari Maathai",
+  "kind": "story",
+  "ru": "Реальная история кенийки Вангари Маатай: от девочки в поле до получения Нобелевской премии мира за посаженные деревья.",
+  "glossary": [
+    {
+      "word": "soil",
+      "en": "the earth in which plants grow",
+      "ru": "почва"
+    },
+    {
+      "word": "seed",
+      "en": "a small thing from which a plant grows",
+      "ru": "семя"
+    },
+    {
+      "word": "persuade",
+      "en": "to make someone agree to do something",
+      "ru": "уговорить"
+    },
+    {
+      "word": "invite",
+      "en": "to ask someone to come or to do something",
+      "ru": "пригласить"
+    },
+    {
+      "word": "university",
+      "en": "a place where people study after school",
+      "ru": "университет"
+    },
+    {
+      "word": "realise",
+      "en": "to understand something suddenly",
+      "ru": "осознать"
+    },
+    {
+      "word": "forest",
+      "en": "a large area full of trees",
+      "ru": "лес"
+    },
+    {
+      "word": "powerful",
+      "en": "having great strength or influence",
+      "ru": "сильный, влиятельный"
+    },
+    {
+      "word": "spread",
+      "en": "to reach more and more places",
+      "ru": "распространяться"
+    },
+    {
+      "word": "prize",
+      "en": "a reward for doing something very well",
+      "ru": "премия, приз"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Маленькая Вангари работает с мамой в поле, любит землю и ждёт, когда сможет пойти в школу.",
+      "parts": [
+        {
+          "md": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari.\n\nWangari loved being outside. In her family’s food garden she broke up the *soil* with her machete. She pressed tiny *seeds* into the warm earth.\n\nHer favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went."
+        }
+      ]
+    },
+    {
+      "ru": "Брат уговаривает родителей отпустить её в школу; Вангари учится так хорошо, что едет учиться в США.",
+      "parts": [
+        {
+          "md": "Wangari was a clever child and couldn’t wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother *persuaded* her parents to let her go to school.\n\nShe liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was *invited* to study in the United States of America. Wangari was excited! She wanted to know more about the world.\n\nAt the American *university* Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan *forests*.\n\nThe more she learnt, the more she *realised* that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home."
+        }
+      ]
+    },
+    {
+      "ru": "Вернувшись, она видит, что страна изменилась, и учит женщин сажать деревья.",
+      "parts": [
+        {
+          "md": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry.\n\nWangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel *powerful* and strong."
+        }
+      ]
+    },
+    {
+      "ru": "Деревья вырастают в леса, а Вангари получает Нобелевскую премию мира.",
+      "parts": [
+        {
+          "md": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari’s message *spread* across Africa. Today, millions of trees have grown from Wangari’s seeds.\n\nWangari had worked hard. People all over the world took notice, and gave her a famous *prize*. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.\n\nWangari died in 2011, but we can think of her every time we see a beautiful tree."
+        },
+        {
+          "md": "*Источник: [A Tiny Seed: The Story of Wangari Maathai](https://storybooksafricanlanguages.net/stories/en/0110/), Nicola Rijsdijk (African Storybook), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0110/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "15.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Where did Wangari live as a child?",
+          "options": [
+            "In a big city",
+            "In the United States",
+            "On the slopes of Mount Kenya"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Who persuaded her parents to let her go to school?",
+          "options": [
+            "Her big brother",
+            "Her teacher",
+            "Her mother"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What did Wangari teach the women to do?",
+          "options": [
+            "To sew clothes",
+            "To read books",
+            "To plant trees from seeds"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What famous prize did Wangari receive?",
+          "options": [
+            "The Nobel Peace Prize",
+            "The Olympic prize",
+            "The Kenya prize"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "15.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "soil",
+        "persuaded",
+        "invited",
+        "powerful",
+        "prize"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "In the garden, Wangari broke up the ___ with her machete.",
+          "answers": [
+            [
+              "soil"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Her big brother ___ her parents to let her go to school.",
+          "answers": [
+            [
+              "persuaded"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She was ___ to study in the United States.",
+          "answers": [
+            [
+              "invited"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The trees made the women feel ___ and strong.",
+          "answers": [
+            [
+              "powerful"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She won a famous ___, the Nobel Peace Prize.",
+          "answers": [
+            [
+              "prize"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "seed",
+            "persuade",
+            "university",
+            "realise",
+            "forest"
+          ],
+          "right": [
+            "to make someone agree to do something",
+            "to understand something suddenly",
+            "a small thing from which a plant grows",
+            "a place where people study after school",
+            "a large area full of trees"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Where did Wangari go to study? Write a short answer.",
+          "answers": [
+            "The United States",
+            "To the United States",
+            "The USA",
+            "America",
+            "The United States of America"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What happened to the rivers when the new trees grew? Write a short answer.",
+          "answers": [
+            "They started flowing again",
+            "The rivers started flowing again",
+            "They flowed again"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Wangari planted trees. What small thing could you do to help the world?",
+          "sample": "I could plant a tree, or I could use less plastic and clean the beach."
+        }
+      ]
+    }
+  ]
+}

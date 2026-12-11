@@ -1,0 +1,261 @@
+{
+  "id": "tom-the-banana-seller",
+  "number": "2",
+  "title": "Tom the banana seller",
+  "kind": "story",
+  "ru": "Том продаёт бананы на рынке, где фрукты обычно продают женщины, и не сдаётся.",
+  "glossary": [
+    {
+      "word": "tray",
+      "en": "a flat board for carrying things",
+      "ru": "поднос"
+    },
+    {
+      "word": "ripe",
+      "en": "ready to eat",
+      "ru": "спелый"
+    },
+    {
+      "word": "market",
+      "en": "a place where people buy and sell things",
+      "ru": "рынок"
+    },
+    {
+      "word": "prefer",
+      "en": "to like one thing more than another",
+      "ru": "предпочитать"
+    },
+    {
+      "word": "community",
+      "en": "all the people who live in one place",
+      "ru": "община, жители"
+    },
+    {
+      "word": "give up",
+      "en": "to stop trying",
+      "ru": "сдаваться"
+    },
+    {
+      "word": "stall",
+      "en": "a small table where things are sold",
+      "ru": "прилавок"
+    },
+    {
+      "word": "earn",
+      "en": "to get money for your work",
+      "ru": "зарабатывать"
+    },
+    {
+      "word": "balance",
+      "en": "to keep something steady so it does not fall",
+      "ru": "держать в равновесии"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Том несёт бананы на рынок, но их никто не покупает: люди привыкли покупать фрукты у женщин.",
+      "parts": [
+        {
+          "md": "Tom carries a *tray* of *ripe* bananas.\n\nTom goes to the *market* to sell bananas.\n\nPeople at the market are buying fruit.\n\nBut no one is buying Tom’s bananas. They *prefer* to buy fruit from women.\n\n“In our *community*, only women sell fruit,” people say. “What kind of a man is this?” people ask."
+        }
+      ]
+    },
+    {
+      "ru": "Том не сдаётся и зовёт покупателей, и вскоре одна женщина покупает бананы, а за ней и другие.",
+      "parts": [
+        {
+          "md": "But Tom does not *give up*. He calls, “Buy my bananas! Buy my sweet ripe bananas!”\n\nOne woman picks up a bunch of bananas from the tray. She looks at the bananas carefully.\n\nThe woman buys the bananas.\n\nMore people come to the *stall*. They buy Tom’s bananas and eat them."
+        }
+      ]
+    },
+    {
+      "ru": "Поднос пуст: Том считает деньги, покупает нужное и идёт домой.",
+      "parts": [
+        {
+          "md": "Soon, the tray is empty. Tom counts the money he *earned*.\n\nThen Tom buys soap, sugar, and bread. He puts the things in his tray.\n\nTom *balances* the tray on his head and goes home."
+        },
+        {
+          "md": "*Источник: [Tom the banana seller](https://storybooksafricanlanguages.net/stories/en/0296/), Humphreys Odunga (African Storybook), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0296/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Where does Tom go to sell bananas?",
+          "options": [
+            "To the market",
+            "To school",
+            "To a farm"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why do people not buy Tom’s bananas at first?",
+          "options": [
+            "The bananas are not ripe.",
+            "They prefer to buy fruit from women.",
+            "The bananas are too expensive."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does Tom do when nobody buys?",
+          "options": [
+            "He goes home.",
+            "He calls, “Buy my sweet ripe bananas!”",
+            "He gives the bananas away."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does Tom buy with the money?",
+          "options": [
+            "A new tray",
+            "More bananas",
+            "Soap, sugar and bread"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "ripe",
+        "market",
+        "community",
+        "stall",
+        "earned"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Tom carries a tray of ___ bananas.",
+          "answers": [
+            [
+              "ripe"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "He goes to the ___ to sell them.",
+          "answers": [
+            [
+              "market"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“In our ___, only women sell fruit,” people say.",
+          "answers": [
+            [
+              "community"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "More people come to the ___ and buy Tom’s bananas.",
+          "answers": [
+            [
+              "stall"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Tom counts the money he ___.",
+          "answers": [
+            [
+              "earned"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "tray",
+            "ripe",
+            "prefer",
+            "give up",
+            "earn"
+          ],
+          "right": [
+            "ready to eat",
+            "to stop trying",
+            "a flat board for carrying things",
+            "to like one thing more than another",
+            "to get money for your work"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who buys Tom’s bananas first? Write a short answer.",
+          "answers": [
+            "A woman",
+            "One woman",
+            "A woman buys them",
+            "One woman buys the bananas"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Where does Tom put the tray at the end? Write a full sentence.",
+          "answers": [
+            "He puts it on his head",
+            "Tom balances the tray on his head",
+            "On his head",
+            "He balances the tray on his head"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Do you think Tom is brave? Why or why not?",
+          "sample": "Yes, he is brave. He sells bananas when other people laugh at him and he does not give up."
+        }
+      ]
+    }
+  ]
+}

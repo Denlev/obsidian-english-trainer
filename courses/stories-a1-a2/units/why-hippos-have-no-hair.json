@@ -1,0 +1,251 @@
+{
+  "id": "why-hippos-have-no-hair",
+  "number": "9",
+  "title": "Why hippos have no hair",
+  "kind": "story",
+  "ru": "Африканская сказка о том, почему у бегемота нет шерсти и почему он боится огня.",
+  "glossary": [
+    {
+      "word": "riverside",
+      "en": "the land next to a river",
+      "ru": "берег реки"
+    },
+    {
+      "word": "stroll",
+      "en": "a slow, relaxed walk",
+      "ru": "прогулка"
+    },
+    {
+      "word": "accidentally",
+      "en": "not on purpose, by mistake",
+      "ru": "случайно"
+    },
+    {
+      "word": "apologise",
+      "en": "to say you are sorry",
+      "ru": "извиняться"
+    },
+    {
+      "word": "forgive",
+      "en": "to stop being angry with someone",
+      "ru": "прощать"
+    },
+    {
+      "word": "on purpose",
+      "en": "because you want to, not by accident",
+      "ru": "нарочно"
+    },
+    {
+      "word": "burn",
+      "en": "to destroy or hurt something with fire",
+      "ru": "жечь"
+    },
+    {
+      "word": "flames",
+      "en": "the bright, hot parts of a fire",
+      "ru": "языки пламени"
+    },
+    {
+      "word": "fear",
+      "en": "the feeling that you are in danger",
+      "ru": "страх"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Бегемотиха случайно наступает Кролику на лапу, а Кролик сердито кричит, хотя она извиняется.",
+      "parts": [
+        {
+          "md": "One day, Rabbit was walking by the *riverside*.\n\nHippo was there too, going for a *stroll* and eating some nice green grass.\n\nHippo didn’t see that Rabbit was there and she *accidentally* stepped on Rabbit’s foot. Rabbit started screaming at Hippo, “You Hippo! Can’t you see that you’re stepping on my foot?”\n\nHippo *apologised* to Rabbit, “I’m so sorry. I didn’t see you. Please *forgive* me!” But Rabbit wouldn’t listen and he shouted at Hippo, “You did that *on purpose*! Someday, you’ll see! You’re going to pay!”"
+        }
+      ]
+    },
+    {
+      "ru": "Кролик просит Огонь сжечь бегемотиху, и с тех пор у бегемотов нет шерсти.",
+      "parts": [
+        {
+          "md": "Rabbit went to find Fire and said, “Go, *burn* Hippo when she comes out of the water to eat grass. She stepped on me!” Fire answered, “No problem, Rabbit, my friend. I’ll do just what you ask.”\n\nLater, Hippo was eating grass far from the river when, “Whoosh!” Fire burst into flame. The *flames* began to burn Hippo’s hair.\n\nHippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, “My hair has burned in the fire! My hair is all gone! My beautiful hair!”\n\nRabbit was happy that Hippo’s hair was burned. And to this day, for *fear* of fire, the hippo never goes far from the water."
+        },
+        {
+          "md": "*Источник: [Why hippos have no hair](https://storybooksafricanlanguages.net/stories/en/0111/), Basilio Gimo, David Ker (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0111/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "9.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Where was Rabbit walking?",
+          "options": [
+            "In a forest",
+            "By the riverside",
+            "In a village"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What did Hippo do wrong?",
+          "options": [
+            "She laughed at Rabbit.",
+            "She ate Rabbit’s grass.",
+            "She stepped on Rabbit’s foot by accident."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What did Rabbit ask Fire to do?",
+          "options": [
+            "Burn Hippo",
+            "Warm him",
+            "Cook his food"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why does the hippo never go far from the water today?",
+          "options": [
+            "She likes fish.",
+            "She is afraid of fire.",
+            "Rabbit told her to."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "riverside",
+        "accidentally",
+        "apologised",
+        "forgive",
+        "flames"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Rabbit was walking by the ___.",
+          "answers": [
+            [
+              "riverside"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Hippo ___ stepped on Rabbit’s foot.",
+          "answers": [
+            [
+              "accidentally"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Hippo ___ to Rabbit and said she was sorry.",
+          "answers": [
+            [
+              "apologised"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“Please ___ me!” said Hippo.",
+          "answers": [
+            [
+              "forgive"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The ___ began to burn Hippo’s hair.",
+          "answers": [
+            [
+              "flames"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "stroll",
+            "accidentally",
+            "forgive",
+            "on purpose",
+            "fear"
+          ],
+          "right": [
+            "not on purpose, by mistake",
+            "because you want to, not by accident",
+            "a slow, relaxed walk",
+            "to stop being angry with someone",
+            "the feeling that you are in danger"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who stepped on whose foot? Write a full sentence.",
+          "answers": [
+            "Hippo stepped on Rabbit’s foot",
+            "Hippo stepped on Rabbit's foot",
+            "Hippo stepped on Rabbit"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Who did Rabbit ask to burn Hippo? Write a short answer.",
+          "answers": [
+            "Fire",
+            "He asked Fire",
+            "Rabbit asked Fire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Was Rabbit right to be so angry? What would you do in his place?",
+          "sample": "No, he was not right. Hippo said sorry, so I would forgive her."
+        }
+      ]
+    }
+  ]
+}

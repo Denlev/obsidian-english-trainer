@@ -1,0 +1,257 @@
+{
+  "id": "tingi-and-the-cows",
+  "number": "1",
+  "title": "Tingi and the cows",
+  "kind": "story",
+  "ru": "Солдаты забирают коров Тинги и его бабушки, и им приходится прятаться в кустах.",
+  "glossary": [
+    {
+      "word": "soldier",
+      "en": "a person who fights in an army",
+      "ru": "солдат"
+    },
+    {
+      "word": "cow",
+      "en": "a big farm animal that gives milk",
+      "ru": "корова"
+    },
+    {
+      "word": "bush",
+      "en": "wild land with many plants and trees",
+      "ru": "заросли, кусты"
+    },
+    {
+      "word": "hide",
+      "en": "to go where nobody can see you",
+      "ru": "прятаться"
+    },
+    {
+      "word": "leaves",
+      "en": "the flat green parts of a tree or plant",
+      "ru": "листья"
+    },
+    {
+      "word": "quiet",
+      "en": "making very little sound",
+      "ru": "тихий"
+    },
+    {
+      "word": "safe",
+      "en": "not in danger",
+      "ru": "безопасный"
+    },
+    {
+      "word": "creep",
+      "en": "to move slowly and quietly",
+      "ru": "красться"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Тинги живёт с бабушкой и пасёт коров, но приходят солдаты и уводят их.",
+      "parts": [
+        {
+          "md": "Tingi lived with his grandmother.\n\nHe used to look after the *cows* with her.\n\nOne day the *soldiers* came.\n\nThey took the cows away."
+        }
+      ]
+    },
+    {
+      "ru": "Тинги и бабушка прячутся в кустах; когда солдаты возвращаются, бабушка прикрывает мальчика листьями.",
+      "parts": [
+        {
+          "md": "Tingi and his grandmother ran away and *hid*.\n\nThey hid in the *bush* until night.\n\nThen the soldiers came back.\n\nGrandmother hid Tingi under the *leaves*.\n\nOne of the soldiers put his foot right on him, but he kept *quiet*."
+        }
+      ]
+    },
+    {
+      "ru": "Опасность миновала, и они тихо возвращаются домой.",
+      "parts": [
+        {
+          "md": "When it was *safe*, Tingi and his grandmother came out.\n\nThey *crept* home very quietly."
+        },
+        {
+          "md": "*Источник: [Tingi and the cows](https://storybooksafricanlanguages.net/stories/en/0210/), Ingrid Schechter (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0210/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "1.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Who did Tingi live with?",
+          "options": [
+            "His mother",
+            "His grandmother",
+            "The soldiers"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What did the soldiers take away?",
+          "options": [
+            "The cows",
+            "The leaves",
+            "The grandmother"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Where did Tingi and his grandmother hide until night?",
+          "options": [
+            "In the house",
+            "In the river",
+            "In the bush"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What happened when a soldier put his foot on Tingi?",
+          "options": [
+            "Tingi cried out.",
+            "Tingi kept quiet.",
+            "Tingi ran away."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "soldiers",
+        "hid",
+        "leaves",
+        "safe",
+        "crept"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "The ___ came and took the cows away.",
+          "answers": [
+            [
+              "soldiers"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Tingi and his grandmother ran away and ___ in the bush.",
+          "answers": [
+            [
+              "hid"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Grandmother covered Tingi with ___.",
+          "answers": [
+            [
+              "leaves"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "When it was ___, they came out.",
+          "answers": [
+            [
+              "safe"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "They ___ home very quietly.",
+          "answers": [
+            [
+              "crept"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "soldier",
+            "cow",
+            "bush",
+            "quiet",
+            "safe"
+          ],
+          "right": [
+            "a big farm animal that gives milk",
+            "making very little sound",
+            "a person who fights in an army",
+            "wild land with many plants and trees",
+            "not in danger"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who did Tingi live with? Write a full sentence.",
+          "answers": [
+            "Tingi lived with his grandmother",
+            "He lived with his grandmother",
+            "His grandmother",
+            "With his grandmother"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What did Tingi do when the soldier put a foot on him? Write a short answer.",
+          "answers": [
+            "He kept quiet",
+            "Tingi kept quiet",
+            "He was quiet",
+            "Nothing",
+            "Kept quiet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Tingi kept quiet. Why? What would you do in his place?",
+          "sample": "He was afraid. I would stay quiet too, because the soldiers were close."
+        }
+      ]
+    }
+  ]
+}

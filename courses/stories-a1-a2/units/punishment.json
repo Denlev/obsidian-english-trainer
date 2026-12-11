@@ -1,0 +1,257 @@
+{
+  "id": "punishment",
+  "number": "4",
+  "title": "Punishment",
+  "kind": "story",
+  "ru": "Брат Рахим съедает слишком много фруктов, и фрукты сами его «наказывают».",
+  "glossary": [
+    {
+      "word": "greedy",
+      "en": "wanting too much of something, especially food",
+      "ru": "жадный, прожорливый"
+    },
+    {
+      "word": "taste",
+      "en": "to try a little food to see what it is like",
+      "ru": "пробовать на вкус"
+    },
+    {
+      "word": "naughty",
+      "en": "badly behaved (about a child)",
+      "ru": "непослушный, шалун"
+    },
+    {
+      "word": "selfish",
+      "en": "thinking only about yourself",
+      "ru": "эгоистичный"
+    },
+    {
+      "word": "angry",
+      "en": "very cross, because something is wrong",
+      "ru": "сердитый"
+    },
+    {
+      "word": "punish",
+      "en": "to make someone suffer because of something bad they did",
+      "ru": "наказывать"
+    },
+    {
+      "word": "sorry",
+      "en": "sad because you did something wrong",
+      "ru": "виноватый, жалеющий"
+    },
+    {
+      "word": "sore",
+      "en": "painful",
+      "ru": "болезненный, больной"
+    },
+    {
+      "word": "promise",
+      "en": "to say that you will definitely do something",
+      "ru": "обещать"
+    },
+    {
+      "word": "believe",
+      "en": "to think that something is true",
+      "ru": "верить"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Мама приносит много фруктов, но жадный Рахим пробует и съедает их почти все; все на него сердятся.",
+      "parts": [
+        {
+          "md": "One day, mama got a lot of fruit.\n\n“When can we have some fruit?” we ask. “We will have the fruit tonight,” says mama.\n\nMy brother Rahim is *greedy*. He *tastes* all the fruit. He eats a lot of it.\n\n“Look at what Rahim did!” shouts my little brother. “Rahim is *naughty* and *selfish*,” I say.\n\nMother is *angry* with Rahim.\n\nWe are also angry with Rahim. But Rahim is not *sorry*."
+        }
+      ]
+    },
+    {
+      "ru": "Мама предупреждает Рахима; вскоре у него болит живот, и он обещает больше не быть жадным.",
+      "parts": [
+        {
+          "md": "“Aren’t you going to *punish* Rahim?” asks little brother.\n\n“Rahim, soon you will be sorry,” warns mama.\n\nRahim starts to feel sick.\n\n“My tummy is so *sore*,” whispers Rahim.\n\nMama knew this would happen. The fruit is punishing Rahim!\n\nLater, Rahim says sorry to us. “I will never be so greedy again,” he *promises*. And we all *believe* him."
+        },
+        {
+          "md": "*Источник: [Punishment](https://storybooksafricanlanguages.net/stories/en/0342/), Adelheid Marie Bwire (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0342/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "4.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "What did mama get?",
+          "options": [
+            "A lot of fruit",
+            "Some bread",
+            "A new dress"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What did Rahim do?",
+          "options": [
+            "He gave the fruit to his brother.",
+            "He hid the fruit.",
+            "He tasted the fruit and ate a lot of it."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What happened to Rahim later?",
+          "options": [
+            "He felt sick.",
+            "He ran away.",
+            "He went to bed without supper."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What does Rahim promise at the end?",
+          "options": [
+            "To eat more fruit",
+            "Never to be so greedy again",
+            "To go to bed early"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "greedy",
+        "angry",
+        "punish",
+        "sore",
+        "promises"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Rahim is ___: he eats a lot of the fruit.",
+          "answers": [
+            [
+              "greedy"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Mother is ___ with Rahim.",
+          "answers": [
+            [
+              "angry"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“Aren’t you going to ___ Rahim?” asks little brother.",
+          "answers": [
+            [
+              "punish"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“My tummy is so ___,” whispers Rahim.",
+          "answers": [
+            [
+              "sore"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Rahim ___ that he will never be so greedy again.",
+          "answers": [
+            [
+              "promises"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "greedy",
+            "naughty",
+            "selfish",
+            "sorry",
+            "sore"
+          ],
+          "right": [
+            "badly behaved (about a child)",
+            "sad because you did something wrong",
+            "wanting too much of something, especially food",
+            "thinking only about yourself",
+            "painful"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who is greedy in the story? Write a short answer.",
+          "answers": [
+            "Rahim",
+            "Rahim is greedy",
+            "Rahim is the greedy one"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Why does Rahim feel sick? Write a short answer.",
+          "answers": [
+            "He ate a lot of fruit",
+            "Because he ate a lot of fruit",
+            "He ate too much fruit",
+            "Because he ate too much fruit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Have you ever eaten too much of something? What happened?",
+          "sample": "Yes, once I ate a whole cake. After that my stomach hurt and I felt sick."
+        }
+      ]
+    }
+  ]
+}

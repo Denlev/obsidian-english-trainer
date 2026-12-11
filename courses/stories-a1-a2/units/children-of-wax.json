@@ -1,0 +1,266 @@
+{
+  "id": "children-of-wax",
+  "number": "7",
+  "title": "Children of wax",
+  "kind": "story",
+  "ru": "Дети из воска живут счастливо, но один мальчик не выдерживает и выходит на солнце.",
+  "glossary": [
+    {
+      "word": "wax",
+      "en": "the soft material that a candle is made of",
+      "ru": "воск"
+    },
+    {
+      "word": "fight",
+      "en": "to use your hands or words against someone",
+      "ru": "ссориться, драться"
+    },
+    {
+      "word": "field",
+      "en": "a piece of land where people grow food",
+      "ru": "поле"
+    },
+    {
+      "word": "allow",
+      "en": "to let someone do something",
+      "ru": "разрешать"
+    },
+    {
+      "word": "long for",
+      "en": "to want something very much",
+      "ru": "очень хотеть, тосковать"
+    },
+    {
+      "word": "warn",
+      "en": "to tell someone about a danger",
+      "ru": "предупреждать"
+    },
+    {
+      "word": "melt",
+      "en": "to become liquid because of heat",
+      "ru": "таять"
+    },
+    {
+      "word": "plan",
+      "en": "an idea of how to do something",
+      "ru": "план"
+    },
+    {
+      "word": "shape",
+      "en": "to make something into a form",
+      "ru": "придавать форму"
+    },
+    {
+      "word": "mountain",
+      "en": "a very high hill",
+      "ru": "гора"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Жила-была счастливая семья детей из воска, которым нельзя было приближаться к огню и работать днём.",
+      "parts": [
+        {
+          "md": "Once upon a time, there lived a happy family.\n\nThey never *fought* with each other. They helped their parents at home and in the *fields*.\n\nBut they were not *allowed* to go near a fire.\n\nThey had to do all their work during the night. Because they were made of *wax*!"
+        }
+      ]
+    },
+    {
+      "ru": "Один мальчик так сильно хотел на солнце, что братья его предупредили — но было поздно: он растаял.",
+      "parts": [
+        {
+          "md": "But one of the boys *longed* to go out in the sunlight.\n\nOne day the longing was too strong. His brothers *warned* him…\n\nBut it was too late! He *melted* in the hot sun.\n\nThe wax children were so sad to see their brother melting away."
+        }
+      ]
+    },
+    {
+      "ru": "Дети придумали план: они вылепили из воска птицу и унесли на гору, и на рассвете она улетела с песней.",
+      "parts": [
+        {
+          "md": "But they made a *plan*. They *shaped* the lump of melted wax into a bird.\n\nThey took their bird brother up to a high *mountain*.\n\nAnd as the sun rose, he flew away singing into the morning light."
+        },
+        {
+          "md": "*Источник: [Children of wax](https://storybooksafricanlanguages.net/stories/en/0337/), Southern African folktale (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0337/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "7.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Why could the children not go near a fire?",
+          "options": [
+            "They were afraid of it.",
+            "They were made of wax.",
+            "Their parents said no for no reason."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "When did the children do their work?",
+          "options": [
+            "In the morning",
+            "At noon",
+            "During the night"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What happened to the boy who went out in the sun?",
+          "options": [
+            "He got lost.",
+            "He melted.",
+            "He fell asleep."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What did his brothers and sisters do with the melted wax?",
+          "options": [
+            "They threw it away.",
+            "They made a candle.",
+            "They shaped it into a bird."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "wax",
+        "fought",
+        "allowed",
+        "melted",
+        "mountain"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "The children were made of ___.",
+          "answers": [
+            [
+              "wax"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "They never ___ with each other.",
+          "answers": [
+            [
+              "fought"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "They were not ___ to go near a fire.",
+          "answers": [
+            [
+              "allowed"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The boy ___ in the hot sun.",
+          "answers": [
+            [
+              "melted"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "They took the bird to a high ___.",
+          "answers": [
+            [
+              "mountain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "wax",
+            "field",
+            "long for",
+            "warn",
+            "plan"
+          ],
+          "right": [
+            "a piece of land where people grow food",
+            "to tell someone about a danger",
+            "the soft material that a candle is made of",
+            "to want something very much",
+            "an idea of how to do something"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What were the children made of? Write a short answer.",
+          "answers": [
+            "Wax",
+            "They were made of wax",
+            "They were made of wax."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What did the bird do as the sun rose? Write a short answer.",
+          "answers": [
+            "He flew away singing",
+            "It flew away singing",
+            "He flew away",
+            "It flew away",
+            "Flew away singing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Do you like the ending of the story? Why or why not?",
+          "sample": "Yes, I like it. The boy is not really lost: he becomes a free bird."
+        }
+      ]
+    }
+  ]
+}

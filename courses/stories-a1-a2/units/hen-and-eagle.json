@@ -1,0 +1,265 @@
+{
+  "id": "hen-and-eagle",
+  "number": "13",
+  "title": "Hen and Eagle",
+  "kind": "story",
+  "ru": "Курица и Орёл шьют себе крылья, но потеряв иглу, Курица навсегда осталась должна Орлу.",
+  "glossary": [
+    {
+      "word": "famine",
+      "en": "a time when there is very little food",
+      "ru": "голод (бедствие)"
+    },
+    {
+      "word": "feather",
+      "en": "one of the light things that cover a bird",
+      "ru": "перья"
+    },
+    {
+      "word": "sew",
+      "en": "to join things with a needle and thread",
+      "ru": "шить"
+    },
+    {
+      "word": "needle",
+      "en": "a thin, sharp tool for sewing",
+      "ru": "игла"
+    },
+    {
+      "word": "borrow",
+      "en": "to take something that you will give back",
+      "ru": "брать взаймы"
+    },
+    {
+      "word": "wing",
+      "en": "a part of a bird that it uses to fly",
+      "ru": "крылья"
+    },
+    {
+      "word": "chick",
+      "en": "a baby chicken or bird",
+      "ru": "цыплёнок"
+    },
+    {
+      "word": "payment",
+      "en": "something you give for something you took",
+      "ru": "плата"
+    },
+    {
+      "word": "scratch",
+      "en": "to move your claws over the ground",
+      "ru": "скрести, рыться"
+    },
+    {
+      "word": "shadow",
+      "en": "the dark shape made by something that blocks the light",
+      "ru": "тень"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Курица и Орёл не умеют летать; во время голода Орёл устал от дальней дороги, и Курица придумывает шить крылья из перьев.",
+      "parts": [
+        {
+          "md": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly.\n\nOne day, there was *famine* in the land. Eagle had to walk very far to find food. She came back very tired. “There must be an easier way to travel!” said Eagle.\n\nAfter a good night’s sleep, Hen had a brilliant idea. She began collecting the fallen *feathers* from all their bird friends. “Let’s *sew* them together on top of our own feathers,” she said. “Perhaps that will make it easier to travel.”\n\nEagle was the only one in the village with a *needle*, so she started sewing first. She made herself a pair of beautiful *wings* and flew high above Hen. Hen *borrowed* the needle but she soon got tired of sewing. She left the needle on the cupboard and went into the kitchen to prepare food for her children."
+        }
+      ]
+    },
+    {
+      "ru": "Орёл первым делает крылья и улетает, остальные птицы тоже берут иглу, а потом игла пропадает.",
+      "parts": [
+        {
+          "md": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too. Soon there were birds flying all over the sky.\n\nWhen the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it. When they got tired of the game, they left the needle in the sand.\n\nLater that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey. Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found."
+        }
+      ]
+    },
+    {
+      "ru": "Курица просит ещё день, но игла не находится, и Орёл забирает у неё цыплёнка; с тех пор курицы ищут иглу в песке.",
+      "parts": [
+        {
+          "md": "“Just give me a day,” Hen begged Eagle. “Then you can fix your wing and fly away to get food again.” “Just one more day,” said Eagle. “If you can’t find the needle, you’ll have to give me one of your *chicks* as *payment*.”\n\nWhen Eagle came the next day, she found Hen *scratching* in the sand, but no needle. So Eagle flew down very fast and caught one of the chicks. She carried it away. Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle.\n\nAs the *shadow* of Eagle’s wing falls on the ground, Hen warns her chicks. “Get out of the bare and dry land.” And they respond: “We are not fools. We will run.”"
+        },
+        {
+          "md": "*Источник: [Hen and Eagle](https://storybooksafricanlanguages.net/stories/en/0158/), Ann Nduku (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0158/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "13.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "What was the problem in the land?",
+          "options": [
+            "A flood",
+            "A famine, so there was very little food",
+            "A fire"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What was Hen’s idea?",
+          "options": [
+            "To ask Eagle for food",
+            "To walk much farther",
+            "To sew feathers on to their own to make wings"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Why could Hen not give the needle back to Eagle?",
+          "options": [
+            "Her children left it in the sand.",
+            "She sold it.",
+            "She hid it in the kitchen."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What did Eagle take as payment?",
+          "options": [
+            "Hen’s food",
+            "One of Hen’s chicks",
+            "Hen’s feathers"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "13.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "famine",
+        "feathers",
+        "needle",
+        "borrowed",
+        "shadow"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "There was a ___ in the land, and there was not enough food.",
+          "answers": [
+            [
+              "famine"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Hen collected the fallen ___ from the other birds.",
+          "answers": [
+            [
+              "feathers"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Eagle was the only one in the village with a ___.",
+          "answers": [
+            [
+              "needle"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Hen ___ the needle, but she soon got tired of sewing.",
+          "answers": [
+            [
+              "borrowed"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "When the ___ of Eagle’s wing falls on the ground, Hen warns her chicks.",
+          "answers": [
+            [
+              "shadow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "famine",
+            "sew",
+            "wing",
+            "payment",
+            "scratch"
+          ],
+          "right": [
+            "to join things with a needle and thread",
+            "something you give for something you took",
+            "a time when there is very little food",
+            "a part of a bird that it uses to fly",
+            "to move your claws over the ground"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who made wings first? Write a short answer.",
+          "answers": [
+            "Eagle",
+            "Eagle did",
+            "Eagle made wings first"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Where does Hen scratch today? Write a short answer.",
+          "answers": [
+            "In the sand",
+            "She scratches in the sand",
+            "In the sand for the needle",
+            "In the dry land"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Who is to blame in this story, Hen or Eagle? Why?",
+          "sample": "I think Hen is to blame, because she lost the needle. But Eagle is not kind either."
+        }
+      ]
+    }
+  ]
+}

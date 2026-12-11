@@ -1,0 +1,266 @@
+{
+  "id": "nozibele-and-the-three-hairs",
+  "number": "12",
+  "title": "Nozibele and the three hairs",
+  "kind": "story",
+  "ru": "Девочка Нозибеле попадает в хижину к собаке-хозяину и хитро убегает с помощью трёх своих волосков.",
+  "glossary": [
+    {
+      "word": "collect",
+      "en": "to bring things together in one place",
+      "ru": "собирать"
+    },
+    {
+      "word": "necklace",
+      "en": "a chain you wear around your neck",
+      "ru": "ожерелье"
+    },
+    {
+      "word": "beg",
+      "en": "to ask for something in a very strong way",
+      "ru": "умолять"
+    },
+    {
+      "word": "lost",
+      "en": "not knowing where you are",
+      "ru": "заблудившийся"
+    },
+    {
+      "word": "knock",
+      "en": "to hit a door with your hand to be let in",
+      "ru": "стучать"
+    },
+    {
+      "word": "bite",
+      "en": "to cut something with your teeth",
+      "ru": "кусать"
+    },
+    {
+      "word": "sweep",
+      "en": "to clean the floor with a brush",
+      "ru": "подметать"
+    },
+    {
+      "word": "hair",
+      "en": "one of the thin threads that grow on your head",
+      "ru": "волос, волосок"
+    },
+    {
+      "word": "trick",
+      "en": "to make someone believe something that is not true",
+      "ru": "обмануть"
+    },
+    {
+      "word": "hurry",
+      "en": "to go somewhere fast",
+      "ru": "поспешить"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Три девочки идут за дровами и купаются в реке; Нозибеле забывает ожерелье и возвращается одна.",
+      "parts": [
+        {
+          "md": "A long time ago, three girls went out to *collect* wood.\n\nIt was a hot day so they went down to the river to swim. They played and splashed and swam in the water.\n\nSuddenly, they realised that it was late. They *hurried* back to the village.\n\nWhen they were nearly home, Nozibele put her hand to her neck. She had forgotten her *necklace*! “Please come back with me!” she *begged* her friends. But her friends said it was too late.\n\nSo Nozibele went back to the river alone. She found her necklace and hurried home. But she got *lost* in the dark."
+        }
+      ]
+    },
+    {
+      "ru": "В темноте она находит хижину; там её встречает говорящая собака и заставляет работать.",
+      "parts": [
+        {
+          "md": "In the distance she saw light coming from a hut. She hurried towards it and *knocked* at the door.\n\nTo her surprise, a dog opened the door and said, “What do you want?” “I’m lost and I need a place to sleep,” said Nozibele. “Come in, or I’ll *bite* you!” said the dog. So Nozibele went in.\n\nThen the dog said, “Cook for me!” “But I’ve never cooked for a dog before,” she answered. “Cook, or I’ll bite you!” said the dog. So Nozibele cooked some food for the dog.\n\nThen the dog said, “Make the bed for me!” Nozibele answered, “I’ve never made a bed for a dog.” “Make the bed, or I’ll bite you!” the dog said. So Nozibele made the bed.\n\nEvery day she had to cook and *sweep* and wash for the dog. Then one day the dog said, “Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.”"
+        }
+      ]
+    },
+    {
+      "ru": "Нозибеле оставляет три волоска вместо себя и убегает домой, а братья встречают собаку палками.",
+      "parts": [
+        {
+          "md": "As soon as the dog had gone, Nozibele took three *hairs* from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could.\n\nWhen the dog came back, he looked for Nozibele. “Nozibele, where are you?” he shouted. “I’m here, under the bed,” said the first hair. “I’m here, behind the door,” said the second hair. “I’m here, in the kraal,” said the third hair.\n\nThen the dog knew that Nozibele had *tricked* him. So he ran and ran all the way to the village. But Nozibele’s brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since."
+        },
+        {
+          "md": "*Источник: [Nozibele and the three hairs](https://storybooksafricanlanguages.net/stories/en/0066/), Tessa Welch (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0066/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "12.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "What did Nozibele forget at the river?",
+          "options": [
+            "Her shoes",
+            "Her wood",
+            "Her necklace"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Who opened the door of the hut?",
+          "options": [
+            "A dog",
+            "An old woman",
+            "A friend"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What did the dog make Nozibele do?",
+          "options": [
+            "Collect wood",
+            "Swim in the river",
+            "Cook, sweep and wash for him"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "How did Nozibele trick the dog?",
+          "options": [
+            "She asked her brothers to fight.",
+            "Three of her hairs answered for her.",
+            "She ran away at night."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "12.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "collect",
+        "necklace",
+        "begged",
+        "knocked",
+        "tricked"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Three girls went out to ___ wood.",
+          "answers": [
+            [
+              "collect"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Nozibele had forgotten her ___.",
+          "answers": [
+            [
+              "necklace"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She ___ her friends to go back with her.",
+          "answers": [
+            [
+              "begged"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She ___ at the door of the hut.",
+          "answers": [
+            [
+              "knocked"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The dog knew that Nozibele had ___ him.",
+          "answers": [
+            [
+              "tricked"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "necklace",
+            "lost",
+            "bite",
+            "sweep",
+            "hurry"
+          ],
+          "right": [
+            "not knowing where you are",
+            "to clean the floor with a brush",
+            "a chain you wear around your neck",
+            "to cut something with your teeth",
+            "to go somewhere fast"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "How many hairs did Nozibele take from her head? Write a short answer.",
+          "answers": [
+            "Three",
+            "She took three hairs",
+            "Three hairs",
+            "3"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Who was waiting for the dog in the village? Write a short answer.",
+          "answers": [
+            "Nozibele’s brothers",
+            "Her brothers",
+            "Nozibele's brothers",
+            "Nozibele’s brothers with big sticks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Nozibele was clever. When did you do something clever to solve a problem?",
+          "sample": "Once I lost my keys. I asked my neighbour for a spare key, and I got into my flat."
+        }
+      ]
+    }
+  ]
+}

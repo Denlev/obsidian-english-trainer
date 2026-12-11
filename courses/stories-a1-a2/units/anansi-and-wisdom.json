@@ -1,0 +1,271 @@
+{
+  "id": "anansi-and-wisdom",
+  "number": "11",
+  "title": "Anansi and Wisdom",
+  "kind": "story",
+  "ru": "Паук Ананси хочет оставить всю мудрость мира себе, но сын даёт ему совет, и горшок разбивается.",
+  "glossary": [
+    {
+      "word": "wisdom",
+      "en": "knowledge and good ideas about life",
+      "ru": "мудрость"
+    },
+    {
+      "word": "clay",
+      "en": "soft earth that becomes hard when it is dry",
+      "ru": "глина"
+    },
+    {
+      "word": "weave",
+      "en": "to make cloth from threads",
+      "ru": "ткать"
+    },
+    {
+      "word": "crops",
+      "en": "plants that farmers grow for food",
+      "ru": "посевы, урожай"
+    },
+    {
+      "word": "greedy",
+      "en": "wanting too much for yourself",
+      "ru": "жадный"
+    },
+    {
+      "word": "thread",
+      "en": "a very thin line used for sewing or weaving",
+      "ru": "нитка"
+    },
+    {
+      "word": "tie",
+      "en": "to fix something with a rope or thread",
+      "ru": "привязывать"
+    },
+    {
+      "word": "knees",
+      "en": "the middle parts of your legs",
+      "ru": "колени"
+    },
+    {
+      "word": "clever",
+      "en": "better at learning and thinking",
+      "ru": "умнее"
+    },
+    {
+      "word": "smash",
+      "en": "to break into many pieces",
+      "ru": "разбиться вдребезги"
+    },
+    {
+      "word": "share",
+      "en": "to have or use something together with others",
+      "ru": "делиться"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Бог Нъяме хранит всю мудрость мира в глиняном горшке и отдаёт его пауку Ананси.",
+      "parts": [
+        {
+          "md": "Long long ago people didn’t know anything. They didn’t know how to plant *crops*, or how to *weave* cloth, or how to make iron tools. The god Nyame up in the sky had all the *wisdom* of the world. He kept it safe in a *clay* pot.\n\nOne day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!"
+        }
+      ]
+    },
+    {
+      "ru": "Жадный Ананси лезет на дерево с горшком, а сын советует ему привязать горшок за спину.",
+      "parts": [
+        {
+          "md": "*Greedy* Anansi thought, “I’ll keep the pot safe at the top of a tall tree. Then I can have it all to myself!” He spun a long *thread*, wound it round the clay pot, and *tied* it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the *knees* all the time.\n\nAll the time Anansi’s young son had been standing at the bottom of the tree watching. He said, “Wouldn’t it be easier to climb if you tied the pot to your back instead?” Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier."
+        }
+      ]
+    },
+    {
+      "ru": "Ананси злится, что сын умнее, бросает горшок, и мудрость достаётся всем людям.",
+      "parts": [
+        {
+          "md": "In no time he reached the top of the tree. But then he stopped and thought, “I’m supposed to be the one with all the wisdom, and here my son was *cleverer* than me!” Anansi was so angry about this that he threw the clay pot down out of the tree.\n\nIt *smashed* into pieces on the ground. The wisdom was free for everyone to *share*. And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do."
+        },
+        {
+          "md": "*Источник: [Anansi and Wisdom](https://storybooksafricanlanguages.net/stories/en/0006/), Ghanaian folktale (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0006/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "11.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Who had all the wisdom of the world at the beginning?",
+          "options": [
+            "Anansi",
+            "The god Nyame",
+            "Anansi’s son"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Where did Anansi want to hide the pot?",
+          "options": [
+            "In the river",
+            "Under the ground",
+            "At the top of a tall tree"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Who gave Anansi good advice?",
+          "options": [
+            "His wife",
+            "Nyame",
+            "His young son"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Why did Anansi throw the pot down?",
+          "options": [
+            "It was too heavy.",
+            "He was angry that his son was cleverer.",
+            "Nyame asked him to."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "11.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "wisdom",
+        "clay",
+        "crops",
+        "thread",
+        "smashed"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Nyame kept all the ___ of the world in a pot.",
+          "answers": [
+            [
+              "wisdom"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The pot was made of ___.",
+          "answers": [
+            [
+              "clay"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "People did not know how to plant ___.",
+          "answers": [
+            [
+              "crops"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Anansi spun a long ___ and wound it round the pot.",
+          "answers": [
+            [
+              "thread"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The pot ___ into pieces on the ground.",
+          "answers": [
+            [
+              "smashed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "weave",
+            "greedy",
+            "tie",
+            "clever",
+            "share"
+          ],
+          "right": [
+            "wanting too much for yourself",
+            "better at learning and thinking",
+            "to make cloth from threads",
+            "to fix something with a rope or thread",
+            "to have or use something together with others"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What was Anansi’s son’s idea? Write it in your own words.",
+          "answers": [
+            "Tie the pot to your back",
+            "To tie the pot to his back",
+            "Tie the pot on your back",
+            "He said to tie the pot to his back"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What did people learn when the pot broke? Write a short answer.",
+          "answers": [
+            "To farm and weave and make tools",
+            "How to farm",
+            "They learned to farm",
+            "They learned how to farm, weave cloth and make iron tools"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Why did Anansi throw the pot away? Was he right? What would you do?",
+          "sample": "He was angry and proud. He was not right. I would say thank you to my son."
+        }
+      ]
+    }
+  ]
+}

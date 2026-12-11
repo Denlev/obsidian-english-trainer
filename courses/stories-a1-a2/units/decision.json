@@ -1,0 +1,266 @@
+{
+  "id": "decision",
+  "number": "8",
+  "title": "Decision",
+  "kind": "story",
+  "ru": "В деревне много проблем, пока однажды жители не решают взяться за дело вместе.",
+  "glossary": [
+    {
+      "word": "tap",
+      "en": "a thing you turn to get water",
+      "ru": "кран"
+    },
+    {
+      "word": "fetch",
+      "en": "to go and bring something back",
+      "ru": "сходить и принести"
+    },
+    {
+      "word": "donate",
+      "en": "to give something to help others",
+      "ru": "жертвовать, дарить"
+    },
+    {
+      "word": "thief",
+      "en": "a person who steals things",
+      "ru": "вор"
+    },
+    {
+      "word": "drop out",
+      "en": "to stop going to school",
+      "ru": "бросать школу"
+    },
+    {
+      "word": "roam",
+      "en": "to walk around with nothing to do",
+      "ru": "бродить"
+    },
+    {
+      "word": "waste",
+      "en": "things that nobody wants any more",
+      "ru": "отходы, мусор"
+    },
+    {
+      "word": "gather",
+      "en": "to come together in one place",
+      "ru": "собираться"
+    },
+    {
+      "word": "solve",
+      "en": "to find an answer to a problem",
+      "ru": "решать (проблему)"
+    },
+    {
+      "word": "well",
+      "en": "a deep hole in the ground to get water",
+      "ru": "колодец"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Рассказчик описывает проблемы своей деревни: вода из одного крана, воры, дети бросают школу, мусор.",
+      "parts": [
+        {
+          "md": "My village had many problems. We made a long line to *fetch* water from one *tap*.\n\nWe waited for food *donated* by others.\n\nWe locked our houses early because of *thieves*.\n\nMany children *dropped out* of school.\n\nYoung girls worked as maids in other villages.\n\nYoung boys *roamed* around the village while others worked on people’s farms.\n\nWhen the wind blew, *waste* paper hung on trees and fences.\n\nPeople were cut by broken glass that was thrown carelessly."
+        }
+      ]
+    },
+    {
+      "ru": "Кран пересох, и отец созывает собрание жителей.",
+      "parts": [
+        {
+          "md": "Then one day, the tap dried up and our containers were empty.\n\nMy father walked from house to house asking people to attend a village meeting.\n\nPeople *gathered* under a big tree and listened.\n\nMy father stood up and said, “We need to work together to *solve* our problems.”"
+        }
+      ]
+    },
+    {
+      "ru": "Все предлагают помощь, и с того дня жители вместе решают свои проблемы.",
+      "parts": [
+        {
+          "md": "Eight-year-old Juma, sitting on a tree trunk shouted, “I can help with cleaning up.”\n\nOne woman said, “The women can join me to grow food.”\n\nAnother man stood up and said, “The men will dig a *well*.”\n\nWe all shouted with one voice, “We must change our lives.” From that day we worked together to solve our problems."
+        },
+        {
+          "md": "*Источник: [Decision](https://storybooksafricanlanguages.net/stories/en/0027/), Ursula Nafula (African Storybook), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0027/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "8.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "How did people in the village get water?",
+          "options": [
+            "From one tap",
+            "From a river",
+            "From a well"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why did people lock their houses early?",
+          "options": [
+            "Because of the cold",
+            "Because of the wind",
+            "Because of thieves"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What happened one day?",
+          "options": [
+            "The school closed.",
+            "The tap dried up.",
+            "The wind stopped."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What did the men say they would do?",
+          "options": [
+            "Clean the village",
+            "Grow food",
+            "Dig a well"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "tap",
+        "donated",
+        "thieves",
+        "gathered",
+        "solve"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "We made a long line to fetch water from one ___.",
+          "answers": [
+            [
+              "tap"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "We waited for food ___ by others.",
+          "answers": [
+            [
+              "donated"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "We locked our houses early because of ___.",
+          "answers": [
+            [
+              "thieves"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "People ___ under a big tree and listened.",
+          "answers": [
+            [
+              "gathered"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“We need to work together to ___ our problems.”",
+          "answers": [
+            [
+              "solve"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "fetch",
+            "thief",
+            "roam",
+            "waste",
+            "well"
+          ],
+          "right": [
+            "a person who steals things",
+            "things that nobody wants any more",
+            "to go and bring something back",
+            "to walk around with nothing to do",
+            "a deep hole in the ground to get water"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who asked people to come to a village meeting? Write a short answer.",
+          "answers": [
+            "The narrator’s father",
+            "My father",
+            "The narrator's father",
+            "Father"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What did Juma offer to do? Write a short answer.",
+          "answers": [
+            "Help with cleaning up",
+            "To help with cleaning up",
+            "He said he can help with cleaning up",
+            "Clean up"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "What problem in your town would you like to solve first? How?",
+          "sample": "I would clean the park. We could meet on Saturday and pick up the rubbish together."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "zama-is-great",
+  "number": "3",
+  "title": "Zama is great!",
+  "kind": "story",
+  "ru": "Зама рассказывает, как она сама встаёт, умывается, одевается и любит играть.",
+  "glossary": [
+    {
+      "word": "wake",
+      "en": "to stop sleeping",
+      "ru": "просыпаться"
+    },
+    {
+      "word": "wash",
+      "en": "to clean your body with water and soap",
+      "ru": "мыться"
+    },
+    {
+      "word": "greet",
+      "en": "to say hello to someone",
+      "ru": "здороваться"
+    },
+    {
+      "word": "dress",
+      "en": "to put on your clothes",
+      "ru": "одеваться"
+    },
+    {
+      "word": "button",
+      "en": "a small round thing that closes your clothes",
+      "ru": "пуговица"
+    },
+    {
+      "word": "buckle",
+      "en": "to close a belt or shoe with a metal clip",
+      "ru": "застёгивать пряжку"
+    },
+    {
+      "word": "cope",
+      "en": "to manage something difficult",
+      "ru": "справляться"
+    },
+    {
+      "word": "smelly",
+      "en": "with a bad smell",
+      "ru": "вонючий"
+    },
+    {
+      "word": "teeth",
+      "en": "the hard white parts in your mouth",
+      "ru": "зубы"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Зама встаёт рано, пока братишка спит, и сама умывается холодной водой.",
+      "parts": [
+        {
+          "md": "My little brother sleeps very late. I *wake* early, because I am great!\n\nI am the one who lets in the sun.\n\n“You’re my morning star,” says Ma.\n\nI *wash* myself, I don’t need any help.\n\nI can *cope* with cold water and blue *smelly* soap."
+        }
+      ]
+    },
+    {
+      "ru": "Она чистит зубы, здоровается с дедушкой и тётей и сама одевается.",
+      "parts": [
+        {
+          "md": "Ma reminds, “Don’t forget *teeth*.” I reply, “Never, not me!”\n\nAfter washing, I *greet* Grandpa and Auntie, and wish them a good day.\n\nThen I *dress* myself, “I’m big now Ma,” I say.\n\nI can close my *buttons* and *buckle* my shoes."
+        }
+      ]
+    },
+    {
+      "ru": "В школе Зама старается, но больше всего любит играть.",
+      "parts": [
+        {
+          "md": "And I make sure little brother knows all the school news.\n\nIn class I do my best in every way.\n\nI do all these good things every day. But the thing I like most, is to play and play!"
+        },
+        {
+          "md": "*Источник: [Zama is great!](https://storybooksafricanlanguages.net/stories/en/0095/), Michael Oguttu (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0095/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Who sleeps very late?",
+          "options": [
+            "Zama",
+            "Zama’s little brother",
+            "Ma"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does Ma call Zama?",
+          "options": [
+            "My little girl",
+            "My morning star",
+            "My best helper"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does Zama use to wash?",
+          "options": [
+            "Cold water and blue smelly soap",
+            "Hot water and nice soap",
+            "Only cold water"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What does Zama like most?",
+          "options": [
+            "To go to class",
+            "To dress herself",
+            "To play and play"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "wake",
+        "greet",
+        "dress",
+        "buttons",
+        "smelly"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "I ___ early, because I am great!",
+          "answers": [
+            [
+              "wake"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "After washing, I ___ Grandpa and Auntie.",
+          "answers": [
+            [
+              "greet"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Then I ___ myself.",
+          "answers": [
+            [
+              "dress"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "I can close my ___ and buckle my shoes.",
+          "answers": [
+            [
+              "buttons"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "I can cope with cold water and blue ___ soap.",
+          "answers": [
+            [
+              "smelly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "wash",
+            "greet",
+            "buckle",
+            "cope",
+            "teeth"
+          ],
+          "right": [
+            "to say hello to someone",
+            "to manage something difficult",
+            "to clean your body with water and soap",
+            "to close a belt or shoe with a metal clip",
+            "the hard white parts in your mouth"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What does Ma say about teeth? Write what she says.",
+          "answers": [
+            "Don’t forget teeth",
+            "Don’t forget your teeth",
+            "Don't forget teeth",
+            "Don't forget your teeth"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Who does Zama greet after washing? Write a short answer.",
+          "answers": [
+            "Grandpa and Auntie",
+            "She greets Grandpa and Auntie",
+            "Her grandpa and auntie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "What do you do every morning? Write two or three sentences.",
+          "sample": "I wake up at seven. I wash my face and clean my teeth. Then I have breakfast and go to work."
+        }
+      ]
+    }
+  ]
+}

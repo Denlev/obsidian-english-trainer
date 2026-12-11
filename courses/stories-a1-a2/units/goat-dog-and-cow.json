@@ -1,0 +1,260 @@
+{
+  "id": "goat-dog-and-cow",
+  "number": "6",
+  "title": "Goat, Dog, and Cow",
+  "kind": "story",
+  "ru": "Коза, пёс и корова едут на такси; почему пёс бежит к каждой машине, а коза от неё убегает.",
+  "glossary": [
+    {
+      "word": "journey",
+      "en": "a trip from one place to another",
+      "ru": "путешествие, поездка"
+    },
+    {
+      "word": "taxi",
+      "en": "a car with a driver that you pay to take you somewhere",
+      "ru": "такси"
+    },
+    {
+      "word": "driver",
+      "en": "a person who drives a car or a bus",
+      "ru": "водитель"
+    },
+    {
+      "word": "fare",
+      "en": "the money you pay for a trip",
+      "ru": "плата за проезд"
+    },
+    {
+      "word": "pay",
+      "en": "to give money for something",
+      "ru": "платить"
+    },
+    {
+      "word": "change",
+      "en": "the money you get back when you pay too much",
+      "ru": "сдача"
+    },
+    {
+      "word": "annoyed",
+      "en": "a little angry",
+      "ru": "раздражённый"
+    },
+    {
+      "word": "arrest",
+      "en": "to take someone to the police",
+      "ru": "арестовать"
+    },
+    {
+      "word": "owe",
+      "en": "to have to give someone money or something",
+      "ru": "быть должным"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Коза, Пёс и Корова едут на такси, и в конце пути нужно заплатить за проезд.",
+      "parts": [
+        {
+          "md": "Goat, Dog, and Cow were great friends. One day they went on a *journey* in a *taxi*.\n\nWhen they reached the end of their journey, the *driver* asked them to *pay* their *fares*. Cow paid her fare.\n\nDog paid a bit extra, because he did not have the correct money."
+        }
+      ]
+    },
+    {
+      "ru": "Коза убегает, не заплатив, водитель сердится и уезжает без сдачи для Пса.",
+      "parts": [
+        {
+          "md": "The driver was about to give Dog his *change* when Goat ran away without paying anything.\n\nThe driver was very *annoyed*. He drove away without giving Dog his change."
+        }
+      ]
+    },
+    {
+      "ru": "Вот почему и сегодня Пёс ищет водителя, Коза боится машин, а Корова спокойно переходит дорогу.",
+      "parts": [
+        {
+          "md": "That is why, even today, Dog runs towards a car to peep inside and find the driver who *owes* him his change.\n\nGoat runs away from the sound of a car. She is afraid she will be *arrested* for not paying her fare.\n\nAnd Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full."
+        },
+        {
+          "md": "*Источник: [Goat, Dog, and Cow](https://storybooksafricanlanguages.net/stories/en/0004/), Fabian Wakholi (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0004/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "6.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "How did the three friends travel?",
+          "options": [
+            "On foot",
+            "By bus",
+            "By taxi"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Who paid more than the fare?",
+          "options": [
+            "Dog",
+            "Cow",
+            "Goat"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why did the driver drive away without giving Dog his change?",
+          "options": [
+            "He forgot.",
+            "He was very annoyed.",
+            "Dog did not want it."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Why does Goat run away from cars today?",
+          "options": [
+            "She wants to find the driver.",
+            "She does not like noise.",
+            "She is afraid she will be arrested for not paying."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "journey",
+        "fare",
+        "change",
+        "annoyed",
+        "owes"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Goat, Dog, and Cow went on a ___ in a taxi.",
+          "answers": [
+            [
+              "journey"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Cow paid her ___.",
+          "answers": [
+            [
+              "fare"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The driver was about to give Dog his ___.",
+          "answers": [
+            [
+              "change"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The driver was very ___ when Goat ran away.",
+          "answers": [
+            [
+              "annoyed"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Dog looks for the driver who ___ him his change.",
+          "answers": [
+            [
+              "owes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "fare",
+            "change",
+            "annoyed",
+            "arrest",
+            "owe"
+          ],
+          "right": [
+            "the money you get back when you pay too much",
+            "to take someone to the police",
+            "the money you pay for a trip",
+            "a little angry",
+            "to have to give someone money or something"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who ran away without paying? Write a short answer.",
+          "answers": [
+            "Goat",
+            "Goat ran away",
+            "The goat"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Why is Cow not bothered when a car is coming? Write a short answer.",
+          "answers": [
+            "She paid her fare",
+            "Because she paid her fare",
+            "She paid her fare in full",
+            "Because she paid her fare in full"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Which animal in the story do you like best? Why?",
+          "sample": "I like Cow, because she did the right thing and is not afraid of anything."
+        }
+      ]
+    }
+  ]
+}

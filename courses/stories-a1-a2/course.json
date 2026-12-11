@@ -1,0 +1,126 @@
+{
+  "id": "stories-a1-a2",
+  "title": "Short stories A1–A2",
+  "subtitle": "African Storybook · Global Storybooks",
+  "description": "15 коротких историй для начинающих (A1–A2) на английском: сказки, истории из жизни и одна биография. К каждой — словарик и упражнения; текст можно озвучить встроенным голосом.",
+  "level": "A1–A2",
+  "sections": [
+    {
+      "title": "A1",
+      "ru": "самые простые истории",
+      "units": [
+        {
+          "id": "tingi-and-the-cows",
+          "number": "1",
+          "title": "Tingi and the cows",
+          "ru": "Солдаты забирают коров Тинги и его бабушки, и им приходится прятаться в кустах.",
+          "ready": true
+        },
+        {
+          "id": "tom-the-banana-seller",
+          "number": "2",
+          "title": "Tom the banana seller",
+          "ru": "Том продаёт бананы на рынке, где фрукты обычно продают женщины, и не сдаётся.",
+          "ready": true
+        },
+        {
+          "id": "zama-is-great",
+          "number": "3",
+          "title": "Zama is great!",
+          "ru": "Зама рассказывает, как она сама встаёт, умывается, одевается и любит играть.",
+          "ready": true
+        },
+        {
+          "id": "punishment",
+          "number": "4",
+          "title": "Punishment",
+          "ru": "Брат Рахим съедает слишком много фруктов, и фрукты сами его «наказывают».",
+          "ready": true
+        },
+        {
+          "id": "khalai-talks-to-plants",
+          "number": "5",
+          "title": "Khalai talks to plants",
+          "ru": "Семилетняя Халай разговаривает с деревьями, травой и цветами по дороге в школу и домой.",
+          "ready": true
+        },
+        {
+          "id": "goat-dog-and-cow",
+          "number": "6",
+          "title": "Goat, Dog, and Cow",
+          "ru": "Коза, пёс и корова едут на такси; почему пёс бежит к каждой машине, а коза от неё убегает.",
+          "ready": true
+        },
+        {
+          "id": "children-of-wax",
+          "number": "7",
+          "title": "Children of wax",
+          "ru": "Дети из воска живут счастливо, но один мальчик не выдерживает и выходит на солнце.",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "A2",
+      "ru": "истории чуть длиннее",
+      "units": [
+        {
+          "id": "decision",
+          "number": "8",
+          "title": "Decision",
+          "ru": "В деревне много проблем, пока однажды жители не решают взяться за дело вместе.",
+          "ready": true
+        },
+        {
+          "id": "why-hippos-have-no-hair",
+          "number": "9",
+          "title": "Why hippos have no hair",
+          "ru": "Африканская сказка о том, почему у бегемота нет шерсти и почему он боится огня.",
+          "ready": true
+        },
+        {
+          "id": "chicken-and-millipede",
+          "number": "10",
+          "title": "Chicken and Millipede",
+          "ru": "Курица и многоножка играют в футбол; проигравшая Курица глотает друга, но он заставляет её его выплюнуть.",
+          "ready": true
+        },
+        {
+          "id": "anansi-and-wisdom",
+          "number": "11",
+          "title": "Anansi and Wisdom",
+          "ru": "Паук Ананси хочет оставить всю мудрость мира себе, но сын даёт ему совет, и горшок разбивается.",
+          "ready": true
+        },
+        {
+          "id": "nozibele-and-the-three-hairs",
+          "number": "12",
+          "title": "Nozibele and the three hairs",
+          "ru": "Девочка Нозибеле попадает в хижину к собаке-хозяину и хитро убегает с помощью трёх своих волосков.",
+          "ready": true
+        },
+        {
+          "id": "hen-and-eagle",
+          "number": "13",
+          "title": "Hen and Eagle",
+          "ru": "Курица и Орёл шьют себе крылья, но потеряв иглу, Курица навсегда осталась должна Орлу.",
+          "ready": true
+        },
+        {
+          "id": "what-vusis-sister-said",
+          "number": "14",
+          "title": "What Vusi’s sister said",
+          "ru": "Вузи несёт яйцо для свадебного торта, но по дороге всё теряет; сестра говорит ему главное.",
+          "ready": true
+        },
+        {
+          "id": "a-tiny-seed",
+          "number": "15",
+          "title": "A Tiny Seed: The Story of Wangari Maathai",
+          "ru": "Реальная история кенийки Вангари Маатай: от девочки в поле до получения Нобелевской премии мира за посаженные деревья.",
+          "ready": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "chicken-and-millipede",
+  "number": "10",
+  "title": "Chicken and Millipede",
+  "kind": "story",
+  "ru": "Курица и многоножка играют в футбол; проигравшая Курица глотает друга, но он заставляет её его выплюнуть.",
+  "glossary": [
+    {
+      "word": "compete",
+      "en": "to try to win against someone",
+      "ru": "соревноваться"
+    },
+    {
+      "word": "penalty",
+      "en": "in football, a free kick at the goal",
+      "ru": "пенальти"
+    },
+    {
+      "word": "score",
+      "en": "to get a point in a game",
+      "ru": "забить гол"
+    },
+    {
+      "word": "loser",
+      "en": "someone who does not win",
+      "ru": "проигравший"
+    },
+    {
+      "word": "furious",
+      "en": "extremely angry",
+      "ru": "в ярости"
+    },
+    {
+      "word": "beak",
+      "en": "the hard mouth of a bird",
+      "ru": "клюв"
+    },
+    {
+      "word": "swallow",
+      "en": "to make food go down your throat",
+      "ru": "проглотить"
+    },
+    {
+      "word": "tiny",
+      "en": "very small",
+      "ru": "крошечный"
+    },
+    {
+      "word": "disgusting",
+      "en": "so bad that it makes you feel sick",
+      "ru": "отвратительный"
+    },
+    {
+      "word": "enemy",
+      "en": "a person who is against you",
+      "ru": "враг"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Друзья Курица и Многоножка всё время соревнуются и решают сыграть в футбол.",
+      "parts": [
+        {
+          "md": "Chicken and Millipede were friends. But they were always *competing* with each other. One day they decided to play football to see who the best player was.\n\nThey went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.\n\nThey decided to play a *penalty* shoot-out. First Millipede was goal keeper. Chicken *scored* only one goal. Then it was the chicken’s turn to defend the goal.\n\nMillipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals."
+        }
+      ]
+    },
+    {
+      "ru": "Курица проигрывает, злится и проглатывает Многоножку.",
+      "parts": [
+        {
+          "md": "Chicken was *furious* that she lost. She was a very bad *loser*. Millipede started laughing because his friend was making such a fuss.\n\nChicken was so angry that she opened her *beak* wide and *swallowed* the millipede.\n\nAs Chicken was walking home, she met Mother Millipede. Mother Millipede asked, “Have you seen my child?” Chicken didn’t say anything. Mother Millipede was worried.\n\nThen Mother Millipede heard a *tiny* voice. “Help me mom!” cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken."
+        }
+      ]
+    },
+    {
+      "ru": "Многоножка пускает в ход свою «силу» — запах и вкус, — и Курица выкашливает её; с тех пор они враги.",
+      "parts": [
+        {
+          "md": "Mother Millipede shouted, “Use your special power my child!” Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.\n\nChicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was *disgusting*!\n\nChicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.\n\nFrom that time, chickens and millipedes were *enemies*."
+        },
+        {
+          "md": "*Источник: [Chicken and Millipede](https://storybooksafricanlanguages.net/stories/en/0141/), Winny Asara (African Storybook), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*\n\n[🎧 Слушать оригинал](https://storybooksafricanlanguages.net/stories/en/0141/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "10.1",
+      "instruction": "Read the story. Choose the correct answer.",
+      "ru": "Прочитайте историю и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "What did Chicken and Millipede want to find out?",
+          "options": [
+            "Who could eat more",
+            "Who was the best football player",
+            "Who ran faster"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "How many goals did Millipede score?",
+          "options": [
+            "One",
+            "Three",
+            "Five"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What did Chicken do when she lost?",
+          "options": [
+            "She laughed.",
+            "She went home.",
+            "She swallowed Millipede."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "How did the millipede get out?",
+          "options": [
+            "Mother Millipede pulled him out.",
+            "He made a bad smell and taste, and Chicken coughed him out.",
+            "He jumped out of her beak."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "instruction": "Complete the sentences with words from the box.",
+      "ru": "Вставьте слова из рамки в предложения.",
+      "box": [
+        "competing",
+        "scored",
+        "furious",
+        "beak",
+        "enemies"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "Chicken and Millipede were always ___ with each other.",
+          "answers": [
+            [
+              "competing"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Millipede kicked the ball and ___.",
+          "answers": [
+            [
+              "scored"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Chicken was ___ that she lost.",
+          "answers": [
+            [
+              "furious"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She opened her ___ wide.",
+          "answers": [
+            [
+              "beak"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "From that time, chickens and millipedes were ___.",
+          "answers": [
+            [
+              "enemies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "instruction": "Match the words with their meanings.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "penalty",
+            "loser",
+            "swallow",
+            "tiny",
+            "disgusting"
+          ],
+          "right": [
+            "someone who does not win",
+            "very small",
+            "in football, a free kick at the goal",
+            "to make food go down your throat",
+            "so bad that it makes you feel sick"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10.4",
+      "instruction": "Write a short answer.",
+      "ru": "Напишите короткий ответ.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who won the football game? Write a short answer.",
+          "answers": [
+            "Millipede",
+            "Millipede won",
+            "Millipede won the game"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Where did the tiny voice come from? Write a short answer.",
+          "answers": [
+            "From inside the chicken",
+            "Inside the chicken",
+            "It came from inside the chicken",
+            "The voice came from inside the chicken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10.5",
+      "instruction": "Talk or write about it.",
+      "ru": "Поговорите или напишите об этом.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Chicken was a bad loser. How do you feel when you lose a game?",
+          "sample": "I feel sad, but I try to say “well done” to the winner."
+        }
+      ]
+    }
+  ]
+}
