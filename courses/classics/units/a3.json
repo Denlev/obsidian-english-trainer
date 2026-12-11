@@ -1,0 +1,300 @@
+{
+  "id": "a3",
+  "number": "3",
+  "title": "The North Wind and the Sun · The Shepherd’s Boy and the Wolf",
+  "kind": "story",
+  "ru": "Тёплое солнце легче заставляет путника снять плащ, чем ветер, а мальчик-пастух слишком часто кричит «Волк!».",
+  "glossary": [
+    {
+      "word": "dispute",
+      "en": "to argue about something",
+      "ru": "спорить"
+    },
+    {
+      "word": "victor",
+      "en": "the person who wins",
+      "ru": "победитель"
+    },
+    {
+      "word": "wayfaring",
+      "en": "travelling on foot",
+      "ru": "странствующий"
+    },
+    {
+      "word": "keen",
+      "en": "strong and sharp (about a wind)",
+      "ru": "резкий, пронзительный"
+    },
+    {
+      "word": "blast",
+      "en": "a strong, sudden rush of wind",
+      "ru": "порыв"
+    },
+    {
+      "word": "genial",
+      "en": "warm and pleasant",
+      "ru": "тёплый, приятный"
+    },
+    {
+      "word": "garment",
+      "en": "a piece of clothing",
+      "ru": "предмет одежды"
+    },
+    {
+      "word": "persuasion",
+      "en": "making someone do something by talking, not by force",
+      "ru": "убеждение"
+    },
+    {
+      "word": "flock",
+      "en": "a group of sheep",
+      "ru": "стадо овец"
+    },
+    {
+      "word": "for their pains",
+      "en": "for their trouble and effort",
+      "ru": "за их труды"
+    },
+    {
+      "word": "alarmed",
+      "en": "suddenly afraid",
+      "ru": "встревоженный"
+    },
+    {
+      "word": "heed",
+      "en": "attention to what someone says",
+      "ru": "внимание"
+    },
+    {
+      "word": "lacerate",
+      "en": "to cut or tear flesh",
+      "ru": "растерзать"
+    }
+  ],
+  "rules": [
+    {
+      "title": "The North Wind and the Sun",
+      "ru": "Ветер и солнце спорят, кто сильнее: кто первым заставит путника раздеться.",
+      "parts": [
+        {
+          "md": "THE NORTH WIND and the Sun disputed as to which was the most powerful, and agreed that he should be declared the victor who could first strip a wayfaring man of his clothes. The North Wind first tried his power and blew with all his might, but the keener his blasts, the closer the Traveler wrapped his cloak around him, until at last, resigning all hope of victory, the Wind called upon the Sun to see what he could do. The Sun suddenly shone out with all his warmth. The Traveler no sooner felt his genial rays than he took off one garment after another, and at last, fairly overcome with heat, undressed and bathed in a stream that lay in his path.\n\n**Persuasion is better than Force.**"
+        }
+      ]
+    },
+    {
+      "title": "The Shepherd’s Boy and the Wolf",
+      "ru": "Мальчик обманывает жителей деревни, и когда волк приходит по-настоящему, ему никто не верит.",
+      "parts": [
+        {
+          "md": "A SHEPHERD-BOY, who watched a flock of sheep near a village, brought out the villagers three or four times by crying out, “Wolf! Wolf!” and when his neighbors came to help him, laughed at them for their pains. The Wolf, however, did truly come at last. The Shepherd-boy, now really alarmed, shouted in an agony of terror: “Pray, do come and help me; the Wolf is killing the sheep;” but no one paid any heed to his cries, nor rendered any assistance. The Wolf, having no cause of fear, at his leisure lacerated or destroyed the whole flock.\n\n**There is no believing a liar, even when he speaks the truth.**"
+        },
+        {
+          "md": "*Источник: [Three hundred Æsop’s Fables](https://www.gutenberg.org/ebooks/21), Aesop, translated by George Fyler Townsend, public domain (Project Gutenberg). Text unchanged.*"
+        },
+        {
+          "md": "[🎧 Слушать оригинал](https://librivox.org/three-hundred-aesops-fables-by-aesop/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3.1",
+      "instruction": "Read the fables. Choose the best answer.",
+      "ru": "Прочитайте басни и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "How do the Wind and the Sun decide who is stronger?",
+          "options": [
+            "They have a race.",
+            "Who can take the Traveler’s clothes first.",
+            "Who can make more noise.",
+            "Who can stay longer in the sky."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does the Traveler do when the Wind blows hard?",
+          "options": [
+            "He runs away.",
+            "He takes off his cloak.",
+            "He wraps his cloak around him more closely.",
+            "He sits down."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What does the Traveler do at the end?",
+          "options": [
+            "He bathes in a stream.",
+            "He falls asleep.",
+            "He thanks the Wind.",
+            "He puts on more clothes."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why do the villagers stop coming when the boy cries “Wolf!”?",
+          "options": [
+            "They are busy.",
+            "They are afraid of the Wolf.",
+            "He has lied to them before.",
+            "They cannot hear him."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What happens to the flock in the end?",
+          "options": [
+            "The dog saves it.",
+            "The Wolf kills the sheep.",
+            "The shepherd takes it home.",
+            "Nothing happens."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "instruction": "Match each word with its meaning.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "dispute",
+            "victor",
+            "garment",
+            "flock",
+            "heed"
+          ],
+          "right": [
+            "a piece of clothing",
+            "attention",
+            "a group of sheep",
+            "a winner",
+            "to argue"
+          ],
+          "answer": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "instruction": "Complete the sentences with words from the fables.",
+      "ru": "Вставьте слова из басен.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "The North Wind first tried his power and blew with all his might, but the keener his blasts, the ___ the Traveler wrapped his cloak around him.",
+          "answers": [
+            [
+              "closer"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Traveler no sooner felt his genial rays than he took off one ___ after another.",
+          "answers": [
+            [
+              "garment"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Wolf, however, did truly come at ___.",
+          "answers": [
+            [
+              "last"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Pray, do come and help me; the Wolf is killing the ___.",
+          "answers": [
+            [
+              "sheep"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "instruction": "Match each moral with its fable.",
+      "ru": "Соедините мораль с басней.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "Persuasion is better than Force.",
+            "There is no believing a liar, even when he speaks the truth."
+          ],
+          "right": [
+            "The North Wind and the Sun",
+            "The Shepherd’s Boy and the Wolf"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "instruction": "Answer in one sentence.",
+      "ru": "Ответьте одним предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Who wins the contest, and how? (Start: The …)",
+          "answers": [
+            "The Sun wins because he shines warmly and the Traveler takes off his cloak.",
+            "The Sun wins by shining warmly."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Why did nobody help the Shepherd’s Boy the last time? (Start: Nobody helped him because …)",
+          "answers": [
+            "Nobody helped him because he had lied to them before.",
+            "Nobody helped him because they did not believe him."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.6",
+      "instruction": "Talk about it.",
+      "ru": "Обсудите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "When is it better to persuade people than to force them? Give an example.",
+          "sample": "A teacher gets better results when she explains why homework is useful than when she only threatens bad marks."
+        },
+        {
+          "type": "open",
+          "prompt": "Why is it important to tell the truth even in small things?",
+          "sample": "If you often lie, people will not believe you when you really need their help."
+        }
+      ]
+    }
+  ]
+}

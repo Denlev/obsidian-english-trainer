@@ -1,0 +1,374 @@
+{
+  "id": "sb2",
+  "number": "10",
+  "title": "A Scandal in Bohemia, part 2: The Groom and the Wedding",
+  "kind": "story",
+  "ru": "Холмс весь день играет разные роли: конюх, свидетель на свадьбе и священник; он готовит хитрый план, чтобы узнать, где спрятана фотография.",
+  "glossary": [
+    {
+      "word": "groom",
+      "en": "a servant who looks after horses",
+      "ru": "конюх"
+    },
+    {
+      "word": "ill-kempt",
+      "en": "untidy; not combed or cared for",
+      "ru": "неопрятный"
+    },
+    {
+      "word": "disreputable",
+      "en": "not respectable; looking bad",
+      "ru": "непрезентабельный"
+    },
+    {
+      "word": "mews",
+      "en": "a small street with old stables, now homes",
+      "ru": "конюшенный переулок"
+    },
+    {
+      "word": "ostler",
+      "en": "a man who looks after horses at an inn",
+      "ru": "конюх при трактире"
+    },
+    {
+      "word": "ominous",
+      "en": "giving a feeling that something bad will happen",
+      "ru": "зловещий"
+    },
+    {
+      "word": "hansom",
+      "en": "a light horse carriage with two wheels",
+      "ru": "кэб"
+    },
+    {
+      "word": "preposterous",
+      "en": "completely silly or unreasonable",
+      "ru": "нелепый"
+    },
+    {
+      "word": "spinster",
+      "en": "(old) an unmarried woman",
+      "ru": "незамужняя женщина"
+    },
+    {
+      "word": "sovereign",
+      "en": "an old British gold coin",
+      "ru": "золотой соверен"
+    },
+    {
+      "word": "menaced",
+      "en": "threatened",
+      "ru": "под угрозой"
+    },
+    {
+      "word": "neutral",
+      "en": "not taking either side",
+      "ru": "нейтральный"
+    },
+    {
+      "word": "smoke-rocket",
+      "en": "a tube that gives out thick smoke when it burns",
+      "ru": "дымовая шашка"
+    },
+    {
+      "word": "Nonconformist",
+      "en": "a Protestant who does not belong to the Church of England",
+      "ru": "нонконформист (протестант)"
+    }
+  ],
+  "rules": [
+    {
+      "ru": "Ватсон ждёт Холмса на Бейкер-стрит; тот возвращается в облике пьяного конюха.",
+      "parts": [
+        {
+          "md": "At three o’clock precisely I was at Baker Street, but Holmes had not yet returned. The landlady informed me that he had left the house shortly after eight o’clock in the morning. I sat down beside the fire, however, with the intention of awaiting him, however long he might be. I was already deeply interested in his inquiry, for, though it was surrounded by none of the grim and strange features which were associated with the two crimes which I have already recorded, still, the nature of the case and the exalted station of his client gave it a character of its own. Indeed, apart from the nature of the investigation which my friend had on hand, there was something in his masterly grasp of a situation, and his keen, incisive reasoning, which made it a pleasure to me to study his system of work, and to follow the quick, subtle methods by which he disentangled the most inextricable mysteries. So accustomed was I to his invariable success that the very possibility of his failing had ceased to enter into my head.\n\nIt was close upon four before the door opened, and a drunken-looking groom, ill-kempt and side-whiskered, with an inflamed face and disreputable clothes, walked into the room. Accustomed as I was to my friend’s amazing powers in the use of disguises, I had to look three times before I was certain that it was indeed he. With a nod he vanished into the bedroom, whence he emerged in five minutes tweed-suited and respectable, as of old. Putting his hands into his pockets, he stretched out his legs in front of the fire and laughed heartily for some minutes.\n\n“Well, really!” he cried, and then he choked and laughed again until he was obliged to lie back, limp and helpless, in the chair.\n\n“What is it?”\n\n“It’s quite too funny. I am sure you could never guess how I employed my morning, or what I ended by doing.”\n\n“I can’t imagine. I suppose that you have been watching the habits, and perhaps the house, of Miss Irene Adler.”"
+        }
+      ]
+    },
+    {
+      "ru": "Холмс осматривает дом Айрин Адлер и узнаёт от конюхов о её привычках и о частом гостье, адвокате Готфриде Нортоне.",
+      "parts": [
+        {
+          "md": "“Quite so; but the sequel was rather unusual. I will tell you, however. I left the house a little after eight o’clock this morning in the character of a groom out of work. There is a wonderful sympathy and freemasonry among horsey men. Be one of them, and you will know all that there is to know. I soon found Briony Lodge. It is a *bijou* villa, with a garden at the back, but built out in front right up to the road, two stories. Chubb lock to the door. Large sitting-room on the right side, well furnished, with long windows almost to the floor, and those preposterous English window fasteners which a child could open. Behind there was nothing remarkable, save that the passage window could be reached from the top of the coach-house. I walked round it and examined it closely from every point of view, but without noting anything else of interest.\n\n“I then lounged down the street and found, as I expected, that there was a mews in a lane which runs down by one wall of the garden. I lent the ostlers a hand in rubbing down their horses, and received in exchange twopence, a glass of half-and-half, two fills of shag tobacco, and as much information as I could desire about Miss Adler, to say nothing of half a dozen other people in the neighbourhood in whom I was not in the least interested, but whose biographies I was compelled to listen to.”\n\n“And what of Irene Adler?” I asked.\n\n“Oh, she has turned all the men’s heads down in that part. She is the daintiest thing under a bonnet on this planet. So say the Serpentine-mews, to a man. She lives quietly, sings at concerts, drives out at five every day, and returns at seven sharp for dinner. Seldom goes out at other times, except when she sings. Has only one male visitor, but a good deal of him. He is dark, handsome, and dashing, never calls less than once a day, and often twice. He is a Mr. Godfrey Norton, of the Inner Temple. See the advantages of a cabman as a confidant. They had driven him home a dozen times from Serpentine-mews, and knew all about him. When I had listened to all they had to tell, I began to walk up and down near Briony Lodge once more, and to think over my plan of campaign.\n\n“This Godfrey Norton was evidently an important factor in the matter. He was a lawyer. That sounded ominous. What was the relation between them, and what the object of his repeated visits? Was she his client, his friend, or his mistress? If the former, she had probably transferred the photograph to his keeping. If the latter, it was less likely. On the issue of this question depended whether I should continue my work at Briony Lodge, or turn my attention to the gentleman’s chambers in the Temple. It was a delicate point, and it widened the field of my inquiry. I fear that I bore you with these details, but I have to let you see my little difficulties, if you are to understand the situation.”\n\n“I am following you closely,” I answered."
+        }
+      ]
+    },
+    {
+      "ru": "Нортон мчится к церкви; Холмса неожиданно просят стать свидетелем на их свадьбе.",
+      "parts": [
+        {
+          "md": "“I was still balancing the matter in my mind when a hansom cab drove up to Briony Lodge, and a gentleman sprang out. He was a remarkably handsome man, dark, aquiline, and moustached—evidently the man of whom I had heard. He appeared to be in a great hurry, shouted to the cabman to wait, and brushed past the maid who opened the door with the air of a man who was thoroughly at home.\n\n“He was in the house about half an hour, and I could catch glimpses of him in the windows of the sitting-room, pacing up and down, talking excitedly, and waving his arms. Of her I could see nothing. Presently he emerged, looking even more flurried than before. As he stepped up to the cab, he pulled a gold watch from his pocket and looked at it earnestly, ‘Drive like the devil,’ he shouted, ‘first to Gross & Hankey’s in Regent Street, and then to the Church of St. Monica in the Edgeware Road. Half a guinea if you do it in twenty minutes!’\n\n“Away they went, and I was just wondering whether I should not do well to follow them when up the lane came a neat little landau, the coachman with his coat only half-buttoned, and his tie under his ear, while all the tags of his harness were sticking out of the buckles. It hadn’t pulled up before she shot out of the hall door and into it. I only caught a glimpse of her at the moment, but she was a lovely woman, with a face that a man might die for.\n\n“‘The Church of St. Monica, John,’ she cried, ‘and half a sovereign if you reach it in twenty minutes.’\n\n“This was quite too good to lose, Watson. I was just balancing whether I should run for it, or whether I should perch behind her landau when a cab came through the street. The driver looked twice at such a shabby fare, but I jumped in before he could object. ‘The Church of St. Monica,’ said I, ‘and half a sovereign if you reach it in twenty minutes.’ It was twenty-five minutes to twelve, and of course it was clear enough what was in the wind.\n\n“My cabby drove fast. I don’t think I ever drove faster, but the others were there before us. The cab and the landau with their steaming horses were in front of the door when I arrived. I paid the man and hurried into the church. There was not a soul there save the two whom I had followed and a surpliced clergyman, who seemed to be expostulating with them. They were all three standing in a knot in front of the altar. I lounged up the side aisle like any other idler who has dropped into a church. Suddenly, to my surprise, the three at the altar faced round to me, and Godfrey Norton came running as hard as he could towards me.\n\n“‘Thank God,’ he cried. ‘You’ll do. Come! Come!’\n\n“‘What then?’ I asked.\n\n“‘Come, man, come, only three minutes, or it won’t be legal.’\n\n“I was half-dragged up to the altar, and before I knew where I was I found myself mumbling responses which were whispered in my ear, and vouching for things of which I knew nothing, and generally assisting in the secure tying up of Irene Adler, spinster, to Godfrey Norton, bachelor. It was all done in an instant, and there was the gentleman thanking me on the one side and the lady on the other, while the clergyman beamed on me in front. It was the most preposterous position in which I ever found myself in my life, and it was the thought of it that started me laughing just now. It seems that there had been some informality about their license, that the clergyman absolutely refused to marry them without a witness of some sort, and that my lucky appearance saved the bridegroom from having to sally out into the streets in search of a best man. The bride gave me a sovereign, and I mean to wear it on my watch chain in memory of the occasion.”"
+        }
+      ]
+    },
+    {
+      "ru": "Холмс объясняет, что из-за брака его планы под угрозой, и просит Ватсона о помощи.",
+      "parts": [
+        {
+          "md": "“This is a very unexpected turn of affairs,” said I; “and what then?”\n\n“Well, I found my plans very seriously menaced. It looked as if the pair might take an immediate departure, and so necessitate very prompt and energetic measures on my part. At the church door, however, they separated, he driving back to the Temple, and she to her own house. ‘I shall drive out in the park at five as usual,’ she said as she left him. I heard no more. They drove away in different directions, and I went off to make my own arrangements.”\n\n“Which are?”\n\n“Some cold beef and a glass of beer,” he answered, ringing the bell. “I have been too busy to think of food, and I am likely to be busier still this evening. By the way, Doctor, I shall want your co-operation.”\n\n“I shall be delighted.”\n\n“You don’t mind breaking the law?”\n\n“Not in the least.”\n\n“Nor running a chance of arrest?”\n\n“Not in a good cause.”\n\n“Oh, the cause is excellent!”\n\n“Then I am your man.”\n\n“I was sure that I might rely on you.”\n\n“But what is it you wish?”"
+        }
+      ]
+    },
+    {
+      "ru": "Холмс рассказывает свой план: Ватсон должен бросить в окно дымовую шашку и крикнуть «Пожар!».",
+      "parts": [
+        {
+          "md": "“When Mrs. Turner has brought in the tray I will make it clear to you. Now,” he said as he turned hungrily on the simple fare that our landlady had provided, “I must discuss it while I eat, for I have not much time. It is nearly five now. In two hours we must be on the scene of action. Miss Irene, or Madame, rather, returns from her drive at seven. We must be at Briony Lodge to meet her.”\n\n“And what then?”\n\n“You must leave that to me. I have already arranged what is to occur. There is only one point on which I must insist. You must not interfere, come what may. You understand?”\n\n“I am to be neutral?”\n\n“To do nothing whatever. There will probably be some small unpleasantness. Do not join in it. It will end in my being conveyed into the house. Four or five minutes afterwards the sitting-room window will open. You are to station yourself close to that open window.”\n\n“Yes.”\n\n“You are to watch me, for I will be visible to you.”\n\n“Yes.”\n\n“And when I raise my hand—so—you will throw into the room what I give you to throw, and will, at the same time, raise the cry of fire. You quite follow me?”\n\n“Entirely.”\n\n“It is nothing very formidable,” he said, taking a long cigar-shaped roll from his pocket. “It is an ordinary plumber’s smoke-rocket, fitted with a cap at either end to make it self-lighting. Your task is confined to that. When you raise your cry of fire, it will be taken up by quite a number of people. You may then walk to the end of the street, and I will rejoin you in ten minutes. I hope that I have made myself clear?”\n\n“I am to remain neutral, to get near the window, to watch you, and at the signal to throw in this object, then to raise the cry of fire, and to wait you at the corner of the street.”\n\n“Precisely.”\n\n“Then you may entirely rely on me.”\n\n“That is excellent. I think, perhaps, it is almost time that I prepare for the new role I have to play.”"
+        }
+      ]
+    },
+    {
+      "ru": "Холмс возвращается к Ватсону в образе добродушного священника.",
+      "parts": [
+        {
+          "md": "He disappeared into his bedroom and returned in a few minutes in the character of an amiable and simple-minded Nonconformist clergyman. His broad black hat, his baggy trousers, his white tie, his sympathetic smile, and general look of peering and benevolent curiosity were such as Mr. John Hare alone could have equalled. It was not merely that Holmes changed his costume. His expression, his manner, his very soul seemed to vary with every fresh part that he assumed. The stage lost a fine actor, even as science lost an acute reasoner, when he became a specialist in crime."
+        },
+        {
+          "md": "*Источник: [The Adventures of Sherlock Holmes](https://www.gutenberg.org/ebooks/1661), Arthur Conan Doyle, «A Scandal in Bohemia», public domain (Project Gutenberg). Text unchanged, split into three parts.*"
+        },
+        {
+          "md": "[🎧 Слушать оригинал](https://librivox.org/a-scandal-in-bohemia-by-sir-arthur-conan-doyle/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2.1",
+      "instruction": "Read the story. Choose the best answer.",
+      "ru": "Прочитайте рассказ и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "How does Holmes come back to Baker Street at about four o’clock?",
+          "options": [
+            "As a drunken-looking groom",
+            "As a policeman",
+            "As a clergyman",
+            "As a doctor"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Where does Holmes get information about Irene Adler?",
+          "options": [
+            "From the police",
+            "From the stable men near her house",
+            "From the newspapers",
+            "From her maid"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Who is Godfrey Norton?",
+          "options": [
+            "A doctor",
+            "A groom",
+            "An actor",
+            "A lawyer who visits Irene Adler often"
+          ],
+          "answer": 3
+        },
+        {
+          "type": "choice",
+          "text": "Why does Holmes go into the church?",
+          "options": [
+            "He wants to pray.",
+            "He is following Norton and Irene Adler.",
+            "He wants to find the clergyman.",
+            "He is looking for Watson."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does Holmes become in the church?",
+          "options": [
+            "A guest",
+            "A witness at the wedding",
+            "The bridegroom",
+            "The clergyman"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What must Watson do when Holmes raises his hand?",
+          "options": [
+            "Call the police",
+            "Run away",
+            "Throw in the smoke-rocket and cry “Fire!”",
+            "Take the photograph"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "instruction": "Match each word with its meaning.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "ill-kempt",
+            "ominous",
+            "preposterous",
+            "menaced",
+            "neutral"
+          ],
+          "right": [
+            "threatened",
+            "completely silly",
+            "not taking either side",
+            "giving a feeling of danger",
+            "untidy"
+          ],
+          "answer": [
+            4,
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "instruction": "Complete the sentences with words from the story.",
+      "ru": "Вставьте слова из рассказа.",
+      "box": [
+        "work",
+        "lawyer",
+        "sovereign",
+        "what may",
+        "nothing"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "I left the house a little after eight o’clock this morning in the character of a groom out of ___.",
+          "answers": [
+            [
+              "work"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "He was a ___. That sounded ominous.",
+          "answers": [
+            [
+              "lawyer"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The bride gave me a ___, and I mean to wear it on my watch chain in memory of the occasion.",
+          "answers": [
+            [
+              "sovereign"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "You must not interfere, come ___.",
+          "answers": [
+            [
+              "what may"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "instruction": "Are these sentences true or false?",
+      "ru": "Верны ли эти утверждения?",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Watson recognised Holmes at once when he came in as a groom.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Irene Adler lives quietly and drives out at five every day.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "The wedding took place in the Church of St. Monica.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Holmes tells Watson to join in the fight in the street.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "instruction": "Answer in one sentence.",
+      "ru": "Ответьте одним предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Why did the clergyman need Holmes? (Start: He needed …)",
+          "answers": [
+            "He needed a witness for the wedding.",
+            "He refused to marry them without a witness."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What is Holmes’s plan for finding the photograph? (Start: He wants Irene Adler to …)",
+          "answers": [
+            "He wants Irene Adler to show him where it is.",
+            "He wants her to show him the hiding place when she thinks the house is on fire."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "instruction": "Talk about it.",
+      "ru": "Обсудите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Holmes uses many disguises. Why is acting an important skill for a detective?",
+          "sample": "People talk more freely to someone who looks like them, so a detective who can act learns more."
+        },
+        {
+          "type": "open",
+          "prompt": "Is it right to break the law “in a good cause”, as Holmes asks Watson to do? Discuss.",
+          "sample": "It depends. In this story nobody is hurt, but I think it is risky to decide for yourself what a good cause is."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "classics",
+  "title": "Classics: Aesop, O. Henry, Sherlock Holmes",
+  "subtitle": "Public-domain stories with glossaries and exercises",
+  "description": "Классика в оригинале: басни Эзопа, три рассказа О. Генри и два дела Шерлока Холмса. Тексты без адаптации, со словариком и упражнениями; уровень растёт от A2 до C1.",
+  "level": "A2–C1",
+  "sections": [
+    {
+      "title": "Aesop’s Fables",
+      "ru": "Басни Эзопа (A2–B1)",
+      "units": [
+        {
+          "id": "a1",
+          "number": "1",
+          "title": "The Lion and the Mouse · The Fox and the Grapes",
+          "ru": "Лев и мышь; лиса и виноград",
+          "ready": true
+        },
+        {
+          "id": "a2",
+          "number": "2",
+          "title": "The Hare and the Tortoise · The Crow and the Pitcher",
+          "ru": "Заяц и черепаха; ворона и кувшин",
+          "ready": true
+        },
+        {
+          "id": "a3",
+          "number": "3",
+          "title": "The North Wind and the Sun · The Shepherd’s Boy and the Wolf",
+          "ru": "Северный ветер и солнце; мальчик-пастух и волк",
+          "ready": true
+        },
+        {
+          "id": "a4",
+          "number": "4",
+          "title": "The Wolf and the Crane · The Wolf in Sheep’s Clothing",
+          "ru": "Волк и журавль; волк в овечьей шкуре",
+          "ready": true
+        },
+        {
+          "id": "a5",
+          "number": "5",
+          "title": "The Bat and the Weasels · The Thief and the Innkeeper",
+          "ru": "Летучая мышь и ласки; вор и трактирщик",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "O. Henry",
+      "ru": "О. Генри (B1–B2)",
+      "units": [
+        {
+          "id": "o1",
+          "number": "6",
+          "title": "The Gift of the Magi",
+          "ru": "Дары волхвов",
+          "ready": true
+        },
+        {
+          "id": "o2",
+          "number": "7",
+          "title": "After Twenty Years",
+          "ru": "Двадцать лет спустя",
+          "ready": true
+        },
+        {
+          "id": "o3",
+          "number": "8",
+          "title": "The Cop and the Anthem",
+          "ru": "Полицейский и гимн",
+          "ready": true
+        }
+      ]
+    },
+    {
+      "title": "Sherlock Holmes",
+      "ru": "Шерлок Холмс (B2–C1)",
+      "units": [
+        {
+          "id": "sb1",
+          "number": "9",
+          "title": "A Scandal in Bohemia, part 1: The King’s Visit",
+          "ru": "Скандал в Богемии, часть 1: визит короля",
+          "ready": true
+        },
+        {
+          "id": "sb2",
+          "number": "10",
+          "title": "A Scandal in Bohemia, part 2: The Groom and the Wedding",
+          "ru": "Скандал в Богемии, часть 2: конюх и свадьба",
+          "ready": true
+        },
+        {
+          "id": "sb3",
+          "number": "11",
+          "title": "A Scandal in Bohemia, part 3: The Woman",
+          "ru": "Скандал в Богемии, часть 3: та самая женщина",
+          "ready": true
+        },
+        {
+          "id": "rh1",
+          "number": "12",
+          "title": "The Red-Headed League, part 1: The Advertisement",
+          "ru": "Союз рыжих, часть 1: объявление",
+          "ready": true
+        },
+        {
+          "id": "rh2",
+          "number": "13",
+          "title": "The Red-Headed League, part 2: The League Is Dissolved",
+          "ru": "Союз рыжих, часть 2: союз распущен",
+          "ready": true
+        },
+        {
+          "id": "rh3",
+          "number": "14",
+          "title": "The Red-Headed League, part 3: The Cellar",
+          "ru": "Союз рыжих, часть 3: подвал",
+          "ready": true
+        }
+      ]
+    }
+  ]
+}

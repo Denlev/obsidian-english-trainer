@@ -1,0 +1,308 @@
+{
+  "id": "a1",
+  "number": "1",
+  "title": "The Lion and the Mouse · The Fox and the Grapes",
+  "kind": "story",
+  "ru": "Две самые известные басни: мышь отплатила льву за добро, а лиса «разлюбила» виноград, до которого не смогла дотянуться.",
+  "glossary": [
+    {
+      "word": "entreat",
+      "en": "to ask someone very seriously, almost begging",
+      "ru": "умолять"
+    },
+    {
+      "word": "piteously",
+      "en": "in a sad way that makes people feel sorry",
+      "ru": "жалобно"
+    },
+    {
+      "word": "spare",
+      "en": "to not kill or hurt someone",
+      "ru": "пощадить"
+    },
+    {
+      "word": "gnaw",
+      "en": "to bite something again and again",
+      "ru": "грызть"
+    },
+    {
+      "word": "ridicule",
+      "en": "to laugh at someone in an unkind way",
+      "ru": "высмеивать"
+    },
+    {
+      "word": "repayment",
+      "en": "something you give back for a kindness or a debt",
+      "ru": "возврат долга, ответная услуга"
+    },
+    {
+      "word": "confer benefits",
+      "en": "to do good things for someone",
+      "ru": "оказывать услуги"
+    },
+    {
+      "word": "famished",
+      "en": "very, very hungry",
+      "ru": "изголодавшийся"
+    },
+    {
+      "word": "cluster",
+      "en": "a group of things growing close together",
+      "ru": "гроздь"
+    },
+    {
+      "word": "trellised",
+      "en": "growing on a wooden frame",
+      "ru": "выращенный на шпалере"
+    },
+    {
+      "word": "wearied",
+      "en": "made very tired",
+      "ru": "утомилась"
+    },
+    {
+      "word": "in vain",
+      "en": "without any success",
+      "ru": "напрасно"
+    },
+    {
+      "word": "sour",
+      "en": "with a sharp taste, like a lemon",
+      "ru": "кислый"
+    }
+  ],
+  "rules": [
+    {
+      "title": "The Lion and the Mouse",
+      "ru": "Лев отпускает мышь, а потом мышь спасает льва из ловушки охотников.",
+      "parts": [
+        {
+          "md": "A LION was awakened from sleep by a Mouse running over his face. Rising up angrily, he caught him and was about to kill him, when the Mouse piteously entreated, saying: “If you would only spare my life, I would be sure to repay your kindness.” The Lion laughed and let him go. It happened shortly after this that the Lion was caught by some hunters, who bound him by strong ropes to the ground. The Mouse, recognizing his roar, came and gnawed the rope with his teeth, and set him free, exclaiming:\n\n“You ridiculed the idea of my ever being able to help you, not expecting to receive from me any repayment of your favour; now you know that it is possible for even a Mouse to confer benefits on a Lion.”"
+        }
+      ]
+    },
+    {
+      "title": "The Fox and the Grapes",
+      "ru": "Голодная лиса не может достать виноград и говорит, что он кислый.",
+      "parts": [
+        {
+          "md": "A FAMISHED FOX saw some clusters of ripe black grapes hanging from a trellised vine. She resorted to all her tricks to get at them, but wearied herself in vain, for she could not reach them. At last she turned away, hiding her disappointment and saying: “The Grapes are sour, and not ripe as I thought.”"
+        },
+        {
+          "md": "*Источник: [Three hundred Æsop’s Fables](https://www.gutenberg.org/ebooks/21), Aesop, translated by George Fyler Townsend, public domain (Project Gutenberg). Text unchanged.*"
+        },
+        {
+          "md": "[🎧 Слушать оригинал](https://librivox.org/three-hundred-aesops-fables-by-aesop/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "1.1",
+      "instruction": "Read the fables. Choose the best answer.",
+      "ru": "Прочитайте басни и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Why does the Lion let the Mouse go?",
+          "options": [
+            "He is not hungry.",
+            "He thinks the Mouse’s promise is funny.",
+            "He is afraid of the Mouse.",
+            "The Mouse gives him food."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Who catches the Lion?",
+          "options": [
+            "Another lion",
+            "The Mouse",
+            "Some hunters",
+            "A Wolf"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "How does the Mouse set the Lion free?",
+          "options": [
+            "He calls his friends.",
+            "He bites through the ropes.",
+            "He digs under the Lion.",
+            "He asks the hunters."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Why does the Fox turn away from the grapes?",
+          "options": [
+            "She is not hungry.",
+            "The grapes are bad.",
+            "A farmer comes.",
+            "She cannot reach them."
+          ],
+          "answer": 3
+        },
+        {
+          "type": "choice",
+          "text": "What does the Fox say about the grapes at the end?",
+          "options": [
+            "They are too high.",
+            "They are too sweet.",
+            "They are sour and not ripe.",
+            "They belong to someone else."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "instruction": "Match each word with its meaning.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "entreat",
+            "spare",
+            "gnaw",
+            "famished",
+            "sour"
+          ],
+          "right": [
+            "very hungry",
+            "with a sharp taste",
+            "to bite again and again",
+            "to ask very seriously",
+            "to not kill someone"
+          ],
+          "answer": [
+            3,
+            4,
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "instruction": "Complete the sentences with words from the fables.",
+      "ru": "Вставьте слова из басен.",
+      "box": [
+        "running",
+        "gnawed",
+        "vain",
+        "sour",
+        "spared"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "A LION was awakened from sleep by a Mouse ___ over his face.",
+          "answers": [
+            [
+              "running"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Mouse, recognizing his roar, came and ___ the rope with his teeth, and set him free.",
+          "answers": [
+            [
+              "gnawed"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "She resorted to all her tricks to get at them, but wearied herself in ___.",
+          "answers": [
+            [
+              "vain"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "“The Grapes are ___, and not ripe as I thought.”",
+          "answers": [
+            [
+              "sour"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "instruction": "The fables have no written moral. Which lesson belongs to which fable?",
+      "ru": "У этих басен нет мораль-строки. Какой урок к какой басне подходит?",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "The Lion and the Mouse",
+            "The Fox and the Grapes"
+          ],
+          "right": [
+            "A small, weak friend can be a great help.",
+            "People pretend they do not want what they cannot have.",
+            "Slow but steady wins the race."
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "instruction": "Answer in one sentence.",
+      "ru": "Ответьте одним предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What did the Mouse do for the Lion? (Start: The Mouse …)",
+          "answers": [
+            "The Mouse gnawed the rope and set the Lion free.",
+            "The Mouse bit through the ropes and freed the Lion."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What did the Lion say to the Mouse’s promise, and what did he do? (Start: The Lion …)",
+          "answers": [
+            "The Lion laughed and let him go.",
+            "The Lion laughed and let the Mouse go."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.6",
+      "instruction": "Talk about it.",
+      "ru": "Обсудите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Do you think the Fox really believes the grapes are sour? Why do people say things like this?",
+          "sample": "I think she knows they are not sour. She says it because she does not want to feel bad about failing."
+        },
+        {
+          "type": "open",
+          "prompt": "Have you ever helped someone who later helped you? Tell the story.",
+          "sample": "My neighbour once looked after my cat. Later I helped him carry boxes."
+        }
+      ]
+    }
+  ]
+}

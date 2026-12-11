@@ -1,0 +1,307 @@
+{
+  "id": "a4",
+  "number": "4",
+  "title": "The Wolf and the Crane · The Wolf in Sheep’s Clothing",
+  "kind": "story",
+  "ru": "Две басни про волка: неблагодарный волк не платит журавлю за помощь, а хитрый волк в овечьей шкуре попадает в собственную ловушку.",
+  "glossary": [
+    {
+      "word": "hire",
+      "en": "to pay someone to do a job",
+      "ru": "нанять"
+    },
+    {
+      "word": "extract",
+      "en": "to take something out",
+      "ru": "вытащить"
+    },
+    {
+      "word": "grin",
+      "en": "to smile in a wide, sometimes unpleasant way",
+      "ru": "скалиться, ухмыляться"
+    },
+    {
+      "word": "recompense",
+      "en": "payment or reward for something",
+      "ru": "вознаграждение"
+    },
+    {
+      "word": "jaws",
+      "en": "the bones of the mouth, with the teeth",
+      "ru": "челюсти"
+    },
+    {
+      "word": "reward",
+      "en": "something you get for doing a good thing",
+      "ru": "награда"
+    },
+    {
+      "word": "injury",
+      "en": "physical harm",
+      "ru": "вред, рана"
+    },
+    {
+      "word": "disguise",
+      "en": "to change your appearance so people do not know you",
+      "ru": "переодеваться, маскироваться"
+    },
+    {
+      "word": "encased",
+      "en": "closed in something on all sides",
+      "ru": "заключённый, облачённый"
+    },
+    {
+      "word": "pasture",
+      "en": "to feed on grass in a field",
+      "ru": "пастись"
+    },
+    {
+      "word": "fold",
+      "en": "a closed place for sheep",
+      "ru": "загон для овец"
+    },
+    {
+      "word": "secure",
+      "en": "safe, well closed",
+      "ru": "надёжный"
+    },
+    {
+      "word": "mistakenly",
+      "en": "by mistake",
+      "ru": "по ошибке"
+    }
+  ],
+  "rules": [
+    {
+      "title": "The Wolf and the Crane",
+      "ru": "Журавль вытаскивает кость из горла волка, но волк не хочет платить.",
+      "parts": [
+        {
+          "md": "A WOLF who had a bone stuck in his throat hired a Crane, for a large sum, to put her head into his mouth and draw out the bone. When the Crane had extracted the bone and demanded the promised payment, the Wolf, grinning and grinding his teeth, exclaimed: “Why, you have surely already had a sufficient recompense, in having been permitted to draw out your head in safety from the mouth and jaws of a wolf.”\n\n**In serving the wicked, expect no reward, and be thankful if you escape injury for your pains.**"
+        }
+      ]
+    },
+    {
+      "title": "The Wolf in Sheep’s Clothing",
+      "ru": "Волк переодевается овцой, чтобы легче добыть еду, но пастух по ошибке убивает его.",
+      "parts": [
+        {
+          "md": "ONCE UPON A TIME a Wolf resolved to disguise his appearance in order to secure food more easily. Encased in the skin of a sheep, he pastured with the flock deceiving the shepherd by his costume. In the evening he was shut up by the shepherd in the fold; the gate was closed, and the entrance made thoroughly secure. But the shepherd, returning to the fold during the night to obtain meat for the next day, mistakenly caught up the Wolf instead of a sheep, and killed him instantly.\n\n**Harm seek, harm find.**"
+        },
+        {
+          "md": "*Источник: [Three hundred Æsop’s Fables](https://www.gutenberg.org/ebooks/21), Aesop, translated by George Fyler Townsend, public domain (Project Gutenberg). Text unchanged.*"
+        },
+        {
+          "md": "[🎧 Слушать оригинал](https://librivox.org/three-hundred-aesops-fables-by-aesop/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "4.1",
+      "instruction": "Read the fables. Choose the best answer.",
+      "ru": "Прочитайте басни и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Why does the Wolf hire the Crane?",
+          "options": [
+            "To catch a rabbit",
+            "To take a bone out of his throat",
+            "To guard the sheep",
+            "To teach him to fly"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does the Wolf say when the Crane asks for payment?",
+          "options": [
+            "He will pay tomorrow.",
+            "He gives her a bone.",
+            "She is lucky to have got her head out safely.",
+            "He has no money."
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "Why does the Wolf put on a sheepskin?",
+          "options": [
+            "It is cold.",
+            "He wants to get food more easily.",
+            "He wants to be a shepherd.",
+            "He is hiding from hunters."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Who kills the Wolf?",
+          "options": [
+            "The sheep",
+            "The shepherd",
+            "A hunter",
+            "Another wolf"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Why does the shepherd come back to the fold at night?",
+          "options": [
+            "He forgot his dog.",
+            "He hears a noise.",
+            "He needs meat for the next day.",
+            "He wants to count the sheep."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "instruction": "Match each word with its meaning.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "hire",
+            "grin",
+            "recompense",
+            "disguise",
+            "fold"
+          ],
+          "right": [
+            "a closed place for sheep",
+            "payment for something done",
+            "to pay someone to work",
+            "to smile in a wide, unpleasant way",
+            "to change how you look"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            4,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "instruction": "Complete the sentences with words from the fables.",
+      "ru": "Вставьте слова из басен.",
+      "box": [
+        "sum",
+        "recompense",
+        "disguise",
+        "killed",
+        "pasture"
+      ],
+      "items": [
+        {
+          "type": "gap",
+          "text": "A WOLF who had a bone stuck in his throat hired a Crane, for a large ___, to put her head into his mouth and draw out the bone.",
+          "answers": [
+            [
+              "sum"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "You have surely already had a sufficient ___, in having been permitted to draw out your head in safety.",
+          "answers": [
+            [
+              "recompense"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Once upon a time a Wolf resolved to ___ his appearance in order to secure food more easily.",
+          "answers": [
+            [
+              "disguise"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The shepherd, returning to the fold during the night to obtain meat for the next day, mistakenly caught up the Wolf instead of a sheep, and ___ him instantly.",
+          "answers": [
+            [
+              "killed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "instruction": "Match each moral with its fable.",
+      "ru": "Соедините мораль с басней.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "In serving the wicked, expect no reward, and be thankful if you escape injury for your pains.",
+            "Harm seek, harm find."
+          ],
+          "right": [
+            "The Wolf and the Crane",
+            "The Wolf in Sheep’s Clothing"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "instruction": "Answer in one sentence.",
+      "ru": "Ответьте одним предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "What did the Crane do for the Wolf? (Start: The Crane …)",
+          "answers": [
+            "The Crane drew the bone out of the Wolf’s throat.",
+            "The Crane took the bone out of his throat."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "How did the Wolf get into the fold? (Start: He …)",
+          "answers": [
+            "He put on the skin of a sheep.",
+            "He went in with the flock in a sheepskin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.6",
+      "instruction": "Talk about it.",
+      "ru": "Обсудите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Is it right to expect a reward for every good thing you do? What would you have done in the Crane’s place?",
+          "sample": "No, but I would at least ask for a thank-you. I would not help a dangerous wolf."
+        },
+        {
+          "type": "open",
+          "prompt": "“Harm seek, harm find.” Do you know a similar saying in your language?",
+          "sample": "Yes. In Russian we say: «Не рой другому яму, сам в неё попадёшь»."
+        }
+      ]
+    }
+  ]
+}

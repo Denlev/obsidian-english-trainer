@@ -1,0 +1,300 @@
+{
+  "id": "a2",
+  "number": "2",
+  "title": "The Hare and the Tortoise · The Crow and the Pitcher",
+  "kind": "story",
+  "ru": "Медленная черепаха обгоняет зазнавшегося зайца, а умная ворона добывает воду из кувшина с помощью камешков.",
+  "glossary": [
+    {
+      "word": "ridicule",
+      "en": "to laugh at someone in an unkind way",
+      "ru": "высмеивать"
+    },
+    {
+      "word": "pace",
+      "en": "the speed at which you walk or run",
+      "ru": "темп, скорость"
+    },
+    {
+      "word": "assertion",
+      "en": "something you say that you believe is true",
+      "ru": "утверждение"
+    },
+    {
+      "word": "assent",
+      "en": "to agree to something",
+      "ru": "соглашаться"
+    },
+    {
+      "word": "goal",
+      "en": "the place where a race ends",
+      "ru": "финиш, цель"
+    },
+    {
+      "word": "wayside",
+      "en": "the edge of a road or path",
+      "ru": "обочина"
+    },
+    {
+      "word": "fatigue",
+      "en": "the feeling of being very tired",
+      "ru": "усталость"
+    },
+    {
+      "word": "doze",
+      "en": "to sleep lightly for a short time",
+      "ru": "дремать"
+    },
+    {
+      "word": "perishing",
+      "en": "dying (here: suffering badly)",
+      "ru": "погибающий"
+    },
+    {
+      "word": "pitcher",
+      "en": "a large jug for liquids",
+      "ru": "кувшин"
+    },
+    {
+      "word": "effort",
+      "en": "hard work to do something",
+      "ru": "усилие"
+    },
+    {
+      "word": "necessity",
+      "en": "something you must have; a strong need",
+      "ru": "необходимость, нужда"
+    },
+    {
+      "word": "invention",
+      "en": "a new idea or thing that someone makes",
+      "ru": "изобретение"
+    }
+  ],
+  "rules": [
+    {
+      "title": "The Hare and the Tortoise",
+      "ru": "Заяц насмехается над черепахой, засыпает посреди гонки и проигрывает.",
+      "parts": [
+        {
+          "md": "A HARE one day ridiculed the short feet and slow pace of the Tortoise, who replied, laughing: “Though you be swift as the wind, I will beat you in a race.” The Hare, believing her assertion to be simply impossible, assented to the proposal; and they agreed that the Fox should choose the course and fix the goal. On the day appointed for the race the two started together. The Tortoise never for a moment stopped, but went on with a slow but steady pace straight to the end of the course. The Hare, lying down by the wayside, fell fast asleep. At last waking up, and moving as fast as he could, he saw the Tortoise had reached the goal, and was comfortably dozing after her fatigue.\n\n**Slow but steady wins the race.**"
+        }
+      ]
+    },
+    {
+      "title": "The Crow and the Pitcher",
+      "ru": "Умирающая от жажды ворона бросает камни в кувшин, чтобы вода поднялась.",
+      "parts": [
+        {
+          "md": "A CROW perishing with thirst saw a pitcher, and hoping to find water, flew to it with delight. When he reached it, he discovered to his grief that it contained so little water that he could not possibly get at it. He tried everything he could think of to reach the water, but all his efforts were in vain. At last he collected as many stones as he could carry and dropped them one by one with his beak into the pitcher, until he brought the water within his reach and thus saved his life.\n\n**Necessity is the mother of invention.**"
+        },
+        {
+          "md": "*Источник: [Three hundred Æsop’s Fables](https://www.gutenberg.org/ebooks/21), Aesop, translated by George Fyler Townsend, public domain (Project Gutenberg). Text unchanged.*"
+        },
+        {
+          "md": "[🎧 Слушать оригинал](https://librivox.org/three-hundred-aesops-fables-by-aesop/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2.1",
+      "instruction": "Read the fables. Choose the best answer.",
+      "ru": "Прочитайте басни и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Why does the Tortoise want a race?",
+          "options": [
+            "She wants a prize.",
+            "She wants to prove she can beat the Hare.",
+            "She is bored.",
+            "The Fox asked her."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "Who decides the course of the race?",
+          "options": [
+            "The Hare",
+            "The Tortoise",
+            "The Fox",
+            "The Crow"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What does the Hare do during the race?",
+          "options": [
+            "He falls asleep by the road.",
+            "He gets lost.",
+            "He stops to eat.",
+            "He helps the Tortoise."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "Why can’t the Crow drink from the pitcher?",
+          "options": [
+            "The pitcher is closed.",
+            "There is too little water in it.",
+            "The water is dirty.",
+            "The pitcher is too heavy."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "How does the Crow get the water?",
+          "options": [
+            "He breaks the pitcher.",
+            "He asks another bird.",
+            "He pours the pitcher out.",
+            "He drops stones into the pitcher."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "instruction": "Match each word with its meaning.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "ridicule",
+            "pace",
+            "doze",
+            "pitcher",
+            "effort"
+          ],
+          "right": [
+            "hard work to do something",
+            "a large jug",
+            "to sleep lightly",
+            "speed of walking or running",
+            "to laugh at someone unkindly"
+          ],
+          "answer": [
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "instruction": "Complete the sentences with words from the fables.",
+      "ru": "Вставьте слова из басен.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "The Tortoise never for a moment stopped, but went on with a slow but ___ pace straight to the end of the course.",
+          "answers": [
+            [
+              "steady"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Hare, lying down by the wayside, fell fast ___.",
+          "answers": [
+            [
+              "asleep"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "A CROW perishing with ___ saw a pitcher, and hoping to find water, flew to it with delight.",
+          "answers": [
+            [
+              "thirst"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "He collected as many ___ as he could carry and dropped them one by one with his beak into the pitcher.",
+          "answers": [
+            [
+              "stones"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "instruction": "Match each moral with its fable.",
+      "ru": "Соедините мораль с басней.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "Slow but steady wins the race.",
+            "Necessity is the mother of invention."
+          ],
+          "right": [
+            "The Hare and the Tortoise",
+            "The Crow and the Pitcher"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "instruction": "Answer in one sentence.",
+      "ru": "Ответьте одним предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Why did the Hare lose the race? (Start: The Hare lost because …)",
+          "answers": [
+            "The Hare lost because he fell asleep.",
+            "The Hare lost because he slept by the road."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "What did the Crow do when he could not reach the water? (Start: He …)",
+          "answers": [
+            "He dropped stones into the pitcher.",
+            "He dropped stones into the pitcher until the water came up."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "instruction": "Talk about it.",
+      "ru": "Обсудите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "What does “Necessity is the mother of invention” mean? Can you give an example from your life?",
+          "sample": "It means that when we really need something, we find a clever way to get it. When I lost my keys, I used a thin card to open the door."
+        },
+        {
+          "type": "open",
+          "prompt": "Was the Hare too proud, or only unlucky? Explain your opinion.",
+          "sample": "He was too proud. He thought he was sure to win, so he did not even try."
+        }
+      ]
+    }
+  ]
+}

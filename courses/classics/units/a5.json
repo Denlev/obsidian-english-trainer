@@ -1,0 +1,295 @@
+{
+  "id": "a5",
+  "number": "5",
+  "title": "The Bat and the Weasels · The Thief and the Innkeeper",
+  "kind": "story",
+  "ru": "Летучая мышь дважды спасается, назвавшись то мышью, то птицей, а вор с помощью выдумки уносит плащ трактирщика.",
+  "glossary": [
+    {
+      "word": "weasel",
+      "en": "a small thin animal that hunts mice and birds",
+      "ru": "ласка"
+    },
+    {
+      "word": "plead",
+      "en": "to beg for something",
+      "ru": "умолять"
+    },
+    {
+      "word": "spare",
+      "en": "to not kill or hurt",
+      "ru": "пощадить"
+    },
+    {
+      "word": "entreat",
+      "en": "to ask very seriously",
+      "ru": "умолять"
+    },
+    {
+      "word": "hostility",
+      "en": "strong dislike; being an enemy",
+      "ru": "вражда"
+    },
+    {
+      "word": "circumstances",
+      "en": "the facts and conditions of a situation",
+      "ru": "обстоятельства"
+    },
+    {
+      "word": "good account",
+      "en": "a useful, profitable way (turn to good account = use well)",
+      "ru": "на пользу"
+    },
+    {
+      "word": "tavern",
+      "en": "an old word for a pub or small inn",
+      "ru": "трактир"
+    },
+    {
+      "word": "reckoning",
+      "en": "the bill you have to pay",
+      "ru": "счёт"
+    },
+    {
+      "word": "flag",
+      "en": "to become weak or slow (about a conversation)",
+      "ru": "затухать"
+    },
+    {
+      "word": "fit",
+      "en": "a short, sudden attack",
+      "ru": "приступ"
+    },
+    {
+      "word": "alarmed",
+      "en": "suddenly afraid",
+      "ru": "встревоженный"
+    }
+  ],
+  "rules": [
+    {
+      "title": "The Bat and the Weasels",
+      "ru": "Летучая мышь попадает в лапы двум ласкам и каждый раз выкручивается.",
+      "parts": [
+        {
+          "md": "A BAT who fell upon the ground and was caught by a Weasel pleaded to be spared his life. The Weasel refused, saying that he was by nature the enemy of all birds. The Bat assured him that he was not a bird, but a mouse, and thus was set free. Shortly afterwards the Bat again fell to the ground and was caught by another Weasel, whom he likewise entreated not to eat him. The Weasel said that he had a special hostility to mice. The Bat assured him that he was not a mouse, but a bat, and thus a second time escaped.\n\n**It is wise to turn circumstances to good account.**"
+        }
+      ]
+    },
+    {
+      "title": "The Thief and the Innkeeper",
+      "ru": "Вор притворяется, что превращается в волка, и забирает пальто испуганного трактирщика.",
+      "parts": [
+        {
+          "md": "A THIEF hired a room in a tavern and stayed a while in the hope of stealing something which should enable him to pay his reckoning. When he had waited some days in vain, he saw the Innkeeper dressed in a new and handsome coat and sitting before his door. The Thief sat down beside him and talked with him. As the conversation began to flag, the Thief yawned terribly and at the same time howled like a wolf. The Innkeeper said, “Why do you howl so fearfully?” “I will tell you,” said the Thief, “but first let me ask you to hold my clothes, or I shall tear them to pieces. I know not, sir, when I got this habit of yawning, nor whether these attacks of howling were inflicted on me as a judgment for my crimes, or for any other cause; but this I do know, that when I yawn for the third time, I actually turn into a wolf and attack men.” With this speech he commenced a second fit of yawning and again howled like a wolf, as he had at first. The Innkeeper, hearing his tale and believing what he said, became greatly alarmed and, rising from his seat, attempted to run away. The Thief laid hold of his coat and entreated him to stop, saying, “Pray wait, sir, and hold my clothes, or I shall tear them to pieces in my fury, when I turn into a wolf.” At the same moment he yawned the third time and set up a terrible howl. The Innkeeper, frightened lest he should be attacked, left his new coat in the Thief’s hand and ran as fast as he could into the inn for safety. The Thief made off with the coat and did not return again to the inn.\n\n**Every tale is not to be believed.**"
+        },
+        {
+          "md": "*Источник: [Three hundred Æsop’s Fables](https://www.gutenberg.org/ebooks/21), Aesop, translated by George Fyler Townsend, public domain (Project Gutenberg). Text unchanged.*"
+        },
+        {
+          "md": "[🎧 Слушать оригинал](https://librivox.org/three-hundred-aesops-fables-by-aesop/)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "5.1",
+      "instruction": "Read the fables. Choose the best answer.",
+      "ru": "Прочитайте басни и выберите правильный ответ.",
+      "items": [
+        {
+          "type": "choice",
+          "text": "Why does the first Weasel refuse to spare the Bat?",
+          "options": [
+            "He is not hungry.",
+            "He is the enemy of all birds.",
+            "He hates mice.",
+            "He does not see the Bat."
+          ],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "text": "What does the Bat say to the second Weasel?",
+          "options": [
+            "“I am a bird.”",
+            "“I am a mouse.”",
+            "“I am a bat, not a mouse.”",
+            "“I am a weasel.”"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What does the Thief want from the Innkeeper?",
+          "options": [
+            "His money",
+            "His inn",
+            "His new coat",
+            "His horse"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "choice",
+          "text": "What does the Thief ask the Innkeeper to hold?",
+          "options": [
+            "His clothes",
+            "His bag",
+            "His coat",
+            "His money"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "text": "What does the Innkeeper do when he hears the story?",
+          "options": [
+            "He calls the police.",
+            "He laughs.",
+            "He gives the Thief food.",
+            "He leaves his coat and runs into the inn."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "instruction": "Match each word with its meaning.",
+      "ru": "Соедините слова с их значениями.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "plead",
+            "hostility",
+            "circumstances",
+            "tavern",
+            "reckoning"
+          ],
+          "right": [
+            "the bill to pay",
+            "an old word for a pub",
+            "the facts of a situation",
+            "to beg",
+            "being an enemy"
+          ],
+          "answer": [
+            3,
+            4,
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "instruction": "Complete the sentences with words from the fables.",
+      "ru": "Вставьте слова из басен.",
+      "items": [
+        {
+          "type": "gap",
+          "text": "The Bat assured him that he was not a bird, but a mouse, and thus was set ___.",
+          "answers": [
+            [
+              "free"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Weasel said that he had a special ___ to mice.",
+          "answers": [
+            [
+              "hostility"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "A THIEF hired a room in a tavern and stayed a while in the hope of stealing something which should enable him to pay his ___.",
+          "answers": [
+            [
+              "reckoning"
+            ]
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "The Thief made off with the coat and did not return again to the ___.",
+          "answers": [
+            [
+              "inn"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "instruction": "Match each moral with its fable.",
+      "ru": "Соедините мораль с басней.",
+      "items": [
+        {
+          "type": "match",
+          "left": [
+            "It is wise to turn circumstances to good account.",
+            "Every tale is not to be believed."
+          ],
+          "right": [
+            "The Bat and the Weasels",
+            "The Thief and the Innkeeper"
+          ],
+          "answer": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "instruction": "Answer in one sentence.",
+      "ru": "Ответьте одним предложением.",
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Why did the Bat escape twice? (Start: He escaped because …)",
+          "answers": [
+            "He escaped because he told each Weasel what it wanted to hear.",
+            "He escaped because he said he was a mouse and then a bat."
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "How did the Thief get the coat? (Start: He pretended …)",
+          "answers": [
+            "He pretended that he turned into a wolf.",
+            "He pretended that he would turn into a wolf and attack people."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.6",
+      "instruction": "Talk about it.",
+      "ru": "Обсудите.",
+      "items": [
+        {
+          "type": "open",
+          "prompt": "Was the Bat clever or dishonest? Explain.",
+          "sample": "He was clever because he saved his life, but he was a little dishonest because he said different things to each Weasel."
+        },
+        {
+          "type": "open",
+          "prompt": "Why did the Innkeeper believe such a strange story?",
+          "sample": "He was frightened, and when we are afraid we do not think clearly."
+        }
+      ]
+    }
+  ]
+}
