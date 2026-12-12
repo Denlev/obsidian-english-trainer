@@ -20,6 +20,11 @@ export interface Choice {
   correctIndex: number;
 }
 
+type ChoiceOption = string | { label: string; equivalents: string[] };
+
+const normalizeEquivalent = (text: string) => text.normalize("NFC").toLowerCase()
+  .replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
+
 /** Rough word stems, so "справляться" and "справиться" count as the same meaning. */
 export function stems(text: string): string[] {
   // English phrases (phrasal verbs) are compared whole: "give up" and "give in" are different answers.
@@ -34,18 +39,18 @@ export function stems(text: string): string[] {
  * Builds a 4-option question. Distractors come from `preferred` first (same topic and part of speech,
  * so the answer can't be guessed from the form), then from `fallback`. Options never repeat
  * and never coincide with any of the `exclude` texts (other meanings of the same word)
- * or share a word stem with them.
+ * or share an equivalent. Russian keeps its word-stem comparison.
  */
 export function buildChoice(
   correct: string,
-  preferred: string[],
-  fallback: string[],
+  preferred: ChoiceOption[],
+  fallback: ChoiceOption[],
   exclude: string[] = [],
   count = 4,
   rng: Rng = Math.random,
   answerLanguage: WordEntry["glossLanguage"] = "ru",
 ): Choice {
-  const normalize = answerLanguage === "ru" ? norm : (text: string) => text.normalize("NFC").trim().toLowerCase();
+  const normalize = answerLanguage === "ru" ? norm : normalizeEquivalent;
   const stem = answerLanguage === "ru" ? stems : () => [];
   const used = new Set([correct, ...exclude].map(normalize));
   const taken = new Set([correct, ...exclude].flatMap(stem));
@@ -53,12 +58,13 @@ export function buildChoice(
   for (const pool of [shuffle(preferred, rng), shuffle(fallback, rng)]) {
     for (const option of pool) {
       if (picked.length >= count - 1) break;
-      const key = normalize(option);
-      const optionStems = stem(option);
-      if (!key || used.has(key) || optionStems.some((st) => taken.has(st))) continue;
-      used.add(key);
+      const label = typeof option === "string" ? option : option.label;
+      const keys = typeof option === "string" ? [normalize(label)] : [normalize(label), ...option.equivalents.map(normalize)];
+      const optionStems = stem(label);
+      if (!keys[0] || keys.some((key) => used.has(key)) || optionStems.some((st) => taken.has(st))) continue;
+      keys.forEach((key) => used.add(key));
       optionStems.forEach((st) => taken.add(st));
-      picked.push(option);
+      picked.push(label);
     }
   }
   const options = shuffle([correct, ...picked], rng);
@@ -87,20 +93,29 @@ export function entryLabel(entry: WordEntry): string {
 }
 
 /** Texts a distractor must not match: the word's other meanings, with and without brackets. */
-export function entryExclude(entry: WordEntry): string[] {
+export function entryExclude(entry: Pick<WordEntry, "translations" | "glossLanguage">): string[] {
   return entry.glossLanguage === "en" ? entry.translations : [...entry.translations, ...entry.translations.map(plainTranslation)];
 }
 
+export function translationOption(
+  entry: Pick<WordEntry, "translations" | "glossLanguage">,
+  label: string,
+): ChoiceOption {
+  const language = entry.glossLanguage ?? "ru";
+  return language === "en" || language === "ru" ? label : { label, equivalents: entryExclude(entry) };
+}
+
 /** Distractor pools for a dictionary word: same pack and part of speech first. */
-export function entryPools(entry: WordEntry, pack: WordEntry[], others: WordEntry[]): { preferred: string[]; fallback: string[] } {
+export function entryPools(entry: WordEntry, pack: WordEntry[], others: WordEntry[]): { preferred: ChoiceOption[]; fallback: ChoiceOption[] } {
   const key = normalizeWord(entry.word);
   const samePos = (e: WordEntry, pos?: Pos) => !pos || !e.pos || e.pos === pos;
   // For an A1–A2 word every option is one plain translation, so the answer can't be told by its form.
   const label = isBasic(entry) && entry.glossLanguage !== "en" ? (e: WordEntry) => plainTranslation(e.translations[0] ?? "") : entryLabel;
   const notSelf = (e: WordEntry) => normalizeWord(e.word) !== key && (e.glossLanguage ?? "ru") === (entry.glossLanguage ?? "ru");
+  const option = (e: WordEntry) => translationOption(e, label(e));
   return {
-    preferred: pack.filter((e) => notSelf(e) && samePos(e, entry.pos)).map(label),
-    fallback: [...pack.filter(notSelf), ...others.filter(notSelf)].map(label),
+    preferred: pack.filter((e) => notSelf(e) && samePos(e, entry.pos)).map(option),
+    fallback: [...pack.filter(notSelf), ...others.filter(notSelf)].map(option),
   };
 }
 

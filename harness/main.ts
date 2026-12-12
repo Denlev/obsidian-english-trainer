@@ -1,7 +1,7 @@
 import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
 import { isLanguage, loadI18n } from "../src/i18n/index.ts";
-import { isBundledCourse, learnerCourse, learnerCourseUnit, learnerGrammar, learnerPacks, learnerRows } from "../src/i18n/content.ts";
+import { isBundledCourse, learnerCourse, learnerCourseUnit, learnerGrammar, learnerRows, readLearnerPacks } from "../src/i18n/content.ts";
 import { renderSettings, type SettingsContext } from "../src/ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "../src/course.ts";
 import { recordExercise } from "../src/course.ts";
@@ -20,6 +20,12 @@ const USER_ROWS = `| **copper** | 1) медь | A reddish-brown metal used espec
 
 const params = new URLSearchParams(location.search);
 
+async function readContent(path: string): Promise<string> {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Cannot read ${path}`);
+  return response.text();
+}
+
 async function boot() {
   // ?mobile: lay out like Obsidian on a phone.
   if (params.has("mobile")) document.body.classList.add("is-mobile");
@@ -28,7 +34,7 @@ async function boot() {
   const preferred = params.get("lang") ?? localStorage.getItem("ew-harness-language");
   if (isLanguage(preferred)) data.settings.language = preferred;
   let i18n = await loadI18n(data.settings.language);
-  let packs = learnerPacks(PACKS, i18n);
+  let packs = await readLearnerPacks(PACKS, i18n, readContent);
   let grammar = learnerGrammar(GRAMMAR, i18n.language);
   let languageRequest = 0;
   document.documentElement.lang = i18n.language;
@@ -99,13 +105,20 @@ async function boot() {
     commandsNeedReload: false,
     setLanguage: async (language) => {
       const request = ++languageRequest;
-      const next = await loadI18n(language);
-      if (request !== languageRequest) return false;
-      localStorage.setItem("ew-harness-language", language);
-      data.settings.language = language;
-      i18n = next;
-      packs = learnerPacks(PACKS, i18n);
-      grammar = learnerGrammar(GRAMMAR, language);
+      if (i18n.language === language) return true;
+      try {
+        const next = await loadI18n(language);
+        const nextPacks = await readLearnerPacks(PACKS, next, readContent);
+        if (request !== languageRequest) return false;
+        const nextGrammar = learnerGrammar(GRAMMAR, language);
+        localStorage.setItem("ew-harness-language", language);
+        data.settings.language = language;
+        i18n = next;
+        packs = nextPacks;
+        grammar = nextGrammar;
+      } catch {
+        return false;
+      }
       document.documentElement.lang = language;
       window.speechSynthesis?.cancel();
       shell.refreshLanguage();

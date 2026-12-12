@@ -31,7 +31,7 @@ export function foundCard(
   const pos = posLabel(ctx.i18n, entry.pos);
   const posChip = pos ? h("span", { cls: "ew-chip", text: pos }) : null;
   const language = entry.glossLanguage ?? "ru";
-  const definition = meaning && language !== "en" ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null;
+  const definition = meaning && language !== "en" ? h("div", { cls: "ew-muted ew-small", text: meaning, attr: { lang: language } }) : null;
   const example = ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en, attr: { lang: "en" } }), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: language } }) : null]) : null;
   const el = h("section", { cls: compact ? "ew-find-card" : "ew-card ew-find-card" }, [
     h("div", { cls: "ew-find-head" }, [

@@ -4,6 +4,7 @@ harness/dist/
 *.log
 .DS_Store
 data/grammar.json
+/content/
 
 # Course content (textbooks) is personal and never committed.
 materials/

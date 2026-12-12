@@ -1,7 +1,7 @@
 import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { loadI18n, russian, type LabelKey, type Language } from "./i18n/index.ts";
-import { learnerCourse, learnerCourseUnit, learnerGrammar, learnerPacks, learnerRows } from "./i18n/content.ts";
+import { learnerCourse, learnerCourseUnit, learnerGrammar, learnerRows, readLearnerPacks } from "./i18n/content.ts";
 import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
@@ -106,7 +106,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   async onload(): Promise<void> {
     this.data = mergeData(await this.loadData());
-    this.applyLocale(await loadI18n(this.data.settings.language));
+    const i18n = await loadI18n(this.data.settings.language);
+    this.applyLocale(i18n, await this.readPacks(i18n), learnerGrammar(GRAMMAR, i18n.language));
     this.srs = await Srs.create();
     this.loadVoices();
 
@@ -158,16 +159,24 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     }
   }
 
-  private applyLocale(i18n: typeof russian): void {
+  private readPacks(i18n: typeof russian): Promise<Pack[]> {
+    return readLearnerPacks(PACKS, i18n, (path) => this.app.vault.adapter.read(`${this.pluginDir()}/${path}`));
+  }
+
+  private applyLocale(i18n: typeof russian, packs: Pack[], grammar: GrammarTopic[]): void {
     this.i18n = i18n;
-    this.packs = learnerPacks(PACKS, i18n);
-    this.grammar = learnerGrammar(GRAMMAR, i18n.language);
+    this.packs = packs;
+    this.grammar = grammar;
   }
 
   async setLanguage(language: Language): Promise<boolean> {
     const request = ++this.languageRequest;
     try {
+      if (this.i18n.language === language) return await this.enqueueWrite(async () => request === this.languageRequest);
       const i18n = await loadI18n(language);
+      const packs = await this.readPacks(i18n);
+      if (request !== this.languageRequest) return false;
+      const grammar = learnerGrammar(GRAMMAR, language);
       return await this.enqueueWrite(async () => {
         if (request !== this.languageRequest) return false;
         if (this.i18n.language === language) return true;
@@ -180,7 +189,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
         this.data.settings.language = language;
         this.speechRequest++;
         window.speechSynthesis?.cancel();
-        this.applyLocale(i18n);
+        this.applyLocale(i18n, packs, grammar);
         if (!this.commandsNeedReload) {
           try {
             this.registerCommands(true);
@@ -300,8 +309,12 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   /** The word table plus the user's own tables; a word listed twice is kept once (first wins). */
   // ---------- materials ----------
 
+  private pluginDir(): string {
+    return normalizePath(this.manifest.dir ?? `${this.app.vault.configDir}/plugins/${this.manifest.id}`);
+  }
+
   private materialsDir(): string {
-    return normalizePath(`${this.manifest.dir ?? `${this.app.vault.configDir}/plugins/${this.manifest.id}`}/materials`);
+    return `${this.pluginDir()}/materials`;
   }
 
   async listCourses(): Promise<CourseInfo[]> {
@@ -353,7 +366,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     const file = this.app.vault.getAbstractFileByPath(path);
     if (!(file instanceof TFile)) return [];
     const rows = parseStudyTable(await this.app.vault.cachedRead(file));
-    return path === this.studyPath() ? learnerRows(rows, this.packs, this.i18n.language) : rows;
+    const own = this.data.settings.tables.some((table) => normalizePath(table) === path);
+    return !own && path === this.studyPath() ? learnerRows(rows, this.packs, this.i18n.language) : rows;
   }
 
   async readTrainRows(): Promise<StudyRow[]> {

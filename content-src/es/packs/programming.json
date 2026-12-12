@@ -1,0 +1,500 @@
+{
+  "pack": "programming",
+  "lang": "es",
+  "title": "Programación",
+  "description": "Vocabulario de código, documentación, gestión de tareas y reuniones de equipo",
+  "words": [
+    {
+      "word": "deploy",
+      "translations": [
+        "desplegar",
+        "poner en producción"
+      ],
+      "senses": [
+        "Instalar código nuevo o una aplicación en un servidor para que se pueda usar."
+      ],
+      "examples": [
+        "Desplegamos en producción todos los viernes.",
+        "La corrección se desplegó hace una hora."
+      ]
+    },
+    {
+      "word": "deprecated",
+      "translations": [
+        "obsoleto",
+        "desaconsejado",
+        "en desuso"
+      ],
+      "senses": [
+        "Que todavía funciona, pero cuyo uso ya no se recomienda y podría eliminarse."
+      ],
+      "examples": [
+        "Este método está obsoleto. Usa el nuevo.",
+        "El año pasado se desaconsejó el uso de la API anterior."
+      ]
+    },
+    {
+      "word": "refactor",
+      "translations": [
+        "refactorizar",
+        "reestructurar el código"
+      ],
+      "senses": [
+        "Cambiar la estructura del código sin alterar su funcionamiento."
+      ],
+      "examples": [
+        "Refactoricemos esta función antes de añadirle más funcionalidades.",
+        "Se refactorizó el módulo para repartirlo en archivos más pequeños."
+      ]
+    },
+    {
+      "word": "implement",
+      "translations": [
+        "implementar",
+        "poner en práctica"
+      ],
+      "senses": [
+        "Hacer que un plan, una idea o una función se lleve a la práctica."
+      ],
+      "examples": [
+        "¿Quién implementará la página de inicio de sesión?",
+        "La clase implementa esta interfaz."
+      ]
+    },
+    {
+      "word": "dependency",
+      "translations": [
+        "dependencia"
+      ],
+      "senses": [
+        "Biblioteca o servicio que necesita tu código para funcionar."
+      ],
+      "examples": [
+        "Actualiza las dependencias antes de publicar la nueva versión.",
+        "Este paquete no tiene dependencias."
+      ]
+    },
+    {
+      "word": "feasible",
+      "translations": [
+        "viable",
+        "factible"
+      ],
+      "senses": [
+        "Que se puede hacer en la práctica."
+      ],
+      "examples": [
+        "¿Es viable terminar esto para el lunes?",
+        "El plan es técnicamente viable."
+      ]
+    },
+    {
+      "word": "estimate",
+      "translations": [
+        "estimar",
+        "estimación"
+      ],
+      "senses": [
+        "Calcular aproximadamente cuánto tiempo o esfuerzo exigirá algo."
+      ],
+      "examples": [
+        "¿Puedes estimar cuánto llevará esta tarea?",
+        "Mi estimación es de tres días."
+      ]
+    },
+    {
+      "word": "requirement",
+      "translations": [
+        "requisito"
+      ],
+      "senses": [
+        "Algo que un sistema o producto debe hacer o tener."
+      ],
+      "examples": [
+        "Volvieron a cambiar los requisitos.",
+        "Cargar rápido es un requisito clave."
+      ]
+    },
+    {
+      "word": "issue",
+      "translations": [
+        "incidencia",
+        "tarea",
+        "reporte de error"
+      ],
+      "senses": [
+        "Tarea o informe de error que se registra en una herramienta de seguimiento."
+      ],
+      "examples": [
+        "Abrí una incidencia en GitHub.",
+        "Esta incidencia está asignada a ti."
+      ]
+    },
+    {
+      "word": "merge",
+      "translations": [
+        "fusionar",
+        "integrar"
+      ],
+      "senses": [
+        "Incorporar en una rama los cambios de otra."
+      ],
+      "examples": [
+        "Por favor, integra mi rama en main.",
+        "Se integraron los cambios de la solicitud de incorporación."
+      ]
+    },
+    {
+      "word": "revert",
+      "translations": [
+        "revertir",
+        "deshacer"
+      ],
+      "senses": [
+        "Deshacer un cambio y volver al estado anterior."
+      ],
+      "examples": [
+        "Tuvimos que revertir el último commit.",
+        "Vuelve a la configuración anterior si la nueva falla."
+      ]
+    },
+    {
+      "word": "handle",
+      "translations": [
+        "manejar",
+        "gestionar",
+        "procesar"
+      ],
+      "senses": [
+        "Responder desde el código a un evento, error o solicitud."
+      ],
+      "examples": [
+        "Esta función gestiona todos los errores.",
+        "El servidor puede procesar mil solicitudes por segundo."
+      ]
+    },
+    {
+      "word": "throw",
+      "translations": [
+        "lanzar una excepción",
+        "lanzar un error"
+      ],
+      "senses": [
+        "Provocar un error o una excepción desde el código."
+      ],
+      "examples": [
+        "El analizador lanza un error si los datos de entrada no son válidos.",
+        "No lances excepciones dentro de esta función de devolución de llamada."
+      ]
+    },
+    {
+      "word": "retrieve",
+      "translations": [
+        "recuperar",
+        "obtener",
+        "extraer"
+      ],
+      "senses": [
+        "Obtener datos del lugar donde están guardados."
+      ],
+      "examples": [
+        "La aplicación obtiene los datos del usuario de la API.",
+        "No podemos recuperar los archivos eliminados."
+      ]
+    },
+    {
+      "word": "store",
+      "translations": [
+        "guardar",
+        "almacenar"
+      ],
+      "senses": [
+        "Conservar datos para poder usarlos más adelante."
+      ],
+      "examples": [
+        "Las contraseñas deben almacenarse como hashes.",
+        "Guardamos los registros durante 30 días."
+      ]
+    },
+    {
+      "word": "scalable",
+      "translations": [
+        "escalable"
+      ],
+      "senses": [
+        "Capaz de seguir funcionando bien al aumentar el número de usuarios o el volumen de datos."
+      ],
+      "examples": [
+        "Necesitamos una arquitectura escalable.",
+        "El diseño anterior no era escalable."
+      ]
+    },
+    {
+      "word": "reliable",
+      "translations": [
+        "fiable",
+        "confiable"
+      ],
+      "senses": [
+        "Que funciona bien cada vez que se usa y del que te puedes fiar."
+      ],
+      "examples": [
+        "Esta biblioteca es rápida y confiable.",
+        "Necesitamos una prueba más confiable."
+      ]
+    },
+    {
+      "word": "maintainable",
+      "translations": [
+        "fácil de mantener"
+      ],
+      "senses": [
+        "Que se podrá entender, modificar y corregir con facilidad en el futuro."
+      ],
+      "examples": [
+        "Las funciones pequeñas hacen que el código sea más fácil de mantener.",
+        "¿Es fácil de mantener esta solución?"
+      ]
+    },
+    {
+      "word": "bottleneck",
+      "translations": [
+        "cuello de botella"
+      ],
+      "senses": [
+        "Parte de un sistema que ralentiza el resto."
+      ],
+      "examples": [
+        "La base de datos es nuestro principal cuello de botella.",
+        "Encontramos el cuello de botella con un perfilador de rendimiento."
+      ]
+    },
+    {
+      "word": "workaround",
+      "translations": [
+        "solución provisional",
+        "solución alternativa"
+      ],
+      "senses": [
+        "Forma de esquivar un problema mientras sigue sin resolverse de fondo."
+      ],
+      "examples": [
+        "Esto solo sirve para salir del paso. El problema de fondo sigue pendiente.",
+        "¿Hay alguna forma de sortear este error?"
+      ]
+    },
+    {
+      "word": "edge case",
+      "translations": [
+        "caso límite",
+        "caso extremo"
+      ],
+      "senses": [
+        "Situación poco habitual que se da con valores extremos."
+      ],
+      "examples": [
+        "¿Probaste los casos límite?",
+        "Una lista vacía es un caso límite."
+      ]
+    },
+    {
+      "word": "backward compatible",
+      "translations": [
+        "compatible con versiones anteriores",
+        "retrocompatible"
+      ],
+      "senses": [
+        "Que funciona con versiones anteriores sin causar fallos."
+      ],
+      "examples": [
+        "La nueva API es compatible con versiones anteriores.",
+        "Este cambio rompe la compatibilidad con versiones anteriores."
+      ]
+    },
+    {
+      "word": "assign",
+      "translations": [
+        "asignar"
+      ],
+      "senses": [
+        "Encargarle una tarea a alguien o darle un valor a una variable."
+      ],
+      "examples": [
+        "Le asignaron la tarea a Anna.",
+        "Asigna el resultado a una variable."
+      ]
+    },
+    {
+      "word": "allocate",
+      "translations": [
+        "asignar",
+        "reservar"
+      ],
+      "senses": [
+        "Destinar memoria, tiempo o dinero a un fin concreto."
+      ],
+      "examples": [
+        "El programa asigna memoria a cada solicitud.",
+        "Reservamos dos días para las pruebas."
+      ]
+    },
+    {
+      "word": "concurrent",
+      "translations": [
+        "concurrente",
+        "simultáneo"
+      ],
+      "senses": [
+        "Que ocurre o se ejecuta al mismo tiempo que otra cosa."
+      ],
+      "examples": [
+        "El servidor atiende solicitudes concurrentes.",
+        "Las escrituras concurrentes pueden dañar los datos."
+      ]
+    },
+    {
+      "word": "trigger",
+      "translations": [
+        "activar",
+        "desencadenar",
+        "disparar"
+      ],
+      "senses": [
+        "Hacer que algo se ponga en marcha."
+      ],
+      "examples": [
+        "Al subir cambios se activa el flujo de integración continua.",
+        "Este error se produce cuando los datos de entrada están vacíos."
+      ]
+    },
+    {
+      "word": "outage",
+      "translations": [
+        "caída",
+        "interrupción del servicio"
+      ],
+      "senses": [
+        "Período durante el cual un servicio no funciona."
+      ],
+      "examples": [
+        "La caída duró dos horas.",
+        "Redactamos un informe sobre la interrupción del servicio."
+      ]
+    },
+    {
+      "word": "rollback",
+      "translations": [
+        "reversión",
+        "vuelta a la versión anterior"
+      ],
+      "senses": [
+        "Regreso de un sistema a una versión anterior que funcionaba."
+      ],
+      "examples": [
+        "Volvimos a la versión anterior después de que fallara el despliegue.",
+        "¿Podemos volver a la versión anterior?"
+      ]
+    },
+    {
+      "word": "straightforward",
+      "translations": [
+        "sencillo",
+        "simple",
+        "claro"
+      ],
+      "senses": [
+        "Fácil de entender o de hacer."
+      ],
+      "examples": [
+        "La corrección es bastante sencilla.",
+        "La configuración es sencilla."
+      ]
+    },
+    {
+      "word": "tradeoff",
+      "translations": [
+        "compromiso",
+        "equilibrio entre ventajas"
+      ],
+      "senses": [
+        "Decisión en la que renuncias a una ventaja para conseguir otra."
+      ],
+      "examples": [
+        "Hay que buscar un equilibrio entre la velocidad y el uso de memoria.",
+        "En todo diseño se gana algo a cambio de renunciar a otra cosa."
+      ]
+    },
+    {
+      "word": "verbose",
+      "translations": [
+        "detallado",
+        "verboso",
+        "demasiado extenso"
+      ],
+      "senses": [
+        "Que usa o muestra más palabras o detalles de los necesarios."
+      ],
+      "examples": [
+        "Ejecuta el comando en modo detallado.",
+        "Este código es demasiado extenso."
+      ]
+    },
+    {
+      "word": "consistent",
+      "translations": [
+        "coherente",
+        "uniforme",
+        "consistente"
+      ],
+      "senses": [
+        "Que sigue el mismo estilo o se comporta siempre de la misma manera."
+      ],
+      "examples": [
+        "Usa el mismo criterio para los nombres.",
+        "Los datos deben mantener su coherencia."
+      ]
+    },
+    {
+      "word": "redundant",
+      "translations": [
+        "redundante",
+        "innecesario"
+      ],
+      "senses": [
+        "Que sobra porque otra cosa cumple la misma función."
+      ],
+      "examples": [
+        "Esta comprobación es redundante.",
+        "Elimina el código redundante."
+      ]
+    },
+    {
+      "word": "throughput",
+      "translations": [
+        "capacidad de procesamiento",
+        "rendimiento"
+      ],
+      "senses": [
+        "Cantidad de trabajo que un sistema puede realizar en un período determinado."
+      ],
+      "examples": [
+        "La caché aumentó nuestra capacidad de procesamiento.",
+        "Medimos la capacidad de procesamiento en solicitudes por segundo."
+      ]
+    },
+    {
+      "word": "deadline",
+      "translations": [
+        "fecha límite",
+        "plazo de entrega"
+      ],
+      "senses": [
+        "Momento para el que algo tiene que estar terminado."
+      ],
+      "examples": [
+        "La fecha límite es el próximo viernes.",
+        "No llegamos a tiempo para la entrega."
+      ]
+    }
+  ]
+}

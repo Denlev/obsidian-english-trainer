@@ -2,9 +2,10 @@ import type { LabelKey } from "../i18n/index.ts";
 import type { Ctx } from "../controller.ts";
 import { levelOf } from "../levels.ts";
 import { canTrainRow, rowKey } from "../quiz.ts";
+import { wordMatcher } from "../search.ts";
 import { dueLabel, isDue, wordStatus, type StoredCard, type WordStatus } from "../srs.ts";
 import type { StudyRow } from "../types.ts";
-import { button, h, icon, inline, levelChip, speakButton, View } from "./dom.ts";
+import { button, h, icon, inline, levelChip, speakButton, View, wordExplanation } from "./dom.ts";
 
 type Filter = "all" | WordStatus | "due";
 type Sort = "added" | "abc" | "review";
@@ -131,13 +132,18 @@ export class WordsView extends View {
 
   private drawList(): void {
     const q = this.query.trim().toLowerCase();
+    const ranked = !!q && this.ctx.i18n.language !== "ru";
+    const match = wordMatcher(q);
     const shown = this.items
       .filter((it) => this.matches(it, this.filter))
-      .filter((it) => !q || it.row.word.toLowerCase().includes(q) || it.row.translations.some((t) => t.toLowerCase().includes(q)));
+      .map((it) => ({ ...it, score: ranked ? match(it.row) : 0 }))
+      .filter((it) => ranked ? Number.isFinite(it.score)
+        : !q || it.row.word.toLowerCase().includes(q) || it.row.translations.some((t) => t.toLowerCase().includes(q)));
     const time = (it: Item) => (it.card && it.card.reps > 0 ? new Date(it.card.dueAt).getTime() : Infinity);
     if (this.sort === "added") shown.sort((a, b) => b.index - a.index);
     else if (this.sort === "abc") shown.sort((a, b) => a.row.word.localeCompare(b.row.word, "en"));
     else shown.sort((a, b) => time(a) - time(b) || a.index - b.index);
+    if (ranked) shown.sort((a, b) => a.score - b.score);
     this.drawTrain(shown);
 
     if (!this.items.length) {
@@ -209,9 +215,9 @@ export class WordsView extends View {
     if (!expanded) return [tr];
     const details = h("tr", { cls: "ew-words-details" }, [
       h("td", { attr: { colspan: "3" } }, [
-        ...(it.row.glossLanguage === "en" ? [] : it.row.explanation).map((line) => inline(line, "ew-words-expl", "p")),
+        ...wordExplanation(it.row, "ew-words-expl", "p"),
         ...it.row.examples.map((ex) =>
-          h("div", { cls: "ew-words-ex" }, [inline(ex.en, "ew-words-ex-en", "div"), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru }) : null]),
+          h("div", { cls: "ew-words-ex" }, [inline(ex.en, "ew-words-ex-en", "div"), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: it.row.glossLanguage ?? "ru" } }) : null]),
         ),
         it.card && it.card.reps > 0
           ? h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("wordReviewDetails", { reviews: it.card.reps, lapses: it.card.lapses }) })

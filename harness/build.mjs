@@ -16,6 +16,7 @@ await esbuild.build({
 });
 copyFileSync(here("../styles.css"), here("./dist/styles.css"));
 copyFileSync(here("./index.html"), here("./dist/index.html"));
+cpSync(here("../content"), here("./dist/content"), { recursive: true });
 // Courses: the sample course from the repo, plus any course folders already put into dist/materials
 // by hand (book content is never in git). index.json lists the folders.
 const mat = here("./dist/materials");

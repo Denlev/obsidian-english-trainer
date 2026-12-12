@@ -1,10 +1,11 @@
 import type { CourseExercise, CourseInfo, CourseUnit, RulePart } from "../course.ts";
 import type { Exercise, GrammarTopic } from "../grammar.ts";
 import { sensesFrom } from "../own.ts";
-import { normalizeWord, stripMd } from "../table.ts";
+import { formatSenses, lines, normalizeWord, stripMd } from "../table.ts";
 import type { Pack, StudyRow, WordEntry } from "../types.ts";
 import type { I18n } from "./index.ts";
 import type { Language } from "./language.ts";
+import { isWordOverlay } from "./word-overlay.ts";
 
 const CYRILLIC = /\p{Script=Cyrillic}/u;
 const english = (value: string) => !CYRILLIC.test(value);
@@ -53,43 +54,95 @@ function englishSenses(entry: WordEntry): string[] {
   return entry.senses.map((sense) => stripMd(sense.en)).filter((text) => text && english(text));
 }
 
-export function learnerPacks(packs: Pack[], i18n: I18n): Pack[] {
-  if (i18n.language === "ru") return packs;
-  return packs.map((pack) => ({
-    ...pack,
-    title: packTitle(pack),
-    description: english(pack.description) ? pack.description : "",
-    words: pack.words.map((entry) => ({
-      ...entry,
-      glossLanguage: "en",
-      translations: englishSenses(entry),
-      senses: entry.senses.map(({ en }) => ({ en, ru: "" })),
-      examples: entry.examples.map(({ en }) => ({ en, ru: "" })),
-    })),
-  }));
+export function learnerPacks(packs: Pack[], i18n: I18n, overlays?: unknown): Pack[] {
+  const { language } = i18n;
+  if (language === "ru") return packs;
+  return packs.map((pack) => {
+    const overlay = overlays && typeof overlays === "object" && Object.hasOwn(overlays, pack.id)
+      ? (overlays as Record<string, unknown>)[pack.id] : null;
+    if (isWordOverlay(overlay, pack, language)) {
+      return {
+        ...pack,
+        title: overlay.title,
+        description: overlay.description,
+        words: pack.words.map((entry, i) => {
+          const [translations, senses, examples] = overlay.words[i];
+          return {
+            ...entry,
+            glossLanguage: language,
+            translations,
+            senses: entry.senses.map(({ en }, j) => ({ en, ru: senses[j] })),
+            examples: entry.examples.map(({ en }, j) => ({ en, ru: examples[j] })),
+          };
+        }),
+      };
+    }
+    return {
+      ...pack,
+      title: packTitle(pack),
+      description: english(pack.description) ? pack.description : "",
+      words: pack.words.map((entry) => ({
+        ...entry,
+        glossLanguage: "en",
+        translations: englishSenses(entry),
+        senses: entry.senses.map(({ en }) => ({ en, ru: "" })),
+        examples: entry.examples.map(({ en }) => ({ en, ru: "" })),
+      })),
+    };
+  });
 }
 
-/** A matching note supplies its own meanings. Otherwise use usable English note or dictionary definitions. */
+export async function readLearnerPacks(packs: Pack[], i18n: I18n, read: (path: string) => Promise<string>): Promise<Pack[]> {
+  let overlays: unknown;
+  if (i18n.language !== "ru") {
+    try {
+      overlays = JSON.parse(await read(`content/${i18n.language}/words.json`));
+    } catch {
+      // A missing or unreadable asset uses the same definitions as an omitted pack.
+    }
+  }
+  return learnerPacks(packs, i18n, overlays);
+}
+
+function unambiguous(entries: WordEntry[]): WordEntry | undefined {
+  const first = entries[0];
+  return first && entries.every((entry) => entry.pos === first.pos && entry.translations.length === first.translations.length
+    && entry.translations.every((value, i) => value === first.translations[i])) ? first : undefined;
+}
+
+/** Localizes the plugin's word table in memory. Matching rows keep the text stored in the note. */
 export function learnerRows(rows: StudyRow[], packs: Pack[], language: Language): StudyRow[] {
-  if (language === "ru") return rows;
-  const requested = new Set(rows.filter((row) => (row.glossLanguage ?? "ru") !== language).map((row) => normalizeWord(row.word)));
-  const entries = new Map<string, WordEntry | null>();
+  const needsGloss = (row: StudyRow) => (row.glossLanguage ?? "ru") !== language
+    && (language !== "ru" || row.glossLanguage !== "en");
+  const requested = new Set(rows.filter(needsGloss).map((row) => normalizeWord(row.word)));
+  if (!requested.size) return rows;
+  const entries = new Map<string, WordEntry[]>();
   for (const pack of packs) {
     for (const entry of pack.words) {
       const key = normalizeWord(entry.word);
       if (!requested.has(key)) continue;
-      const previous = entries.get(key);
-      if (previous === undefined) entries.set(key, entry);
-      else if (previous && (
-        previous.pos !== entry.pos || previous.translations.length !== entry.translations.length
-        || previous.translations.some((definition, index) => definition !== entry.translations[index])
-      )) entries.set(key, null);
+      const matches = entries.get(key);
+      if (matches) matches.push(entry);
+      else entries.set(key, [entry]);
     }
   }
   return rows.map((row) => {
-    if (row.glossLanguage === language || row.glossLanguage === "en") return row;
-    const entry = entries.get(normalizeWord(row.word));
+    if (!needsGloss(row)) return row;
+    const candidates = entries.get(normalizeWord(row.word)) ?? [];
     const ownDefinitions = sensesFrom(row.explanation, row.glossLanguage).map(({ en }) => stripMd(en)).filter((text) => text && english(text));
+    const sameSenses = ownDefinitions.length ? candidates.filter(({ senses }) => senses.length === ownDefinitions.length
+      && senses.every(({ en }, i) => stripMd(en) === ownDefinitions[i])) : [];
+    const matches = sameSenses.length ? sameSenses : candidates;
+    const localized = unambiguous(matches.filter((entry) => (entry.glossLanguage ?? "ru") === language));
+    if (localized) return {
+      ...row,
+      glossLanguage: localized.glossLanguage,
+      translations: localized.translations,
+      explanation: lines(formatSenses(localized.senses, language)),
+      examples: localized.examples,
+    };
+    if (language === "ru" || row.glossLanguage === "en") return row;
+    const entry = unambiguous(matches.filter((entry) => entry.glossLanguage === "en"));
     const definitions = ownDefinitions.length ? ownDefinitions : entry?.translations ?? [];
     const examples = row.examples.length ? row.examples.map(({ en }) => ({ en, ru: "" })) : entry?.examples ?? [];
     return { ...row, glossLanguage: "en", translations: definitions, explanation: definitions, examples };

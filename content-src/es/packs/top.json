@@ -1,0 +1,741 @@
+{
+  "pack": "top",
+  "lang": "es",
+  "title": "Selección B1–B2",
+  "description": "50 palabras útiles de nivel B1–B2 para empezar",
+  "words": [
+    {
+      "word": "achieve",
+      "translations": [
+        "lograr",
+        "alcanzar",
+        "conseguir"
+      ],
+      "senses": [
+        "Llegar a hacer o conseguir algo después de mucho esfuerzo."
+      ],
+      "examples": [
+        "Logró su objetivo de correr un maratón.",
+        "Puedes lograr mucho si planificas bien."
+      ]
+    },
+    {
+      "word": "approach",
+      "translations": [
+        "enfoque",
+        "acercarse"
+      ],
+      "senses": [
+        "Manera de abordar un asunto o un problema.",
+        "Ir quedando más cerca de algo."
+      ],
+      "examples": [
+        "Necesitamos un nuevo enfoque para resolver este problema.",
+        "El tren se acerca a la estación."
+      ]
+    },
+    {
+      "word": "available",
+      "translations": [
+        "disponible",
+        "libre"
+      ],
+      "senses": [
+        "Que se puede usar, comprar o contactar."
+      ],
+      "examples": [
+        "¿Está libre esta habitación para esta noche?",
+        "La aplicación está disponible en todos los dispositivos."
+      ]
+    },
+    {
+      "word": "aware",
+      "translations": [
+        "consciente",
+        "enterado",
+        "al tanto"
+      ],
+      "senses": [
+        "Que sabe que algo existe o está sucediendo."
+      ],
+      "examples": [
+        "¿Conoces los riesgos?",
+        "No sabía que estaba enfermo."
+      ]
+    },
+    {
+      "word": "benefit",
+      "translations": [
+        "beneficio",
+        "ventaja",
+        "beneficiarse"
+      ],
+      "senses": [
+        "Efecto positivo o útil.",
+        "Obtener una ventaja o recibir ayuda de algo."
+      ],
+      "examples": [
+        "Hacer ejercicio con regularidad tiene muchos beneficios.",
+        "Las nuevas reglas beneficiarán a todos."
+      ]
+    },
+    {
+      "word": "challenge",
+      "translations": [
+        "reto",
+        "desafío"
+      ],
+      "senses": [
+        "Tarea difícil que pone a prueba tu capacidad."
+      ],
+      "examples": [
+        "Aprender un idioma es todo un reto.",
+        "Le gustan los retos."
+      ]
+    },
+    {
+      "word": "consider",
+      "translations": [
+        "considerar",
+        "plantearse",
+        "tener por"
+      ],
+      "senses": [
+        "Pensar con cuidado en algo antes de decidir.",
+        "Creer que alguien o algo es de cierta manera."
+      ],
+      "examples": [
+        "Estamos pensando en mudarnos a otra ciudad.",
+        "Lo considero un buen amigo."
+      ]
+    },
+    {
+      "word": "decrease",
+      "translations": [
+        "disminuir",
+        "bajar",
+        "reducir"
+      ],
+      "senses": [
+        "Hacerse menor o hacer que algo sea menor en tamaño o cantidad."
+      ],
+      "examples": [
+        "Los precios bajaron el mes pasado.",
+        "Tenemos que reducir los gastos."
+      ]
+    },
+    {
+      "word": "increase",
+      "translations": [
+        "aumentar",
+        "crecer",
+        "incrementar"
+      ],
+      "senses": [
+        "Hacerse mayor o hacer que algo sea mayor en tamaño o cantidad."
+      ],
+      "examples": [
+        "La población aumenta cada año.",
+        "Me subieron el sueldo."
+      ]
+    },
+    {
+      "word": "despite",
+      "translations": [
+        "a pesar de",
+        "pese a"
+      ],
+      "senses": [
+        "Sin que algo sea un impedimento."
+      ],
+      "examples": [
+        "Salimos a pesar de la lluvia.",
+        "A pesar de su edad, es muy activo."
+      ]
+    },
+    {
+      "word": "efficient",
+      "translations": [
+        "eficiente",
+        "de bajo consumo"
+      ],
+      "senses": [
+        "Que funciona bien sin desperdiciar tiempo, dinero ni energía."
+      ],
+      "examples": [
+        "Es una forma más eficiente de trabajar.",
+        "El motor nuevo consume muy poco combustible."
+      ]
+    },
+    {
+      "word": "eventually",
+      "translations": [
+        "al final",
+        "con el tiempo",
+        "tarde o temprano"
+      ],
+      "senses": [
+        "Después de mucho tiempo o de superar muchos problemas."
+      ],
+      "examples": [
+        "Al final encontramos la casa adecuada.",
+        "Con el tiempo lo entenderá."
+      ]
+    },
+    {
+      "word": "evidence",
+      "translations": [
+        "prueba",
+        "indicio",
+        "evidencia"
+      ],
+      "senses": [
+        "Hechos o señales que muestran que algo es cierto."
+      ],
+      "examples": [
+        "No hay pruebas de que lo haya hecho.",
+        "La policía encontró nuevas pruebas."
+      ]
+    },
+    {
+      "word": "expect",
+      "translations": [
+        "esperar",
+        "prever",
+        "contar con"
+      ],
+      "senses": [
+        "Pensar que algo va a ocurrir."
+      ],
+      "examples": [
+        "Espero que llegue a las seis.",
+        "No esperábamos tantos invitados."
+      ]
+    },
+    {
+      "word": "familiar",
+      "translations": [
+        "conocido",
+        "familiar"
+      ],
+      "senses": [
+        "Fácil de reconocer porque ya lo has visto u oído antes."
+      ],
+      "examples": [
+        "Su cara me resulta conocida.",
+        "¿Conoces este programa?"
+      ]
+    },
+    {
+      "word": "feature",
+      "translations": [
+        "característica",
+        "función",
+        "rasgo"
+      ],
+      "senses": [
+        "Parte importante o típica de algo."
+      ],
+      "examples": [
+        "El teléfono tiene muchas funciones nuevas.",
+        "Los ojos son su rasgo más bonito."
+      ]
+    },
+    {
+      "word": "handle",
+      "translations": [
+        "manejar",
+        "encargarse de",
+        "manija"
+      ],
+      "senses": [
+        "Resolver o hacerse cargo de una situación o problema.",
+        "Parte de una puerta o herramienta por donde se agarra."
+      ],
+      "examples": [
+        "¿Puedes encargarte de esta tarea sin ayuda?",
+        "La manija de la puerta está rota."
+      ]
+    },
+    {
+      "word": "improve",
+      "translations": [
+        "mejorar"
+      ],
+      "senses": [
+        "Volverse mejor o hacer que algo sea mejor."
+      ],
+      "examples": [
+        "Quiero mejorar mi inglés.",
+        "El tiempo mejoró por la tarde."
+      ]
+    },
+    {
+      "word": "include",
+      "translations": [
+        "incluir",
+        "contener"
+      ],
+      "senses": [
+        "Tener algo como parte de un todo."
+      ],
+      "examples": [
+        "El precio incluye el desayuno.",
+        "No olvides incluir tu número de teléfono."
+      ]
+    },
+    {
+      "word": "issue",
+      "translations": [
+        "problema",
+        "asunto",
+        "número de una publicación"
+      ],
+      "senses": [
+        "Problema o tema sobre el que se habla.",
+        "Cada edición de una revista o periódico."
+      ],
+      "examples": [
+        "Tenemos un problema con el pago.",
+        "Lo leí en el último número."
+      ]
+    },
+    {
+      "word": "likely",
+      "translations": [
+        "probable",
+        "probablemente"
+      ],
+      "senses": [
+        "Que seguramente va a ocurrir o es cierto."
+      ],
+      "examples": [
+        "Es probable que mañana llueva.",
+        "Es quien tiene más probabilidades de ganar."
+      ]
+    },
+    {
+      "word": "maintain",
+      "translations": [
+        "mantener",
+        "conservar",
+        "sostener"
+      ],
+      "senses": [
+        "Conservar algo en buen estado o al mismo nivel.",
+        "Afirmar con firmeza que algo es cierto."
+      ],
+      "examples": [
+        "Mantener un auto viejo sale caro.",
+        "Él sostiene que es inocente."
+      ]
+    },
+    {
+      "word": "manage",
+      "translations": [
+        "dirigir",
+        "gestionar",
+        "lograr"
+      ],
+      "senses": [
+        "Estar al frente de un equipo o negocio.",
+        "Conseguir hacer algo difícil."
+      ],
+      "examples": [
+        "Dirige un equipo de diez personas.",
+        "Logré terminar a tiempo."
+      ]
+    },
+    {
+      "word": "measure",
+      "translations": [
+        "medir",
+        "medida"
+      ],
+      "senses": [
+        "Averiguar el tamaño, la longitud o la cantidad de algo.",
+        "Acción que se toma para resolver un problema."
+      ],
+      "examples": [
+        "Mide la habitación antes de comprar la alfombra.",
+        "El gobierno tomó nuevas medidas."
+      ]
+    },
+    {
+      "word": "obtain",
+      "translations": [
+        "obtener",
+        "conseguir"
+      ],
+      "senses": [
+        "Lograr que algo quede a tu alcance, especialmente con esfuerzo."
+      ],
+      "examples": [
+        "Primero tienes que conseguir una visa.",
+        "¿Dónde conseguiste esa información?"
+      ]
+    },
+    {
+      "word": "occur",
+      "translations": [
+        "ocurrir",
+        "pasar",
+        "ocurrírsele a alguien"
+      ],
+      "senses": [
+        "Suceder o tener lugar.",
+        "Venirte algo a la mente."
+      ],
+      "examples": [
+        "El accidente ocurrió de noche.",
+        "Nunca se me ocurrió preguntar."
+      ]
+    },
+    {
+      "word": "opportunity",
+      "translations": [
+        "oportunidad",
+        "ocasión"
+      ],
+      "senses": [
+        "Posibilidad de hacer algo bueno."
+      ],
+      "examples": [
+        "Este trabajo es una gran oportunidad.",
+        "Aprovecha cada oportunidad para practicar."
+      ]
+    },
+    {
+      "word": "prefer",
+      "translations": [
+        "preferir"
+      ],
+      "senses": [
+        "Gustarte más una cosa que otra."
+      ],
+      "examples": [
+        "Prefiero el té al café.",
+        "¿Preferirías quedarte en casa?"
+      ]
+    },
+    {
+      "word": "provide",
+      "translations": [
+        "dar",
+        "proporcionar",
+        "suministrar"
+      ],
+      "senses": [
+        "Darle a alguien algo que necesita."
+      ],
+      "examples": [
+        "El hotel ofrece wifi gratis.",
+        "Los padres les dan comida y ropa a sus hijos."
+      ]
+    },
+    {
+      "word": "purpose",
+      "translations": [
+        "propósito",
+        "finalidad",
+        "objetivo"
+      ],
+      "senses": [
+        "Razón por la que algo se hace o existe."
+      ],
+      "examples": [
+        "¿Cuál es el motivo de tu visita?",
+        "Lo hizo a propósito."
+      ]
+    },
+    {
+      "word": "reduce",
+      "translations": [
+        "reducir",
+        "disminuir",
+        "bajar"
+      ],
+      "senses": [
+        "Hacer que algo sea menor en tamaño, cantidad o precio."
+      ],
+      "examples": [
+        "Intenta comer menos azúcar.",
+        "La tienda bajó los precios."
+      ]
+    },
+    {
+      "word": "rely",
+      "translations": [
+        "contar con",
+        "confiar en",
+        "depender de"
+      ],
+      "senses": [
+        "Necesitar a alguien o algo, o confiar en ello."
+      ],
+      "examples": [
+        "Siempre puedes contar conmigo.",
+        "Mucha gente depende del transporte público."
+      ]
+    },
+    {
+      "word": "require",
+      "translations": [
+        "requerir",
+        "necesitar",
+        "exigir"
+      ],
+      "senses": [
+        "Necesitar algo o hacerlo obligatorio."
+      ],
+      "examples": [
+        "Este trabajo requiere mucha paciencia.",
+        "Los pasajeros deben mostrar sus boletos."
+      ]
+    },
+    {
+      "word": "result",
+      "translations": [
+        "resultado",
+        "consecuencia"
+      ],
+      "senses": [
+        "Algo que ocurre a causa de otra cosa."
+      ],
+      "examples": [
+        "Los resultados de la prueba fueron buenos.",
+        "Por eso perdimos el autobús."
+      ]
+    },
+    {
+      "word": "suggest",
+      "translations": [
+        "sugerir",
+        "proponer",
+        "recomendar"
+      ],
+      "senses": [
+        "Ofrecer una idea o un plan para que otra persona lo considere."
+      ],
+      "examples": [
+        "Sugiero que hagamos una pausa.",
+        "¿Puedes recomendarme un buen restaurante?"
+      ]
+    },
+    {
+      "word": "support",
+      "translations": [
+        "apoyar",
+        "apoyo"
+      ],
+      "senses": [
+        "Ayudar a alguien o estar a favor de una idea."
+      ],
+      "examples": [
+        "Mi familia siempre me apoya.",
+        "Gracias por tu apoyo."
+      ]
+    },
+    {
+      "word": "tend",
+      "translations": [
+        "soler",
+        "tender a"
+      ],
+      "senses": [
+        "Hacer algo habitualmente u ocurrir normalmente de una manera determinada."
+      ],
+      "examples": [
+        "Suelo despertarme temprano.",
+        "Los precios suelen subir en verano."
+      ]
+    },
+    {
+      "word": "though",
+      "translations": [
+        "aunque",
+        "sin embargo",
+        "eso sí"
+      ],
+      "senses": [
+        "Se usa para introducir un contraste o una dificultad que no impide lo demás."
+      ],
+      "examples": [
+        "Aunque era tarde, seguimos trabajando.",
+        "Es caro. Eso sí, es bueno."
+      ]
+    },
+    {
+      "word": "worth",
+      "translations": [
+        "valer",
+        "valer la pena"
+      ],
+      "senses": [
+        "Tener cierto valor o merecer el esfuerzo de hacer algo."
+      ],
+      "examples": [
+        "Vale la pena ver esta película.",
+        "El anillo vale mucho dinero."
+      ]
+    },
+    {
+      "word": "appreciate",
+      "translations": [
+        "apreciar",
+        "agradecer",
+        "valorar"
+      ],
+      "senses": [
+        "Sentir gratitud por algo o reconocer lo valioso que es."
+      ],
+      "examples": [
+        "Te agradezco mucho la ayuda.",
+        "Apreciarás más esta ciudad en primavera."
+      ]
+    },
+    {
+      "word": "afford",
+      "translations": [
+        "poder permitirse"
+      ],
+      "senses": [
+        "Tener dinero o tiempo suficiente para algo."
+      ],
+      "examples": [
+        "No podemos permitirnos comprar un auto nuevo.",
+        "No puedo permitirme perder el tiempo."
+      ]
+    },
+    {
+      "word": "attempt",
+      "translations": [
+        "intento",
+        "intentar"
+      ],
+      "senses": [
+        "Acción de tratar de hacer algo difícil."
+      ],
+      "examples": [
+        "Aprobó el examen en el segundo intento.",
+        "Intentó arreglar la bicicleta ella sola."
+      ]
+    },
+    {
+      "word": "behave",
+      "translations": [
+        "comportarse",
+        "portarse"
+      ],
+      "senses": [
+        "Actuar de una determinada manera."
+      ],
+      "examples": [
+        "Los niños se portaron bien.",
+        "¿Por qué te comportas así?"
+      ]
+    },
+    {
+      "word": "complain",
+      "translations": [
+        "quejarse"
+      ],
+      "senses": [
+        "Decir que algo no te gusta o no te parece bien."
+      ],
+      "examples": [
+        "Siempre se queja del tiempo.",
+        "Nos quejamos con el encargado."
+      ]
+    },
+    {
+      "word": "confident",
+      "translations": [
+        "seguro",
+        "confiado"
+      ],
+      "senses": [
+        "Que confía en sí mismo o tiene certeza de que algo ocurrirá."
+      ],
+      "examples": [
+        "Se siente segura antes de la entrevista.",
+        "Estoy seguro de que vamos a ganar."
+      ]
+    },
+    {
+      "word": "deal",
+      "translations": [
+        "trato",
+        "acuerdo",
+        "encargarse de"
+      ],
+      "senses": [
+        "Acuerdo, especialmente de negocios.",
+        "Tomar medidas para resolver un problema cuando se usa «deal with»."
+      ],
+      "examples": [
+        "Hicimos un buen trato.",
+        "Mañana me encargo de eso."
+      ]
+    },
+    {
+      "word": "especially",
+      "translations": [
+        "especialmente",
+        "sobre todo"
+      ],
+      "senses": [
+        "Más de lo habitual o más que los demás."
+      ],
+      "examples": [
+        "Me encanta la fruta, especialmente las manzanas.",
+        "Hoy hace más frío de lo normal."
+      ]
+    },
+    {
+      "word": "gather",
+      "translations": [
+        "reunir",
+        "reunirse",
+        "recopilar"
+      ],
+      "senses": [
+        "Juntar o juntarse con cosas o personas en un mismo lugar."
+      ],
+      "examples": [
+        "La gente se reunió en la plaza.",
+        "Tenemos que recopilar más información."
+      ]
+    },
+    {
+      "word": "struggle",
+      "translations": [
+        "costar mucho",
+        "esforzarse",
+        "luchar"
+      ],
+      "senses": [
+        "Hacer un gran esfuerzo para conseguir algo difícil."
+      ],
+      "examples": [
+        "Me costó mucho entenderlo.",
+        "Muchas pequeñas empresas tienen dificultades."
+      ]
+    },
+    {
+      "word": "thorough",
+      "translations": [
+        "minucioso",
+        "exhaustivo",
+        "meticuloso"
+      ],
+      "senses": [
+        "Cuidadoso y completo, con atención a todos los detalles."
+      ],
+      "examples": [
+        "El médico hizo una revisión exhaustiva.",
+        "Es muy meticulosa en su trabajo."
+      ]
+    }
+  ]
+}

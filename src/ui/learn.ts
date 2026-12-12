@@ -5,7 +5,7 @@ import { today } from "../data.ts";
 import { buildChoice, entryExclude, entryLabel, entryPools, shuffle } from "../quiz.ts";
 import { normalizeWord } from "../table.ts";
 import { byLevels, LEVEL_INFO, LEVELS } from "../levels.ts";
-import { searchWords, type Found } from "../search.ts";
+import { searchWords, wordMatcher, type Found } from "../search.ts";
 import type { Level, Pack, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { addFoundToStudy, foundCard, isInStudy, wordStateChip } from "./word-card.ts";
@@ -144,6 +144,8 @@ export class LearnView extends View {
 
     const results = h("div", { cls: "ew-find-list", attr: { "aria-live": "polite" } });
     const browse = h("div", { cls: "ew-browse" });
+    const fallback = h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("wordsWithDefinitions") });
+    const hasFallback = this.ctx.packs.some((pack) => pack.words.some((word) => word.glossLanguage === "en"));
     const search = h("input", {
       cls: "ew-input ew-search",
       attr: { type: "search", placeholder: this.ctx.i18n.t("findWord"), "aria-label": this.ctx.i18n.t("findWordLabel") },
@@ -154,7 +156,14 @@ export class LearnView extends View {
       const on = this.query.trim().length > 0;
       browse.hidden = on;
       results.hidden = !on;
-      if (on) results.replaceChildren(...this.searchResults());
+      if (on) {
+        const found = searchWords([...this.own, ...this.ctx.packs], this.query, undefined, this.ctx.i18n.language);
+        fallback.hidden = !found.some(({ pack, entry }) => !pack.own && entry.glossLanguage === "en");
+        results.replaceChildren(...(found.length ? found.map((hit) => this.foundCard(hit))
+          : [h("div", { cls: "ew-empty ew-muted", text: this.ctx.i18n.t("wordMissing") })]));
+      } else {
+        fallback.hidden = !hasFallback;
+      }
     };
     search.addEventListener("input", update);
 
@@ -163,7 +172,7 @@ export class LearnView extends View {
         h("div", {}, [
           h("h2", { cls: "ew-title", text: this.ctx.i18n.t("newWords") }),
           h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("learnDescription") }),
-          this.ctx.i18n.language === "ru" ? null : h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("wordsWithDefinitions") }),
+          fallback,
         ]),
       ]),
       search,
@@ -183,14 +192,6 @@ export class LearnView extends View {
   }
 
   // ---------- word search ----------
-
-  private searchResults(): HTMLElement[] {
-    // The user's tables first, then the dictionaries: a word shows from the first one.
-    const packs = [...this.own, ...this.ctx.packs];
-    const found = searchWords(packs, this.query, undefined, this.ctx.i18n.language);
-    if (!found.length) return [h("div", { cls: "ew-empty ew-muted", text: this.ctx.i18n.t("wordMissing") })];
-    return found.map((f) => this.foundCard(f));
-  }
 
   /** A found word: translation, meaning, example and a button to study it. */
   private foundCard(f: Found): HTMLElement {
@@ -657,7 +658,11 @@ export class LearnView extends View {
     const fold = (t: string) => t.toLowerCase().replace(/ё/g, "е");
     const draw = () => {
       const q = fold(this.listQuery.trim());
-      const shown = q ? rows.filter((r) => fold(r.entry.word).includes(q) || r.entry.translations.some((t) => fold(t).includes(q))) : rows;
+      const match = wordMatcher(this.listQuery);
+      const shown = !q ? rows : this.ctx.i18n.language === "ru"
+        ? rows.filter((r) => fold(r.entry.word).includes(q) || r.entry.translations.some((t) => fold(t).includes(q)))
+        : rows.map((row) => ({ ...row, score: match(row.entry) }))
+          .filter((row) => Number.isFinite(row.score)).sort((a, b) => a.score - b.score);
       none.hidden = shown.length > 0;
       body.replaceChildren(...shown.map(({ entry, state }) =>
         h("tr", { cls: "ew-words-row ew-pack-row" }, [
@@ -666,7 +671,7 @@ export class LearnView extends View {
             levelChip(this.ctx.i18n, entry.level),
             speakButton(this.ctx, entry.word),
           ]),
-          h("td", { cls: "ew-words-tr", text: entry.translations.join(", ") }),
+          h("td", { cls: "ew-words-tr", text: entry.translations.join(", "), attr: { lang: entry.glossLanguage ?? "ru" } }),
           h("td", { cls: "ew-words-status" }, [
             h("span", { cls: "ew-words-state" }, [h("span", { cls: `ew-dot ew-dot-${state.dot}` }), h("span", { text: state.label })]),
           ]),

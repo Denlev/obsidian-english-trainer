@@ -1,7 +1,8 @@
 import type { I18n, LabelKey } from "../i18n/index.ts";
 import { setIcon } from "obsidian";
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
-import type { Level } from "../types.ts";
+import { taggedGloss } from "../table.ts";
+import type { Level, StudyRow } from "../types.ts";
 
 type Child = Node | string | null | undefined | false;
 
@@ -133,6 +134,17 @@ export function inline(text: string, cls?: string, tag: "div" | "span" | "p" = "
     else el.append(part);
   });
   return el;
+}
+
+export function wordExplanation(row: StudyRow, cls: string, tag: "div" | "p"): HTMLElement[] {
+  if (row.glossLanguage === "en") return [];
+  return row.explanation.map((line) => {
+    if (!row.glossLanguage || row.glossLanguage === "ru") return inline(line, cls, tag);
+    const gloss = taggedGloss(line, row.glossLanguage);
+    const element = inline(gloss ?? line, cls, tag);
+    element.lang = gloss ? row.glossLanguage : "en";
+    return element;
+  });
 }
 
 export function progressBar(value: number, max: number, cls = ""): HTMLElement {

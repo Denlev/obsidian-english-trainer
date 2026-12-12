@@ -1,5 +1,5 @@
 import { I18n, LANGUAGES, isLanguage, russian, type Language } from "./i18n/index.ts";
-import type { Example, StudyRow, WordEntry } from "./types.ts";
+import type { Example, Sense, StudyRow, WordEntry } from "./types.ts";
 
 /**
  * The word table has the same columns as the user's own word table:
@@ -63,7 +63,12 @@ function headerLanguage(cells: string[]): Language | null {
 
 // An invisible Markdown comment keeps the row's language when it differs from the header.
 const ROW_LANGUAGE = /<!-- ew-lang:(\w+) -->/;
-const EXAMPLE_LANGUAGE = /^\[(ru|es|fr|de)\]\s+(.+)$/;
+const GLOSS_LANGUAGE = /^\[(ru|es|fr|de)\]\s+(.+)$/;
+
+export function taggedGloss(text: string, language: StudyRow["glossLanguage"]): string | undefined {
+  const match = GLOSS_LANGUAGE.exec(text);
+  return match && match[1] === language ? match[2] : undefined;
+}
 
 export function lines(cell: string): string[] {
   return cell
@@ -118,10 +123,10 @@ export function splitNumbered(line: string): string[] {
 export function parseExamples(cell: string, language: StudyRow["glossLanguage"] = "ru"): Example[] {
   const out: Example[] = [];
   for (const raw of lines(cell)) {
-    const tagged = EXAMPLE_LANGUAGE.exec(stripMd(raw));
-    if (tagged && tagged[1] === language) {
+    const tagged = taggedGloss(stripMd(raw), language);
+    if (tagged) {
       const previous = out.at(-1);
-      if (previous && !previous.ru) previous.ru = tagged[2];
+      if (previous && !previous.ru) previous.ru = tagged;
       continue;
     }
     for (const seg of splitNumbered(stripMd(raw))) {
@@ -212,19 +217,23 @@ function esc(text: string): string {
   return text.replace(/\|/g, "\\|").replace(/\n/g, " ");
 }
 
+function glossPair(en: string, gloss: string, language: NonNullable<WordEntry["glossLanguage"]>): string {
+  if (language === "ru") return `${en}<br>(${gloss})`;
+  return gloss && language !== "en" ? `${en}<br>[${language}] ${gloss}` : en;
+}
+
+export function formatSenses(senses: Sense[], language: NonNullable<WordEntry["glossLanguage"]>): string {
+  if (senses.length === 1) return glossPair(senses[0].en, senses[0].ru, language);
+  return senses.map(({ en, ru }, i) => `${i + 1}) ${glossPair(en, ru, language)}`).join("<br>");
+}
+
 /** Formats a dictionary entry as a table row in the user's format. */
 export function formatRow(entry: WordEntry, n: number, tableLanguage: Language = "ru"): string {
   const language = entry.glossLanguage ?? "ru";
   const marker = language === tableLanguage ? "" : ` <!-- ew-lang:${language} -->`;
   const translations = entry.translations.map((t, i) => `${i + 1}) ${t}`).join("<br>");
-  const pair = (en: string, gloss: string): string => {
-    if (language === "ru") return `${en}<br>(${gloss})`;
-    return gloss && language !== "en" ? `${en}<br>[${language}] ${gloss}` : en;
-  };
-  const explanation = entry.senses.length === 1
-    ? pair(entry.senses[0].en, entry.senses[0].ru)
-    : entry.senses.map((s, i) => `${i + 1}) ${pair(s.en, s.ru)}`).join("<br>");
-  const examples = entry.examples.map((e, i) => `${i + 1}) ${pair(e.en, e.ru)}`).join("<br>");
+  const explanation = formatSenses(entry.senses, language);
+  const examples = entry.examples.map((e, i) => `${i + 1}) ${glossPair(e.en, e.ru, language)}`).join("<br>");
   return `| ${esc(`**${entry.word}**`)} | ${esc(translations)}${marker} | ${esc(explanation)} | ${esc(examples)} | ${n} |`;
 }
 

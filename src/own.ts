@@ -1,5 +1,6 @@
 import { russian, type I18n } from "./i18n/index.ts";
 import { levelOf } from "./levels.ts";
+import { taggedGloss } from "./table.ts";
 import type { Pack, Sense, StudyRow, WordEntry } from "./types.ts";
 
 const CYR = /[а-яё]/i;
@@ -11,9 +12,9 @@ export function sensesFrom(lines: string[], language: StudyRow["glossLanguage"] 
     const line = raw.replace(/\*\*/g, "").replace(/<[^>]+>/g, "").replace(/^\s*\d+[).]\s*/, "").trim();
     if (!line) continue;
     const last = out.at(-1);
-    const tagged = /^\[(ru|es|fr|de)\]\s+(.+)$/.exec(line);
-    if (tagged && tagged[1] === language) {
-      if (last && !last.ru) last.ru = tagged[2];
+    const tagged = taggedGloss(line, language);
+    if (tagged) {
+      if (last && !last.ru) last.ru = tagged;
       continue;
     }
     const ru = line.match(/^\(([\s\S]*)\)$/);

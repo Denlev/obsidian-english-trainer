@@ -1,0 +1,1392 @@
+{
+  "pack": "topic-sport",
+  "lang": "es",
+  "title": "Deporte y ejercicio",
+  "description": "Entrenamientos, juegos, competiciones y vida saludable",
+  "words": [
+    {
+      "word": "workout",
+      "translations": [
+        "entrenamiento",
+        "sesión de ejercicio"
+      ],
+      "senses": [
+        "Rato que dedicas a hacer ejercicio para ganar fuerza o mejorar tu forma física."
+      ],
+      "examples": [
+        "Suelo hacer un entrenamiento corto antes del desayuno.",
+        "Todavía me duelen las piernas por el entrenamiento de ayer."
+      ]
+    },
+    {
+      "word": "warm up",
+      "translations": [
+        "calentar",
+        "hacer el calentamiento"
+      ],
+      "senses": [
+        "Hacer ejercicio suave antes de una actividad más exigente."
+      ],
+      "examples": [
+        "Calienta siempre antes de levantar mucho peso.",
+        "Los nadadores calientan en la piscina más pequeña."
+      ]
+    },
+    {
+      "word": "stretch",
+      "translations": [
+        "estirar",
+        "estirarse"
+      ],
+      "senses": [
+        "Mover una parte del cuerpo de modo que se alarguen los músculos."
+      ],
+      "examples": [
+        "Flexiona un poco la rodilla al estirar la pantorrilla.",
+        "Me estiro los hombros después de nadar."
+      ]
+    },
+    {
+      "word": "pitch",
+      "translations": [
+        "campo",
+        "cancha"
+      ],
+      "senses": [
+        "Terreno marcado para practicar un deporte como el fútbol."
+      ],
+      "examples": [
+        "El campo estaba demasiado mojado para jugar.",
+        "Los dos equipos salieron juntos al campo."
+      ]
+    },
+    {
+      "word": "court",
+      "translations": [
+        "cancha",
+        "pista"
+      ],
+      "senses": [
+        "Superficie con líneas marcadas para deportes como el tenis o el baloncesto."
+      ],
+      "examples": [
+        "Reservé una cancha para las seis.",
+        "La cancha de baloncesto está resbaladiza después de la lluvia."
+      ]
+    },
+    {
+      "word": "coach",
+      "translations": [
+        "entrenador",
+        "entrenadora"
+      ],
+      "senses": [
+        "Persona que entrena a un deportista o equipo y le ayuda a mejorar."
+      ],
+      "examples": [
+        "Nuestro entrenador cambió la alineación después del descanso.",
+        "Le pedí al entrenador de natación que se fijara en mi viraje."
+      ]
+    },
+    {
+      "word": "referee",
+      "translations": [
+        "árbitro",
+        "árbitra"
+      ],
+      "senses": [
+        "Persona que se encarga de que los jugadores respeten las reglas durante un partido."
+      ],
+      "examples": [
+        "El árbitro tocó el silbato y detuvo el juego.",
+        "Los dos capitanes hablaron un momento con el árbitro."
+      ]
+    },
+    {
+      "word": "opponent",
+      "translations": [
+        "rival",
+        "oponente"
+      ],
+      "senses": [
+        "Persona o equipo contra el que juegas."
+      ],
+      "examples": [
+        "Mi rival era mucho más rápido en la red.",
+        "Les dimos la mano a nuestros rivales después del partido."
+      ]
+    },
+    {
+      "word": "teammate",
+      "translations": [
+        "compañero de equipo",
+        "compañera de equipo"
+      ],
+      "senses": [
+        "Persona que juega en el mismo equipo que tú."
+      ],
+      "examples": [
+        "Mi compañero de equipo me cubrió cuando resbalé.",
+        "Les dio las gracias a sus compañeros por mantenerla motivada."
+      ]
+    },
+    {
+      "word": "tournament",
+      "translations": [
+        "torneo",
+        "competición"
+      ],
+      "senses": [
+        "Serie de partidos que se juegan para decidir quién es el ganador."
+      ],
+      "examples": [
+        "Vamos a participar en un torneo de bádminton el mes que viene.",
+        "El torneo empieza con cuatro grupos de equipos."
+      ]
+    },
+    {
+      "word": "league",
+      "translations": [
+        "liga"
+      ],
+      "senses": [
+        "Grupo de equipos que juegan entre sí con regularidad para sumar puntos."
+      ],
+      "examples": [
+        "Mi hermano juega en una liga local de fútbol.",
+        "Tras ocho partidos van primeros en la liga."
+      ]
+    },
+    {
+      "word": "draw",
+      "translations": [
+        "empate"
+      ],
+      "senses": [
+        "Resultado en el que ninguno de los dos equipos gana porque tienen el mismo marcador."
+      ],
+      "examples": [
+        "El partido terminó en empate pese a varias ocasiones en los últimos minutos.",
+        "Con un empate nos basta para llegar a la final."
+      ]
+    },
+    {
+      "word": "penalty",
+      "translations": [
+        "penalti",
+        "penal",
+        "penalización"
+      ],
+      "senses": [
+        "Tiro desde un punto fijo que se concede por ciertas faltas en el fútbol.",
+        "Castigo que se impone a un jugador o equipo por infringir una regla."
+      ],
+      "examples": [
+        "Tiró el penalti fuera de la portería.",
+        "Recibió una penalización de tiempo por salir antes de la señal."
+      ]
+    },
+    {
+      "word": "scoreboard",
+      "translations": [
+        "marcador",
+        "tablero de puntuación"
+      ],
+      "senses": [
+        "Panel o pantalla donde se ve el resultado durante el juego."
+      ],
+      "examples": [
+        "El marcador todavía no mostraba ningún punto para el equipo local.",
+        "Vimos correr los últimos segundos en el marcador."
+      ]
+    },
+    {
+      "word": "jog",
+      "translations": [
+        "trotar",
+        "correr a ritmo suave"
+      ],
+      "senses": [
+        "Correr despacio y a un ritmo constante, normalmente para hacer ejercicio."
+      ],
+      "examples": [
+        "Trotamos por el parque antes de ir al trabajo.",
+        "Va trotando hasta el puente y vuelve caminando."
+      ]
+    },
+    {
+      "word": "pace",
+      "translations": [
+        "ritmo",
+        "velocidad"
+      ],
+      "senses": [
+        "Velocidad a la que corres, caminas o haces un ejercicio."
+      ],
+      "examples": [
+        "Empecé a un ritmo que podía mantener sin problemas.",
+        "Nuestro ritmo bajó en la subida."
+      ]
+    },
+    {
+      "word": "lap",
+      "translations": [
+        "vuelta"
+      ],
+      "senses": [
+        "Recorrido completo de una pista o circuito de carrera."
+      ],
+      "examples": [
+        "Dimos una vuelta al trote antes de empezar los ejercicios.",
+        "Quien iba en cabeza empezó a perder velocidad en la última vuelta."
+      ]
+    },
+    {
+      "word": "stamina",
+      "translations": [
+        "resistencia",
+        "aguante"
+      ],
+      "senses": [
+        "Energía para seguir haciendo algo exigente durante mucho tiempo."
+      ],
+      "examples": [
+        "Nadar dos veces a la semana me ayudó a ganar resistencia.",
+        "Nos quedamos sin fuerzas en el último cuarto."
+      ]
+    },
+    {
+      "word": "keep fit",
+      "translations": [
+        "mantenerse en forma"
+      ],
+      "senses": [
+        "Mantener una buena condición física haciendo actividad con regularidad."
+      ],
+      "examples": [
+        "Me mantengo en forma sacando al perro a pasear cada mañana.",
+        "¿Cómo te mantienes en forma cuando a las cinco ya está oscuro?"
+      ]
+    },
+    {
+      "word": "get in shape",
+      "translations": [
+        "ponerse en forma"
+      ],
+      "senses": [
+        "Mejorar tu condición física haciendo ejercicio."
+      ],
+      "examples": [
+        "Me inscribí en un club de remo para ponerme en forma.",
+        "Estoy intentando ponerme en forma antes de las vacaciones de senderismo."
+      ]
+    },
+    {
+      "word": "warm-up",
+      "translations": [
+        "calentamiento"
+      ],
+      "senses": [
+        "Ejercicios suaves que se hacen para preparar el cuerpo para una actividad más intensa."
+      ],
+      "examples": [
+        "Empezamos con diez minutos de calentamiento.",
+        "Los jugadores todavía estaban calentando cuando llegamos."
+      ]
+    },
+    {
+      "word": "set",
+      "translations": [
+        "serie",
+        "set"
+      ],
+      "senses": [
+        "Grupo de repeticiones que haces antes de descansar o cambiar de ejercicio.",
+        "Conjunto de juegos o puntos que forma parte de un partido."
+      ],
+      "examples": [
+        "Hice tres series de ocho sentadillas.",
+        "Ganó el primer set sin perder ni un solo juego."
+      ]
+    },
+    {
+      "word": "treadmill",
+      "translations": [
+        "cinta de correr",
+        "caminadora"
+      ],
+      "senses": [
+        "Máquina de ejercicio con una superficie móvil para caminar o correr bajo techo."
+      ],
+      "examples": [
+        "Corrí en la cinta porque afuera llovía.",
+        "En esta cinta puedes cambiar la inclinación mientras corres."
+      ]
+    },
+    {
+      "word": "strength training",
+      "translations": [
+        "entrenamiento de fuerza"
+      ],
+      "senses": [
+        "Ejercicio que fortalece los músculos al trabajar contra una carga."
+      ],
+      "examples": [
+        "Añadió ejercicios de fuerza a su plan de entrenamiento para correr.",
+        "Puedes entrenar la fuerza en casa sin pesas."
+      ]
+    },
+    {
+      "word": "finish line",
+      "translations": [
+        "meta",
+        "línea de meta"
+      ],
+      "senses": [
+        "Línea marcada al final de una carrera."
+      ],
+      "examples": [
+        "Podía oír a mi familia cerca de la meta.",
+        "Los dos corredores llegaron a la meta casi al mismo tiempo."
+      ]
+    },
+    {
+      "word": "cool down",
+      "translations": [
+        "bajar el ritmo",
+        "hacer la vuelta a la calma"
+      ],
+      "senses": [
+        "Hacer ejercicio más suave antes de parar tras una actividad intensa."
+      ],
+      "examples": [
+        "Después de trotar camino cinco minutos para bajar el ritmo.",
+        "Usamos las bicicletas estáticas para volver a la calma después de entrenar."
+      ]
+    },
+    {
+      "word": "stretching",
+      "translations": [
+        "estiramientos"
+      ],
+      "senses": [
+        "Ejercicios que alargan suavemente los músculos y ayudan a mover mejor las articulaciones."
+      ],
+      "examples": [
+        "Terminamos la clase de baile con unos estiramientos suaves.",
+        "El entrenador dedica un rato a los estiramientos al final de cada sesión."
+      ]
+    },
+    {
+      "word": "repetition",
+      "translations": [
+        "repetición"
+      ],
+      "senses": [
+        "Cada movimiento completo de un ejercicio que haces varias veces."
+      ],
+      "examples": [
+        "Apenas pude terminar la última repetición.",
+        "Prueba a hacer diez repeticiones de cada lado."
+      ]
+    },
+    {
+      "word": "squat",
+      "translations": [
+        "sentadilla"
+      ],
+      "senses": [
+        "Ejercicio en el que flexionas las rodillas y bajas la cadera."
+      ],
+      "examples": [
+        "Primero prueba a hacer una sentadilla sin pesas.",
+        "Practiqué sentadillas frente a un espejo."
+      ]
+    },
+    {
+      "word": "lunge",
+      "translations": [
+        "zancada",
+        "desplante"
+      ],
+      "senses": [
+        "Ejercicio en el que das un paso y flexionas las rodillas."
+      ],
+      "examples": [
+        "Hicimos zancadas de un extremo al otro del gimnasio.",
+        "Dio un paso atrás para hacer una zancada y aguantó un momento."
+      ]
+    },
+    {
+      "word": "push-up",
+      "translations": [
+        "flexión de brazos",
+        "lagartija"
+      ],
+      "senses": [
+        "Ejercicio en el que subes y bajas el cuerpo con la fuerza de los brazos."
+      ],
+      "examples": [
+        "Puedo hacer cinco flexiones sin descansar.",
+        "Empezó haciendo una flexión contra la pared."
+      ]
+    },
+    {
+      "word": "pull-up",
+      "translations": [
+        "dominada"
+      ],
+      "senses": [
+        "Ejercicio en el que te cuelgas de una barra y subes tirando con los brazos."
+      ],
+      "examples": [
+        "Estoy entrenando para hacer mi primera dominada sin ayuda.",
+        "Hizo seis dominadas en la barra del parque."
+      ]
+    },
+    {
+      "word": "sit-up",
+      "translations": [
+        "abdominal",
+        "elevación de tronco"
+      ],
+      "senses": [
+        "Ejercicio en el que levantas la parte superior del cuerpo desde una posición tumbada."
+      ],
+      "examples": [
+        "Flexionó las rodillas antes de hacer un abdominal.",
+        "Hicimos abdominales sobre colchonetas al final de la clase."
+      ]
+    },
+    {
+      "word": "plank",
+      "translations": [
+        "plancha"
+      ],
+      "senses": [
+        "Ejercicio en el que mantienes el cuerpo recto y separado del suelo."
+      ],
+      "examples": [
+        "Aguanté treinta segundos en plancha.",
+        "Practicamos la plancha sobre los antebrazos."
+      ]
+    },
+    {
+      "word": "dumbbell",
+      "translations": [
+        "mancuerna",
+        "pesa de mano"
+      ],
+      "senses": [
+        "Pieza corta para hacer ejercicio que lleva un peso en cada extremo."
+      ],
+      "examples": [
+        "Para la última serie elegí una mancuerna más ligera.",
+        "Guarda un par de mancuernas debajo del escritorio."
+      ]
+    },
+    {
+      "word": "barbell",
+      "translations": [
+        "barra de pesas",
+        "barra"
+      ],
+      "senses": [
+        "Barra metálica larga con pesas en ambos extremos que se usa para hacer levantamientos."
+      ],
+      "examples": [
+        "Puso un disco pequeño en cada extremo de la barra.",
+        "Practiqué el movimiento con la barra sin discos."
+      ]
+    },
+    {
+      "word": "rowing machine",
+      "translations": [
+        "máquina de remo"
+      ],
+      "senses": [
+        "Máquina de ejercicio con la que puedes practicar los movimientos del remo."
+      ],
+      "examples": [
+        "Ajustó la máquina de remo a una resistencia más baja.",
+        "Hice diez minutos de remo antes de levantar pesas."
+      ]
+    },
+    {
+      "word": "skipping rope",
+      "translations": [
+        "cuerda de saltar",
+        "comba"
+      ],
+      "senses": [
+        "Cuerda que haces pasar por encima de la cabeza y saltas para hacer ejercicio."
+      ],
+      "examples": [
+        "Los boxeadores saltan a la cuerda durante el calentamiento.",
+        "La cuerda se me enganchaba en la alfombra."
+      ]
+    },
+    {
+      "word": "resistance band",
+      "translations": [
+        "banda elástica",
+        "banda de resistencia"
+      ],
+      "senses": [
+        "Banda resistente y elástica que hace más difíciles los movimientos de un ejercicio."
+      ],
+      "examples": [
+        "Guardé una banda elástica en la maleta para entrenar en el hotel.",
+        "Se colocó una banda elástica alrededor de las piernas."
+      ]
+    },
+    {
+      "word": "cardio",
+      "translations": [
+        "cardio",
+        "ejercicio cardiovascular"
+      ],
+      "senses": [
+        "Ejercicio que acelera el ritmo cardíaco durante un tiempo."
+      ],
+      "examples": [
+        "Últimamente hago cardio en bicicleta.",
+        "Combinamos períodos cortos de cardio con ejercicios de fuerza."
+      ]
+    },
+    {
+      "word": "endurance",
+      "translations": [
+        "resistencia"
+      ],
+      "senses": [
+        "Capacidad de mantener una actividad física exigente durante mucho tiempo."
+      ],
+      "examples": [
+        "Las carreras largas a ritmo suave forman parte de nuestro entrenamiento de resistencia.",
+        "Esa subida en bicicleta fue una verdadera prueba de resistencia."
+      ]
+    },
+    {
+      "word": "flexibility",
+      "translations": [
+        "flexibilidad"
+      ],
+      "senses": [
+        "Capacidad de mover y doblar el cuerpo con facilidad."
+      ],
+      "examples": [
+        "Con el yoga he ganado flexibilidad en las caderas.",
+        "La gimnasta combina flexibilidad con un excelente equilibrio."
+      ]
+    },
+    {
+      "word": "track",
+      "translations": [
+        "pista",
+        "circuito"
+      ],
+      "senses": [
+        "Superficie o recorrido acondicionado para carreras a pie, en bicicleta o de otro tipo."
+      ],
+      "examples": [
+        "Nos vemos en la pista de atletismo los martes.",
+        "Los ciclistas entrenaron en una pista cubierta con curvas peraltadas."
+      ]
+    },
+    {
+      "word": "lane",
+      "translations": [
+        "carril",
+        "calle"
+      ],
+      "senses": [
+        "Franja marcada en una pista o piscina para un competidor."
+      ],
+      "examples": [
+        "Esta mañana nadé en el carril para nadadores lentos.",
+        "Empezó la carrera en el carril seis."
+      ]
+    },
+    {
+      "word": "goalkeeper",
+      "translations": [
+        "portero",
+        "arquero",
+        "guardameta"
+      ],
+      "senses": [
+        "Jugador cuya tarea principal es impedir que el balón entre en la portería."
+      ],
+      "examples": [
+        "Su portero detuvo dos penaltis.",
+        "El portero salió al encuentro del delantero."
+      ]
+    },
+    {
+      "word": "captain",
+      "translations": [
+        "capitán",
+        "capitana"
+      ],
+      "senses": [
+        "Jugador elegido para dirigir a un equipo deportivo."
+      ],
+      "examples": [
+        "Nuestro capitán ganó el sorteo de la moneda.",
+        "La capitana reunió a todo el equipo antes de la final."
+      ]
+    },
+    {
+      "word": "substitute",
+      "translations": [
+        "suplente",
+        "jugador de reserva"
+      ],
+      "senses": [
+        "Jugador que entra al partido en lugar de otro."
+      ],
+      "examples": [
+        "Un suplente marcó el gol de la victoria.",
+        "Uno de los suplentes empezó a calentar junto al banquillo."
+      ]
+    },
+    {
+      "word": "substitution",
+      "translations": [
+        "cambio",
+        "sustitución"
+      ],
+      "senses": [
+        "Cambio durante un partido en el que un jugador entra en lugar de otro."
+      ],
+      "examples": [
+        "El entrenador hizo un cambio después de la lesión.",
+        "Aquel cambio tan temprano cambió el rumbo del partido."
+      ]
+    },
+    {
+      "word": "kick-off",
+      "translations": [
+        "inicio del partido",
+        "saque inicial"
+      ],
+      "senses": [
+        "Toque con el que empieza el juego o momento en el que empieza el partido."
+      ],
+      "examples": [
+        "¿A qué hora empieza el partido el domingo?",
+        "Estuvieron a punto de marcar nada más hacer el saque inicial."
+      ]
+    },
+    {
+      "word": "half-time",
+      "translations": [
+        "descanso",
+        "entretiempo"
+      ],
+      "senses": [
+        "Pausa entre las dos mitades de un partido."
+      ],
+      "examples": [
+        "Al descanso íbamos perdiendo por dos goles.",
+        "Regaron el campo durante el descanso."
+      ]
+    },
+    {
+      "word": "free kick",
+      "translations": [
+        "tiro libre",
+        "lanzamiento de falta"
+      ],
+      "senses": [
+        "Tiro que se concede a un equipo cuando el otro infringe una regla."
+      ],
+      "examples": [
+        "Marcó de tiro libre justo fuera del área.",
+        "El árbitro nos concedió un tiro libre cerca de la línea de medio campo."
+      ]
+    },
+    {
+      "word": "foul",
+      "translations": [
+        "falta",
+        "infracción"
+      ],
+      "senses": [
+        "Acción de un jugador que va contra una regla del juego."
+      ],
+      "examples": [
+        "El árbitro pitó falta por un empujón.",
+        "Cometió su tercera falta antes del descanso."
+      ]
+    },
+    {
+      "word": "offside",
+      "translations": [
+        "fuera de juego",
+        "en posición adelantada"
+      ],
+      "senses": [
+        "En una posición desde la que el reglamento no te permite intervenir en la jugada."
+      ],
+      "examples": [
+        "El delantero ya estaba fuera de juego cuando llegó el pase.",
+        "Creí que el extremo estaba fuera de juego, pero el partido siguió."
+      ]
+    },
+    {
+      "word": "tackle",
+      "translations": [
+        "intentar quitar el balón",
+        "hacer un placaje",
+        "tacklear"
+      ],
+      "senses": [
+        "Intentar quitarle el balón a un rival durante el juego.",
+        "En rugby, detener al jugador que lleva el balón sujetándolo."
+      ],
+      "examples": [
+        "Esperó a que el extremo se diera la vuelta antes de intentar quitarle el balón.",
+        "En el entrenamiento de rugby practicamos cómo hacer placajes de forma segura."
+      ]
+    },
+    {
+      "word": "pass",
+      "translations": [
+        "pasar",
+        "dar un pase"
+      ],
+      "senses": [
+        "Enviar el balón a otro jugador de tu equipo."
+      ],
+      "examples": [
+        "Pásamela cuando corra hacia un espacio libre.",
+        "Le devolvió el balón al portero."
+      ]
+    },
+    {
+      "word": "dribble",
+      "translations": [
+        "conducir el balón",
+        "regatear",
+        "botar el balón"
+      ],
+      "senses": [
+        "Avanzar con el balón dándole toques o haciéndolo rebotar repetidamente."
+      ],
+      "examples": [
+        "Aprendí a botar el balón con la mano izquierda.",
+        "Logró dejar atrás a dos defensas sin perder el balón."
+      ]
+    },
+    {
+      "word": "serve",
+      "translations": [
+        "sacar",
+        "hacer el saque"
+      ],
+      "senses": [
+        "Poner la pelota en juego golpeándola, en el tenis u otros deportes similares."
+      ],
+      "examples": [
+        "Sacas primero si ganas el sorteo.",
+        "Mandó el saque a la red dos veces seguidas."
+      ]
+    },
+    {
+      "word": "rally",
+      "translations": [
+        "intercambio de golpes",
+        "peloteo"
+      ],
+      "senses": [
+        "Serie de golpes de ida y vuelta antes de que se decida un punto."
+      ],
+      "examples": [
+        "Tuvimos un intercambio largo en el segundo set.",
+        "Terminó el peloteo con un golpe paralelo a la línea lateral."
+      ]
+    },
+    {
+      "word": "equaliser",
+      "translations": [
+        "gol del empate",
+        "gol que iguala el marcador"
+      ],
+      "senses": [
+        "Gol que hace que los dos equipos queden con el mismo marcador."
+      ],
+      "examples": [
+        "El gol del empate llegó en el último minuto.",
+        "Después de encajar un gol, presionamos para buscar el empate."
+      ]
+    },
+    {
+      "word": "clean sheet",
+      "translations": [
+        "portería a cero",
+        "arco invicto"
+      ],
+      "senses": [
+        "Partido en el que un equipo no recibe ningún gol."
+      ],
+      "examples": [
+        "Nuestro portero dejó su portería a cero en la final.",
+        "Es el tercer partido seguido en el que no reciben goles."
+      ]
+    },
+    {
+      "word": "fixture",
+      "translations": [
+        "partido programado",
+        "encuentro"
+      ],
+      "senses": [
+        "Partido previsto para una fecha determinada."
+      ],
+      "examples": [
+        "Nuestro próximo partido es de visitante contra el líder de la liga.",
+        "La lluvia obligó al club a aplazar el partido del sábado."
+      ]
+    },
+    {
+      "word": "championship",
+      "translations": [
+        "campeonato"
+      ],
+      "senses": [
+        "Competición que decide quién es el mejor jugador o equipo de un deporte."
+      ],
+      "examples": [
+        "Nuestro club organiza el campeonato regional de natación.",
+        "Ganó su primer campeonato nacional a los diecinueve años."
+      ]
+    },
+    {
+      "word": "qualify",
+      "translations": [
+        "clasificarse",
+        "pasar de ronda"
+      ],
+      "senses": [
+        "Conseguir el derecho a participar en una competición o pasar a su siguiente fase."
+      ],
+      "examples": [
+        "Necesitamos una victoria más para clasificarnos.",
+        "Logró clasificarse para la final por medio segundo."
+      ]
+    },
+    {
+      "word": "knockout",
+      "translations": [
+        "nocaut",
+        "eliminación directa"
+      ],
+      "senses": [
+        "Victoria en boxeo cuando el rival no logra levantarse a tiempo.",
+        "Formato de competición en el que quien pierde un partido queda eliminado."
+      ],
+      "examples": [
+        "Ganó por nocaut en el tercer asalto.",
+        "La fase de eliminación directa empieza después de los partidos de grupo."
+      ]
+    },
+    {
+      "word": "defeat",
+      "translations": [
+        "derrota"
+      ],
+      "senses": [
+        "Resultado en el que pierdes contra otro jugador o equipo."
+      ],
+      "examples": [
+        "El equipo sufrió su primera derrota de la temporada.",
+        "Se recuperó de la ajustada derrota del fin de semana pasado."
+      ]
+    },
+    {
+      "word": "victory",
+      "translations": [
+        "victoria",
+        "triunfo"
+      ],
+      "senses": [
+        "Resultado de ganar un partido, una carrera u otra competición."
+      ],
+      "examples": [
+        "Celebramos la victoria en el vestuario.",
+        "Fue su primera victoria sobre césped."
+      ]
+    },
+    {
+      "word": "spectator",
+      "translations": [
+        "espectador",
+        "espectadora"
+      ],
+      "senses": [
+        "Persona que asiste a un evento deportivo para verlo en persona."
+      ],
+      "examples": [
+        "Los espectadores se alinearon en las calles para ver la carrera ciclista.",
+        "Una persona del público atrapó la pelota en las gradas."
+      ]
+    },
+    {
+      "word": "supporter",
+      "translations": [
+        "aficionado",
+        "hincha",
+        "seguidor"
+      ],
+      "senses": [
+        "Persona que quiere que gane un equipo en particular y sigue sus partidos."
+      ],
+      "examples": [
+        "Es hincha del City desde la primaria.",
+        "La afición visitante se reunió detrás de la portería del fondo."
+      ]
+    },
+    {
+      "word": "cheer on",
+      "translations": [
+        "animar",
+        "alentar"
+      ],
+      "senses": [
+        "Gritar palabras de ánimo a alguien que participa en una actividad deportiva."
+      ],
+      "examples": [
+        "Vinimos a animar a mi hermana en la carrera.",
+        "Los padres se juntaron junto al campo para animar a los niños."
+      ]
+    },
+    {
+      "word": "take the lead",
+      "translations": [
+        "ponerse por delante",
+        "tomar la delantera"
+      ],
+      "senses": [
+        "Pasar al primer puesto o adelantarse en el marcador."
+      ],
+      "examples": [
+        "Tuvimos la oportunidad de ponernos por delante antes del descanso.",
+        "Se abrió hacia el exterior para tomar la delantera en la curva."
+      ]
+    },
+    {
+      "word": "keep score",
+      "translations": [
+        "llevar la cuenta",
+        "llevar el marcador"
+      ],
+      "senses": [
+        "Anotar cuántos puntos tiene cada lado durante un juego."
+      ],
+      "examples": [
+        "¿Puedes llevar la cuenta mientras jugamos dobles?",
+        "No llevamos el marcador porque era solo un partido de práctica."
+      ]
+    },
+    {
+      "word": "break a record",
+      "translations": [
+        "batir un récord",
+        "romper un récord"
+      ],
+      "senses": [
+        "Superar el mejor resultado registrado hasta el momento."
+      ],
+      "examples": [
+        "Nadie esperaba que batiera un récord en su debut.",
+        "¿Puedes batir un récord con unos tenis tan viejos?"
+      ]
+    },
+    {
+      "word": "podium",
+      "translations": [
+        "podio"
+      ],
+      "senses": [
+        "Plataforma elevada donde los mejores competidores reciben sus premios."
+      ],
+      "examples": [
+        "Tres ciclistas subieron al podio con sus medallas.",
+        "Se quedó fuera del podio por un cuarto de segundo."
+      ]
+    },
+    {
+      "word": "runner-up",
+      "translations": [
+        "subcampeón",
+        "segundo clasificado"
+      ],
+      "senses": [
+        "Persona o equipo que termina en segundo lugar en una competición."
+      ],
+      "examples": [
+        "El subcampeón del año pasado ganó la final esta vez.",
+        "Hasta el subcampeón recibió una gran ovación."
+      ]
+    },
+    {
+      "word": "medal",
+      "translations": [
+        "medalla"
+      ],
+      "senses": [
+        "Premio de metal que se entrega por un resultado en una competición."
+      ],
+      "examples": [
+        "Ganó una medalla de bronce en los relevos.",
+        "Colgó su primera medalla encima del escritorio."
+      ]
+    },
+    {
+      "word": "personal best",
+      "translations": [
+        "récord personal",
+        "mejor marca personal"
+      ],
+      "senses": [
+        "Mejor resultado que has conseguido en una prueba."
+      ],
+      "examples": [
+        "En la carrera del domingo hice mi mejor marca personal.",
+        "Con ese salto se quedó muy cerca de su récord personal."
+      ]
+    },
+    {
+      "word": "relay",
+      "translations": [
+        "relevo",
+        "carrera de relevos"
+      ],
+      "senses": [
+        "Carrera en la que los integrantes de un equipo se turnan para cubrir distintas partes del recorrido."
+      ],
+      "examples": [
+        "Cuatro de nosotros nos inscribimos en los relevos de la jornada deportiva escolar.",
+        "Nadé el último tramo del relevo."
+      ]
+    },
+    {
+      "word": "sprint",
+      "translations": [
+        "correr a toda velocidad",
+        "esprintar"
+      ],
+      "senses": [
+        "Correr lo más rápido posible en una distancia corta."
+      ],
+      "examples": [
+        "Tuvimos que correr a toda velocidad los últimos cincuenta metros.",
+        "Es el más rápido del equipo en distancias cortas."
+      ]
+    },
+    {
+      "word": "marathon",
+      "translations": [
+        "maratón"
+      ],
+      "senses": [
+        "Carrera a pie de poco más de cuarenta y dos kilómetros."
+      ],
+      "examples": [
+        "Mi hermana se está preparando para su primer maratón.",
+        "Terminé el maratón en poco menos de cuatro horas."
+      ]
+    },
+    {
+      "word": "stride",
+      "translations": [
+        "zancada",
+        "paso"
+      ],
+      "senses": [
+        "Paso, a menudo largo, que das al caminar o correr."
+      ],
+      "examples": [
+        "Acorta la zancada cuando corras cuesta abajo.",
+        "Alargó la zancada cuando la pista se enderezó."
+      ]
+    },
+    {
+      "word": "steady",
+      "translations": [
+        "constante",
+        "uniforme"
+      ],
+      "senses": [
+        "Que continúa más o menos a la misma velocidad o al mismo nivel."
+      ],
+      "examples": [
+        "Mantén un ritmo constante durante la primera milla.",
+        "Su respiración se mantuvo regular durante toda la subida."
+      ]
+    },
+    {
+      "word": "intensity",
+      "translations": [
+        "intensidad",
+        "nivel de esfuerzo"
+      ],
+      "senses": [
+        "Grado de esfuerzo que hace tu cuerpo durante el ejercicio."
+      ],
+      "examples": [
+        "Bajamos la intensidad después de las tres primeras rondas.",
+        "Su reloj registra la intensidad de cada entrenamiento."
+      ]
+    },
+    {
+      "word": "vigorous",
+      "translations": [
+        "intenso",
+        "vigoroso"
+      ],
+      "senses": [
+        "Que implica mucho movimiento, energía o esfuerzo."
+      ],
+      "examples": [
+        "La sesión fue intensa hasta para lo que exige nuestro entrenador.",
+        "Los domingos por la mañana voy a nadar a buen ritmo."
+      ]
+    },
+    {
+      "word": "low-impact",
+      "translations": [
+        "de bajo impacto",
+        "suave para las articulaciones"
+      ],
+      "senses": [
+        "Con movimientos que ejercen poca fuerza repentina sobre las articulaciones."
+      ],
+      "examples": [
+        "Montar en bicicleta es una forma de bajo impacto de mantenerse activo.",
+        "Probamos una clase de bajo impacto, sin saltos."
+      ]
+    },
+    {
+      "word": "cross-training",
+      "translations": [
+        "entrenamiento cruzado",
+        "entrenamiento combinado"
+      ],
+      "senses": [
+        "Práctica de otro deporte o actividad para mejorar tu estado físico en general."
+      ],
+      "examples": [
+        "Uso la natación como entrenamiento cruzado para correr.",
+        "Nuestro entrenador añadió entrenamiento cruzado al programa semanal."
+      ]
+    },
+    {
+      "word": "rest day",
+      "translations": [
+        "día de descanso"
+      ],
+      "senses": [
+        "Día sin entrenamiento intenso para que tu cuerpo pueda recuperarse."
+      ],
+      "examples": [
+        "El viernes suele ser mi día de descanso.",
+        "Nos tomamos un día de descanso después del recorrido largo en bicicleta."
+      ]
+    },
+    {
+      "word": "hydration",
+      "translations": [
+        "hidratación"
+      ],
+      "senses": [
+        "Estado de tener suficiente agua en el cuerpo o acción de tomarla para que funcione bien."
+      ],
+      "examples": [
+        "La hidratación es importante aun cuando hace fresco al entrenar.",
+        "La guía habla de cómo hidratarse en trayectos largos en bicicleta."
+      ]
+    },
+    {
+      "word": "hydrate",
+      "translations": [
+        "hidratarse",
+        "tomar agua"
+      ],
+      "senses": [
+        "Beber agua u otros líquidos que necesita el cuerpo."
+      ],
+      "examples": [
+        "Paramos a hidratarnos antes de la siguiente subida.",
+        "Recuerda hidratarte entre series si hace calor en el gimnasio."
+      ]
+    },
+    {
+      "word": "sweaty",
+      "translations": [
+        "sudado",
+        "sudoroso"
+      ],
+      "senses": [
+        "Cubierto o mojado de sudor."
+      ],
+      "examples": [
+        "Me empezaron a sudar las manos a mitad del partido.",
+        "Me quité la ropa sudada después de entrenar."
+      ]
+    },
+    {
+      "word": "soreness",
+      "translations": [
+        "dolor muscular",
+        "molestia"
+      ],
+      "senses": [
+        "Sensación de dolor o sensibilidad, frecuente en los músculos tras el ejercicio."
+      ],
+      "examples": [
+        "Tenía las piernas bien, pero al día siguiente empezaron a dolerme.",
+        "Todavía me duelen un poco los hombros."
+      ]
+    },
+    {
+      "word": "overtrain",
+      "translations": [
+        "entrenar en exceso",
+        "sobreentrenar"
+      ],
+      "senses": [
+        "Hacer demasiado ejercicio sin dar al cuerpo tiempo suficiente para recuperarse."
+      ],
+      "examples": [
+        "Suelo entrenar de más antes de una carrera importante.",
+        "La temporada pasada entrenó demasiado y acabó perdiéndose varios partidos."
+      ]
+    },
+    {
+      "word": "burn calories",
+      "translations": [
+        "quemar calorías"
+      ],
+      "senses": [
+        "Gastar energía, por ejemplo al moverte o hacer ejercicio."
+      ],
+      "examples": [
+        "Camino para despejarme y quemar calorías.",
+        "Puedes quemar calorías sin pisar un gimnasio."
+      ]
+    },
+    {
+      "word": "build up",
+      "translations": [
+        "aumentar poco a poco",
+        "desarrollar gradualmente"
+      ],
+      "senses": [
+        "Incrementar algo de forma gradual, como la fuerza o la distancia."
+      ],
+      "examples": [
+        "Estas cuestas te ayudarán a ganar fuerza en las piernas poco a poco.",
+        "Quiero aumentar poco a poco la distancia hasta poder correr cinco kilómetros."
+      ]
+    },
+    {
+      "word": "strengthen",
+      "translations": [
+        "fortalecer",
+        "reforzar"
+      ],
+      "senses": [
+        "Hacer más fuerte un músculo o una parte del cuerpo."
+      ],
+      "examples": [
+        "Estos ejercicios fortalecen los músculos alrededor de la rodilla.",
+        "Usa bandas elásticas para fortalecer los hombros."
+      ]
+    },
+    {
+      "word": "fitness tracker",
+      "translations": [
+        "monitor de actividad",
+        "pulsera de actividad"
+      ],
+      "senses": [
+        "Dispositivo que registra datos como los pasos o el ritmo cardíaco."
+      ],
+      "examples": [
+        "Mi pulsera registró el paseo como un entrenamiento.",
+        "Dejé el monitor de actividad cargando durante la carrera."
+      ]
+    },
+    {
+      "word": "swimming goggles",
+      "translations": [
+        "gafas de natación",
+        "lentes de natación"
+      ],
+      "senses": [
+        "Gafas que se ajustan al contorno de los ojos para impedir que entre agua."
+      ],
+      "examples": [
+        "Las gafas de natación se me empañaron hacia el final del entrenamiento.",
+        "Me ajusté las gafas de natación antes de tirarme al agua."
+      ]
+    },
+    {
+      "word": "racket",
+      "translations": [
+        "raqueta"
+      ],
+      "senses": [
+        "Marco con mango y cuerdas para golpear una pelota o un volante."
+      ],
+      "examples": [
+        "¿Me prestas tu raqueta de repuesto para el partido?",
+        "Prueba a agarrar la raqueta con un poco menos de fuerza."
+      ]
+    },
+    {
+      "word": "shuttlecock",
+      "translations": [
+        "volante",
+        "pluma"
+      ],
+      "senses": [
+        "Objeto ligero con un extremo redondeado que se golpea al jugar al bádminton."
+      ],
+      "examples": [
+        "El volante cayó justo dentro de la línea.",
+        "El viento se llevó el volante al otro lado de la cerca."
+      ]
+    },
+    {
+      "word": "mouthguard",
+      "translations": [
+        "protector bucal"
+      ],
+      "senses": [
+        "Pieza de material blando que se pone sobre los dientes para protegerlos."
+      ],
+      "examples": [
+        "Ponte el protector bucal antes de subir al cuadrilátero.",
+        "Lleva un protector bucal de repuesto en su bolsa de rugby."
+      ]
+    },
+    {
+      "word": "shin pad",
+      "translations": [
+        "espinillera",
+        "canillera"
+      ],
+      "senses": [
+        "Pieza del equipo deportivo que protege la parte delantera de la pierna por debajo de la rodilla."
+      ],
+      "examples": [
+        "Se me bajó una espinillera dentro del calcetín.",
+        "Los jugadores deben usar espinilleras durante el partido."
+      ]
+    }
+  ]
+}

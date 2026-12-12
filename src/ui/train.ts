@@ -4,12 +4,12 @@ import { loadDailyPlan, nextStep, stepCount } from "../daily.ts";
 import { openStep } from "./daily-choice.ts";
 import { today } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
-import { buildChoice, canTrainRow, checkTyped, findWordParts, rowKey, shuffle, type TypedResult } from "../quiz.ts";
+import { buildChoice, canTrainRow, checkTyped, entryExclude, findWordParts, plainTranslation, rowKey, shuffle, translationOption, type TypedResult } from "../quiz.ts";
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
-import { button, h, icon, inline, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { button, h, icon, inline, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View, wordExplanation } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
@@ -102,7 +102,10 @@ export class TrainView extends View {
     this.ctx = ctx;
     this.daily = !!intent.daily;
     this.picked = intent.words ? new Set(intent.words) : null;
-    for (const pack of ctx.packs) for (const w of pack.words) this.dict.set(normalizeWord(w.word), w);
+    for (const pack of ctx.packs) for (const w of pack.words) {
+      const key = normalizeWord(w.word);
+      if (w.glossLanguage !== "en" || !this.dict.has(key)) this.dict.set(key, w);
+    }
   }
 
   render(): void {
@@ -315,15 +318,21 @@ export class TrainView extends View {
       nextLabel: null,
     };
     const language = row.glossLanguage ?? "ru";
+    const localized = language !== "ru" && language !== "en";
     const prompt = row.translations.slice(0, language === "en" ? 1 : 3).join(", ") || row.explanation[0] || row.word;
 
     if (mode === "en-ru") {
-      const correct = row.translations[Math.floor(Math.random() * row.translations.length)] ?? row.word;
+      const level = levelOf(row.word);
+      const basic = localized && (level === "A1" || level === "A2");
+      const correct = basic ? plainTranslation(row.translations[0] ?? "") : row.translations[Math.floor(Math.random() * row.translations.length)] ?? row.word;
+      const options = (entries: (StudyRow | WordEntry)[]) => entries
+        .filter((entry) => (entry.glossLanguage ?? "ru") === language)
+        .flatMap((entry) => basic
+          ? [translationOption(entry, plainTranslation(entry.translations[0] ?? ""))]
+          : entry.translations.map((value) => translationOption(entry, value)));
       const choice = buildChoice(
-        correct,
-        others.filter((r) => (r.glossLanguage ?? "ru") === language).flatMap((r) => r.translations),
-        dictOthers.filter((w) => (w.glossLanguage ?? "ru") === language).flatMap((w) => w.translations),
-        row.translations, 4, Math.random, language,
+        correct, options(others), options(dictOthers),
+        localized ? entryExclude(row) : row.translations, 4, Math.random, language,
       );
       if (choice.options.length < 2) return this.makeItem(row, schedule, "type");
       return { ...base, ...choice };
@@ -331,12 +340,14 @@ export class TrainView extends View {
     if (mode === "ru-en" || mode === "cloze") {
       // A phrasal verb is asked among other phrasal verbs, so the answer can't be told by its shape.
       const phrasal = row.word.trim().includes(" ");
-      const like = (w: string) => w.trim().includes(" ") === phrasal;
+      const like = ({ word }: StudyRow | WordEntry) => word.trim().includes(" ") === phrasal;
+      const option = (candidate: StudyRow | WordEntry) => localized && candidate.glossLanguage === language
+        ? translationOption(candidate, candidate.word) : candidate.word;
       const choice = buildChoice(
         row.word,
-        others.map((r) => r.word).filter(like),
-        [...dictOthers.map((w) => w.word).filter(like), ...others.map((r) => r.word), ...dictOthers.map((w) => w.word)],
-        [], 4, Math.random, this.ctx.i18n.language === "ru" ? "ru" : "en",
+        others.filter(like).map(option),
+        [...dictOthers.filter(like), ...others, ...dictOthers].map(option),
+        localized ? entryExclude(row) : [], 4, Math.random, localized ? language : this.ctx.i18n.language === "ru" ? "ru" : "en",
       );
       if (mode === "cloze") {
         const ex = row.examples.find((e) => findWordParts(e.en, row.word));
@@ -517,7 +528,7 @@ export class TrainView extends View {
             typeof seg === "string" ? seg : h("span", { cls: `ew-blank ${done ? (it.result === "wrong" ? "is-wrong" : "is-correct") : ""}`, text: done ? seg.gap : "   " }),
           ),
         ),
-        it.cloze.hint ? h("div", { cls: "ew-muted ew-small", text: it.cloze.hint }) : null,
+        it.cloze.hint ? h("div", { cls: "ew-muted ew-small", text: it.cloze.hint, attr: { lang: it.row.glossLanguage ?? "ru" } }) : null,
       ]);
     } else if (it.mode === "listen" && it.listen) {
       prompt = this.listenPrompt(it.listen, done, it.result);
@@ -585,8 +596,8 @@ export class TrainView extends View {
           speakButton(this.ctx, it.row.word),
         ]),
         h("div", { cls: "ew-reveal-tr", text: it.row.translations.join(" · "), attr: { lang: glossLanguage } }),
-        it.row.explanation.length && glossLanguage !== "en" ? h("div", { cls: "ew-def" }, it.row.explanation.map((l) => inline(l, "ew-def-line", "div"))) : null,
-        ex ? h("div", { cls: "ew-example" }, [inline(ex.en, "", "div"), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru }) : null]) : null,
+        it.row.explanation.length && glossLanguage !== "en" ? h("div", { cls: "ew-def" }, wordExplanation(it.row, "ew-def-line", "div")) : null,
+        ex ? h("div", { cls: "ew-example" }, [inline(ex.en, "", "div"), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: glossLanguage } }) : null]) : null,
       ]);
     }
 
