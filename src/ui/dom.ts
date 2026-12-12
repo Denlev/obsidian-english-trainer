@@ -1,3 +1,4 @@
+import type { I18n, LabelKey } from "../i18n/index.ts";
 import { setIcon } from "obsidian";
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import type { Level } from "../types.ts";
@@ -55,12 +56,12 @@ export function button(
  * A small window over the page with a short list to choose from (a bottom sheet on phones).
  * Closes on Esc, a click outside, or the close button; returns the function that closes it.
  */
-export function openSheet(host: HTMLElement, opts: { title: string; subtitle?: string; body: Child[]; foot?: Child[] }): () => void {
+export function openSheet(i18n: I18n, host: HTMLElement, opts: { title: string; subtitle?: string; body: Child[]; foot?: Child[] }): () => void {
   const prevFocus = document.activeElement as HTMLElement | null;
   const panel = h("div", { cls: "ew-sheet", attr: { role: "dialog", "aria-modal": "true", "aria-label": opts.title } }, [
     h("div", { cls: "ew-sheet-head" }, [
       h("div", { cls: "ew-sheet-titles" }, [h("h3", { cls: "ew-sheet-title", text: opts.title }), opts.subtitle ? h("p", { cls: "ew-muted ew-small", text: opts.subtitle }) : null]),
-      button("", () => close(), { cls: "ew-btn-icon", icon: "x", title: "Закрыть" }),
+      button("", () => close(), { cls: "ew-btn-icon", icon: "x", title: i18n.t("close") }),
     ]),
     h("div", { cls: "ew-sheet-body" }, opts.body),
     opts.foot?.length ? h("div", { cls: "ew-sheet-foot" }, opts.foot) : null,
@@ -116,9 +117,9 @@ export function nextButton(label: string, onClick: () => void): HTMLButtonElemen
  * A hint line like "1–4 — выбрать · Enter — дальше". Parts about the keyboard are dropped on
  * phones and tablets, where there is no keyboard; the rest (e.g. "Нажмите на слово") stays.
  */
-export function keyHint(text: string): HTMLElement | null {
+export function keyHint(i18n: I18n, keys: LabelKey[], touch?: LabelKey): HTMLElement | null {
   const mobile = document.body.classList.contains("is-mobile");
-  const parts = text.split(" · ").filter((p) => !mobile || !/(Enter|Backspace|Esc|←|→|\b1–4\b)/.test(p));
+  const parts = [...(touch ? [touch] : []), ...(mobile ? [] : keys)].map((key) => i18n.t(key));
   return parts.length ? h("div", { cls: "ew-hint", text: parts.join(" · ") }) : null;
 }
 
@@ -141,27 +142,19 @@ export function progressBar(value: number, max: number, cls = ""): HTMLElement {
   ]);
 }
 
-export function plural(n: number, one: string, few: string, many: string): string {
-  const m10 = n % 10;
-  const m100 = n % 100;
-  if (m10 === 1 && m100 !== 11) return one;
-  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
-  return many;
-}
-
-export function speakButton(ctx: { speak(text: string): void; data: { settings: { tts: boolean } } }, text: string): HTMLButtonElement | null {
+export function speakButton(ctx: { i18n: I18n; speak(text: string): void; data: { settings: { tts: boolean } } }, text: string): HTMLButtonElement | null {
   if (!ctx.data.settings.tts) return null;
-  return button("", () => ctx.speak(text), { cls: "ew-btn-icon ew-speak", icon: "volume-2", title: "Произнести" });
+  return button("", () => ctx.speak(text), { cls: "ew-btn-icon ew-speak", icon: "volume-2", title: ctx.i18n.t("pronounce") });
 }
 
-export function levelChip(level?: string): HTMLElement | null {
+export function levelChip(i18n: I18n, level?: string): HTMLElement | null {
   if (!level) return null;
   const label = level === "C1" ? "C1+" : level;
-  return h("span", { cls: `ew-chip ew-lv ew-lv-${level.toLowerCase()}`, text: label, attr: { title: "Уровень CEFR" } });
+  return h("span", { cls: `ew-chip ew-lv ew-lv-${level.toLowerCase()}`, text: label, attr: { title: i18n.t("cefrLevel") } });
 }
 
 /** Level buttons A1…C1+; at least one stays on. */
-export function levelPicker(chosen: Level[], label: string, onChange: (levels: Level[]) => void): HTMLElement {
+export function levelPicker(i18n: I18n, chosen: Level[], label: string, onChange: (levels: Level[]) => void): HTMLElement {
   const on = new Set(chosen);
   return h("div", { cls: "ew-levels", attr: { role: "group", "aria-label": label } }, [
     h("span", { cls: "ew-levels-label", text: label }),
@@ -169,7 +162,7 @@ export function levelPicker(chosen: Level[], label: string, onChange: (levels: L
       const active = on.has(level);
       const b = h("button", { cls: `ew-level ew-lv-${level.toLowerCase()} ${active ? "is-on" : ""}`, attr: { type: "button", "aria-pressed": String(active) } }, [
         h("span", { cls: "ew-level-code", text: LEVEL_INFO[level].label }),
-        h("span", { cls: "ew-level-name", text: LEVEL_INFO[level].name }),
+        h("span", { cls: "ew-level-name", text: i18n.t(LEVEL_INFO[level].name) }),
       ]);
       b.addEventListener("click", () => {
         const next = new Set(on);
@@ -183,17 +176,17 @@ export function levelPicker(chosen: Level[], label: string, onChange: (levels: L
   ]);
 }
 
-const POS_LABEL: Record<string, string> = {
-  noun: "сущ.",
-  verb: "глагол",
-  adj: "прил.",
-  adv: "нареч.",
-  phrase: "фраза",
-  other: "",
+const POS_LABEL: Partial<Record<string, LabelKey>> = {
+  noun: "posNoun",
+  verb: "posVerb",
+  adj: "posAdjective",
+  adv: "posAdverb",
+  phrase: "posPhrase",
 };
 
-export function posLabel(pos?: string): string {
-  return pos ? POS_LABEL[pos] ?? "" : "";
+export function posLabel(i18n: I18n, pos?: string): string {
+  const key = pos ? POS_LABEL[pos] : undefined;
+  return key ? i18n.t(key) : "";
 }
 
 /** Base view: a focusable root that cleans up its listeners and timers on destroy. */

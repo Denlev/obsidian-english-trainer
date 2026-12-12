@@ -1,5 +1,9 @@
 import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
+import { isLanguage, loadI18n } from "../src/i18n/index.ts";
+import { isBundledCourse, learnerCourse, learnerCourseUnit, learnerGrammar, learnerPacks, learnerRows } from "../src/i18n/content.ts";
+import { renderSettings, type SettingsContext } from "../src/ui/settings.ts";
+import type { CourseInfo, CourseUnit } from "../src/course.ts";
 import { recordExercise } from "../src/course.ts";
 import { dayKey, defaultData, today } from "../src/data.ts";
 import { recordGrammar } from "../src/grammar.ts";
@@ -7,7 +11,7 @@ import { GRAMMAR } from "../src/grammar-data.ts";
 import { PACKS } from "../src/packs/index.ts";
 import { rowsToPack } from "../src/own.ts";
 import { Srs, type StoredCard } from "../src/srs.ts";
-import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
+import { appendEntry, normalizeWord, parseStudyTable, tableHeader, TABLE_HEADER } from "../src/table.ts";
 import type { Grade, WordEntry } from "../src/types.ts";
 import { isShellPage, Shell } from "../src/ui/shell.ts";
 
@@ -21,8 +25,15 @@ async function boot() {
   if (params.has("mobile")) document.body.classList.add("is-mobile");
   const srs = await Srs.create();
   const data = defaultData();
+  const preferred = params.get("lang") ?? localStorage.getItem("ew-harness-language");
+  if (isLanguage(preferred)) data.settings.language = preferred;
+  let i18n = await loadI18n(data.settings.language);
+  let packs = learnerPacks(PACKS, i18n);
+  let grammar = learnerGrammar(GRAMMAR, i18n.language);
+  let languageRequest = 0;
+  document.documentElement.lang = i18n.language;
   const seeded = params.get("empty") !== "1";
-  let md = `${TABLE_HEADER}\n${seeded ? USER_ROWS : ""}\n`;
+  let md = seeded ? `${TABLE_HEADER}\n${USER_ROWS}\n` : `${tableHeader(i18n)}\n`;
   // A sample of the user's own table, in their format.
   let ownMd = `${TABLE_HEADER}\n${USER_ROWS}\n`;
   for (const w of PACKS.find((p) => p.id === "travel")?.words.slice(0, 14) ?? []) ownMd = appendEntry(ownMd, w) ?? ownMd;
@@ -82,8 +93,25 @@ async function boot() {
 
   const ctx: Ctx = {
     data,
-    packs: PACKS,
-    grammar: GRAMMAR,
+    get i18n() { return i18n; },
+    get packs() { return packs; },
+    get grammar() { return grammar; },
+    commandsNeedReload: false,
+    setLanguage: async (language) => {
+      const request = ++languageRequest;
+      const next = await loadI18n(language);
+      if (request !== languageRequest) return false;
+      localStorage.setItem("ew-harness-language", language);
+      data.settings.language = language;
+      i18n = next;
+      packs = learnerPacks(PACKS, i18n);
+      grammar = learnerGrammar(GRAMMAR, language);
+      document.documentElement.lang = language;
+      window.speechSynthesis?.cancel();
+      shell.refreshLanguage();
+      if (settingsDialog.open) drawSettings();
+      return true;
+    },
     renderMarkdown: async (markdown, el) => {
       el.innerHTML = await marked.parse(markdown);
       return () => {};
@@ -103,14 +131,19 @@ async function boot() {
     // Courses are served from dist/materials (build.mjs writes index.json with the folder names).
     listCourses: async () => {
       const ids: string[] = await fetch("materials/index.json").then((r) => (r.ok ? r.json() : []), () => []);
-      const courses = await Promise.all(ids.map((id) => fetch(`materials/${id}/course.json`).then((r) => (r.ok ? r.json() : null), () => null)));
-      return courses.filter(Boolean).sort((a, b) => a.title.localeCompare(b.title));
+      const visible = params.has("bundled") ? ids.filter(isBundledCourse) : ids;
+      const courses = await Promise.all(visible.map((id) => fetch(`materials/${id}/course.json`).then((r) => (r.ok ? r.json() : null), () => null)));
+      return (courses.filter(Boolean) as CourseInfo[]).map((course) => learnerCourse(course, i18n))
+        .sort((a, b) => i18n.language === "ru" ? a.title.localeCompare(b.title) : i18n.collator.compare(a.title, b.title));
     },
-    readCourseUnit: (courseId, unitId) => fetch(`materials/${courseId}/units/${unitId}.json`).then((r) => (r.ok ? r.json() : null), () => null),
+    readCourseUnit: async (courseId, unitId) => {
+      const unit = await fetch(`materials/${courseId}/units/${unitId}.json`).then((r) => (r.ok ? r.json() as Promise<CourseUnit> : null), () => null);
+      return unit ? learnerCourseUnit(courseId, unit, i18n) : null;
+    },
     courseFileUrl: (courseId, path) => `materials/${courseId}/${path}`,
-    readStudyRows: async () => parseStudyTable(md),
+    readStudyRows: async () => learnerRows(parseStudyTable(md), packs, i18n.language),
     readTrainRows: async () => {
-      const rows = parseStudyTable(md);
+      const rows = learnerRows(parseStudyTable(md), packs, i18n.language);
       const have = new Set(rows.map((row) => normalizeWord(row.word)));
       return [...rows, ...parseStudyTable(ownMd).filter((row) => {
         const key = normalizeWord(row.word);
@@ -126,9 +159,9 @@ async function boot() {
       today(data, now).added++;
       emit();
     },
-    readOwnPacks: async () => [rowsToPack("Home/English/Words 💬 (пример).md", parseStudyTable(ownMd))],
+    readOwnPacks: async () => [rowsToPack("Home/English/Words 💬.md", parseStudyTable(ownMd), i18n)],
     addToStudy: async (entry: WordEntry) => {
-      const next = appendEntry(md, entry);
+      const next = appendEntry(md, entry, i18n);
       if (next === null) return "exists";
       md = next;
       const key = normalizeWord(entry.word);
@@ -176,7 +209,10 @@ async function boot() {
       speechSynthesis.speak(u);
     },
     open: (page: Page, intent?: PageIntent) => show(page, intent),
-    openSettings: () => console.log("settings"),
+    openSettings: () => {
+      drawSettings();
+      settingsDialog.showModal();
+    },
     notice: (m: string) => console.log("notice", m),
     onChange: (cb: () => void) => {
       listeners.add(cb);
@@ -191,13 +227,36 @@ async function boot() {
   function showStudy() {
     dialog.replaceChildren();
     const close = document.createElement("button");
-    close.textContent = "Закрыть";
+    close.textContent = i18n.t("close");
     close.onclick = () => dialog.close();
     const pre = document.createElement("pre");
     pre.className = "study-md";
     pre.textContent = md;
     dialog.append(close, pre);
     dialog.showModal();
+  }
+
+  const settingsDialog = document.createElement("dialog");
+  settingsDialog.className = "study-dialog ew-harness-settings";
+  const settingsClose = document.createElement("button");
+  settingsClose.onclick = () => settingsDialog.close();
+  const settingsTitle = document.createElement("h2");
+  const settingsBody = document.createElement("div");
+  settingsDialog.append(settingsClose, settingsTitle, settingsBody);
+  document.body.append(settingsDialog);
+  const settingsCtx: SettingsContext = {
+    ...ctx,
+    get i18n() { return i18n; },
+    save: emit,
+    saveNow: async () => emit(),
+    countRows: async () => parseStudyTable(ownMd).length,
+    pickTable: (pick) => pick("Home/English/Words 💬.md"),
+  };
+  function drawSettings() {
+    settingsClose.textContent = i18n.t("close");
+    settingsTitle.textContent = i18n.t("settings");
+    settingsDialog.lang = i18n.language;
+    renderSettings(settingsBody, settingsCtx);
   }
 
   const shell: Shell = new Shell(ctx);
@@ -208,7 +267,8 @@ async function boot() {
   const start = params.get("page");
   shell.page = isShellPage(start) ? start : "home";
   shell.mount(host);
-  (window as unknown as { ewShow: typeof show }).ewShow = show;
+  Object.assign(window, { ewShow: show, ewSettings: ctx.openSettings });
+  if (params.has("settings")) ctx.openSettings();
 }
 
 void boot();

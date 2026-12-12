@@ -1,3 +1,4 @@
+import { russian, type I18n } from "./i18n/index.ts";
 import { buildChoice, entryExclude, entryLabel, entryPools, shuffle, type Choice, type Rng } from "./quiz.ts";
 import { normalizeWord } from "./table.ts";
 import type { Pack, WordEntry } from "./types.ts";
@@ -17,9 +18,7 @@ export interface VocabAnswer {
   outcome: "right" | "wrong" | "unknown";
 }
 
-const number = new Intl.NumberFormat("ru-RU");
-
-export function vocabBands(packs: Pack[]): VocabBand[] {
+export function vocabBands(packs: Pack[], i18n: I18n = russian): VocabBand[] {
   const seen = new Set<string>();
   const unique = (entries: WordEntry[]) => entries.filter((entry) => {
     const key = normalizeWord(entry.word);
@@ -33,10 +32,10 @@ export function vocabBands(packs: Pack[]): VocabBand[] {
   const core = packs.filter((p) => /^core-\d+$/.test(p.id)).sort((a, b) => Number(a.id.slice(5)) - Number(b.id.slice(5)));
   for (const pack of core) {
     const i = Number(pack.id.slice(5));
-    if (pack.words.length) bands.push({ label: `${number.format((i - 1) * 500 + 1)}–${number.format(i * 500)}`, words: unique(pack.words) });
+    if (pack.words.length) bands.push({ label: `${i18n.number((i - 1) * 500 + 1)}–${i18n.number(i * 500)}`, words: unique(pack.words) });
   }
   const more = packs.filter((p) => /^more-\d+$/.test(p.id)).flatMap((p) => p.words);
-  bands.push({ label: "Ещё слова", words: unique(more) });
+  bands.push({ label: i18n.t("moreWords"), words: unique(more) });
   return bands.filter((band) => band.words.length > 0);
 }
 
@@ -48,7 +47,7 @@ export function sampleVocabQuestions(bands: VocabBand[], rng: Rng = Math.random)
     const sampled: { question: VocabQuestion; order: number }[] = [];
     for (const entry of shuffle(band.words, rng)) {
       const { preferred, fallback } = entryPools(entry, band.words, others);
-      const choice = buildChoice(entryLabel(entry), preferred, fallback, entryExclude(entry), 4, rng);
+      const choice = buildChoice(entryLabel(entry), preferred, fallback, entryExclude(entry), 4, rng, entry.glossLanguage);
       if (choice.options.length < 4) continue;
       // Jitter overlaps nearby bands while keeping the broad easy-to-hard progression.
       sampled.push({ question: { band, entry, ...choice }, order: index + rng() * 2 });

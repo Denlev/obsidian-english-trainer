@@ -1,3 +1,4 @@
+import type { I18n } from "../i18n/index.ts";
 import type { Ctx, PageIntent } from "../controller.ts";
 import {
   allUnits,
@@ -13,7 +14,7 @@ import {
   type CourseUnitRef,
   type RuleBlock,
 } from "../course.ts";
-import { button, h, icon, inline, plural, progressBar, View } from "./dom.ts";
+import { button, h, icon, inline, progressBar, View } from "./dom.ts";
 import { listenControls } from "./listen.ts";
 import { attachWordLookup, wrapLookupWords } from "./word-lookup.ts";
 
@@ -89,8 +90,8 @@ export class MaterialsView extends View {
   private renderList(): void {
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
-        h("h2", { cls: "ew-title", text: "Материалы" }),
-        h("p", { cls: "ew-subtitle", text: "Учебники и рассказы с заданиями." }),
+        h("h2", { cls: "ew-title", text: this.ctx.i18n.t("materials") }),
+        h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("materialsDescription") }),
       ]),
     ]);
     if (!this.courses.length) {
@@ -98,8 +99,8 @@ export class MaterialsView extends View {
         header,
         h("section", { cls: "ew-card ew-empty" }, [
           h("div", { cls: "ew-done-emoji", text: "📚" }),
-          h("p", { text: "Учебников пока нет." }),
-          h("p", { cls: "ew-muted ew-small", text: "Курс — это папка в materials внутри папки плагина: course.json, units и img." }),
+          h("p", { text: this.ctx.i18n.t("materialsEmpty") }),
+          h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("materialsFolderDescription") }),
         ]),
       );
       return;
@@ -113,14 +114,14 @@ export class MaterialsView extends View {
         const card = h("button", { cls: "ew-card ew-mat-course", attr: { type: "button" } }, [
           h("span", { cls: "ew-mat-poster" }, [
             c.cover ? h("img", { cls: "ew-mat-cover", attr: { src: this.ctx.courseFileUrl(c.id, c.cover), alt: "" } }) : h("span", { cls: "ew-mat-cover ew-mat-cover-icon" }, [icon("book")]),
-            courseLevelChip(c.level),
+            courseLevelChip(this.ctx.i18n, c.level),
           ]),
           h("span", { cls: "ew-mat-course-text" }, [
             h("span", { cls: "ew-mat-course-title", text: c.title }),
             c.subtitle ? h("span", { cls: "ew-muted ew-small", text: c.subtitle }) : null,
             c.description ? h("span", { cls: "ew-small", text: c.description }) : null,
             progressBar(done, units.length),
-            h("span", { cls: "ew-muted ew-small", text: `${done} из ${units.length} ${plural(units.length, "юнита", "юнитов", "юнитов")} начато${ready < units.length ? ` · готово к занятиям ${ready}` : ""}` }),
+            h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.plural("startedUnits", units.length, { done: done, suffix: ready < units.length ? this.ctx.i18n.t("readyUnits", { count: ready }) : "" }) }),
           ]),
           icon("chevron-right", "ew-icon ew-nav-chevron"),
         ]);
@@ -133,7 +134,7 @@ export class MaterialsView extends View {
   // ---------- one course ----------
 
   private renderCourse(course: CourseInfo): void {
-    const search = h("input", { cls: "ew-input ew-search", attr: { type: "search", placeholder: "Найти юнит: номер или тема", "aria-label": "Поиск юнита" } });
+    const search = h("input", { cls: "ew-input ew-search", attr: { type: "search", placeholder: this.ctx.i18n.t("findUnit"), "aria-label": this.ctx.i18n.t("unitSearch") } });
     search.value = this.query;
     const list = h("div", { cls: "ew-mat-sections" });
     const draw = () => {
@@ -150,7 +151,7 @@ export class MaterialsView extends View {
                 h("div", { cls: "ew-gr-list" }, units.map((u) => this.unitRow(course, u))),
               ]),
             )
-          : [h("p", { cls: "ew-muted ew-mat-none", text: "Ничего не найдено." })]),
+          : [h("p", { cls: "ew-muted ew-mat-none", text: this.ctx.i18n.t("nothingFound") })]),
       );
     };
     search.addEventListener("input", () => {
@@ -162,10 +163,10 @@ export class MaterialsView extends View {
     this.setContent(
       h("header", { cls: "ew-header" }, [
         h("div", { cls: "ew-mat-head" }, [
-          button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: "Все материалы" }),
+          button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: this.ctx.i18n.t("allMaterials") }),
           h("div", {}, [
             h("h2", { cls: "ew-title", text: course.title }),
-            h("p", { cls: "ew-subtitle ew-mat-course-sub" }, [courseLevelChip(course.level), `${course.subtitle ? `${course.subtitle} · ` : ""}начато ${started} из ${units.length}`]),
+            h("p", { cls: "ew-subtitle ew-mat-course-sub" }, [courseLevelChip(this.ctx.i18n, course.level), this.ctx.i18n.t("courseStarted", { subtitle: course.subtitle ? `${course.subtitle} · ` : "", started: started, total: units.length })]),
           ]),
         ]),
       ]),
@@ -185,7 +186,7 @@ export class MaterialsView extends View {
     const b = h("button", { cls: "ew-card ew-gr-next", attr: { type: "button" } }, [
       h("span", { cls: "ew-nav-icon" }, [icon("play")]),
       h("span", { cls: "ew-nav-text" }, [
-        h("span", { cls: "ew-nav-desc", text: p[next.id]?.readAt ? "Продолжить" : "Следующий юнит" }),
+        h("span", { cls: "ew-nav-desc", text: p[next.id]?.readAt ? this.ctx.i18n.t("continue") : this.ctx.i18n.t("nextUnit") }),
         h("span", { cls: "ew-nav-title", text: `${next.number}. ${next.title}` }),
       ]),
       icon("chevron-right", "ew-icon ew-nav-chevron"),
@@ -206,7 +207,7 @@ export class MaterialsView extends View {
     const correct = results.reduce((n, r) => n + r.correct, 0);
     const total = results.reduce((n, r) => n + r.total, 0);
     const st = !u.ready ? "soon" : this.finished(course, u) ? "done" : results.length ? "practiced" : p?.readAt ? "read" : "new";
-    const side = !u.ready ? "скоро" : results.length ? `${Math.round((100 * correct) / Math.max(1, total))}% · ${results.length}${p?.exCount ? `/${p.exCount}` : ""} упр.` : p?.readAt ? "прочитано" : "";
+    const side = !u.ready ? this.ctx.i18n.t("soon") : results.length ? this.ctx.i18n.t("unitProgress", { percent: Math.round((100 * correct) / Math.max(1, total)), done: results.length, total: p?.exCount ? `/${p.exCount}` : "" }) : p?.readAt ? this.ctx.i18n.t("readLower") : "";
     const b = h("button", { cls: `ew-gr-row ew-mat-unit is-${st}`, attr: { type: "button" } }, [
       h("span", { cls: "ew-mat-num", text: u.number }),
       h("span", { cls: "ew-gr-text" }, [
@@ -227,7 +228,7 @@ export class MaterialsView extends View {
     const unit = await this.ctx.readCourseUnit(course.id, ref.id);
     if (seq !== this.seq) return;
     if (!unit) {
-      this.setContent(this.unitHeader(course, ref), h("section", { cls: "ew-card ew-empty" }, [h("p", { text: "Файл юнита не найден." })]));
+      this.setContent(this.unitHeader(course, ref), h("section", { cls: "ew-card ew-empty" }, [h("p", { text: this.ctx.i18n.t("unitMissing") })]));
       return;
     }
     const p = (this.progress(course.id)[unit.id] ??= {});
@@ -240,8 +241,8 @@ export class MaterialsView extends View {
     const hasEx = unit.exercises.length > 0;
     if (!hasEx) tab = "rules";
     const tabs = !hasEx ? null : h("div", { cls: "ew-seg-ctl ew-mat-tabs", attr: { role: "tablist" } }, [
-      this.tabButton(unit.kind === "story" ? "Текст" : "Правила", "book-open", tab === "rules", () => this.go({ kind: "unit", course, ref, tab: "rules" })),
-      this.tabButton(`Упражнения ${unit.exercises.length}`, "pencil", tab === "exercises", () => this.go({ kind: "unit", course, ref, tab: "exercises" })),
+      this.tabButton(unit.kind === "story" ? this.ctx.i18n.t("text") : this.ctx.i18n.t("rules"), "book-open", tab === "rules", () => this.go({ kind: "unit", course, ref, tab: "rules" })),
+      this.tabButton(this.ctx.i18n.t("exercisesTab", { count: unit.exercises.length }), "pencil", tab === "exercises", () => this.go({ kind: "unit", course, ref, tab: "exercises" })),
     ]);
     const body = h("div", { cls: "ew-mat-body" });
     this.setContent(this.unitHeader(course, ref, unit), unit.ru ? h("p", { cls: "ew-mat-unit-ru", text: unit.ru }) : null, tabs, body, this.unitFoot(course, ref, unit, tab));
@@ -257,11 +258,11 @@ export class MaterialsView extends View {
       h("div", { cls: "ew-mat-head" }, [
         button("", () => this.go({ kind: "course", course }), { cls: "ew-btn-icon", icon: "arrow-left", title: course.title }),
         h("div", {}, [
-          h("p", { cls: "ew-subtitle", text: `${course.title} · Unit ${ref.number}` }),
+          h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("courseUnitSubtitle", { course: course.title, number: ref.number }) }),
           h("h2", { cls: "ew-title", text: unit?.title ?? ref.title, attr: { lang: "en" } }),
         ]),
       ]),
-      score && score.done ? h("span", { cls: "ew-chip", text: `${score.done}/${score.total} упр. · ${Math.round((100 * score.correct) / Math.max(1, score.asked))}%` }) : null,
+      score && score.done ? h("span", { cls: "ew-chip", text: this.ctx.i18n.t("unitScore", { done: score.done, total: score.total, percent: Math.round((100 * score.correct) / Math.max(1, score.asked)) }) }) : null,
     ]);
   }
 
@@ -278,7 +279,7 @@ export class MaterialsView extends View {
     const prev = i > 0 ? ready[i - 1] : null;
     const next = i >= 0 && i < ready.length - 1 ? ready[i + 1] : null;
     return h("div", { cls: "ew-mat-foot" }, [
-      tab === "rules" && unit.exercises.length ? button(unit.kind === "story" ? "К заданиям" : `К упражнениям (${unit.exercises.length})`, () => this.go({ kind: "unit", course, ref, tab: "exercises" }), { cls: "ew-btn-primary", icon: "pencil" }) : null,
+      tab === "rules" && unit.exercises.length ? button(unit.kind === "story" ? this.ctx.i18n.t("goToTasks") : this.ctx.i18n.t("goToExercises", { count: unit.exercises.length }), () => this.go({ kind: "unit", course, ref, tab: "exercises" }), { cls: "ew-btn-primary", icon: "pencil" }) : null,
       h("div", { cls: "ew-mat-pager" }, [
         prev ? button(`${prev.number}. ${prev.title}`, () => this.go({ kind: "unit", course, ref: prev, tab: "rules" }), { cls: "ew-btn-ghost", icon: "arrow-left" }) : h("span"),
         next ? button(`${next.number}. ${next.title}`, () => this.go({ kind: "unit", course, ref: next, tab: "rules" }), { cls: "ew-btn-ghost", iconAfter: "arrow-right" }) : h("span"),
@@ -287,6 +288,7 @@ export class MaterialsView extends View {
   }
 
   private async drawRules(course: CourseInfo, unit: CourseUnit, host: HTMLElement, seq: number): Promise<void> {
+    if (!unit.rules.length && this.ctx.i18n.language !== "ru") host.append(h("p", { cls: "ew-muted", text: this.ctx.i18n.t("courseTextUnavailable") }));
     for (const block of unit.rules) {
       const el = await this.ruleBlock(course, block, seq);
       if (unit.kind === "story") this.addListen(el);
@@ -303,11 +305,11 @@ export class MaterialsView extends View {
       .filter((line) => line.trim() && !/[а-яё]/i.test(line))
       .join("\n");
     if (!text) return;
-    const b = button("Слушать", () => {
+    const b = button(this.ctx.i18n.t("listen"), () => {
       const synth = window.speechSynthesis;
       if (synth?.speaking) this.ctx.speak("");
       else this.ctx.speak(text);
-    }, { cls: "ew-btn-ghost ew-mat-read", icon: "volume-2", title: "Прослушать этот отрывок" });
+    }, { cls: "ew-btn-ghost ew-mat-read", icon: "volume-2", title: this.ctx.i18n.t("listenToPassage") });
     block.prepend(b);
   }
 
@@ -346,7 +348,11 @@ export class MaterialsView extends View {
   // ---------- exercises ----------
 
   private drawExercises(course: CourseInfo, unit: CourseUnit, host: HTMLElement): void {
-    host.append(...unit.exercises.map((ex) => new ExerciseBlock(this.ctx, course, unit, ex, (path) => this.picture(course, path)).el));
+    const exercises = unit.exercises.filter((ex) => !ex.unavailable);
+    if (exercises.length < unit.exercises.length) {
+      host.append(h("p", { cls: "ew-muted", text: this.ctx.i18n.t("courseExercisesUnavailable") }));
+    }
+    host.append(...exercises.map((ex) => new ExerciseBlock(this.ctx, course, unit, ex, (path) => this.picture(course, path)).el));
   }
 }
 
@@ -379,7 +385,7 @@ class ExerciseBlock {
           h("div", { cls: "ew-mat-instruction", text: ex.instruction, attr: { lang: "en" } }),
           ex.ru ? h("div", { cls: "ew-muted ew-small", text: ex.ru }) : null,
         ]),
-        best ? h("span", { cls: "ew-chip ew-mat-best", attr: { title: "Лучший результат" }, text: `${best.correct}/${best.total}` }) : null,
+        best ? h("span", { cls: "ew-chip ew-mat-best", attr: { title: this.ctx.i18n.t("bestResult") }, text: `${best.correct}/${best.total}` }) : null,
       ]),
       ex.box?.length ? h("div", { cls: "ew-mat-box", attr: { lang: "en" } }, ex.box.map((w) => h("span", { cls: "ew-chip", text: w }))) : null,
       ex.image ? this.picture(ex.image) : null,
@@ -403,13 +409,13 @@ class ExerciseBlock {
   private drawFoot(): void {
     if (!this.foot.parentElement) return;
     if (!this.marks) {
-      this.foot.replaceChildren(button("Проверить", () => this.check(), { cls: "ew-btn-primary", icon: "check" }));
+      this.foot.replaceChildren(button(this.ctx.i18n.t("check"), () => this.check(), { cls: "ew-btn-primary", icon: "check" }));
       return;
     }
     const { correct, total } = this.score();
     this.foot.replaceChildren(
-      h("span", { cls: `ew-mat-score ${correct === total ? "is-correct" : ""}`, text: `${correct} из ${total}` }),
-      button("Ещё раз", () => {
+      h("span", { cls: `ew-mat-score ${correct === total ? "is-correct" : ""}`, text: this.ctx.i18n.t("outOf", { done: correct, total: total }) }),
+      button(this.ctx.i18n.t("again"), () => {
         this.reset();
         this.draw();
       }, { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
@@ -442,7 +448,7 @@ class ExerciseBlock {
         return;
       }
       const width = Math.max(6, ...key.map((a) => a.length)) + 2;
-      const input = h("input", { cls: `ew-mat-gap ${marks ? `is-${marks[k]}` : ""}`, attr: { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": `Пропуск ${k + 1}` }, style: { width: `${Math.min(width, 40)}ch` } });
+      const input = h("input", { cls: `ew-mat-gap ${marks ? `is-${marks[k]}` : ""}`, attr: { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": this.ctx.i18n.t("gapNumber", { number: k + 1 }) }, style: { width: `${Math.min(width, 40)}ch` } });
       input.value = typed[k];
       input.readOnly = !!marks;
       input.addEventListener("input", () => (typed[k] = input.value));
@@ -477,7 +483,7 @@ class ExerciseBlock {
       box.append(h("div", { cls: "ew-mat-filled ew-mat-filled-line", text: it.answers[0], attr: { lang: "en" } }));
       return box;
     }
-    const input = h("input", { cls: `ew-input ew-mat-line ${marks ? `is-${marks[0]}` : ""}`, attr: { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": "Ваш ответ" } });
+    const input = h("input", { cls: `ew-input ew-mat-line ${marks ? `is-${marks[0]}` : ""}`, attr: { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": this.ctx.i18n.t("yourAnswer") } });
     input.value = this.answers[i] as string;
     input.readOnly = !!marks;
     input.addEventListener("input", () => (this.answers[i] = input.value));
@@ -488,14 +494,14 @@ class ExerciseBlock {
   }
 
   private openEl(it: Extract<CourseItem, { type: "open" }>, i: number): HTMLElement {
-    const input = h("textarea", { cls: "ew-input ew-mat-line ew-mat-open-answer", attr: { rows: "3", lang: "en", "aria-label": "Ваш ответ" } });
+    const input = h("textarea", { cls: "ew-input ew-mat-line ew-mat-open-answer", attr: { rows: "3", lang: "en", "aria-label": this.ctx.i18n.t("yourAnswer") } });
     input.value = this.answers[i] as string;
     input.addEventListener("input", () => (this.answers[i] = input.value));
     return h("div", { cls: "ew-mat-write" }, [
       withLang(inline(it.prompt, "ew-mat-sentence", "div")),
       input,
       it.sample ? h("details", { cls: "ew-mat-sample" }, [
-        h("summary", { text: "Пример ответа" }),
+        h("summary", { text: this.ctx.i18n.t("sampleAnswer") }),
         withLang(inline(it.sample, "ew-mat-sentence", "div")),
       ]) : null,
     ]);
@@ -506,7 +512,7 @@ class ExerciseBlock {
     const letters = it.right.map((_, k) => String.fromCharCode(97 + k));
     const left = h("ol", { cls: "ew-mat-match-left" }, it.left.map((l, k) => {
       const shown = it.example?.includes(k);
-      const sel = h("select", { cls: `ew-mat-select ${marks ? `is-${marks[k]}` : ""}`, attr: { "aria-label": `Пара для ${k + 1}` } }, [
+      const sel = h("select", { cls: `ew-mat-select ${marks ? `is-${marks[k]}` : ""}`, attr: { "aria-label": this.ctx.i18n.t("pairNumber", { number: k + 1 }) } }, [
         h("option", { text: "—", attr: { value: "-1" } }),
         ...letters.map((ltr, m) => h("option", { text: ltr, attr: { value: String(m) } })),
       ]);
@@ -527,8 +533,8 @@ class ExerciseBlock {
   /** "Ответ по ключу: …" and a button to count one's own answer as right. */
   private keyNote(variants: string[], accept: () => void): HTMLElement {
     return h("span", { cls: "ew-mat-key" }, [
-      h("span", { text: `Ключ: ${variants.join(" / ")}`, attr: { lang: "en" } }),
-      button("Мой ответ тоже верный", accept, { cls: "ew-btn-ghost ew-btn-sm" }),
+      h("span", { text: this.ctx.i18n.t("answerKey", { answers: variants.join(" / ") }), attr: { lang: "en" } }),
+      button(this.ctx.i18n.t("acceptMyAnswer"), accept, { cls: "ew-btn-ghost ew-btn-sm" }),
     ]);
   }
 
@@ -603,7 +609,7 @@ function withLang(el: HTMLElement): HTMLElement {
 }
 
 /** The book's CEFR level ("B1" or "B1–B2"), coloured like word levels by its first level. */
-function courseLevelChip(level?: string): HTMLElement | null {
+function courseLevelChip(i18n: I18n, level?: string): HTMLElement | null {
   if (!level) return null;
-  return h("span", { cls: `ew-chip ew-lv ew-lv-${level.slice(0, 2).toLowerCase()} ew-mat-level`, text: level, attr: { title: "Для какого уровня книга (CEFR)" } });
+  return h("span", { cls: `ew-chip ew-lv ew-lv-${level.slice(0, 2).toLowerCase()} ew-mat-level`, text: level, attr: { title: i18n.t("courseLevel") } });
 }

@@ -1,14 +1,21 @@
+import { russian, type I18n } from "./i18n/index.ts";
 import { levelOf } from "./levels.ts";
 import type { Pack, Sense, StudyRow, WordEntry } from "./types.ts";
 
 const CYR = /[а-яё]/i;
 
 /** Explanation lines "English.<br>(Русский.)" -> senses; a lone line becomes a sense on its own. */
-function sensesFrom(lines: string[]): Sense[] {
+export function sensesFrom(lines: string[], language: StudyRow["glossLanguage"] = "ru"): Sense[] {
   const out: Sense[] = [];
   for (const raw of lines) {
     const line = raw.replace(/\*\*/g, "").replace(/<[^>]+>/g, "").replace(/^\s*\d+[).]\s*/, "").trim();
     if (!line) continue;
+    const last = out.at(-1);
+    const tagged = /^\[(ru|es|fr|de)\]\s+(.+)$/.exec(line);
+    if (tagged && tagged[1] === language) {
+      if (last && !last.ru) last.ru = tagged[2];
+      continue;
+    }
     const ru = line.match(/^\(([\s\S]*)\)$/);
     if (ru && CYR.test(line) && out.length > 0 && !out[out.length - 1].ru) out[out.length - 1].ru = ru[1].trim();
     else if (CYR.test(line) && !/[a-z]{3,}/i.test(line)) out.push({ en: "", ru: line });
@@ -22,21 +29,22 @@ export function tableTitle(path: string): string {
 }
 
 /** Turns one of the user's tables into a topic for Learn New Words. */
-export function rowsToPack(path: string, rows: StudyRow[]): Pack {
+export function rowsToPack(path: string, rows: StudyRow[], i18n: I18n = russian): Pack {
   const words: WordEntry[] = rows
     .filter((r) => r.translations.length > 0)
     .map((r) => ({
       word: r.word,
       level: levelOf(r.word) ?? "C1",
       translations: r.translations,
-      senses: sensesFrom(r.explanation),
+      senses: sensesFrom(r.explanation, r.glossLanguage),
+      ...(r.glossLanguage ? { glossLanguage: r.glossLanguage } : {}),
       examples: r.examples,
     }));
   return {
     id: `table:${path}`,
     title: tableTitle(path),
     emoji: "📒",
-    description: "Слова из вашей заметки",
+    description: i18n.t("wordsFromNote"),
     own: true,
     words,
   };

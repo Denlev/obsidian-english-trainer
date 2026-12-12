@@ -1,9 +1,11 @@
 import type { MaterialsProgress } from "./course.ts";
 import type { GrammarProgress } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
+import { isLanguage, type Language } from "./i18n/language.ts";
 import type { Level } from "./types.ts";
 
 export interface Settings {
+  language: Language;
   /** Vault path of the word table. It can point to an existing word table. */
   studyFile: string;
   dailyNewLimit: number;
@@ -81,6 +83,7 @@ export function defaultData(): PluginData {
     version: 1,
     initialized: false,
     settings: {
+      language: "ru",
       studyFile: DEFAULT_STUDY_FILE,
       tables: [],
       ownOrder: "sequential",
@@ -119,7 +122,7 @@ export function mergeData(raw: unknown): PluginData {
     ...base,
     ...r,
     version: 1,
-    settings: { ...base.settings, ...(r.settings ?? {}) },
+    settings: { ...base.settings, ...r.settings, language: isLanguage(r.settings?.language) ? r.settings.language : base.settings.language },
     cards: r.cards ?? {},
     added: r.added ?? {},
     lastTrainingReminder: r.lastTrainingReminder ?? null,

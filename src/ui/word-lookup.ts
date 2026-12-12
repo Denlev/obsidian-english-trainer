@@ -37,7 +37,7 @@ type Anchor = { rect: () => DOMRect; word?: HTMLElement };
 /** A single native popover for a unit's Markdown parts. All dictionary reads stay local. */
 export function attachWordLookup(root: HTMLElement, ctx: Ctx, glossary: readonly CourseGlossaryEntry[] = []): () => void {
   if (!hasPopover()) return () => {};
-  const tip = h("div", { cls: "ew-lookup-tip", attr: { popover: "auto", role: "dialog", "aria-label": "Перевод" } });
+  const tip = h("div", { cls: "ew-lookup-tip", attr: { popover: "auto", role: "dialog", "aria-label": ctx.i18n.t("translation") } });
   root.append(tip);
   const events = new AbortController();
   const { signal } = events;
@@ -60,7 +60,7 @@ export function attachWordLookup(root: HTMLElement, ctx: Ctx, glossary: readonly
   const open = async (text: string, anchor: Anchor) => {
     if (tip.matches(":popover-open")) tip.hidePopover();
     active = anchor;
-    tip.replaceChildren(h("div", { cls: "ew-muted", text: "Поиск в словарях…" }));
+    tip.replaceChildren(h("div", { cls: "ew-muted", text: ctx.i18n.t("lookingUpWord") }));
     tip.showPopover();
     anchor.word?.classList.add("is-active");
     stopOnScroll = closePopoverOnScroll(tip);
@@ -80,11 +80,11 @@ export function attachWordLookup(root: HTMLElement, ctx: Ctx, glossary: readonly
           h("div", { text: hit.entry.en, attr: { lang: "en" } }),
         );
       } else {
-        tip.replaceChildren(h("div", { cls: "ew-find-word", text, attr: { lang: "en" } }), h("div", { cls: "ew-muted", text: "Нет в словаре" }));
+        tip.replaceChildren(h("div", { cls: "ew-find-word", text, attr: { lang: "en" } }), h("div", { cls: "ew-muted", text: ctx.i18n.t("notInDictionary") }));
       }
     } catch {
       if (active !== anchor) return;
-      tip.replaceChildren(h("div", { text: "Не удалось прочитать словари" }));
+      tip.replaceChildren(h("div", { text: ctx.i18n.t("dictionaryReadFailed") }));
     }
     place();
   };
@@ -144,7 +144,7 @@ function dictionaryCard(ctx: Ctx, found: Found, studyKeys: Set<string>, place: (
   const foot = h("div", { cls: "ew-find-foot" });
   const card = foundCard(ctx, found, foot, { compact: true });
   let expanded = false;
-  const details = button("Карточка", () => {
+  const details = button(ctx.i18n.t("wordCard"), () => {
     expanded = !expanded;
     card.showDetails(expanded);
     details.setAttribute("aria-expanded", String(expanded));
@@ -156,9 +156,9 @@ function dictionaryCard(ctx: Ctx, found: Found, studyKeys: Set<string>, place: (
   const key = normalizeWord(entry.word);
   const renderActions = () => {
     let state: string | undefined;
-    if (isInStudy(ctx, found, studyKeys)) state = pack.own ? "В тренировке" : "В таблице слов";
-    else if (studyKeys.has(key)) state = "В таблице слов";
-    else if (ctx.data.known.includes(key)) state = "Знаю";
+    if (isInStudy(ctx, found, studyKeys)) state = pack.own ? ctx.i18n.t("inTraining") : ctx.i18n.t("inWordTable");
+    else if (studyKeys.has(key)) state = ctx.i18n.t("inWordTable");
+    else if (ctx.data.known.includes(key)) state = ctx.i18n.t("known");
     if (state) {
       foot.replaceChildren(details, wordStateChip(state));
       place();
@@ -171,14 +171,14 @@ function dictionaryCard(ctx: Ctx, found: Found, studyKeys: Set<string>, place: (
         renderActions();
       } catch {
         study.disabled = known.disabled = false;
-        ctx.notice("Не удалось сохранить слово");
+        ctx.notice(ctx.i18n.t("saveWordFailed"));
       }
     };
-    const study = button("Учить", () => void apply(async () => {
+    const study = button(ctx.i18n.t("studyAction"), () => void apply(async () => {
       await addFoundToStudy(ctx, found);
       studyKeys.add(key);
     }), { cls: "ew-btn-primary ew-btn-sm" });
-    const known = button("Знаю", () => void apply(() => ctx.markKnown(entry.word)), { cls: "ew-btn-ghost ew-btn-sm" });
+    const known = button(ctx.i18n.t("known"), () => void apply(() => ctx.markKnown(entry.word)), { cls: "ew-btn-ghost ew-btn-sm" });
     foot.replaceChildren(details, study, known);
   };
   renderActions();

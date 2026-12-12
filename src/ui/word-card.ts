@@ -27,11 +27,12 @@ export function foundCard(
 ) {
   const ex = entry.examples[0];
   const meaning = entry.senses.map((sense) => sense.ru || sense.en).filter(Boolean).join(" · ");
-  const level = levelChip(entry.level);
-  const pos = posLabel(entry.pos);
+  const level = levelChip(ctx.i18n, entry.level);
+  const pos = posLabel(ctx.i18n, entry.pos);
   const posChip = pos ? h("span", { cls: "ew-chip", text: pos }) : null;
-  const definition = meaning ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null;
-  const example = ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null;
+  const language = entry.glossLanguage ?? "ru";
+  const definition = meaning && language !== "en" ? h("div", { cls: "ew-muted ew-small", text: meaning }) : null;
+  const example = ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en, attr: { lang: "en" } }), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: language } }) : null]) : null;
   const el = h("section", { cls: compact ? "ew-find-card" : "ew-card ew-find-card" }, [
     h("div", { cls: "ew-find-head" }, [
       h("span", { cls: "ew-find-word", text: entry.word, attr: { lang: "en" } }),
@@ -41,7 +42,7 @@ export function foundCard(
       level,
       posChip,
     ]),
-    h("div", { cls: "ew-find-tr", text: entry.translations.join(", ") }),
+    h("div", { cls: "ew-find-tr", text: entry.translations.join(", "), attr: { lang: language } }),
     definition,
     example,
     foot,

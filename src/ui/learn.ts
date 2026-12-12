@@ -7,7 +7,7 @@ import { normalizeWord } from "../table.ts";
 import { byLevels, LEVEL_INFO, LEVELS } from "../levels.ts";
 import { searchWords, type Found } from "../search.ts";
 import type { Level, Pack, WordEntry } from "../types.ts";
-import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, plural, posLabel, progressBar, speakButton, View } from "./dom.ts";
+import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { addFoundToStudy, foundCard, isInStudy, wordStateChip } from "./word-card.ts";
 
 interface Item {
@@ -86,6 +86,7 @@ export class LearnView extends View {
     this.daily = false;
     const plan = await loadDailyPlan(this.ctx);
     const own = await this.ctx.readOwnPacks();
+    if (!this.root.isConnected) return;
     const picked = [...this.ctx.packs, ...own].find((p) => p.id === this.dailyPackId) ?? plan.pack;
     if (!plan.wordsDone && picked) await this.start(picked, { daily: true, steps: stepCount(plan), findGoal: plan.findGoal });
     else void this.renderDailyDone(null);
@@ -94,7 +95,8 @@ export class LearnView extends View {
   /** End of step 2: on to grammar if it is part of today's lesson, otherwise the lesson is done. */
   private async renderDailyDone(s: Session | null): Promise<void> {
     const plan = await loadDailyPlan(this.ctx);
-    const next = nextStep(plan, 2);
+    if (!this.root.isConnected) return;
+    const next = nextStep(plan, 2, this.ctx.i18n);
     const found = today(this.ctx.data).found ?? 0;
     // Too few unknown words in this dictionary: the step stopped at the question limit.
     const tooEasy = !!s && found < s.findGoal && s.items.length > 0 && (today(this.ctx.data).quizzed ?? 0) >= DAILY_MAX_QUESTIONS;
@@ -102,19 +104,19 @@ export class LearnView extends View {
     this.setContent(
       h("section", { cls: "ew-card ew-done" }, [
         h("div", { cls: "ew-done-emoji", text: next ? "✨" : "🎉" }),
-        h("h2", { cls: "ew-title", text: next ? "Новые слова найдены" : "Занятие на сегодня выполнено" }),
+        h("h2", { cls: "ew-title", text: next ? this.ctx.i18n.t("foundNewWords") : this.ctx.i18n.t("dailyComplete") }),
         answered
-          ? h("p", { cls: "ew-subtitle", text: `Проверено ${answered} ${plural(answered, "слово", "слова", "слов")}, незнакомых ${found}: они уже в тренировке.` })
-          : h("p", { cls: "ew-subtitle", text: "Новые слова на сегодня найдены." }),
-        tooEasy ? h("p", { cls: "ew-hint", text: "В этом словаре вы знаете почти всё. Выберите словарь или уровень посложнее." }) : null,
-        next ? null : h("p", { cls: "ew-hint", text: "Завтра здесь будет новое занятие: повторения придут по расписанию." }),
+          ? h("p", { cls: "ew-subtitle", text: this.ctx.i18n.plural("dailyLearnResult", answered, { found: found }) })
+          : h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("newWordsDoneToday") }),
+        tooEasy ? h("p", { cls: "ew-hint", text: this.ctx.i18n.t("packAlmostKnown") }) : null,
+        next ? null : h("p", { cls: "ew-hint", text: this.ctx.i18n.t("nextLessonTomorrow") }),
         h("div", { cls: "ew-actions ew-actions-center" }, [
           next
-            ? button(`Шаг ${next.step}: ${next.label}`, () => openStep(this.ctx, this.root, plan, next.step), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
-            : button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
-          tooEasy ? button("Другой словарь", () => this.exit(), { cls: "ew-btn-secondary", icon: "layout-grid" }) : null,
-          s && !tooEasy ? button("Ещё слова", () => void this.start(s.pack), { cls: "ew-btn-secondary", icon: "sparkles" }) : null,
-          next ? button("На главную", () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }) : null,
+            ? button(this.ctx.i18n.t("nextStep", { step: next.step, label: next.label }), () => openStep(this.ctx, this.root, plan, next.step), { cls: "ew-btn-primary", iconAfter: "arrow-right" })
+            : button(this.ctx.i18n.t("backHome"), () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: "home" }),
+          tooEasy ? button(this.ctx.i18n.t("anotherDictionary"), () => this.exit(), { cls: "ew-btn-secondary", icon: "layout-grid" }) : null,
+          s && !tooEasy ? button(this.ctx.i18n.t("moreWords"), () => void this.start(s.pack), { cls: "ew-btn-secondary", icon: "sparkles" }) : null,
+          next ? button(this.ctx.i18n.t("backHome"), () => this.ctx.open("home"), { cls: "ew-btn-ghost", icon: "home" }) : null,
         ]),
       ]),
     );
@@ -125,16 +127,18 @@ export class LearnView extends View {
 
   private async renderTopics(): Promise<void> {
     const rows = await this.ctx.readStudyRows();
+    if (!this.root.isConnected) return;
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     this.own = await this.ctx.readOwnPacks();
+    if (!this.root.isConnected) return;
     const sections = this.packSections();
     const ownCards = this.own.length
       ? this.own.map((pack) => this.topicCard(pack))
       : [
           h("button", { cls: "ew-topic ew-topic-add", attr: { type: "button" }, on: { click: () => this.ctx.openSettings() } }, [
             h("div", { cls: "ew-topic-head" }, [h("span", { cls: "ew-topic-emoji", text: "➕" })]),
-            h("div", { cls: "ew-topic-title", text: "Подключить свою таблицу" }),
-            h("div", { cls: "ew-topic-desc", text: "Заметка с таблицей Слово | Перевод | Объяснение | Пример | #. Настройки → «Мои таблицы»." }),
+            h("div", { cls: "ew-topic-title", text: this.ctx.i18n.t("connectTable") }),
+            h("div", { cls: "ew-topic-desc", text: this.ctx.i18n.t("connectTableDescription") }),
           ]),
         ];
 
@@ -142,7 +146,7 @@ export class LearnView extends View {
     const browse = h("div", { cls: "ew-browse" });
     const search = h("input", {
       cls: "ew-input ew-search",
-      attr: { type: "search", placeholder: "Найти слово: run или бежать", "aria-label": "Поиск слова по-английски или по-русски" },
+      attr: { type: "search", placeholder: this.ctx.i18n.t("findWord"), "aria-label": this.ctx.i18n.t("findWordLabel") },
     });
     search.value = this.query;
     const update = () => {
@@ -157,8 +161,9 @@ export class LearnView extends View {
     this.setContent(
       h("header", { cls: "ew-header" }, [
         h("div", {}, [
-          h("h2", { cls: "ew-title", text: "Новые слова" }),
-          h("p", { cls: "ew-subtitle", text: "Выберите тему и проверьте себя. Слова, в которых ошиблись, сами попадут в таблицу слов." }),
+          h("h2", { cls: "ew-title", text: this.ctx.i18n.t("newWords") }),
+          h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("learnDescription") }),
+          this.ctx.i18n.language === "ru" ? null : h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("wordsWithDefinitions") }),
         ]),
       ]),
       search,
@@ -168,7 +173,7 @@ export class LearnView extends View {
     browse.append(
       this.levelPicker(),
       h("div", { cls: "ew-section-head" }, [
-        h("h3", { cls: "ew-section-title", text: "Мои таблицы" }),
+        h("h3", { cls: "ew-section-title", text: this.ctx.i18n.t("myTables") }),
         this.own.length ? this.orderToggle() : null,
       ]),
       h("div", { cls: "ew-topic-grid" }, ownCards),
@@ -182,8 +187,8 @@ export class LearnView extends View {
   private searchResults(): HTMLElement[] {
     // The user's tables first, then the dictionaries: a word shows from the first one.
     const packs = [...this.own, ...this.ctx.packs];
-    const found = searchWords(packs, this.query);
-    if (!found.length) return [h("div", { cls: "ew-empty ew-muted", text: "Такого слова нет в словарях" })];
+    const found = searchWords(packs, this.query, undefined, this.ctx.i18n.language);
+    if (!found.length) return [h("div", { cls: "ew-empty ew-muted", text: this.ctx.i18n.t("wordMissing") })];
     return found.map((f) => this.foundCard(f));
   }
 
@@ -194,9 +199,9 @@ export class LearnView extends View {
     const fill = () => {
       const source = h("span", { cls: "ew-muted ew-small", text: `${pack.emoji} ${pack.title}` });
       let action: HTMLElement;
-      if (isInStudy(this.ctx, f, this.studyKeys)) action = wordStateChip(pack.own ? "В тренировке" : "В таблице слов");
+      if (isInStudy(this.ctx, f, this.studyKeys)) action = wordStateChip(pack.own ? this.ctx.i18n.t("inTraining") : this.ctx.i18n.t("inWordTable"));
       else
-        action = button("Добавить для изучения", async () => {
+        action = button(this.ctx.i18n.t("addToStudy"), async () => {
           (action as HTMLButtonElement).disabled = true;
           await addFoundToStudy(this.ctx, f);
           this.studyKeys.add(normalizeWord(entry.word));
@@ -230,9 +235,9 @@ export class LearnView extends View {
     }
     this.levelSets = LEVELS.map((level) => ({
       id: `level-${level.toLowerCase()}`,
-      title: `Уровень ${LEVEL_INFO[level].label}`,
+      title: this.ctx.i18n.t("levelTitle", { level: LEVEL_INFO[level].label }),
       emoji: LEVEL_EMOJI[level],
-      description: `${LEVEL_INFO[level].name}: все слова этого уровня из словарей`,
+      description: this.ctx.i18n.t("levelDescription", { level: this.ctx.i18n.t(LEVEL_INFO[level].name) }),
       words: byLevel.get(level)!,
     }));
     return this.levelSets;
@@ -240,9 +245,9 @@ export class LearnView extends View {
 
   private packSections(): HTMLElement[] {
     const groups: { title: string; hint: string; test: (p: Pack) => boolean }[] = [
-      { title: "Частые слова", hint: "Самые нужные слова английского, от частых к редким", test: (p) => p.id.startsWith("core-") || p.id.startsWith("more-") },
-      { title: "Фразовые глаголы", hint: "give up, look after, run out… Учатся так же, как слова", test: (p) => p.id.startsWith("phrasal-") },
-      { title: "Темы", hint: "Слова для работы, поездок и хобби", test: () => true },
+      { title: this.ctx.i18n.t("frequentWords"), hint: this.ctx.i18n.t("frequentWordsDescription"), test: (p) => p.id.startsWith("core-") || p.id.startsWith("more-") },
+      { title: this.ctx.i18n.t("phrasalVerbs"), hint: this.ctx.i18n.t("phrasalDescription"), test: (p) => p.id.startsWith("phrasal-") },
+      { title: this.ctx.i18n.t("topics"), hint: this.ctx.i18n.t("topicPackDescription"), test: () => true },
     ];
     const used = new Set<string>();
     return groups.flatMap((g, i) => {
@@ -275,9 +280,9 @@ export class LearnView extends View {
     }
     const card = h("button", { cls: "ew-topic", attr: { type: "button" } }, [
       h("div", { cls: "ew-topic-head" }, [h("span", { cls: "ew-topic-emoji", text: "📊" })]),
-      h("div", { cls: "ew-topic-title", text: "Все слова по уровню" }),
-      h("div", { cls: "ew-topic-desc", text: "A1 — C1+: слова одного уровня из всех словарей" }),
-      h("div", { cls: "ew-topic-foot" }, [progressBar(done, total), h("span", { cls: "ew-muted ew-small", text: `${done} из ${total}` })]),
+      h("div", { cls: "ew-topic-title", text: this.ctx.i18n.t("allWordsByLevel") }),
+      h("div", { cls: "ew-topic-desc", text: this.ctx.i18n.t("allWordsByLevelDescription") }),
+      h("div", { cls: "ew-topic-foot" }, [progressBar(done, total), h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("outOf", { done: done, total: total }) })]),
     ]);
     card.addEventListener("click", () => {
       this.levelsOpen = true;
@@ -293,9 +298,9 @@ export class LearnView extends View {
       const { done, total } = this.levelProgress(pack);
       const row = h("button", { cls: "ew-level-set", attr: { type: "button" } }, [
         h("span", { cls: `ew-chip ew-lv ew-lv-${level.toLowerCase()}`, text: LEVEL_INFO[level].label }),
-        h("span", { cls: "ew-level-set-name", text: LEVEL_INFO[level].name }),
+        h("span", { cls: "ew-level-set-name", text: this.ctx.i18n.t(LEVEL_INFO[level].name) }),
         h("span", { cls: "ew-level-set-bar" }, [progressBar(done, total)]),
-        h("span", { cls: "ew-muted ew-small ew-level-set-count", text: `${done} из ${total}` }),
+        h("span", { cls: "ew-muted ew-small ew-level-set-count", text: this.ctx.i18n.t("outOf", { done: done, total: total }) }),
         icon("chevron-right", "ew-icon ew-level-set-go"),
       ]);
       row.addEventListener("click", () => void this.start(pack));
@@ -303,10 +308,10 @@ export class LearnView extends View {
     });
     this.setContent(
       h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.closeLevels(), { cls: "ew-btn-icon", icon: "arrow-left", title: "К словарям" }),
+        button("", () => this.closeLevels(), { cls: "ew-btn-icon", icon: "arrow-left", title: this.ctx.i18n.t("backDictionaries") }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: "📊 Все слова по уровню" }),
-          h("span", { cls: "ew-muted ew-small", text: "Слова уровня из всех словарей, от частых к редким" }),
+          h("span", { cls: "ew-quiz-topic", text: this.ctx.i18n.t("allWordsByLevelHeading") }),
+          h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("singleLevelDescription") }),
         ]),
         h("span", { cls: "ew-btn-icon-spacer" }),
       ]),
@@ -332,9 +337,9 @@ export class LearnView extends View {
       });
       return b;
     };
-    return h("div", { cls: "ew-seg-ctl", attr: { role: "group", "aria-label": "Порядок слов в ваших таблицах" } }, [
-      option("sequential", "По порядку", "list-ordered"),
-      option("random", "Вперемешку", "shuffle"),
+    return h("div", { cls: "ew-seg-ctl", attr: { role: "group", "aria-label": this.ctx.i18n.t("ownWordOrder") } }, [
+      option("sequential", this.ctx.i18n.t("inOrder"), "list-ordered"),
+      option("random", this.ctx.i18n.t("randomOrder"), "shuffle"),
     ]);
   }
 
@@ -355,10 +360,10 @@ export class LearnView extends View {
         h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
       ]),
       h("div", { cls: "ew-topic-title", text: pack.title }),
-      h("div", { cls: "ew-topic-desc", text: pack.own ? `${pack.words.length} ${plural(pack.words.length, "слово", "слова", "слов")} из вашей заметки` : pack.description }),
+      pack.own || pack.description ? h("div", { cls: "ew-topic-desc", text: pack.own ? this.ctx.i18n.plural("ownPackSize", pack.words.length) : pack.description }) : null,
       h("div", { cls: "ew-topic-foot" }, [
         progressBar(done, words.length),
-        h("span", { cls: "ew-muted ew-small", text: empty ? "Нет слов выбранного уровня" : `${done} из ${words.length}` }),
+        h("span", { cls: "ew-muted ew-small", text: empty ? this.ctx.i18n.t("noWordsAtLevel") : this.ctx.i18n.t("outOf", { done: done, total: words.length }) }),
       ]),
     ]);
     if (empty) card.disabled = true;
@@ -373,6 +378,7 @@ export class LearnView extends View {
       this.ctx.persist();
     }
     const rows = await this.ctx.readStudyRows();
+    if (!this.root.isConnected) return;
     this.studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
     const seen = this.seenFor(pack);
     const known = new Set(this.ctx.data.known);
@@ -386,7 +392,7 @@ export class LearnView extends View {
 
   /** Level filter: toggles; at least one level stays on. */
   private levelPicker(): HTMLElement {
-    return levelPicker(this.ctx.data.settings.levels, "Уровень слов", (levels) => {
+    return levelPicker(this.ctx.i18n, this.ctx.data.settings.levels, this.ctx.i18n.t("wordLevel"), (levels) => {
       this.ctx.setLevels(levels);
       void this.renderTopics();
     });
@@ -395,10 +401,13 @@ export class LearnView extends View {
 
   // ---------- quiz ----------
 
-  private makeItem(entry: WordEntry, pack: Pack): Item {
+  private makeItem(entry: WordEntry, pack: Pack): Item | null {
     const others = this.ctx.packs.filter((p) => p.id !== pack.id).flatMap((p) => p.words);
     const { preferred, fallback } = entryPools(entry, pack.words, others);
-    const choice = buildChoice(entryLabel(entry), preferred, fallback, entryExclude(entry));
+    const label = entryLabel(entry);
+    const choice = buildChoice(label, preferred, fallback, entryExclude(entry), 4, Math.random, entry.glossLanguage);
+    // The user's table in another language has no dictionary to borrow wrong answers from.
+    if (!label || choice.options.length < 2) return null;
     return { entry, ...choice, chosen: null, added: false, revealed: false };
   }
 
@@ -418,13 +427,16 @@ export class LearnView extends View {
       // Daily lesson: stop once enough unknown words are found (or after the question limit).
       const day = today(this.ctx.data);
       const enough = s.daily && ((day.found ?? 0) >= s.findGoal || (day.quizzed ?? 0) >= DAILY_MAX_QUESTIONS);
-      const entry = enough ? undefined : s.queue.shift();
-      if (!entry) {
+      let item: Item | null = null;
+      while (!enough && !item && s.queue.length) {
+        item = this.makeItem(s.queue.shift()!, s.pack);
+      }
+      if (!item) {
         s.pos = s.items.length;
         this.renderDone();
         return;
       }
-      s.items.push(this.makeItem(entry, s.pack));
+      s.items.push(item);
       s.pos = s.items.length - 1;
     }
     this.renderQuiz();
@@ -454,6 +466,7 @@ export class LearnView extends View {
     await this.markSeen(s.pack, it.entry.word);
     if (s.pack.own && right) await this.ctx.markKnown(it.entry.word);
     else if (!right) await this.add(it, false);
+    if (!this.root.isConnected) return;
     if (right && s.pos === s.items.length - 1) {
       this.autoTimer = this.later(() => this.next(), this.ctx.data.settings.autoAdvanceMs);
     }
@@ -481,7 +494,7 @@ export class LearnView extends View {
       it.revealed = true;
       await this.markSeen(s.pack, it.entry.word);
     }
-    if (render) this.renderQuiz();
+    if (render && this.root.isConnected) this.renderQuiz();
   }
 
   private async know(it: Item): Promise<void> {
@@ -490,7 +503,7 @@ export class LearnView extends View {
     await this.ctx.markKnown(it.entry.word);
     await this.markSeen(s.pack, it.entry.word);
     if (!this.answered(it)) it.revealed = true;
-    this.next();
+    if (this.root.isConnected) this.next();
   }
 
   private renderQuiz(): void {
@@ -513,7 +526,7 @@ export class LearnView extends View {
       }
       const b = h("button", { cls: `ew-option ${state}`, attr: { type: "button", "aria-keyshortcuts": String(i + 1) } }, [
         h("span", { cls: "ew-option-key", text: String(i + 1) }),
-        h("span", { cls: "ew-option-text", text }),
+        h("span", { cls: "ew-option-text", text, attr: { lang: it.entry.glossLanguage ?? "ru" } }),
         state === "is-correct" ? icon("check", "ew-icon ew-option-mark") : null,
         state === "is-wrong" ? icon("x", "ew-icon ew-option-mark") : null,
       ]);
@@ -526,14 +539,14 @@ export class LearnView extends View {
     if (done) {
       const ex = it.entry.examples[0];
       const title = it.revealed && it.chosen === null
-        ? h("div", { cls: "ew-feedback-title" }, [icon("bookmark-plus"), h("span", { text: "Добавлено для изучения" })])
+        ? h("div", { cls: "ew-feedback-title" }, [icon("bookmark-plus"), h("span", { text: this.ctx.i18n.t("addedToStudy") })])
         : right
-          ? h("div", { cls: "ew-feedback-title" }, [icon("check-circle-2"), h("span", { text: "Верно!" })])
-          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? "Неверно — слово добавлено в тренировку" : "Неверно — слово добавлено в таблицу слов" })]);
+          ? h("div", { cls: "ew-feedback-title" }, [icon("check-circle-2"), h("span", { text: this.ctx.i18n.t("correct") })])
+          : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? this.ctx.i18n.t("wrongAddedTraining") : this.ctx.i18n.t("wrongAddedTable") })]);
       feedback = h("div", { cls: `ew-feedback ${right ? "is-correct" : it.chosen === null ? "is-info" : "is-wrong"}`, attr: { role: "status" } }, [
         title,
-        h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · ") }),
-        ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en }), h("div", { cls: "ew-muted", text: ex.ru })]) : null,
+        h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · "), attr: { lang: it.entry.glossLanguage ?? "ru" } }),
+        ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en, attr: { lang: "en" } }), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: it.entry.glossLanguage ?? "ru" } }) : null]) : null,
       ]);
     }
 
@@ -543,21 +556,21 @@ export class LearnView extends View {
 
     this.setContent(
       h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.back(), { cls: "ew-btn-icon", icon: "arrow-left", title: "Предыдущее слово", disabled: s.pos <= 0 }),
+        button("", () => this.back(), { cls: "ew-btn-icon", icon: "arrow-left", title: this.ctx.i18n.t("previousWord"), disabled: s.pos <= 0 }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: s.daily ? `Занятие · шаг 2 из ${s.steps} · ${s.pack.title}` : `${s.pack.emoji} ${s.pack.title}` }),
+          h("span", { cls: "ew-quiz-topic", text: s.daily ? this.ctx.i18n.t("learnDailyStep", { steps: s.steps, pack: s.pack.title }) : `${s.pack.emoji} ${s.pack.title}` }),
           s.daily
-            ? h("span", { cls: "ew-muted ew-small", text: `незнакомых ${Math.min(found, s.findGoal)} из ${s.findGoal}` })
+            ? h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("unknownProgress", { found: Math.min(found, s.findGoal), goal: s.findGoal }) })
             : h("span", { cls: "ew-muted ew-small", text: `${position} / ${total}` }),
         ]),
-        button("", () => this.openList(), { cls: "ew-btn-icon", icon: "list", title: "Все слова темы" }),
-        button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: "К темам" }),
+        button("", () => this.openList(), { cls: "ew-btn-icon", icon: "list", title: this.ctx.i18n.t("allTopicWords") }),
+        button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: this.ctx.i18n.t("backTopics") }),
       ]),
       s.daily ? progressBar(found, Math.max(s.findGoal, 1), "ew-bar-thin") : progressBar(position - (done ? 0 : 1), Math.max(total, 1), "ew-bar-thin"),
       h("section", { cls: "ew-card ew-word-card" }, [
         h("div", { cls: "ew-card-top" }, [
-          levelChip(it.entry.level),
-          posLabel(it.entry.pos) ? h("span", { cls: "ew-chip", text: posLabel(it.entry.pos) }) : null,
+          levelChip(this.ctx.i18n, it.entry.level),
+          posLabel(this.ctx.i18n, it.entry.pos) ? h("span", { cls: "ew-chip", text: posLabel(this.ctx.i18n, it.entry.pos) }) : null,
         ]),
         h("div", { cls: "ew-word", text: it.entry.word, attr: { lang: "en" } }),
         h("div", { cls: "ew-ipa-row" }, [
@@ -565,18 +578,18 @@ export class LearnView extends View {
           speakButton(this.ctx, it.entry.word),
         ]),
       ]),
-      h("div", { cls: "ew-options", attr: { role: "group", "aria-label": "Варианты перевода" } }, options),
+      h("div", { cls: "ew-options", attr: { role: "group", "aria-label": this.ctx.i18n.t(it.entry.glossLanguage === "en" ? "definitionOptions" : "translationOptions") } }, options),
       autoBar,
       feedback,
       h("footer", { cls: "ew-actions" }, [
         it.added
-          ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: s.pack.own ? "В тренировке" : "В таблице слов" })])
-          : button("Добавить для изучения", () => void this.add(it), { cls: "ew-btn-secondary", icon: "bookmark-plus" }),
-        done ? null : button("Знаю это слово", () => void this.know(it), { cls: "ew-btn-ghost", icon: "check-check" }),
+          ? h("span", { cls: "ew-chip ew-chip-ok" }, [icon("check"), h("span", { text: s.pack.own ? this.ctx.i18n.t("inTraining") : this.ctx.i18n.t("inWordTable") })])
+          : button(this.ctx.i18n.t("addToStudy"), () => void this.add(it), { cls: "ew-btn-secondary", icon: "bookmark-plus" }),
+        done ? null : button(this.ctx.i18n.t("knowThisWord"), () => void this.know(it), { cls: "ew-btn-ghost", icon: "check-check" }),
         h("span", { cls: "ew-spacer" }),
-        done ? nextButton(isLatest ? "Дальше" : "Вперёд", () => this.next()) : null,
+        done ? nextButton(isLatest ? this.ctx.i18n.t("next") : this.ctx.i18n.t("forward"), () => this.next()) : null,
       ]),
-      keyHint("1–4 — выбрать · Enter — дальше · ← — назад"),
+      keyHint(this.ctx.i18n, ["keyChoose", "keyNext", "keyBack"]),
     );
     this.focus();
   }
@@ -592,14 +605,14 @@ export class LearnView extends View {
     this.setContent(
       h("section", { cls: "ew-card ew-done" }, [
         h("div", { cls: "ew-done-emoji", text: "🎉" }),
-        h("h2", { cls: "ew-title", text: answered ? "Тема пройдена" : "В этой теме всё пройдено" }),
+        h("h2", { cls: "ew-title", text: answered ? this.ctx.i18n.t("topicComplete") : this.ctx.i18n.t("topicAlreadyComplete") }),
         answered
-          ? h("p", { cls: "ew-subtitle", text: `Верно: ${s.correct} из ${answered}. Добавлено для изучения: ${s.addedCount} ${plural(s.addedCount, "слово", "слова", "слов")}.` })
-          : h("p", { cls: "ew-subtitle", text: "Можно пройти тему заново или выбрать другую." }),
+          ? h("p", { cls: "ew-subtitle", text: this.ctx.i18n.plural("packLearnResult", s.addedCount, { correct: s.correct, total: answered }) })
+          : h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("topicCompleteNext") }),
         h("div", { cls: "ew-actions ew-actions-center" }, [
-          s.addedCount ? button("Тренировать", () => this.ctx.open("train"), { cls: "ew-btn-primary", icon: "dumbbell" }) : null,
-          button("К темам", () => this.exit(), { cls: "ew-btn-secondary", icon: "layout-grid" }),
-          button("Пройти заново", () => void this.restart(s.pack), { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
+          s.addedCount ? button(this.ctx.i18n.t("trainAction"), () => this.ctx.open("train"), { cls: "ew-btn-primary", icon: "dumbbell" }) : null,
+          button(this.ctx.i18n.t("backTopics"), () => this.exit(), { cls: "ew-btn-secondary", icon: "layout-grid" }),
+          button(this.ctx.i18n.t("restartTopic"), () => void this.restart(s.pack), { cls: "ew-btn-ghost", icon: "rotate-ccw" }),
         ]),
       ]),
     );
@@ -622,10 +635,10 @@ export class LearnView extends View {
   /** Where a word of the topic stands for the user. */
   private wordState(pack: Pack, word: string, seen: Set<string>, known: Set<string>): { dot: string; label: string } {
     const key = normalizeWord(word);
-    if (pack.own ? this.ctx.data.trainOwn.includes(key) : this.studyKeys.has(key)) return { dot: "learning", label: "Изучаю" };
-    if (known.has(key)) return { dot: "learned", label: "Знаю" };
-    if (seen.has(key)) return { dot: "new", label: "Пройдено" };
-    return { dot: "new", label: "Новое" };
+    if (pack.own ? this.ctx.data.trainOwn.includes(key) : this.studyKeys.has(key)) return { dot: "learning", label: this.ctx.i18n.t("learning") };
+    if (known.has(key)) return { dot: "learned", label: this.ctx.i18n.t("known") };
+    if (seen.has(key)) return { dot: "new", label: this.ctx.i18n.t("completed") };
+    return { dot: "new", label: this.ctx.i18n.t("fresh") };
   }
 
   /** All words of the open topic as a table: word, translation, status. */
@@ -636,11 +649,11 @@ export class LearnView extends View {
     const seen = this.seenFor(pack);
     const known = new Set(this.ctx.data.known);
     const rows = pack.words.map((entry) => ({ entry, state: this.wordState(pack, entry.word, seen, known) }));
-    const studying = rows.filter((r) => r.state.label === "Изучаю").length;
-    const knownCount = rows.filter((r) => r.state.label === "Знаю").length;
+    const studying = rows.filter((r) => r.state.label === this.ctx.i18n.t("learning")).length;
+    const knownCount = rows.filter((r) => r.state.label === this.ctx.i18n.t("known")).length;
 
     const body = h("tbody");
-    const none = h("p", { cls: "ew-muted ew-words-none", text: "Ничего не найдено." });
+    const none = h("p", { cls: "ew-muted ew-words-none", text: this.ctx.i18n.t("nothingFound") });
     const fold = (t: string) => t.toLowerCase().replace(/ё/g, "е");
     const draw = () => {
       const q = fold(this.listQuery.trim());
@@ -650,7 +663,7 @@ export class LearnView extends View {
         h("tr", { cls: "ew-words-row ew-pack-row" }, [
           h("td", { cls: "ew-words-word" }, [
             h("span", { cls: "ew-words-en", text: entry.word, attr: { lang: "en" } }),
-            levelChip(entry.level),
+            levelChip(this.ctx.i18n, entry.level),
             speakButton(this.ctx, entry.word),
           ]),
           h("td", { cls: "ew-words-tr", text: entry.translations.join(", ") }),
@@ -662,7 +675,7 @@ export class LearnView extends View {
     };
     const search = h("input", {
       cls: "ew-input ew-search",
-      attr: { type: "search", placeholder: "Найти в теме: слово или перевод", "aria-label": "Поиск слова в теме" },
+      attr: { type: "search", placeholder: this.ctx.i18n.t("searchTopicWord"), "aria-label": this.ctx.i18n.t("searchTopicWordLabel") },
     });
     search.value = this.listQuery;
     search.addEventListener("input", () => {
@@ -673,22 +686,22 @@ export class LearnView extends View {
 
     this.setContent(
       h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.closeList(), { cls: "ew-btn-icon", icon: "arrow-left", title: "К словам" }),
+        button("", () => this.closeList(), { cls: "ew-btn-icon", icon: "arrow-left", title: this.ctx.i18n.t("backWords") }),
         h("div", { cls: "ew-quiz-meta" }, [
           h("span", { cls: "ew-quiz-topic", text: `${pack.emoji} ${pack.title}` }),
-          h("span", { cls: "ew-muted ew-small", text: `${pack.words.length} ${plural(pack.words.length, "слово", "слова", "слов")} · изучаю ${studying} · знаю ${knownCount}` }),
+          h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.plural("packWordStats", pack.words.length, { learning: studying, known: knownCount }) }),
         ]),
-        button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: "К темам" }),
+        button("", () => this.exit(), { cls: "ew-btn-icon", icon: "layout-grid", title: this.ctx.i18n.t("backTopics") }),
       ]),
       search,
       h("table", { cls: "ew-words-table" }, [
-        h("thead", {}, [h("tr", {}, [h("th", { text: "Слово" }), h("th", { text: "Перевод" }), h("th", { text: "Статус" })])]),
+        h("thead", {}, [h("tr", {}, [h("th", { text: this.ctx.i18n.t("word") }), h("th", { text: this.ctx.i18n.t("translation") }), h("th", { text: this.ctx.i18n.t("status") })])]),
         body,
       ]),
       none,
       h("footer", { cls: "ew-actions" }, [
         h("span", { cls: "ew-spacer" }),
-        button("К словам", () => this.closeList(), { cls: "ew-btn-primary", icon: "sparkles" }),
+        button(this.ctx.i18n.t("backWords"), () => this.closeList(), { cls: "ew-btn-primary", icon: "sparkles" }),
       ]),
     );
   }

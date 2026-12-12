@@ -13,7 +13,7 @@ import {
 } from "../grammar.ts";
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { dueLabel } from "../srs.ts";
-import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, plural, progressBar, View } from "./dom.ts";
+import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, progressBar, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 import { addHints } from "./hints.ts";
 
@@ -95,7 +95,7 @@ export class GrammarView extends View {
   private renderList(): void {
     const all = this.ctx.grammar;
     if (all.length === 0) {
-      this.setContent(this.listHeader(), h("section", { cls: "ew-card ew-empty" }, [h("div", { cls: "ew-done-emoji", text: "📚" }), h("p", { text: "Темы грамматики скоро появятся." })]));
+      this.setContent(this.listHeader(), h("section", { cls: "ew-card ew-empty" }, [h("div", { cls: "ew-done-emoji", text: "📚" }), h("p", { text: this.ctx.i18n.t("grammarEmpty") })]));
       return;
     }
     const levels = new Set(this.levels());
@@ -109,7 +109,7 @@ export class GrammarView extends View {
     const due = dueTopics(all, this.ctx.data.grammar);
     const next = all.find((t) => levels.has(t.level) && !this.progress(t.id)?.practicedAt);
 
-    const search = h("input", { cls: "ew-input ew-search", attr: { type: "search", placeholder: "Поиск темы…", "aria-label": "Поиск темы" } });
+    const search = h("input", { cls: "ew-input ew-search", attr: { type: "search", placeholder: this.ctx.i18n.t("searchGrammarPlaceholder"), "aria-label": this.ctx.i18n.t("searchGrammar") } });
     search.value = this.query;
     search.addEventListener("input", () => {
       this.query = search.value;
@@ -119,9 +119,9 @@ export class GrammarView extends View {
       again?.setSelectionRange(again.value.length, again.value.length);
     });
 
-    const chips = h("div", { cls: "ew-chip-row", attr: { role: "group", "aria-label": "Раздел" } }, [
-      this.categoryChip("all", "Все"),
-      ...CATEGORIES.filter((c) => all.some((t) => t.category === c && levels.has(t.level))).map((c) => this.categoryChip(c, CATEGORY_LABEL[c])),
+    const chips = h("div", { cls: "ew-chip-row", attr: { role: "group", "aria-label": this.ctx.i18n.t("section") } }, [
+      this.categoryChip("all", this.ctx.i18n.t("all")),
+      ...CATEGORIES.filter((c) => all.some((t) => t.category === c && levels.has(t.level))).map((c) => this.categoryChip(c, this.ctx.i18n.t(CATEGORY_LABEL[c]))),
     ]);
 
     const sections = LEVELS.filter((l) => levels.has(l)).map((level) => {
@@ -131,8 +131,8 @@ export class GrammarView extends View {
       const done = inLevel.filter((t) => this.progress(t.id)?.practicedAt).length;
       return h("section", { cls: "ew-gr-level" }, [
         h("div", { cls: "ew-section-head" }, [
-          h("h3", { cls: "ew-section-title" }, [levelChip(level), h("span", { text: LEVEL_INFO[level].name })]),
-          h("span", { cls: "ew-muted ew-small", text: `${done} из ${inLevel.length} пройдено` }),
+          h("h3", { cls: "ew-section-title" }, [levelChip(this.ctx.i18n, level), h("span", { text: this.ctx.i18n.t(LEVEL_INFO[level].name) })]),
+          h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("topicsDone", { done: done, total: inLevel.length }) }),
         ]),
         h("div", { cls: "ew-gr-list" }, topics.map((t) => this.topicRow(t))),
       ]);
@@ -144,30 +144,30 @@ export class GrammarView extends View {
         ? h("div", { cls: "ew-banner ew-gr-due" }, [
             icon("rotate-ccw"),
             h("div", { cls: "ew-banner-text" }, [
-              h("strong", { text: `${due.length} ${plural(due.length, "тема ждёт", "темы ждут", "тем ждут")} повторения` }),
-              h("span", { cls: "ew-muted", text: "Задания по ним уже добавлены в тренировку, между словами." }),
+              h("strong", { text: this.ctx.i18n.plural("grammarTopicsDue", due.length) }),
+              h("span", { cls: "ew-muted", text: this.ctx.i18n.t("grammarInTraining") }),
             ]),
-            button("Тренировка", () => this.ctx.open("train"), { cls: "ew-btn-primary", icon: "dumbbell" }),
+            button(this.ctx.i18n.t("training"), () => this.ctx.open("train"), { cls: "ew-btn-primary", icon: "dumbbell" }),
           ])
         : null,
       next && !q && this.category === "all"
         ? h("button", { cls: "ew-card ew-gr-next", attr: { type: "button" }, on: { click: () => this.go({ kind: "topic", topic: next }) } }, [
             h("span", { cls: "ew-nav-icon" }, [icon("play")]),
             h("span", { cls: "ew-nav-text" }, [
-              h("span", { cls: "ew-nav-desc", text: this.progress(next.id)?.readAt ? "Продолжить" : "Следующая тема" }),
+              h("span", { cls: "ew-nav-desc", text: this.progress(next.id)?.readAt ? this.ctx.i18n.t("continue") : this.ctx.i18n.t("nextTopic") }),
               h("span", { cls: "ew-nav-title", text: next.title }),
             ]),
-            levelChip(next.level),
+            levelChip(this.ctx.i18n, next.level),
             icon("chevron-right", "ew-icon ew-nav-chevron"),
           ])
         : null,
-      levelPicker(this.levels(), "Уровень тем", (l) => {
+      levelPicker(this.ctx.i18n, this.levels(), this.ctx.i18n.t("topicLevel"), (l) => {
         this.ctx.data.settings.grammarLevels = l;
         this.ctx.persist();
         this.renderList();
       }),
       h("div", { cls: "ew-gr-filters" }, [search, chips]),
-      ...(shown.length ? sections : [h("p", { cls: "ew-muted ew-center", text: "Ничего не найдено." })]),
+      ...(shown.length ? sections : [h("p", { cls: "ew-muted ew-center", text: this.ctx.i18n.t("nothingFound") })]),
     );
   }
 
@@ -176,10 +176,10 @@ export class GrammarView extends View {
     const done = all.filter((t) => this.progress(t.id)?.practicedAt).length;
     return h("header", { cls: "ew-header" }, [
       h("div", {}, [
-        h("h2", { cls: "ew-title", text: "Грамматика" }),
-        h("p", { cls: "ew-subtitle", text: "Короткая статья, затем практика. Пройденные темы возвращаются в тренировке, чтобы правило не забылось." }),
+        h("h2", { cls: "ew-title", text: this.ctx.i18n.t("grammar") }),
+        h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("grammarDescription") }),
       ]),
-      all.length ? h("div", { cls: "ew-header-side" }, [h("span", { cls: "ew-chip", text: `${done} / ${all.length} тем` })]) : null,
+      all.length ? h("div", { cls: "ew-header-side" }, [h("span", { cls: "ew-chip", text: this.ctx.i18n.t("topicProgress", { done: done, total: all.length }) })]) : null,
     ]);
   }
 
@@ -195,9 +195,9 @@ export class GrammarView extends View {
 
   private statusText(t: GrammarTopic, p: GrammarProgress | undefined): string {
     const st = topicStatus(p);
-    if (st === "due") return "повторить";
-    if (st === "practiced") return p?.review && p.card ? `${p.best ?? 0}% · ${dueLabel(p.card)}` : `${p?.best ?? 0}%`;
-    if (st === "read") return "прочитано";
+    if (st === "due") return this.ctx.i18n.t("reviewActionLower");
+    if (st === "practiced") return p?.review && p.card ? `${p.best ?? 0}% · ${dueLabel(p.card, undefined, this.ctx.i18n)}` : `${p?.best ?? 0}%`;
+    if (st === "read") return this.ctx.i18n.t("readLower");
     return "";
   }
 
@@ -205,10 +205,10 @@ export class GrammarView extends View {
     const p = this.progress(t.id);
     const st = topicStatus(p);
     const b = h("button", { cls: `ew-gr-row is-${st}`, attr: { type: "button" } }, [
-      h("span", { cls: "ew-gr-status", attr: { title: { new: "Новая", read: "Прочитана", practiced: "Пройдена", due: "Пора повторить" }[st] } }, [icon(STATUS_ICON[st])]),
+      h("span", { cls: "ew-gr-status", attr: { title: { new: this.ctx.i18n.t("grammarNew"), read: this.ctx.i18n.t("grammarRead"), practiced: this.ctx.i18n.t("grammarDone"), due: this.ctx.i18n.t("due") }[st] } }, [icon(STATUS_ICON[st])]),
       h("span", { cls: "ew-gr-text" }, [
         h("span", { cls: "ew-gr-title" }, [h("span", { text: t.title }), t.titleEn && t.titleEn !== t.title ? h("span", { cls: "ew-gr-en", text: t.titleEn, attr: { lang: "en" } }) : null]),
-        inline(t.summary, "ew-gr-summary"),
+        t.summary ? inline(t.summary, "ew-gr-summary") : null,
       ]),
       h("span", { cls: "ew-gr-side ew-small", text: this.statusText(t, p) }),
     ]);
@@ -230,33 +230,33 @@ export class GrammarView extends View {
     const article = h("div", { cls: "ew-article markdown-rendered" });
     const prev = this.neighbour(topic, -1);
     const next = this.neighbour(topic, 1);
-    const n = Math.min(10, topic.exercises.length);
+    const n = Math.min(10, topic.exercises.filter((exercise) => !exercise.unavailable).length);
 
     this.setContent(
       h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: "Все темы" }),
+        button("", () => this.go({ kind: "list" }), { cls: "ew-btn-icon", icon: "arrow-left", title: this.ctx.i18n.t("allTopics") }),
         h("div", { cls: "ew-quiz-meta" }, [
-          h("span", { cls: "ew-quiz-topic", text: this.daily ? "Занятие · грамматика" : "Грамматика" }),
-          h("span", { cls: "ew-muted ew-small", text: CATEGORY_LABEL[topic.category] }),
+          h("span", { cls: "ew-quiz-topic", text: this.daily ? this.ctx.i18n.t("grammarLesson") : this.ctx.i18n.t("grammar") }),
+          h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.t(CATEGORY_LABEL[topic.category]) }),
         ]),
-        levelChip(topic.level),
+        levelChip(this.ctx.i18n, topic.level),
       ]),
       h("section", { cls: "ew-gr-hero" }, [
         h("h2", { cls: "ew-title", text: topic.title }),
-        topic.titleEn ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: topic.titleEn, attr: { lang: "en" } }) : null,
-        addHints(inline(topic.summary, "ew-subtitle", "p")),
+        topic.titleEn && topic.titleEn !== topic.title ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: topic.titleEn, attr: { lang: "en" } }) : null,
+        topic.summary ? addHints(inline(topic.summary, "ew-subtitle", "p")) : null,
       ]),
-      article,
-      h("section", { cls: "ew-card ew-gr-key" }, [
-        h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: "Главное" })]),
+      topic.article ? article : h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarArticleUnavailable") }),
+      topic.keyPoints.length ? h("section", { cls: "ew-card ew-gr-key" }, [
+        h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") })]),
         addHints(h("ul", {}, topic.keyPoints.map((k) => h("li", {}, [inline(k)])))),
-      ]),
-      h("section", { cls: "ew-card ew-start ew-gr-cta" }, [
-        h("p", { cls: "ew-strong", text: `Практика: ${n} ${plural(n, "задание", "задания", "заданий")}` }),
-        h("p", { cls: "ew-muted", text: "Выбор, вставка, порядок слов и поиск ошибки. После каждого ответа — объяснение." }),
+      ]) : null,
+      n ? h("section", { cls: "ew-card ew-start ew-gr-cta" }, [
+        h("p", { cls: "ew-strong", text: this.ctx.i18n.plural("grammarExerciseCount", n) }),
+        h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarPracticeDescription") }),
         p?.practicedAt ? this.reviewLine(topic, p) : null,
-        button(p?.practicedAt ? "Пройти ещё раз" : "Начать практику", () => this.startPractice(topic), { cls: "ew-btn-primary ew-btn-lg", icon: "play" }),
-      ]),
+        button(p?.practicedAt ? this.ctx.i18n.t("tryAgain") : this.ctx.i18n.t("startGrammarPractice"), () => this.startPractice(topic), { cls: "ew-btn-primary ew-btn-lg", icon: "play" }),
+      ]) : null,
       h("footer", { cls: "ew-gr-pager" }, [
         prev ? button(prev.title, () => this.openTopic(prev), { cls: "ew-btn-ghost", icon: "chevron-left" }) : h("span"),
         next ? button(next.title, () => this.openTopic(next), { cls: "ew-btn-ghost", iconAfter: "chevron-right" }) : h("span"),
@@ -264,7 +264,13 @@ export class GrammarView extends View {
     );
     this.focus();
     this.articleCleanup?.();
-    this.articleCleanup = await this.ctx.renderMarkdown(topic.article, article);
+    if (!topic.article) return;
+    const cleanup = await this.ctx.renderMarkdown(topic.article, article);
+    if (!article.isConnected) {
+      cleanup();
+      return;
+    }
+    this.articleCleanup = cleanup;
     addHints(article);
   }
 
@@ -280,10 +286,10 @@ export class GrammarView extends View {
       this.ctx.setGrammarReview(topic.id, box.checked);
       this.render();
     });
-    const when = p.review && p.card ? ` · повторение ${dueLabel(p.card)}` : "";
+    const when = p.review && p.card ? this.ctx.i18n.t("grammarReviewSuffix", { when: dueLabel(p.card, undefined, this.ctx.i18n) }) : "";
     return h("div", { cls: "ew-gr-review" }, [
-      p.best !== undefined ? h("span", { cls: "ew-muted ew-small", text: `Лучший результат ${p.best}%${when}` }) : null,
-      h("label", { cls: "ew-switch" }, [box, h("span", { text: "Повторять в тренировке" })]),
+      p.best !== undefined ? h("span", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("grammarBest", { percent: p.best, when: when }) }) : null,
+      h("label", { cls: "ew-switch" }, [box, h("span", { text: this.ctx.i18n.t("includeGrammarInTraining") })]),
     ]);
   }
 
@@ -295,6 +301,7 @@ export class GrammarView extends View {
 
   private practiceScreen(topic: GrammarTopic): Screen {
     const queue = pickPractice(topic).map((index) => ({ index, retry: false, card: null }));
+    if (!queue.length) return { kind: "topic", topic };
     return { kind: "practice", practice: { topic, queue, pos: 0, correct: 0, total: 0, shown: queue.map((q) => q.index) } };
   }
 
@@ -308,7 +315,7 @@ export class GrammarView extends View {
     const it = pr.queue[pr.pos];
     const ex = pr.topic.exercises[it.index];
     it.card ??= new ExerciseCard(
-      ex,
+      this.ctx.i18n, ex,
       (right) => {
         if (!it.retry) {
           pr.total++;
@@ -323,36 +330,37 @@ export class GrammarView extends View {
     const firstCount = pr.queue.filter((q) => !q.retry).length;
     this.setContent(
       h("header", { cls: "ew-quiz-top" }, [
-        button("", () => this.go({ kind: "topic", topic: pr.topic }), { cls: "ew-btn-icon", icon: "arrow-left", title: "К статье" }),
+        button("", () => this.go({ kind: "topic", topic: pr.topic }), { cls: "ew-btn-icon", icon: "arrow-left", title: this.ctx.i18n.t("backToArticle") }),
         h("div", { cls: "ew-quiz-meta" }, [
           h("span", { cls: "ew-quiz-topic", text: pr.topic.title }),
           h("span", { cls: "ew-muted ew-small", text: `${Math.min(pr.pos + 1, pr.queue.length)} / ${pr.queue.length}` }),
         ]),
-        levelChip(pr.topic.level),
+        levelChip(this.ctx.i18n, pr.topic.level),
       ]),
       progressBar(Math.min(pr.total, firstCount), firstCount, "ew-bar-thin"),
       h("section", { cls: "ew-card ew-word-card ew-ex-card" }, [
         h("div", { cls: "ew-card-top" }, [
-          h("span", { cls: "ew-chip", text: EXERCISE_LABEL[ex.type] }),
-          it.retry ? h("span", { cls: "ew-chip", text: "ещё раз" }) : null,
+          h("span", { cls: "ew-chip", text: this.ctx.i18n.t(EXERCISE_LABEL[ex.type]) }),
+          it.retry ? h("span", { cls: "ew-chip", text: this.ctx.i18n.t("againLower") }) : null,
         ]),
         it.card.el,
       ]),
       done
-        ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), nextButton("Дальше", () => this.nextExercise())])
+        ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), nextButton(this.ctx.i18n.t("next"), () => this.nextExercise())])
         : null,
-      keyHint(this.hint(ex.type, done)),
+      this.hint(ex.type, done),
     );
     if (!done && ex.type === "input") it.card.focusInput();
     else this.focus();
   }
 
-  private hint(type: string, done: boolean): string {
-    if (done) return "Enter — дальше";
-    if (type === "choice") return "1–4 — выбрать";
-    if (type === "input") return "Enter — проверить";
-    if (type === "order") return "Нажимайте на слова по порядку · Backspace — убрать последнее · Enter — проверить";
-    return "Нажмите на слово с ошибкой";
+  private hint(type: string, done: boolean): HTMLElement | null {
+    const i18n = this.ctx.i18n;
+    if (done) return keyHint(i18n, ["keyNext"]);
+    if (type === "choice") return keyHint(i18n, ["keyChoose"]);
+    if (type === "input") return keyHint(i18n, ["keyCheck"]);
+    if (type === "order") return keyHint(i18n, ["keyUndo", "keyCheck"], "tapWordsInOrder");
+    return keyHint(i18n, [], "tapMistake");
   }
 
   private nextExercise(): void {
@@ -371,7 +379,7 @@ export class GrammarView extends View {
     if (this.screen.kind !== "result") return;
     const { topic, score, progress } = this.screen;
     const next = this.neighbour(topic, 1);
-    const message = score >= 90 ? "Отлично! Правило усвоено." : score >= 60 ? "Хорошо. Повторение в тренировке закрепит правило." : "Стоит перечитать статью и пройти ещё раз.";
+    const message = score >= 90 ? this.ctx.i18n.t("grammarGreat") : score >= 60 ? this.ctx.i18n.t("grammarGood") : this.ctx.i18n.t("grammarNeedsPractice");
     this.setContent(
       h("section", { cls: "ew-card ew-done" }, [
         h("div", { cls: "ew-done-emoji", text: score >= 90 ? "🏆" : score >= 60 ? "💪" : "📚" }),
@@ -379,12 +387,12 @@ export class GrammarView extends View {
         h("div", { cls: "ew-gr-score", text: `${score}%` }),
         h("p", { cls: "ew-muted", text: message }),
         this.reviewLine(topic, progress),
-        h("p", { cls: "ew-hint", text: "Повторения приходят всё реже: сначала через пару дней, потом через недели. Так правило переходит в долгую память." }),
+        h("p", { cls: "ew-hint", text: this.ctx.i18n.t("grammarSpacing") }),
         this.daily ? this.dailyActions() : null,
         h("div", { cls: "ew-actions ew-actions-center" }, [
-          score < 60 ? button("Перечитать статью", () => this.go({ kind: "topic", topic }), { cls: "ew-btn-secondary", icon: "book-open" }) : null,
-          next ? button("Следующая тема", () => this.openTopic(next), { cls: score >= 60 && !this.daily ? "ew-btn-primary" : "ew-btn-secondary", iconAfter: "arrow-right" }) : null,
-          button("Все темы", () => this.go({ kind: "list" }), { cls: "ew-btn-ghost", icon: "list" }),
+          score < 60 ? button(this.ctx.i18n.t("rereadArticle"), () => this.go({ kind: "topic", topic }), { cls: "ew-btn-secondary", icon: "book-open" }) : null,
+          next ? button(this.ctx.i18n.t("nextTopic"), () => this.openTopic(next), { cls: score >= 60 && !this.daily ? "ew-btn-primary" : "ew-btn-secondary", iconAfter: "arrow-right" }) : null,
+          button(this.ctx.i18n.t("allTopics"), () => this.go({ kind: "list" }), { cls: "ew-btn-ghost", icon: "list" }),
         ]),
       ]),
     );
@@ -396,7 +404,7 @@ export class GrammarView extends View {
     const box = h("div", { cls: "ew-actions ew-actions-center" });
     void loadDailyPlan(this.ctx).then((plan) => {
       box.replaceChildren(
-        button(plan.done ? "Занятие на сегодня выполнено" : "Вернуться к занятию", () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: plan.done ? "party-popper" : "home" }),
+        button(plan.done ? this.ctx.i18n.t("dailyComplete") : this.ctx.i18n.t("backToLesson"), () => this.ctx.open("home"), { cls: "ew-btn-primary", icon: plan.done ? "party-popper" : "home" }),
       );
     });
     return box;

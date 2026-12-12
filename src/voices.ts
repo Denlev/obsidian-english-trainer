@@ -1,9 +1,4 @@
-/**
- * English voices of the system speech synthesizer for the settings list.
- * The Web Speech API does not tell a voice's gender, so it comes from the names of
- * well-known system voices (Apple, Microsoft, Google); unknown voices show no gender.
- */
-
+import { russian, type I18n, type LabelKey } from "./i18n/index.ts";
 export interface VoiceInfo {
   name: string;
   lang: string;
@@ -34,9 +29,9 @@ const NOVELTY = new Set([
   "пузырьки", "суперзвезда", "триноид", "хорошие новости", "шепот", "шёпот", "шутник",
 ]);
 
-const REGION: Record<string, string> = {
-  US: "США", GB: "Великобритания", AU: "Австралия", IE: "Ирландия", ZA: "ЮАР",
-  IN: "Индия", CA: "Канада", NZ: "Новая Зеландия", SG: "Сингапур",
+const REGION: Partial<Record<string, LabelKey>> = {
+  US: "voiceUS", GB: "voiceGB", AU: "voiceAU", IE: "voiceIE", ZA: "voiceZA",
+  IN: "voiceIN", CA: "voiceCA", NZ: "voiceNZ", SG: "voiceSG",
 };
 
 /** "Samantha", "Microsoft Zira - English (United States)" → "samantha", "zira". */
@@ -58,12 +53,12 @@ export function genderOf(voice: VoiceInfo): "f" | "m" | null {
 }
 
 /** English voices without the joke ones: US first, then by region and name. */
-export function englishVoices<T extends VoiceInfo>(voices: T[]): T[] {
+export function englishVoices<T extends VoiceInfo>(voices: T[], i18n: I18n = russian): T[] {
   const novelty = (v: T) => NOVELTY.has(v.name.toLowerCase().replace(/\s*\(.*\)$/, ""));
   const region = (v: T) => (v.lang.replace("_", "-").split("-")[1] ?? "").toUpperCase();
   return voices
     .filter((v) => /^en([-_]|$)/i.test(v.lang) && !novelty(v))
-    .sort((a, b) => Number(region(b) === "US") - Number(region(a) === "US") || region(a).localeCompare(region(b)) || a.name.localeCompare(b.name));
+    .sort((a, b) => Number(region(b) === "US") - Number(region(a) === "US") || region(a).localeCompare(region(b)) || (i18n.language === "ru" ? a.name.localeCompare(b.name) : i18n.collator.compare(voiceLabel(a, i18n), voiceLabel(b, i18n))));
 }
 
 /** "Eddy (английский (США))" → "Eddy": the language is shown separately. */
@@ -72,8 +67,8 @@ function shortName(name: string): string {
 }
 
 /** "Samantha · женский · США". */
-export function voiceLabel(voice: VoiceInfo): string {
+export function voiceLabel(voice: VoiceInfo, i18n: I18n = russian): string {
   const gender = genderOf(voice);
   const region = REGION[(voice.lang.replace("_", "-").split("-")[1] ?? "").toUpperCase()];
-  return [shortName(voice.name), gender === "f" ? "женский" : gender === "m" ? "мужской" : null, region].filter(Boolean).join(" · ");
+  return [shortName(voice.name), gender === "f" ? i18n.t("femaleVoice") : gender === "m" ? i18n.t("maleVoice") : null, region ? i18n.t(region) : null].filter(Boolean).join(" · ");
 }

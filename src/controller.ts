@@ -1,4 +1,5 @@
 import type { CourseInfo, CourseUnit } from "./course.ts";
+import type { I18n, Language } from "./i18n/index.ts";
 import type { PluginData } from "./data.ts";
 import type { GrammarProgress, GrammarTopic } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
@@ -29,6 +30,9 @@ export interface PageIntent {
 /** What the views need from the plugin. The browser harness implements it in memory. */
 export interface Ctx {
   readonly data: PluginData;
+  readonly i18n: I18n;
+  readonly commandsNeedReload: boolean;
+  setLanguage(language: Language): Promise<boolean>;
   readonly packs: Pack[];
   /** Grammar topics, easy to hard. */
   readonly grammar: GrammarTopic[];

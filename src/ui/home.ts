@@ -2,6 +2,7 @@ import type { Ctx, Page } from "../controller.ts";
 import { dueTopics } from "../grammar.ts";
 import { accuracy, dayKey, lastDays, streak, today, type DayStat } from "../data.ts";
 import { dailyPlan, type DailyPlan } from "../daily.ts";
+import { languageButton } from "./language.ts";
 import { openStep } from "./daily-choice.ts";
 import { rowKey } from "../quiz.ts";
 import { wordStatus } from "../srs.ts";
@@ -10,30 +11,31 @@ import { normalizeWord } from "../table.ts";
 import type { Level, Pack, StudyRow } from "../types.ts";
 import { countKnown, nextMilestone } from "../vocab.ts";
 import { vocabBands, type VocabBand } from "../vocab-test.ts";
-import { button, h, icon, plural, progressBar, View } from "./dom.ts";
+import { button, h, icon, progressBar, View } from "./dom.ts";
 import { vocabTestCard, VocabTestView } from "./vocab-test.ts";
-
-const WEEKDAYS = ["вс", "пн", "вт", "ср", "чт", "пт", "сб"];
 
 export class HomeView extends View {
   private ctx: Ctx;
   private vocabBands: VocabBand[];
   private vocabTest: VocabTestView | null = null;
 
-  constructor(ctx: Ctx) {
+  private focusLanguage: boolean;
+
+  constructor(ctx: Ctx, focusLanguage = false) {
     super("ew-home");
     this.ctx = ctx;
-    this.vocabBands = vocabBands(ctx.packs);
+    this.focusLanguage = focusLanguage;
+    this.vocabBands = vocabBands(ctx.packs, ctx.i18n);
     this.cleanups.push(ctx.onChange(() => this.render()), () => this.vocabTest?.destroy());
   }
 
   render(): void {
-    if (!this.vocabTest) void this.draw();
+    if (!this.vocabTest && !this.root.querySelector(".ew-language-options")) void this.draw();
   }
 
   private async draw(): Promise<void> {
     const [rows, studyRows, own] = await Promise.all([this.ctx.readTrainRows(), this.ctx.readStudyRows(), this.ctx.readOwnPacks()]);
-    if (this.vocabTest || !this.root.isConnected) return;
+    if (this.vocabTest || !this.root.isConnected || this.root.querySelector(".ew-language-options")) return;
     const data = this.ctx.data;
     const now = new Date();
     const counts = { new: 0, learning: 0, learned: 0 };
@@ -43,46 +45,52 @@ export class HomeView extends View {
     const plan = dailyPlan({ data, trainRows: rows, studyRows, packs: [...this.ctx.packs, ...own], grammar: this.ctx.grammar, now });
     const vocab = countKnown({ packs: this.ctx.packs, seen: data.seen, known: data.known, cards: data.cards, rows });
 
+    const language = languageButton(this.ctx, this.root);
     this.setContent(
       h("header", { cls: "ew-header ew-home-header" }, [
         h("div", {}, [
-          h("h2", { cls: "ew-title", text: "English Trainer" }),
-          h("p", { cls: "ew-subtitle", text: now.toLocaleDateString("ru-RU", { weekday: "long", day: "numeric", month: "long" }) }),
+          h("h2", { cls: "ew-title", text: this.ctx.i18n.t("appName") }),
+          h("p", { cls: "ew-subtitle", text: this.ctx.i18n.date(now, { weekday: "long", day: "numeric", month: "long" }) }),
         ]),
+        language,
         h("div", { cls: "ew-header-side" }, [
-          h("span", { cls: `ew-streak ${days ? "is-on" : ""}`, attr: { title: "Дней подряд" } }, [icon("flame"), h("span", { text: `${days} ${plural(days, "день", "дня", "дней")}` })]),
-          button("", () => this.ctx.openSettings(), { cls: "ew-btn-icon", icon: "settings", title: "Настройки" }),
+          h("span", { cls: `ew-streak ${days ? "is-on" : ""}`, attr: { title: this.ctx.i18n.t("streakTitle") } }, [icon("flame"), h("span", { text: this.ctx.i18n.plural("streakDays", days) })]),
+          button("", () => this.ctx.openSettings(), { cls: "ew-btn-icon", icon: "settings", title: this.ctx.i18n.t("settings") }),
         ]),
       ]),
       this.dailyCard(plan, today(data, now), days),
       h("div", { cls: "ew-home-row" }, [this.vocabCard(vocab), this.activityCard(now)]),
       vocabTestCard(this.ctx, this.vocabBands, () => this.startVocabTest()),
-      h("nav", { cls: "ew-nav", attr: { "aria-label": "Разделы" } }, [
-        this.navItem("learn", "sparkles", "Новые слова", "Тесты по словарям и темам"),
+      h("nav", { cls: "ew-nav", attr: { "aria-label": this.ctx.i18n.t("sections") } }, [
+        this.navItem("learn", "sparkles", this.ctx.i18n.t("newWords"), this.ctx.i18n.t("learnNavDescription")),
         this.grammarNav(now),
-        this.navItem("words", "table", "Таблица слов", `${rows.length} ${plural(rows.length, "слово", "слова", "слов")} в тренировке`),
-        this.navItem("train", "dumbbell", "Тренировка", plan.reviews ? `${plan.reviews} ${plural(plan.reviews, "карточка", "карточки", "карточек")} к повторению` : "Повторения на сегодня нет", plan.reviews),
-        this.navItem("materials", "library", "Материалы", "Учебники: правила и упражнения"),
+        this.navItem("words", "table", this.ctx.i18n.t("wordTable"), this.ctx.i18n.plural("wordsInTraining", rows.length)),
+        this.navItem("train", "dumbbell", this.ctx.i18n.t("training"), plan.reviews ? this.ctx.i18n.plural("cardsDue", plan.reviews) : this.ctx.i18n.t("noReviewToday"), plan.reviews),
+        this.navItem("materials", "library", this.ctx.i18n.t("materials"), this.ctx.i18n.t("materialsNavDescription")),
       ]),
       this.details([
         h("section", { cls: "ew-card" }, [
-          h("h3", { cls: "ew-card-title", text: "Прогресс слов в тренировке" }),
+          h("h3", { cls: "ew-card-title", text: this.ctx.i18n.t("trainingProgress") }),
           this.statusBar(counts, rows.length),
           h("div", { cls: "ew-tiles ew-tiles-compact" }, [
-            this.tile(counts.learned, "выучено", "ew-dot-learned"),
-            this.tile(counts.learning, "изучаю", "ew-dot-learning"),
-            this.tile(counts.new, "новые", "ew-dot-new"),
+            this.tile(counts.learned, this.ctx.i18n.t("learnedLower"), "ew-dot-learned"),
+            this.tile(counts.learning, this.ctx.i18n.t("learningLower"), "ew-dot-learning"),
+            this.tile(counts.new, this.ctx.i18n.t("freshPluralLower"), "ew-dot-new"),
           ]),
-          h("p", { cls: "ew-muted ew-small", text: acc === null ? "Точность появится после первых тренировок." : `Точность за 7 дней: ${acc}%` }),
+          h("p", { cls: "ew-muted ew-small", text: acc === null ? this.ctx.i18n.t("accuracyEmpty") : this.ctx.i18n.t("weeklyAccuracy", { percent: acc }) }),
         ]),
         h("section", { cls: "ew-card" }, [
-          h("h3", { cls: "ew-card-title", text: "Знакомые слова по уровням" }),
+          h("h3", { cls: "ew-card-title", text: this.ctx.i18n.t("knownByLevel") }),
           this.levelBreakdown(vocab.byLevel),
-          h("p", { cls: "ew-hint", text: "Считаются слова, отмеченные «Знаю», верно отвеченные в тестах и выученные в тренировке." }),
+          h("p", { cls: "ew-hint", text: this.ctx.i18n.t("knownByLevelDescription") }),
         ]),
         this.topics(rows, own),
       ]),
     );
+    if (this.focusLanguage) {
+      this.focusLanguage = false;
+      language.focus({ preventScroll: true });
+    }
   }
 
   private startVocabTest(): void {
@@ -92,7 +100,7 @@ export class HomeView extends View {
       this.setContent();
       this.render();
     });
-    this.setContent();
+    this.setContent(h("div", { cls: "ew-home-test-language" }, [languageButton(this.ctx, this.root)]));
     this.vocabTest.mount(this.root);
     this.root.closest(".ew-view")?.scrollTo({ top: 0 });
   }
@@ -105,15 +113,15 @@ export class HomeView extends View {
     const grammarDone = plan.grammarDone || !plan.topic;
 
     const parts = [
-      plan.reviews ? `${plan.reviews} ${plural(plan.reviews, "повтор", "повтора", "повторов")}` : "",
-      plan.fresh ? `${plan.fresh} ${plural(plan.fresh, "новая", "новые", "новых")}` : "",
-      plan.grammar ? `${plan.grammar} ${plural(plan.grammar, "тема", "темы", "тем")} грамматики` : "",
+      plan.reviews ? this.ctx.i18n.plural("reviewCount", plan.reviews) : "",
+      plan.fresh ? this.ctx.i18n.plural("freshCards", plan.fresh) : "",
+      plan.grammar ? this.ctx.i18n.plural("grammarCount", plan.grammar) : "",
     ].filter(Boolean);
-    const step1Sub = reviewDone ? (day.reviewed ? `Готово: ${day.reviewed} ${plural(day.reviewed, "карточка", "карточки", "карточек")}` : "Сегодня повторять нечего") : parts.join(" · ");
+    const step1Sub = reviewDone ? (day.reviewed ? this.ctx.i18n.plural("cardsDone", day.reviewed) : this.ctx.i18n.t("nothingToReviewToday")) : parts.join(" · ");
     const step2Sub = wordsDone
-      ? plan.found ? `Готово: ${plan.found} ${plural(plan.found, "незнакомое слово", "незнакомых слова", "незнакомых слов")}` : plan.pack ? "Готово" : "Все словари пройдены"
-      : `${plan.found ? `Найдено ${plan.found} из ${plan.findGoal}` : `Найти ${plan.findGoal}`} незнакомых · словарь на выбор`;
-    const step3Sub = grammarDone ? "Новая тема пройдена" : "Новая тема на выбор";
+      ? plan.found ? this.ctx.i18n.plural("unknownWordsDone", plan.found) : plan.pack ? this.ctx.i18n.t("done") : this.ctx.i18n.t("allPacksComplete")
+      : this.ctx.i18n.t("dailyFindChoice", { progress: plan.found ? this.ctx.i18n.t("dailyFoundProgress", { found: plan.found, goal: plan.findGoal }) : this.ctx.i18n.t("dailyFindGoal", { goal: plan.findGoal }) });
+    const step3Sub = grammarDone ? this.ctx.i18n.t("newTopicComplete") : this.ctx.i18n.t("chooseNewTopic");
 
     // The first unfinished step is "now"; the main button starts it.
     const order = [!reviewDone, !wordsDone, plan.grammarStep && !grammarDone];
@@ -129,30 +137,30 @@ export class HomeView extends View {
     const steps = plan.grammarStep ? 3 : 2;
     const doneSteps = [reviewDone, wordsDone, grammarDone].slice(0, steps).filter(Boolean).length;
     const link = (done: boolean) => h("span", { cls: `ew-daily-link ${done ? "is-done" : ""}`, attr: { "aria-hidden": "true" } });
-    const labels = ["", "Начать занятие", "Шаг 2: новые слова", "Шаг 3: грамматика"];
+    const labels = ["", this.ctx.i18n.t("startLesson"), this.ctx.i18n.t("lessonStepTwo"), this.ctx.i18n.t("lessonStepThree")];
 
     return h("section", { cls: `ew-card ew-daily ${steps === 3 ? "has-3" : ""}` }, [
       h("div", { cls: "ew-daily-head" }, [
-        h("div", { cls: "ew-daily-title" }, [icon("calendar-check"), h("span", { text: "Занятие на сегодня" })]),
-        h("span", { cls: "ew-chip ew-daily-time" }, [icon("clock"), h("span", { text: `≈ ${plan.minutes} мин` })]),
+        h("div", { cls: "ew-daily-title" }, [icon("calendar-check"), h("span", { text: this.ctx.i18n.t("dailyLesson") })]),
+        h("span", { cls: "ew-chip ew-daily-time" }, [icon("clock"), h("span", { text: this.ctx.i18n.t("aboutMinutes", { minutes: plan.minutes }) })]),
       ]),
       h("div", { cls: "ew-daily-steps" }, [
-        this.step(1, "repeat", "Повторение", step1Sub, state(1, reviewDone), open(1, reviewDone)),
+        this.step(1, "repeat", this.ctx.i18n.t("review"), step1Sub, state(1, reviewDone), open(1, reviewDone)),
         link(reviewDone),
-        this.step(2, "sparkles", "Новые слова", step2Sub, state(2, wordsDone), open(2, wordsDone)),
+        this.step(2, "sparkles", this.ctx.i18n.t("newWords"), step2Sub, state(2, wordsDone), open(2, wordsDone)),
         plan.grammarStep ? link(wordsDone) : null,
-        plan.grammarStep ? this.step(3, "book-open", "Грамматика", step3Sub, state(3, grammarDone), open(3, grammarDone)) : null,
+        plan.grammarStep ? this.step(3, "book-open", this.ctx.i18n.t("grammar"), step3Sub, state(3, grammarDone), open(3, grammarDone)) : null,
       ]),
       h("div", { cls: "ew-daily-foot" }, [
-        h("div", { cls: "ew-daily-progress", attr: { "aria-label": `Выполнено шагов: ${doneSteps} из ${steps}` } }, Array.from({ length: steps }, (_, i) => h("span", { cls: i < doneSteps ? "is-on" : "" }))),
-        button(current === 1 && plan.started ? "Продолжить занятие" : labels[current], () => go(current), { cls: "ew-btn-primary ew-daily-go", icon: "play" }),
+        h("div", { cls: "ew-daily-progress", attr: { "aria-label": this.ctx.i18n.t("stepsCompleted", { done: doneSteps, total: steps }) } }, Array.from({ length: steps }, (_, i) => h("span", { cls: i < doneSteps ? "is-on" : "" }))),
+        button(current === 1 && plan.started ? this.ctx.i18n.t("continueLesson") : labels[current], () => go(current), { cls: "ew-btn-primary ew-daily-go", icon: "play" }),
       ]),
     ]);
   }
 
   private step(n: number, iconName: string, title: string, sub: string, state: "done" | "current" | "next", onClick: () => void): HTMLElement {
-    const label = state === "done" ? "готово" : state === "current" ? "сейчас" : "дальше";
-    const b = h("button", { cls: `ew-daily-step is-${state}`, attr: { type: "button", "aria-label": `Шаг ${n}: ${title}, ${label}. ${sub}` } }, [
+    const label = state === "done" ? this.ctx.i18n.t("doneLower") : state === "current" ? this.ctx.i18n.t("now") : this.ctx.i18n.t("laterStep");
+    const b = h("button", { cls: `ew-daily-step is-${state}`, attr: { type: "button", "aria-label": this.ctx.i18n.t("stepAccessible", { step: n, title: title, status: label, detail: sub }) } }, [
       h("span", { cls: "ew-daily-num" }, [state === "done" ? icon("check") : icon(iconName)]),
       h("span", { cls: "ew-daily-step-text" }, [
         h("span", { cls: "ew-daily-step-top" }, [h("span", { cls: "ew-daily-step-title", text: title }), h("span", { cls: "ew-daily-state", text: label })]),
@@ -174,14 +182,14 @@ export class HomeView extends View {
       h("div", { cls: "ew-daily-done" }, [
         svg as unknown as HTMLElement,
         h("div", { cls: "ew-daily-done-text" }, [
-          h("div", { cls: "ew-daily-done-title", text: "Занятие на сегодня выполнено" }),
-          h("div", { cls: "ew-muted", text: total ? `${total} ${plural(total, "карточка", "карточки", "карточек")} и слов за сегодня. Возвращайтесь завтра!` : "На сегодня ничего не запланировано. Возвращайтесь завтра!" }),
-          days ? h("span", { cls: "ew-streak is-on ew-daily-streak" }, [icon("flame"), h("span", { text: `${days} ${plural(days, "день", "дня", "дней")} подряд` })]) : null,
+          h("div", { cls: "ew-daily-done-title", text: this.ctx.i18n.t("dailyComplete") }),
+          h("div", { cls: "ew-muted", text: total ? this.ctx.i18n.plural("todayCompleteCount", total) : this.ctx.i18n.t("nothingPlannedToday") }),
+          days ? h("span", { cls: "ew-streak is-on ew-daily-streak" }, [icon("flame"), h("span", { text: this.ctx.i18n.plural("daysInARow", days) })]) : null,
         ]),
       ]),
       h("div", { cls: "ew-daily-more" }, [
-        button("Ещё слова", () => this.ctx.open("learn"), { cls: "ew-btn-secondary", icon: "sparkles" }),
-        button("Грамматика", () => this.ctx.open("grammar"), { cls: "ew-btn-secondary", icon: "book-open" }),
+        button(this.ctx.i18n.t("moreWords"), () => this.ctx.open("learn"), { cls: "ew-btn-secondary", icon: "sparkles" }),
+        button(this.ctx.i18n.t("grammar"), () => this.ctx.open("grammar"), { cls: "ew-btn-secondary", icon: "book-open" }),
       ]),
     ]);
   }
@@ -190,7 +198,7 @@ export class HomeView extends View {
   private details(children: HTMLElement[]): HTMLElement {
     const settings = this.ctx.data.settings;
     const el = h("details", { cls: "ew-more" }, [
-      h("summary", { cls: "ew-more-summary" }, [icon("bar-chart-3"), h("span", { text: "Статистика и словари" }), icon("chevron-down", "ew-icon ew-more-chevron")]),
+      h("summary", { cls: "ew-more-summary" }, [icon("bar-chart-3"), h("span", { text: this.ctx.i18n.t("statsAndDictionaries") }), icon("chevron-down", "ew-icon ew-more-chevron")]),
       h("div", { cls: "ew-more-body" }, children),
     ]);
     el.open = settings.homeDetails;
@@ -207,10 +215,10 @@ export class HomeView extends View {
   private vocabCard(c: ReturnType<typeof countKnown>): HTMLElement {
     if (c.known === 0 && c.learning === 0) {
       return h("section", { cls: "ew-card ew-vocab ew-vocab-empty" }, [
-        h("div", { cls: "ew-vocab-head" }, [icon("book-open-check"), h("span", { cls: "ew-card-title", text: "Знаю слов" })]),
+        h("div", { cls: "ew-vocab-head" }, [icon("book-open-check"), h("span", { cls: "ew-card-title", text: this.ctx.i18n.t("knownWords") })]),
         h("div", { cls: "ew-vocab-q", text: "0" }),
-        h("p", { cls: "ew-muted", text: "Проходите тесты в «Новых словах» и отмечайте знакомые слова: здесь будет расти число слов, которые вы знаете." }),
-        h("div", { cls: "ew-vocab-foot" }, [h("span"), button("Пройти тест", () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" })]),
+        h("p", { cls: "ew-muted", text: this.ctx.i18n.t("knownWordsEmpty") }),
+        h("div", { cls: "ew-vocab-foot" }, [h("span"), button(this.ctx.i18n.t("takeQuiz"), () => this.ctx.open("learn"), { cls: "ew-btn-primary", icon: "sparkles" })]),
       ]);
     }
 
@@ -227,20 +235,20 @@ export class HomeView extends View {
     return h("section", { cls: `ew-card ew-vocab ${reached ? "is-levelup" : ""}` }, [
       h("div", { cls: "ew-vocab-head" }, [
         icon("book-open-check"),
-        h("span", { cls: "ew-card-title", text: "Знаю слов" }),
-        reached ? h("span", { cls: "ew-chip ew-chip-ok ew-levelup" }, [icon("party-popper"), h("span", { text: `Цель ${prev} достигнута!` })]) : null,
+        h("span", { cls: "ew-card-title", text: this.ctx.i18n.t("knownWords") }),
+        reached ? h("span", { cls: "ew-chip ew-chip-ok ew-levelup" }, [icon("party-popper"), h("span", { text: this.ctx.i18n.t("goalReached", { goal: prev }) })]) : null,
       ]),
       h("div", { cls: "ew-vocab-main" }, [
-        h("div", { cls: "ew-vocab-big" }, [number, h("span", { cls: "ew-vocab-unit", text: plural(c.known, "слово", "слова", "слов") })]),
+        h("div", { cls: "ew-vocab-big" }, [number, h("span", { cls: "ew-vocab-unit", text: this.ctx.i18n.plural("wordUnit", c.known) })]),
         delta !== null && delta !== 0
-          ? h("span", { cls: `ew-vocab-delta ${delta > 0 ? "is-up" : "is-down"}` }, [icon(delta > 0 ? "trending-up" : "trending-down"), h("span", { text: `${delta > 0 ? "+" : "−"}${Math.abs(delta)} за неделю` })])
+          ? h("span", { cls: `ew-vocab-delta ${delta > 0 ? "is-up" : "is-down"}` }, [icon(delta > 0 ? "trending-up" : "trending-down"), h("span", { text: this.ctx.i18n.t("weeklyChange", { sign: delta > 0 ? "+" : "−", count: Math.abs(delta) }) })])
           : null,
         this.sparkline(history),
       ]),
-      c.learning ? h("div", { cls: "ew-muted", text: `и ещё ${c.learning} ${plural(c.learning, "слово", "слова", "слов")} изучаю в тренировке` }) : null,
+      c.learning ? h("div", { cls: "ew-muted", text: this.ctx.i18n.plural("moreLearning", c.learning) }) : null,
       next
         ? h("div", { cls: "ew-goal" }, [
-            h("div", { cls: "ew-goal-text" }, [h("span", { cls: "ew-muted", text: `Цель: ${next} слов` }), h("strong", { text: `ещё ${next - c.known}` })]),
+            h("div", { cls: "ew-goal-text" }, [h("span", { cls: "ew-muted", text: this.ctx.i18n.t("wordGoal", { goal: next }) }), h("strong", { text: this.ctx.i18n.t("goalRemaining", { count: next - c.known }) })]),
             progressBar(c.known - prev, next - prev, "ew-goal-bar"),
           ])
         : null,
@@ -280,7 +288,7 @@ export class HomeView extends View {
   }
 
   private countUp(el: HTMLElement, from: number, to: number): void {
-    const fmt = (n: number) => n.toLocaleString("ru-RU");
+    const fmt = (n: number) => this.ctx.i18n.number(n);
     const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     if (reduce || from === to) {
       el.textContent = fmt(to);
@@ -313,7 +321,7 @@ export class HomeView extends View {
     svg.setAttribute("viewBox", `0 0 ${w} ${hgt}`);
     svg.setAttribute("class", "ew-spark");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Рост числа знакомых слов за месяц");
+    svg.setAttribute("aria-label", this.ctx.i18n.t("knownGrowth"));
     svg.innerHTML = `<path d="${line} L${w},${hgt} L0,${hgt} Z" class="ew-spark-area"/><path d="${line}" class="ew-spark-line"/><circle cx="${xy[xy.length - 1][0]}" cy="${xy[xy.length - 1][1]}" r="3" class="ew-spark-dot"/>`;
     return svg as unknown as HTMLElement;
   }
@@ -323,9 +331,9 @@ export class HomeView extends View {
     const done = topics.filter((t) => this.ctx.data.grammar[t.id]?.practicedAt).length;
     const due = dueTopics(topics, this.ctx.data.grammar, now).length;
     const desc = !topics.length
-      ? "Статьи и практика по уровням"
-      : `${done} из ${topics.length} ${plural(topics.length, "темы", "тем", "тем")} пройдено${due ? ` · ${due} к повторению` : ""}`;
-    return this.navItem("grammar", "book-open", "Грамматика", desc, due);
+      ? this.ctx.i18n.t("grammarNavDescription")
+      : this.ctx.i18n.plural("grammarDoneCount", topics.length, { done: done, suffix: due ? this.ctx.i18n.t("topicsDueSuffix", { count: due }) : "" });
+    return this.navItem("grammar", "book-open", this.ctx.i18n.t("grammar"), desc, due);
   }
 
   private navItem(page: Page, iconName: string, title: string, desc: string, badge = 0): HTMLElement {
@@ -341,7 +349,7 @@ export class HomeView extends View {
 
   private statusBar(counts: Record<"new" | "learning" | "learned", number>, total: number): HTMLElement {
     const seg = (n: number, cls: string) => (n ? h("div", { cls: `ew-seg ${cls}`, style: { flex: String(n) }, attr: { title: String(n) } }) : null);
-    return h("div", { cls: "ew-stack", attr: { role: "img", "aria-label": `Выучено ${counts.learned}, изучаю ${counts.learning}, новые ${counts.new}` } }, total
+    return h("div", { cls: "ew-stack", attr: { role: "img", "aria-label": this.ctx.i18n.t("trainingStatus", { learned: counts.learned, learning: counts.learning, fresh: counts.new }) } }, total
       ? [seg(counts.learned, "ew-dot-learned"), seg(counts.learning, "ew-dot-learning"), seg(counts.new, "ew-dot-new")]
       : [h("div", { cls: "ew-seg ew-seg-empty", style: { flex: "1" } })]);
   }
@@ -364,21 +372,21 @@ export class HomeView extends View {
     const bars = h("div", { cls: "ew-activity" }, list.map(({ date, stat }, i) => {
       const n = amount(stat);
       const isToday = i === list.length - 1;
-      const tip = `${date.toLocaleDateString("ru-RU", { day: "numeric", month: "short" })}: ${stat?.reviewed ?? 0} ${plural(stat?.reviewed ?? 0, "повтор", "повтора", "повторов")}, ${stat?.quizzed ?? 0} новых слов`;
+      const tip = this.ctx.i18n.t("activityDayDetails", { date: this.ctx.i18n.date(date, { day: "numeric", month: "short" }), reviews: this.ctx.i18n.plural("reviewCount", stat?.reviewed ?? 0), newWords: this.ctx.i18n.plural("newWordCount", stat?.quizzed ?? 0) });
       return h("div", { cls: `ew-act-col ${isToday ? "is-today" : ""}`, attr: { title: tip } }, [
         h("div", { cls: "ew-act-track" }, [
           h("div", { cls: `ew-act-bar ${n ? "" : "is-zero"}`, style: { height: `${n ? Math.max(8, (n / max) * 100) : 4}%`, "animation-delay": `${i * 25}ms` } }),
         ]),
-        h("span", { cls: "ew-act-label", text: WEEKDAYS[date.getDay()] }),
+        h("span", { cls: "ew-act-label", text: this.ctx.i18n.date(date, { weekday: "short" }).slice(0, 2) }),
       ]);
     }));
     return h("section", { cls: "ew-card ew-act-card" }, [
       h("div", { cls: "ew-act-head" }, [
-        h("span", { cls: "ew-act-title" }, [icon("activity"), h("span", { cls: "ew-card-title", text: "Активность" })]),
-        h("span", { cls: `ew-chip ${todayN ? "ew-chip-accent" : ""}`, text: `сегодня ${todayN}` }),
+        h("span", { cls: "ew-act-title" }, [icon("activity"), h("span", { cls: "ew-card-title", text: this.ctx.i18n.t("activity") })]),
+        h("span", { cls: `ew-chip ${todayN ? "ew-chip-accent" : ""}`, text: this.ctx.i18n.t("activityToday", { count: todayN }) }),
       ]),
       bars,
-      h("div", { cls: "ew-muted ew-small", text: total ? `${active} из 14 дней · ${total} ${plural(total, "карточка", "карточки", "карточек")} и слов` : "Здесь появятся ваши занятия по дням" }),
+      h("div", { cls: "ew-muted ew-small", text: total ? this.ctx.i18n.plural("activitySummary", total, { days: active }) : this.ctx.i18n.t("activityEmpty") }),
     ]);
   }
 
@@ -388,8 +396,8 @@ export class HomeView extends View {
     return h("section", { cls: "ew-card" }, [
       h("div", { cls: "ew-card-head" }, [
         h("h3", { cls: "ew-card-title" }, [
-          h("span", { text: "Темы" }),
-          h("button", { cls: "ew-levels-link", text: `· ${levelsLabel(this.ctx.data.settings.levels)}`, attr: { type: "button", title: "Выбрать уровень слов" }, on: { click: () => this.ctx.open("learn") } }),
+          h("span", { text: this.ctx.i18n.t("topics") }),
+          h("button", { cls: "ew-levels-link", text: `· ${levelsLabel(this.ctx.data.settings.levels, this.ctx.i18n)}`, attr: { type: "button", title: this.ctx.i18n.t("chooseWordLevel") }, on: { click: () => this.ctx.open("learn") } }),
         ]),
       ]),
       h("div", { cls: "ew-topic-list" }, [...own, ...this.ctx.packs].map((pack) => {

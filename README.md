@@ -14,6 +14,12 @@ How grammar is remembered: the plugin uses the methods with the strongest eviden
 
 The window follows your theme (light/dark, any accent colour). Pronunciation uses your system's text-to-speech and works offline.
 
+## Languages
+
+Choose **Русский**, **Español**, **Français** or **Deutsch** from the globe on Home or from the interface language setting. Russian is the default. Progress and existing notes carry over when you switch. New Markdown word tables use the selected language for their headers. Tables you add yourself are always shown as you wrote them.
+
+Spanish, French and German currently localize the interface. Until the learning content is localized, word quizzes use English definitions and grammar and course practice uses the English material available for each exercise.
+
 ## Disclosures
 
 - Free and personal: every dictionary and every grammar topic is open, there is no paid version.

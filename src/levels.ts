@@ -1,3 +1,4 @@
+import { russian, type I18n, type LabelKey } from "./i18n/index.ts";
 import levels from "../data/levels.json" with { type: "json" };
 import phrasal1 from "../data/packs/phrasal-1.json" with { type: "json" };
 import phrasal2 from "../data/packs/phrasal-2.json" with { type: "json" };
@@ -6,12 +7,12 @@ import type { Level, WordEntry } from "./types.ts";
 
 export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1"];
 
-export const LEVEL_INFO: Record<Level, { label: string; name: string }> = {
-  A1: { label: "A1", name: "Начальный" },
-  A2: { label: "A2", name: "Элементарный" },
-  B1: { label: "B1", name: "Средний" },
-  B2: { label: "B2", name: "Выше среднего" },
-  C1: { label: "C1+", name: "Продвинутый" },
+export const LEVEL_INFO: Record<Level, { label: string; name: LabelKey }> = {
+  A1: { label: "A1", name: "levelBeginner" },
+  A2: { label: "A2", name: "levelElementary" },
+  B1: { label: "B1", name: "levelIntermediate" },
+  B2: { label: "B2", name: "levelUpperIntermediate" },
+  C1: { label: "C1+", name: "levelAdvanced" },
 };
 
 export function isLevel(value: unknown): value is Level {
@@ -37,9 +38,9 @@ export function byLevels(words: WordEntry[], levels: Level[]): WordEntry[] {
 }
 
 /** "A1–B1", "A2, B2", "все уровни" — a short label for the current choice. */
-export function levelsLabel(levels: Level[]): string {
+export function levelsLabel(levels: Level[], i18n: I18n = russian): string {
   const chosen = LEVELS.filter((l) => levels.includes(l));
-  if (chosen.length === LEVELS.length) return "все уровни";
+  if (chosen.length === LEVELS.length) return i18n.t("allLevels");
   const idx = chosen.map((l) => LEVELS.indexOf(l));
   const contiguous = idx.every((v, i) => i === 0 || v === idx[i - 1] + 1);
   const label = (l: Level) => LEVEL_INFO[l].label;

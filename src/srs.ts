@@ -1,3 +1,4 @@
+import { russian, type I18n } from "./i18n/index.ts";
 import { DefaultScheduler, Rating } from "ts-fsrs";
 import type { Grade } from "./types.ts";
 
@@ -71,16 +72,16 @@ export function wordStatus(card: StoredCard | undefined): WordStatus {
 }
 
 /** "через 3 дн." style label for the next review. */
-export function dueLabel(card: StoredCard, now = new Date()): string {
+export function dueLabel(card: StoredCard, now = new Date(), i18n: I18n = russian): string {
   const ms = new Date(card.dueAt).getTime() - now.getTime();
   const min = Math.round(ms / 60000);
-  if (min < 1) return "сейчас";
-  if (min < 60) return `через ${min} мин`;
+  if (min < 1) return i18n.t("now");
+  if (min < 60) return i18n.t("dueMinutes", { count: min });
   const hours = Math.round(min / 60);
-  if (hours < 24) return `через ${hours} ч`;
+  if (hours < 24) return i18n.t("dueHours", { count: hours });
   const days = Math.round(hours / 24);
-  if (days < 31) return `через ${days} дн.`;
+  if (days < 31) return i18n.t("dueDays", { count: days });
   const months = Math.round(days / 30);
-  if (months < 12) return `через ${months} мес.`;
-  return `через ${Math.round(months / 12)} г.`;
+  if (months < 12) return i18n.t("dueMonths", { count: months });
+  return i18n.t("dueYears", { count: Math.round(months / 12) });
 }

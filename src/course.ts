@@ -79,6 +79,8 @@ export interface CourseExercise {
   image?: string;
   text?: string;
   items: CourseItem[];
+  /** Original exercise is retained for score history when its English fallback cannot be graded. */
+  unavailable?: boolean;
 }
 
 /**

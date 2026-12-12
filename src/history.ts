@@ -1,7 +1,8 @@
+import { russian, type I18n } from "./i18n/index.ts";
 import { unitScore, type CourseInfo, type CourseUnit } from "./course.ts";
 import { dayKey, type PluginData } from "./data.ts";
 import { dueTopics, topicStatus, type GrammarTopic, type TopicStatus } from "./grammar.ts";
-import { rowKey } from "./quiz.ts";
+import { canTrainRow, rowKey } from "./quiz.ts";
 import { dueLabel, isDue, wordStatus, type WordStatus } from "./srs.ts";
 import type { StudyRow } from "./types.ts";
 
@@ -14,7 +15,7 @@ export function trainingDueCounts(data: PluginData, rows: StudyRow[], topics: Gr
   return {
     words: rows.filter((row) => {
       const card = data.cards[rowKey(row)];
-      return isDue(card, now) && (card?.reps ?? 0) > 0;
+      return isDue(card, now) && (card?.reps ?? 0) > 0 && (data.settings.language === "ru" || canTrainRow(row, data.settings.tts));
     }).length,
     grammar: dueTopics(topics, data.grammar, now).length,
   };
@@ -25,7 +26,7 @@ export type NextTraining =
   | { kind: "scheduled"; at: Date; label: string }
   | { kind: "none" };
 
-export function nextTraining(data: PluginData, rows: StudyRow[], topics: GrammarTopic[], now = new Date()): NextTraining {
+export function nextTraining(data: PluginData, rows: StudyRow[], topics: GrammarTopic[], now = new Date(), i18n: I18n = russian): NextTraining {
   const counts = trainingDueCounts(data, rows, topics, now);
   if (counts.words + counts.grammar > 0) return { kind: "due", counts };
 
@@ -42,8 +43,8 @@ export function nextTraining(data: PluginData, rows: StudyRow[], topics: Grammar
   }
   if (earliest === Infinity) return { kind: "none" };
   const at = new Date(earliest);
-  const label = scheduleLabel(at, now);
-  return { kind: "scheduled", at, label: calendarDays(at, now) <= 1 ? `${label} в ${clock.format(at)}` : label };
+  const label = scheduleLabel(at, now, i18n);
+  return { kind: "scheduled", at, label: calendarDays(at, now) <= 1 ? i18n.t("eventTime", { day: label, time: i18n.date(at, { hour: "numeric", minute: "2-digit" }) }) : label };
 }
 
 interface HistoryWord {
@@ -75,6 +76,7 @@ export function buildHistory(
   topics: GrammarTopic[],
   units: HistoryUnit[],
   now = new Date(),
+  i18n: I18n = russian,
 ): HistoryDay[] {
   const entries: HistoryEntry[] = [];
   for (const topic of topics) {
@@ -83,7 +85,7 @@ export function buildHistory(
     const at = latestDate([p.readAt, p.practicedAt, p.card?.lastReviewAt]);
     if (!at) continue;
     const due = p.review ? timestamp(p.card?.dueAt) : null;
-    entries.push({ kind: "grammar", at, topic, status: topicStatus(p, now), last: p.last, best: p.best, nextReview: due ? scheduleLabel(due, now) : null });
+    entries.push({ kind: "grammar", at, topic, status: topicStatus(p, now), last: p.last, best: p.best, nextReview: due ? scheduleLabel(due, now, i18n) : null });
   }
 
   const wordGroups = new Map<string | null, Extract<HistoryEntry, { kind: "words" }>>();
@@ -105,7 +107,7 @@ export function buildHistory(
       key,
       row,
       status: wordStatus(card),
-      nextReview: card && card.reps > 0 && timestamp(card.dueAt) ? (isDue(card, now) ? "повторить сейчас" : dueLabel(card, now)) : null,
+      nextReview: card && card.reps > 0 && timestamp(card.dueAt) ? (isDue(card, now) ? i18n.t("reviewNow") : dueLabel(card, now, i18n)) : null,
     });
   }
   entries.push(...wordGroups.values());
@@ -113,7 +115,7 @@ export function buildHistory(
   for (const { course, unit } of units) {
     const p = data.materials[course.id]?.[unit.id];
     const at = latestDate([p?.readAt, ...Object.values(p?.ex ?? {}).map((result) => result.at)]);
-    if (at) entries.push({ kind: "materials", at, activityDate: formatDate(at, now), course, unit, score: unitScore(unit, p) });
+    if (at) entries.push({ kind: "materials", at, activityDate: formatDate(at, now, i18n), course, unit, score: unitScore(unit, p) });
   }
 
   entries.sort((a, b) => (b.at?.getTime() ?? -Infinity) - (a.at?.getTime() ?? -Infinity));
@@ -122,14 +124,10 @@ export function buildHistory(
     const day = entry.at ? dayKey(entry.at) : null;
     const group = days[days.length - 1];
     if (group?.day === day) group.entries.push(entry);
-    else days.push({ day, label: entry.at ? historyDayLabel(entry.at, now) : "Раньше", entries: [entry] });
+    else days.push({ day, label: entry.at ? historyDayLabel(entry.at, now, i18n) : i18n.t("earlier"), entries: [entry] });
   }
   return days;
 }
-
-const dateWithoutYear = new Intl.DateTimeFormat("ru", { day: "numeric", month: "long" });
-const dateWithYear = new Intl.DateTimeFormat("ru", { day: "numeric", month: "long", year: "numeric" });
-const clock = new Intl.DateTimeFormat("ru", { hour: "numeric", minute: "2-digit" });
 
 function timestamp(value: string | null | undefined): Date | null {
   if (typeof value !== "string") return null;
@@ -151,21 +149,21 @@ function calendarDays(at: Date, now: Date): number {
   return (localMidnightAsUtc(at) - localMidnightAsUtc(now)) / 86_400_000;
 }
 
-function formatDate(at: Date, now: Date): string {
-  return (at.getFullYear() === now.getFullYear() ? dateWithoutYear : dateWithYear).format(at);
+function formatDate(at: Date, now: Date, i18n: I18n): string {
+  return i18n.date(at, { day: "numeric", month: "long", year: at.getFullYear() === now.getFullYear() ? undefined : "numeric" });
 }
 
-function historyDayLabel(at: Date, now: Date): string {
+function historyDayLabel(at: Date, now: Date, i18n: I18n): string {
   const days = calendarDays(at, now);
-  if (days === 0) return "Сегодня";
-  if (days === -1) return "Вчера";
-  return formatDate(at, now);
+  if (days === 0) return i18n.t("today");
+  if (days === -1) return i18n.t("yesterday");
+  return formatDate(at, now, i18n);
 }
 
-function scheduleLabel(at: Date, now: Date): string {
+function scheduleLabel(at: Date, now: Date, i18n: I18n): string {
   const days = calendarDays(at, now);
-  if (days <= 0) return "сегодня";
-  if (days === 1) return "завтра";
-  if (days < 7) return `через ${days} ${days < 5 ? "дня" : "дней"}`;
-  return formatDate(at, now);
+  if (days <= 0) return i18n.t("todayLower");
+  if (days === 1) return i18n.t("tomorrow");
+  if (days < 7) return i18n.plural("scheduleInDays", days);
+  return formatDate(at, now, i18n);
 }

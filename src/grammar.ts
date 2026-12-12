@@ -1,3 +1,4 @@
+import type { LabelKey } from "./i18n/index.ts";
 import { today, type PluginData } from "./data.ts";
 import { shuffle } from "./quiz.ts";
 import type { Srs, StoredCard } from "./srs.ts";
@@ -25,20 +26,20 @@ export type GrammarCategory =
   | "clauses"
   | "other";
 
-export const CATEGORY_LABEL: Record<GrammarCategory, string> = {
-  tenses: "Времена",
-  verbs: "Глаголы",
-  modals: "Модальные глаголы",
-  conditionals: "Условные предложения",
-  passive: "Пассив",
-  reported: "Косвенная речь",
-  questions: "Вопросы и отрицания",
-  nouns: "Существительные и артикли",
-  pronouns: "Местоимения и определители",
-  adjectives: "Прилагательные и наречия",
-  prepositions: "Предлоги",
-  clauses: "Сложные предложения",
-  other: "Порядок слов и другое",
+export const CATEGORY_LABEL: Record<GrammarCategory, LabelKey> = {
+  tenses: "categoryTenses",
+  verbs: "categoryVerbs",
+  modals: "categoryModals",
+  conditionals: "categoryConditionals",
+  passive: "categoryPassive",
+  reported: "categoryReported",
+  questions: "categoryQuestions",
+  nouns: "categoryNouns",
+  pronouns: "categoryPronouns",
+  adjectives: "categoryAdjectives",
+  prepositions: "categoryPrepositions",
+  clauses: "categoryClauses",
+  other: "categoryOther",
 };
 
 export const CATEGORIES = Object.keys(CATEGORY_LABEL) as GrammarCategory[];
@@ -82,7 +83,7 @@ export interface FixEx {
   ru?: string;
 }
 
-export type Exercise = ChoiceEx | InputEx | OrderEx | FixEx;
+export type Exercise = (ChoiceEx | InputEx | OrderEx | FixEx) & { unavailable?: boolean };
 
 export interface GrammarTopic {
   id: string;
@@ -181,10 +182,10 @@ const PRACTICE_MIX: [Exercise["type"], number][] = [
 
 /** Indexes of exercises for the practice after the article: easy types first, then production. */
 export function pickPractice(topic: GrammarTopic, n = PRACTICE_SIZE): number[] {
-  const byType = (type: Exercise["type"]) => shuffle(topic.exercises.map((e, i) => [e, i] as const).filter(([e]) => e.type === type).map(([, i]) => i));
+  const byType = (type: Exercise["type"]) => shuffle(topic.exercises.map((e, i) => [e, i] as const).filter(([e]) => e.type === type && !e.unavailable).map(([, i]) => i));
   const picked: number[] = [];
   for (const [type, count] of PRACTICE_MIX) picked.push(...byType(type).slice(0, count));
-  const rest = shuffle(topic.exercises.map((_, i) => i).filter((i) => !picked.includes(i)));
+  const rest = shuffle(topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable && !picked.includes(i)));
   while (picked.length < n && rest.length) picked.push(rest.shift()!);
   const rank = (i: number) => PRACTICE_MIX.findIndex(([t]) => t === topic.exercises[i].type);
   return picked.slice(0, n).sort((a, b) => rank(a) - rank(b));
@@ -192,7 +193,7 @@ export function pickPractice(topic: GrammarTopic, n = PRACTICE_SIZE): number[] {
 
 /** Indexes for a review in training: fresh sentences first, mostly production types. */
 export function pickReview(topic: GrammarTopic, recent: number[] = [], n = REVIEW_SIZE): number[] {
-  const all = topic.exercises.map((_, i) => i);
+  const all = topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable);
   const fresh = all.filter((i) => !recent.includes(i));
   const pool = fresh.length >= n ? fresh : all;
   const productive = shuffle(pool.filter((i) => topic.exercises[i].type !== "choice"));

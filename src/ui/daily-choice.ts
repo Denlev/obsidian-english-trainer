@@ -4,7 +4,7 @@ import { CATEGORY_LABEL, type GrammarTopic } from "../grammar.ts";
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Level, Pack } from "../types.ts";
-import { h, levelChip, openSheet, plural, sheetOption } from "./dom.ts";
+import { h, levelChip, openSheet, sheetOption } from "./dom.ts";
 
 /**
  * Steps of "Занятие на сегодня" that need a choice open a small window with a short list;
@@ -15,7 +15,9 @@ const group = (text: string) => h("div", { cls: "ew-sheet-group", text });
 
 /** Step 2: which dictionary to take new words from (the last one first, then own tables, then the rest). */
 export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan): Promise<void> {
+  const i18n = ctx.i18n;
   const [rows, own] = await Promise.all([ctx.readStudyRows(), ctx.readOwnPacks()]);
+  if (!host.isConnected || ctx.i18n !== i18n) return;
   const studyKeys = new Set(rows.map((r) => normalizeWord(r.word)));
   const current = plan.pack;
   const left = (p: Pack) => remainingWords(p, ctx.data, studyKeys);
@@ -25,7 +27,7 @@ export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan):
     return sheetOption({
       lead: p.emoji,
       title: p.title,
-      sub: `осталось ${n} ${plural(n, "слово", "слова", "слов")}`,
+      sub: ctx.i18n.plural("wordsRemaining", n),
       active: p.id === current?.id,
       onPick: () => {
         close();
@@ -38,15 +40,15 @@ export async function chooseWords(ctx: Ctx, host: HTMLElement, plan: DailyPlan):
   const usable = (p: Pack) => p.id !== current?.id && left(p) > 0;
   const mine = own.filter(usable);
   const open = ctx.packs.filter(usable);
-  close = openSheet(host, {
-    title: "Новые слова",
-    subtitle: `Откуда их взять? Слова пойдут, пока не найдётся ${plan.toFind} ${plural(plan.toFind, "незнакомое", "незнакомых", "незнакомых")}.`,
+  close = openSheet(ctx.i18n, host, {
+    title: ctx.i18n.t("newWords"),
+    subtitle: ctx.i18n.plural("dailyFindPrompt", plan.toFind),
     body: [
-      current ? group("Продолжить") : null,
+      current ? group(ctx.i18n.t("continue")) : null,
       current ? option(current) : null,
-      mine.length ? group("Мои таблицы") : null,
+      mine.length ? group(ctx.i18n.t("myTables")) : null,
       ...mine.map(option),
-      open.length ? group("Словари") : null,
+      open.length ? group(ctx.i18n.t("dictionaries")) : null,
       ...open.map(option),
     ],
   });
@@ -60,9 +62,9 @@ export function chooseTopic(ctx: Ctx, host: HTMLElement): void {
   let close = () => {};
   const option = (t: GrammarTopic) => {
     return sheetOption({
-      lead: levelChip(t.level),
+      lead: levelChip(ctx.i18n, t.level),
       title: t.title,
-      sub: CATEGORY_LABEL[t.category],
+      sub: ctx.i18n.t(CATEGORY_LABEL[t.category]),
       active: t.id === suggested?.id,
       onPick: () => {
         close();
@@ -74,7 +76,7 @@ export function chooseTopic(ctx: Ctx, host: HTMLElement): void {
   };
   // Other topics by level: chips A1…C1+ with the number of new topics, the list below.
   const list = h("div", { cls: "ew-sheet-list" });
-  const chips = h("div", { cls: "ew-chip-row ew-sheet-levels", attr: { role: "tablist", "aria-label": "Уровень тем" } });
+  const chips = h("div", { cls: "ew-chip-row ew-sheet-levels", attr: { role: "tablist", "aria-label": ctx.i18n.t("topicLevel") } });
   const show = (level: Level) => {
     chips.querySelectorAll("button").forEach((b) => b.classList.toggle("is-on", b.dataset.level === level));
     list.replaceChildren(...fresh.filter((t) => t.level === level).map(option));
@@ -88,13 +90,13 @@ export function chooseTopic(ctx: Ctx, host: HTMLElement): void {
     b.addEventListener("click", () => show(level));
     chips.append(b);
   }
-  close = openSheet(host, {
-    title: "Грамматика",
-    subtitle: "Какую тему пройти? Короткая статья и 10 упражнений.",
+  close = openSheet(ctx.i18n, host, {
+    title: ctx.i18n.t("grammar"),
+    subtitle: ctx.i18n.t("chooseTopicDescription"),
     body: [
-      suggested ? group("Следующая по порядку") : null,
+      suggested ? group(ctx.i18n.t("topicInOrder")) : null,
       suggested ? option(suggested) : null,
-      levels.length ? group("Или другая, любого уровня") : null,
+      levels.length ? group(ctx.i18n.t("chooseAnyTopic")) : null,
       levels.length ? chips : null,
       list,
     ],

@@ -1,3 +1,5 @@
+import type { Language } from "./i18n/language.ts";
+
 export type Pos = "noun" | "verb" | "adj" | "adv" | "phrase" | "other";
 
 /** CEFR level; C1 means "C1 or above" (CEFR-J lists only A1–B2). */
@@ -21,6 +23,8 @@ export interface WordEntry {
   pos?: Pos;
   level?: Level;
   translations: string[];
+  /** Language of the displayed equivalents. Legacy Russian entries omit this field. */
+  glossLanguage?: Language | "en";
   senses: Sense[];
   examples: Example[];
 }
@@ -39,6 +43,8 @@ export interface Pack {
 export interface StudyRow {
   word: string;
   translations: string[];
+  /** Language of the displayed equivalents. Legacy Russian entries omit this field. */
+  glossLanguage?: Language | "en";
   /** Explanation cell split into display lines. */
   explanation: string[];
   examples: Example[];

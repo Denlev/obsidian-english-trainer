@@ -43,15 +43,18 @@ export function buildChoice(
   exclude: string[] = [],
   count = 4,
   rng: Rng = Math.random,
+  answerLanguage: WordEntry["glossLanguage"] = "ru",
 ): Choice {
-  const used = new Set([correct, ...exclude].map(norm));
-  const taken = new Set([correct, ...exclude].flatMap(stems));
+  const normalize = answerLanguage === "ru" ? norm : (text: string) => text.normalize("NFC").trim().toLowerCase();
+  const stem = answerLanguage === "ru" ? stems : () => [];
+  const used = new Set([correct, ...exclude].map(normalize));
+  const taken = new Set([correct, ...exclude].flatMap(stem));
   const picked: string[] = [];
   for (const pool of [shuffle(preferred, rng), shuffle(fallback, rng)]) {
     for (const option of pool) {
       if (picked.length >= count - 1) break;
-      const key = norm(option);
-      const optionStems = stems(option);
+      const key = normalize(option);
+      const optionStems = stem(option);
       if (!key || used.has(key) || optionStems.some((st) => taken.has(st))) continue;
       used.add(key);
       optionStems.forEach((st) => taken.add(st));
@@ -79,12 +82,13 @@ function isBasic(entry: WordEntry): boolean {
 
 /** Answer option text for a dictionary word. */
 export function entryLabel(entry: WordEntry): string {
+  if (entry.glossLanguage === "en") return entry.translations[0] ?? "";
   return isBasic(entry) && entry.translations.length ? plainTranslation(entry.translations[0]) : translationLabel(entry.translations);
 }
 
 /** Texts a distractor must not match: the word's other meanings, with and without brackets. */
 export function entryExclude(entry: WordEntry): string[] {
-  return [...entry.translations, ...entry.translations.map(plainTranslation)];
+  return entry.glossLanguage === "en" ? entry.translations : [...entry.translations, ...entry.translations.map(plainTranslation)];
 }
 
 /** Distractor pools for a dictionary word: same pack and part of speech first. */
@@ -92,8 +96,8 @@ export function entryPools(entry: WordEntry, pack: WordEntry[], others: WordEntr
   const key = normalizeWord(entry.word);
   const samePos = (e: WordEntry, pos?: Pos) => !pos || !e.pos || e.pos === pos;
   // For an A1–A2 word every option is one plain translation, so the answer can't be told by its form.
-  const label = isBasic(entry) ? (e: WordEntry) => plainTranslation(e.translations[0] ?? "") : entryLabel;
-  const notSelf = (e: WordEntry) => normalizeWord(e.word) !== key;
+  const label = isBasic(entry) && entry.glossLanguage !== "en" ? (e: WordEntry) => plainTranslation(e.translations[0] ?? "") : entryLabel;
+  const notSelf = (e: WordEntry) => normalizeWord(e.word) !== key && (e.glossLanguage ?? "ru") === (entry.glossLanguage ?? "ru");
   return {
     preferred: pack.filter((e) => notSelf(e) && samePos(e, entry.pos)).map(label),
     fallback: [...pack.filter(notSelf), ...others.filter(notSelf)].map(label),
@@ -180,6 +184,12 @@ export function checkTyped(input: string, word: string): TypedResult {
   if (d === 0) return "correct";
   if (word.length >= 5 && d === 1) return "typo";
   return "wrong";
+}
+
+/** Legacy notes without translations are skipped. A fallback row can still supply cloze or dictation. */
+export function canTrainRow(row: StudyRow, canListen: boolean): boolean {
+  return row.translations.length > 0 || (row.glossLanguage === "en"
+    && (canListen || row.examples.some(({ en }) => findWordParts(en, row.word))));
 }
 
 export function rowKey(row: StudyRow): string {

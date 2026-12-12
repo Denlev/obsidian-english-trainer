@@ -1,3 +1,4 @@
+import { I18n, LANGUAGES, isLanguage, russian, type Language } from "./i18n/index.ts";
 import type { Example, StudyRow, WordEntry } from "./types.ts";
 
 /**
@@ -5,8 +6,15 @@ import type { Example, StudyRow, WordEntry } from "./types.ts";
  * | Слово | Перевод | Объяснение | Пример | # |
  * Multi-line cells use <br>, numbered items look like "1) ...".
  */
-export const TABLE_HEADER =
-  "| Слово | Перевод | Объяснение | Пример | # |\n| --- | --- | --- | --- | --- |";
+function headerCells(i18n: I18n): string[] {
+  return [i18n.t("word"), i18n.t("translation"), i18n.t("definition"), i18n.t("example"), "#"];
+}
+
+export function tableHeader(i18n: I18n): string {
+  return `| ${headerCells(i18n).join(" | ")} |\n| --- | --- | --- | --- | --- |`;
+}
+
+export const TABLE_HEADER = tableHeader(russian);
 
 const BR = /<br\s*\/?>/gi;
 
@@ -40,10 +48,22 @@ function isSeparator(cells: string[]): boolean {
   return cells.length > 0 && cells.every((c) => /^:?-{2,}:?$/.test(c));
 }
 
-function isHeader(cells: string[]): boolean {
-  const first = cells[0]?.replace(/\*/g, "").trim().toLowerCase();
-  return cells.length >= 4 && (first === "слово" || first === "word");
+const HEADERS = (Object.keys(LANGUAGES) as Language[]).map((language) => ({
+  language,
+  cells: headerCells(new I18n(language)).map((cell) => cell.toLowerCase()),
+}));
+
+function headerLanguage(cells: string[]): Language | null {
+  if (cells.length < 4) return null;
+  const labels = cells.map((cell) => cell.replace(/\*/g, "").trim().normalize("NFC").toLowerCase());
+  // Older notes only needed the first column to match one of these two aliases.
+  if (labels[0] === HEADERS[0].cells[0] || labels[0] === "word") return "ru";
+  return HEADERS.find(({ cells }) => cells.slice(0, 4).every((cell, i) => cell === labels[i]))?.language ?? null;
 }
+
+// An invisible Markdown comment keeps the row's language when it differs from the header.
+const ROW_LANGUAGE = /<!-- ew-lang:(\w+) -->/;
+const EXAMPLE_LANGUAGE = /^\[(ru|es|fr|de)\]\s+(.+)$/;
 
 export function lines(cell: string): string[] {
   return cell
@@ -95,9 +115,15 @@ export function splitNumbered(line: string): string[] {
  *   1) Sentence. (Перевод.) 2) Sentence. (Перевод.)
  * Notes that are not English sentences ("change your tune → «поменять мнение»") are skipped.
  */
-export function parseExamples(cell: string): Example[] {
+export function parseExamples(cell: string, language: StudyRow["glossLanguage"] = "ru"): Example[] {
   const out: Example[] = [];
   for (const raw of lines(cell)) {
+    const tagged = EXAMPLE_LANGUAGE.exec(stripMd(raw));
+    if (tagged && tagged[1] === language) {
+      const previous = out.at(-1);
+      if (previous && !previous.ru) previous.ru = tagged[2];
+      continue;
+    }
     for (const seg of splitNumbered(stripMd(raw))) {
       if (seg.startsWith("(") && CYR.test(seg)) {
         // A translation line for the previous sentence; anything after its ")" is a stray note.
@@ -130,23 +156,25 @@ export function parseTranslations(cell: string): string[] {
 }
 
 interface TableLocation {
-  rows: StudyRow[];
   /** Index of the last line that belongs to the table, or -1 if there is no table. */
   lastLine: number;
+  language: Language;
 }
 
-function locate(md: string): TableLocation {
-  const all = md.split("\n");
-  const rows: StudyRow[] = [];
-  let inTable = false;
+function scanTable(
+  all: string[],
+  visit: (cells: string[], word: string, n: number | null, language: Language) => void,
+): TableLocation {
+  let language: Language | null = null;
   let lastLine = -1;
   for (let i = 0; i < all.length; i++) {
     const cells = splitRow(all[i]);
-    if (!inTable) {
-      if (cells && isHeader(cells)) {
+    if (!language) {
+      const header = cells ? headerLanguage(cells) : null;
+      if (header) {
         const sep = splitRow(all[i + 1] ?? "");
         if (sep && isSeparator(sep)) {
-          inTable = true;
+          language = header;
           lastLine = i + 1;
           i++;
         }
@@ -158,19 +186,26 @@ function locate(md: string): TableLocation {
     const word = stripMd(cells[0] ?? "");
     if (!word) continue;
     const n = parseInt((cells[4] ?? "").replace(/\D/g, ""), 10);
+    visit(cells, word, Number.isFinite(n) ? n : null, language);
+  }
+  return { lastLine, language: language ?? "ru" };
+}
+
+export function parseStudyTable(md: string): StudyRow[] {
+  const rows: StudyRow[] = [];
+  scanTable(md.split("\n"), (cells, word, n, language) => {
+    const marker = ROW_LANGUAGE.exec(cells[1] ?? "")?.[1];
+    const glossLanguage = marker === "en" || isLanguage(marker) ? marker : language;
     rows.push({
       word,
       translations: parseTranslations(cells[1] ?? ""),
       explanation: lines(cells[2] ?? ""),
-      examples: parseExamples(cells[3] ?? ""),
-      n: Number.isFinite(n) ? n : null,
+      examples: parseExamples(cells[3] ?? "", glossLanguage),
+      ...(glossLanguage === "ru" ? {} : { glossLanguage }),
+      n,
     });
-  }
-  return { rows, lastLine };
-}
-
-export function parseStudyTable(md: string): StudyRow[] {
-  return locate(md).rows;
+  });
+  return rows;
 }
 
 function esc(text: string): string {
@@ -178,28 +213,37 @@ function esc(text: string): string {
 }
 
 /** Formats a dictionary entry as a table row in the user's format. */
-export function formatRow(entry: WordEntry, n: number): string {
+export function formatRow(entry: WordEntry, n: number, tableLanguage: Language = "ru"): string {
+  const language = entry.glossLanguage ?? "ru";
+  const marker = language === tableLanguage ? "" : ` <!-- ew-lang:${language} -->`;
   const translations = entry.translations.map((t, i) => `${i + 1}) ${t}`).join("<br>");
-  const explanation =
-    entry.senses.length === 1
-      ? `${entry.senses[0].en}<br>(${entry.senses[0].ru})`
-      : entry.senses.map((s, i) => `${i + 1}) ${s.en}<br>(${s.ru})`).join("<br>");
-  const examples = entry.examples.map((e, i) => `${i + 1}) ${e.en}<br>(${e.ru})`).join("<br>");
-  return `| ${esc(`**${entry.word}**`)} | ${esc(translations)} | ${esc(explanation)} | ${esc(examples)} | ${n} |`;
+  const pair = (en: string, gloss: string): string => {
+    if (language === "ru") return `${en}<br>(${gloss})`;
+    return gloss && language !== "en" ? `${en}<br>[${language}] ${gloss}` : en;
+  };
+  const explanation = entry.senses.length === 1
+    ? pair(entry.senses[0].en, entry.senses[0].ru)
+    : entry.senses.map((s, i) => `${i + 1}) ${pair(s.en, s.ru)}`).join("<br>");
+  const examples = entry.examples.map((e, i) => `${i + 1}) ${pair(e.en, e.ru)}`).join("<br>");
+  return `| ${esc(`**${entry.word}**`)} | ${esc(translations)}${marker} | ${esc(explanation)} | ${esc(examples)} | ${n} |`;
 }
 
 /** Appends a word to the table (creating the table if needed). Returns null if the word is already there. */
-export function appendEntry(md: string, entry: WordEntry): string | null {
-  const { rows, lastLine } = locate(md);
+export function appendEntry(md: string, entry: WordEntry, i18n = russian): string | null {
+  const all = md.split("\n");
   const key = normalizeWord(entry.word);
-  if (rows.some((r) => normalizeWord(r.word) === key)) return null;
-  const n = rows.reduce((max, r) => Math.max(max, r.n ?? 0), 0) + 1;
-  const row = formatRow(entry, n);
+  let duplicate = false;
+  let max = 0;
+  const { lastLine, language } = scanTable(all, (_cells, word, n) => {
+    if (normalizeWord(word) === key) duplicate = true;
+    max = Math.max(max, n ?? 0);
+  });
+  if (duplicate) return null;
+  const row = formatRow(entry, max + 1, lastLine < 0 ? i18n.language : language);
   if (lastLine < 0) {
     const base = md.replace(/\s*$/, "");
-    return `${base}${base ? "\n\n" : ""}${TABLE_HEADER}\n${row}\n`;
+    return `${base}${base ? "\n\n" : ""}${tableHeader(i18n)}\n${row}\n`;
   }
-  const all = md.split("\n");
   all.splice(lastLine + 1, 0, row);
   return all.join("\n");
 }

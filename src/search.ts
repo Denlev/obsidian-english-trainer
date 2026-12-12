@@ -1,3 +1,4 @@
+import type { Language } from "./i18n/language.ts";
 import { normalizeWord } from "./table.ts";
 import type { Pack, WordEntry } from "./types.ts";
 
@@ -23,10 +24,10 @@ function score(text: string, q: string): number | null {
  * Finds words in the dictionaries: an English query matches the word, a Russian one its translations.
  * Each word is listed once, from the first dictionary that has it (pass the user's and open ones first).
  */
-export function searchWords(packs: Pack[], query: string, limit = 30): Found[] {
+export function searchWords(packs: Pack[], query: string, limit = 30, language: Language = "ru"): Found[] {
   const q = fold(query);
   if (!q) return [];
-  const russian = /[а-я]/.test(q);
+  const russian = language === "ru" && /[а-я]/.test(q);
   const hits: (Found & { score: number; order: number })[] = [];
   const seen = new Set<string>();
   let order = 0;
@@ -35,7 +36,12 @@ export function searchWords(packs: Pack[], query: string, limit = 30): Found[] {
       const key = normalizeWord(entry.word);
       if (seen.has(key)) continue;
       // Russian: the main (first) translation matching counts more than a later one.
-      const scores = russian ? entry.translations.map((t, i) => { const s = score(t, q); return s === null ? null : s * 10 + i; }) : [score(entry.word, q)];
+      const wordMatch = score(entry.word, q);
+      const meaningMatches = russian || language !== "ru" ? entry.translations.map((text, i) => {
+        const match = score(text, q);
+        return match === null ? null : match * (russian ? 10 : 100) + (russian ? 0 : 1) + i;
+      }) : [];
+      const scores = russian ? meaningMatches : [wordMatch === null ? null : wordMatch * 100, ...meaningMatches];
       const best = Math.min(...scores.filter((s): s is number => s !== null));
       if (!Number.isFinite(best)) continue;
       seen.add(key);

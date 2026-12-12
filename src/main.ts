@@ -1,20 +1,31 @@
-import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, Setting, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
+import { loadI18n, russian, type LabelKey, type Language } from "./i18n/index.ts";
+import { learnerCourse, learnerCourseUnit, learnerGrammar, learnerPacks, learnerRows } from "./i18n/content.ts";
+import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
-import { dayKey, DEFAULT_STUDY_FILE, defaultData, mergeData, today, type PluginData } from "./data.ts";
+import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
 import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
 import { GRAMMAR } from "./grammar-data.ts";
 import { trainingDueCounts } from "./history.ts";
 import { rowsToPack } from "./own.ts";
 import { PACKS } from "./packs/index.ts";
 import { Srs, type StoredCard } from "./srs.ts";
-import { appendEntry, normalizeWord, parseStudyTable, TABLE_HEADER } from "./table.ts";
+import { appendEntry, normalizeWord, parseStudyTable, tableHeader } from "./table.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
-import { plural } from "./ui/dom.ts";
 import { isShellPage, Shell, type ShellPage } from "./ui/shell.ts";
-import { englishVoices, voiceLabel } from "./voices.ts";
 
 export const VIEW_TYPE = "english-words-view";
+
+const COMMANDS: readonly [id: string, label: LabelKey, page: Page][] = [
+  ["open-home", "openTrainer", "home"],
+  ["open-learn", "newWords", "learn"],
+  ["open-grammar", "grammar", "grammar"],
+  ["open-train", "training", "train"],
+  ["open-study", "wordTable", "words"],
+  ["open-materials", "materials", "materials"],
+  ["open-study-file", "openWordTableNote", "study"],
+];
 
 /** The plugin's single window: Home, Learn New Words and Train behind a tab bar. */
 class EnglishWordsView extends ItemView {
@@ -32,7 +43,7 @@ class EnglishWordsView extends ItemView {
   }
 
   getDisplayText(): string {
-    return "English Trainer";
+    return this.plugin.i18n.t("appName");
   }
 
   getIcon(): string {
@@ -48,6 +59,10 @@ class EnglishWordsView extends ItemView {
     });
     this.shell.page = this.page;
     this.shell.mount(this.contentEl);
+  }
+
+  refreshLanguage(): void {
+    this.shell?.refreshLanguage();
   }
 
   async onClose(): Promise<void> {
@@ -73,27 +88,33 @@ class EnglishWordsView extends ItemView {
 
 export default class EnglishWordsPlugin extends Plugin implements Ctx {
   data: PluginData = defaultData();
-  readonly packs: Pack[] = PACKS;
-  readonly grammar: GrammarTopic[] = GRAMMAR;
+  i18n = russian;
+  packs: Pack[] = PACKS;
+  grammar: GrammarTopic[] = GRAMMAR;
+  private settingsTab?: SettingsTab;
+  private writes: Promise<void> = Promise.resolve();
+  private languageRequest = 0;
+  private speechRequest = 0;
+  private commandRefreshFailed = false;
+
+  get commandsNeedReload(): boolean {
+    return this.commandRefreshFailed || typeof this.removeCommand !== "function";
+  }
   private srs!: Srs;
   private listeners = new Set<() => void>();
   private saveTimer: number | null = null;
 
   async onload(): Promise<void> {
     this.data = mergeData(await this.loadData());
+    this.applyLocale(await loadI18n(this.data.settings.language));
     this.srs = await Srs.create();
     this.loadVoices();
 
     this.registerView(VIEW_TYPE, (leaf) => new EnglishWordsView(leaf, this));
-    this.addRibbonIcon("languages", "English Trainer", () => this.open("home"));
-    this.addCommand({ id: "open-home", name: "Открыть English Trainer", callback: () => this.open("home") });
-    this.addCommand({ id: "open-learn", name: "Новые слова", callback: () => this.open("learn") });
-    this.addCommand({ id: "open-grammar", name: "Грамматика", callback: () => this.open("grammar") });
-    this.addCommand({ id: "open-train", name: "Тренировка", callback: () => this.open("train") });
-    this.addCommand({ id: "open-study", name: "Таблица слов", callback: () => this.open("words") });
-    this.addCommand({ id: "open-materials", name: "Материалы", callback: () => this.open("materials") });
-    this.addCommand({ id: "open-study-file", name: "Таблица слов: открыть заметку", callback: () => this.open("study") });
-    this.addSettingTab(new SettingsTab(this.app, this));
+    this.addRibbonIcon("languages", this.i18n.t("appName"), () => this.open("home"));
+    this.registerCommands();
+    this.settingsTab = new SettingsTab(this.app, this);
+    this.addSettingTab(this.settingsTab);
 
     // Tables are read straight from the notes: when one changes, open pages refresh.
     let refresh: number | null = null;
@@ -130,6 +151,54 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     });
   }
 
+  private registerCommands(refresh = false): void {
+    for (const [id, key, page] of COMMANDS) {
+      if (refresh) this.removeCommand(id);
+      this.addCommand({ id, name: this.i18n.t(key), callback: () => this.open(page) });
+    }
+  }
+
+  private applyLocale(i18n: typeof russian): void {
+    this.i18n = i18n;
+    this.packs = learnerPacks(PACKS, i18n);
+    this.grammar = learnerGrammar(GRAMMAR, i18n.language);
+  }
+
+  async setLanguage(language: Language): Promise<boolean> {
+    const request = ++this.languageRequest;
+    try {
+      const i18n = await loadI18n(language);
+      return await this.enqueueWrite(async () => {
+        if (request !== this.languageRequest) return false;
+        if (this.i18n.language === language) return true;
+        // Keep the current language live until the preference has been saved.
+        await this.saveData({ ...this.data, settings: { ...this.data.settings, language } });
+        if (request !== this.languageRequest) {
+          await this.saveData(this.data);
+          return false;
+        }
+        this.data.settings.language = language;
+        this.speechRequest++;
+        window.speechSynthesis?.cancel();
+        this.applyLocale(i18n);
+        if (!this.commandsNeedReload) {
+          try {
+            this.registerCommands(true);
+          } catch {
+            this.commandRefreshFailed = true;
+          }
+        }
+        for (const { view } of this.app.workspace.getLeavesOfType(VIEW_TYPE)) {
+          (view as EnglishWordsView).refreshLanguage();
+        }
+        this.settingsTab?.refreshLanguage();
+        return true;
+      });
+    } catch {
+      return false;
+    }
+  }
+
   private async remindTraining(): Promise<void> {
     const now = new Date();
     const day = dayKey(now);
@@ -139,17 +208,17 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     if (words + grammar === 0) return;
     this.data.lastTrainingReminder = day;
     const parts = [
-      words ? `${words} ${plural(words, "слово", "слова", "слов")}` : "",
-      grammar ? `${grammar} ${plural(grammar, "тему", "темы", "тем")} грамматики` : "",
+      words ? this.i18n.plural("wordCount", words) : "",
+      grammar ? this.i18n.plural("grammarReminderCount", grammar) : "",
     ].filter(Boolean);
-    this.notice(`English Trainer: пора повторить ${parts.join(" и ")}.`);
+    this.notice(this.i18n.t("reminder", { items: this.i18n.list(parts) }));
     await this.saveNow();
   }
 
   onunload(): void {
     if (this.saveTimer !== null) {
       window.clearTimeout(this.saveTimer);
-      void this.saveData(this.data);
+      this.persist();
     }
   }
 
@@ -173,12 +242,13 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     return normalizePath(this.data.settings.studyFile);
   }
 
-  async ensureStudyFile(): Promise<TFile> {
-    const existing = this.app.vault.getAbstractFileByPath(this.studyPath());
+  async ensureStudyFile(i18n = this.i18n): Promise<TFile> {
+    const path = this.studyPath();
+    const existing = this.app.vault.getAbstractFileByPath(path);
     if (existing instanceof TFile) return existing;
-    const parent = this.studyPath().split("/").slice(0, -1).join("/");
+    const parent = path.split("/").slice(0, -1).join("/");
     if (parent && !this.app.vault.getAbstractFileByPath(parent)) await this.app.vault.createFolder(parent).catch(() => undefined);
-    return this.app.vault.create(this.studyPath(), `${TABLE_HEADER}\n`);
+    return this.app.vault.create(path, `${tableHeader(i18n)}\n`);
   }
 
   /** Opens the word table in a new tab, or switches to the tab where it is already open. */
@@ -247,12 +317,14 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
         // Not a course folder or a broken file: skip it.
       }
     }
-    return courses.sort((x, y) => x.title.localeCompare(y.title));
+    return courses.map((course) => learnerCourse(course, this.i18n))
+      .sort((x, y) => this.i18n.language === "ru" ? x.title.localeCompare(y.title) : this.i18n.collator.compare(x.title, y.title));
   }
 
   async readCourseUnit(courseId: string, unitId: string): Promise<CourseUnit | null> {
     try {
-      return JSON.parse(await this.app.vault.adapter.read(`${this.materialsDir()}/${courseId}/units/${unitId}.json`)) as CourseUnit;
+      const unit = JSON.parse(await this.app.vault.adapter.read(`${this.materialsDir()}/${courseId}/units/${unitId}.json`)) as CourseUnit;
+      return learnerCourseUnit(courseId, unit, this.i18n);
     } catch {
       return null;
     }
@@ -266,9 +338,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     const rows: StudyRow[] = [];
     const seen = new Set<string>();
     for (const path of this.sourcePaths()) {
-      const file = this.app.vault.getAbstractFileByPath(path);
-      if (!(file instanceof TFile)) continue;
-      for (const row of parseStudyTable(await this.app.vault.cachedRead(file))) {
+      for (const row of await this.readTable(path)) {
         const key = normalizeWord(row.word);
         if (seen.has(key)) continue;
         seen.add(key);
@@ -278,17 +348,21 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     return rows;
   }
 
+  /** The plugin's own word table follows the interface language. The user's tables are always shown as written. */
+  private async readTable(path: string): Promise<StudyRow[]> {
+    const file = this.app.vault.getAbstractFileByPath(path);
+    if (!(file instanceof TFile)) return [];
+    const rows = parseStudyTable(await this.app.vault.cachedRead(file));
+    return path === this.studyPath() ? learnerRows(rows, this.packs, this.i18n.language) : rows;
+  }
+
   async readTrainRows(): Promise<StudyRow[]> {
-    const read = async (path: string) => {
-      const file = this.app.vault.getAbstractFileByPath(path);
-      return file instanceof TFile ? parseStudyTable(await this.app.vault.cachedRead(file)) : [];
-    };
-    const rows = await read(this.studyPath());
+    const rows = await this.readTable(this.studyPath());
     const have = new Set(rows.map((r) => normalizeWord(r.word)));
     const sent = new Set(this.data.trainOwn);
     const answeredWrong = new Set(Object.values(this.data.seen).flat());
     for (const path of this.data.settings.tables.map((p) => normalizePath(p))) {
-      for (const row of await read(path)) {
+      for (const row of await this.readTable(path)) {
         const key = normalizeWord(row.word);
         // Sent to training; or, from before this rule, trained after a wrong test answer.
         // Words that training picked up on its own from the user's tables are left out.
@@ -315,9 +389,13 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     const packs: Pack[] = [];
     for (const path of this.data.settings.tables.map((p) => normalizePath(p))) {
       const file = this.app.vault.getAbstractFileByPath(path);
-      if (file instanceof TFile) packs.push(rowsToPack(path, parseStudyTable(await this.app.vault.cachedRead(file))));
+      if (file instanceof TFile) packs.push(rowsToPack(path, parseStudyTable(await this.app.vault.cachedRead(file)), this.i18n));
     }
     return packs.filter((p) => p.words.length > 0);
+  }
+
+  pickTable(onPick: (path: string) => void): void {
+    new TablePicker(this.app, this.i18n, this.sourcePaths(), (file) => onPick(file.path)).open();
   }
 
   /** All tables the plugin reads: the word table first, then the user's own. */
@@ -332,10 +410,11 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   async addToStudy(entry: WordEntry): Promise<"added" | "exists"> {
-    const file = await this.ensureStudyFile();
+    const i18n = this.i18n;
+    const file = await this.ensureStudyFile(i18n);
     let status = "exists" as "added" | "exists";
     await this.app.vault.process(file, (md) => {
-      const next = appendEntry(md, entry);
+      const next = appendEntry(md, entry, i18n);
       if (next === null) return md;
       status = "added";
       return next;
@@ -414,9 +493,10 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   speak(text: string, slow = false): void {
     const synth = window.speechSynthesis;
     if (!synth) {
-      new Notice("Озвучка недоступна на этом устройстве.");
+      new Notice(this.i18n.t("speechUnavailable"));
       return;
     }
+    const request = ++this.speechRequest;
     synth.cancel();
     const voices = synth.getVoices();
     // A voice is chosen but the list isn't loaded yet: wait for it (briefly) instead of the default voice.
@@ -426,7 +506,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
         if (done) return;
         done = true;
         synth.removeEventListener("voiceschanged", go);
-        this.say(synth, text, slow, synth.getVoices());
+        if (request === this.speechRequest) this.say(synth, text, slow, synth.getVoices());
       };
       synth.addEventListener("voiceschanged", go);
       window.setTimeout(go, 1000);
@@ -472,8 +552,14 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.listeners.forEach((cb) => cb());
   }
 
+  private enqueueWrite<T>(write: () => Promise<T>): Promise<T> {
+    const pending = this.writes.then(write);
+    this.writes = pending.then(() => undefined, () => undefined);
+    return pending;
+  }
+
   persist(): void {
-    void this.saveData(this.data);
+    void this.enqueueWrite(() => this.saveData(this.data));
   }
 
   /** Debounced save; also notifies open pages (e.g. Home) to refresh. */
@@ -481,7 +567,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     if (this.saveTimer !== null) window.clearTimeout(this.saveTimer);
     this.saveTimer = window.setTimeout(() => {
       this.saveTimer = null;
-      void this.saveData(this.data);
+      this.persist();
       this.emit();
     }, 400);
   }
@@ -489,7 +575,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async saveNow(): Promise<void> {
     if (this.saveTimer !== null) window.clearTimeout(this.saveTimer);
     this.saveTimer = null;
-    await this.saveData(this.data);
+    await this.enqueueWrite(() => this.saveData(this.data));
     this.emit();
   }
 
@@ -500,12 +586,14 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 class TablePicker extends FuzzySuggestModal<TFile> {
   private exclude: string[];
   private onPick: (file: TFile) => void;
+  private readonly i18n: typeof russian;
 
-  constructor(app: App, exclude: string[], onPick: (file: TFile) => void) {
+  constructor(app: App, i18n: typeof russian, exclude: string[], onPick: (file: TFile) => void) {
     super(app);
+    this.i18n = i18n;
     this.exclude = exclude;
     this.onPick = onPick;
-    this.setPlaceholder("Заметка с таблицей «Слово | Перевод | Объяснение | Пример | #»");
+    this.setPlaceholder(this.i18n.t("tablePicker"));
   }
 
   getItems(): TFile[] {
@@ -519,8 +607,8 @@ class TablePicker extends FuzzySuggestModal<TFile> {
   onChooseItem(file: TFile): void {
     void this.app.vault.cachedRead(file).then((md) => {
       const n = parseStudyTable(md).length;
-      if (n === 0) new Notice(`В «${file.basename}» не найдено таблицы слов. Нужна таблица с колонками Слово | Перевод | Объяснение | Пример | #.`);
-      else new Notice(`«${file.basename}»: ${n} слов добавлено в English Trainer.`);
+      if (n === 0) new Notice(this.i18n.t("tablePickerMissing", { file: file.basename }));
+      else new Notice(this.i18n.plural("tablePickerAdded", n, { file: file.basename }));
       if (n > 0) this.onPick(file);
     });
   }
@@ -533,151 +621,11 @@ class SettingsTab extends PluginSettingTab {
     this.plugin = plugin;
   }
 
-  /** System voices for English; their gender comes from known voice names. */
-  private voiceSetting(containerEl: HTMLElement): void {
-    const synth = window.speechSynthesis;
-    if (!synth) return;
-    const s = this.plugin.data.settings;
-    const voices = englishVoices(synth.getVoices());
-    const setting = new Setting(containerEl)
-      .setName("Голос")
-      .setDesc("Голоса английского, установленные на этом устройстве. Новые голоса можно скачать в настройках системы.");
-    if (!voices.length) {
-      // Voices load asynchronously the first time; show the list once they arrive.
-      synth.addEventListener("voiceschanged", () => this.display(), { once: true });
-      setting.setDesc("Голоса загружаются… Если список не появится, на устройстве нет английских голосов.");
-      return;
-    }
-    setting
-      .addDropdown((d) => {
-        d.addOption("", "Автоматически");
-        for (const v of voices) d.addOption(v.voiceURI, voiceLabel(v));
-        d.setValue(voices.some((v) => v.voiceURI === s.ttsVoice) ? (s.ttsVoice ?? "") : "");
-        d.onChange((v) => {
-          s.ttsVoice = v || undefined;
-          this.plugin.save();
-          this.plugin.speak("Hello! This is my voice.");
-        });
-      })
-      .addExtraButton((b) => b.setIcon("volume-2").setTooltip("Послушать").onClick(() => this.plugin.speak("Hello! This is my voice.")));
+  refreshLanguage(): void {
+    if (this.containerEl.isConnected) this.display();
   }
 
   display(): void {
-    const { containerEl } = this;
-    const s = this.plugin.data.settings;
-    containerEl.empty();
-
-    new Setting(containerEl).setName("Таблица слов").setHeading();
-    new Setting(containerEl)
-      .setName("Файл таблицы слов")
-      .setDesc("Путь к таблице слов в хранилище. Можно указать свою таблицу с колонками Слово | Перевод | Объяснение | Пример | #.")
-      .addText((t) => t.setValue(s.studyFile).onChange((v) => {
-        s.studyFile = v.trim() || DEFAULT_STUDY_FILE;
-        this.plugin.save();
-      }));
-
-    new Setting(containerEl)
-      .setName("Мои таблицы")
-      .setDesc("Ваши заметки с таблицей слов в том же формате. Плагин читает их напрямую: новые строки сразу попадают в тренировку и статистику. Новые слова из тестов записываются в таблицу слов.")
-      .addButton((b) => b.setButtonText("Добавить файл").onClick(() => {
-        new TablePicker(this.app, this.plugin.sourcePaths(), (file) => {
-          s.tables = [...s.tables, file.path];
-          this.plugin.save();
-          this.display();
-        }).open();
-      }));
-    for (const path of s.tables) {
-      const row = new Setting(containerEl)
-        .setName(path.split("/").pop()?.replace(/\.md$/, "") ?? path)
-        .setDesc(path)
-        .addExtraButton((b) => b.setIcon("x").setTooltip("Убрать из списка (файл не удаляется)").onClick(() => {
-          s.tables = s.tables.filter((p) => p !== path);
-          this.plugin.save();
-          this.display();
-        }));
-      row.settingEl.addClass("ew-table-setting");
-      // Braces matter: Obsidian's Setting has a then() method, so returning it from a promise
-      // callback makes the promise try to "await" it forever and freezes the app.
-      void this.plugin.countRows(path).then((n) => {
-        row.setDesc(n === null ? `${path} — файл не найден` : `${path} — ${n} слов`);
-      });
-    }
-
-    new Setting(containerEl).setName("Обучение").setHeading();
-    new Setting(containerEl)
-      .setName("Новых слов в день")
-      .setDesc("Сколько слов из таблицы слов впервые попадает в тренировку за день. 10–20 — оптимально.")
-      .addSlider((sl) => sl.setLimits(5, 50, 5).setValue(s.dailyNewLimit).setDynamicTooltip().onChange((v) => {
-        s.dailyNewLimit = v;
-        this.plugin.save();
-      }));
-    new Setting(containerEl)
-      .setName("Занятие: незнакомых слов")
-      .setDesc("Шаг «Новые слова» идёт, пока не найдётся столько слов, которых вы не знаете. Знакомые слова не считаются.")
-      .addDropdown((d) => {
-        for (const n of [5, 10, 15, 20]) d.addOption(String(n), String(n));
-        d.setValue(String(s.dailyFind)).onChange((v) => {
-          s.dailyFind = Number(v);
-          this.plugin.save();
-        });
-      });
-    new Setting(containerEl)
-      .setName("Занятие: новая тема грамматики")
-      .setDesc("Статья и практика по следующей теме. Через день — пройденное успевает закрепиться.")
-      .addDropdown((d) =>
-        d
-          .addOption("every2", "Через день")
-          .addOption("daily", "Каждый день")
-          .addOption("off", "Не добавлять")
-          .setValue(s.dailyGrammar)
-          .onChange((v) => {
-            s.dailyGrammar = v as typeof s.dailyGrammar;
-            this.plugin.save();
-          }),
-      );
-    new Setting(containerEl)
-      .setName("Напоминать о тренировке")
-      .setDesc("Раз в день при запуске Obsidian: сколько слов и тем грамматики пора повторить.")
-      .addToggle((t) => t.setValue(s.trainingReminder).onChange((v) => {
-        s.trainingReminder = v;
-        this.plugin.save();
-      }));
-    new Setting(containerEl)
-      .setName("Пауза после верного ответа")
-      .setDesc("В Learn New Words: через сколько миллисекунд показать следующее слово.")
-      .addSlider((sl) => sl.setLimits(400, 10000, 100).setValue(s.autoAdvanceMs).setDynamicTooltip().onChange((v) => {
-        s.autoAdvanceMs = v;
-        this.plugin.save();
-      }));
-    new Setting(containerEl)
-      .setName("Озвучка слов")
-      .setDesc("Кнопка произношения через голос системы, работает без интернета.")
-      .addToggle((t) => t.setValue(s.tts).onChange((v) => {
-        s.tts = v;
-        this.plugin.save();
-      }));
-    this.voiceSetting(containerEl);
-    new Setting(containerEl)
-      .setName("Скорость речи")
-      .addSlider((sl) => sl.setLimits(0.5, 1.3, 0.1).setValue(s.ttsRate).setDynamicTooltip().onChange((v) => {
-        s.ttsRate = v;
-        this.plugin.save();
-      }));
-
-    new Setting(containerEl).setName("Данные").setHeading();
-    new Setting(containerEl)
-      .setName("Сбросить прогресс")
-      .setDesc("Удаляет расписание повторений и статистику. Таблица слов не меняется.")
-      .addButton((b) => b.setWarning().setButtonText("Сбросить").onClick(async () => {
-        if (!window.confirm("Сбросить весь прогресс? Это нельзя отменить.")) return;
-        const d = this.plugin.data;
-        d.cards = {};
-        d.seen = {};
-        d.known = [];
-        d.days = {};
-        await this.plugin.saveNow();
-        new Notice("Прогресс сброшен.");
-      }));
-    containerEl.createEl("p", { cls: "setting-item-description", text: `Сегодня: ${dayKey()}. Данные хранятся только в этом хранилище.` });
+    renderSettings(this.containerEl, this.plugin);
   }
 }

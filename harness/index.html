@@ -41,6 +41,17 @@
   .view { height: calc(100vh - 47px); overflow: auto; }
   .study-dialog { width: min(900px, 90vw); max-height: 80vh; background: var(--background-primary); color: var(--text-normal); border: 1px solid var(--background-modifier-border); border-radius: 12px; }
   .study-md { white-space: pre-wrap; font-size: 11px; }
+  .ew-harness-settings { width: min(650px, 86vw); }
+  .ew-harness-settings .setting-item { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--background-modifier-border); }
+  .ew-harness-settings .setting-item-heading { font-weight: 700; }
+  .ew-harness-settings .setting-item-info { min-width: 0; }
+  .ew-harness-settings .setting-item-description { font-size: 13px; color: var(--text-muted); }
+  .ew-harness-settings input, .ew-harness-settings select { max-width: 100%; }
+  @media (max-width: 480px) {
+    .ew-harness-settings .setting-item { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; }
+    .ew-harness-settings .setting-item-control { display: flex; gap: 8px; min-width: 0; }
+    .ew-harness-settings .setting-item-control > select { min-width: 0; }
+  }
 </style>
 </head>
 <body class="theme-light">

@@ -1,8 +1,9 @@
+import { russian, type I18n } from "./i18n/index.ts";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { dayKey, today, type PluginData } from "./data.ts";
 import { dueTopics, REVIEW_TOPICS_PER_SESSION, type GrammarTopic } from "./grammar.ts";
 import { byLevels, LEVELS } from "./levels.ts";
-import { rowKey } from "./quiz.ts";
+import { canTrainRow, rowKey } from "./quiz.ts";
 import { isDue } from "./srs.ts";
 import { normalizeWord } from "./table.ts";
 import type { Pack, StudyRow } from "./types.ts";
@@ -93,7 +94,7 @@ export function dailyPlan(input: {
   let reviews = 0;
   let fresh = 0;
   for (const r of trainRows) {
-    if (r.translations.length === 0) continue;
+    if (!canTrainRow(r, data.settings.tts)) continue;
     const card = data.cards[rowKey(r)];
     if ((card?.reps ?? 0) === 0) fresh++;
     else if (isDue(card, now)) reviews++;
@@ -157,8 +158,8 @@ export function stepCount(plan: DailyPlan): number {
 }
 
 /** Where the lesson goes after `afterStep` (1 = reviews, 2 = new words); null when all is done. */
-export function nextStep(plan: DailyPlan, afterStep: number): { page: Page; intent: PageIntent; label: string; step: number } | null {
-  if (afterStep < 2 && !plan.wordsDone) return { page: "learn", intent: { daily: true }, label: "новые слова", step: 2 };
-  if (afterStep < 3 && plan.topic) return { page: "grammar", intent: { daily: true }, label: "грамматика", step: 3 };
+export function nextStep(plan: DailyPlan, afterStep: number, i18n: I18n = russian): { page: Page; intent: PageIntent; label: string; step: number } | null {
+  if (afterStep < 2 && !plan.wordsDone) return { page: "learn", intent: { daily: true }, label: i18n.t("nextNewWords"), step: 2 };
+  if (afterStep < 3 && plan.topic) return { page: "grammar", intent: { daily: true }, label: i18n.t("nextGrammar"), step: 3 };
   return null;
 }

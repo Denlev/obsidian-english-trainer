@@ -554,6 +554,7 @@
   flex-direction: column;
   align-items: center;
   gap: 4px;
+  min-width: 0;
   height: 100%;
 }
 
@@ -4024,4 +4025,41 @@ button.ew-term:focus-visible {
 .ew-mat-listen .ew-listen-play svg {
   width: 24px;
   height: 24px;
+}
+
+/* The selector shares the Home header on wide screens and gets its own row on phones. */
+.ew-home-header > .ew-language-button {
+  margin-inline-start: auto;
+  min-height: 36px;
+  flex-shrink: 0;
+}
+
+.ew-home-test-language {
+  display: flex;
+  justify-content: flex-end;
+  margin-block-end: 0.5rem;
+}
+
+.ew-language-options {
+  display: grid;
+  gap: 8px;
+}
+
+.ew-home-test-language .ew-language-button,
+.ew-language-options .ew-sheet-option {
+  min-height: 44px;
+}
+
+@media (max-width: 480px) {
+  .ew-home-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .ew-home-header > .ew-language-button {
+    grid-row: 2;
+    min-height: 44px;
+    justify-self: start;
+    margin-inline-start: 0;
+  }
 }

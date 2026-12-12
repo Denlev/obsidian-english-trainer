@@ -1,0 +1,176 @@
+import type { CourseExercise, CourseInfo, CourseUnit, RulePart } from "../course.ts";
+import type { Exercise, GrammarTopic } from "../grammar.ts";
+import { sensesFrom } from "../own.ts";
+import { normalizeWord, stripMd } from "../table.ts";
+import type { Pack, StudyRow, WordEntry } from "../types.ts";
+import type { I18n } from "./index.ts";
+import type { Language } from "./language.ts";
+
+const CYRILLIC = /\p{Script=Cyrillic}/u;
+const english = (value: string) => !CYRILLIC.test(value);
+
+const TOPIC_NAMES: Record<string, string> = {
+  animals: "Animals and pets",
+  art: "Art and creativity",
+  business: "Business and finance",
+  city: "Cities and transport",
+  clothes: "Clothes and appearance",
+  crime: "Crime and law",
+  documents: "Documents and public services",
+  education: "Education and exams",
+  emergency: "Emergencies and safety",
+  family: "Family and relationships",
+  feelings: "Feelings and personality",
+  food: "Food and cooking",
+  health: "Health and the body",
+  home: "Home and everyday life",
+  leisure: "Film, music and hobbies",
+  nature: "Nature and weather",
+  science: "Science and space",
+  shopping: "Shopping and money",
+  society: "News and society",
+  sport: "Sport and fitness",
+  talk: "Conversation",
+  tech: "Devices and the internet",
+  time: "Time and plans",
+  work: "Work and the office",
+};
+
+function packTitle(pack: Pack): string {
+  if (english(pack.title)) return pack.title;
+  const [, kind, name] = /^(core|more|phrasal|topic)-(.+)$/.exec(pack.id) ?? [];
+  const n = Number(name);
+  if (kind === "core") return `Top ${(n - 1) * 500 + 1}–${n * 500}`;
+  if (kind === "phrasal") return `Phrasal verbs ${(n - 1) * 50 + 1}–${n * 50}`;
+  if (kind === "more") return pack.title.replace(/^\p{Script=Cyrillic}+(?: \p{Script=Cyrillic}+)+/u, "More words");
+  if (kind === "topic") return TOPIC_NAMES[name] ?? name;
+  if (pack.id === "travel") return "Travel";
+  if (pack.id === "programming") return "Programming";
+  return "B1–B2 selection";
+}
+
+function englishSenses(entry: WordEntry): string[] {
+  return entry.senses.map((sense) => stripMd(sense.en)).filter((text) => text && english(text));
+}
+
+export function learnerPacks(packs: Pack[], i18n: I18n): Pack[] {
+  if (i18n.language === "ru") return packs;
+  return packs.map((pack) => ({
+    ...pack,
+    title: packTitle(pack),
+    description: english(pack.description) ? pack.description : "",
+    words: pack.words.map((entry) => ({
+      ...entry,
+      glossLanguage: "en",
+      translations: englishSenses(entry),
+      senses: entry.senses.map(({ en }) => ({ en, ru: "" })),
+      examples: entry.examples.map(({ en }) => ({ en, ru: "" })),
+    })),
+  }));
+}
+
+/** A matching note supplies its own meanings. Otherwise use usable English note or dictionary definitions. */
+export function learnerRows(rows: StudyRow[], packs: Pack[], language: Language): StudyRow[] {
+  if (language === "ru") return rows;
+  const requested = new Set(rows.filter((row) => (row.glossLanguage ?? "ru") !== language).map((row) => normalizeWord(row.word)));
+  const entries = new Map<string, WordEntry | null>();
+  for (const pack of packs) {
+    for (const entry of pack.words) {
+      const key = normalizeWord(entry.word);
+      if (!requested.has(key)) continue;
+      const previous = entries.get(key);
+      if (previous === undefined) entries.set(key, entry);
+      else if (previous && (
+        previous.pos !== entry.pos || previous.translations.length !== entry.translations.length
+        || previous.translations.some((definition, index) => definition !== entry.translations[index])
+      )) entries.set(key, null);
+    }
+  }
+  return rows.map((row) => {
+    if (row.glossLanguage === language || row.glossLanguage === "en") return row;
+    const entry = entries.get(normalizeWord(row.word));
+    const ownDefinitions = sensesFrom(row.explanation, row.glossLanguage).map(({ en }) => stripMd(en)).filter((text) => text && english(text));
+    const definitions = ownDefinitions.length ? ownDefinitions : entry?.translations ?? [];
+    const examples = row.examples.length ? row.examples.map(({ en }) => ({ en, ru: "" })) : entry?.examples ?? [];
+    return { ...row, glossLanguage: "en", translations: definitions, explanation: definitions, examples };
+  });
+}
+
+function englishExercise(exercise: Exercise): Exercise {
+  const base = { ...exercise, explain: "", ru: undefined };
+  if (base.type === "input" && base.hint && !english(base.hint)) {
+    // Some hints prescribe a tense, register or meaning. Dropping them would change the question.
+    return { ...base, hint: undefined, unavailable: true };
+  }
+  return base;
+}
+
+export function learnerGrammar(topics: GrammarTopic[], language: Language): GrammarTopic[] {
+  if (language === "ru") return topics;
+  return topics.map((topic) => ({
+    ...topic,
+    title: topic.titleEn,
+    summary: "",
+    article: "",
+    keyPoints: [],
+    exercises: topic.exercises.map(englishExercise),
+  }));
+}
+
+// Courses outside the bundled set are user-supplied and retain their original text.
+const BUILT_IN_COURSES = new Set(["classics", "phrases", "stories-a1-a2", "voa-news", "sample"]);
+
+export function isBundledCourse(id: string): boolean {
+  return BUILT_IN_COURSES.has(id);
+}
+
+export function learnerCourse(course: CourseInfo, i18n: I18n): CourseInfo {
+  if (i18n.language === "ru" || !isBundledCourse(course.id)) return course;
+  return {
+    ...course,
+    title: course.id === "phrases" ? "Phrases for every day" : course.id === "voa-news" ? "VOA Learning English" : course.title,
+    // The English subtitle of this course became its title above.
+    subtitle: course.id === "phrases" ? undefined : course.subtitle,
+    description: course.description && english(course.description) ? course.description : undefined,
+    sections: course.sections.map((section, index) => ({
+      ...section,
+      title: english(section.title) ? section.title : i18n.t("courseSection", { number: index + 1 }),
+      ru: undefined,
+      units: section.units.map((ref) => ({
+        ...ref,
+        title: english(ref.title) ? ref.title : i18n.t("courseUnit", { number: ref.number }),
+        ru: undefined,
+      })),
+    })),
+  };
+}
+
+function englishCourseExercise(ex: CourseExercise): CourseExercise {
+  const instruction = /\b(?:russian|russia)\b/i.test(ex.instruction) && /\b(?:translate|translation|match|equivalent)\b/i.test(ex.instruction);
+  const display = JSON.stringify({ text: ex.text, box: ex.box, items: ex.items });
+  // Keep the original item indexes and scores. A partial rewrite could change what is graded.
+  return { ...ex, ru: undefined, unavailable: instruction || !english(ex.instruction) || !english(display) };
+}
+
+export function learnerCourseUnit(courseId: string, unit: CourseUnit, i18n: I18n): CourseUnit {
+  if (i18n.language === "ru" || !isBundledCourse(courseId)) return unit;
+  return {
+    ...unit,
+    title: english(unit.title) ? unit.title : i18n.t("courseUnit", { number: unit.number }),
+    ru: undefined,
+    rules: unit.rules.map((rule) => ({
+      ...rule,
+      title: rule.title && english(rule.title) ? rule.title : undefined,
+      ru: undefined,
+      parts: rule.parts.flatMap<RulePart>((part) => {
+        if ("img" in part) return [{ ...part, alt: part.alt && english(part.alt) ? part.alt : undefined }];
+        if (english(part.md)) return [part];
+        // Keep whole English paragraphs, code and tables. A mixed table loses its structure if filtered by line.
+        const md = part.md.split(/\n\s*\n/).filter(english).join("\n\n");
+        return md.trim() ? [{ md }] : [];
+      }),
+    })).filter((rule) => rule.parts.length > 0),
+    glossary: unit.glossary?.map((entry) => ({ ...entry, ru: undefined })),
+    exercises: unit.exercises.map(englishCourseExercise),
+  };
+}
