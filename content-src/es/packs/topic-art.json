@@ -1,0 +1,1373 @@
+{
+  "pack": "topic-art",
+  "lang": "es",
+  "title": "Arte y creatividad",
+  "description": "Pintura, museos, teatro, fotografía, diseño y manualidades",
+  "words": [
+    {
+      "word": "artist",
+      "translations": [
+        "artista"
+      ],
+      "senses": [
+        "Persona que crea dibujos, esculturas u otras obras de arte."
+      ],
+      "examples": [
+        "El artista dibujó toda la escena de memoria.",
+        "El viernes puedes conocer a los artistas en la galería."
+      ]
+    },
+    {
+      "word": "artwork",
+      "translations": [
+        "obra de arte",
+        "arte gráfico"
+      ],
+      "senses": [
+        "Obra de arte o conjunto de imágenes y diseños creados para un proyecto."
+      ],
+      "examples": [
+        "Cada obra tiene una pequeña ficha al lado.",
+        "¿Quién hizo el arte gráfico de la portada del álbum?"
+      ]
+    },
+    {
+      "word": "painting",
+      "translations": [
+        "cuadro",
+        "pintura"
+      ],
+      "senses": [
+        "Imagen hecha con pintura.",
+        "Actividad de crear imágenes con pintura."
+      ],
+      "examples": [
+        "El cuadro muestra a una mujer leyendo junto a una ventana.",
+        "Empecé a pintar cuando me jubilé."
+      ]
+    },
+    {
+      "word": "portrait",
+      "translations": [
+        "retrato"
+      ],
+      "senses": [
+        "Pintura, dibujo o fotografía de una persona, especialmente de su cara."
+      ],
+      "examples": [
+        "Pintó un retrato de su abuela.",
+        "El fotógrafo usó luz natural para el retrato."
+      ]
+    },
+    {
+      "word": "landscape",
+      "translations": [
+        "paisaje"
+      ],
+      "senses": [
+        "Imagen o fotografía que muestra una vista amplia del terreno."
+      ],
+      "examples": [
+        "En el paisaje se ven unas colinas que se pierden en la niebla.",
+        "Pinta paisajes desde las colinas que dominan su pueblo."
+      ]
+    },
+    {
+      "word": "drawing",
+      "translations": [
+        "dibujo"
+      ],
+      "senses": [
+        "Imagen hecha con líneas y trazos, normalmente a lápiz o con tinta."
+      ],
+      "examples": [
+        "Enmarqué el dibujo que hizo mi hija de nuestro gato.",
+        "Este dibujo fue el punto de partida del mural."
+      ]
+    },
+    {
+      "word": "museum",
+      "translations": [
+        "museo"
+      ],
+      "senses": [
+        "Lugar que conserva objetos importantes y los muestra a sus visitantes."
+      ],
+      "examples": [
+        "Los viernes el museo cierra más tarde.",
+        "El museo de la zona tiene una sala llena de fotografías antiguas."
+      ]
+    },
+    {
+      "word": "gallery",
+      "translations": [
+        "galería",
+        "sala de exposiciones"
+      ],
+      "senses": [
+        "Sala o edificio donde se exponen obras de arte."
+      ],
+      "examples": [
+        "Abrieron una galería nueva al lado de la estación.",
+        "Gira a la izquierda para llegar a la sala de los dibujos."
+      ]
+    },
+    {
+      "word": "art show",
+      "translations": [
+        "exposición de arte",
+        "muestra de arte"
+      ],
+      "senses": [
+        "Evento al que la gente puede acudir para ver obras de arte."
+      ],
+      "examples": [
+        "En nuestro pueblo se organiza una exposición de arte cada verano.",
+        "En la exposición hay tres grabados suyos."
+      ]
+    },
+    {
+      "word": "theatre",
+      "translations": [
+        "teatro"
+      ],
+      "senses": [
+        "Edificio donde la gente ve obras de teatro y otros espectáculos en directo."
+      ],
+      "examples": [
+        "El teatro estaba lleno para la función del viernes.",
+        "Fuimos directamente al teatro después de cenar."
+      ]
+    },
+    {
+      "word": "performance",
+      "translations": [
+        "función",
+        "actuación",
+        "interpretación"
+      ],
+      "senses": [
+        "Evento en el que unas personas actúan, cantan o bailan para el público.",
+        "Manera de actuar, tocar o bailar de un artista."
+      ],
+      "examples": [
+        "Ya se agotaron las entradas para la función de la tarde.",
+        "Su interpretación en la escena final me hizo llorar."
+      ]
+    },
+    {
+      "word": "photographer",
+      "translations": [
+        "fotógrafo"
+      ],
+      "senses": [
+        "Persona que toma fotografías, especialmente como profesión o actividad artística."
+      ],
+      "examples": [
+        "El fotógrafo esperó hasta que se disipó la niebla.",
+        "Un fotógrafo de la zona tomó estas fotos del casco antiguo."
+      ]
+    },
+    {
+      "word": "canvas",
+      "translations": [
+        "lienzo",
+        "tela"
+      ],
+      "senses": [
+        "Tela resistente sobre la que se pinta, normalmente tensada sobre un marco de madera."
+      ],
+      "examples": [
+        "Para empezar, extendió una capa de azul muy diluida sobre el lienzo.",
+        "El lienzo es demasiado ancho para este marco."
+      ]
+    },
+    {
+      "word": "paintbrush",
+      "translations": [
+        "pincel"
+      ],
+      "senses": [
+        "Utensilio con cerdas que se usa para aplicar pintura sobre una superficie."
+      ],
+      "examples": [
+        "Usa un pincel pequeño para los ojos.",
+        "Enjuaga el pincel antes de cambiar de color."
+      ]
+    },
+    {
+      "word": "sketchbook",
+      "translations": [
+        "cuaderno de dibujo",
+        "cuaderno de bocetos"
+      ],
+      "senses": [
+        "Cuaderno de páginas en blanco que se usa para hacer dibujos rápidos."
+      ],
+      "examples": [
+        "Los fines de semana me llevo el cuaderno de dibujo al parque.",
+        "Su cuaderno de bocetos está lleno de dibujos de manos."
+      ]
+    },
+    {
+      "word": "still life",
+      "translations": [
+        "naturaleza muerta",
+        "bodegón"
+      ],
+      "senses": [
+        "Imagen de objetos colocados de cierta manera, como frutas o flores."
+      ],
+      "examples": [
+        "Pintamos una naturaleza muerta con manzanas y una jarra.",
+        "Ese bodegón se ve mejor con luz natural."
+      ]
+    },
+    {
+      "word": "self-portrait",
+      "translations": [
+        "autorretrato"
+      ],
+      "senses": [
+        "Imagen que un artista hace de sí mismo."
+      ],
+      "examples": [
+        "Usó un espejo para pintar su autorretrato.",
+        "Este autorretrato se hizo en el reverso de un sobre."
+      ]
+    },
+    {
+      "word": "mural",
+      "translations": [
+        "mural"
+      ],
+      "senses": [
+        "Obra de arte de gran tamaño hecha directamente sobre una pared."
+      ],
+      "examples": [
+        "Un grupo de voluntarios pintó un mural de colores junto al área de juegos.",
+        "El mural cuenta la historia del barrio."
+      ]
+    },
+    {
+      "word": "oil paint",
+      "translations": [
+        "pintura al óleo",
+        "óleo"
+      ],
+      "senses": [
+        "Pintura hecha con aceite que suele tardar bastante en secarse."
+      ],
+      "examples": [
+        "En el borde todavía hay pintura al óleo húmeda.",
+        "Usé óleo para conseguir esas sombras suaves."
+      ]
+    },
+    {
+      "word": "acrylic",
+      "translations": [
+        "pintura acrílica",
+        "acrílico"
+      ],
+      "senses": [
+        "Pintura de secado rápido que se puede mezclar con agua antes de que se seque."
+      ],
+      "examples": [
+        "Trabaja sobre todo con acrílico sobre madera.",
+        "El acrílico se secó antes de que pudiera difuminar los colores."
+      ]
+    },
+    {
+      "word": "palette",
+      "translations": [
+        "paleta",
+        "gama de colores"
+      ],
+      "senses": [
+        "Superficie plana donde el artista mezcla la pintura.",
+        "Conjunto de colores que se usan en una obra."
+      ],
+      "examples": [
+        "Mezclé el verde en una paleta pequeña de cerámica.",
+        "El diseñador eligió una paleta de azules y grises apagados."
+      ]
+    },
+    {
+      "word": "easel",
+      "translations": [
+        "caballete"
+      ],
+      "senses": [
+        "Soporte que mantiene vertical un cuadro mientras pintas o dibujas."
+      ],
+      "examples": [
+        "Colocó el caballete junto al río.",
+        "Hay un retrato a medio terminar en el caballete."
+      ]
+    },
+    {
+      "word": "outline",
+      "translations": [
+        "contorno",
+        "silueta"
+      ],
+      "senses": [
+        "Línea que marca la forma exterior de algo."
+      ],
+      "examples": [
+        "Traza el contorno suavemente antes de añadir detalles.",
+        "Alcancé a distinguir la silueta de un pájaro."
+      ]
+    },
+    {
+      "word": "abstract",
+      "translations": [
+        "abstracto"
+      ],
+      "senses": [
+        "Que usa formas y colores sin buscar representar las cosas de forma realista."
+      ],
+      "examples": [
+        "La galería tiene una sala entera de pintura abstracta.",
+        "Su obra más reciente es mucho más abstracta."
+      ]
+    },
+    {
+      "word": "sculpture",
+      "translations": [
+        "escultura"
+      ],
+      "senses": [
+        "Obra de arte tridimensional hecha con materiales como la piedra."
+      ],
+      "examples": [
+        "Hay una escultura de bronce a la entrada del museo.",
+        "Rodea la escultura para verla por detrás."
+      ]
+    },
+    {
+      "word": "shading",
+      "translations": [
+        "sombreado"
+      ],
+      "senses": [
+        "Trazos más oscuros que representan sombras o dan volumen a un dibujo."
+      ],
+      "examples": [
+        "El sombreado hace que la pelota parezca redonda.",
+        "Añade un poco de sombra debajo de la barbilla."
+      ]
+    },
+    {
+      "word": "brushstroke",
+      "translations": [
+        "pincelada"
+      ],
+      "senses": [
+        "Marca que deja el pincel al pasarlo una vez sobre una superficie."
+      ],
+      "examples": [
+        "Se distingue cada pincelada en la gruesa capa de pintura.",
+        "Una sola pincelada blanca sugiere una ola al romper."
+      ]
+    },
+    {
+      "word": "charcoal",
+      "translations": [
+        "carboncillo"
+      ],
+      "senses": [
+        "Material negro y blando hecho de madera quemada que se usa para dibujar."
+      ],
+      "examples": [
+        "Dibujé la cara con carboncillo.",
+        "El carboncillo me manchó los dedos mientras dibujaba."
+      ]
+    },
+    {
+      "word": "ink",
+      "translations": [
+        "tinta"
+      ],
+      "senses": [
+        "Líquido de color que se usa para escribir, imprimir o dibujar."
+      ],
+      "examples": [
+        "El artista dibujó las casas con tinta negra.",
+        "La tinta se corrió donde el papel estaba mojado."
+      ]
+    },
+    {
+      "word": "pastel",
+      "translations": [
+        "barra de pastel",
+        "pastel"
+      ],
+      "senses": [
+        "Barra blanda de color que se usa para dibujar."
+      ],
+      "examples": [
+        "Usé un pastel blanco para darles luz a las nubes.",
+        "Difuminó los colores pastel con los dedos."
+      ]
+    },
+    {
+      "word": "blend",
+      "translations": [
+        "difuminar",
+        "mezclar"
+      ],
+      "senses": [
+        "Mezclar los colores para que pasen suavemente de uno a otro sin que se note el límite."
+      ],
+      "examples": [
+        "Difumina los dos tonos de azul con un pincel limpio.",
+        "Cerca del horizonte, el rosa va dando paso al naranja."
+      ]
+    },
+    {
+      "word": "foreground",
+      "translations": [
+        "primer plano"
+      ],
+      "senses": [
+        "Parte de la imagen que parece estar más cerca de quien la mira."
+      ],
+      "examples": [
+        "Hay una bicicleta roja en primer plano.",
+        "Añade algo oscuro en primer plano para dar profundidad."
+      ]
+    },
+    {
+      "word": "background",
+      "translations": [
+        "fondo",
+        "segundo plano"
+      ],
+      "senses": [
+        "Parte de una imagen que está detrás de la persona o el objeto principal."
+      ],
+      "examples": [
+        "Dejé el fondo liso para que destacara la cara.",
+        "Al fondo de la foto se ven montañas."
+      ]
+    },
+    {
+      "word": "sculptor",
+      "translations": [
+        "escultor"
+      ],
+      "senses": [
+        "Artista que hace obras con materiales como piedra, metal o arcilla."
+      ],
+      "examples": [
+        "El escultor hizo un caballo con chatarra.",
+        "Visitamos a la escultora en su taller."
+      ]
+    },
+    {
+      "word": "carve",
+      "translations": [
+        "tallar",
+        "esculpir"
+      ],
+      "senses": [
+        "Crear una forma o un motivo quitando partes de la madera, la piedra u otro material."
+      ],
+      "examples": [
+        "Talló un pajarito en un trozo de madera.",
+        "El artista talló unas hojas en el borde de piedra."
+      ]
+    },
+    {
+      "word": "clay",
+      "translations": [
+        "arcilla"
+      ],
+      "senses": [
+        "Tierra blanda que se puede moldear y que se endurece al calentarla."
+      ],
+      "examples": [
+        "Aplana la arcilla con un rodillo antes de recortar las formas.",
+        "La arcilla se agrietó mientras el cuenco se secaba."
+      ]
+    },
+    {
+      "word": "ceramics",
+      "translations": [
+        "cerámica",
+        "piezas de cerámica"
+      ],
+      "senses": [
+        "Objetos hechos de arcilla u otros materiales parecidos que se endurecen con calor."
+      ],
+      "examples": [
+        "La tienda vende cerámica hecha por artistas locales.",
+        "Mis piezas de cerámica favoritas son los cuencos azules pequeños."
+      ]
+    },
+    {
+      "word": "glaze",
+      "translations": [
+        "esmalte cerámico",
+        "esmalte"
+      ],
+      "senses": [
+        "Capa que se aplica a los objetos de arcilla y se endurece con el calor."
+      ],
+      "examples": [
+        "Elegimos un esmalte verde oscuro para la taza.",
+        "El esmalte hizo que el cuenco fuera impermeable."
+      ]
+    },
+    {
+      "word": "collection",
+      "translations": [
+        "colección"
+      ],
+      "senses": [
+        "Conjunto de obras u objetos que reúne una persona o un museo."
+      ],
+      "examples": [
+        "El museo tiene una magnífica colección de grabados japoneses.",
+        "Hoy solo se expone una parte de la colección."
+      ]
+    },
+    {
+      "word": "curator",
+      "translations": [
+        "curador",
+        "comisario de exposición",
+        "conservador"
+      ],
+      "senses": [
+        "Persona que cuida la colección de un museo o prepara una exposición."
+      ],
+      "examples": [
+        "La curadora eligió estas fotografías para la primera sala.",
+        "Pregúntale al conservador cómo adquirió el museo el cuadro."
+      ]
+    },
+    {
+      "word": "exhibit",
+      "translations": [
+        "exponer",
+        "exhibir"
+      ],
+      "senses": [
+        "Mostrar un objeto o una obra de arte al público."
+      ],
+      "examples": [
+        "Expuso sus piezas de cerámica en el centro cultural de la zona.",
+        "La galería rara vez expone fotografías."
+      ]
+    },
+    {
+      "word": "masterpiece",
+      "translations": [
+        "obra maestra"
+      ],
+      "senses": [
+        "Obra de arte excepcional, a menudo el mayor logro de un artista."
+      ],
+      "examples": [
+        "Mucha gente considera que este cuadro es su obra maestra.",
+        "Vinimos desde tan lejos para ver una sola obra maestra."
+      ]
+    },
+    {
+      "word": "original",
+      "translations": [
+        "original"
+      ],
+      "senses": [
+        "Obra hecha por el propio artista, de la que pueden sacarse copias."
+      ],
+      "examples": [
+        "El original es demasiado frágil para trasladarlo.",
+        "En el original se ven mejor las pinceladas."
+      ]
+    },
+    {
+      "word": "reproduction",
+      "translations": [
+        "reproducción",
+        "copia"
+      ],
+      "senses": [
+        "Copia de una obra de arte, normalmente impresa o fotográfica."
+      ],
+      "examples": [
+        "En nuestro pasillo hay una reproducción del cuadro.",
+        "En esta reproducción los rojos se ven demasiado intensos."
+      ]
+    },
+    {
+      "word": "display",
+      "translations": [
+        "exponer",
+        "mostrar"
+      ],
+      "senses": [
+        "Colocar algo en un lugar donde la gente pueda verlo."
+      ],
+      "examples": [
+        "Expusimos los grabados a lo largo del pasillo.",
+        "El museo exhibe joyas en vitrinas."
+      ]
+    },
+    {
+      "word": "go on display",
+      "translations": [
+        "exponerse",
+        "ponerse en exhibición"
+      ],
+      "senses": [
+        "Colocarse en un lugar donde el público pueda ver algo."
+      ],
+      "examples": [
+        "Mañana se exponen sus primeros dibujos.",
+        "¿Se expondrá el cuadro restaurado este año?"
+      ]
+    },
+    {
+      "word": "on loan",
+      "translations": [
+        "en préstamo",
+        "prestado"
+      ],
+      "senses": [
+        "Cedido por un tiempo limitado, a menudo a un museo o galería."
+      ],
+      "examples": [
+        "Este retrato está en préstamo de un museo de Leeds.",
+        "En este momento tenemos dos esculturas en préstamo."
+      ]
+    },
+    {
+      "word": "frame",
+      "translations": [
+        "marco"
+      ],
+      "senses": [
+        "Borde que sostiene y protege un cuadro o una fotografía."
+      ],
+      "examples": [
+        "El marco dorado es más antiguo que el cuadro.",
+        "Compré un marco sencillo de madera para el grabado."
+      ]
+    },
+    {
+      "word": "installation",
+      "translations": [
+        "instalación artística",
+        "instalación"
+      ],
+      "senses": [
+        "Obra de arte dispuesta en un espacio, a menudo con objetos, sonido o luz."
+      ],
+      "examples": [
+        "Puedes caminar por dentro de la instalación de luces.",
+        "La instalación ocupa todo el vestíbulo del museo."
+      ]
+    },
+    {
+      "word": "art critic",
+      "translations": [
+        "crítico de arte"
+      ],
+      "senses": [
+        "Persona que comenta y valora obras de arte, normalmente por escrito o en algún medio."
+      ],
+      "examples": [
+        "Un crítico de arte comentó su exposición en el periódico local.",
+        "El crítico de arte elogió el uso del color del artista."
+      ]
+    },
+    {
+      "word": "admission fee",
+      "translations": [
+        "precio de la entrada",
+        "tarifa de entrada"
+      ],
+      "senses": [
+        "Cantidad que se paga para entrar a un lugar o evento."
+      ],
+      "examples": [
+        "¿El acceso al jardín de esculturas está incluido en el precio de la entrada?",
+        "Los domingos la entrada al museo es gratuita."
+      ]
+    },
+    {
+      "word": "guided tour",
+      "translations": [
+        "visita guiada"
+      ],
+      "senses": [
+        "Visita en la que una persona te muestra el lugar y te explica lo que ves."
+      ],
+      "examples": [
+        "Hicimos una visita guiada por el teatro.",
+        "La visita guiada empieza junto al punto de información."
+      ]
+    },
+    {
+      "word": "opening night",
+      "translations": [
+        "noche del estreno",
+        "estreno"
+      ],
+      "senses": [
+        "Primera noche en que se presenta una obra o un espectáculo ante el público."
+      ],
+      "examples": [
+        "Conseguimos asientos cerca del escenario para el estreno.",
+        "Los actores estaban nerviosos antes de la noche del estreno."
+      ]
+    },
+    {
+      "word": "lead role",
+      "translations": [
+        "papel principal",
+        "papel protagonista"
+      ],
+      "senses": [
+        "Uno de los papeles más importantes de una obra o película."
+      ],
+      "examples": [
+        "Nina consiguió el papel principal en la obra de la escuela.",
+        "¿Quién hizo el papel principal en el montaje original?"
+      ]
+    },
+    {
+      "word": "rehearse",
+      "translations": [
+        "ensayar"
+      ],
+      "senses": [
+        "Practicar una parte o la totalidad de un espectáculo antes de presentarlo al público."
+      ],
+      "examples": [
+        "Tenemos que ensayar otra vez la escena final.",
+        "Ensayaron en el piso de arriba mientras pintaban el escenario."
+      ]
+    },
+    {
+      "word": "script",
+      "translations": [
+        "guion",
+        "texto de la obra"
+      ],
+      "senses": [
+        "Texto con los diálogos y las indicaciones de una obra o película."
+      ],
+      "examples": [
+        "¿Puedes traer dos copias del guion mañana?",
+        "Los actores tacharon una frase del guion."
+      ]
+    },
+    {
+      "word": "playwright",
+      "translations": [
+        "dramaturgo"
+      ],
+      "senses": [
+        "Persona que escribe obras de teatro."
+      ],
+      "examples": [
+        "El dramaturgo respondió a las preguntas después de la función.",
+        "Un dramaturgo de la zona escribió la comedia que estamos ensayando."
+      ]
+    },
+    {
+      "word": "monologue",
+      "translations": [
+        "monólogo"
+      ],
+      "senses": [
+        "Discurso largo que pronuncia una sola persona, especialmente en una obra de teatro."
+      ],
+      "examples": [
+        "Eligió un monólogo divertido para la audición.",
+        "La obra termina con un monólogo sobre su infancia."
+      ]
+    },
+    {
+      "word": "costume",
+      "translations": [
+        "vestuario",
+        "traje de escena"
+      ],
+      "senses": [
+        "Ropa que lleva un artista para representar a un personaje."
+      ],
+      "examples": [
+        "Solo tengo un minuto para cambiarme de vestuario.",
+        "En el museo está el traje original de la obra."
+      ]
+    },
+    {
+      "word": "prop",
+      "translations": [
+        "objeto de utilería",
+        "accesorio de escena"
+      ],
+      "senses": [
+        "Objeto que usan los actores en una obra de teatro o película."
+      ],
+      "examples": [
+        "El teléfono era un objeto de utilería y no funcionaba de verdad.",
+        "Tenemos toda la utilería en una mesa detrás del escenario."
+      ]
+    },
+    {
+      "word": "scenery",
+      "translations": [
+        "decorado",
+        "escenografía"
+      ],
+      "senses": [
+        "Elementos pintados o construidos en el escenario que representan el lugar de la acción."
+      ],
+      "examples": [
+        "El decorado pasa de una cocina a un jardín.",
+        "Unos voluntarios construyeron el decorado con puertas viejas."
+      ]
+    },
+    {
+      "word": "backstage",
+      "translations": [
+        "entre bastidores",
+        "detrás del escenario"
+      ],
+      "senses": [
+        "En la zona detrás del escenario donde se preparan los artistas, o en dirección a ella."
+      ],
+      "examples": [
+        "Esperamos entre bastidores hasta que nos dieron la señal.",
+        "Después del espectáculo, fuimos detrás del escenario a conocer a los actores."
+      ]
+    },
+    {
+      "word": "applaud",
+      "translations": [
+        "aplaudir"
+      ],
+      "senses": [
+        "Dar palmadas para mostrar que te gustó una actuación."
+      ],
+      "examples": [
+        "El público aplaudió cuando los bailarines salieron del escenario.",
+        "Todos se pusieron de pie para aplaudir al joven pianista."
+      ]
+    },
+    {
+      "word": "matinee",
+      "translations": [
+        "función de tarde",
+        "sesión de tarde"
+      ],
+      "senses": [
+        "Función teatral o proyección de cine que tiene lugar por la tarde."
+      ],
+      "examples": [
+        "Reservamos para la función del sábado por la tarde para que pudieran venir los niños.",
+        "La función termina justo antes de las cinco."
+      ]
+    },
+    {
+      "word": "interval",
+      "translations": [
+        "entreacto",
+        "intermedio"
+      ],
+      "senses": [
+        "Pausa breve entre partes de un espectáculo en directo."
+      ],
+      "examples": [
+        "Compramos un programa durante el intermedio.",
+        "¿Hay un entreacto en esta obra?"
+      ]
+    },
+    {
+      "word": "spotlight",
+      "translations": [
+        "foco",
+        "haz de luz"
+      ],
+      "senses": [
+        "Luz intensa que ilumina una zona pequeña, normalmente en un escenario."
+      ],
+      "examples": [
+        "Un solo foco la siguió mientras cruzaba el escenario.",
+        "Los actores salieron del haz de luz."
+      ]
+    },
+    {
+      "word": "dress rehearsal",
+      "translations": [
+        "ensayo general"
+      ],
+      "senses": [
+        "Ensayo con el vestuario y el equipo que se usarán en el espectáculo."
+      ],
+      "examples": [
+        "En el ensayo general salió a la luz un problema con la iluminación.",
+        "Invitamos a unos amigos al ensayo general."
+      ]
+    },
+    {
+      "word": "take a bow",
+      "translations": [
+        "inclinarse ante el público",
+        "salir a saludar"
+      ],
+      "senses": [
+        "Inclinarse hacia delante al terminar una actuación para dar las gracias al público."
+      ],
+      "examples": [
+        "Toda la compañía volvió al escenario para saludar.",
+        "Sal a saludar con los bailarines."
+      ]
+    },
+    {
+      "word": "lens",
+      "translations": [
+        "objetivo",
+        "lente"
+      ],
+      "senses": [
+        "Parte de la cámara que dirige la luz para formar una imagen."
+      ],
+      "examples": [
+        "Necesito un objetivo más angular para esta habitación.",
+        "Limpia el objetivo antes de tomar otra foto."
+      ]
+    },
+    {
+      "word": "focus",
+      "translations": [
+        "enfocar"
+      ],
+      "senses": [
+        "Ajustar una cámara para que la parte que te interesa se vea nítida."
+      ],
+      "examples": [
+        "Enfoca los ojos cuando hagas un retrato.",
+        "La cámara enfocó la cerca que había detrás del pájaro."
+      ]
+    },
+    {
+      "word": "tripod",
+      "translations": [
+        "trípode"
+      ],
+      "senses": [
+        "Soporte de tres patas que mantiene la cámara quieta."
+      ],
+      "examples": [
+        "Puse el trípode sobre una roca plana.",
+        "Necesitarás un trípode para fotografiar las estrellas."
+      ]
+    },
+    {
+      "word": "flash",
+      "translations": [
+        "flash",
+        "destello"
+      ],
+      "senses": [
+        "Luz breve e intensa que se usa al tomar una foto."
+      ],
+      "examples": [
+        "Apaga el flash en la galería, por favor.",
+        "El flash se reflejó en la ventana y arruinó la foto."
+      ]
+    },
+    {
+      "word": "exposure",
+      "translations": [
+        "exposición"
+      ],
+      "senses": [
+        "Cantidad de luz que llega al sensor o a la película al tomar una foto."
+      ],
+      "examples": [
+        "Con una exposición más larga, el agua de la cascada quedó sedosa.",
+        "Comprueba la exposición antes de fotografiar el vestido blanco."
+      ]
+    },
+    {
+      "word": "shutter",
+      "translations": [
+        "obturador"
+      ],
+      "senses": [
+        "Parte de la cámara que controla durante cuánto tiempo llega luz al sensor o a la película."
+      ],
+      "examples": [
+        "Oí el clic del obturador justo cuando sonrió.",
+        "El obturador quedó abierto durante varios segundos."
+      ]
+    },
+    {
+      "word": "compose",
+      "translations": [
+        "componer",
+        "componer el encuadre"
+      ],
+      "senses": [
+        "Decidir dónde irá cada elemento de una imagen."
+      ],
+      "examples": [
+        "Compuse la toma con el puente a la izquierda.",
+        "Tómate un momento para componer la imagen antes de tomar la foto."
+      ]
+    },
+    {
+      "word": "crop",
+      "translations": [
+        "recortar",
+        "reencuadrar"
+      ],
+      "senses": [
+        "Quitar los bordes de una imagen para cambiar su tamaño o composición."
+      ],
+      "examples": [
+        "Recorté la foto para quitar el espacio vacío del cielo.",
+        "¿Puedes recortar un poco más la imagen?"
+      ]
+    },
+    {
+      "word": "take a photo",
+      "translations": [
+        "tomar una foto",
+        "hacer una foto",
+        "fotografiar"
+      ],
+      "senses": [
+        "Usar una cámara para captar una imagen."
+      ],
+      "examples": [
+        "¿Puedo tomar una foto de este cuadro?",
+        "Tomemos una foto mientras la luz siga siendo suave."
+      ]
+    },
+    {
+      "word": "out of focus",
+      "translations": [
+        "desenfocado",
+        "fuera de foco"
+      ],
+      "senses": [
+        "Que se ve borroso porque la cámara o el objetivo no lo enfocan."
+      ],
+      "examples": [
+        "Su cara está un poco desenfocada en esta toma.",
+        "Dejé los árboles fuera de foco a propósito."
+      ]
+    },
+    {
+      "word": "close-up",
+      "translations": [
+        "primer plano",
+        "toma de cerca"
+      ],
+      "senses": [
+        "Foto o plano que muestra a una persona o un objeto muy de cerca."
+      ],
+      "examples": [
+        "Hice una foto de cerca de la pintura agrietada.",
+        "La película empieza con un primer plano de sus manos."
+      ]
+    },
+    {
+      "word": "snapshot",
+      "translations": [
+        "foto espontánea",
+        "instantánea"
+      ],
+      "senses": [
+        "Foto informal que se toma deprisa, sin prepararla mucho."
+      ],
+      "examples": [
+        "Encontré una foto espontánea de mis padres en la costa.",
+        "El artista convirtió una foto de las vacaciones en un cuadro de gran formato."
+      ]
+    },
+    {
+      "word": "silhouette",
+      "translations": [
+        "silueta"
+      ],
+      "senses": [
+        "Forma oscura que se ve sobre un fondo más claro, con pocos detalles visibles."
+      ],
+      "examples": [
+        "En la foto se ve su silueta contra el cielo del atardecer.",
+        "Recortamos siluetas en hojas de papel negro."
+      ]
+    },
+    {
+      "word": "design",
+      "translations": [
+        "diseñar",
+        "proyectar"
+      ],
+      "senses": [
+        "Planear el aspecto o el funcionamiento de algo antes de hacerlo."
+      ],
+      "examples": [
+        "Ella diseñó los carteles de nuestra feria de arte.",
+        "¿Podrías diseñar una portada para mi cuaderno de dibujo?"
+      ]
+    },
+    {
+      "word": "layout",
+      "translations": [
+        "disposición",
+        "maquetación",
+        "composición"
+      ],
+      "senses": [
+        "Manera de distribuir los elementos de una página, una imagen o un espacio."
+      ],
+      "examples": [
+        "La nueva maquetación deja más espacio para las fotos.",
+        "Moví el título para equilibrar la composición."
+      ]
+    },
+    {
+      "word": "pattern",
+      "translations": [
+        "motivo",
+        "estampado",
+        "patrón"
+      ],
+      "senses": [
+        "Combinación de líneas, formas o colores que suele repetirse."
+      ],
+      "examples": [
+        "Ella estampó un motivo de hojas en la tela.",
+        "El estampado del papel pintado está hecho de pajaritos."
+      ]
+    },
+    {
+      "word": "texture",
+      "translations": [
+        "textura"
+      ],
+      "senses": [
+        "Aspecto de una superficie o sensación que da al tocarla, como aspereza o suavidad."
+      ],
+      "examples": [
+        "El papel rugoso le da más textura al dibujo.",
+        "Usé pintura espesa para crear la textura de la corteza de un árbol."
+      ]
+    },
+    {
+      "word": "symmetry",
+      "translations": [
+        "simetría"
+      ],
+      "senses": [
+        "Equilibrio entre lados opuestos que coinciden o parecen reflejos entre sí."
+      ],
+      "examples": [
+        "Me llamó la atención la simetría de la entrada.",
+        "Rompió la simetría al mover una de las figuras hacia abajo."
+      ]
+    },
+    {
+      "word": "contrast",
+      "translations": [
+        "contraste"
+      ],
+      "senses": [
+        "Diferencia marcada entre colores, tonos o formas que se colocan juntos."
+      ],
+      "examples": [
+        "Aumenta el contraste para oscurecer las sombras.",
+        "Las sillas naranjas contrastan con las paredes azules."
+      ]
+    },
+    {
+      "word": "logo",
+      "translations": [
+        "logo",
+        "logotipo"
+      ],
+      "senses": [
+        "Símbolo o diseño que ayuda a reconocer una empresa u organización."
+      ],
+      "examples": [
+        "El logotipo debe leerse con facilidad incluso en tamaño pequeño.",
+        "Probamos tres colores para el logo del festival."
+      ]
+    },
+    {
+      "word": "illustration",
+      "translations": [
+        "ilustración",
+        "dibujo"
+      ],
+      "senses": [
+        "Imagen que acompaña a una historia o ayuda a explicar algo."
+      ],
+      "examples": [
+        "El libro empieza con una ilustración a página completa.",
+        "Cada ilustración muestra una parte distinta del castillo."
+      ]
+    },
+    {
+      "word": "illustrate",
+      "translations": [
+        "ilustrar"
+      ],
+      "senses": [
+        "Crear o añadir imágenes para un libro, un artículo u otro texto."
+      ],
+      "examples": [
+        "Mi hermana ilustró un libro sobre aves de jardín.",
+        "¿Te gustaría ilustrar el artículo de portada?"
+      ]
+    },
+    {
+      "word": "collage",
+      "translations": [
+        "collage"
+      ],
+      "senses": [
+        "Imagen hecha pegando trozos de papel, fotos o tela."
+      ],
+      "examples": [
+        "Hicimos un collage con mapas y entradas viejas.",
+        "En el collage hay una foto de la casa donde pasó su infancia."
+      ]
+    },
+    {
+      "word": "craft",
+      "translations": [
+        "artesanía",
+        "manualidad",
+        "oficio artesanal"
+      ],
+      "senses": [
+        "Actividad que requiere habilidad para hacer cosas a mano."
+      ],
+      "examples": [
+        "Tejer cestas es una artesanía que puedes aprender en casa.",
+        "En la feria hay una carpa dedicada a los oficios artesanales tradicionales."
+      ]
+    },
+    {
+      "word": "handmade",
+      "translations": [
+        "hecho a mano"
+      ],
+      "senses": [
+        "Elaborado a mano, a menudo como una pieza individual."
+      ],
+      "examples": [
+        "Compré un cuenco hecho a mano en el mercado.",
+        "Cada tarjeta hecha a mano de la tienda es un poco distinta."
+      ]
+    },
+    {
+      "word": "make by hand",
+      "translations": [
+        "hacer a mano",
+        "elaborar a mano"
+      ],
+      "senses": [
+        "Crear algo con las manos y herramientas sencillas."
+      ],
+      "examples": [
+        "Estos cuencos son sorprendentemente fáciles de hacer a mano.",
+        "Hacer flores de papel a mano es divertido."
+      ]
+    },
+    {
+      "word": "knit",
+      "translations": [
+        "tejer",
+        "tejer con agujas"
+      ],
+      "senses": [
+        "Hacer tela o ropa enlazando puntos de hilo con agujas."
+      ],
+      "examples": [
+        "Mi tía me tejió una bufanda abrigada.",
+        "Puedo tejer un gorro en un fin de semana."
+      ]
+    },
+    {
+      "word": "quilt",
+      "translations": [
+        "colcha acolchada",
+        "colcha de retazos"
+      ],
+      "senses": [
+        "Cubierta abrigada hecha con varias capas de tela cosidas entre sí."
+      ],
+      "examples": [
+        "Hicimos una colcha con cuadrados de tela de camisas viejas.",
+        "La colcha tiene un motivo de estrellas azules y blancas."
+      ]
+    },
+    {
+      "word": "sewing machine",
+      "translations": [
+        "máquina de coser"
+      ],
+      "senses": [
+        "Máquina que mueve una aguja con hilo para unir trozos de tela."
+      ],
+      "examples": [
+        "¿Puedes enseñarme a enhebrar esta máquina de coser?",
+        "Usé una máquina de coser para terminar el bolso."
+      ]
+    },
+    {
+      "word": "stitch",
+      "translations": [
+        "puntada",
+        "punto"
+      ],
+      "senses": [
+        "Cada pasada del hilo por la tela o cada lazada al tejer."
+      ],
+      "examples": [
+        "Da puntadas pequeñas alrededor del borde del parche.",
+        "Se me escapó un punto a mitad de la hilera."
+      ]
+    },
+    {
+      "word": "embroidery",
+      "translations": [
+        "bordado"
+      ],
+      "senses": [
+        "Arte de decorar una tela con motivos cosidos con hilo, o el adorno que se obtiene así."
+      ],
+      "examples": [
+        "Le añadió un bordado azul al cuello.",
+        "Aprendí a bordar con mi abuela."
+      ]
+    },
+    {
+      "word": "yarn",
+      "translations": [
+        "hilo para tejer",
+        "hilado"
+      ],
+      "senses": [
+        "Hilo de fibras como la lana o el algodón que se usa para tejer."
+      ],
+      "examples": [
+        "Con un ovillo me alcanzó para hacer el gorro.",
+        "Elegí un hilo suave de algodón para la manta."
+      ]
+    }
+  ]
+}

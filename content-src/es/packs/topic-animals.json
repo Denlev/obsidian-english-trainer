@@ -1,0 +1,1354 @@
+{
+  "pack": "topic-animals",
+  "lang": "es",
+  "title": "Animales y mascotas",
+  "description": "Animales domésticos y salvajes, aves, insectos y cuidados de las mascotas",
+  "words": [
+    {
+      "word": "pet",
+      "translations": [
+        "mascota"
+      ],
+      "senses": [
+        "Animal que tienes en casa para que te haga compañía."
+      ],
+      "examples": [
+        "El dueño del piso nos deja tener una mascota pequeña.",
+        "¿Qué mascota sería adecuada para una familia con niños pequeños?"
+      ]
+    },
+    {
+      "word": "puppy",
+      "translations": [
+        "cachorro"
+      ],
+      "senses": [
+        "Cría de perro."
+      ],
+      "examples": [
+        "El cachorro se quedó dormido junto a mis pantuflas.",
+        "Su nuevo cachorro mordisquea todo lo que tiene a su alcance."
+      ]
+    },
+    {
+      "word": "kitten",
+      "translations": [
+        "gatito"
+      ],
+      "senses": [
+        "Cría de gato."
+      ],
+      "examples": [
+        "Había un gatito escondido detrás de la lavadora.",
+        "Los dos gatitos perseguían el mismo trozo de cuerda."
+      ]
+    },
+    {
+      "word": "breed",
+      "translations": [
+        "raza"
+      ],
+      "senses": [
+        "Tipo de animal con rasgos que se transmiten de padres a crías."
+      ],
+      "examples": [
+        "Esta raza necesita mucho ejercicio.",
+        "¿De qué raza es el poni que está en el rincón?"
+      ]
+    },
+    {
+      "word": "leash",
+      "translations": [
+        "correa"
+      ],
+      "senses": [
+        "Tira larga que sirve para controlar a un animal durante un paseo."
+      ],
+      "examples": [
+        "Lleva a tu perro con correa cuando esté cerca de las ovejas.",
+        "El cachorro agarró su correa y corrió hacia la puerta."
+      ]
+    },
+    {
+      "word": "collar",
+      "translations": [
+        "collar"
+      ],
+      "senses": [
+        "Banda que se coloca alrededor del cuello de un animal."
+      ],
+      "examples": [
+        "Nuestro número de teléfono está en el collar del perro.",
+        "La gata volvió a casa sin collar."
+      ]
+    },
+    {
+      "word": "vet",
+      "translations": [
+        "veterinario"
+      ],
+      "senses": [
+        "Persona capacitada para atender a animales enfermos o heridos."
+      ],
+      "examples": [
+        "El veterinario examinó el bulto detrás de la oreja de mi conejo.",
+        "Nuestro gato odia ir al veterinario."
+      ]
+    },
+    {
+      "word": "whisker",
+      "translations": [
+        "bigote",
+        "vibrisa"
+      ],
+      "senses": [
+        "Cada uno de los pelos largos alrededor de la nariz o la boca de un animal."
+      ],
+      "examples": [
+        "El gatito tenía una gota de leche en un bigote.",
+        "A la foca le temblaron los bigotes al levantar la cabeza."
+      ]
+    },
+    {
+      "word": "snout",
+      "translations": [
+        "hocico"
+      ],
+      "senses": [
+        "Parte de la cara de un animal que sobresale en torno a la nariz."
+      ],
+      "examples": [
+        "El cerdo metió el hocico bajo la paja.",
+        "Un hocico húmedo asomó por el hueco de la verja."
+      ]
+    },
+    {
+      "word": "tail",
+      "translations": [
+        "cola"
+      ],
+      "senses": [
+        "Parte del cuerpo de un animal que se extiende hacia atrás."
+      ],
+      "examples": [
+        "El zorro se envolvió las patas con la cola.",
+        "Mi gato levanta la cola bien recta cuando llego a casa."
+      ]
+    },
+    {
+      "word": "hoof",
+      "translations": [
+        "pezuña",
+        "casco"
+      ],
+      "senses": [
+        "Parte dura que recubre el extremo de la pata de un caballo o de un animal similar."
+      ],
+      "examples": [
+        "El caballo tenía una piedra atascada en uno de los cascos delanteros.",
+        "Una pezuña resbaló sobre el pavimento mojado."
+      ]
+    },
+    {
+      "word": "fang",
+      "translations": [
+        "colmillo"
+      ],
+      "senses": [
+        "Diente largo y afilado de un animal."
+      ],
+      "examples": [
+        "El veterinario encontró una grieta en un colmillo.",
+        "Al abrir la boca, a la serpiente se le vieron los colmillos."
+      ]
+    },
+    {
+      "word": "antler",
+      "translations": [
+        "asta",
+        "cuerno de ciervo"
+      ],
+      "senses": [
+        "Cada una de las estructuras duras y ramificadas que crecen en la cabeza de un ciervo."
+      ],
+      "examples": [
+        "Encontramos un asta de ciervo junto al sendero.",
+        "El ciervo frotó las astas contra un árbol."
+      ]
+    },
+    {
+      "word": "wing",
+      "translations": [
+        "ala"
+      ],
+      "senses": [
+        "Parte del cuerpo que las aves y muchos insectos usan para volar."
+      ],
+      "examples": [
+        "La paloma no podía volar porque tenía un ala herida.",
+        "Un cisne estiró las alas al sol."
+      ]
+    },
+    {
+      "word": "cage",
+      "translations": [
+        "jaula"
+      ],
+      "senses": [
+        "Recinto con barrotes o malla de alambre para mantener a un animal dentro."
+      ],
+      "examples": [
+        "El loro trepó hasta lo más alto de la jaula.",
+        "Esta jaula es demasiado pequeña para dos conejillos de Indias."
+      ]
+    },
+    {
+      "word": "litter tray",
+      "translations": [
+        "caja de arena",
+        "arenero para gatos"
+      ],
+      "senses": [
+        "Recipiente poco profundo donde un gato hace sus necesidades dentro de casa."
+      ],
+      "examples": [
+        "¿Puedes limpiar la caja de arena antes de cenar?",
+        "El gatito está aprendiendo a usar el arenero."
+      ]
+    },
+    {
+      "word": "guinea pig",
+      "translations": [
+        "conejillo de Indias",
+        "cobaya"
+      ],
+      "senses": [
+        "Animal pequeño de cuerpo redondeado que se suele tener como mascota."
+      ],
+      "examples": [
+        "Mi conejillo de Indias chilla cada vez que abro el refrigerador.",
+        "Los conejillos de Indias pasaron la tarde mordisqueando heno."
+      ]
+    },
+    {
+      "word": "hamster",
+      "translations": [
+        "hámster"
+      ],
+      "senses": [
+        "Animal pequeño que lleva comida dentro de las mejillas."
+      ],
+      "examples": [
+        "El hámster se llenó las mejillas de semillas de girasol.",
+        "Mi hámster corre en su rueda después de que oscurece."
+      ]
+    },
+    {
+      "word": "rabbit",
+      "translations": [
+        "conejo"
+      ],
+      "senses": [
+        "Animal pequeño de orejas largas y patas traseras fuertes."
+      ],
+      "examples": [
+        "Un conejo salvaje cruzó el jardín a toda prisa.",
+        "A nuestro conejo le gusta sentarse dentro de una caja de cartón."
+      ]
+    },
+    {
+      "word": "parrot",
+      "translations": [
+        "loro"
+      ],
+      "senses": [
+        "Ave de pico curvo que suele ser capaz de imitar sonidos."
+      ],
+      "examples": [
+        "Su loro sabe imitar el sonido del timbre.",
+        "Un loro verde se posó en la barandilla del balcón."
+      ]
+    },
+    {
+      "word": "stray",
+      "translations": [
+        "callejero",
+        "sin hogar"
+      ],
+      "senses": [
+        "Que vive en la calle, sin hogar ni nadie que lo cuide."
+      ],
+      "examples": [
+        "Un gato callejero duerme debajo del banco del jardín.",
+        "El refugio acogió a tres perros callejeros la semana pasada."
+      ]
+    },
+    {
+      "word": "tame",
+      "translations": [
+        "manso",
+        "domesticado"
+      ],
+      "senses": [
+        "Acostumbrado a las personas y dispuesto a dejar que se acerquen."
+      ],
+      "examples": [
+        "El poni es tan manso que los niños pueden cepillarlo.",
+        "El cuervo manso le quitó una nuez de la mano."
+      ]
+    },
+    {
+      "word": "pet food",
+      "translations": [
+        "comida para mascotas",
+        "alimento para mascotas"
+      ],
+      "senses": [
+        "Comida preparada para animales que viven con personas en casa."
+      ],
+      "examples": [
+        "La tienda entrega comida para mascotas todos los viernes.",
+        "Guarda la comida de las mascotas en un recipiente hermético, por favor."
+      ]
+    },
+    {
+      "word": "walk the dog",
+      "translations": [
+        "pasear al perro",
+        "sacar al perro"
+      ],
+      "senses": [
+        "Llevar al perro fuera de casa para que haga ejercicio o sus necesidades."
+      ],
+      "examples": [
+        "Los días de semana saco al perro antes de desayunar.",
+        "¿Puedes pasear al perro mientras cocino?"
+      ]
+    },
+    {
+      "word": "feed the cat",
+      "translations": [
+        "dar de comer al gato",
+        "alimentar al gato"
+      ],
+      "senses": [
+        "Darle al gato su comida."
+      ],
+      "examples": [
+        "Dale de comer a la gata antes de salir al trabajo, por favor.",
+        "Normalmente le doy de comer a la gata en cuanto se despierta."
+      ]
+    },
+    {
+      "word": "animal shelter",
+      "translations": [
+        "refugio de animales",
+        "protectora de animales"
+      ],
+      "senses": [
+        "Lugar donde cuidan a animales que no tienen hogar."
+      ],
+      "examples": [
+        "Llevamos al refugio de animales las mantas que nos sobraban.",
+        "El refugio de animales busca voluntarios para los fines de semana."
+      ]
+    },
+    {
+      "word": "adopt a pet",
+      "translations": [
+        "adoptar una mascota"
+      ],
+      "senses": [
+        "Darle a un animal un hogar permanente como mascota."
+      ],
+      "examples": [
+        "Esperan adoptar una mascota del refugio de la zona.",
+        "Antes de adoptar una mascota, averigua si el dueño del piso está de acuerdo."
+      ]
+    },
+    {
+      "word": "microchip",
+      "translations": [
+        "poner un microchip",
+        "implantar un microchip"
+      ],
+      "senses": [
+        "Colocar un dispositivo diminuto bajo la piel de un animal para poder identificarlo."
+      ],
+      "examples": [
+        "Le pedimos al veterinario que les pusiera un microchip a los dos gatitos.",
+        "El refugio le pone un microchip a cada perro antes de que se vaya."
+      ]
+    },
+    {
+      "word": "scratch",
+      "translations": [
+        "arañar",
+        "rascarse"
+      ],
+      "senses": [
+        "Frotar o hacer un corte en una superficie con las uñas o las garras."
+      ],
+      "examples": [
+        "Al gatito le gusta arañar el brazo del sofá.",
+        "El perro no para de rascarse detrás de la oreja izquierda."
+      ]
+    },
+    {
+      "word": "bark",
+      "translations": [
+        "ladrar"
+      ],
+      "senses": [
+        "Hacer el sonido breve y fuerte típico de un perro."
+      ],
+      "examples": [
+        "Los perros ladran cada vez que una furgoneta de reparto se para enfrente.",
+        "Mi spaniel solo le ladra a la aspiradora."
+      ]
+    },
+    {
+      "word": "howl",
+      "translations": [
+        "aullar"
+      ],
+      "senses": [
+        "Lanzar un grito largo y fuerte, como el de un lobo."
+      ],
+      "examples": [
+        "Oímos a los lobos aullar al otro lado del valle.",
+        "Su perro aúlla cuando oye una sirena."
+      ]
+    },
+    {
+      "word": "growl",
+      "translations": [
+        "gruñir"
+      ],
+      "senses": [
+        "Hacer un sonido grave con la garganta para advertir de algo."
+      ],
+      "examples": [
+        "El perro empezó a gruñir cuando le toqué el plato.",
+        "Nuestro cachorro le gruñe a su propio reflejo."
+      ]
+    },
+    {
+      "word": "purr",
+      "translations": [
+        "ronronear"
+      ],
+      "senses": [
+        "Hacer un sonido bajo y continuo, como el que suele hacer un gato cuando está relajado."
+      ],
+      "examples": [
+        "El gato empezó a ronronear en mi regazo.",
+        "La gata ronronea cada vez que le acaricias la barbilla."
+      ]
+    },
+    {
+      "word": "wag",
+      "translations": [
+        "mover la cola"
+      ],
+      "senses": [
+        "Mover la cola de un lado a otro varias veces."
+      ],
+      "examples": [
+        "El cachorro empezó a mover la cola junto a la verja.",
+        "Su perro mueve la cola cuando ve una pelota de tenis."
+      ]
+    },
+    {
+      "word": "chew",
+      "translations": [
+        "masticar",
+        "mordisquear",
+        "roer"
+      ],
+      "senses": [
+        "Morder algo repetidas veces."
+      ],
+      "examples": [
+        "Dale al cachorro algo que pueda mordisquear sin peligro.",
+        "El conejo agujereó la separación de cartón a mordiscos."
+      ]
+    },
+    {
+      "word": "moult",
+      "translations": [
+        "mudar"
+      ],
+      "senses": [
+        "Perder plumas, pelo o piel a medida que salen otros nuevos."
+      ],
+      "examples": [
+        "Nuestras gallinas suelen mudar las plumas en otoño.",
+        "El periquito está mudando el plumaje y ha perdido varias plumas de la cola."
+      ]
+    },
+    {
+      "word": "sting",
+      "translations": [
+        "picar",
+        "clavar el aguijón"
+      ],
+      "senses": [
+        "Herir con una parte puntiaguda del cuerpo, como hace una abeja."
+      ],
+      "examples": [
+        "Las avispas pueden picar más de una vez.",
+        "¿Me picará esa abeja si me quedo quieto?"
+      ]
+    },
+    {
+      "word": "bite",
+      "translations": [
+        "morder"
+      ],
+      "senses": [
+        "Cerrar con fuerza los dientes sobre algo o alguien."
+      ],
+      "examples": [
+        "¿Tu conejo te muerde alguna vez cuando lo levantas?",
+        "El ganso intentó morderme la pierna del pantalón."
+      ]
+    },
+    {
+      "word": "kitten food",
+      "translations": [
+        "comida para gatitos",
+        "alimento para gatitos"
+      ],
+      "senses": [
+        "Comida preparada para gatos que todavía están creciendo."
+      ],
+      "examples": [
+        "Otra vez nos queda poca comida para gatitos.",
+        "El veterinario sugirió cambiar a comida húmeda para gatitos."
+      ]
+    },
+    {
+      "word": "kennel",
+      "translations": [
+        "caseta para perros",
+        "residencia canina"
+      ],
+      "senses": [
+        "Refugio pequeño al aire libre donde puede dormir un perro.",
+        "Lugar donde cuidan a perros mientras sus dueños están fuera."
+      ],
+      "examples": [
+        "Las noches frías ponemos una manta dentro de la caseta.",
+        "Reservaron una plaza en una residencia canina para su perro durante las vacaciones."
+      ]
+    },
+    {
+      "word": "fish tank",
+      "translations": [
+        "acuario",
+        "pecera"
+      ],
+      "senses": [
+        "Recipiente transparente lleno de agua donde se tienen peces."
+      ],
+      "examples": [
+        "Los niños miraban cómo subía un caracol por el cristal del acuario.",
+        "Hay sitio para una pecera al lado de la estantería."
+      ]
+    },
+    {
+      "word": "guard dog",
+      "translations": [
+        "perro guardián"
+      ],
+      "senses": [
+        "Perro entrenado para proteger un lugar o alertar de la presencia de desconocidos."
+      ],
+      "examples": [
+        "Un perro guardián vigila el patio por la noche.",
+        "El perro guardián ladró cuando se abrió la verja."
+      ]
+    },
+    {
+      "word": "guide dog",
+      "translations": [
+        "perro guía",
+        "perro lazarillo"
+      ],
+      "senses": [
+        "Perro entrenado para ayudar a una persona ciega a desplazarse con seguridad."
+      ],
+      "examples": [
+        "Su perro guía se detuvo en el borde de la acera.",
+        "Pide permiso antes de acariciar a un perro guía."
+      ]
+    },
+    {
+      "word": "flea",
+      "translations": [
+        "pulga"
+      ],
+      "senses": [
+        "Insecto diminuto que salta, pica a los animales y se alimenta de su sangre."
+      ],
+      "examples": [
+        "Vi una pulga en la barriga del perro.",
+        "El veterinario le puso a nuestro gato un tratamiento contra las pulgas."
+      ]
+    },
+    {
+      "word": "tick",
+      "translations": [
+        "garrapata"
+      ],
+      "senses": [
+        "Animal diminuto que se agarra a la piel y se alimenta de sangre."
+      ],
+      "examples": [
+        "Encontré una garrapata detrás de la oreja del perro.",
+        "Revisa si tu perro tiene garrapatas después de pasear por lugares con hierba alta."
+      ]
+    },
+    {
+      "word": "worm",
+      "translations": [
+        "gusano",
+        "lombriz",
+        "parásito intestinal"
+      ],
+      "senses": [
+        "Animal blando, de cuerpo largo y sin patas.",
+        "Gusano pequeño que vive dentro de otro animal."
+      ],
+      "examples": [
+        "Un mirlo sacó una lombriz de la tierra.",
+        "El veterinario le dio al cachorro un medicamento contra los parásitos intestinales."
+      ]
+    },
+    {
+      "word": "perch",
+      "translations": [
+        "percha",
+        "posadero"
+      ],
+      "senses": [
+        "Rama o barra donde se posa un ave."
+      ],
+      "examples": [
+        "El loro durmió en el posadero más alto de la jaula.",
+        "Las gallinas saltaron del posadero al amanecer."
+      ]
+    },
+    {
+      "word": "brood",
+      "translations": [
+        "nidada",
+        "pollada"
+      ],
+      "senses": [
+        "Grupo de crías de ave que salieron del huevo más o menos al mismo tiempo."
+      ],
+      "examples": [
+        "La pata llevó a sus crías hasta el estanque.",
+        "La gallina mantuvo a sus pollitos cerca mientras pasábamos."
+      ]
+    },
+    {
+      "word": "shoal",
+      "translations": [
+        "banco de peces",
+        "cardumen"
+      ],
+      "senses": [
+        "Grupo de peces que nadan juntos."
+      ],
+      "examples": [
+        "Un banco de pececitos pasó nadando junto a mis pies.",
+        "El delfín dio una vuelta alrededor del banco de peces antes de sumergirse."
+      ]
+    },
+    {
+      "word": "pack",
+      "translations": [
+        "manada",
+        "jauría"
+      ],
+      "senses": [
+        "Grupo de animales, como los lobos, que viven o cazan juntos."
+      ],
+      "examples": [
+        "Una manada de lobos cruzó la carretera al amanecer.",
+        "Los perros callejeros suelen andar en jauría."
+      ]
+    },
+    {
+      "word": "cub",
+      "translations": [
+        "cría",
+        "cachorro"
+      ],
+      "senses": [
+        "Cría de oso, león, zorro u otro animal salvaje similar."
+      ],
+      "examples": [
+        "Un cachorro de zorro se coló por un hueco de nuestra cerca.",
+        "La osa esperó mientras su cría bajaba."
+      ]
+    },
+    {
+      "word": "duck",
+      "translations": [
+        "pato"
+      ],
+      "senses": [
+        "Ave de pico ancho y plano que nada bien."
+      ],
+      "examples": [
+        "Pasó nadando una pata seguida de seis patitos.",
+        "Los patos cruzaron el sendero bamboleándose hacia el estanque."
+      ]
+    },
+    {
+      "word": "lamb",
+      "translations": [
+        "cordero"
+      ],
+      "senses": [
+        "Cría de oveja."
+      ],
+      "examples": [
+        "El granjero llevó al establo a un cordero recién nacido.",
+        "Dos corderos corrían uno al lado del otro junto a la cerca."
+      ]
+    },
+    {
+      "word": "foal",
+      "translations": [
+        "potro",
+        "pollino"
+      ],
+      "senses": [
+        "Cría de caballo o de burro."
+      ],
+      "examples": [
+        "Al potro le costaba mantenerse en pie sobre sus largas patas.",
+        "Nuestra yegua parió un potro anoche."
+      ]
+    },
+    {
+      "word": "pony",
+      "translations": [
+        "poni"
+      ],
+      "senses": [
+        "Caballo que, por naturaleza, es pequeño incluso de adulto."
+      ],
+      "examples": [
+        "Ella aprendió a montar en un poni gris y manso.",
+        "El poni se detuvo a mordisquear la hierba."
+      ]
+    },
+    {
+      "word": "goat",
+      "translations": [
+        "cabra",
+        "macho cabrío"
+      ],
+      "senses": [
+        "Animal trepador de cuernos cortos que a veces se cría por su leche."
+      ],
+      "examples": [
+        "Una cabra se subió al techo del cobertizo.",
+        "La granjera ordeña a sus cabras todas las mañanas."
+      ]
+    },
+    {
+      "word": "donkey",
+      "translations": [
+        "burro",
+        "asno"
+      ],
+      "senses": [
+        "Animal parecido a un caballo pequeño, con orejas largas."
+      ],
+      "examples": [
+        "El burro bajó la colina cargado con cestas de manzanas.",
+        "Un burro rebuznó cuando pasamos junto al campo."
+      ]
+    },
+    {
+      "word": "piglet",
+      "translations": [
+        "lechón",
+        "cerdito"
+      ],
+      "senses": [
+        "Cría de cerdo."
+      ],
+      "examples": [
+        "El lechón más pequeño se metió entre sus hermanos.",
+        "Tres lechones dormían profundamente en la paja."
+      ]
+    },
+    {
+      "word": "hen",
+      "translations": [
+        "gallina",
+        "hembra (de un ave)"
+      ],
+      "senses": [
+        "Hembra adulta del gallo o de otra ave."
+      ],
+      "examples": [
+        "La gallina marrón pone un huevo casi todos los días.",
+        "Nuestras gallinas picotean semillas junto a la cerca."
+      ]
+    },
+    {
+      "word": "cockerel",
+      "translations": [
+        "gallo",
+        "gallo joven"
+      ],
+      "senses": [
+        "Macho joven de la gallina. A veces se usa para cualquier gallo."
+      ],
+      "examples": [
+        "El gallo empezó a cantar antes del amanecer.",
+        "Nuestro vecino tiene un gallo y seis gallinas."
+      ]
+    },
+    {
+      "word": "duckling",
+      "translations": [
+        "patito",
+        "cría de pato"
+      ],
+      "senses": [
+        "Cría de pato."
+      ],
+      "examples": [
+        "Al último patito le costó subir por la orilla.",
+        "Contamos ocho patitos detrás de su madre."
+      ]
+    },
+    {
+      "word": "goose",
+      "translations": [
+        "ganso",
+        "oca"
+      ],
+      "senses": [
+        "Ave acuática grande de cuello largo y pico plano."
+      ],
+      "examples": [
+        "Un ganso nos bufó cerca de la verja.",
+        "El ganso blanco vigila el estanque como un perro."
+      ]
+    },
+    {
+      "word": "swan",
+      "translations": [
+        "cisne"
+      ],
+      "senses": [
+        "Ave acuática grande de cuello muy largo."
+      ],
+      "examples": [
+        "Un cisne pasó deslizándose junto a los juncos.",
+        "Dos cisnes habían hecho un nido junto al puente peatonal."
+      ]
+    },
+    {
+      "word": "woodpecker",
+      "translations": [
+        "pájaro carpintero"
+      ],
+      "senses": [
+        "Ave que hace agujeros en los árboles con el pico."
+      ],
+      "examples": [
+        "Oímos a un pájaro carpintero golpear una rama seca con el pico.",
+        "Un pájaro carpintero se agarraba al tronco del árbol."
+      ]
+    },
+    {
+      "word": "pigeon",
+      "translations": [
+        "paloma"
+      ],
+      "senses": [
+        "Ave de cabeza pequeña, común en las ciudades."
+      ],
+      "examples": [
+        "Una paloma se posó en la mesa del café.",
+        "Las palomas se dispersaron cuando llegó el autobús."
+      ]
+    },
+    {
+      "word": "crow",
+      "translations": [
+        "cuervo",
+        "corneja"
+      ],
+      "senses": [
+        "Ave grande, por lo general negra, que emite un sonido fuerte y áspero."
+      ],
+      "examples": [
+        "Un cuervo dejó caer una nuez en la carretera.",
+        "Dos cuervos se llamaban desde los tejados."
+      ]
+    },
+    {
+      "word": "sparrow",
+      "translations": [
+        "gorrión"
+      ],
+      "senses": [
+        "Ave pequeña de color marrón que suele verse cerca de las casas."
+      ],
+      "examples": [
+        "Un gorrión pasó a saltitos por un hueco en el seto.",
+        "Los gorriones recogían migas debajo de nuestra mesa."
+      ]
+    },
+    {
+      "word": "seagull",
+      "translations": [
+        "gaviota"
+      ],
+      "senses": [
+        "Ave gris o blanca que se suele ver cerca del mar."
+      ],
+      "examples": [
+        "Una gaviota me arrebató una papa frita de la bandeja.",
+        "Las gaviotas siguieron al barco pesquero hasta el puerto."
+      ]
+    },
+    {
+      "word": "fox",
+      "translations": [
+        "zorro"
+      ],
+      "senses": [
+        "Animal salvaje parecido a un perro pequeño, con una cola gruesa."
+      ],
+      "examples": [
+        "Un zorro cruzó nuestra calle justo antes del amanecer.",
+        "Vimos a un zorro desaparecer debajo del cobertizo."
+      ]
+    },
+    {
+      "word": "wolf",
+      "translations": [
+        "lobo"
+      ],
+      "senses": [
+        "Animal salvaje parecido a un perro grande que suele cazar en grupo."
+      ],
+      "examples": [
+        "Un lobo solitario cruzó el claro nevado.",
+        "El lobo levantó la cabeza y aulló."
+      ]
+    },
+    {
+      "word": "deer",
+      "translations": [
+        "ciervo",
+        "venado"
+      ],
+      "senses": [
+        "Animal salvaje de patas largas que a menudo tiene astas."
+      ],
+      "examples": [
+        "Un ciervo se detuvo al borde de la carretera.",
+        "Tres ciervos pastaban en el prado."
+      ]
+    },
+    {
+      "word": "raccoon",
+      "translations": [
+        "mapache"
+      ],
+      "senses": [
+        "Animal pequeño de América con manchas oscuras alrededor de los ojos."
+      ],
+      "examples": [
+        "Un mapache levantó la tapa de nuestro cubo de basura.",
+        "El mapache se lavó las patas en el arroyo."
+      ]
+    },
+    {
+      "word": "chipmunk",
+      "translations": [
+        "ardilla listada",
+        "tamia"
+      ],
+      "senses": [
+        "Animal pequeño parecido a una ardilla, con rayas a lo largo del lomo."
+      ],
+      "examples": [
+        "Una ardilla listada desapareció en un agujero junto a los escalones.",
+        "La ardilla listada llevaba una semilla en la mejilla."
+      ]
+    },
+    {
+      "word": "bat",
+      "translations": [
+        "murciélago"
+      ],
+      "senses": [
+        "Animal pequeño con alas que suele volar por la noche."
+      ],
+      "examples": [
+        "Un murciélago cruzó el jardín volando al anochecer.",
+        "Varios murciélagos pasan el invierno en esa cueva."
+      ]
+    },
+    {
+      "word": "badger",
+      "translations": [
+        "tejón"
+      ],
+      "senses": [
+        "Animal fuerte de patas cortas que excava túneles para vivir en ellos."
+      ],
+      "examples": [
+        "Vimos a un tejón husmear en el montón de compost.",
+        "El tejón desapareció en un agujero bajo las raíces."
+      ]
+    },
+    {
+      "word": "otter",
+      "translations": [
+        "nutria"
+      ],
+      "senses": [
+        "Animal de cuerpo alargado que nada bien y se alimenta principalmente de peces."
+      ],
+      "examples": [
+        "Una nutria se deslizó en el río sin salpicar.",
+        "Vimos a dos nutrias jugando en la orilla."
+      ]
+    },
+    {
+      "word": "seal",
+      "translations": [
+        "foca"
+      ],
+      "senses": [
+        "Animal marino con aletas que suele descansar en tierra."
+      ],
+      "examples": [
+        "Una foca sacó la cabeza entre las olas.",
+        "Varias focas descansaban sobre las rocas al pie del acantilado."
+      ]
+    },
+    {
+      "word": "dolphin",
+      "translations": [
+        "delfín"
+      ],
+      "senses": [
+        "Animal marino inteligente que respira aire y suele nadar en grupo."
+      ],
+      "examples": [
+        "Un delfín salió a la superficie al lado del barco.",
+        "Desde la playa podíamos ver a los delfines."
+      ]
+    },
+    {
+      "word": "whale",
+      "translations": [
+        "ballena"
+      ],
+      "senses": [
+        "Animal marino muy grande que sale a la superficie para respirar."
+      ],
+      "examples": [
+        "La ballena levantó la cola y se sumergió suavemente.",
+        "Vimos a lo lejos el chorro de una ballena."
+      ]
+    },
+    {
+      "word": "shark",
+      "translations": [
+        "tiburón"
+      ],
+      "senses": [
+        "Pez de piel áspera con varias filas de dientes."
+      ],
+      "examples": [
+        "Un tiburón pequeño pasó nadando junto a los buzos.",
+        "Vimos a un tiburón dar vueltas en el tanque del acuario."
+      ]
+    },
+    {
+      "word": "turtle",
+      "translations": [
+        "tortuga",
+        "tortuga acuática"
+      ],
+      "senses": [
+        "Animal con un caparazón duro que suele vivir en el agua."
+      ],
+      "examples": [
+        "Una tortuga se subió a un tronco para calentarse.",
+        "Las tortugas recién salidas del huevo avanzaron hacia el mar."
+      ]
+    },
+    {
+      "word": "frog",
+      "translations": [
+        "rana"
+      ],
+      "senses": [
+        "Animal pequeño de piel lisa y patas largas que usa para saltar."
+      ],
+      "examples": [
+        "Una rana saltó al estanque cuando me acerqué.",
+        "Las ranas croaban con fuerza después de la lluvia."
+      ]
+    },
+    {
+      "word": "lizard",
+      "translations": [
+        "lagartija",
+        "lagarto"
+      ],
+      "senses": [
+        "Animal de piel seca, cola larga y, por lo general, cuatro patas."
+      ],
+      "examples": [
+        "Una lagartija se calentaba en la pared al sol.",
+        "El gato observó cómo una lagartija se escabullía entre las piedras."
+      ]
+    },
+    {
+      "word": "snake",
+      "translations": [
+        "serpiente",
+        "culebra"
+      ],
+      "senses": [
+        "Animal de cuerpo largo y delgado que se desplaza sin patas."
+      ],
+      "examples": [
+        "Una serpiente se deslizó en silencio entre la hierba alta.",
+        "La serpiente se enroscó debajo de una roca tibia."
+      ]
+    },
+    {
+      "word": "crocodile",
+      "translations": [
+        "cocodrilo"
+      ],
+      "senses": [
+        "Animal grande de piel áspera y mandíbulas fuertes que vive cerca del agua."
+      ],
+      "examples": [
+        "Del cocodrilo solo se veían los ojos por encima del agua.",
+        "Un cocodrilo yacía inmóvil en la orilla fangosa."
+      ]
+    },
+    {
+      "word": "bee",
+      "translations": [
+        "abeja"
+      ],
+      "senses": [
+        "Insecto volador que visita las flores y puede picar."
+      ],
+      "examples": [
+        "Una abeja se posó en la lavanda junto a mi silla.",
+        "Las abejas ya se acercan a las flores del manzano."
+      ]
+    },
+    {
+      "word": "wasp",
+      "translations": [
+        "avispa"
+      ],
+      "senses": [
+        "Insecto volador, a menudo amarillo y negro, que puede picar."
+      ],
+      "examples": [
+        "Una avispa se metió en el frasco abierto de mermelada.",
+        "Había avispas zumbando alrededor de las peras caídas."
+      ]
+    },
+    {
+      "word": "butterfly",
+      "translations": [
+        "mariposa"
+      ],
+      "senses": [
+        "Insecto de alas anchas, a menudo de colores vivos, que suele volar durante el día."
+      ],
+      "examples": [
+        "Una mariposa se posó en el borde de su sombrero.",
+        "Estas flores atraen mariposas durante todo el verano."
+      ]
+    },
+    {
+      "word": "moth",
+      "translations": [
+        "polilla",
+        "mariposa nocturna"
+      ],
+      "senses": [
+        "Insecto parecido a una mariposa que suele volar de noche."
+      ],
+      "examples": [
+        "Una polilla no paraba de dar vueltas alrededor de la luz del porche.",
+        "Una polilla de la ropa salió volando del armario."
+      ]
+    },
+    {
+      "word": "beetle",
+      "translations": [
+        "escarabajo"
+      ],
+      "senses": [
+        "Insecto con cubiertas duras que protegen sus alas."
+      ],
+      "examples": [
+        "Un escarabajo negro y brillante se metió debajo de una hoja.",
+        "Le dimos la vuelta a una piedra y encontramos dos escarabajos."
+      ]
+    },
+    {
+      "word": "ant",
+      "translations": [
+        "hormiga"
+      ],
+      "senses": [
+        "Insecto pequeño que vive en grupos grandes cuyos miembros trabajan juntos."
+      ],
+      "examples": [
+        "Una hormiga cruzó la manta del pícnic con una miga.",
+        "Una fila de hormigas llevaba directamente al azucarero."
+      ]
+    },
+    {
+      "word": "spider",
+      "translations": [
+        "araña"
+      ],
+      "senses": [
+        "Animal pequeño de ocho patas que suele tejer telarañas."
+      ],
+      "examples": [
+        "Una araña tejió una telaraña de lado a lado de la ventana.",
+        "La araña cruzó corriendo el suelo del baño."
+      ]
+    },
+    {
+      "word": "snail",
+      "translations": [
+        "caracol"
+      ],
+      "senses": [
+        "Animal blando y lento que lleva una concha en el lomo."
+      ],
+      "examples": [
+        "El caracol dejó un rastro brillante en el camino.",
+        "Varios caracoles se escondían debajo de la maceta durante el día."
+      ]
+    },
+    {
+      "word": "furry",
+      "translations": [
+        "peludo"
+      ],
+      "senses": [
+        "Cubierto de pelo suave."
+      ],
+      "examples": [
+        "Una cabecita peluda asomó de la cesta.",
+        "Las patas peludas del conejo estaban llenas de barro."
+      ]
+    },
+    {
+      "word": "venomous",
+      "translations": [
+        "venenoso"
+      ],
+      "senses": [
+        "Capaz de inyectar veneno mediante una mordedura o una picadura."
+      ],
+      "examples": [
+        "¿Esa serpiente es venenosa?",
+        "El cartel advierte a los visitantes de que hay arañas venenosas."
+      ]
+    },
+    {
+      "word": "carnivore",
+      "translations": [
+        "carnívoro"
+      ],
+      "senses": [
+        "Animal que se alimenta principalmente de otros animales."
+      ],
+      "examples": [
+        "El gato montés es un carnívoro pequeño.",
+        "El zorro es un carnívoro que a veces come fruta."
+      ]
+    },
+    {
+      "word": "herbivore",
+      "translations": [
+        "herbívoro"
+      ],
+      "senses": [
+        "Animal que se alimenta de plantas."
+      ],
+      "examples": [
+        "El conejo es herbívoro.",
+        "El herbívoro más grande del parque es el elefante."
+      ]
+    },
+    {
+      "word": "keep a pet",
+      "translations": [
+        "tener una mascota"
+      ],
+      "senses": [
+        "Tener un animal en casa y cuidarlo."
+      ],
+      "examples": [
+        "¿Puedes tener mascota en este apartamento?",
+        "Decidimos tener una mascota después de mudarnos."
+      ]
+    },
+    {
+      "word": "lay eggs",
+      "translations": [
+        "poner huevos",
+        "depositar huevos"
+      ],
+      "senses": [
+        "Producir huevos y expulsarlos del cuerpo."
+      ],
+      "examples": [
+        "Nuestras gallinas ponen huevos incluso en invierno.",
+        "Estas mariposas ponen los huevos en la parte inferior de las hojas."
+      ]
+    },
+    {
+      "word": "shed fur",
+      "translations": [
+        "mudar el pelo",
+        "soltar pelo"
+      ],
+      "senses": [
+        "Perder parte del pelo de forma natural a medida que crece pelo nuevo."
+      ],
+      "examples": [
+        "Algunos perros sueltan pelo todo el año.",
+        "Nuestros conejos mudan el pelo cuando empieza a hacer más calor."
+      ]
+    }
+  ]
+}

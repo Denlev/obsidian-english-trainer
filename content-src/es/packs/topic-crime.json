@@ -1,0 +1,1396 @@
+{
+  "pack": "topic-crime",
+  "lang": "es",
+  "title": "Delitos y ley",
+  "description": "Delitos, policía, tribunales, sanciones y derechos",
+  "words": [
+    {
+      "word": "criminal case",
+      "translations": [
+        "causa penal",
+        "caso penal"
+      ],
+      "senses": [
+        "Asunto que se lleva a un tribunal porque alguien podría haber cometido un delito."
+      ],
+      "examples": [
+        "La causa penal tardó dos años en llegar a juicio.",
+        "Varios testigos declararon durante el proceso penal."
+      ]
+    },
+    {
+      "word": "thief",
+      "translations": [
+        "ladrón"
+      ],
+      "senses": [
+        "Persona que se lleva algo que le pertenece a otra."
+      ],
+      "examples": [
+        "El ladrón se llevó mi bicicleta de la entrada de la biblioteca.",
+        "Una cámara grabó al ladrón cuando salía de la tienda."
+      ]
+    },
+    {
+      "word": "stolen goods",
+      "translations": [
+        "objetos robados",
+        "mercancía robada"
+      ],
+      "senses": [
+        "Objetos que alguien les ha quitado ilegalmente a sus dueños."
+      ],
+      "examples": [
+        "Devolvieron los objetos robados a sus dueños.",
+        "La policía encontró objetos robados en la furgoneta."
+      ]
+    },
+    {
+      "word": "steal",
+      "translations": [
+        "robar",
+        "hurtar"
+      ],
+      "senses": [
+        "Llevarse algo ajeno sin permiso."
+      ],
+      "examples": [
+        "Alguien intentó robarme la bicicleta frente a la estación.",
+        "Robaban paquetes del vestíbulo una y otra vez."
+      ]
+    },
+    {
+      "word": "robbery",
+      "translations": [
+        "atraco",
+        "robo con violencia",
+        "asalto"
+      ],
+      "senses": [
+        "Delito que consiste en quitarles cosas a otras personas usando la fuerza o amenazas."
+      ],
+      "examples": [
+        "El banco cerró por el resto del día después del atraco.",
+        "La policía está investigando un asalto en la gasolinera."
+      ]
+    },
+    {
+      "word": "rob",
+      "translations": [
+        "robar",
+        "atracar",
+        "asaltar"
+      ],
+      "senses": [
+        "Quitarle dinero o pertenencias a una persona o a un establecimiento usando la fuerza o amenazas."
+      ],
+      "examples": [
+        "Anoche un hombre intentó asaltar la tienda de la esquina.",
+        "La misma banda atracó dos bancos ese verano."
+      ]
+    },
+    {
+      "word": "burglar",
+      "translations": [
+        "ladrón que entra a robar"
+      ],
+      "senses": [
+        "Persona que entra ilegalmente en un edificio para robar cosas."
+      ],
+      "examples": [
+        "Un ladrón se metió en casa mientras estábamos fuera.",
+        "El ladrón dejó huellas de barro en el pasillo."
+      ]
+    },
+    {
+      "word": "burglary",
+      "translations": [
+        "robo con allanamiento",
+        "robo con entrada forzada"
+      ],
+      "senses": [
+        "Delito que consiste en entrar ilegalmente en un edificio, por lo general para robar."
+      ],
+      "examples": [
+        "Denunciamos un robo en casa de nuestro vecino.",
+        "La familia cambió las cerraduras después del robo."
+      ]
+    },
+    {
+      "word": "shoplifting",
+      "translations": [
+        "hurto en una tienda",
+        "robo en una tienda"
+      ],
+      "senses": [
+        "Llevarse productos de una tienda sin pagarlos."
+      ],
+      "examples": [
+        "Interceptaron a dos adolescentes sospechosos de robar en una tienda.",
+        "El supermercado informó de un aumento de los hurtos."
+      ]
+    },
+    {
+      "word": "apprehend",
+      "translations": [
+        "detener",
+        "capturar"
+      ],
+      "senses": [
+        "Atrapar a alguien sospechoso de infringir la ley."
+      ],
+      "examples": [
+        "La policía esperaba detener al sospechoso antes de que anocheciera.",
+        "Los agentes detuvieron al hombre frente a su casa."
+      ]
+    },
+    {
+      "word": "tip-off",
+      "translations": [
+        "aviso confidencial",
+        "soplo"
+      ],
+      "senses": [
+        "Información que se da en privado para que la policía u otra persona pueda actuar."
+      ],
+      "examples": [
+        "La policía registró el almacén tras recibir un aviso anónimo.",
+        "Un aviso confidencial llevó a los agentes hasta el cuadro desaparecido."
+      ]
+    },
+    {
+      "word": "cross-examine",
+      "translations": [
+        "contrainterrogar"
+      ],
+      "senses": [
+        "Hacer preguntas en el juicio a un testigo presentado por la otra parte."
+      ],
+      "examples": [
+        "La defensa esperó hasta el martes para contrainterrogar al testigo.",
+        "El abogado contrainterrogó al agente sobre sus anotaciones."
+      ]
+    },
+    {
+      "word": "proof",
+      "translations": [
+        "prueba",
+        "comprobante"
+      ],
+      "senses": [
+        "Hechos o información que demuestran que algo es cierto."
+      ],
+      "examples": [
+        "La policía no encontró pruebas de que ella estuviera implicada.",
+        "El abogado pidió el comprobante del pago."
+      ]
+    },
+    {
+      "word": "unlawful",
+      "translations": [
+        "ilegal",
+        "ilícito"
+      ],
+      "senses": [
+        "Que va en contra de la ley."
+      ],
+      "examples": [
+        "El tribunal determinó que el registro había sido ilegal.",
+        "La resolución declaró ilegal su detención."
+      ]
+    },
+    {
+      "word": "wrongfully",
+      "translations": [
+        "injustamente",
+        "ilegalmente",
+        "indebidamente"
+      ],
+      "senses": [
+        "De manera injusta o contraria a la ley."
+      ],
+      "examples": [
+        "La condenaron injustamente y más tarde la absolvieron.",
+        "El tribunal determinó que lo habían detenido ilegalmente."
+      ]
+    },
+    {
+      "word": "courtroom",
+      "translations": [
+        "sala del tribunal",
+        "sala de audiencias"
+      ],
+      "senses": [
+        "Sala en la que un juez escucha los casos."
+      ],
+      "examples": [
+        "Apagamos los celulares antes de entrar en la sala del tribunal.",
+        "La sala quedó en silencio cuando regresó el juez."
+      ]
+    },
+    {
+      "word": "magistrate",
+      "translations": [
+        "juez de casos menores",
+        "juez de paz"
+      ],
+      "senses": [
+        "Juez que suele ocuparse de asuntos menos graves."
+      ],
+      "examples": [
+        "Un juez vio el caso el lunes por la mañana.",
+        "La jueza le preguntó por qué no había asistido a la audiencia."
+      ]
+    },
+    {
+      "word": "punishable",
+      "translations": [
+        "castigado por ley",
+        "sancionable",
+        "punible"
+      ],
+      "senses": [
+        "Que puede ser objeto de una sanción según una ley o norma."
+      ],
+      "examples": [
+        "La infracción se castiga con una multa.",
+        "El aviso decía que dañar el monumento era sancionable."
+      ]
+    },
+    {
+      "word": "prison",
+      "translations": [
+        "prisión",
+        "cárcel"
+      ],
+      "senses": [
+        "Lugar donde se encierra a personas para que cumplan una pena o esperen el juicio."
+      ],
+      "examples": [
+        "Pasó tres años en prisión por un atraco.",
+        "La prisión permite visitas familiares los sábados."
+      ]
+    },
+    {
+      "word": "jail term",
+      "translations": [
+        "pena de prisión",
+        "condena de cárcel"
+      ],
+      "senses": [
+        "Período que una persona debe pasar en prisión por orden judicial."
+      ],
+      "examples": [
+        "El juez impuso una pena de seis meses de prisión.",
+        "Su condena terminó justo antes de Navidad."
+      ]
+    },
+    {
+      "word": "ruling",
+      "translations": [
+        "fallo",
+        "resolución judicial"
+      ],
+      "senses": [
+        "Decisión oficial de un juez o tribunal."
+      ],
+      "examples": [
+        "El fallo le permitió a la familia conservar su casa.",
+        "Los dos abogados asistieron al tribunal para oír el fallo."
+      ]
+    },
+    {
+      "word": "lawyer",
+      "translations": [
+        "abogado",
+        "jurista"
+      ],
+      "senses": [
+        "Persona capacitada para dar asesoramiento jurídico o representar a otras en un tribunal."
+      ],
+      "examples": [
+        "Hablé con un abogado antes de firmar la declaración.",
+        "Su abogada pidió ver las grabaciones de seguridad."
+      ]
+    },
+    {
+      "word": "victim",
+      "translations": [
+        "víctima",
+        "persona perjudicada"
+      ],
+      "senses": [
+        "Persona que sufre daños a causa de un delito."
+      ],
+      "examples": [
+        "La víctima contó lo que había pasado frente a la estación.",
+        "La organización benéfica ayuda a víctimas de violencia doméstica."
+      ]
+    },
+    {
+      "word": "face charges",
+      "translations": [
+        "enfrentar cargos",
+        "ser acusado formalmente"
+      ],
+      "senses": [
+        "Ser acusado oficialmente de haber cometido un delito."
+      ],
+      "examples": [
+        "Los dos hombres enfrentan cargos por el incendio del almacén.",
+        "Podrían acusarla de usar una tarjeta robada."
+      ]
+    },
+    {
+      "word": "plead guilty",
+      "translations": [
+        "declararse culpable"
+      ],
+      "senses": [
+        "Decir oficialmente ante el tribunal que cometiste el delito."
+      ],
+      "examples": [
+        "Su abogado dijo que pensaba declararse culpable.",
+        "Decidió declararse culpable en la primera audiencia."
+      ]
+    },
+    {
+      "word": "con artist",
+      "translations": [
+        "estafador",
+        "timador"
+      ],
+      "senses": [
+        "Persona que engaña a otras para que le den dinero u objetos de valor."
+      ],
+      "examples": [
+        "El estafador aseguraba que trabajaba para el banco.",
+        "La policía advirtió que un estafador se estaba acercando a los jubilados."
+      ]
+    },
+    {
+      "word": "identity theft",
+      "translations": [
+        "robo de identidad",
+        "suplantación de identidad"
+      ],
+      "senses": [
+        "Uso ilegal de los datos personales de alguien para hacerse pasar por esa persona."
+      ],
+      "examples": [
+        "Denunció un robo de identidad tras descubrir cuentas abiertas a su nombre.",
+        "La policía investigó la denuncia como un caso de suplantación de identidad."
+      ]
+    },
+    {
+      "word": "pickpocket",
+      "translations": [
+        "carterista"
+      ],
+      "senses": [
+        "Persona que roba cosas de los bolsillos o bolsos ajenos sin que se den cuenta."
+      ],
+      "examples": [
+        "Un carterista me robó el celular en el tranvía.",
+        "La policía atrapó a un carterista cerca de la entrada del mercado."
+      ]
+    },
+    {
+      "word": "mugging",
+      "translations": [
+        "asalto callejero",
+        "atraco en la calle"
+      ],
+      "senses": [
+        "Ataque a alguien en un lugar público para robarle."
+      ],
+      "examples": [
+        "Un testigo llamó a la policía después del asalto.",
+        "Anoche hubo un asalto cerca de la estación."
+      ]
+    },
+    {
+      "word": "assault",
+      "translations": [
+        "agresión",
+        "ataque físico"
+      ],
+      "senses": [
+        "Ataque físico contra otra persona."
+      ],
+      "examples": [
+        "La policía investiga una agresión frente al bar.",
+        "La víctima denunció la agresión a la mañana siguiente."
+      ]
+    },
+    {
+      "word": "vandalism",
+      "translations": [
+        "vandalismo"
+      ],
+      "senses": [
+        "Daño deliberado a bienes públicos o ajenos."
+      ],
+      "examples": [
+        "Varios bancos del parque quedaron inutilizables por actos de vandalismo.",
+        "El refugio destrozado fue el último acto de vandalismo."
+      ]
+    },
+    {
+      "word": "trespass",
+      "translations": [
+        "entrar sin permiso",
+        "invadir una propiedad"
+      ],
+      "senses": [
+        "Entrar en un terreno ajeno sin autorización."
+      ],
+      "examples": [
+        "Los excursionistas entraron sin querer en un terreno privado.",
+        "Admitió que había entrado sin permiso en el patio cercado."
+      ]
+    },
+    {
+      "word": "kidnapping",
+      "translations": [
+        "secuestro"
+      ],
+      "senses": [
+        "Delito de llevarse a alguien y retenerlo contra su voluntad."
+      ],
+      "examples": [
+        "Los detectives interrogaron a dos personas por el secuestro.",
+        "El secuestro se denunció esa misma noche."
+      ]
+    },
+    {
+      "word": "smuggling",
+      "translations": [
+        "contrabando",
+        "tráfico ilegal"
+      ],
+      "senses": [
+        "Traslado secreto e ilegal de personas o mercancías a través de una frontera."
+      ],
+      "examples": [
+        "Los agentes de aduanas descubrieron una operación de contrabando en el puerto.",
+        "Lo interrogaron por el tráfico ilegal de aves raras."
+      ]
+    },
+    {
+      "word": "bribery",
+      "translations": [
+        "soborno"
+      ],
+      "senses": [
+        "Ofrecimiento de dinero o regalos para conseguir que alguien actúe de manera deshonesta."
+      ],
+      "examples": [
+        "El funcionario renunció tras una investigación por soborno.",
+        "Acusaron al contratista de soborno."
+      ]
+    },
+    {
+      "word": "blackmail",
+      "translations": [
+        "chantaje"
+      ],
+      "senses": [
+        "Amenaza de revelar un secreto si alguien no paga o no hace lo que le piden."
+      ],
+      "examples": [
+        "Denunció el chantaje después de recibir otro mensaje amenazante.",
+        "Los mensajes fueron decisivos en el caso de chantaje."
+      ]
+    },
+    {
+      "word": "arson",
+      "translations": [
+        "incendio provocado",
+        "incendio intencional"
+      ],
+      "senses": [
+        "Delito que consiste en prender fuego deliberadamente a una propiedad."
+      ],
+      "examples": [
+        "La policía sospecha que el incendio del almacén fue provocado.",
+        "Tras el incendio, acusaron a un adolescente de haberlo provocado."
+      ]
+    },
+    {
+      "word": "murder",
+      "translations": [
+        "asesinato",
+        "homicidio intencional"
+      ],
+      "senses": [
+        "Delito que consiste en matar a otra persona intencionalmente."
+      ],
+      "examples": [
+        "Los detectives reabrieron el caso de asesinato diez años después.",
+        "El jurado lo declaró culpable de asesinato."
+      ]
+    },
+    {
+      "word": "manslaughter",
+      "translations": [
+        "homicidio sin intención de matar",
+        "homicidio involuntario"
+      ],
+      "senses": [
+        "Causar ilegalmente la muerte de alguien en circunstancias que no constituyen asesinato."
+      ],
+      "examples": [
+        "Juzgaron al conductor por homicidio involuntario tras el choque mortal.",
+        "El jurado emitió un veredicto de culpabilidad por homicidio sin intención de matar."
+      ]
+    },
+    {
+      "word": "misdemeanour",
+      "translations": [
+        "delito menor",
+        "infracción leve"
+      ],
+      "senses": [
+        "Infracción que la ley considera de menor gravedad."
+      ],
+      "examples": [
+        "El abogado explicó que el cargo correspondía a un delito menor.",
+        "En sus antecedentes todavía figuraba un delito menor."
+      ]
+    },
+    {
+      "word": "offender",
+      "translations": [
+        "infractor",
+        "delincuente"
+      ],
+      "senses": [
+        "Persona que ha infringido la ley."
+      ],
+      "examples": [
+        "El infractor le pidió disculpas al dueño de la tienda en el juicio.",
+        "El juez tuvo en cuenta la edad del infractor."
+      ]
+    },
+    {
+      "word": "criminal",
+      "translations": [
+        "delincuente",
+        "criminal"
+      ],
+      "senses": [
+        "Persona que ha cometido un delito."
+      ],
+      "examples": [
+        "La fotografía ayudó a la policía a identificar al delincuente.",
+        "La banda reclutó a delincuentes con experiencia en fraudes."
+      ]
+    },
+    {
+      "word": "detective",
+      "translations": [
+        "detective",
+        "investigador"
+      ],
+      "senses": [
+        "Persona cuyo trabajo es averiguar cómo ocurrió un delito."
+      ],
+      "examples": [
+        "El detective entrevistó a todos los que habían visto el auto.",
+        "Dos detectives llamaron a nuestra puerta esta mañana."
+      ]
+    },
+    {
+      "word": "officer",
+      "translations": [
+        "policía",
+        "agente de policía"
+      ],
+      "senses": [
+        "Miembro del cuerpo de policía."
+      ],
+      "examples": [
+        "Un agente anotó mi nombre y número de teléfono.",
+        "Dos agentes revisaron las cámaras de seguridad de la tienda."
+      ]
+    },
+    {
+      "word": "patrol",
+      "translations": [
+        "patrulla",
+        "patrullaje"
+      ],
+      "senses": [
+        "Recorrido habitual por una zona para comprobar que está segura.",
+        "Grupo de personas enviado a vigilar una zona."
+      ],
+      "examples": [
+        "Los agentes encontraron la bicicleta abandonada durante su patrullaje nocturno.",
+        "Una patrulla de policía se detuvo junto al escaparate dañado."
+      ]
+    },
+    {
+      "word": "mugshot",
+      "translations": [
+        "foto policial",
+        "foto de fichaje"
+      ],
+      "senses": [
+        "Fotografía que la policía toma de una persona detenida."
+      ],
+      "examples": [
+        "El periódico publicó la foto policial del sospechoso.",
+        "La policía difundió su foto de fichaje el martes."
+      ]
+    },
+    {
+      "word": "alibi",
+      "translations": [
+        "coartada"
+      ],
+      "senses": [
+        "Prueba o afirmación de que estabas en otro lugar cuando se cometió un delito."
+      ],
+      "examples": [
+        "El detective contrastó su coartada con los horarios del tren.",
+        "Tres amigos confirmaron su coartada."
+      ]
+    },
+    {
+      "word": "commit a crime",
+      "translations": [
+        "cometer un delito"
+      ],
+      "senses": [
+        "Hacer algo que la ley considera un delito."
+      ],
+      "examples": [
+        "Insistió en que jamás cometería un delito.",
+        "Se puede cometer un delito sin hacerle daño físico a nadie."
+      ]
+    },
+    {
+      "word": "break into",
+      "translations": [
+        "entrar por la fuerza",
+        "forzar la entrada"
+      ],
+      "senses": [
+        "Entrar por la fuerza y sin permiso en un edificio o vehículo."
+      ],
+      "examples": [
+        "Anoche alguien intentó forzar la entrada de nuestro garaje.",
+        "Es el segundo intento de entrar por la fuerza en la tienda."
+      ]
+    },
+    {
+      "word": "turn yourself in",
+      "translations": [
+        "entregarse a la policía"
+      ],
+      "senses": [
+        "Presentarte por voluntad propia ante la policía para que te detenga."
+      ],
+      "examples": [
+        "Si la policía te busca, puedes entregarte.",
+        "¿Cuándo decidiste entregarte a la policía?"
+      ]
+    },
+    {
+      "word": "prosecution",
+      "translations": [
+        "acusación",
+        "fiscalía",
+        "procesamiento penal"
+      ],
+      "senses": [
+        "Personas que intentan demostrar ante el tribunal que alguien cometió un delito.",
+        "Proceso de llevar una causa penal contra alguien."
+      ],
+      "examples": [
+        "La fiscalía llamó a su último testigo el viernes.",
+        "La investigación terminó sin que se iniciara un proceso penal."
+      ]
+    },
+    {
+      "word": "prosecutor",
+      "translations": [
+        "fiscal",
+        "acusador público"
+      ],
+      "senses": [
+        "Profesional del derecho que intenta demostrar en un juicio que alguien cometió un delito."
+      ],
+      "examples": [
+        "El fiscal le pidió al testigo que describiera el auto.",
+        "El fiscal le mostró al jurado una serie de fotografías."
+      ]
+    },
+    {
+      "word": "defence",
+      "translations": [
+        "defensa"
+      ],
+      "senses": [
+        "Personas y argumentos que respaldan ante el tribunal a alguien acusado de un delito."
+      ],
+      "examples": [
+        "La defensa pidió más tiempo para revisar los documentos.",
+        "Su abogada preparó la defensa basándose en las grabaciones de las cámaras."
+      ]
+    },
+    {
+      "word": "the accused",
+      "translations": [
+        "acusado",
+        "procesado"
+      ],
+      "senses": [
+        "Persona o grupo de personas acusadas formalmente de un delito."
+      ],
+      "examples": [
+        "La acusada se sentó al lado de su abogada durante toda la audiencia.",
+        "La testigo dijo que nunca había visto a la acusada."
+      ]
+    },
+    {
+      "word": "juror",
+      "translations": [
+        "miembro del jurado"
+      ],
+      "senses": [
+        "Persona que forma parte del grupo que escucha un caso en un tribunal y decide sobre los hechos."
+      ],
+      "examples": [
+        "Un miembro del jurado pidió volver a ver la fotografía.",
+        "Cada miembro del jurado escuchó la misma grabación en el tribunal."
+      ]
+    },
+    {
+      "word": "retrial",
+      "translations": [
+        "nuevo juicio",
+        "repetición del juicio"
+      ],
+      "senses": [
+        "Juicio nuevo sobre un caso que ya se vio ante un tribunal."
+      ],
+      "examples": [
+        "El tribunal ordenó un nuevo juicio tras detectar un error grave.",
+        "Volvieron a citar a dos testigos para el nuevo juicio."
+      ]
+    },
+    {
+      "word": "hearing",
+      "translations": [
+        "audiencia",
+        "vista judicial"
+      ],
+      "senses": [
+        "Sesión en la que el tribunal escucha los hechos y los argumentos."
+      ],
+      "examples": [
+        "La audiencia duró poco menos de una hora.",
+        "El juez aplazó la audiencia hasta el próximo jueves."
+      ]
+    },
+    {
+      "word": "testify",
+      "translations": [
+        "declarar",
+        "testificar"
+      ],
+      "senses": [
+        "Contarle al tribunal lo que sabes sobre un caso."
+      ],
+      "examples": [
+        "Dos vecinos aceptaron declarar sobre lo que vieron.",
+        "El agente declarará mañana en la audiencia."
+      ]
+    },
+    {
+      "word": "witness statement",
+      "translations": [
+        "declaración de un testigo",
+        "declaración testimonial"
+      ],
+      "senses": [
+        "Relato escrito de lo que un testigo vio, oyó o sabe."
+      ],
+      "examples": [
+        "Firmó su declaración en la comisaría.",
+        "El abogado leyó en voz alta la declaración del testigo ante el tribunal."
+      ]
+    },
+    {
+      "word": "warrant",
+      "translations": [
+        "orden judicial"
+      ],
+      "senses": [
+        "Documento oficial que autoriza a la policía a detener a alguien o registrar un lugar."
+      ],
+      "examples": [
+        "Los agentes tenían una orden para registrar el apartamento.",
+        "Un juez emitió una orden de detención contra él."
+      ]
+    },
+    {
+      "word": "bail",
+      "translations": [
+        "libertad bajo fianza",
+        "fianza"
+      ],
+      "senses": [
+        "Permiso para permanecer en libertad mientras se espera una audiencia.",
+        "Dinero que se paga como garantía de que se volverá al tribunal."
+      ],
+      "examples": [
+        "Quedó en libertad bajo fianza hasta la siguiente audiencia.",
+        "Su familia reunió suficiente dinero para pagar la fianza."
+      ]
+    },
+    {
+      "word": "custody",
+      "translations": [
+        "detención",
+        "custodia policial"
+      ],
+      "senses": [
+        "Situación de una persona retenida por la policía o en prisión."
+      ],
+      "examples": [
+        "El sospechoso permaneció bajo custodia policial toda la noche.",
+        "La pusieron bajo custodia después de la audiencia."
+      ]
+    },
+    {
+      "word": "plead not guilty",
+      "translations": [
+        "declararse no culpable",
+        "negar los cargos"
+      ],
+      "senses": [
+        "Decir formalmente ante el tribunal que rechazas la acusación."
+      ],
+      "examples": [
+        "Su abogada dijo que se declararía no culpable.",
+        "Los tres hombres decidieron declararse no culpables."
+      ]
+    },
+    {
+      "word": "conviction",
+      "translations": [
+        "condena",
+        "sentencia condenatoria",
+        "antecedente penal"
+      ],
+      "senses": [
+        "Decisión oficial que declara a alguien culpable de un delito."
+      ],
+      "examples": [
+        "Las nuevas pruebas llevaron al tribunal a anular su condena.",
+        "Tiene una condena anterior por entrar a robar."
+      ]
+    },
+    {
+      "word": "exonerate",
+      "translations": [
+        "exonerar",
+        "demostrar la inocencia de"
+      ],
+      "senses": [
+        "Demostrar oficialmente que alguien es inocente o que se le atribuyó algo por error."
+      ],
+      "examples": [
+        "La abogada esperaba que la grabación demostrara la inocencia de su cliente.",
+        "Las nuevas pruebas exoneraron a un hombre encarcelado por robo con violencia."
+      ]
+    },
+    {
+      "word": "acquittal",
+      "translations": [
+        "absolución",
+        "sentencia absolutoria"
+      ],
+      "senses": [
+        "Decisión de un tribunal que declara a alguien no culpable de un cargo."
+      ],
+      "examples": [
+        "Su absolución puso fin a meses de incertidumbre para la familia.",
+        "El juez anunció la absolución poco después del mediodía."
+      ]
+    },
+    {
+      "word": "overturn",
+      "translations": [
+        "anular",
+        "revocar"
+      ],
+      "senses": [
+        "Dejar oficialmente sin efecto una decisión de un tribunal o autoridad."
+      ],
+      "examples": [
+        "Sus abogados pidieron al tribunal que anulara la resolución.",
+        "El tribunal de apelación revocó su condena el año pasado."
+      ]
+    },
+    {
+      "word": "uphold",
+      "translations": [
+        "confirmar",
+        "mantener en vigor"
+      ],
+      "senses": [
+        "Decidir que una decisión oficial anterior debe seguir aplicándose."
+      ],
+      "examples": [
+        "El tribunal superior decidió confirmar la resolución.",
+        "El tribunal mantendrá la prohibición de ponerse en contacto con el testigo."
+      ]
+    },
+    {
+      "word": "drop the charges",
+      "translations": [
+        "retirar los cargos",
+        "retirar la acusación"
+      ],
+      "senses": [
+        "Dejar de sostener una acusación formal contra alguien."
+      ],
+      "examples": [
+        "La fiscalía aceptó retirar los cargos tras revisar la grabación.",
+        "Su abogada les pidió que retiraran los cargos de inmediato."
+      ]
+    },
+    {
+      "word": "sue",
+      "translations": [
+        "demandar",
+        "presentar una demanda"
+      ],
+      "senses": [
+        "Llevar a alguien ante los tribunales, por lo general para pedir una indemnización por daños."
+      ],
+      "examples": [
+        "Piensa demandar al dueño del inmueble por el mal estado de las escaleras.",
+        "El ciclista demandó al conductor para que pagara el tratamiento."
+      ]
+    },
+    {
+      "word": "legal dispute",
+      "translations": [
+        "disputa legal",
+        "conflicto jurídico"
+      ],
+      "senses": [
+        "Desacuerdo sobre derechos u obligaciones que podría acabar en los tribunales."
+      ],
+      "examples": [
+        "Una disputa legal retrasó la venta de la casa.",
+        "Los vecinos resolvieron su disputa legal sin necesidad de una audiencia."
+      ]
+    },
+    {
+      "word": "lawful",
+      "translations": [
+        "legal",
+        "lícito"
+      ],
+      "senses": [
+        "Permitido por la ley."
+      ],
+      "examples": [
+        "Sostuvo que el registro se había hecho conforme a la ley.",
+        "El dueño tenía un motivo legítimo para impedir la entrada."
+      ]
+    },
+    {
+      "word": "illegal",
+      "translations": [
+        "ilegal",
+        "ilícito"
+      ],
+      "senses": [
+        "Prohibido por la ley."
+      ],
+      "examples": [
+        "Los agentes incautaron copias ilegales del programa.",
+        "El ayuntamiento investiga vertidos ilegales cerca del río."
+      ]
+    },
+    {
+      "word": "summon",
+      "translations": [
+        "citar",
+        "citar ante el tribunal"
+      ],
+      "senses": [
+        "Ordenar oficialmente a alguien que comparezca en un tribunal."
+      ],
+      "examples": [
+        "El juez decidió citar a un segundo testigo.",
+        "Los dos conductores fueron citados ante el tribunal en junio."
+      ]
+    },
+    {
+      "word": "serve a sentence",
+      "translations": [
+        "cumplir una condena",
+        "cumplir una pena"
+      ],
+      "senses": [
+        "Pasar el tiempo de castigo que ordenó un tribunal."
+      ],
+      "examples": [
+        "Volvió a Gran Bretaña para cumplir allí una condena.",
+        "Tiene que cumplir una condena de tres meses."
+      ]
+    },
+    {
+      "word": "forgery",
+      "translations": [
+        "falsificación",
+        "documento falso"
+      ],
+      "senses": [
+        "Acción de hacer una copia, firma o documento falso para engañar.",
+        "Copia falsa hecha para que parezca auténtica."
+      ],
+      "examples": [
+        "Lo acusaron de falsificación tras la investigación del banco.",
+        "Los expertos coincidieron en que el testamento era falso."
+      ]
+    },
+    {
+      "word": "counterfeit",
+      "translations": [
+        "falso",
+        "falsificado"
+      ],
+      "senses": [
+        "Hecho para parecer auténtico y engañar a quien lo ve."
+      ],
+      "examples": [
+        "El cajero detectó un billete falso en la caja.",
+        "La policía incautó cientos de relojes falsificados en el mercado."
+      ]
+    },
+    {
+      "word": "extortion",
+      "translations": [
+        "extorsión"
+      ],
+      "senses": [
+        "Obtención de dinero u otros bienes mediante amenazas o por la fuerza."
+      ],
+      "examples": [
+        "El comerciante denunció la extorsión a la policía.",
+        "Dos miembros de la banda fueron encarcelados por extorsión."
+      ]
+    },
+    {
+      "word": "harassment",
+      "translations": [
+        "acoso",
+        "hostigamiento"
+      ],
+      "senses": [
+        "Conducta repetida y no deseada que molesta o asusta a otra persona."
+      ],
+      "examples": [
+        "Guardó los mensajes como prueba del acoso.",
+        "La policía investigó una denuncia de acoso por parte de un vecino."
+      ]
+    },
+    {
+      "word": "stalk",
+      "translations": [
+        "acosar",
+        "seguir de forma insistente"
+      ],
+      "senses": [
+        "Seguir o vigilar a alguien repetidamente de una manera que le causa miedo."
+      ],
+      "examples": [
+        "Le dijo a la policía que su expareja había empezado a acosarla.",
+        "Lo condenaron por acosar a una antigua colega."
+      ]
+    },
+    {
+      "word": "threaten",
+      "translations": [
+        "amenazar"
+      ],
+      "senses": [
+        "Decirle a alguien que podrías hacerle daño o hacer algo en su contra."
+      ],
+      "examples": [
+        "¿Alguien te amenazó antes de la audiencia?",
+        "La persona que llamó amenazó con causar daños en la tienda."
+      ]
+    },
+    {
+      "word": "raid",
+      "translations": [
+        "redada",
+        "operativo policial"
+      ],
+      "senses": [
+        "Visita repentina de la policía para registrar un lugar o detener a alguien."
+      ],
+      "examples": [
+        "La policía encontró cuadros robados durante la redada.",
+        "La redada se realizó el viernes por la mañana temprano."
+      ]
+    },
+    {
+      "word": "seize",
+      "translations": [
+        "incautar",
+        "embargar"
+      ],
+      "senses": [
+        "Retirar bienes en ejercicio de una autoridad oficial o legal."
+      ],
+      "examples": [
+        "Los agentes se incautaron de varios celulares en el apartamento.",
+        "El tribunal autorizó a la policía a incautar los documentos."
+      ]
+    },
+    {
+      "word": "confiscate",
+      "translations": [
+        "confiscar",
+        "decomisar"
+      ],
+      "senses": [
+        "Retirar algo oficialmente porque se ha infringido una ley o norma."
+      ],
+      "examples": [
+        "Los agentes confiscaron la mercancía falsificada.",
+        "El tribunal ordenó confiscar el dinero en efectivo que se había incautado."
+      ]
+    },
+    {
+      "word": "handcuffs",
+      "translations": [
+        "esposas"
+      ],
+      "senses": [
+        "Dos aros de metal unidos que se cierran alrededor de las muñecas."
+      ],
+      "examples": [
+        "El sospechoso llegó esposado al tribunal.",
+        "Un agente le quitó las esposas antes del interrogatorio."
+      ]
+    },
+    {
+      "word": "prison cell",
+      "translations": [
+        "celda",
+        "celda de prisión"
+      ],
+      "senses": [
+        "Cuarto de una prisión donde se mantiene encerradas a una o más personas."
+      ],
+      "examples": [
+        "La celda tenía dos camas y un lavabo.",
+        "Compartía celda con otro preso."
+      ]
+    },
+    {
+      "word": "parole",
+      "translations": [
+        "libertad condicional",
+        "libertad anticipada"
+      ],
+      "senses": [
+        "Permiso para que una persona salga de prisión antes de tiempo si cumple ciertas reglas."
+      ],
+      "examples": [
+        "Solicitó la libertad condicional tras cumplir seis años.",
+        "Salió en libertad condicional en septiembre."
+      ]
+    },
+    {
+      "word": "suspended sentence",
+      "translations": [
+        "condena condicional",
+        "pena de prisión suspendida"
+      ],
+      "senses": [
+        "Pena de prisión que solo se hace efectiva si se incumplen ciertas condiciones."
+      ],
+      "examples": [
+        "El juez le impuso una condena condicional por el delito.",
+        "Recibió una condena condicional y tuvo que pagar una indemnización."
+      ]
+    },
+    {
+      "word": "inmate",
+      "translations": [
+        "preso",
+        "recluso"
+      ],
+      "senses": [
+        "Persona que está encerrada en una prisión."
+      ],
+      "examples": [
+        "Un preso escribió al tribunal para pedir que revisaran su caso.",
+        "Varios presos participaron en el programa de alfabetización."
+      ]
+    },
+    {
+      "word": "jail",
+      "translations": [
+        "cárcel",
+        "prisión"
+      ],
+      "senses": [
+        "Lugar donde se encierra a personas por orden legal, a menudo durante períodos cortos."
+      ],
+      "examples": [
+        "Pasó dos noches en la cárcel antes de la audiencia.",
+        "El juez le advirtió que otra infracción podría llevarlo a la cárcel."
+      ]
+    },
+    {
+      "word": "accuse",
+      "translations": [
+        "acusar"
+      ],
+      "senses": [
+        "Decir que alguien ha hecho algo indebido o ilegal."
+      ],
+      "examples": [
+        "La policía lo acusó de vender entradas falsificadas.",
+        "El comerciante no quería acusar a nadie sin pruebas."
+      ]
+    },
+    {
+      "word": "solitary confinement",
+      "translations": [
+        "aislamiento penitenciario",
+        "reclusión en aislamiento"
+      ],
+      "senses": [
+        "Medida por la que se mantiene a un preso solo y separado de los demás."
+      ],
+      "examples": [
+        "El preso pasó una semana en aislamiento.",
+        "El informe criticó el uso del aislamiento en la prisión."
+      ]
+    },
+    {
+      "word": "life sentence",
+      "translations": [
+        "cadena perpetua",
+        "prisión perpetua"
+      ],
+      "senses": [
+        "Pena de prisión que puede durar el resto de la vida de una persona."
+      ],
+      "examples": [
+        "El juez le impuso cadena perpetua por asesinato.",
+        "Cumple cadena perpetua en una prisión de alta seguridad."
+      ]
+    },
+    {
+      "word": "community service",
+      "translations": [
+        "trabajo comunitario",
+        "servicio a la comunidad"
+      ],
+      "senses": [
+        "Trabajo no remunerado para la comunidad que un tribunal impone como castigo."
+      ],
+      "examples": [
+        "El tribunal le ordenó hacer trabajo comunitario.",
+        "Cumplió el servicio comunitario en una tienda benéfica."
+      ]
+    },
+    {
+      "word": "restraining order",
+      "translations": [
+        "orden de alejamiento",
+        "orden de protección"
+      ],
+      "senses": [
+        "Orden judicial que prohíbe acercarse a una persona o ponerse en contacto con ella."
+      ],
+      "examples": [
+        "Solicitó una orden de alejamiento después de recibir varias amenazas.",
+        "Lo detuvieron por incumplir la orden de alejamiento."
+      ]
+    },
+    {
+      "word": "legal aid",
+      "translations": [
+        "asistencia jurídica gratuita",
+        "ayuda para gastos legales"
+      ],
+      "senses": [
+        "Ayuda pública con los gastos legales para quienes no pueden pagarlos."
+      ],
+      "examples": [
+        "La asesora le ayudó a solicitar asistencia jurídica gratuita.",
+        "Sin ayuda para los gastos legales, no podía pagar un abogado."
+      ]
+    },
+    {
+      "word": "civil liberties",
+      "translations": [
+        "libertades civiles"
+      ],
+      "senses": [
+        "Libertades básicas que protegen a las personas de los abusos de poder del gobierno."
+      ],
+      "examples": [
+        "Los abogados dijeron que la prohibición amenazaba las libertades civiles.",
+        "El grupo llevó el caso a los tribunales para defender las libertades civiles."
+      ]
+    },
+    {
+      "word": "self-defence",
+      "translations": [
+        "defensa propia",
+        "legítima defensa"
+      ],
+      "senses": [
+        "Acción de protegerte cuando alguien te ataca o está a punto de hacerlo."
+      ],
+      "examples": [
+        "Dijo al tribunal que había actuado en defensa propia.",
+        "El jurado aceptó su argumento de legítima defensa."
+      ]
+    },
+    {
+      "word": "pay a fine",
+      "translations": [
+        "pagar una multa"
+      ],
+      "senses": [
+        "Pagar dinero como castigo por incumplir una norma o ley."
+      ],
+      "examples": [
+        "Tuvo que pagar una multa por conducir sin seguro.",
+        "El dueño de la tienda aceptó pagar una multa."
+      ]
+    },
+    {
+      "word": "report a crime",
+      "translations": [
+        "denunciar un delito"
+      ],
+      "senses": [
+        "Avisar a la policía de que ha ocurrido un delito."
+      ],
+      "examples": [
+        "Quisiera denunciar un delito que ocurrió ayer.",
+        "Fue a la comisaría a denunciar un delito."
+      ]
+    }
+  ]
+}
