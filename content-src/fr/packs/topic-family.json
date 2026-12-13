@@ -1,0 +1,1376 @@
+{
+  "pack": "topic-family",
+  "lang": "fr",
+  "title": "Famille et relations",
+  "description": "Famille, amis, rendez-vous amoureux, disputes et fêtes",
+  "words": [
+    {
+      "word": "relative",
+      "translations": [
+        "membre de la famille",
+        "parent"
+      ],
+      "senses": [
+        "Personne de ta famille, par exemple une tante ou un cousin."
+      ],
+      "examples": [
+        "Une personne de ma famille nous a prêté son appartement pour le week-end.",
+        "Tu as de la famille dans les environs ?"
+      ]
+    },
+    {
+      "word": "sibling",
+      "translations": [
+        "frère ou sœur"
+      ],
+      "senses": [
+        "Un de tes frères ou une de tes sœurs."
+      ],
+      "examples": [
+        "Est-ce qu’un de tes frères ou sœurs vit encore chez tes parents ?",
+        "Comme j’étais l’aîné, je gardais souvent les plus jeunes."
+      ]
+    },
+    {
+      "word": "cousin",
+      "translations": [
+        "cousin",
+        "cousine"
+      ],
+      "senses": [
+        "Enfant de ta tante ou de ton oncle."
+      ],
+      "examples": [
+        "Mon cousin et moi, on a grandi dans la même rue.",
+        "Deux de ses cousins sont venus dîner."
+      ]
+    },
+    {
+      "word": "niece",
+      "translations": [
+        "nièce"
+      ],
+      "senses": [
+        "Fille de ton frère ou de ta sœur, ou du frère ou de la sœur de la personne avec qui tu es en couple."
+      ],
+      "examples": [
+        "Ma nièce fête ses six ans samedi.",
+        "On est allés chercher notre nièce à son cours de danse."
+      ]
+    },
+    {
+      "word": "nephew",
+      "translations": [
+        "neveu"
+      ],
+      "senses": [
+        "Fils de ton frère ou de ta sœur, ou du frère ou de la sœur de la personne avec qui tu es en couple."
+      ],
+      "examples": [
+        "Mon neveu n’arrête pas de demander un lapin.",
+        "Ses neveux lui ont préparé le petit déjeuner pour son anniversaire."
+      ]
+    },
+    {
+      "word": "friendship",
+      "translations": [
+        "amitié"
+      ],
+      "senses": [
+        "Relation entre des personnes qui tiennent l’une à l’autre en tant qu’amies."
+      ],
+      "examples": [
+        "Le déménagement a mis notre amitié à rude épreuve.",
+        "Leur amitié a commencé au déjeuner du premier jour."
+      ]
+    },
+    {
+      "word": "date",
+      "translations": [
+        "rendez-vous amoureux",
+        "rendez-vous"
+      ],
+      "senses": [
+        "Rencontre entre deux personnes qui s’intéressent l’une à l’autre sur le plan amoureux."
+      ],
+      "examples": [
+        "Pour notre deuxième rendez-vous, on est allés au bowling.",
+        "Elle avait rendez-vous avec quelqu’un de son cours de yoga."
+      ]
+    },
+    {
+      "word": "wedding",
+      "translations": [
+        "mariage",
+        "noces"
+      ],
+      "senses": [
+        "Cérémonie et fête au cours desquelles deux personnes se marient."
+      ],
+      "examples": [
+        "Ils ont fêté leur mariage en petit comité en mai.",
+        "Les photos de notre mariage sont enfin arrivées hier."
+      ]
+    },
+    {
+      "word": "get along",
+      "translations": [
+        "bien s’entendre"
+      ],
+      "senses": [
+        "Avoir de bonnes relations avec quelqu’un."
+      ],
+      "examples": [
+        "Ma sœur et moi, on s’entend beaucoup mieux maintenant.",
+        "Tu t’entends bien avec les parents de la personne avec qui tu es en couple ?"
+      ]
+    },
+    {
+      "word": "keep in touch",
+      "translations": [
+        "garder le contact",
+        "rester en contact"
+      ],
+      "senses": [
+        "Continuer à se parler ou à s’écrire au fil du temps."
+      ],
+      "examples": [
+        "On garde le contact même si elle vit à l’étranger.",
+        "Comment gardes-tu le contact avec tes amis de l’école ?"
+      ]
+    },
+    {
+      "word": "boyfriend",
+      "translations": [
+        "petit ami",
+        "copain"
+      ],
+      "senses": [
+        "Garçon ou homme avec qui une personne a une relation amoureuse."
+      ],
+      "examples": [
+        "Mon petit ami a rencontré mes parents dimanche.",
+        "Son copain nous a aidés à décorer la salle."
+      ]
+    },
+    {
+      "word": "girlfriend",
+      "translations": [
+        "petite amie",
+        "copine"
+      ],
+      "senses": [
+        "Fille ou femme avec qui une personne a une relation amoureuse."
+      ],
+      "examples": [
+        "J’ai rencontré ma petite amie au mariage d’un ami.",
+        "Ben vient dîner avec sa copine ?"
+      ]
+    },
+    {
+      "word": "make friends",
+      "translations": [
+        "se faire des amis",
+        "se lier d’amitié"
+      ],
+      "senses": [
+        "Faire connaissance avec des personnes et devenir leur ami."
+      ],
+      "examples": [
+        "J’ai eu du mal à me faire des amis après mon déménagement.",
+        "Les enfants se font souvent des amis en jouant ensemble."
+      ]
+    },
+    {
+      "word": "childhood",
+      "translations": [
+        "enfance"
+      ],
+      "senses": [
+        "Période de la vie où l’on est enfant."
+      ],
+      "examples": [
+        "On a passé la majeure partie de notre enfance chez Mamie.",
+        "Papa parle rarement de son enfance."
+      ]
+    },
+    {
+      "word": "grow up",
+      "translations": [
+        "grandir",
+        "devenir adulte"
+      ],
+      "senses": [
+        "Passer de l’enfance à l’âge adulte."
+      ],
+      "examples": [
+        "Tu as grandi dans une famille nombreuse ?",
+        "J’aimerais que mes enfants grandissent près de leurs cousins."
+      ]
+    },
+    {
+      "word": "anniversary",
+      "translations": [
+        "anniversaire",
+        "commémoration"
+      ],
+      "senses": [
+        "Date à laquelle on se souvient d’un événement survenu une année précédente."
+      ],
+      "examples": [
+        "On cuisine toujours ensemble pour notre anniversaire.",
+        "Mamie prépare une fête pour leurs cinquante ans de mariage."
+      ]
+    },
+    {
+      "word": "invitation",
+      "translations": [
+        "invitation"
+      ],
+      "senses": [
+        "Message qui demande à quelqu’un de venir à un événement."
+      ],
+      "examples": [
+        "Est-ce qu’ils ont déjà envoyé tous les faire-part de mariage ?",
+        "Merci de m’avoir invité à ton déjeuner d’anniversaire."
+      ]
+    },
+    {
+      "word": "fall out",
+      "translations": [
+        "se disputer",
+        "se brouiller"
+      ],
+      "senses": [
+        "Avoir une dispute qui abîme une amitié ou une relation."
+      ],
+      "examples": [
+        "Tu t’es encore disputé avec ta sœur ?",
+        "Je ne veux pas qu’on se brouille pour une histoire d’argent."
+      ]
+    },
+    {
+      "word": "apologise",
+      "translations": [
+        "s’excuser",
+        "demander pardon"
+      ],
+      "senses": [
+        "Dire qu’on regrette quelque chose qu’on a fait."
+      ],
+      "examples": [
+        "Je devrais m’excuser d’avoir manqué ton anniversaire.",
+        "Elle s’est excusée auprès de son frère avant de partir."
+      ]
+    },
+    {
+      "word": "forgive",
+      "translations": [
+        "pardonner"
+      ],
+      "senses": [
+        "Cesser d’en vouloir à quelqu’un parce qu’il t’a blessé ou contrarié."
+      ],
+      "examples": [
+        "J’espère que tu pourras me pardonner d’avoir oublié.",
+        "Il ne pouvait pas pardonner à son frère d’en avoir parlé à tout le monde."
+      ]
+    },
+    {
+      "word": "aunt",
+      "translations": [
+        "tante"
+      ],
+      "senses": [
+        "Sœur de l’un de tes parents, ou épouse de ton oncle ou de ta tante."
+      ],
+      "examples": [
+        "Ma tante apporte toujours trop de gâteau.",
+        "On s’est assis avec ma tante après le mariage."
+      ]
+    },
+    {
+      "word": "uncle",
+      "translations": [
+        "oncle"
+      ],
+      "senses": [
+        "Frère de l’un de tes parents, ou mari de ta tante ou de ton oncle."
+      ],
+      "examples": [
+        "Mon oncle m’a appris à faire du vélo.",
+        "Son oncle n’a pas pu venir à la fête."
+      ]
+    },
+    {
+      "word": "grandparent",
+      "translations": [
+        "grand-parent",
+        "grand-père",
+        "grand-mère"
+      ],
+      "senses": [
+        "Mère ou père de l’un de tes parents."
+      ],
+      "examples": [
+        "Il y avait toujours au moins un grand-parent à chaque spectacle de l’école.",
+        "Ses grands-parents habitent juste à l’extérieur de Bristol."
+      ]
+    },
+    {
+      "word": "grandchild",
+      "translations": [
+        "petit-enfant",
+        "petit-fils",
+        "petite-fille"
+      ],
+      "senses": [
+        "Enfant de ton fils ou de ta fille."
+      ],
+      "examples": [
+        "Papa a emmené le plus jeune de ses petits-enfants au zoo.",
+        "Mon premier petit-enfant est né en juillet."
+      ]
+    },
+    {
+      "word": "toddler",
+      "translations": [
+        "tout-petit",
+        "jeune enfant"
+      ],
+      "senses": [
+        "Très jeune enfant qui apprend à marcher ou qui vient d’apprendre."
+      ],
+      "examples": [
+        "Notre petite veut tout faire toute seule.",
+        "Les tout-petits étaient encore réveillés quand on est rentrés."
+      ]
+    },
+    {
+      "word": "teenager",
+      "translations": [
+        "adolescent",
+        "ado"
+      ],
+      "senses": [
+        "Personne qui a entre treize et dix-neuf ans."
+      ],
+      "examples": [
+        "À l’adolescence, j’étais rarement d’accord avec mes parents.",
+        "Leur ado préfère faire la fête avec ses amis."
+      ]
+    },
+    {
+      "word": "twin",
+      "translations": [
+        "jumeau",
+        "jumelle"
+      ],
+      "senses": [
+        "Un des deux enfants nés de la même mère lors de la même grossesse."
+      ],
+      "examples": [
+        "Mon jumeau et moi partageons un gâteau d’anniversaire tous les ans.",
+        "Les jumeaux ont choisi des tenues complètement différentes pour la fête."
+      ]
+    },
+    {
+      "word": "mate",
+      "translations": [
+        "copain",
+        "pote",
+        "ami"
+      ],
+      "senses": [
+        "Ami, surtout en anglais britannique familier."
+      ],
+      "examples": [
+        "Un copain de l’école passe tout à l’heure.",
+        "C’est ma meilleure amie depuis qu’on a cinq ans."
+      ]
+    },
+    {
+      "word": "in-laws",
+      "translations": [
+        "belle-famille",
+        "beaux-parents"
+      ],
+      "senses": [
+        "Famille de ton mari ou de ta femme, en particulier ses parents."
+      ],
+      "examples": [
+        "On passe le Nouvel An avec ma belle-famille.",
+        "Sa belle-famille l’a aidée à s’occuper des jumeaux."
+      ]
+    },
+    {
+      "word": "single parent",
+      "translations": [
+        "parent solo",
+        "parent isolé"
+      ],
+      "senses": [
+        "Personne qui élève un enfant sans vivre en couple."
+      ],
+      "examples": [
+        "Comme elle élève seule ses enfants, elle organise soigneusement chaque week-end.",
+        "Mon père nous a élevés seul pendant plusieurs années."
+      ]
+    },
+    {
+      "word": "celebrate",
+      "translations": [
+        "fêter",
+        "célébrer"
+      ],
+      "senses": [
+        "Faire quelque chose d’agréable pour marquer une date ou un événement important."
+      ],
+      "examples": [
+        "On fête son anniversaire chez ma sœur.",
+        "Comment as-tu fêté tes fiançailles ?"
+      ]
+    },
+    {
+      "word": "breakup",
+      "translations": [
+        "rupture",
+        "séparation"
+      ],
+      "senses": [
+        "Fin d’une relation amoureuse."
+      ],
+      "examples": [
+        "Je suis retourné vivre chez Maman après la rupture.",
+        "Ni l’un ni l’autre ne voulait parler de la rupture."
+      ]
+    },
+    {
+      "word": "divorce",
+      "translations": [
+        "divorce"
+      ],
+      "senses": [
+        "Fin légale d’un mariage."
+      ],
+      "examples": [
+        "Ils sont restés amis après le divorce.",
+        "Les enfants continuent à voir leurs deux parents après le divorce."
+      ]
+    },
+    {
+      "word": "engaged",
+      "translations": [
+        "fiancé"
+      ],
+      "senses": [
+        "Qui a convenu de se marier avec quelqu’un."
+      ],
+      "examples": [
+        "Ma sœur s’est fiancée quand elle était en Espagne.",
+        "Combien de temps ont duré tes fiançailles avant ton mariage ?"
+      ]
+    },
+    {
+      "word": "take after",
+      "translations": [
+        "ressembler à",
+        "tenir de"
+      ],
+      "senses": [
+        "Ressembler par le physique ou le comportement à une personne plus âgée de sa famille."
+      ],
+      "examples": [
+        "On dit que je tiens de ma tante.",
+        "Les jumeaux ressemblent-ils à leur père ?"
+      ]
+    },
+    {
+      "word": "hang out",
+      "translations": [
+        "passer du temps",
+        "traîner",
+        "se retrouver"
+      ],
+      "senses": [
+        "Passer du temps dans un endroit ou avec quelqu’un, sans programme particulier."
+      ],
+      "examples": [
+        "Tu passes encore du temps avec tes amis de l’école ?",
+        "On traînait chez Nina après les cours."
+      ]
+    },
+    {
+      "word": "lose touch",
+      "translations": [
+        "perdre le contact",
+        "perdre de vue"
+      ],
+      "senses": [
+        "Cesser peu à peu de se parler ou de s’écrire."
+      ],
+      "examples": [
+        "Je ne veux pas qu’on perde le contact après l’école.",
+        "Il est facile de se perdre de vue quand on vit loin l’un de l’autre."
+      ]
+    },
+    {
+      "word": "reunion",
+      "translations": [
+        "retrouvailles",
+        "réunion"
+      ],
+      "senses": [
+        "Rencontre entre des membres d’une famille ou des amis qui ne se sont pas vus depuis un certain temps."
+      ],
+      "examples": [
+        "Notre réunion de famille a rassemblé des cousins venus de quatre pays.",
+        "J’ai reconnu sa voix tout de suite quand on s’est retrouvés."
+      ]
+    },
+    {
+      "word": "supportive",
+      "translations": [
+        "qui apporte son soutien",
+        "encourageant"
+      ],
+      "senses": [
+        "Qui aide ou encourage les autres quand ils en ont besoin."
+      ],
+      "examples": [
+        "Mes parents nous ont soutenus quand on a décidé de se séparer.",
+        "Je ne m’attendais pas à ce que sa famille nous soutienne autant."
+      ]
+    },
+    {
+      "word": "acquaintance",
+      "translations": [
+        "connaissance"
+      ],
+      "senses": [
+        "Personne que l’on connaît un peu sans la considérer comme une amie."
+      ],
+      "examples": [
+        "C’est une connaissance que j’ai rencontrée par mon cousin.",
+        "J’ai croisé une ancienne connaissance au mariage."
+      ]
+    },
+    {
+      "word": "misunderstanding",
+      "translations": [
+        "malentendu",
+        "quiproquo"
+      ],
+      "senses": [
+        "Erreur sur ce qu’une personne veut dire, souhaite ou a accepté."
+      ],
+      "examples": [
+        "À cause d’un malentendu, on s’est attendus dans deux cafés différents.",
+        "On a dissipé le malentendu avant la fête."
+      ]
+    },
+    {
+      "word": "spouse",
+      "translations": [
+        "conjoint",
+        "époux",
+        "épouse"
+      ],
+      "senses": [
+        "Personne avec laquelle tu es marié."
+      ],
+      "examples": [
+        "Tu peux venir à la cérémonie avec ton conjoint.",
+        "Son conjoint est indiqué comme personne à contacter en cas d’urgence."
+      ]
+    },
+    {
+      "word": "mother-in-law",
+      "translations": [
+        "belle-mère (mère du conjoint)"
+      ],
+      "senses": [
+        "Mère de la personne avec qui tu es marié."
+      ],
+      "examples": [
+        "J’ai demandé à ma belle-mère sa recette de tarte.",
+        "Ma belle-mère loge chez nous cette semaine."
+      ]
+    },
+    {
+      "word": "father-in-law",
+      "translations": [
+        "beau-père (père du conjoint)"
+      ],
+      "senses": [
+        "Père de la personne avec qui tu es marié."
+      ],
+      "examples": [
+        "Mon beau-père tient à prendre la photo de famille.",
+        "Son beau-père a raconté son enfance aux enfants."
+      ]
+    },
+    {
+      "word": "stepmother",
+      "translations": [
+        "belle-mère (épouse d’un parent)"
+      ],
+      "senses": [
+        "Femme mariée à l’un de tes parents qui n’est pas ta mère."
+      ],
+      "examples": [
+        "Ma belle-mère m’a aidée à choisir ma robe de mariée.",
+        "Il passe ses dimanches avec son père et sa belle-mère."
+      ]
+    },
+    {
+      "word": "stepfather",
+      "translations": [
+        "beau-père (mari d’un parent)"
+      ],
+      "senses": [
+        "Homme marié à l’un de tes parents qui n’est pas ton père."
+      ],
+      "examples": [
+        "Mon beau-père m’a raccompagné à pied après la fête.",
+        "Elle a demandé à son beau-père de l’aider avec le bébé."
+      ]
+    },
+    {
+      "word": "half-brother",
+      "translations": [
+        "demi-frère"
+      ],
+      "senses": [
+        "Frère avec qui tu n’as qu’un seul parent en commun."
+      ],
+      "examples": [
+        "J’ai rencontré mon demi-frère à dix-huit ans.",
+        "Son demi-frère a la même mère que lui, mais un autre père."
+      ]
+    },
+    {
+      "word": "half-sister",
+      "translations": [
+        "demi-sœur"
+      ],
+      "senses": [
+        "Sœur avec qui tu n’as qu’un seul parent en commun."
+      ],
+      "examples": [
+        "Papa m’a appelé pour me dire que j’avais une demi-sœur.",
+        "Ma demi-sœur et moi, on n’a pas le même père."
+      ]
+    },
+    {
+      "word": "only child",
+      "translations": [
+        "enfant unique"
+      ],
+      "senses": [
+        "Enfant qui n’a ni frère ni sœur."
+      ],
+      "examples": [
+        "Comme j’étais enfant unique, j’adorais aller voir mes cousins.",
+        "Lena a été enfant unique jusqu’à l’âge de dix ans."
+      ]
+    },
+    {
+      "word": "family tree",
+      "translations": [
+        "arbre généalogique"
+      ],
+      "senses": [
+        "Schéma qui montre les liens entre les membres d’une famille."
+      ],
+      "examples": [
+        "Papi a dessiné notre arbre généalogique sur une serviette.",
+        "Il y a trois générations sur cet arbre généalogique."
+      ]
+    },
+    {
+      "word": "close-knit",
+      "translations": [
+        "soudé",
+        "uni"
+      ],
+      "senses": [
+        "Dont les membres entretiennent des liens forts et se soutiennent beaucoup."
+      ],
+      "examples": [
+        "On a grandi dans une famille soudée.",
+        "C’est un groupe très soudé qui se connaît depuis l’école."
+      ]
+    },
+    {
+      "word": "upbringing",
+      "translations": [
+        "éducation"
+      ],
+      "senses": [
+        "Façon dont tu as été élevé et éduqué pendant ton enfance."
+      ],
+      "examples": [
+        "J’ai reçu une éducation stricte, alors dormir chez des amis était un petit plaisir rare.",
+        "Ils avaient reçu des éducations très différentes mais étaient d’accord sur l’heure du coucher."
+      ]
+    },
+    {
+      "word": "raise",
+      "translations": [
+        "élever",
+        "éduquer"
+      ],
+      "senses": [
+        "Prendre soin d’enfants et les accompagner jusqu’à l’âge adulte."
+      ],
+      "examples": [
+        "Papa a élevé trois enfants tout seul.",
+        "Ils veulent élever leurs enfants près de leurs grands-parents."
+      ]
+    },
+    {
+      "word": "adopt",
+      "translations": [
+        "adopter"
+      ],
+      "senses": [
+        "Devenir légalement le parent d’un enfant né d’autres parents."
+      ],
+      "examples": [
+        "Mon oncle et ma tante ont adopté une petite fille.",
+        "Ils ont décidé d’adopter après en avoir parlé pendant des années."
+      ]
+    },
+    {
+      "word": "foster",
+      "translations": [
+        "accueillir en famille d’accueil",
+        "accueillir un enfant"
+      ],
+      "senses": [
+        "S’occuper d’un enfant chez soi sans devenir son parent légal."
+      ],
+      "examples": [
+        "Nos voisins ont accueilli deux frères pendant un an.",
+        "Est-ce qu’on pourrait accueillir un enfant sans chambre libre ?"
+      ]
+    },
+    {
+      "word": "orphan",
+      "translations": [
+        "orphelin"
+      ],
+      "senses": [
+        "Enfant dont les parents sont morts."
+      ],
+      "examples": [
+        "Mon grand-père s’est retrouvé orphelin à huit ans.",
+        "L’orphelin est allé vivre chez sa tante."
+      ]
+    },
+    {
+      "word": "guardian",
+      "translations": [
+        "tuteur",
+        "tutrice"
+      ],
+      "senses": [
+        "Adulte qui est légalement responsable d’une autre personne, souvent un enfant."
+      ],
+      "examples": [
+        "Ma tante est devenue ma tutrice quand j’avais douze ans.",
+        "Un parent ou un tuteur doit signer ce formulaire de l’école."
+      ]
+    },
+    {
+      "word": "babysitter",
+      "translations": [
+        "baby-sitter",
+        "personne qui garde les enfants"
+      ],
+      "senses": [
+        "Personne qui garde des enfants pendant que leurs parents sont sortis."
+      ],
+      "examples": [
+        "Notre baby-sitter ne peut rester que jusqu’à dix heures.",
+        "On n’a pas trouvé de baby-sitter pour le mariage."
+      ]
+    },
+    {
+      "word": "childcare",
+      "translations": [
+        "garde d’enfants"
+      ],
+      "senses": [
+        "Fait de surveiller et d’occuper les enfants quand leurs parents sont absents ou occupés."
+      ],
+      "examples": [
+        "Nos frais de garde ont augmenté quand on a déménagé.",
+        "On partage la garde des enfants avec une autre famille pendant les vacances."
+      ]
+    },
+    {
+      "word": "maternity leave",
+      "translations": [
+        "congé de maternité"
+      ],
+      "senses": [
+        "Période pendant laquelle une mère s’absente de son travail autour de la naissance de son bébé."
+      ],
+      "examples": [
+        "Elle commence son congé de maternité en mai.",
+        "Ma sœur a passé une partie de son congé de maternité chez nous."
+      ]
+    },
+    {
+      "word": "paternity leave",
+      "translations": [
+        "congé de paternité"
+      ],
+      "senses": [
+        "Période pendant laquelle un père s’absente de son travail quand un enfant rejoint la famille."
+      ],
+      "examples": [
+        "Il a pris un congé de paternité à la naissance des jumeaux.",
+        "Ton frère est toujours en congé de paternité ?"
+      ]
+    },
+    {
+      "word": "nappy",
+      "translations": [
+        "couche"
+      ],
+      "senses": [
+        "Pièce souple et absorbante qu’un bébé porte pour rester propre et au sec."
+      ],
+      "examples": [
+        "Tu peux changer la couche du bébé avant qu’on parte ?",
+        "Il y a une couche de rechange dans la poche de devant."
+      ]
+    },
+    {
+      "word": "pram",
+      "translations": [
+        "landau",
+        "poussette avec nacelle"
+      ],
+      "senses": [
+        "Petit véhicule que l’on pousse et dans lequel le bébé est allongé."
+      ],
+      "examples": [
+        "Elle s’est endormie dans son landau en rentrant à la maison.",
+        "Il n’y a pas de place pour le landau dans l’entrée."
+      ]
+    },
+    {
+      "word": "lullaby",
+      "translations": [
+        "berceuse"
+      ],
+      "senses": [
+        "Chanson douce qui aide un enfant à s’endormir."
+      ],
+      "examples": [
+        "Papa chantait la même berceuse tous les soirs.",
+        "Quelqu’un se souvient de la berceuse de Mamie ?"
+      ]
+    },
+    {
+      "word": "bedtime",
+      "translations": [
+        "heure du coucher"
+      ],
+      "senses": [
+        "Heure à laquelle une personne, surtout un enfant, va habituellement se coucher."
+      ],
+      "examples": [
+        "On peut veiller un peu plus tard que d’habitude ce soir ?",
+        "Le bain, c’est une demi-heure avant l’heure du coucher."
+      ]
+    },
+    {
+      "word": "household",
+      "translations": [
+        "foyer",
+        "ménage"
+      ],
+      "senses": [
+        "Ensemble des personnes qui vivent dans le même logement."
+      ],
+      "examples": [
+        "Chez nous, tout le monde met la main à la pâte en cuisine.",
+        "L’arrivée d’un bébé change le rythme de tout le foyer."
+      ]
+    },
+    {
+      "word": "generation",
+      "translations": [
+        "génération"
+      ],
+      "senses": [
+        "Personnes du même niveau dans une famille, comme l’ensemble des petits-enfants."
+      ],
+      "examples": [
+        "Trois générations étaient assises autour de la table.",
+        "Chaque génération ajoute des noms à l’arbre généalogique."
+      ]
+    },
+    {
+      "word": "surname",
+      "translations": [
+        "nom de famille"
+      ],
+      "senses": [
+        "Nom généralement écrit après le prénom en anglais."
+      ],
+      "examples": [
+        "Elle a gardé son nom de famille après le mariage.",
+        "Dan porte le même nom de famille que son beau-père."
+      ]
+    },
+    {
+      "word": "resemblance",
+      "translations": [
+        "ressemblance"
+      ],
+      "senses": [
+        "Points communs entre des personnes, surtout du point de vue physique."
+      ],
+      "examples": [
+        "Les deux cousins se ressemblent beaucoup.",
+        "Je vois la ressemblance quand elle rit."
+      ]
+    },
+    {
+      "word": "bring up",
+      "translations": [
+        "élever",
+        "éduquer"
+      ],
+      "senses": [
+        "S’occuper d’un enfant et l’éduquer à mesure qu’il grandit."
+      ],
+      "examples": [
+        "Ils ont décidé d’élever leurs enfants dans deux langues.",
+        "C’est difficile d’élever des jumeaux sans aide ?"
+      ]
+    },
+    {
+      "word": "blended family",
+      "translations": [
+        "famille recomposée"
+      ],
+      "senses": [
+        "Famille comprenant des enfants issus d’une relation précédente de l’un ou des deux membres du couple."
+      ],
+      "examples": [
+        "Dans notre famille recomposée, il y a quatre enfants et trois chats.",
+        "On a créé de nouvelles traditions dans notre famille recomposée."
+      ]
+    },
+    {
+      "word": "start a family",
+      "translations": [
+        "fonder une famille",
+        "avoir son premier enfant"
+      ],
+      "senses": [
+        "Avoir ou adopter son premier enfant."
+      ],
+      "examples": [
+        "Ils aimeraient fonder une famille l’année prochaine.",
+        "On a décidé d’avoir un enfant après s’être rapprochés de chez Maman."
+      ]
+    },
+    {
+      "word": "empty nest",
+      "translations": [
+        "nid vide",
+        "foyer après le départ des enfants"
+      ],
+      "senses": [
+        "Foyer dans lequel les parents vivent après le départ de leurs enfants."
+      ],
+      "examples": [
+        "Après notre départ, Maman a rempli la maison de plantes.",
+        "Ils ne se sont pas encore habitués à vivre dans la maison sans les enfants."
+      ]
+    },
+    {
+      "word": "godparent",
+      "translations": [
+        "parrain",
+        "marraine"
+      ],
+      "senses": [
+        "Personne choisie au baptême d’un enfant pour le guider et le soutenir."
+      ],
+      "examples": [
+        "Ma sœur m’a demandé d’être le parrain de son bébé.",
+        "Son parrain et sa marraine sont venus à son goûter d’anniversaire."
+      ]
+    },
+    {
+      "word": "pen pal",
+      "translations": [
+        "correspondant",
+        "correspondante"
+      ],
+      "senses": [
+        "Personne avec qui on se lie d’amitié en s’écrivant régulièrement."
+      ],
+      "examples": [
+        "J’ai enfin rencontré mon correspondant l’été dernier.",
+        "Ma correspondante m’a envoyé une carte du pays de Galles."
+      ]
+    },
+    {
+      "word": "bond",
+      "translations": [
+        "lien",
+        "attachement"
+      ],
+      "senses": [
+        "Sentiment fort de proximité ou de confiance entre des personnes."
+      ],
+      "examples": [
+        "Les jumeaux ont un lien très fort.",
+        "Cuisiner ensemble les a rapprochés."
+      ]
+    },
+    {
+      "word": "estranged",
+      "translations": [
+        "en rupture",
+        "brouillé",
+        "sans contact"
+      ],
+      "senses": [
+        "Qui a perdu le lien étroit qu’il avait avec son conjoint ou un membre de sa famille."
+      ],
+      "examples": [
+        "Son père, avec qui elle ne parlait plus, n’est pas venu au mariage.",
+        "Ils ne se parlent plus depuis la mort de leur mère."
+      ]
+    },
+    {
+      "word": "confide",
+      "translations": [
+        "se confier",
+        "confier un secret"
+      ],
+      "senses": [
+        "Parler d’une chose personnelle ou intime à quelqu’un en qui on a confiance."
+      ],
+      "examples": [
+        "Je peux tout confier à ma sœur.",
+        "Il s’est confié à moi après la rupture."
+      ]
+    },
+    {
+      "word": "loyal",
+      "translations": [
+        "fidèle",
+        "loyal"
+      ],
+      "senses": [
+        "Qui continue à soutenir quelqu’un même quand les choses se compliquent."
+      ],
+      "examples": [
+        "Sam est resté fidèle à son ami malgré la dispute.",
+        "C’est une amie fidèle qui prend toujours de mes nouvelles."
+      ]
+    },
+    {
+      "word": "mutual friend",
+      "translations": [
+        "ami commun",
+        "amie commune"
+      ],
+      "senses": [
+        "Personne qui est amie avec deux personnes qui se connaissent."
+      ],
+      "examples": [
+        "Une amie commune nous a présentés à sa fête d’anniversaire.",
+        "On a appris leurs fiançailles par un ami commun."
+      ]
+    },
+    {
+      "word": "gathering",
+      "translations": [
+        "réunion",
+        "rencontre",
+        "rassemblement"
+      ],
+      "senses": [
+        "Occasion où un groupe de personnes se retrouve."
+      ],
+      "examples": [
+        "On s’est réunis en petit comité pour l’anniversaire de Maman.",
+        "À la fin de chaque réunion de famille, quelqu’un finit par raconter cette histoire."
+      ]
+    },
+    {
+      "word": "quarrel",
+      "translations": [
+        "dispute",
+        "querelle"
+      ],
+      "senses": [
+        "Désaccord exprimé avec colère, souvent entre des personnes qui se connaissent bien."
+      ],
+      "examples": [
+        "Leur dispute est partie d’une histoire de pull emprunté.",
+        "Je me sens vraiment mal à cause de notre dispute d’hier soir."
+      ]
+    },
+    {
+      "word": "apology",
+      "translations": [
+        "excuses",
+        "demande de pardon"
+      ],
+      "senses": [
+        "Paroles ou message par lesquels on exprime ses regrets."
+      ],
+      "examples": [
+        "Je te dois des excuses pour ce que j’ai dit.",
+        "Elle a accepté ses excuses, mais elle avait encore besoin de prendre un peu de distance."
+      ]
+    },
+    {
+      "word": "reconcile",
+      "translations": [
+        "se réconcilier"
+      ],
+      "senses": [
+        "Retrouver de bonnes relations après une dispute sérieuse ou une séparation."
+      ],
+      "examples": [
+        "Les sœurs se sont réconciliées après une longue discussion.",
+        "Il veut se réconcilier avec son père."
+      ]
+    },
+    {
+      "word": "compromise",
+      "translations": [
+        "faire un compromis",
+        "faire des concessions"
+      ],
+      "senses": [
+        "Arriver à un accord en renonçant à une partie de ce qu’on voulait."
+      ],
+      "examples": [
+        "On a trouvé un compromis et rendu visite aux deux familles pendant les fêtes de Noël.",
+        "Ni l’un ni l’autre ne voulait faire de concessions sur la liste des invités."
+      ]
+    },
+    {
+      "word": "boundaries",
+      "translations": [
+        "limites personnelles",
+        "limites"
+      ],
+      "senses": [
+        "Limites que l’on fixe à ce qu’on juge acceptable dans une relation."
+      ],
+      "examples": [
+        "Ils ont fixé des limites aux visites à l’improviste.",
+        "Mes amis respectent les limites que je fixe quand il s’agit de prêter de l’argent."
+      ]
+    },
+    {
+      "word": "hug",
+      "translations": [
+        "prendre dans ses bras",
+        "serrer dans ses bras"
+      ],
+      "senses": [
+        "Entourer quelqu’un de ses bras pour lui montrer son affection ou le réconforter."
+      ],
+      "examples": [
+        "Elle a pris son père dans ses bras à la gare.",
+        "Mon petit cousin veut toujours faire un câlin à tout le monde avant de partir."
+      ]
+    },
+    {
+      "word": "blind date",
+      "translations": [
+        "rendez-vous à l’aveugle",
+        "rendez-vous avec un inconnu"
+      ],
+      "senses": [
+        "Rendez-vous amoureux avec quelqu’un que tu n’as encore jamais rencontré."
+      ],
+      "examples": [
+        "Nos amis nous ont arrangé un rendez-vous à l’aveugle.",
+        "Mon premier rendez-vous à l’aveugle a duré cinq minutes."
+      ]
+    },
+    {
+      "word": "engagement",
+      "translations": [
+        "fiançailles"
+      ],
+      "senses": [
+        "Promesse de se marier, ou période avant le mariage."
+      ],
+      "examples": [
+        "Ils ont annoncé leurs fiançailles au petit déjeuner.",
+        "On a gardé nos fiançailles secrètes pendant une semaine."
+      ]
+    },
+    {
+      "word": "propose",
+      "translations": [
+        "faire sa demande",
+        "demander en mariage"
+      ],
+      "senses": [
+        "Demander à quelqu’un de t’épouser."
+      ],
+      "examples": [
+        "Leah l’a demandé en mariage sur la plage.",
+        "J’ai failli faire tomber la bague au moment de faire ma demande."
+      ]
+    },
+    {
+      "word": "bride",
+      "translations": [
+        "mariée",
+        "future mariée"
+      ],
+      "senses": [
+        "Femme le jour de son mariage ou juste avant."
+      ],
+      "examples": [
+        "La mariée portait le collier de sa mère.",
+        "La mariée a remercié tout le monde d’être venu de si loin."
+      ]
+    },
+    {
+      "word": "groom",
+      "translations": [
+        "marié",
+        "futur marié"
+      ],
+      "senses": [
+        "Homme le jour de son mariage ou juste avant."
+      ],
+      "examples": [
+        "Le marié avait oublié où il avait mis les alliances.",
+        "On s’est assis avec la famille du marié pendant le dîner."
+      ]
+    },
+    {
+      "word": "bridesmaid",
+      "translations": [
+        "demoiselle d’honneur"
+      ],
+      "senses": [
+        "Femme ou fille qui accompagne et assiste la mariée pendant le mariage."
+      ],
+      "examples": [
+        "Ma cousine m’a demandé d’être sa demoiselle d’honneur.",
+        "Une demoiselle d’honneur a tenu les fleurs pendant que la mariée signait."
+      ]
+    },
+    {
+      "word": "honeymoon",
+      "translations": [
+        "lune de miel",
+        "voyage de noces"
+      ],
+      "senses": [
+        "Vacances que prend un couple après son mariage."
+      ],
+      "examples": [
+        "On a passé notre lune de miel dans une petite maison au bord de la mer.",
+        "Ils ont repoussé leur voyage de noces à septembre."
+      ]
+    },
+    {
+      "word": "separate",
+      "translations": [
+        "se séparer"
+      ],
+      "senses": [
+        "Cesser de vivre ensemble en couple."
+      ],
+      "examples": [
+        "Mes parents se sont séparés quand j’avais six ans.",
+        "Ils ont décidé d’un commun accord de se séparer avant l’été."
+      ]
+    },
+    {
+      "word": "celebration",
+      "translations": [
+        "fête",
+        "célébration"
+      ],
+      "senses": [
+        "Événement organisé pour marquer une occasion heureuse ou importante."
+      ],
+      "examples": [
+        "La fête a continué longtemps après que les enfants se sont endormis.",
+        "Nos voisins se sont joints à la fête après le dîner."
+      ]
+    },
+    {
+      "word": "guest list",
+      "translations": [
+        "liste des invités"
+      ],
+      "senses": [
+        "Liste des personnes invitées à un événement précis."
+      ],
+      "examples": [
+        "Tante Ruth n’est pas encore sur la liste des invités.",
+        "On a dû réduire la liste des invités au mariage."
+      ]
+    },
+    {
+      "word": "host",
+      "translations": [
+        "hôte",
+        "hôtesse",
+        "personne qui reçoit"
+      ],
+      "senses": [
+        "Personne qui invite des gens à manger, à lui rendre visite ou à venir à une fête."
+      ],
+      "examples": [
+        "Notre hôte nous a présentés à tout le monde pendant la fête.",
+        "On a apporté des fleurs à notre hôte."
+      ]
+    },
+    {
+      "word": "birthday card",
+      "translations": [
+        "carte d’anniversaire"
+      ],
+      "senses": [
+        "Carte qu’on donne ou qu’on envoie à quelqu’un pour son anniversaire."
+      ],
+      "examples": [
+        "Les jumeaux ont fabriqué une carte d’anniversaire pour Papa.",
+        "J’ai retrouvé ta carte d’anniversaire sous une pile de courrier."
+      ]
+    },
+    {
+      "word": "wrapping paper",
+      "translations": [
+        "papier cadeau",
+        "papier d’emballage"
+      ],
+      "senses": [
+        "Papier décoratif qui sert à emballer les cadeaux."
+      ],
+      "examples": [
+        "Le chat s’est endormi sur le papier cadeau.",
+        "J’ai réutilisé du papier cadeau de mon anniversaire."
+      ]
+    }
+  ]
+}

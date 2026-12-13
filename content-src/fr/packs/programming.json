@@ -1,0 +1,501 @@
+{
+  "pack": "programming",
+  "lang": "fr",
+  "title": "Programmation",
+  "description": "Vocabulaire du code, de la documentation, des tickets et des réunions d’équipe",
+  "words": [
+    {
+      "word": "deploy",
+      "translations": [
+        "déployer",
+        "mettre en production"
+      ],
+      "senses": [
+        "Installer du nouveau code ou une application sur un serveur pour que les utilisateurs y aient accès."
+      ],
+      "examples": [
+        "On déploie en production tous les vendredis.",
+        "Le correctif a été déployé il y a une heure."
+      ]
+    },
+    {
+      "word": "deprecated",
+      "translations": [
+        "obsolète",
+        "déconseillé",
+        "déprécié"
+      ],
+      "senses": [
+        "Qui fonctionne encore, mais dont l’usage est désormais déconseillé et qui risque d’être supprimé."
+      ],
+      "examples": [
+        "Cette méthode est obsolète. Utilise la nouvelle.",
+        "L’ancienne API a été déclarée obsolète l’an dernier."
+      ]
+    },
+    {
+      "word": "refactor",
+      "translations": [
+        "restructurer le code",
+        "refactoriser"
+      ],
+      "senses": [
+        "Modifier la structure du code en conservant le même comportement."
+      ],
+      "examples": [
+        "Restructurons cette fonction avant d’ajouter des fonctionnalités.",
+        "Le module a été remanié et réparti dans des fichiers plus petits."
+      ]
+    },
+    {
+      "word": "implement",
+      "translations": [
+        "implémenter",
+        "mettre en œuvre",
+        "réaliser"
+      ],
+      "senses": [
+        "Concrétiser une idée ou un plan, ou faire fonctionner une fonctionnalité."
+      ],
+      "examples": [
+        "Qui va développer la page de connexion ?",
+        "La classe implémente cette interface."
+      ]
+    },
+    {
+      "word": "dependency",
+      "translations": [
+        "dépendance"
+      ],
+      "senses": [
+        "Bibliothèque ou service dont ton code a besoin pour fonctionner."
+      ],
+      "examples": [
+        "Mets les dépendances à jour avant la sortie de la nouvelle version.",
+        "Ce paquet n’a aucune dépendance."
+      ]
+    },
+    {
+      "word": "feasible",
+      "translations": [
+        "faisable",
+        "réalisable"
+      ],
+      "senses": [
+        "Que l’on peut faire en pratique."
+      ],
+      "examples": [
+        "C’est faisable d’ici lundi ?",
+        "Le plan est techniquement réalisable."
+      ]
+    },
+    {
+      "word": "estimate",
+      "translations": [
+        "estimer",
+        "évaluation",
+        "estimation"
+      ],
+      "senses": [
+        "Évaluer le temps ou les efforts que quelque chose va demander."
+      ],
+      "examples": [
+        "Tu peux estimer la durée de cette tâche ?",
+        "J’estime que ça prendra trois jours."
+      ]
+    },
+    {
+      "word": "requirement",
+      "translations": [
+        "exigence",
+        "critère requis"
+      ],
+      "senses": [
+        "Fonction ou caractéristique que le système ou le produit doit avoir."
+      ],
+      "examples": [
+        "Les exigences ont encore changé.",
+        "Un chargement rapide est une exigence essentielle."
+      ]
+    },
+    {
+      "word": "issue",
+      "translations": [
+        "ticket",
+        "tâche",
+        "signalement"
+      ],
+      "senses": [
+        "Tâche ou signalement de bogue dans un outil de suivi."
+      ],
+      "examples": [
+        "J’ai ouvert un ticket sur GitHub.",
+        "Ce ticket t’est attribué."
+      ]
+    },
+    {
+      "word": "merge",
+      "translations": [
+        "fusionner"
+      ],
+      "senses": [
+        "Intégrer les modifications d’une branche dans une autre."
+      ],
+      "examples": [
+        "Fusionne ma branche dans main, s’il te plaît.",
+        "La demande de fusion a été intégrée."
+      ]
+    },
+    {
+      "word": "revert",
+      "translations": [
+        "annuler",
+        "revenir à l’état précédent"
+      ],
+      "senses": [
+        "Annuler une modification pour retrouver l’état précédent."
+      ],
+      "examples": [
+        "On a dû annuler le dernier commit.",
+        "Si ça ne fonctionne plus, rétablis la configuration précédente."
+      ]
+    },
+    {
+      "word": "handle",
+      "translations": [
+        "gérer",
+        "traiter"
+      ],
+      "senses": [
+        "Prendre en charge un événement, une erreur ou une requête dans le code."
+      ],
+      "examples": [
+        "Cette fonction gère toutes les erreurs.",
+        "Le serveur peut traiter mille requêtes par seconde."
+      ]
+    },
+    {
+      "word": "throw",
+      "translations": [
+        "lever une exception",
+        "lancer une exception"
+      ],
+      "senses": [
+        "Déclencher une erreur ou une exception dans le code."
+      ],
+      "examples": [
+        "L’analyseur lève une exception quand l’entrée est invalide.",
+        "Ne lève pas d’exception dans cette fonction de rappel."
+      ]
+    },
+    {
+      "word": "retrieve",
+      "translations": [
+        "récupérer",
+        "extraire"
+      ],
+      "senses": [
+        "Aller chercher des données à l’endroit où elles sont stockées."
+      ],
+      "examples": [
+        "L’appli récupère les données utilisateur via l’API.",
+        "On ne peut pas récupérer les fichiers supprimés."
+      ]
+    },
+    {
+      "word": "store",
+      "translations": [
+        "stocker",
+        "conserver",
+        "enregistrer"
+      ],
+      "senses": [
+        "Garder des données pour pouvoir les utiliser plus tard."
+      ],
+      "examples": [
+        "Les mots de passe doivent être stockés sous forme de condensats.",
+        "On conserve les journaux pendant trente jours."
+      ]
+    },
+    {
+      "word": "scalable",
+      "translations": [
+        "capable de monter en charge",
+        "évolutif"
+      ],
+      "senses": [
+        "Qui continue de bien fonctionner quand le nombre d’utilisateurs ou le volume de données augmente."
+      ],
+      "examples": [
+        "Il nous faut une architecture capable de monter en charge.",
+        "L’ancienne architecture ne tenait pas la montée en charge."
+      ]
+    },
+    {
+      "word": "reliable",
+      "translations": [
+        "fiable",
+        "sûr"
+      ],
+      "senses": [
+        "Qui fonctionne bien de manière régulière et sur lequel on peut compter."
+      ],
+      "examples": [
+        "Cette bibliothèque est rapide et fiable.",
+        "Il nous faut un test plus fiable."
+      ]
+    },
+    {
+      "word": "maintainable",
+      "translations": [
+        "facile à maintenir",
+        "maintenable"
+      ],
+      "senses": [
+        "Facile à comprendre, à modifier et à corriger par la suite."
+      ],
+      "examples": [
+        "De petites fonctions facilitent la maintenance du code.",
+        "Est-ce que cette solution sera facile à maintenir ?"
+      ]
+    },
+    {
+      "word": "bottleneck",
+      "translations": [
+        "goulot d’étranglement",
+        "point de blocage"
+      ],
+      "senses": [
+        "Partie d’un système qui ralentit l’ensemble."
+      ],
+      "examples": [
+        "La base de données est notre principal goulot d’étranglement.",
+        "On a repéré le goulot d’étranglement avec un profileur."
+      ]
+    },
+    {
+      "word": "workaround",
+      "translations": [
+        "solution de contournement",
+        "solution provisoire"
+      ],
+      "senses": [
+        "Façon d’éviter les effets d’un problème sans le résoudre."
+      ],
+      "examples": [
+        "C’est juste une solution de contournement, le problème reste à corriger.",
+        "Est-ce qu’il y a moyen de contourner ce bogue ?"
+      ]
+    },
+    {
+      "word": "edge case",
+      "translations": [
+        "cas limite"
+      ],
+      "senses": [
+        "Situation inhabituelle qui se présente aux limites des valeurs possibles."
+      ],
+      "examples": [
+        "Tu as testé les cas limites ?",
+        "Une liste vide est un cas limite."
+      ]
+    },
+    {
+      "word": "backward compatible",
+      "translations": [
+        "rétrocompatible"
+      ],
+      "senses": [
+        "Qui continue de fonctionner avec les anciennes versions."
+      ],
+      "examples": [
+        "La nouvelle API est rétrocompatible.",
+        "Cette modification rompt la compatibilité avec les anciennes versions."
+      ]
+    },
+    {
+      "word": "assign",
+      "translations": [
+        "attribuer",
+        "affecter",
+        "assigner"
+      ],
+      "senses": [
+        "Confier une tâche à quelqu’un ou donner une valeur à une variable."
+      ],
+      "examples": [
+        "La tâche a été attribuée à Anna.",
+        "Affecte le résultat à une variable."
+      ]
+    },
+    {
+      "word": "allocate",
+      "translations": [
+        "allouer",
+        "réserver",
+        "attribuer"
+      ],
+      "senses": [
+        "Réserver de la mémoire, du temps ou de l’argent à un usage précis."
+      ],
+      "examples": [
+        "Le programme alloue de la mémoire à chaque requête.",
+        "On a réservé deux jours pour les tests."
+      ]
+    },
+    {
+      "word": "concurrent",
+      "translations": [
+        "concurrent",
+        "simultané"
+      ],
+      "senses": [
+        "Qui se déroule ou s’exécute en même temps qu’autre chose."
+      ],
+      "examples": [
+        "Le serveur traite des requêtes simultanées.",
+        "Des écritures concurrentes peuvent altérer les données."
+      ]
+    },
+    {
+      "word": "trigger",
+      "translations": [
+        "déclencher",
+        "provoquer",
+        "déclencheur"
+      ],
+      "senses": [
+        "Faire démarrer une action ou un processus."
+      ],
+      "examples": [
+        "Un push déclenche le pipeline d’intégration continue.",
+        "Une entrée vide déclenche ce bogue."
+      ]
+    },
+    {
+      "word": "outage",
+      "translations": [
+        "panne",
+        "interruption de service"
+      ],
+      "senses": [
+        "Période pendant laquelle un service ne fonctionne pas."
+      ],
+      "examples": [
+        "La panne a duré deux heures.",
+        "On a rédigé un rapport sur l’interruption de service."
+      ]
+    },
+    {
+      "word": "rollback",
+      "translations": [
+        "retour à la version précédente",
+        "retour arrière"
+      ],
+      "senses": [
+        "Rétablissement d’une version antérieure du système qui fonctionnait."
+      ],
+      "examples": [
+        "On est revenus à la version précédente après l’échec du déploiement.",
+        "Peut-on revenir à la version précédente ?"
+      ]
+    },
+    {
+      "word": "straightforward",
+      "translations": [
+        "simple",
+        "clair"
+      ],
+      "senses": [
+        "Facile à comprendre ou à faire."
+      ],
+      "examples": [
+        "Le correctif est assez simple.",
+        "La configuration est simple."
+      ]
+    },
+    {
+      "word": "tradeoff",
+      "translations": [
+        "compromis"
+      ],
+      "senses": [
+        "Choix qui consiste à sacrifier un avantage pour en obtenir un autre."
+      ],
+      "examples": [
+        "Il faut trouver un compromis entre la vitesse et l’utilisation de la mémoire.",
+        "Toute conception implique des compromis."
+      ]
+    },
+    {
+      "word": "verbose",
+      "translations": [
+        "verbeux",
+        "détaillé"
+      ],
+      "senses": [
+        "Qui emploie ou affiche plus de mots ou de détails que nécessaire."
+      ],
+      "examples": [
+        "Lance la commande en mode détaillé.",
+        "Ce code est trop verbeux."
+      ]
+    },
+    {
+      "word": "consistent",
+      "translations": [
+        "cohérent",
+        "uniforme"
+      ],
+      "senses": [
+        "Qui garde toujours le même style ou le même comportement."
+      ],
+      "examples": [
+        "Garde une convention de nommage uniforme.",
+        "Les données doivent rester cohérentes."
+      ]
+    },
+    {
+      "word": "redundant",
+      "translations": [
+        "redondant",
+        "superflu"
+      ],
+      "senses": [
+        "Inutile parce que quelque chose d’autre remplit déjà la même fonction."
+      ],
+      "examples": [
+        "Cette vérification est redondante.",
+        "Supprime le code redondant."
+      ]
+    },
+    {
+      "word": "throughput",
+      "translations": [
+        "débit",
+        "capacité de traitement"
+      ],
+      "senses": [
+        "Quantité de travail qu’un système peut accomplir dans un temps donné."
+      ],
+      "examples": [
+        "La mise en cache a augmenté notre débit.",
+        "On mesure le débit en requêtes par seconde."
+      ]
+    },
+    {
+      "word": "deadline",
+      "translations": [
+        "date limite",
+        "échéance"
+      ],
+      "senses": [
+        "Moment avant lequel il faut avoir terminé quelque chose."
+      ],
+      "examples": [
+        "La date limite est vendredi prochain.",
+        "On n’a pas respecté l’échéance."
+      ]
+    }
+  ]
+}

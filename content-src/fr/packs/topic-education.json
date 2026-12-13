@@ -1,0 +1,1390 @@
+{
+  "pack": "topic-education",
+  "lang": "fr",
+  "title": "Études et examens",
+  "description": "École, université, cours, examens et notes",
+  "words": [
+    {
+      "word": "classroom",
+      "translations": [
+        "salle de classe"
+      ],
+      "senses": [
+        "Pièce où les élèves suivent les cours."
+      ],
+      "examples": [
+        "Notre salle de classe est à côté de la bibliothèque.",
+        "Laisse ton sac devant la salle de classe, s’il te plaît."
+      ]
+    },
+    {
+      "word": "homework",
+      "translations": [
+        "devoirs"
+      ],
+      "senses": [
+        "Travail que l’enseignant demande de faire en dehors des cours."
+      ],
+      "examples": [
+        "On a des devoirs pour lundi ?",
+        "J’ai laissé mes devoirs de maths dans le bus."
+      ]
+    },
+    {
+      "word": "assignment",
+      "translations": [
+        "devoir",
+        "travail à rendre"
+      ],
+      "senses": [
+        "Travail précis à faire dans le cadre d’un cours."
+      ],
+      "examples": [
+        "Le premier devoir est une courte dissertation.",
+        "Il me faut un jour de plus pour finir ce devoir."
+      ]
+    },
+    {
+      "word": "grade",
+      "translations": [
+        "note"
+      ],
+      "senses": [
+        "Lettre ou chiffre qui indique la qualité du travail d’un élève."
+      ],
+      "examples": [
+        "Tu as eu quelle note en chimie ?",
+        "La dissertation compte dans ta note finale."
+      ]
+    },
+    {
+      "word": "exam",
+      "translations": [
+        "examen"
+      ],
+      "senses": [
+        "Épreuve officielle qui vérifie les connaissances ou les capacités d’une personne."
+      ],
+      "examples": [
+        "L’examen commence à neuf heures précises.",
+        "On peut utiliser une calculatrice pendant l’examen."
+      ]
+    },
+    {
+      "word": "subject",
+      "translations": [
+        "matière",
+        "discipline"
+      ],
+      "senses": [
+        "Domaine de connaissances enseigné à l’école ou à l’université."
+      ],
+      "examples": [
+        "L’histoire était ma matière préférée à l’école.",
+        "Quelles matières est-ce que tu prends l’année prochaine ?"
+      ]
+    },
+    {
+      "word": "coursework",
+      "translations": [
+        "travaux de cours",
+        "devoirs notés"
+      ],
+      "senses": [
+        "Ensemble des travaux effectués pendant un cours qui peuvent compter dans la note finale."
+      ],
+      "examples": [
+        "Les travaux de cours comptent pour la moitié de la note.",
+        "Maya a passé son dimanche à rattraper son retard dans ses travaux."
+      ]
+    },
+    {
+      "word": "lecture",
+      "translations": [
+        "cours magistral",
+        "conférence"
+      ],
+      "senses": [
+        "Exposé donné à un groupe pour lui enseigner un sujet."
+      ],
+      "examples": [
+        "Il y avait foule au cours sur le changement climatique.",
+        "J’ai raté les dix premières minutes du cours."
+      ]
+    },
+    {
+      "word": "degree",
+      "translations": [
+        "diplôme universitaire",
+        "grade universitaire"
+      ],
+      "senses": [
+        "Diplôme obtenu au terme d’une formation universitaire."
+      ],
+      "examples": [
+        "Elle a un diplôme universitaire en histoire.",
+        "Combien de temps faut-il pour obtenir un diplôme en soins infirmiers ?"
+      ]
+    },
+    {
+      "word": "textbook",
+      "translations": [
+        "manuel scolaire",
+        "manuel"
+      ],
+      "senses": [
+        "Livre utilisé en classe ou chez soi pour étudier une matière."
+      ],
+      "examples": [
+        "Ouvre ton manuel à la page quarante.",
+        "J’ai acheté un manuel de physique d’occasion."
+      ]
+    },
+    {
+      "word": "classmate",
+      "translations": [
+        "camarade de classe",
+        "camarade de promotion"
+      ],
+      "senses": [
+        "Personne qui étudie dans la même classe que toi."
+      ],
+      "examples": [
+        "Ma camarade de classe m’a prêté ses notes.",
+        "Chaque élève a interviewé un camarade de classe pour le projet."
+      ]
+    },
+    {
+      "word": "timetable",
+      "translations": [
+        "emploi du temps",
+        "horaire"
+      ],
+      "senses": [
+        "Liste qui indique à quels moments ont lieu les cours ou d’autres activités."
+      ],
+      "examples": [
+        "Il y a une erreur dans mon emploi du temps.",
+        "Avec le nouvel emploi du temps, on n’a pas cours le vendredi."
+      ]
+    },
+    {
+      "word": "term",
+      "translations": [
+        "trimestre",
+        "période scolaire"
+      ],
+      "senses": [
+        "Une des périodes qui divisent l’année scolaire ou universitaire."
+      ],
+      "examples": [
+        "Le trimestre d’automne se termine juste avant Noël.",
+        "Ce trimestre, on a des cours de natation tous les vendredis."
+      ]
+    },
+    {
+      "word": "lesson",
+      "translations": [
+        "cours",
+        "leçon"
+      ],
+      "senses": [
+        "Moment où quelqu’un t’enseigne une matière ou un savoir-faire."
+      ],
+      "examples": [
+        "On a notre premier cours de français demain.",
+        "Le cours s’est terminé par un jeu sur les fractions."
+      ]
+    },
+    {
+      "word": "revise",
+      "translations": [
+        "réviser",
+        "revoir ses cours"
+      ],
+      "senses": [
+        "Étudier de nouveau quelque chose pour s’en souvenir le jour d’une épreuve."
+      ],
+      "examples": [
+        "Je vais réviser la chimie après le dîner.",
+        "On a révisé ensemble à la bibliothèque pour l’examen."
+      ]
+    },
+    {
+      "word": "graduate",
+      "translations": [
+        "obtenir son diplôme",
+        "terminer ses études"
+      ],
+      "senses": [
+        "Terminer ses études universitaires et obtenir un diplôme."
+      ],
+      "examples": [
+        "Ma sœur obtiendra son diplôme universitaire en juillet.",
+        "Il a été le premier de sa famille à obtenir un diplôme universitaire."
+      ]
+    },
+    {
+      "word": "campus",
+      "translations": [
+        "campus",
+        "site universitaire"
+      ],
+      "senses": [
+        "Ensemble des bâtiments et des terrains d’une université ou d’un établissement supérieur."
+      ],
+      "examples": [
+        "Est-ce que les étudiants de première année peuvent vivre sur le campus ?",
+        "Le campus est à dix minutes de la gare."
+      ]
+    },
+    {
+      "word": "tuition",
+      "translations": [
+        "cours",
+        "enseignement",
+        "soutien scolaire"
+      ],
+      "senses": [
+        "Enseignement donné à une personne ou à un petit groupe."
+      ],
+      "examples": [
+        "Elle prend des cours de soutien en maths le samedi.",
+        "Le centre propose des cours individuels pour adultes."
+      ]
+    },
+    {
+      "word": "scholarship",
+      "translations": [
+        "bourse d’études",
+        "bourse"
+      ],
+      "senses": [
+        "Somme attribuée à un étudiant pour l’aider à financer ses études."
+      ],
+      "examples": [
+        "Il a obtenu une bourse pour faire des études d’ingénieur.",
+        "La bourse couvre les livres et le loyer."
+      ]
+    },
+    {
+      "word": "enrol",
+      "translations": [
+        "s’inscrire",
+        "inscrire"
+      ],
+      "senses": [
+        "Rejoindre officiellement un cours ou ajouter quelqu’un à la liste des élèves."
+      ],
+      "examples": [
+        "Puis-je m’inscrire au cours du soir en ligne ?",
+        "On a inscrit notre fille à l’école du quartier."
+      ]
+    },
+    {
+      "word": "semester",
+      "translations": [
+        "semestre"
+      ],
+      "senses": [
+        "Une des deux grandes périodes de cours de l’année universitaire."
+      ],
+      "examples": [
+        "Je suis quatre modules ce semestre.",
+        "La bibliothèque ferme plus tard pendant le semestre."
+      ]
+    },
+    {
+      "word": "diploma",
+      "translations": [
+        "diplôme",
+        "certificat"
+      ],
+      "senses": [
+        "Titre ou document reçu après avoir terminé une formation."
+      ],
+      "examples": [
+        "Elle a préparé un diplôme dans le domaine de la petite enfance.",
+        "Son diplôme est arrivé par la poste la semaine dernière."
+      ]
+    },
+    {
+      "word": "curriculum",
+      "translations": [
+        "programme scolaire",
+        "programme d’études"
+      ],
+      "senses": [
+        "Ensemble des matières et des notions que les élèves doivent étudier."
+      ],
+      "examples": [
+        "La musique fait toujours partie du programme scolaire.",
+        "Le nouveau programme comprend les bases de la cuisine."
+      ]
+    },
+    {
+      "word": "take an exam",
+      "translations": [
+        "passer un examen"
+      ],
+      "senses": [
+        "Se présenter à une épreuve officielle qui teste ses connaissances ou ses compétences."
+      ],
+      "examples": [
+        "Est-ce que je dois passer un examen en juin ?",
+        "Tu peux passer un examen dans un centre près de chez toi."
+      ]
+    },
+    {
+      "word": "attendance",
+      "translations": [
+        "présence",
+        "assiduité"
+      ],
+      "senses": [
+        "Fait d’être présent en cours ou régularité avec laquelle on y assiste."
+      ],
+      "examples": [
+        "L’école fait l’appel tous les matins.",
+        "Il est devenu plus assidu après avoir changé de classe."
+      ]
+    },
+    {
+      "word": "absent",
+      "translations": [
+        "absent"
+      ],
+      "senses": [
+        "Qui n’est pas en cours alors qu’on attend sa présence."
+      ],
+      "examples": [
+        "Ella était absente de l’école à cause d’un rhume.",
+        "Si tu es absent demain, demande à quelqu’un de te passer ses notes."
+      ]
+    },
+    {
+      "word": "hand in",
+      "translations": [
+        "rendre",
+        "remettre",
+        "déposer"
+      ],
+      "senses": [
+        "Donner un travail à la personne chargée de le corriger."
+      ],
+      "examples": [
+        "Où est-ce qu’on rend nos dissertations ?",
+        "Tu peux déposer le formulaire à l’accueil."
+      ]
+    },
+    {
+      "word": "resit",
+      "translations": [
+        "repasser un examen",
+        "passer au rattrapage"
+      ],
+      "senses": [
+        "Passer de nouveau un examen, généralement parce qu’on l’a raté."
+      ],
+      "examples": [
+        "Je dois repasser mon examen de maths en août.",
+        "Puis-je repasser seulement l’oral ?"
+      ]
+    },
+    {
+      "word": "mark",
+      "translations": [
+        "note",
+        "point"
+      ],
+      "senses": [
+        "Chiffre ou lettre qui indique la qualité d’un travail."
+      ],
+      "examples": [
+        "J’ai perdu un point parce que j’ai mal écrit mon nom de famille.",
+        "Jay a obtenu la note maximale au test d’orthographe."
+      ]
+    },
+    {
+      "word": "pass mark",
+      "translations": [
+        "note minimale",
+        "note de passage"
+      ],
+      "senses": [
+        "Note minimale qu’il faut obtenir pour réussir un examen."
+      ],
+      "examples": [
+        "Il faut obtenir soixante pour cent pour réussir cette épreuve.",
+        "Ma note était juste en dessous du seuil de réussite."
+      ]
+    },
+    {
+      "word": "fail",
+      "translations": [
+        "rater",
+        "échouer à"
+      ],
+      "senses": [
+        "Obtenir une note trop basse pour réussir une épreuve ou valider un cours."
+      ],
+      "examples": [
+        "Il m’a manqué deux points pour réussir l’examen.",
+        "Qu’est-ce qui se passe si je rate ce module ?"
+      ]
+    },
+    {
+      "word": "oral",
+      "translations": [
+        "oral"
+      ],
+      "senses": [
+        "Qui se fait en parlant, comme un examen ou un exposé."
+      ],
+      "examples": [
+        "Mon examen oral n’a duré que quinze minutes.",
+        "Chaque groupe fera un petit compte rendu oral."
+      ]
+    },
+    {
+      "word": "written",
+      "translations": [
+        "écrit"
+      ],
+      "senses": [
+        "Qui se fait par écrit, comme un examen ou un devoir."
+      ],
+      "examples": [
+        "On a un contrôle écrit chaque vendredi.",
+        "Le tuteur a ajouté des remarques écrites sur ma dissertation."
+      ]
+    },
+    {
+      "word": "worksheet",
+      "translations": [
+        "fiche d’exercices",
+        "fiche de travail"
+      ],
+      "senses": [
+        "Feuille de questions ou d’activités sur lesquelles les élèves doivent travailler."
+      ],
+      "examples": [
+        "Fais la première partie de la fiche avec un camarade.",
+        "Il y a des fiches d’exercices en plus près de la porte."
+      ]
+    },
+    {
+      "word": "notebook",
+      "translations": [
+        "cahier",
+        "carnet"
+      ],
+      "senses": [
+        "Ensemble de feuilles vierges ou lignées reliées, pour prendre des notes."
+      ],
+      "examples": [
+        "Il me faut un cahier à part pour le vocabulaire de français.",
+        "Elle a esquissé le schéma dans son cahier."
+      ]
+    },
+    {
+      "word": "whiteboard",
+      "translations": [
+        "tableau blanc"
+      ],
+      "senses": [
+        "Tableau blanc et lisse sur lequel on écrit avec des feutres spéciaux."
+      ],
+      "examples": [
+        "Tu peux effacer le tableau blanc avant de partir ?",
+        "Notre professeur a tracé une frise chronologique sur le tableau blanc."
+      ]
+    },
+    {
+      "word": "locker",
+      "translations": [
+        "casier"
+      ],
+      "senses": [
+        "Petit placard que l’on peut fermer à clé pour y mettre ses affaires."
+      ],
+      "examples": [
+        "Mes affaires de sport sont encore dans mon casier.",
+        "J’ai encore oublié le code de mon casier."
+      ]
+    },
+    {
+      "word": "canteen",
+      "translations": [
+        "cantine"
+      ],
+      "senses": [
+        "Lieu où les élèves ou les salariés peuvent prendre leurs repas."
+      ],
+      "examples": [
+        "Retrouvons-nous à la cantine pour déjeuner.",
+        "La cantine de l’école sert de la soupe le jeudi."
+      ]
+    },
+    {
+      "word": "headteacher",
+      "translations": [
+        "directeur d’école",
+        "directrice d’école",
+        "chef d’établissement"
+      ],
+      "senses": [
+        "Personne qui dirige une école."
+      ],
+      "examples": [
+        "La directrice a accueilli les nouveaux élèves lors du rassemblement.",
+        "On a demandé au chef d’établissement quelles étaient les règles concernant l’uniforme."
+      ]
+    },
+    {
+      "word": "pupil",
+      "translations": [
+        "élève",
+        "écolier"
+      ],
+      "senses": [
+        "Enfant qui va à l’école."
+      ],
+      "examples": [
+        "Chaque élève a choisi un livre à emporter chez lui.",
+        "Les élèves plus âgés donnent un coup de main à la bibliothèque de l’école."
+      ]
+    },
+    {
+      "word": "kindergarten",
+      "translations": [
+        "maternelle",
+        "jardin d’enfants"
+      ],
+      "senses": [
+        "Classe ou école pour les enfants d’environ cinq ans."
+      ],
+      "examples": [
+        "Mon fils entre à la maternelle en septembre.",
+        "Ils ont appris cette chanson à la maternelle."
+      ]
+    },
+    {
+      "word": "nursery",
+      "translations": [
+        "crèche",
+        "garderie"
+      ],
+      "senses": [
+        "Lieu où l’on s’occupe des jeunes enfants avant leur entrée à l’école."
+      ],
+      "examples": [
+        "Je vais chercher ma fille à la crèche à trois heures.",
+        "La crèche a un bac à sable et un potager."
+      ]
+    },
+    {
+      "word": "preschool",
+      "translations": [
+        "école maternelle",
+        "établissement préscolaire"
+      ],
+      "senses": [
+        "Lieu où les jeunes enfants apprennent et jouent avant d’entrer à l’école primaire."
+      ],
+      "examples": [
+        "À la maternelle, Leo a appris à reconnaître son prénom.",
+        "Chaque matin, on raconte des histoires aux enfants de la maternelle."
+      ]
+    },
+    {
+      "word": "primary school",
+      "translations": [
+        "école primaire"
+      ],
+      "senses": [
+        "Au Royaume-Uni, école pour les enfants d’environ cinq à onze ans."
+      ],
+      "examples": [
+        "J’ai rencontré Ben à l’école primaire.",
+        "Il y a une école primaire au bout de notre rue."
+      ]
+    },
+    {
+      "word": "secondary school",
+      "translations": [
+        "établissement secondaire",
+        "école secondaire"
+      ],
+      "senses": [
+        "Établissement où les enfants vont après l’école primaire."
+      ],
+      "examples": [
+        "Nos jumeaux entrent dans le secondaire cet automne.",
+        "Leur établissement a une petite salle de théâtre."
+      ]
+    },
+    {
+      "word": "boarding school",
+      "translations": [
+        "internat",
+        "école avec internat"
+      ],
+      "senses": [
+        "École où les élèves vivent en plus d’y étudier."
+      ],
+      "examples": [
+        "Elle est entrée à l’internat à treize ans.",
+        "L’internat autorise les élèves à rentrer chez eux le week-end."
+      ]
+    },
+    {
+      "word": "detention",
+      "translations": [
+        "retenue",
+        "heure de colle"
+      ],
+      "senses": [
+        "Punition qui oblige un élève à rester à l’école après les cours."
+      ],
+      "examples": [
+        "J’ai eu une heure de colle pour avoir lancé du papier en classe.",
+        "Sam a dû manquer l’entraînement de foot à cause d’une retenue."
+      ]
+    },
+    {
+      "word": "bullying",
+      "translations": [
+        "harcèlement",
+        "intimidation répétée"
+      ],
+      "senses": [
+        "Fait de blesser ou d’effrayer à répétition une personne qui a du mal à se défendre."
+      ],
+      "examples": [
+        "À qui les parents doivent-ils parler en cas de harcèlement scolaire ?",
+        "Les élèves ont réalisé un court métrage sur le cyberharcèlement."
+      ]
+    },
+    {
+      "word": "school uniform",
+      "translations": [
+        "uniforme scolaire"
+      ],
+      "senses": [
+        "Tenue que les élèves d’un établissement doivent porter."
+      ],
+      "examples": [
+        "Où puis-je acheter un uniforme scolaire d’occasion ?",
+        "On n’avait pas besoin de porter l’uniforme pendant la sortie."
+      ]
+    },
+    {
+      "word": "assessment",
+      "translations": [
+        "évaluation"
+      ],
+      "senses": [
+        "Tâche ou démarche qui sert à mesurer les progrès d’un élève."
+      ],
+      "examples": [
+        "L’évaluation finale comprend un bref entretien.",
+        "Des évaluations régulières aident les enseignants à repérer tôt les lacunes."
+      ]
+    },
+    {
+      "word": "tutorial",
+      "translations": [
+        "séance en petit groupe",
+        "travaux dirigés",
+        "cours individuel"
+      ],
+      "senses": [
+        "Cours donné par un enseignant à un élève ou à un petit groupe."
+      ],
+      "examples": [
+        "On discute de nos dissertations pendant la séance hebdomadaire en petit groupe.",
+        "Mon TD tombe en même temps que le cours magistral de chimie."
+      ]
+    },
+    {
+      "word": "seminar",
+      "translations": [
+        "séminaire"
+      ],
+      "senses": [
+        "Cours pendant lequel un groupe discute en détail d’un sujet."
+      ],
+      "examples": [
+        "Lis le premier chapitre avant le séminaire de jeudi.",
+        "On a débattu de cette question dans notre séminaire d’histoire."
+      ]
+    },
+    {
+      "word": "tutor",
+      "translations": [
+        "professeur particulier",
+        "tuteur",
+        "enseignant référent"
+      ],
+      "senses": [
+        "Enseignant qui aide un élève ou un petit groupe."
+      ],
+      "examples": [
+        "J’ai trouvé un professeur particulier de maths pour mon fils.",
+        "Mon tuteur m’a montré comment faire le plan d’une dissertation."
+      ]
+    },
+    {
+      "word": "lecturer",
+      "translations": [
+        "enseignant à l’université",
+        "enseignant du supérieur"
+      ],
+      "senses": [
+        "Personne dont le métier est d’enseigner à l’université ou dans un autre établissement supérieur."
+      ],
+      "examples": [
+        "L’enseignante a mis son diaporama en ligne après le cours.",
+        "J’ai demandé une liste de lectures à l’enseignant."
+      ]
+    },
+    {
+      "word": "undergraduate",
+      "translations": [
+        "étudiant de premier cycle",
+        "étudiant en licence"
+      ],
+      "senses": [
+        "Étudiant qui prépare son premier diplôme universitaire."
+      ],
+      "examples": [
+        "J’ai travaillé à la bibliothèque pendant mes études de premier cycle.",
+        "Le laboratoire accueille deux étudiants de premier cycle chaque été."
+      ]
+    },
+    {
+      "word": "postgraduate",
+      "translations": [
+        "étudiant en master ou en doctorat"
+      ],
+      "senses": [
+        "Étudiant qui poursuit des études universitaires après son premier diplôme."
+      ],
+      "examples": [
+        "La salle de lecture est réservée aux étudiants en master et en doctorat.",
+        "Le département attribue un mentor à chaque étudiant de master ou de doctorat."
+      ]
+    },
+    {
+      "word": "dissertation",
+      "translations": [
+        "mémoire",
+        "thèse"
+      ],
+      "senses": [
+        "Travail écrit de recherche, relativement long, préparé en vue d’un diplôme."
+      ],
+      "examples": [
+        "Je rédige mon mémoire sur les habitudes de lecture des enfants.",
+        "Elle doit rendre son mémoire à la fin du mois de mai."
+      ]
+    },
+    {
+      "word": "thesis",
+      "translations": [
+        "thèse"
+      ],
+      "senses": [
+        "Long travail de recherche original rédigé pour obtenir un diplôme universitaire avancé."
+      ],
+      "examples": [
+        "Sa thèse de doctorat porte sur la façon dont les enfants apprennent les verbes.",
+        "J’ai passé un an à recueillir des données pour ma thèse."
+      ]
+    },
+    {
+      "word": "vocational",
+      "translations": [
+        "professionnel",
+        "à visée professionnelle"
+      ],
+      "senses": [
+        "Qui prépare à exercer un métier en particulier."
+      ],
+      "examples": [
+        "L’établissement propose des formations professionnelles en plomberie.",
+        "Il a choisi une formation professionnelle après avoir quitté l’école."
+      ]
+    },
+    {
+      "word": "placement",
+      "translations": [
+        "stage",
+        "période de stage"
+      ],
+      "senses": [
+        "Période de travail qui permet de gagner de l’expérience dans le cadre d’une formation."
+      ],
+      "examples": [
+        "Demain, je commence mon stage d’enseignement dans une école primaire du coin.",
+        "On doit trouver nos stages nous-mêmes."
+      ]
+    },
+    {
+      "word": "module",
+      "translations": [
+        "module",
+        "unité d’enseignement"
+      ],
+      "senses": [
+        "Partie d’une formation consacrée à un sujet précis."
+      ],
+      "examples": [
+        "J’ai choisi un module sur la poésie moderne.",
+        "Tu auras une nouvelle liste de lectures pour chaque module."
+      ]
+    },
+    {
+      "word": "elective",
+      "translations": [
+        "matière au choix",
+        "option"
+      ],
+      "senses": [
+        "Cours choisi parmi plusieurs possibilités dans un programme d’études."
+      ],
+      "examples": [
+        "J’ai choisi la photographie en option cette année.",
+        "Tous les étudiants prennent deux options en dernière année."
+      ]
+    },
+    {
+      "word": "compulsory",
+      "translations": [
+        "obligatoire"
+      ],
+      "senses": [
+        "Que tout le monde doit faire parce qu’une règle l’exige."
+      ],
+      "examples": [
+        "Les maths sont obligatoires en première année.",
+        "Il y a une séance de sécurité obligatoire avant l’accès au labo."
+      ]
+    },
+    {
+      "word": "optional",
+      "translations": [
+        "facultatif",
+        "optionnel"
+      ],
+      "senses": [
+        "Que l’on peut choisir de faire ou de prendre, sans y être obligé."
+      ],
+      "examples": [
+        "Les lectures supplémentaires sont facultatives cette semaine.",
+        "On peut suivre un cours facultatif de programmation."
+      ]
+    },
+    {
+      "word": "prerequisite",
+      "translations": [
+        "prérequis",
+        "condition préalable"
+      ],
+      "senses": [
+        "Ce qu’il faut avoir ou faire avant de pouvoir commencer un cours."
+      ],
+      "examples": [
+        "Il faut connaître les bases de l’algèbre pour suivre ce module.",
+        "Est-ce qu’il y a des prérequis pour le cours du soir ?"
+      ]
+    },
+    {
+      "word": "syllabus",
+      "translations": [
+        "programme du cours",
+        "programme de l’examen"
+      ],
+      "senses": [
+        "Liste des sujets traités dans un cours ou à un examen."
+      ],
+      "examples": [
+        "On doit connaître tout ce qui figure au programme ?",
+        "Le nouveau programme met davantage l’accent sur l’expression orale."
+      ]
+    },
+    {
+      "word": "prospectus",
+      "translations": [
+        "brochure de présentation",
+        "brochure d’information"
+      ],
+      "senses": [
+        "Brochure qui présente une école ou une université aux futurs étudiants."
+      ],
+      "examples": [
+        "La brochure recense tous les cours à temps partiel.",
+        "Tu pourrais m’envoyer un exemplaire de la brochure de l’établissement ?"
+      ]
+    },
+    {
+      "word": "open day",
+      "translations": [
+        "journée portes ouvertes"
+      ],
+      "senses": [
+        "Journée où les visiteurs peuvent découvrir un lieu et poser des questions."
+      ],
+      "examples": [
+        "J’ai rencontré deux étudiants en ingénierie à la journée portes ouvertes.",
+        "Est-ce qu’il faut s’inscrire pour la journée portes ouvertes ?"
+      ]
+    },
+    {
+      "word": "admission",
+      "translations": [
+        "admission",
+        "entrée"
+      ],
+      "senses": [
+        "Autorisation de rejoindre un établissement ou un cours, ou procédure pour l’obtenir."
+      ],
+      "examples": [
+        "L’admission à la formation dépend de tes résultats aux examens.",
+        "On a fait une demande d’admission dans trois établissements différents."
+      ]
+    },
+    {
+      "word": "enrolment",
+      "translations": [
+        "inscription"
+      ],
+      "senses": [
+        "Démarche qui consiste à ajouter son nom sur la liste officielle des étudiants."
+      ],
+      "examples": [
+        "Les inscriptions aux cours du soir ouvrent lundi.",
+        "Apporte un justificatif de domicile pour t’inscrire."
+      ]
+    },
+    {
+      "word": "apply for a place",
+      "translations": [
+        "poser sa candidature",
+        "demander une place"
+      ],
+      "senses": [
+        "Demander officiellement à rejoindre une école, une université ou une formation."
+      ],
+      "examples": [
+        "Tu peux poser ta candidature sur le site de l’établissement.",
+        "Est-ce que je peux poser ma candidature avant de recevoir mes résultats ?"
+      ]
+    },
+    {
+      "word": "bursary",
+      "translations": [
+        "bourse sur critères sociaux",
+        "aide financière aux étudiants"
+      ],
+      "senses": [
+        "Somme versée à un étudiant qui a besoin d’aide pour financer ses études."
+      ],
+      "examples": [
+        "La bourse m’a aidé à payer mes trajets en train.",
+        "Demande à l’établissement si tu as droit à une bourse."
+      ]
+    },
+    {
+      "word": "student loan",
+      "translations": [
+        "prêt étudiant"
+      ],
+      "senses": [
+        "Argent emprunté pour financer ses études ou ses dépenses courantes pendant les études."
+      ],
+      "examples": [
+        "J’ai contracté un prêt étudiant pour payer mes frais de scolarité.",
+        "Quand est-ce que je devrai rembourser mon prêt étudiant ?"
+      ]
+    },
+    {
+      "word": "tuition fees",
+      "translations": [
+        "frais de scolarité",
+        "droits de scolarité"
+      ],
+      "senses": [
+        "Somme qu’un établissement fait payer pour son enseignement."
+      ],
+      "examples": [
+        "Est-ce qu’on peut payer les frais de scolarité en plusieurs fois ?",
+        "La bourse couvre la moitié de ses frais de scolarité."
+      ]
+    },
+    {
+      "word": "grant",
+      "translations": [
+        "bourse",
+        "subvention"
+      ],
+      "senses": [
+        "Somme accordée par un organisme pour un objectif précis, comme le financement d’études."
+      ],
+      "examples": [
+        "Elle a reçu une bourse pour étudier à l’étranger.",
+        "La subvention couvre le matériel de cours et les déplacements."
+      ]
+    },
+    {
+      "word": "hall of residence",
+      "translations": [
+        "résidence universitaire",
+        "résidence étudiante"
+      ],
+      "senses": [
+        "Bâtiment universitaire où les étudiants vivent pendant l’année universitaire."
+      ],
+      "examples": [
+        "Dans ma résidence universitaire, je partageais une cuisine.",
+        "Il y a une laverie dans ta résidence étudiante ?"
+      ]
+    },
+    {
+      "word": "fall behind",
+      "translations": [
+        "prendre du retard",
+        "ne plus suivre"
+      ],
+      "senses": [
+        "Avancer moins vite que prévu dans ses études."
+      ],
+      "examples": [
+        "On peut vite prendre du retard quand on manque des cours.",
+        "Demande de l’aide si tu prends du retard en maths."
+      ]
+    },
+    {
+      "word": "alumni",
+      "translations": [
+        "anciens élèves",
+        "anciens étudiants",
+        "diplômés"
+      ],
+      "senses": [
+        "Personnes qui ont étudié dans une école ou une université donnée."
+      ],
+      "examples": [
+        "Plusieurs anciens élèves sont revenus prendre la parole à la journée d’orientation.",
+        "La nouvelle bibliothèque a été financée par d’anciens élèves et diplômés."
+      ]
+    },
+    {
+      "word": "field trip",
+      "translations": [
+        "sortie scolaire",
+        "sortie sur le terrain"
+      ],
+      "senses": [
+        "Visite effectuée en dehors de l’établissement pour découvrir quelque chose sur place."
+      ],
+      "examples": [
+        "On part en sortie scolaire sur la côte.",
+        "Prends des chaussures imperméables pour la sortie de géographie."
+      ]
+    },
+    {
+      "word": "extracurricular",
+      "translations": [
+        "extrascolaire",
+        "hors programme"
+      ],
+      "senses": [
+        "Organisé pour les élèves en dehors de leur programme d’études habituel."
+      ],
+      "examples": [
+        "Les échecs sont notre activité extrascolaire la plus populaire.",
+        "L’école propose-t-elle des clubs de musique en dehors des cours ?"
+      ]
+    },
+    {
+      "word": "literacy",
+      "translations": [
+        "maîtrise de la lecture et de l’écriture",
+        "alphabétisation"
+      ],
+      "senses": [
+        "Capacité à lire et à écrire."
+      ],
+      "examples": [
+        "La bibliothèque organise des cours d’alphabétisation pour adultes.",
+        "L’école enseigne la lecture et l’écriture à l’aide de chansons et d’histoires."
+      ]
+    },
+    {
+      "word": "numeracy",
+      "translations": [
+        "maîtrise du calcul",
+        "aptitude à manier les nombres"
+      ],
+      "senses": [
+        "Capacité à comprendre et à utiliser les nombres dans les situations de tous les jours."
+      ],
+      "examples": [
+        "On s’entraîne au calcul en rendant la monnaie dans un magasin fictif.",
+        "L’établissement propose un cours gratuit de calcul pour adultes."
+      ]
+    },
+    {
+      "word": "fluency",
+      "translations": [
+        "aisance à l’oral",
+        "fluidité"
+      ],
+      "senses": [
+        "Capacité à parler une langue facilement, sans hésiter."
+      ],
+      "examples": [
+        "Pratiquer régulièrement la conversation peut t’aider à parler plus couramment.",
+        "L’épreuve orale évalue aussi bien l’aisance que la précision."
+      ]
+    },
+    {
+      "word": "proficiency",
+      "translations": [
+        "maîtrise",
+        "niveau de compétence"
+      ],
+      "senses": [
+        "Capacité à bien faire quelque chose, notamment à utiliser une langue."
+      ],
+      "examples": [
+        "Tu dois justifier de ton niveau d’anglais pour t’inscrire.",
+        "Le cours m’a aidé à maîtriser la rédaction universitaire."
+      ]
+    },
+    {
+      "word": "beginner",
+      "translations": [
+        "débutant",
+        "novice"
+      ],
+      "senses": [
+        "Personne qui vient de commencer à apprendre une matière ou un savoir-faire."
+      ],
+      "examples": [
+        "Ce cours de français convient-il aux vrais débutants ?",
+        "Quand j’ai débuté, j’avais besoin d’aide pour chaque exercice."
+      ]
+    },
+    {
+      "word": "intermediate",
+      "translations": [
+        "intermédiaire",
+        "de niveau intermédiaire"
+      ],
+      "senses": [
+        "D’un niveau situé entre débutant et avancé."
+      ],
+      "examples": [
+        "Je suis un cours d’espagnol de niveau intermédiaire cet été.",
+        "Le test de niveau m’a placé dans le groupe intermédiaire."
+      ]
+    },
+    {
+      "word": "bilingual",
+      "translations": [
+        "bilingue"
+      ],
+      "senses": [
+        "Qui sait utiliser deux langues ou qui emploie deux langues."
+      ],
+      "examples": [
+        "Ma fille est bilingue et lit dans les deux langues.",
+        "L’école bilingue enseigne les sciences en français."
+      ]
+    },
+    {
+      "word": "memorise",
+      "translations": [
+        "apprendre par cœur",
+        "mémoriser"
+      ],
+      "senses": [
+        "Apprendre quelque chose de manière à s’en souvenir exactement."
+      ],
+      "examples": [
+        "Est-ce qu’on doit apprendre tout le poème par cœur ?",
+        "J’ai mémorisé les formules en les écrivant sur des fiches."
+      ]
+    },
+    {
+      "word": "recite",
+      "translations": [
+        "réciter",
+        "dire par cœur"
+      ],
+      "senses": [
+        "Dire de mémoire et à voix haute un poème ou un autre texte."
+      ],
+      "examples": [
+        "Chaque élève devait réciter une strophe de mémoire.",
+        "Les enfants ont récité le poème lors du rassemblement de l’école."
+      ]
+    },
+    {
+      "word": "paraphrase",
+      "translations": [
+        "reformuler",
+        "paraphraser"
+      ],
+      "senses": [
+        "Exprimer la même idée avec d’autres mots."
+      ],
+      "examples": [
+        "Tu peux reformuler l’idée principale de l’auteur ?",
+        "J’ai reformulé le passage et cité la source."
+      ]
+    },
+    {
+      "word": "plagiarism",
+      "translations": [
+        "plagiat"
+      ],
+      "senses": [
+        "Fait d’utiliser le travail ou les idées de quelqu’un en les présentant comme les siens."
+      ],
+      "examples": [
+        "Reprendre un paragraphe sans nommer l’auteur, c’est du plagiat.",
+        "L’université vérifie que les mémoires ne contiennent pas de plagiat."
+      ]
+    },
+    {
+      "word": "cheat sheet",
+      "translations": [
+        "aide-mémoire",
+        "antisèche",
+        "fiche récapitulative"
+      ],
+      "senses": [
+        "Courte liste de faits ou d’étapes qui sert à s’en souvenir."
+      ],
+      "examples": [
+        "Je me suis fait une fiche sur les verbes irréguliers.",
+        "On a droit à un aide-mémoire à l’examen de statistiques."
+      ]
+    },
+    {
+      "word": "mock exam",
+      "translations": [
+        "examen blanc",
+        "épreuve d’entraînement"
+      ],
+      "senses": [
+        "Épreuve d’entraînement semblable à l’examen officiel."
+      ],
+      "examples": [
+        "L’examen blanc m’a montré ce que je devais réviser.",
+        "Demain, on passe un examen blanc en temps limité."
+      ]
+    },
+    {
+      "word": "multiple choice",
+      "translations": [
+        "à choix multiple"
+      ],
+      "senses": [
+        "Qui demande de choisir une réponse parmi plusieurs propositions."
+      ],
+      "examples": [
+        "La première partie du test est à choix multiple.",
+        "Notre petit test hebdomadaire est toujours sous forme de QCM."
+      ]
+    },
+    {
+      "word": "cram",
+      "translations": [
+        "bachoter",
+        "réviser à la dernière minute"
+      ],
+      "senses": [
+        "Étudier beaucoup en très peu de temps, souvent juste avant un examen."
+      ],
+      "examples": [
+        "Avant chaque examen, je bachotais la veille au soir.",
+        "Si tu révises régulièrement, tu n’auras pas besoin de tout revoir à la dernière minute."
+      ]
+    },
+    {
+      "word": "drop out",
+      "translations": [
+        "abandonner ses études",
+        "quitter une formation"
+      ],
+      "senses": [
+        "Quitter une formation ou un établissement avant d’avoir terminé."
+      ],
+      "examples": [
+        "J’ai failli abandonner mes études après le premier trimestre.",
+        "Pourquoi tant d’étudiants abandonnent-ils cette formation ?"
+      ]
+    },
+    {
+      "word": "academic",
+      "translations": [
+        "universitaire",
+        "scolaire"
+      ],
+      "senses": [
+        "Qui concerne l’enseignement, surtout les études à l’école ou à l’université."
+      ],
+      "examples": [
+        "L’année universitaire commence en septembre.",
+        "Le cours comprend un atelier de rédaction universitaire."
+      ]
+    },
+    {
+      "word": "schooling",
+      "translations": [
+        "scolarité",
+        "enseignement scolaire"
+      ],
+      "senses": [
+        "Enseignement qu’une personne reçoit à l’école."
+      ],
+      "examples": [
+        "Elle a fait la majeure partie de sa scolarité en Écosse.",
+        "Son déménagement à l’étranger a interrompu sa scolarité pendant quelques mois."
+      ]
+    },
+    {
+      "word": "expel",
+      "translations": [
+        "renvoyer",
+        "exclure"
+      ],
+      "senses": [
+        "Obliger quelqu’un à quitter un établissement scolaire, généralement pour avoir enfreint le règlement."
+      ],
+      "examples": [
+        "Le directeur peut exclure des élèves pour une faute grave.",
+        "Il a été renvoyé pour avoir apporté une arme à l’école."
+      ]
+    },
+    {
+      "word": "gap year",
+      "translations": [
+        "année de césure",
+        "année de pause"
+      ],
+      "senses": [
+        "Année passée loin des études, souvent entre la fin du secondaire et l’université."
+      ],
+      "examples": [
+        "Elle a travaillé dans une boulangerie pendant son année de césure.",
+        "Je prends une année de césure avant d’entrer à l’université."
+      ]
+    }
+  ]
+}

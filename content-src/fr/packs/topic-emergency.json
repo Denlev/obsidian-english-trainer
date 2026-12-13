@@ -1,0 +1,1382 @@
+{
+  "pack": "topic-emergency",
+  "lang": "fr",
+  "title": "Accidents et sécurité",
+  "description": "Accidents, incendies, catastrophes naturelles, premiers secours et services d’urgence",
+  "words": [
+    {
+      "word": "emergency",
+      "translations": [
+        "urgence",
+        "situation d’urgence"
+      ],
+      "senses": [
+        "Situation grave qui demande d’agir immédiatement."
+      ],
+      "examples": [
+        "L’ascenseur est équipé d’un bouton à utiliser en cas d’urgence.",
+        "La police a fermé la route pendant l’intervention."
+      ]
+    },
+    {
+      "word": "ambulance",
+      "translations": [
+        "ambulance"
+      ],
+      "senses": [
+        "Véhicule qui transporte les personnes malades ou blessées à l’hôpital."
+      ],
+      "examples": [
+        "Quelqu’un peut appeler une ambulance ?",
+        "L’ambulance est arrivée au moment où la foule reculait."
+      ]
+    },
+    {
+      "word": "paramedic",
+      "translations": [
+        "secouriste ambulancier",
+        "ambulancier paramédical"
+      ],
+      "senses": [
+        "Personne formée à donner des soins d’urgence, souvent avant l’arrivée à l’hôpital."
+      ],
+      "examples": [
+        "Un ambulancier m’a demandé quand la douleur avait commencé.",
+        "Deux secouristes ont évacué le patient sur un brancard."
+      ]
+    },
+    {
+      "word": "firefighter",
+      "translations": [
+        "pompier",
+        "sapeur-pompier"
+      ],
+      "senses": [
+        "Personne dont le métier est d’éteindre les incendies et de porter secours."
+      ],
+      "examples": [
+        "Un pompier a aidé l’enfant à descendre de l’échelle.",
+        "Les pompiers ont vérifié dans chaque appartement que personne n’y était resté."
+      ]
+    },
+    {
+      "word": "fire brigade",
+      "translations": [
+        "pompiers",
+        "service d’incendie et de secours"
+      ],
+      "senses": [
+        "Service local qui éteint les incendies et intervient dans d’autres urgences."
+      ],
+      "examples": [
+        "Notre voisin a appelé les pompiers alors que la fumée gagnait l’étage.",
+        "Les pompiers sont arrivés avant que le toit s’effondre."
+      ]
+    },
+    {
+      "word": "fire engine",
+      "translations": [
+        "camion de pompiers"
+      ],
+      "senses": [
+        "Véhicule qui transporte les pompiers et leur matériel sur le lieu d’un incendie."
+      ],
+      "examples": [
+        "Le camion de pompiers s’est arrêté devant la boulangerie.",
+        "Les conducteurs se sont rangés pour laisser passer le camion de pompiers."
+      ]
+    },
+    {
+      "word": "smoke alarm",
+      "translations": [
+        "détecteur de fumée"
+      ],
+      "senses": [
+        "Appareil qui émet un bruit fort lorsqu’il détecte de la fumée."
+      ],
+      "examples": [
+        "Le détecteur de fumée a réveillé tout le monde au dernier étage.",
+        "On a changé la pile du détecteur de fumée à l’étage."
+      ]
+    },
+    {
+      "word": "fire extinguisher",
+      "translations": [
+        "extincteur"
+      ],
+      "senses": [
+        "Récipient portatif qui projette un produit pour éteindre un petit feu."
+      ],
+      "examples": [
+        "Il y a un extincteur à côté de la porte de la cuisine.",
+        "L’extincteur avait déjà servi."
+      ]
+    },
+    {
+      "word": "evacuation",
+      "translations": [
+        "évacuation"
+      ],
+      "senses": [
+        "Fait de faire sortir des personnes d’un lieu devenu dangereux."
+      ],
+      "examples": [
+        "L’évacuation a commencé quand l’eau a atteint le rez-de-chaussée.",
+        "Le personnel a vérifié le registre après l’évacuation."
+      ]
+    },
+    {
+      "word": "evacuate",
+      "translations": [
+        "évacuer"
+      ],
+      "senses": [
+        "Quitter un lieu dangereux ou en faire sortir les personnes présentes."
+      ],
+      "examples": [
+        "Les familles ont dû évacuer les lieux à cause de la montée de la rivière.",
+        "Les pompiers ont évacué les appartements au-dessus du magasin."
+      ]
+    },
+    {
+      "word": "rescue",
+      "translations": [
+        "sauver",
+        "secourir",
+        "dégager"
+      ],
+      "senses": [
+        "Sortir quelqu’un d’un danger ou d’un endroit dont il ne peut pas s’échapper."
+      ],
+      "examples": [
+        "L’équipe a utilisé un bateau pour secourir les habitants bloqués sur place.",
+        "Les pompiers ont sauvé un chien coincé dans le sous-sol inondé."
+      ]
+    },
+    {
+      "word": "trapped",
+      "translations": [
+        "coincé",
+        "piégé",
+        "enfermé"
+      ],
+      "senses": [
+        "Qui ne peut pas sortir d’un lieu ou se dégager d’une situation."
+      ],
+      "examples": [
+        "Trois passagers étaient coincés dans le bus renversé.",
+        "On a entendu quelqu’un crier qu’il était coincé à l’étage."
+      ]
+    },
+    {
+      "word": "unconscious",
+      "translations": [
+        "inconscient",
+        "sans connaissance"
+      ],
+      "senses": [
+        "Incapable de réagir ou de percevoir ce qui se passe autour de soi."
+      ],
+      "examples": [
+        "Ils ont trouvé le conducteur inconscient à côté de la voiture.",
+        "Elle était toujours inconsciente à l’arrivée des ambulanciers."
+      ]
+    },
+    {
+      "word": "injured",
+      "translations": [
+        "blessé"
+      ],
+      "senses": [
+        "Qui a subi une blessure physique, notamment dans un accident."
+      ],
+      "examples": [
+        "Un cycliste blessé attendait une ambulance.",
+        "Les passagers blessés ont été transportés dans différents hôpitaux."
+      ]
+    },
+    {
+      "word": "bleeding",
+      "translations": [
+        "saignement",
+        "hémorragie"
+      ],
+      "senses": [
+        "Perte de sang, souvent à la suite d’une coupure ou d’une autre blessure."
+      ],
+      "examples": [
+        "Le saignement s’était arrêté quand on est arrivés à l’hôpital.",
+        "Le secouriste a demandé quand le saignement avait commencé."
+      ]
+    },
+    {
+      "word": "burn",
+      "translations": [
+        "brûlure"
+      ],
+      "senses": [
+        "Lésion de la peau causée par la chaleur, un produit chimique ou l’électricité."
+      ],
+      "examples": [
+        "Elle est allée à l’hôpital pour une brûlure à la main.",
+        "Deux ouvriers ont été soignés pour des brûlures après l’incendie."
+      ]
+    },
+    {
+      "word": "wound",
+      "translations": [
+        "plaie",
+        "blessure"
+      ],
+      "senses": [
+        "Blessure dans laquelle la peau ou les tissus sont coupés ou déchirés."
+      ],
+      "examples": [
+        "L’ambulancier a découvert une plaie juste au-dessus de la cheville.",
+        "Le verre brisé lui a fait une profonde entaille au bras."
+      ]
+    },
+    {
+      "word": "apply pressure",
+      "translations": [
+        "appuyer fermement",
+        "comprimer"
+      ],
+      "senses": [
+        "Appuyer fermement à un endroit précis, par exemple sur une plaie qui saigne."
+      ],
+      "examples": [
+        "Le secouriste lui a demandé si elle pouvait appuyer sur la coupure.",
+        "Le secouriste a utilisé une compresse propre pour appuyer sur la plaie."
+      ]
+    },
+    {
+      "word": "fracture",
+      "translations": [
+        "fracture",
+        "fissure de l’os"
+      ],
+      "senses": [
+        "Cassure ou fissure dans un os."
+      ],
+      "examples": [
+        "La radio a révélé une petite fracture près du poignet.",
+        "Le cycliste a subi deux fractures dans l’accident."
+      ]
+    },
+    {
+      "word": "dislocate",
+      "translations": [
+        "se déboîter",
+        "déboîter",
+        "se luxer"
+      ],
+      "senses": [
+        "Déplacer un os hors de sa position habituelle dans une articulation."
+      ],
+      "examples": [
+        "Est-ce qu’il s’est déboîté l’épaule en tombant ?",
+        "Elle s’est luxé le genou dans l’escalier."
+      ]
+    },
+    {
+      "word": "choke",
+      "translations": [
+        "s’étouffer",
+        "avaler de travers"
+      ],
+      "senses": [
+        "Ne pas pouvoir respirer parce que quelque chose bloque la gorge."
+      ],
+      "examples": [
+        "Le petit a commencé à s’étouffer avec un morceau de pain.",
+        "Elle s’étouffait déjà quand je suis arrivé à la table."
+      ]
+    },
+    {
+      "word": "call for help",
+      "translations": [
+        "appeler à l’aide",
+        "appeler les secours"
+      ],
+      "senses": [
+        "Demander de l’aide en urgence en criant ou en téléphonant."
+      ],
+      "examples": [
+        "J’ai essayé d’appeler à l’aide, mais personne ne m’a entendu.",
+        "On a appelé les secours par radio."
+      ]
+    },
+    {
+      "word": "stay calm",
+      "translations": [
+        "rester calme",
+        "garder son calme"
+      ],
+      "senses": [
+        "Continuer à réfléchir clairement sans paniquer dans une situation difficile."
+      ],
+      "examples": [
+        "La personne au téléphone m’a dit de rester calme et de parler lentement.",
+        "Elle a réussi à garder son calme jusqu’à l’ouverture des portes."
+      ]
+    },
+    {
+      "word": "first aid",
+      "translations": [
+        "premiers secours",
+        "premiers soins"
+      ],
+      "senses": [
+        "Soins immédiats donnés à une personne blessée ou malade avant l’arrivée de professionnels."
+      ],
+      "examples": [
+        "Un passant a prodigué les premiers secours au conducteur blessé.",
+        "Notre bureau propose une formation aux premiers secours chaque printemps."
+      ]
+    },
+    {
+      "word": "emergency exit",
+      "translations": [
+        "sortie de secours",
+        "issue de secours"
+      ],
+      "senses": [
+        "Sortie signalée que l’on peut emprunter en cas d’urgence."
+      ],
+      "examples": [
+        "La sortie de secours est au bout du couloir.",
+        "Quelqu’un avait laissé des cartons devant l’issue de secours."
+      ]
+    },
+    {
+      "word": "collapse",
+      "translations": [
+        "s’effondrer",
+        "s’écrouler"
+      ],
+      "senses": [
+        "Tomber soudainement parce qu’on est très faible, malade ou blessé.",
+        "Tomber d’un coup, comme lorsqu’une construction ne tient plus debout."
+      ],
+      "examples": [
+        "L’agent de sécurité a vu un passager s’effondrer sur le quai.",
+        "Une partie du toit s’est effondrée pendant l’incendie."
+      ]
+    },
+    {
+      "word": "black out",
+      "translations": [
+        "perdre connaissance",
+        "s’évanouir"
+      ],
+      "senses": [
+        "Perdre connaissance pendant un court moment."
+      ],
+      "examples": [
+        "J’ai cru que j’allais m’évanouir à cause de la chaleur.",
+        "As-tu perdu connaissance après t’être cogné la tête ?"
+      ]
+    },
+    {
+      "word": "light-headed",
+      "translations": [
+        "qui a la tête qui tourne",
+        "pris d’un malaise"
+      ],
+      "senses": [
+        "Qui se sent faible et sur le point de s’évanouir."
+      ],
+      "examples": [
+        "Il avait la tête qui tournait et s’est assis sur le bord du trottoir.",
+        "Dis à l’ambulancier si tu as toujours la tête qui tourne."
+      ]
+    },
+    {
+      "word": "dizziness",
+      "translations": [
+        "vertige",
+        "étourdissement"
+      ],
+      "senses": [
+        "Sensation que tout tourne ou qu’on risque de perdre l’équilibre."
+      ],
+      "examples": [
+        "Les vertiges ont commencé après sa chute, quand elle s’est cogné la tête.",
+        "L’ambulancier a demandé si les vertiges étaient passés."
+      ]
+    },
+    {
+      "word": "vital signs",
+      "translations": [
+        "signes vitaux",
+        "paramètres vitaux"
+      ],
+      "senses": [
+        "Mesures comme le rythme de la respiration ou le pouls qui indiquent comment le corps fonctionne."
+      ],
+      "examples": [
+        "L’équipe a contrôlé ses signes vitaux dans l’ambulance.",
+        "Ses signes vitaux étaient stables à son arrivée à l’hôpital."
+      ]
+    },
+    {
+      "word": "cardiac arrest",
+      "translations": [
+        "arrêt cardiaque"
+      ],
+      "senses": [
+        "Urgence médicale où le cœur cesse de pomper le sang."
+      ],
+      "examples": [
+        "Les ambulanciers sont arrivés quelques minutes après l’arrêt cardiaque.",
+        "Le patient a fait un arrêt cardiaque à la gare."
+      ]
+    },
+    {
+      "word": "breathing",
+      "translations": [
+        "respiration"
+      ],
+      "senses": [
+        "Mouvement de l’air qui entre dans les poumons et en sort."
+      ],
+      "examples": [
+        "La personne au téléphone a demandé si sa respiration semblait normale.",
+        "Sa respiration est devenue plus régulière sur le chemin de l’hôpital."
+      ]
+    },
+    {
+      "word": "casualty",
+      "translations": [
+        "victime",
+        "blessé"
+      ],
+      "senses": [
+        "Personne blessée ou tuée dans un accident, une attaque ou une catastrophe."
+      ],
+      "examples": [
+        "Heureusement, l’incendie n’a fait qu’une victime.",
+        "La première victime a été évacuée sur un brancard."
+      ]
+    },
+    {
+      "word": "stretcher",
+      "translations": [
+        "brancard",
+        "civière"
+      ],
+      "senses": [
+        "Support qui sert à transporter une personne malade ou blessée."
+      ],
+      "examples": [
+        "Les secouristes ont fait descendre le brancard le long de la pente.",
+        "On a soulevé le patient pour le mettre sur un brancard."
+      ]
+    },
+    {
+      "word": "splint",
+      "translations": [
+        "attelle"
+      ],
+      "senses": [
+        "Support rigide qui empêche une partie blessée du corps de bouger."
+      ],
+      "examples": [
+        "L’infirmière lui a posé une attelle au doigt blessé.",
+        "Elle est arrivée avec une attelle au poignet."
+      ]
+    },
+    {
+      "word": "sterile",
+      "translations": [
+        "stérile"
+      ],
+      "senses": [
+        "Totalement dépourvu de germes vivants."
+      ],
+      "examples": [
+        "Le secouriste a ouvert un paquet de compresses stériles.",
+        "La trousse de secours contient des gants stériles."
+      ]
+    },
+    {
+      "word": "gauze",
+      "translations": [
+        "gaze"
+      ],
+      "senses": [
+        "Tissu fin à mailles espacées, souvent utilisé pour couvrir les plaies."
+      ],
+      "examples": [
+        "L’infirmière a recouvert la plaie de gaze propre.",
+        "Il y avait un rouleau de gaze dans la trousse."
+      ]
+    },
+    {
+      "word": "abrasion",
+      "translations": [
+        "écorchure",
+        "égratignure"
+      ],
+      "senses": [
+        "Petite blessure où la couche superficielle de la peau est partie par frottement."
+      ],
+      "examples": [
+        "Elle avait une légère écorchure au coude gauche.",
+        "La chute lui a laissé une écorchure juste sous le genou."
+      ]
+    },
+    {
+      "word": "bruising",
+      "translations": [
+        "bleus",
+        "ecchymoses"
+      ],
+      "senses": [
+        "Marques sombres sous la peau qui se forment après un coup ou une blessure."
+      ],
+      "examples": [
+        "Le médecin a remarqué des bleus autour de son épaule.",
+        "La ceinture de sécurité lui a laissé quelques bleus sur la poitrine."
+      ]
+    },
+    {
+      "word": "scald",
+      "translations": [
+        "brûlure par liquide chaud ou vapeur"
+      ],
+      "senses": [
+        "Brûlure causée par un liquide chaud ou de la vapeur."
+      ],
+      "examples": [
+        "L’enfant s’était brûlé avec du thé renversé.",
+        "L’infirmière a examiné la brûlure qu’il avait au poignet."
+      ]
+    },
+    {
+      "word": "poisoning",
+      "translations": [
+        "intoxication",
+        "empoisonnement"
+      ],
+      "senses": [
+        "Maladie ou dommage causé par une substance qui pénètre dans le corps."
+      ],
+      "examples": [
+        "La famille a été soignée pour une intoxication au monoxyde de carbone.",
+        "Les médecins ont soupçonné une intoxication alimentaire après que plusieurs convives sont tombés malades."
+      ]
+    },
+    {
+      "word": "overdose",
+      "translations": [
+        "surdose",
+        "surdosage",
+        "overdose"
+      ],
+      "senses": [
+        "Fait de prendre une quantité de drogue ou de médicament assez importante pour causer des dommages graves."
+      ],
+      "examples": [
+        "Elle a appelé une ambulance, pensant qu’il s’agissait d’une overdose.",
+        "Il a été transporté à l’hôpital après une surdose accidentelle."
+      ]
+    },
+    {
+      "word": "heatstroke",
+      "translations": [
+        "coup de chaleur"
+      ],
+      "senses": [
+        "Trouble grave qui survient quand la température du corps monte dangereusement."
+      ],
+      "examples": [
+        "Plusieurs coureurs ont été soignés pour un coup de chaleur après la course.",
+        "Le secouriste a soupçonné un coup de chaleur quand le randonneur a commencé à perdre ses repères."
+      ]
+    },
+    {
+      "word": "frostbite",
+      "translations": [
+        "gelure"
+      ],
+      "senses": [
+        "Lésion de la peau et parfois d’autres tissus due à un froid extrême."
+      ],
+      "examples": [
+        "Deux alpinistes ont eu des gelures aux orteils.",
+        "Le médecin a vérifié si elle avait des gelures au bout des doigts."
+      ]
+    },
+    {
+      "word": "hypothermia",
+      "translations": [
+        "hypothermie"
+      ],
+      "senses": [
+        "État dangereux dans lequel la température du corps descend trop bas."
+      ],
+      "examples": [
+        "Le pêcheur a été soigné pour une hypothermie après son sauvetage.",
+        "Après des heures sous la pluie, les secouristes craignaient une hypothermie."
+      ]
+    },
+    {
+      "word": "suffocate",
+      "translations": [
+        "suffoquer",
+        "s’étouffer",
+        "s’asphyxier"
+      ],
+      "senses": [
+        "Ne plus pouvoir respirer, au point de risquer de tomber gravement malade ou de mourir."
+      ],
+      "examples": [
+        "Sans air, les ouvriers coincés risquaient de s’asphyxier.",
+        "Les pompiers sont arrivés jusqu’à lui avant qu’il ne s’asphyxie."
+      ]
+    },
+    {
+      "word": "responsive",
+      "translations": [
+        "qui réagit",
+        "qui répond aux stimulations"
+      ],
+      "senses": [
+        "Capable de réagir à une voix, à un contact ou à un autre signal."
+      ],
+      "examples": [
+        "Le patient réagissait à l’arrivée de l’ambulance.",
+        "L’opérateur a demandé si le conducteur réagissait encore."
+      ]
+    },
+    {
+      "word": "regain consciousness",
+      "translations": [
+        "reprendre connaissance",
+        "revenir à soi"
+      ],
+      "senses": [
+        "Recommencer à percevoir ce qui se passe après avoir été inconscient."
+      ],
+      "examples": [
+        "Elle n’a repris connaissance qu’à son arrivée à l’hôpital.",
+        "A-t-il repris connaissance avant l’arrivée de l’ambulance ?"
+      ]
+    },
+    {
+      "word": "stop the bleeding",
+      "translations": [
+        "arrêter le saignement",
+        "stopper l’hémorragie"
+      ],
+      "senses": [
+        "Empêcher le sang de continuer à s’écouler d’une plaie."
+      ],
+      "examples": [
+        "Le secouriste a réussi à arrêter le saignement dans l’ambulance.",
+        "L’infirmière a demandé ce qui avait permis d’arrêter le saignement."
+      ]
+    },
+    {
+      "word": "lose consciousness",
+      "translations": [
+        "perdre connaissance",
+        "perdre conscience"
+      ],
+      "senses": [
+        "Cesser d’être éveillé et conscient de ce qui se passe."
+      ],
+      "examples": [
+        "As-tu perdu connaissance après la chute ?",
+        "Le cycliste semblait sur le point de perdre connaissance."
+      ]
+    },
+    {
+      "word": "collision",
+      "translations": [
+        "collision",
+        "choc"
+      ],
+      "senses": [
+        "Accident dans lequel des objets ou des véhicules en mouvement se heurtent."
+      ],
+      "examples": [
+        "La collision a bloqué les deux voies de la route.",
+        "Personne n’a été blessé dans la collision avec la camionnette."
+      ]
+    },
+    {
+      "word": "car accident",
+      "translations": [
+        "accident de voiture",
+        "accident de la route"
+      ],
+      "senses": [
+        "Événement où une voiture heurte quelque chose ou échappe au contrôle du conducteur."
+      ],
+      "examples": [
+        "Elle s’est cassé le poignet dans un accident de voiture.",
+        "Un accident de voiture a ralenti la circulation près du rond-point."
+      ]
+    },
+    {
+      "word": "wreck",
+      "translations": [
+        "épave"
+      ],
+      "senses": [
+        "Véhicule ou navire gravement endommagé qui reste après un accident."
+      ],
+      "examples": [
+        "Les pompiers ont sorti le conducteur de l’épave.",
+        "Des plongeurs ont fouillé l’épave à la recherche de survivants."
+      ]
+    },
+    {
+      "word": "pile-up",
+      "translations": [
+        "carambolage"
+      ],
+      "senses": [
+        "Accident de la route dans lequel plusieurs véhicules se percutent."
+      ],
+      "examples": [
+        "Un épais brouillard a provoqué un carambolage sur l’autoroute.",
+        "Six voitures et un camion ont été impliqués dans le carambolage."
+      ]
+    },
+    {
+      "word": "skid",
+      "translations": [
+        "déraper",
+        "glisser"
+      ],
+      "senses": [
+        "Glisser sans contrôle parce que les roues n’adhèrent plus à la route."
+      ],
+      "examples": [
+        "J’ai senti les roues arrière déraper sur la glace.",
+        "La camionnette a dérapé et a fini dans une haie."
+      ]
+    },
+    {
+      "word": "rollover",
+      "translations": [
+        "renversement",
+        "tonneau"
+      ],
+      "senses": [
+        "Accident dans lequel un véhicule se couche sur le côté ou se retourne sur le toit."
+      ],
+      "examples": [
+        "Deux personnes ont été blessées quand le véhicule s’est retourné.",
+        "En se renversant, la camionnette a bloqué la voie côté accotement."
+      ]
+    },
+    {
+      "word": "roadblock",
+      "translations": [
+        "barrage routier",
+        "barrage"
+      ],
+      "senses": [
+        "Obstacle destiné à empêcher les véhicules de passer sur une route."
+      ],
+      "examples": [
+        "La police a installé un barrage près du pont effondré.",
+        "Seuls les véhicules de secours pouvaient franchir le barrage."
+      ]
+    },
+    {
+      "word": "hard shoulder",
+      "translations": [
+        "bande d’arrêt d’urgence"
+      ],
+      "senses": [
+        "Bande revêtue le long d’une autoroute, où les véhicules peuvent s’arrêter en cas d’urgence."
+      ],
+      "examples": [
+        "Le camion s’est arrêté sur la bande d’arrêt d’urgence à cause d’une crevaison.",
+        "Une ambulance attendait sur la bande d’arrêt d’urgence."
+      ]
+    },
+    {
+      "word": "roadside",
+      "translations": [
+        "bord de la route",
+        "bas-côté"
+      ],
+      "senses": [
+        "Terrain situé juste à côté de la route."
+      ],
+      "examples": [
+        "Les deux conducteurs ont attendu de l’aide au bord de la route.",
+        "Les secouristes l’ont soigné sur le bas-côté."
+      ]
+    },
+    {
+      "word": "seat belt",
+      "translations": [
+        "ceinture de sécurité"
+      ],
+      "senses": [
+        "Sangle qui te maintient sur ton siège en cas d’arrêt brutal."
+      ],
+      "examples": [
+        "La ceinture de sécurité l’a maintenue sur son siège pendant l’accident.",
+        "Le conducteur a vérifié que la ceinture de l’enfant était bien attachée."
+      ]
+    },
+    {
+      "word": "airbag",
+      "translations": [
+        "airbag",
+        "coussin gonflable de sécurité"
+      ],
+      "senses": [
+        "Coussin dans un véhicule qui se gonfle très vite lors d’un choc."
+      ],
+      "examples": [
+        "L’airbag s’est déclenché quand la voiture a heurté le mur.",
+        "Les deux airbags avant se sont déclenchés au moment du choc."
+      ]
+    },
+    {
+      "word": "near miss",
+      "translations": [
+        "accident évité de justesse",
+        "quasi-accident"
+      ],
+      "senses": [
+        "Événement au cours duquel un accident ou une blessure a failli se produire."
+      ],
+      "examples": [
+        "On a évité de justesse un accident au passage piéton.",
+        "Le conducteur a signalé qu’il avait failli avoir un accident avec un cycliste."
+      ]
+    },
+    {
+      "word": "tow",
+      "translations": [
+        "remorquer",
+        "prendre en remorque"
+      ],
+      "senses": [
+        "Tirer un véhicule ou un bateau derrière un autre véhicule ou bateau."
+      ],
+      "examples": [
+        "Ils ont dû remorquer la voiture jusqu’à un garage.",
+        "Un bateau de sauvetage a remorqué le voilier endommagé jusqu’au port."
+      ]
+    },
+    {
+      "word": "tow truck",
+      "translations": [
+        "dépanneuse",
+        "camion de remorquage"
+      ],
+      "senses": [
+        "Véhicule qui emporte les voitures qui ne peuvent plus rouler."
+      ],
+      "examples": [
+        "La dépanneuse est arrivée une demi-heure plus tard.",
+        "Une dépanneuse a dégagé la camionnette accidentée du carrefour."
+      ]
+    },
+    {
+      "word": "hazard",
+      "translations": [
+        "danger",
+        "source de danger"
+      ],
+      "senses": [
+        "Chose qui pourrait causer un accident ou des dommages."
+      ],
+      "examples": [
+        "La mairie a enlevé une branche tombée qui présentait un danger.",
+        "L’inspecteur a estimé que la porte bloquée posait un danger en cas d’incendie."
+      ]
+    },
+    {
+      "word": "hazardous",
+      "translations": [
+        "dangereux",
+        "nocif"
+      ],
+      "senses": [
+        "Susceptible de provoquer des blessures ou des dommages."
+      ],
+      "examples": [
+        "Le verglas rendait la conduite dangereuse avant l’aube.",
+        "Les équipes ont barré la route après le déversement d’un produit chimique dangereux."
+      ]
+    },
+    {
+      "word": "flammable",
+      "translations": [
+        "inflammable"
+      ],
+      "senses": [
+        "Qui peut prendre feu facilement."
+      ],
+      "examples": [
+        "Une étiquette d’avertissement indiquait que le liquide était inflammable.",
+        "Les pompiers ont éloigné les récipients de produits inflammables du brasier."
+      ]
+    },
+    {
+      "word": "smoke",
+      "translations": [
+        "fumée"
+      ],
+      "senses": [
+        "Nuage de gaz et de minuscules particules produit quand quelque chose brûle."
+      ],
+      "examples": [
+        "De la fumée s’échappait en abondance d’une fenêtre au-dessus du magasin.",
+        "En quelques minutes, une fumée épaisse a rempli la cage d’escalier."
+      ]
+    },
+    {
+      "word": "blaze",
+      "translations": [
+        "violent incendie",
+        "brasier"
+      ],
+      "senses": [
+        "Grand feu intense qui produit de fortes flammes."
+      ],
+      "examples": [
+        "L’incendie s’est propagé au bâtiment voisin.",
+        "Les équipes ont lutté contre le brasier toute la nuit."
+      ]
+    },
+    {
+      "word": "fire blanket",
+      "translations": [
+        "couverture anti-feu",
+        "couverture d’extinction"
+      ],
+      "senses": [
+        "Couverture conçue pour recouvrir et éteindre un petit feu."
+      ],
+      "examples": [
+        "La couverture anti-feu est accrochée à côté de la porte de la cuisine.",
+        "Le formateur nous a montré où se trouvait la couverture anti-feu."
+      ]
+    },
+    {
+      "word": "fire drill",
+      "translations": [
+        "exercice d’évacuation",
+        "exercice incendie"
+      ],
+      "senses": [
+        "Exercice qui apprend à quitter un bâtiment en sécurité en cas d’incendie."
+      ],
+      "examples": [
+        "On est restés dans la cour de récréation pendant l’exercice d’évacuation.",
+        "L’exercice a montré qu’une des sorties était trop étroite."
+      ]
+    },
+    {
+      "word": "fire escape",
+      "translations": [
+        "escalier de secours"
+      ],
+      "senses": [
+        "Escalier, souvent à l’extérieur d’un bâtiment, qui permet de sortir en cas d’incendie."
+      ],
+      "examples": [
+        "La famille est sortie par l’escalier de secours.",
+        "L’inspecteur a trouvé des cartons qui bloquaient l’escalier de secours."
+      ]
+    },
+    {
+      "word": "escape route",
+      "translations": [
+        "voie d’évacuation",
+        "itinéraire d’évacuation"
+      ],
+      "senses": [
+        "Chemin qui permet de s’éloigner d’un danger en sécurité."
+      ],
+      "examples": [
+        "Le plan au mur indique la voie d’évacuation la plus proche.",
+        "La fumée a envahi le couloir et leur a coupé la voie d’évacuation."
+      ]
+    },
+    {
+      "word": "sound the alarm",
+      "translations": [
+        "donner l’alerte",
+        "déclencher l’alarme"
+      ],
+      "senses": [
+        "Avertir les gens d’un danger, généralement en faisant retentir un signal fort."
+      ],
+      "examples": [
+        "Le cuisinier a couru dans le hall pour donner l’alerte.",
+        "Le personnel savait comment donner l’alerte en cas d’urgence."
+      ]
+    },
+    {
+      "word": "clear the area",
+      "translations": [
+        "évacuer les lieux",
+        "dégager la zone"
+      ],
+      "senses": [
+        "Quitter un endroit ou demander à tout le monde de s’en éloigner."
+      ],
+      "examples": [
+        "La police a demandé à tout le monde de s’éloigner du bus.",
+        "Il a fallu plusieurs minutes pour évacuer les lieux."
+      ]
+    },
+    {
+      "word": "wildfire",
+      "translations": [
+        "feu de forêt",
+        "feu de végétation"
+      ],
+      "senses": [
+        "Incendie incontrôlé qui se propage dans l’herbe, les buissons ou les arbres."
+      ],
+      "examples": [
+        "Des vents violents ont poussé le feu vers le village.",
+        "La route a rouvert deux jours après l’incendie."
+      ]
+    },
+    {
+      "word": "flood",
+      "translations": [
+        "inondation",
+        "crue"
+      ],
+      "senses": [
+        "Grande quantité d’eau qui recouvre des terres habituellement sèches."
+      ],
+      "examples": [
+        "L’eau est montée jusqu’aux marches de la mairie.",
+        "Beaucoup de familles ont eu besoin d’un logement provisoire après l’inondation."
+      ]
+    },
+    {
+      "word": "flash flood",
+      "translations": [
+        "crue soudaine",
+        "inondation éclair"
+      ],
+      "senses": [
+        "Inondation qui se produit très rapidement, souvent après de fortes pluies."
+      ],
+      "examples": [
+        "Une crue soudaine a déferlé sur le camping.",
+        "Le pont a été emporté par une crue soudaine."
+      ]
+    },
+    {
+      "word": "landslide",
+      "translations": [
+        "glissement de terrain"
+      ],
+      "senses": [
+        "Chute soudaine d’une grande quantité de terre ou de roche le long d’une pente."
+      ],
+      "examples": [
+        "Un glissement de terrain a coupé la seule route du village.",
+        "Des ingénieurs ont inspecté le versant après le glissement de terrain."
+      ]
+    },
+    {
+      "word": "mudslide",
+      "translations": [
+        "coulée de boue"
+      ],
+      "senses": [
+        "Grande masse de terre gorgée d’eau qui dévale rapidement une pente."
+      ],
+      "examples": [
+        "La coulée de boue a enseveli plusieurs voitures au pied de la colline.",
+        "La ligne de chemin de fer a été fermée après qu’une coulée de boue a recouvert les voies."
+      ]
+    },
+    {
+      "word": "avalanche",
+      "translations": [
+        "avalanche"
+      ],
+      "senses": [
+        "Grande masse de neige qui dévale brusquement une montagne."
+      ],
+      "examples": [
+        "Une avalanche a recouvert une partie de la piste de ski.",
+        "L’avalanche s’est déclenchée juste après midi."
+      ]
+    },
+    {
+      "word": "earthquake",
+      "translations": [
+        "tremblement de terre",
+        "séisme"
+      ],
+      "senses": [
+        "Secousse soudaine du sol due à des mouvements à l’intérieur de la Terre."
+      ],
+      "examples": [
+        "Le tremblement de terre nous a réveillés juste avant l’aube.",
+        "Des conduites d’eau ont éclaté pendant le séisme."
+      ]
+    },
+    {
+      "word": "aftershock",
+      "translations": [
+        "réplique sismique",
+        "réplique"
+      ],
+      "senses": [
+        "Secousse plus faible qui suit un séisme plus important dans la même zone."
+      ],
+      "examples": [
+        "Une réplique a fait tomber d’autres tuiles du toit.",
+        "Les habitants ont ressenti une forte réplique ce soir-là."
+      ]
+    },
+    {
+      "word": "tsunami",
+      "translations": [
+        "tsunami"
+      ],
+      "senses": [
+        "Suite de grandes vagues, généralement provoquées par un séisme sous-marin."
+      ],
+      "examples": [
+        "Le tsunami a atteint la côte avant l’aube.",
+        "Après l’alerte au tsunami, les habitants se sont réfugiés sur les hauteurs."
+      ]
+    },
+    {
+      "word": "hurricane",
+      "translations": [
+        "ouragan"
+      ],
+      "senses": [
+        "Puissante tempête tropicale accompagnée de vents très violents dans l’Atlantique ou le Pacifique oriental."
+      ],
+      "examples": [
+        "L’ouragan a arraché les toits des maisons le long de la côte.",
+        "L’île a été privée d’électricité au passage de l’ouragan."
+      ]
+    },
+    {
+      "word": "tornado",
+      "translations": [
+        "tornade"
+      ],
+      "senses": [
+        "Colonne d’air qui tourne très rapidement et s’étend d’un nuage jusqu’au sol."
+      ],
+      "examples": [
+        "La tornade n’a endommagé les maisons que d’un côté de la ville.",
+        "Une tornade a traversé le champ derrière l’école."
+      ]
+    },
+    {
+      "word": "cyclone",
+      "translations": [
+        "cyclone",
+        "cyclone tropical"
+      ],
+      "senses": [
+        "Grande tempête avec des vents forts qui tournent autour d’un centre, surtout dans les régions tropicales."
+      ],
+      "examples": [
+        "Le cyclone a apporté de fortes pluies sur la côte.",
+        "Les vols de ravitaillement ont repris après le passage du cyclone."
+      ]
+    },
+    {
+      "word": "storm surge",
+      "translations": [
+        "surcote de tempête",
+        "montée des eaux due à une tempête"
+      ],
+      "senses": [
+        "Hausse inhabituelle du niveau de la mer causée par une tempête."
+      ],
+      "examples": [
+        "La montée des eaux a inondé les rues autour du port.",
+        "Sous l’effet de la tempête, l’eau de mer a envahi le village."
+      ]
+    },
+    {
+      "word": "lightning strike",
+      "translations": [
+        "coup de foudre",
+        "impact de la foudre"
+      ],
+      "senses": [
+        "Fait que la foudre frappe une personne, un lieu ou un objet."
+      ],
+      "examples": [
+        "La foudre a déclenché un incendie dans la grange.",
+        "La foudre a endommagé la tour."
+      ]
+    },
+    {
+      "word": "debris",
+      "translations": [
+        "débris",
+        "morceaux"
+      ],
+      "senses": [
+        "Morceaux laissés après qu’un objet s’est cassé ou a été détruit."
+      ],
+      "examples": [
+        "Des débris du toit endommagé recouvraient le trottoir.",
+        "Les équipes ont dégagé les débris de la route après la tempête."
+      ]
+    },
+    {
+      "word": "rubble",
+      "translations": [
+        "décombres",
+        "gravats"
+      ],
+      "senses": [
+        "Briques cassées, pierres et autres morceaux qui restent quand un bâtiment s’effondre."
+      ],
+      "examples": [
+        "Les secouristes ont entendu une voix sous les décombres.",
+        "Un tas de gravats bloquait l’entrée."
+      ]
+    },
+    {
+      "word": "blackout",
+      "translations": [
+        "panne de courant",
+        "panne électrique générale"
+      ],
+      "senses": [
+        "Période pendant laquelle un bâtiment ou un secteur est privé d’électricité."
+      ],
+      "examples": [
+        "À cause de la panne de courant, toute la ville s’est retrouvée sans éclairage public.",
+        "L’hôpital a utilisé des groupes électrogènes pendant la panne."
+      ]
+    },
+    {
+      "word": "power cut",
+      "translations": [
+        "coupure de courant",
+        "coupure d’électricité"
+      ],
+      "senses": [
+        "Période pendant laquelle l’alimentation en électricité est interrompue."
+      ],
+      "examples": [
+        "L’ascenseur s’est arrêté entre deux étages pendant la coupure de courant.",
+        "La chute d’un arbre a provoqué une coupure de courant dans notre rue."
+      ]
+    },
+    {
+      "word": "gas leak",
+      "translations": [
+        "fuite de gaz"
+      ],
+      "senses": [
+        "Échappement de gaz d’une canalisation, d’un récipient ou d’un appareil."
+      ],
+      "examples": [
+        "L’école a été évacuée par crainte d’une fuite de gaz.",
+        "Les techniciens ont repéré que la fuite venait d’un tuyau endommagé."
+      ]
+    },
+    {
+      "word": "spill",
+      "translations": [
+        "déversement",
+        "liquide répandu"
+      ],
+      "senses": [
+        "Écoulement accidentel d’un liquide, surtout s’il présente un danger ou cause des dégâts."
+      ],
+      "examples": [
+        "Les hydrocarbures déversés ont atteint la rivière avant l’aube.",
+        "L’équipe a contenu le déversement à l’intérieur de l’entrepôt."
+      ]
+    },
+    {
+      "word": "chemical leak",
+      "translations": [
+        "fuite de produit chimique"
+      ],
+      "senses": [
+        "Échappement accidentel d’un produit chimique d’un récipient ou d’une installation."
+      ],
+      "examples": [
+        "L’usine a fermé après une fuite de produit chimique.",
+        "La fuite de produit chimique a été signalée peu avant minuit."
+      ]
+    },
+    {
+      "word": "dispatcher",
+      "translations": [
+        "opérateur des secours",
+        "opérateur du centre d’appels d’urgence"
+      ],
+      "senses": [
+        "Personne qui reçoit les appels urgents et envoie l’équipe de secours adaptée."
+      ],
+      "examples": [
+        "L’opératrice a demandé le nom de la rue la plus proche.",
+        "Un opérateur a envoyé une ambulance à l’appartement."
+      ]
+    },
+    {
+      "word": "emergency services",
+      "translations": [
+        "services d’urgence",
+        "secours"
+      ],
+      "senses": [
+        "Services comme la police et les pompiers, qui interviennent en cas d’urgence."
+      ],
+      "examples": [
+        "Les secours ont rejoint le village en bateau.",
+        "Un voisin a appelé les secours depuis le trottoir."
+      ]
+    },
+    {
+      "word": "search party",
+      "translations": [
+        "équipe de recherche",
+        "groupe de recherche"
+      ],
+      "senses": [
+        "Groupe de personnes qui cherchent ensemble une personne disparue."
+      ],
+      "examples": [
+        "Une équipe de recherche est partie au lever du jour.",
+        "L’équipe de recherche a retrouvé le randonneur près d’un ruisseau."
+      ]
+    },
+    {
+      "word": "take shelter",
+      "translations": [
+        "s’abriter",
+        "se mettre à l’abri"
+      ],
+      "senses": [
+        "Aller dans un endroit qui protège d’un danger ou du mauvais temps."
+      ],
+      "examples": [
+        "On a dû s’abriter dans la gare.",
+        "On a demandé aux habitants de se mettre à l’abri avant l’arrivée de la tempête."
+      ]
+    }
+  ]
+}

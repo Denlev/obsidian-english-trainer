@@ -1,0 +1,1387 @@
+{
+  "pack": "topic-time",
+  "lang": "fr",
+  "title": "Temps et projets",
+  "description": "Calendrier, emploi du temps, délais, rendez-vous, retards et projets",
+  "words": [
+    {
+      "word": "schedule",
+      "translations": [
+        "emploi du temps",
+        "planning",
+        "calendrier"
+      ],
+      "senses": [
+        "Plan qui indique quand différentes choses doivent avoir lieu."
+      ],
+      "examples": [
+        "J’ai un trou dans mon emploi du temps après le déjeuner.",
+        "Les ouvriers ont deux jours de retard sur le planning."
+      ]
+    },
+    {
+      "word": "calendar",
+      "translations": [
+        "calendrier",
+        "agenda"
+      ],
+      "senses": [
+        "Tableau ou application qui montre les jours et les mois, souvent utilisé pour noter ses projets."
+      ],
+      "examples": [
+        "Je note tout de suite la fête dans mon calendrier.",
+        "Regarde le calendrier familial avant de réserver quoi que ce soit."
+      ]
+    },
+    {
+      "word": "appointment",
+      "translations": [
+        "rendez-vous"
+      ],
+      "senses": [
+        "Rencontre prévue avec quelqu’un à une heure convenue, souvent pour un service."
+      ],
+      "examples": [
+        "Mon rendez-vous chez le dentiste est à trois heures et demie.",
+        "Est-ce que je pourrais déplacer mon rendez-vous à vendredi ?"
+      ]
+    },
+    {
+      "word": "reminder",
+      "translations": [
+        "rappel"
+      ],
+      "senses": [
+        "Message ou note qui t’aide à ne pas oublier quelque chose."
+      ],
+      "examples": [
+        "J’ai mis un rappel pour renouveler mon passeport en avril.",
+        "La clinique m’a envoyé un rappel la veille."
+      ]
+    },
+    {
+      "word": "slot",
+      "translations": [
+        "créneau"
+      ],
+      "senses": [
+        "Moment libre ou réservé pour une activité dans un emploi du temps."
+      ],
+      "examples": [
+        "Y a-t-il un créneau libre demain après quatre heures ?",
+        "J’ai réservé le premier créneau de livraison."
+      ]
+    },
+    {
+      "word": "availability",
+      "translations": [
+        "disponibilité",
+        "disponibilités"
+      ],
+      "senses": [
+        "Moments où quelqu’un est libre ou où un service peut être réservé."
+      ],
+      "examples": [
+        "Peux-tu m’envoyer tes disponibilités pour la semaine prochaine ?",
+        "Il n’y a aucune disponibilité avant jeudi après-midi."
+      ]
+    },
+    {
+      "word": "due",
+      "translations": [
+        "prévu",
+        "attendu",
+        "à payer"
+      ],
+      "senses": [
+        "Qui doit arriver, avoir lieu ou être terminé à un moment précis."
+      ],
+      "examples": [
+        "Le prochain bus est prévu dans cinq minutes.",
+        "Le premier paiement est à régler vendredi."
+      ]
+    },
+    {
+      "word": "rearrange",
+      "translations": [
+        "déplacer",
+        "réorganiser"
+      ],
+      "senses": [
+        "Changer l’heure ou l’ordre de choses déjà prévues."
+      ],
+      "examples": [
+        "On peut déplacer le dîner à samedi prochain ?",
+        "J’ai réorganisé mon après-midi pour pouvoir aller au rendez-vous."
+      ]
+    },
+    {
+      "word": "finalise",
+      "translations": [
+        "finaliser",
+        "mettre au point"
+      ],
+      "senses": [
+        "Régler les derniers détails pour que tout soit prêt."
+      ],
+      "examples": [
+        "Finalisons les dates avant de réserver l’hôtel.",
+        "On se voit demain pour finaliser l’organisation du mariage."
+      ]
+    },
+    {
+      "word": "cancellation",
+      "translations": [
+        "annulation"
+      ],
+      "senses": [
+        "Décision de ne pas maintenir quelque chose qui était prévu."
+      ],
+      "examples": [
+        "Appelle-moi s’il y a une annulation avant vendredi.",
+        "Grâce à l’annulation, on a eu une soirée libre."
+      ]
+    },
+    {
+      "word": "upcoming",
+      "translations": [
+        "à venir",
+        "prochain"
+      ],
+      "senses": [
+        "Qui doit avoir lieu bientôt, souvent à une date déjà fixée."
+      ],
+      "examples": [
+        "L’école a envoyé les dates des événements à venir.",
+        "Je dois mettre un peu d’argent de côté pour notre prochain voyage."
+      ]
+    },
+    {
+      "word": "tentative",
+      "translations": [
+        "provisoire",
+        "à confirmer"
+      ],
+      "senses": [
+        "Décidé pour l’instant, mais susceptible de changer si nécessaire."
+      ],
+      "examples": [
+        "On a fixé une date provisoire pour le déménagement.",
+        "L’itinéraire reste à confirmer tant que tout le monde n’a pas répondu."
+      ]
+    },
+    {
+      "word": "flexible",
+      "translations": [
+        "flexible",
+        "souple"
+      ],
+      "senses": [
+        "Qui peut changer facilement pour s’adapter aux projets ou aux besoins des gens."
+      ],
+      "examples": [
+        "Notre date de départ est flexible à quelques jours près.",
+        "Je suis flexible sur le jour de notre rendez-vous la semaine prochaine."
+      ]
+    },
+    {
+      "word": "timing",
+      "translations": [
+        "moment choisi",
+        "timing"
+      ],
+      "senses": [
+        "Choix du moment où une chose a lieu, ou façon dont des événements s’enchaînent."
+      ],
+      "examples": [
+        "Le moment choisi pour l’appel me convient parfaitement.",
+        "Le moment était mal choisi, car tout le monde était en vacances."
+      ]
+    },
+    {
+      "word": "duration",
+      "translations": [
+        "durée"
+      ],
+      "senses": [
+        "Temps pendant lequel une chose dure."
+      ],
+      "examples": [
+        "Quelle est la durée habituelle du premier rendez-vous ?",
+        "On a éteint nos téléphones pendant toute la durée de la réunion."
+      ]
+    },
+    {
+      "word": "time frame",
+      "translations": [
+        "délai",
+        "période prévue"
+      ],
+      "senses": [
+        "Période pendant laquelle une chose doit commencer et se terminer."
+      ],
+      "examples": [
+        "Une semaine, c’est un délai réaliste pour tout emballer ?",
+        "L’atelier de réparation m’a donné un délai de deux jours."
+      ]
+    },
+    {
+      "word": "time limit",
+      "translations": [
+        "limite de temps",
+        "temps limite"
+      ],
+      "senses": [
+        "Temps maximal que l’on peut consacrer à quelque chose."
+      ],
+      "examples": [
+        "Y a-t-il une limite de temps pour rendre les clés ?",
+        "On a fixé une limite de vingt minutes par appel."
+      ]
+    },
+    {
+      "word": "clash",
+      "translations": [
+        "tomber en même temps",
+        "se chevaucher"
+      ],
+      "senses": [
+        "Avoir lieu en même temps qu’un autre événement auquel on veut assister."
+      ],
+      "examples": [
+        "Ma leçon de conduite tombe en même temps que ta fête.",
+        "Vérifie que les deux rendez-vous ne tombent pas en même temps."
+      ]
+    },
+    {
+      "word": "overlap",
+      "translations": [
+        "se chevaucher",
+        "coïncider en partie"
+      ],
+      "senses": [
+        "Avoir une partie de la même période en commun."
+      ],
+      "examples": [
+        "Nos services se chevauchent d’une demi-heure.",
+        "Les deux cours se chevauchent le mardi après-midi."
+      ]
+    },
+    {
+      "word": "last-minute",
+      "translations": [
+        "de dernière minute"
+      ],
+      "senses": [
+        "Qui arrive juste avant le début de quelque chose."
+      ],
+      "examples": [
+        "À cause d’un changement de dernière minute, il nous a fallu une baby-sitter.",
+        "J’ai acheté un billet de dernière minute le jour du départ."
+      ]
+    },
+    {
+      "word": "run late",
+      "translations": [
+        "être en retard",
+        "prendre du retard"
+      ],
+      "senses": [
+        "Ne pas respecter l’heure prévue pour faire quelque chose ou arriver quelque part."
+      ],
+      "examples": [
+        "Le dernier cours risque de prendre du retard aujourd’hui.",
+        "Envoie-moi un message si tu penses être en retard."
+      ]
+    },
+    {
+      "word": "in advance",
+      "translations": [
+        "à l’avance",
+        "d’avance"
+      ],
+      "senses": [
+        "Avant le moment où une chose a lieu ou devient nécessaire."
+      ],
+      "examples": [
+        "On a réservé la chambre six semaines à l’avance.",
+        "Préviens-moi à l’avance si tu viens avec quelqu’un."
+      ]
+    },
+    {
+      "word": "at short notice",
+      "translations": [
+        "au dernier moment",
+        "dans un délai très court"
+      ],
+      "senses": [
+        "Avec très peu de temps pour se préparer après avoir été prévenu."
+      ],
+      "examples": [
+        "Merci d’avoir accepté de me voir dans un délai aussi court.",
+        "Elle peut assurer un remplacement au dernier moment."
+      ]
+    },
+    {
+      "word": "punctuality",
+      "translations": [
+        "ponctualité"
+      ],
+      "senses": [
+        "Habitude d’arriver ou de faire les choses à l’heure convenue."
+      ],
+      "examples": [
+        "Mon professeur de piano était strict sur la ponctualité.",
+        "Depuis que je réserve un train plus tôt, ma ponctualité s’est améliorée."
+      ]
+    },
+    {
+      "word": "lateness",
+      "translations": [
+        "retard",
+        "manque de ponctualité"
+      ],
+      "senses": [
+        "Fait d’arriver ou de se produire après l’heure prévue."
+      ],
+      "examples": [
+        "Il s’est excusé de son retard et s’est assis.",
+        "À cause de ses retards répétés, on commençait souvent sans elle."
+      ]
+    },
+    {
+      "word": "weekday",
+      "translations": [
+        "jour de semaine"
+      ],
+      "senses": [
+        "N’importe quel jour du lundi au vendredi."
+      ],
+      "examples": [
+        "Je me lève à six heures les jours de semaine.",
+        "Choisis un jour de semaine où on peut tous les deux partir tôt."
+      ]
+    },
+    {
+      "word": "weekend",
+      "translations": [
+        "week-end"
+      ],
+      "senses": [
+        "Samedi et dimanche, souvent une pause dans le travail ou l’école."
+      ],
+      "examples": [
+        "Tu es libre ce week-end ?",
+        "On a réservé tout le week-end pour repeindre l’appartement."
+      ]
+    },
+    {
+      "word": "fortnight",
+      "translations": [
+        "quinzaine",
+        "deux semaines",
+        "quinze jours"
+      ],
+      "senses": [
+        "Période de deux semaines."
+      ],
+      "examples": [
+        "Le dentiste peut te recevoir dans quinze jours.",
+        "Laisse au moins deux semaines entre les deux visites."
+      ]
+    },
+    {
+      "word": "bank holiday",
+      "translations": [
+        "jour férié"
+      ],
+      "senses": [
+        "Jour de congé officiel au Royaume-Uni, où beaucoup d’entreprises et de bureaux sont fermés."
+      ],
+      "examples": [
+        "Il y a moins de bus les jours fériés.",
+        "Le jour férié nous donne une journée de plus pour faire les valises."
+      ]
+    },
+    {
+      "word": "working day",
+      "translations": [
+        "jour ouvré",
+        "jour de travail"
+      ],
+      "senses": [
+        "Jour où les gens ou les entreprises travaillent normalement."
+      ],
+      "examples": [
+        "Tu devrais recevoir une réponse sous deux jours ouvrés.",
+        "Pour ce service, le samedi compte comme un jour ouvré."
+      ]
+    },
+    {
+      "word": "day off",
+      "translations": [
+        "jour de congé",
+        "jour de repos"
+      ],
+      "senses": [
+        "Jour où l’on n’a pas besoin de travailler."
+      ],
+      "examples": [
+        "Je prends un jour de congé pour l’anniversaire de ma fille.",
+        "Mon prochain jour de repos n’est que mardi."
+      ]
+    },
+    {
+      "word": "leap year",
+      "translations": [
+        "année bissextile"
+      ],
+      "senses": [
+        "Année qui a un jour de plus à la fin de février."
+      ],
+      "examples": [
+        "On se marie le dernier jour d’une année bissextile.",
+        "Février a vingt-neuf jours les années bissextiles."
+      ]
+    },
+    {
+      "word": "time zone",
+      "translations": [
+        "fuseau horaire"
+      ],
+      "senses": [
+        "Zone où toutes les horloges sont réglées sur la même heure officielle."
+      ],
+      "examples": [
+        "Les membres de notre club de lecture vivent dans trois fuseaux horaires différents.",
+        "Le calendrier ajoute les nouveaux événements dans ton fuseau horaire actuel."
+      ]
+    },
+    {
+      "word": "time difference",
+      "translations": [
+        "décalage horaire"
+      ],
+      "senses": [
+        "Nombre d’heures ou de minutes de différence entre les heures locales de deux endroits."
+      ],
+      "examples": [
+        "Quel est le décalage horaire entre ici et Tokyo ?",
+        "J’ai oublié le décalage horaire et je l’ai réveillée."
+      ]
+    },
+    {
+      "word": "daylight saving time",
+      "translations": [
+        "heure d’été"
+      ],
+      "senses": [
+        "Système qui avance les horloges pour qu’il fasse jour plus tard le soir."
+      ],
+      "examples": [
+        "Le passage à l’heure d’été a lieu ce week-end.",
+        "Est-ce que le calendrier tient compte de l’heure d’été ?"
+      ]
+    },
+    {
+      "word": "midday",
+      "translations": [
+        "midi",
+        "milieu de la journée"
+      ],
+      "senses": [
+        "Douze heures en pleine journée, ou les moments autour de cette heure."
+      ],
+      "examples": [
+        "On devrait avoir fini d’ici midi.",
+        "Faisons une pause plus longue vers midi."
+      ]
+    },
+    {
+      "word": "midnight",
+      "translations": [
+        "minuit"
+      ],
+      "senses": [
+        "Douze heures la nuit, quand un jour finit et que le suivant commence."
+      ],
+      "examples": [
+        "Le site de réservation ferme à minuit.",
+        "On n’est rentrés qu’après minuit."
+      ]
+    },
+    {
+      "word": "noon",
+      "translations": [
+        "midi"
+      ],
+      "senses": [
+        "Douze heures, au milieu de la journée."
+      ],
+      "examples": [
+        "Merci d’envoyer ta réponse avant lundi midi.",
+        "La cérémonie commence à midi pile."
+      ]
+    },
+    {
+      "word": "daytime",
+      "translations": [
+        "journée",
+        "jour"
+      ],
+      "senses": [
+        "Partie de la journée où il fait clair dehors."
+      ],
+      "examples": [
+        "Tu peux plutôt appeler pendant la journée ?",
+        "La salle de sport est beaucoup plus calme en journée."
+      ]
+    },
+    {
+      "word": "night-time",
+      "translations": [
+        "nuit"
+      ],
+      "senses": [
+        "Partie de chaque jour où il fait noir dehors."
+      ],
+      "examples": [
+        "J’ai plus de mal à me concentrer la nuit.",
+        "La nuit est le seul moment calme dans cette maison."
+      ]
+    },
+    {
+      "word": "decade",
+      "translations": [
+        "décennie",
+        "dix ans"
+      ],
+      "senses": [
+        "Période de dix ans."
+      ],
+      "examples": [
+        "La dernière fois qu’on s’est vus, c’était il y a presque dix ans.",
+        "Ils comptent rembourser le prêt en moins d’une décennie."
+      ]
+    },
+    {
+      "word": "eve",
+      "translations": [
+        "veille"
+      ],
+      "senses": [
+        "Jour ou soir juste avant un événement important ou une fête."
+      ],
+      "examples": [
+        "D’habitude, on mange chez mes parents la veille de Noël.",
+        "Elle a fait sa valise la veille de son départ."
+      ]
+    },
+    {
+      "word": "lunchtime",
+      "translations": [
+        "heure du déjeuner",
+        "midi"
+      ],
+      "senses": [
+        "Moment de la journée où l’on déjeune habituellement."
+      ],
+      "examples": [
+        "On pourrait revoir le programme à l’heure du déjeuner ?",
+        "Elle est revenue juste avant l’heure du déjeuner."
+      ]
+    },
+    {
+      "word": "closing time",
+      "translations": [
+        "heure de fermeture"
+      ],
+      "senses": [
+        "Heure à laquelle un magasin ou un autre lieu ferme au public."
+      ],
+      "examples": [
+        "On est arrivés à la bibliothèque juste avant l’heure de fermeture.",
+        "Quelle est l’heure de fermeture le dimanche ?"
+      ]
+    },
+    {
+      "word": "opening hours",
+      "translations": [
+        "horaires d’ouverture",
+        "heures d’ouverture"
+      ],
+      "senses": [
+        "Heures pendant lesquelles un magasin ou un service est ouvert au public."
+      ],
+      "examples": [
+        "Les horaires d’ouverture de la pharmacie sont réduits cette semaine.",
+        "Vérifie les horaires d’ouverture avant de partir."
+      ]
+    },
+    {
+      "word": "timer",
+      "translations": [
+        "minuteur"
+      ],
+      "senses": [
+        "Appareil qui mesure une durée choisie et sonne quand elle est écoulée."
+      ],
+      "examples": [
+        "Mets un minuteur de vingt minutes et fais une pause.",
+        "Le minuteur a sonné pendant que j’étais au téléphone."
+      ]
+    },
+    {
+      "word": "stopwatch",
+      "translations": [
+        "chronomètre"
+      ],
+      "senses": [
+        "Montre que l’on peut démarrer et arrêter pour mesurer la durée de quelque chose."
+      ],
+      "examples": [
+        "J’ai utilisé un chronomètre pour mesurer la durée de mon discours d’entraînement.",
+        "Lance le chronomètre quand je dis « partez »."
+      ]
+    },
+    {
+      "word": "alarm clock",
+      "translations": [
+        "réveil"
+      ],
+      "senses": [
+        "Horloge qui sonne à l’heure choisie pour te réveiller."
+      ],
+      "examples": [
+        "J’ai avancé mon réveil d’une heure pour lundi.",
+        "Le réveil a sonné avant même qu’il fasse jour."
+      ]
+    },
+    {
+      "word": "snooze",
+      "translations": [
+        "répétition de l’alarme",
+        "rappel d’alarme"
+      ],
+      "senses": [
+        "Réglage qui fait sonner de nouveau le réveil quelques minutes plus tard."
+      ],
+      "examples": [
+        "J’ai repoussé l’alarme deux fois et j’ai failli rater mon train.",
+        "Désactive la répétition de l’alarme si tu dois partir tôt."
+      ]
+    },
+    {
+      "word": "countdown",
+      "translations": [
+        "compte à rebours"
+      ],
+      "senses": [
+        "Décompte du temps qui reste avant le début d’un événement."
+      ],
+      "examples": [
+        "Le compte à rebours avant nos vacances est affiché sur le frigo.",
+        "Tout le monde a participé au compte à rebours jusqu’à minuit."
+      ]
+    },
+    {
+      "word": "beforehand",
+      "translations": [
+        "avant",
+        "à l’avance",
+        "au préalable"
+      ],
+      "senses": [
+        "Plus tôt que l’événement auquel on se prépare."
+      ],
+      "examples": [
+        "Lis les instructions à l’avance pour gagner du temps le jour même.",
+        "On peut régler les détails avant ?"
+      ]
+    },
+    {
+      "word": "afterwards",
+      "translations": [
+        "après",
+        "ensuite"
+      ],
+      "senses": [
+        "Plus tard, après l’événement dont on vient de parler."
+      ],
+      "examples": [
+        "Le film commence à six heures, et on mangera après.",
+        "On pourra parler du programme de demain ensuite."
+      ]
+    },
+    {
+      "word": "meanwhile",
+      "translations": [
+        "pendant ce temps",
+        "en attendant"
+      ],
+      "senses": [
+        "Pendant le temps qui précède un événement, ou pendant qu’autre chose se passe."
+      ],
+      "examples": [
+        "Le bus part dans vingt minutes. En attendant, allons prendre un café.",
+        "Je vais réserver une table. Pendant ce temps, tu peux vérifier les horaires des trains ?"
+      ]
+    },
+    {
+      "word": "regularly",
+      "translations": [
+        "régulièrement"
+      ],
+      "senses": [
+        "Souvent, ou à des moments qui suivent un rythme habituel."
+      ],
+      "examples": [
+        "On se voit régulièrement, le premier mardi de chaque mois.",
+        "Consulte régulièrement le calendrier partagé pour voir les changements."
+      ]
+    },
+    {
+      "word": "occasionally",
+      "translations": [
+        "de temps en temps",
+        "parfois",
+        "occasionnellement"
+      ],
+      "senses": [
+        "Parfois, sans que ce soit fréquent ni à un rythme fixe."
+      ],
+      "examples": [
+        "Je travaille tard de temps en temps, donc samedi serait plus simple.",
+        "De temps en temps, on déplace la réunion à un jeudi."
+      ]
+    },
+    {
+      "word": "recurring",
+      "translations": [
+        "récurrent",
+        "régulier"
+      ],
+      "senses": [
+        "Qui se répète encore et encore, souvent à intervalles réguliers."
+      ],
+      "examples": [
+        "J’ai créé un rappel récurrent pour le jour des poubelles.",
+        "Supprime l’événement récurrent si le cours est terminé."
+      ]
+    },
+    {
+      "word": "weekly",
+      "translations": [
+        "chaque semaine",
+        "une fois par semaine"
+      ],
+      "senses": [
+        "Une fois toutes les semaines."
+      ],
+      "examples": [
+        "On se réunit chaque semaine pour préparer les séances suivantes.",
+        "Mets le planning à jour chaque semaine, même si rien ne change."
+      ]
+    },
+    {
+      "word": "monthly",
+      "translations": [
+        "chaque mois",
+        "une fois par mois"
+      ],
+      "senses": [
+        "Une fois tous les mois."
+      ],
+      "examples": [
+        "On fait le point sur nos projets chaque mois autour d’une tasse de thé.",
+        "Le groupe se réunit une fois par mois, en général le dernier vendredi."
+      ]
+    },
+    {
+      "word": "annually",
+      "translations": [
+        "chaque année",
+        "une fois par an"
+      ],
+      "senses": [
+        "Une fois par an, en général vers la même date."
+      ],
+      "examples": [
+        "Le festival a lieu chaque année début juin.",
+        "On vérifie les détecteurs de fumée une fois par an, le jour de l’An."
+      ]
+    },
+    {
+      "word": "consecutive",
+      "translations": [
+        "consécutif",
+        "de suite",
+        "d’affilée"
+      ],
+      "senses": [
+        "Qui se suivent sans interruption."
+      ],
+      "examples": [
+        "J’ai besoin de trois jours de congé consécutifs en août.",
+        "Le cours a lieu six samedis de suite."
+      ]
+    },
+    {
+      "word": "chronological",
+      "translations": [
+        "chronologique"
+      ],
+      "senses": [
+        "Classé selon le moment où les choses se sont passées ou doivent se passer."
+      ],
+      "examples": [
+        "Note les dates dans l’ordre chronologique sur le tableau d’affichage.",
+        "L’appli garde mes réservations dans l’ordre chronologique."
+      ]
+    },
+    {
+      "word": "shortly",
+      "translations": [
+        "bientôt",
+        "peu avant",
+        "peu après"
+      ],
+      "senses": [
+        "Très bientôt, ou un peu avant ou après un moment donné."
+      ],
+      "examples": [
+        "Le prochain rendez-vous sera bientôt disponible.",
+        "Elle est arrivée peu avant l’ouverture des portes."
+      ]
+    },
+    {
+      "word": "promptly",
+      "translations": [
+        "rapidement",
+        "à l’heure précise"
+      ],
+      "senses": [
+        "Sans tarder, ou exactement à l’heure convenue."
+      ],
+      "examples": [
+        "La réunion commence à neuf heures précises.",
+        "Merci de répondre rapidement pour qu’on puisse fixer une date."
+      ]
+    },
+    {
+      "word": "lately",
+      "translations": [
+        "ces derniers temps",
+        "dernièrement"
+      ],
+      "senses": [
+        "Pendant la période récente et jusqu’à maintenant."
+      ],
+      "examples": [
+        "Ces derniers temps, je mets mon réveil plus tôt.",
+        "Tu as eu beaucoup de temps libre dernièrement ?"
+      ]
+    },
+    {
+      "word": "temporarily",
+      "translations": [
+        "temporairement",
+        "provisoirement"
+      ],
+      "senses": [
+        "Pendant une période courte ou limitée."
+      ],
+      "examples": [
+        "On a temporairement déplacé les cours au vendredi soir.",
+        "La réservation en ligne est temporairement suspendue."
+      ]
+    },
+    {
+      "word": "simultaneously",
+      "translations": [
+        "en même temps",
+        "simultanément"
+      ],
+      "senses": [
+        "Exactement au même moment qu’autre chose."
+      ],
+      "examples": [
+        "Les deux séances se déroulent simultanément dans des salles séparées.",
+        "On ne peut pas assister aux deux conférences si elles commencent en même temps."
+      ]
+    },
+    {
+      "word": "roughly",
+      "translations": [
+        "environ",
+        "à peu près"
+      ],
+      "senses": [
+        "Proche du nombre ou du moment réel, sans être exact."
+      ],
+      "examples": [
+        "Prévois environ une demi-heure pour traverser la ville.",
+        "J’ai à peu près une semaine pour tout préparer."
+      ]
+    },
+    {
+      "word": "repeatedly",
+      "translations": [
+        "à plusieurs reprises",
+        "sans arrêt"
+      ],
+      "senses": [
+        "De nombreuses fois, quand la même chose se reproduit."
+      ],
+      "examples": [
+        "Ils ont changé la date de la réparation à plusieurs reprises.",
+        "Mon réveil a sonné sans arrêt jusqu’à ce que je me lève enfin."
+      ]
+    },
+    {
+      "word": "overnight",
+      "translations": [
+        "pour la nuit",
+        "pendant la nuit",
+        "du jour au lendemain"
+      ],
+      "senses": [
+        "Pendant toute la nuit ou à un moment de la nuit."
+      ],
+      "examples": [
+        "On reste pour la nuit et on part juste après le petit-déjeuner.",
+        "Le programme a changé pendant la nuit, alors vérifie-le encore avant de partir."
+      ]
+    },
+    {
+      "word": "earlier",
+      "translations": [
+        "plus tôt"
+      ],
+      "senses": [
+        "Avant le moment dont on parle ou avant l’heure habituelle."
+      ],
+      "examples": [
+        "On peut se voir un peu plus tôt vendredi ?",
+        "Elle a appelé plus tôt pour parler de la semaine prochaine."
+      ]
+    },
+    {
+      "word": "later",
+      "translations": [
+        "plus tard"
+      ],
+      "senses": [
+        "Après le moment dont on parle, ou après maintenant."
+      ],
+      "examples": [
+        "Je peux t’appeler plus tard dans la soirée ?",
+        "Le cours commencera une heure plus tard la semaine prochaine."
+      ]
+    },
+    {
+      "word": "indefinitely",
+      "translations": [
+        "indéfiniment",
+        "pour une durée indéterminée"
+      ],
+      "senses": [
+        "Pendant une période dont la fin n’est ni connue ni fixée."
+      ],
+      "examples": [
+        "Les cours du soir sont suspendus pour une durée indéterminée.",
+        "On ne peut pas repousser la décision indéfiniment."
+      ]
+    },
+    {
+      "word": "forthcoming",
+      "translations": [
+        "prochain",
+        "à venir"
+      ],
+      "senses": [
+        "Prévu ou attendu dans peu de temps."
+      ],
+      "examples": [
+        "L’affiche présente tous les événements à venir à la bibliothèque.",
+        "On discute des dates du prochain voyage scolaire."
+      ]
+    },
+    {
+      "word": "every other day",
+      "translations": [
+        "un jour sur deux",
+        "tous les deux jours"
+      ],
+      "senses": [
+        "Un jour, puis de nouveau après un jour sans cette activité."
+      ],
+      "examples": [
+        "Les ouvriers viendront un jour sur deux la semaine prochaine.",
+        "J’appelle mes parents un jour sur deux après le déjeuner."
+      ]
+    },
+    {
+      "word": "for the time being",
+      "translations": [
+        "pour l’instant",
+        "pour le moment"
+      ],
+      "senses": [
+        "Pour maintenant, jusqu’à ce que la situation change ou qu’une décision soit prise."
+      ],
+      "examples": [
+        "Gardons jeudi libre pour l’instant.",
+        "Pour le moment, la bibliothèque ferme à cinq heures."
+      ]
+    },
+    {
+      "word": "ahead of schedule",
+      "translations": [
+        "en avance",
+        "en avance sur le planning"
+      ],
+      "senses": [
+        "Plus tôt que l’heure ou la date prévue."
+      ],
+      "examples": [
+        "On a fini les cartons avec deux jours d’avance sur le planning.",
+        "Le train est arrivé avec cinq minutes d’avance."
+      ]
+    },
+    {
+      "word": "put off",
+      "translations": [
+        "remettre à plus tard",
+        "repousser",
+        "reporter"
+      ],
+      "senses": [
+        "Décider de faire quelque chose plus tard."
+      ],
+      "examples": [
+        "Repoussons le pique-nique jusqu’à ce que le temps s’améliore.",
+        "Je trouve toujours des raisons de remettre ce rendez-vous à plus tard."
+      ]
+    },
+    {
+      "word": "bring forward",
+      "translations": [
+        "avancer"
+      ],
+      "senses": [
+        "Déplacer un événement prévu à une heure ou une date plus proche."
+      ],
+      "examples": [
+        "On pourrait avancer notre rendez-vous d’une heure ?",
+        "Ils veulent avancer la rentrée."
+      ]
+    },
+    {
+      "word": "pencil in",
+      "translations": [
+        "noter provisoirement",
+        "prévoir sous réserve"
+      ],
+      "senses": [
+        "Inscrire un projet dans son calendrier alors que les détails ne sont pas encore sûrs."
+      ],
+      "examples": [
+        "Notons provisoirement mardi soir et voyons avec Kate.",
+        "Tu peux me noter provisoirement pour une coupe vendredi prochain ?"
+      ]
+    },
+    {
+      "word": "set aside",
+      "translations": [
+        "réserver",
+        "prévoir (du temps)"
+      ],
+      "senses": [
+        "Garder du temps libre dans un but précis."
+      ],
+      "examples": [
+        "Réserve une heure pour planifier la semaine à venir.",
+        "Je réserve le dimanche matin aux grosses courses."
+      ]
+    },
+    {
+      "word": "slip",
+      "translations": [
+        "prendre du retard",
+        "être repoussé"
+      ],
+      "senses": [
+        "Être déplacé à une date plus lointaine parce que les choses prennent plus de temps que prévu."
+      ],
+      "examples": [
+        "Notre déménagement pourrait être repoussé à août si les réparations continuent.",
+        "Le calendrier a commencé à prendre du retard quand l’ouvrier est parti."
+      ]
+    },
+    {
+      "word": "long-term",
+      "translations": [
+        "à long terme",
+        "de longue durée"
+      ],
+      "senses": [
+        "Prévu pour continuer ou avoir un effet pendant longtemps."
+      ],
+      "examples": [
+        "Acheter notre propre logement est un objectif à long terme.",
+        "Tu as des projets à long terme pour le magasin ?"
+      ]
+    },
+    {
+      "word": "provisional",
+      "translations": [
+        "provisoire"
+      ],
+      "senses": [
+        "Fixé pour le moment, mais pouvant encore être modifié ou confirmé."
+      ],
+      "examples": [
+        "Voici un programme provisoire pour la première semaine.",
+        "La date de juin reste provisoire jusqu’à ce que la salle confirme notre réservation."
+      ]
+    },
+    {
+      "word": "imminent",
+      "translations": [
+        "imminent"
+      ],
+      "senses": [
+        "Qui doit arriver très bientôt, souvent avec peu de temps pour se préparer."
+      ],
+      "examples": [
+        "Comme la date limite était imminente, on a travaillé pendant le déjeuner.",
+        "Le déménagement semble imminent maintenant que tout est emballé."
+      ]
+    },
+    {
+      "word": "coordinate",
+      "translations": [
+        "coordonner"
+      ],
+      "senses": [
+        "Organiser des personnes ou des projets pour que tout fonctionne ensemble."
+      ],
+      "examples": [
+        "On doit coordonner nos jours de congé en juillet.",
+        "Tu peux coordonner la livraison avec la visite de l’ouvrier ?"
+      ]
+    },
+    {
+      "word": "notify",
+      "translations": [
+        "informer",
+        "avertir",
+        "prévenir"
+      ],
+      "senses": [
+        "Dire officiellement à quelqu’un ce qu’il doit savoir."
+      ],
+      "examples": [
+        "On t’informera quand les nouvelles dates seront disponibles.",
+        "Merci de prévenir la réception si tu penses arriver tard."
+      ]
+    },
+    {
+      "word": "defer",
+      "translations": [
+        "reporter",
+        "différer"
+      ],
+      "senses": [
+        "Décider officiellement de déplacer une action ou une décision à plus tard."
+      ],
+      "examples": [
+        "Elle a décidé de reporter ses études d’un an.",
+        "Est-ce que je peux différer le premier paiement au mois prochain ?"
+      ]
+    },
+    {
+      "word": "procrastinate",
+      "translations": [
+        "procrastiner",
+        "remettre à plus tard"
+      ],
+      "senses": [
+        "Retarder quelque chose qu’on sait devoir commencer."
+      ],
+      "examples": [
+        "J’ai tendance à procrastiner quand la date limite semble loin.",
+        "Elle essaie de ne pas remettre à plus tard la prise de ses rendez-vous."
+      ]
+    },
+    {
+      "word": "elapse",
+      "translations": [
+        "s’écouler",
+        "passer"
+      ],
+      "senses": [
+        "Passer, en parlant d’une période de temps."
+      ],
+      "examples": [
+        "Trois semaines se sont écoulées avant qu’on ait une réponse.",
+        "Attends que dix minutes se soient écoulées avant de réessayer."
+      ]
+    },
+    {
+      "word": "lapse",
+      "translations": [
+        "expirer",
+        "ne plus être valable"
+      ],
+      "senses": [
+        "Cesser d’être valable, souvent parce qu’on ne l’a pas renouvelé à temps."
+      ],
+      "examples": [
+        "Mon abonnement a expiré pendant que j’étais à l’étranger.",
+        "Ne laisse pas expirer ta carte de stationnement pendant les vacances."
+      ]
+    },
+    {
+      "word": "expiry",
+      "translations": [
+        "expiration",
+        "fin de validité"
+      ],
+      "senses": [
+        "Fin de la période pendant laquelle une chose est valable."
+      ],
+      "examples": [
+        "Vérifie la date d’expiration de ton passeport avant de réserver des vols.",
+        "L’appli t’avertit un mois avant l’expiration."
+      ]
+    },
+    {
+      "word": "commitment",
+      "translations": [
+        "engagement",
+        "obligation"
+      ],
+      "senses": [
+        "Chose que l’on a accepté de faire et qui prend du temps."
+      ],
+      "examples": [
+        "Je ne peux pas venir samedi à cause d’une obligation familiale.",
+        "Vérifie tes autres engagements avant d’accepter d’aider."
+      ]
+    },
+    {
+      "word": "milestone",
+      "translations": [
+        "étape importante",
+        "jalon"
+      ],
+      "senses": [
+        "Moment important qui montre jusqu’où un projet a avancé."
+      ],
+      "examples": [
+        "Recevoir les clés a été notre première étape importante.",
+        "On a franchi une étape importante dans la préparation du mariage."
+      ]
+    },
+    {
+      "word": "checklist",
+      "translations": [
+        "liste de contrôle",
+        "check-list"
+      ],
+      "senses": [
+        "Liste de choses à faire ou à vérifier pour ne rien oublier."
+      ],
+      "examples": [
+        "J’ai fait une check-list pour la veille du déménagement.",
+        "Il ne reste qu’un élément sur la liste de contrôle."
+      ]
+    },
+    {
+      "word": "remaining",
+      "translations": [
+        "restant"
+      ],
+      "senses": [
+        "Qui reste après un certain temps ou quand le reste est terminé."
+      ],
+      "examples": [
+        "On a utilisé le temps restant pour préparer la séance suivante.",
+        "Répartis le travail sur les jours restants du mois."
+      ]
+    },
+    {
+      "word": "time-sensitive",
+      "translations": [
+        "urgent",
+        "à traiter rapidement"
+      ],
+      "senses": [
+        "Dont il faut s’occuper vite, car un retard peut poser problème."
+      ],
+      "examples": [
+        "Occupe-toi d’abord des réservations urgentes.",
+        "La demande de passeport est urgente, car on prend l’avion le mois prochain."
+      ]
+    },
+    {
+      "word": "gap",
+      "translations": [
+        "intervalle",
+        "pause",
+        "trou"
+      ],
+      "senses": [
+        "Période entre deux événements ou deux activités."
+      ],
+      "examples": [
+        "Il y a un intervalle de vingt minutes entre les deux cours.",
+        "Je peux te caser si un trou se libère."
+      ]
+    },
+    {
+      "word": "estimated",
+      "translations": [
+        "estimé",
+        "prévu"
+      ],
+      "senses": [
+        "Jugé probable d’après les informations dont on dispose."
+      ],
+      "examples": [
+        "L’heure de livraison estimée a-t-elle changé depuis ce matin ?",
+        "La date de fin prévue nous laisse une semaine de marge."
+      ]
+    },
+    {
+      "word": "timekeeping",
+      "translations": [
+        "respect des horaires",
+        "ponctualité"
+      ],
+      "senses": [
+        "Fait de respecter les horaires convenus."
+      ],
+      "examples": [
+        "Elle respecte mieux les horaires depuis qu’elle habite plus près du travail.",
+        "Il est important de bien respecter les horaires quand chaque rendez-vous dure dix minutes."
+      ]
+    },
+    {
+      "word": "short-term",
+      "translations": [
+        "à court terme",
+        "de courte durée"
+      ],
+      "senses": [
+        "Prévu pour durer peu de temps."
+      ],
+      "examples": [
+        "À court terme, on compte loger chez mon frère.",
+        "On a trouvé une location de courte durée pendant les travaux de la cuisine."
+      ]
+    }
+  ]
+}

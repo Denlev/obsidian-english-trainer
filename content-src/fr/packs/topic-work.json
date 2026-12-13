@@ -1,0 +1,1395 @@
+{
+  "pack": "topic-work",
+  "lang": "fr",
+  "title": "Travail et bureau",
+  "description": "Entretien d’embauche, collègues, réunions, tâches et salaire",
+  "words": [
+    {
+      "word": "job opening",
+      "translations": [
+        "offre d’emploi",
+        "poste à pourvoir"
+      ],
+      "senses": [
+        "Poste pour lequel un employeur cherche quelqu’un."
+      ],
+      "examples": [
+        "Il y a un poste à pourvoir dans notre équipe financière.",
+        "Elle m’a parlé d’une offre d’emploi à la bibliothèque."
+      ]
+    },
+    {
+      "word": "cv",
+      "translations": [
+        "CV",
+        "curriculum vitae"
+      ],
+      "senses": [
+        "Document qui présente tes études, tes compétences et ton expérience professionnelle."
+      ],
+      "examples": [
+        "J’ai ajouté mon dernier emploi à mon CV.",
+        "Envoie ton CV en pièce jointe par e-mail."
+      ]
+    },
+    {
+      "word": "cover letter",
+      "translations": [
+        "lettre de motivation"
+      ],
+      "senses": [
+        "Lettre qui explique pourquoi tu postules et pourquoi le poste te convient."
+      ],
+      "examples": [
+        "Indique l’intitulé du poste dans ta lettre de motivation.",
+        "Ma lettre de motivation explique pourquoi j’ai changé de métier."
+      ]
+    },
+    {
+      "word": "applicant",
+      "translations": [
+        "candidat",
+        "candidate"
+      ],
+      "senses": [
+        "Personne qui demande officiellement à être retenue pour un emploi."
+      ],
+      "examples": [
+        "Chaque candidat devait réaliser un petit exercice.",
+        "On a eu trente candidats pour un seul poste."
+      ]
+    },
+    {
+      "word": "interview",
+      "translations": [
+        "entretien d’embauche",
+        "entretien"
+      ],
+      "senses": [
+        "Rencontre où l’on répond à des questions pour montrer qu’on convient à un poste."
+      ],
+      "examples": [
+        "Mon entretien est lundi à neuf heures.",
+        "Ils m’ont demandé quels étaient mes points forts pendant l’entretien."
+      ]
+    },
+    {
+      "word": "recruiter",
+      "translations": [
+        "recruteur",
+        "recruteuse"
+      ],
+      "senses": [
+        "Personne dont le métier est de trouver des gens pour occuper des postes."
+      ],
+      "examples": [
+        "Un recruteur m’a appelé pour un poste à Bristol.",
+        "La recruteuse m’a demandé quand je pouvais commencer."
+      ]
+    },
+    {
+      "word": "hire",
+      "translations": [
+        "embaucher",
+        "engager"
+      ],
+      "senses": [
+        "Donner un emploi payé à quelqu’un."
+      ],
+      "examples": [
+        "On espère embaucher un autre réceptionniste ce mois-ci.",
+        "Ils m’ont embauché juste après le deuxième entretien."
+      ]
+    },
+    {
+      "word": "employer",
+      "translations": [
+        "employeur",
+        "employeuse"
+      ],
+      "senses": [
+        "Personne ou organisation qui paie des gens pour travailler."
+      ],
+      "examples": [
+        "Mon employeur paie une formation par an.",
+        "Sam a demandé une recommandation à son ancien employeur."
+      ]
+    },
+    {
+      "word": "employee",
+      "translations": [
+        "employé",
+        "salarié"
+      ],
+      "senses": [
+        "Personne payée pour travailler pour quelqu’un ou pour une organisation."
+      ],
+      "examples": [
+        "Chaque nouvel employé reçoit un ordinateur portable le premier jour.",
+        "Le magasin a six employés les matins de semaine."
+      ]
+    },
+    {
+      "word": "colleague",
+      "translations": [
+        "collègue"
+      ],
+      "senses": [
+        "Personne qui travaille avec toi ou qui exerce la même profession."
+      ],
+      "examples": [
+        "Mon collègue a répondu au téléphone pendant que je déjeunais.",
+        "J’ai demandé à une collègue de la comptabilité de vérifier les chiffres."
+      ]
+    },
+    {
+      "word": "supervisor",
+      "translations": [
+        "responsable",
+        "supérieur",
+        "chef d’équipe"
+      ],
+      "senses": [
+        "Personne chargée de diriger le travail quotidien d’autres personnes."
+      ],
+      "examples": [
+        "Demande à ton responsable avant d’échanger tes horaires.",
+        "Ma responsable m’a aidé à organiser la première semaine."
+      ]
+    },
+    {
+      "word": "full-time",
+      "translations": [
+        "à temps plein",
+        "à plein temps"
+      ],
+      "senses": [
+        "Qui correspond au nombre d’heures habituel d’une semaine de travail."
+      ],
+      "examples": [
+        "Je cherche un emploi à temps plein près de chez moi.",
+        "Il nous faut un réceptionniste à temps plein à partir de septembre."
+      ]
+    },
+    {
+      "word": "part-time",
+      "translations": [
+        "à temps partiel",
+        "à mi-temps"
+      ],
+      "senses": [
+        "Qui comprend moins d’heures qu’une semaine de travail normale."
+      ],
+      "examples": [
+        "Il postule pour un emploi à temps partiel dans une librairie.",
+        "Le poste à temps partiel est compatible avec mes cours."
+      ]
+    },
+    {
+      "word": "salary",
+      "translations": [
+        "salaire"
+      ],
+      "senses": [
+        "Somme fixe versée régulièrement pour un travail."
+      ],
+      "examples": [
+        "Le salaire indiqué est-il avant ou après impôts ?",
+        "Mon salaire est versé le dernier vendredi de chaque mois."
+      ]
+    },
+    {
+      "word": "pay rise",
+      "translations": [
+        "augmentation de salaire",
+        "augmentation"
+      ],
+      "senses": [
+        "Hausse de l’argent que l’on gagne au travail."
+      ],
+      "examples": [
+        "J’ai demandé une augmentation lors de mon entretien annuel.",
+        "Le syndicat a négocié une augmentation pour tous les chauffeurs."
+      ]
+    },
+    {
+      "word": "promotion",
+      "translations": [
+        "promotion",
+        "avancement"
+      ],
+      "senses": [
+        "Passage à un poste plus élevé au travail."
+      ],
+      "examples": [
+        "Nina a obtenu une promotion après avoir dirigé la nouvelle équipe.",
+        "La promotion apporte plus de responsabilités et un meilleur salaire."
+      ]
+    },
+    {
+      "word": "shift",
+      "translations": [
+        "service",
+        "poste (horaires de travail)"
+      ],
+      "senses": [
+        "Période pendant laquelle une personne ou un groupe doit travailler."
+      ],
+      "examples": [
+        "Mon service finit à six heures et demie.",
+        "Tu peux prendre mon service de vendredi au café ?"
+      ]
+    },
+    {
+      "word": "overtime",
+      "translations": [
+        "heures supplémentaires"
+      ],
+      "senses": [
+        "Temps de travail effectué en plus des heures normales."
+      ],
+      "examples": [
+        "J’ai fait des heures supplémentaires pour finir l’inventaire.",
+        "Est-ce que les heures supplémentaires sont payées ici ?"
+      ]
+    },
+    {
+      "word": "workload",
+      "translations": [
+        "charge de travail"
+      ],
+      "senses": [
+        "Quantité de travail que quelqu’un doit faire."
+      ],
+      "examples": [
+        "Ma charge de travail a doublé quand Jo est partie en congé.",
+        "On pourrait répartir la charge de travail plus équitablement ?"
+      ]
+    },
+    {
+      "word": "due date",
+      "translations": [
+        "date limite",
+        "échéance"
+      ],
+      "senses": [
+        "Date à laquelle une chose doit être terminée ou remise."
+      ],
+      "examples": [
+        "Quelle est la date limite pour le rapport ?",
+        "On a repoussé l’échéance à jeudi prochain."
+      ]
+    },
+    {
+      "word": "priority",
+      "translations": [
+        "priorité"
+      ],
+      "senses": [
+        "Chose dont il faut s’occuper avant les autres."
+      ],
+      "examples": [
+        "Envoyer les factures est notre première priorité.",
+        "Quelle est notre principale priorité cette semaine ?"
+      ]
+    },
+    {
+      "word": "feedback",
+      "translations": [
+        "retour",
+        "commentaires"
+      ],
+      "senses": [
+        "Commentaires qui te disent si tu as bien fait quelque chose."
+      ],
+      "examples": [
+        "J’ai eu des retours utiles sur ma présentation.",
+        "Tu pourrais me faire un retour avant que j’envoie ça ?"
+      ]
+    },
+    {
+      "word": "agenda",
+      "translations": [
+        "ordre du jour"
+      ],
+      "senses": [
+        "Liste des sujets à aborder pendant une réunion."
+      ],
+      "examples": [
+        "On pourrait mettre la question du personnel à l’ordre du jour de demain ?",
+        "Le budget est le premier point à l’ordre du jour."
+      ]
+    },
+    {
+      "word": "reschedule",
+      "translations": [
+        "reporter",
+        "déplacer",
+        "reprogrammer"
+      ],
+      "senses": [
+        "Fixer un autre moment pour quelque chose de déjà prévu."
+      ],
+      "examples": [
+        "On pourrait déplacer notre appel à mardi après-midi ?",
+        "J’ai reprogrammé la formation pour que tout le monde puisse venir."
+      ]
+    },
+    {
+      "word": "resign",
+      "translations": [
+        "démissionner"
+      ],
+      "senses": [
+        "Dire officiellement à son employeur que l’on quitte son emploi."
+      ],
+      "examples": [
+        "Elle a décidé de démissionner après six ans dans l’entreprise.",
+        "Il a démissionné pour s’occuper de son père."
+      ]
+    },
+    {
+      "word": "shortlist",
+      "translations": [
+        "présélectionner",
+        "retenir (un candidat)"
+      ],
+      "senses": [
+        "Choisir quelqu’un dans un groupe plus large pour la dernière étape d’une sélection."
+      ],
+      "examples": [
+        "Ils prévoient de présélectionner cinq personnes pour les entretiens.",
+        "J’ai été présélectionné pour un poste au musée."
+      ]
+    },
+    {
+      "word": "coworker",
+      "translations": [
+        "collègue",
+        "collègue de travail"
+      ],
+      "senses": [
+        "Personne qui travaille au même endroit que toi."
+      ],
+      "examples": [
+        "Une collègue m’a montré comment réserver une salle de réunion.",
+        "Mon collègue et moi partageons un bureau un jour sur deux."
+      ]
+    },
+    {
+      "word": "wage",
+      "translations": [
+        "salaire",
+        "paie"
+      ],
+      "senses": [
+        "Argent versé pour un travail, souvent selon le nombre d’heures."
+      ],
+      "examples": [
+        "Le salaire horaire est plus élevé le dimanche.",
+        "Sa paie hebdomadaire couvre son loyer et ses courses."
+      ]
+    },
+    {
+      "word": "payslip",
+      "translations": [
+        "fiche de paie",
+        "bulletin de salaire"
+      ],
+      "senses": [
+        "Document qui indique ton salaire et les sommes retirées."
+      ],
+      "examples": [
+        "Vérifie que les heures en plus figurent sur ta fiche de paie.",
+        "Je télécharge ma fiche de paie sur le site du personnel."
+      ]
+    },
+    {
+      "word": "notice period",
+      "translations": [
+        "préavis",
+        "période de préavis"
+      ],
+      "senses": [
+        "Temps entre l’annonce de la fin d’un emploi et le départ réel."
+      ],
+      "examples": [
+        "Mon préavis est de quatre semaines.",
+        "Je suis encore en période de préavis."
+      ]
+    },
+    {
+      "word": "probation",
+      "translations": [
+        "période d’essai"
+      ],
+      "senses": [
+        "Période au début d’un nouvel emploi pendant laquelle ton travail est évalué."
+      ],
+      "examples": [
+        "Les nouveaux employés sont en période d’essai pendant trois mois.",
+        "J’ai validé ma période d’essai et je peux maintenant travailler de chez moi."
+      ]
+    },
+    {
+      "word": "attendee",
+      "translations": [
+        "participant",
+        "participante"
+      ],
+      "senses": [
+        "Personne qui assiste à une réunion ou à un événement organisé."
+      ],
+      "examples": [
+        "Chaque participant a reçu un exemplaire du document.",
+        "Certains participants suivront l’atelier en ligne."
+      ]
+    },
+    {
+      "word": "minutes",
+      "translations": [
+        "compte rendu",
+        "procès-verbal"
+      ],
+      "senses": [
+        "Notes écrites sur ce qui a été discuté et décidé pendant une réunion."
+      ],
+      "examples": [
+        "Le compte rendu indique qui a approuvé le budget.",
+        "Merci de m’envoyer le compte rendu de la réunion de la semaine dernière."
+      ]
+    },
+    {
+      "word": "briefing",
+      "translations": [
+        "réunion d’information",
+        "briefing"
+      ],
+      "senses": [
+        "Courte réunion pour donner aux gens les informations dont ils ont besoin."
+      ],
+      "examples": [
+        "Il y a une réunion d’information pour les nouveaux employés à dix heures.",
+        "On a appris les changements au briefing du matin."
+      ]
+    },
+    {
+      "word": "one-to-one",
+      "translations": [
+        "entretien individuel",
+        "tête-à-tête"
+      ],
+      "senses": [
+        "Réunion entre deux personnes seulement."
+      ],
+      "examples": [
+        "J’ai un entretien individuel avec ma responsable tous les mois.",
+        "Parlons de ta formation lors de notre prochain tête-à-tête."
+      ]
+    },
+    {
+      "word": "conference call",
+      "translations": [
+        "conférence téléphonique",
+        "appel de groupe"
+      ],
+      "senses": [
+        "Réunion par téléphone ou en ligne avec des personnes situées à différents endroits."
+      ],
+      "examples": [
+        "Je participerai à la conférence téléphonique de chez moi.",
+        "On a eu une conférence téléphonique avec trois fournisseurs."
+      ]
+    },
+    {
+      "word": "meeting room",
+      "translations": [
+        "salle de réunion"
+      ],
+      "senses": [
+        "Salle réservée aux discussions de travail à plusieurs."
+      ],
+      "examples": [
+        "J’ai réservé la salle de réunion jusqu’à onze heures.",
+        "La salle de réunion à l’étage a un plus grand écran."
+      ]
+    },
+    {
+      "word": "postpone",
+      "translations": [
+        "reporter",
+        "repousser"
+      ],
+      "senses": [
+        "Déplacer un événement ou une tâche à plus tard."
+      ],
+      "examples": [
+        "Reportons l’atelier jusqu’au retour de Mia.",
+        "Ils ont reporté les entretiens parce que le responsable était absent."
+      ]
+    },
+    {
+      "word": "wrap up",
+      "translations": [
+        "conclure",
+        "terminer"
+      ],
+      "senses": [
+        "Finir une réunion, une discussion ou un travail."
+      ],
+      "examples": [
+        "Terminons avant l’arrivée de l’équipe suivante.",
+        "On devrait conclure l’évaluation d’ici vendredi."
+      ]
+    },
+    {
+      "word": "attend",
+      "translations": [
+        "assister à",
+        "participer à"
+      ],
+      "senses": [
+        "Être présent à une réunion, un cours ou un autre événement."
+      ],
+      "examples": [
+        "Est-ce que je dois assister à toute la formation ?",
+        "Deux personnes de notre équipe ont participé à l’atelier."
+      ]
+    },
+    {
+      "word": "chair",
+      "translations": [
+        "présider",
+        "animer (une réunion)"
+      ],
+      "senses": [
+        "Diriger une réunion et guider la discussion."
+      ],
+      "examples": [
+        "Qui va présider la réunion pendant l’absence de Ruth ?",
+        "J’ai animé la discussion et j’ai veillé à ce que chacun respecte son temps."
+      ]
+    },
+    {
+      "word": "take minutes",
+      "translations": [
+        "rédiger le compte rendu",
+        "prendre des notes (en réunion)"
+      ],
+      "senses": [
+        "Écrire les points importants et les décisions pendant une réunion."
+      ],
+      "examples": [
+        "Tu pourrais rédiger le compte rendu de la réunion d’équipe de demain ?",
+        "On se relaie pour que personne n’ait à rédiger le compte rendu chaque semaine."
+      ]
+    },
+    {
+      "word": "follow up",
+      "translations": [
+        "relancer",
+        "faire un suivi"
+      ],
+      "senses": [
+        "Contacter quelqu’un ou agir après une discussion ou une demande précédente."
+      ],
+      "examples": [
+        "Je vais relancer le service de paie au sujet du paiement manquant.",
+        "Merci de faire un suivi par e-mail après l’entretien."
+      ]
+    },
+    {
+      "word": "speak up",
+      "translations": [
+        "s’exprimer",
+        "donner son avis"
+      ],
+      "senses": [
+        "Dire ce que l’on pense, surtout quand il serait plus facile de se taire."
+      ],
+      "examples": [
+        "N’hésite pas à le dire si le nouveau planning pose problème.",
+        "J’aurais aimé apprendre plus tôt à m’exprimer en réunion."
+      ]
+    },
+    {
+      "word": "hand over",
+      "translations": [
+        "transmettre",
+        "passer le relais"
+      ],
+      "senses": [
+        "Confier à une autre personne la responsabilité d’un travail que l’on faisait."
+      ],
+      "examples": [
+        "Je transmettrai mes dossiers clients à Priya vendredi.",
+        "On a une heure pour passer le relais avant la fin de mon service."
+      ]
+    },
+    {
+      "word": "take on",
+      "translations": [
+        "se charger de",
+        "accepter",
+        "assumer"
+      ],
+      "senses": [
+        "Accepter une nouvelle tâche ou plus de responsabilités."
+      ],
+      "examples": [
+        "Je ne peux pas me charger d’un autre projet ce mois-ci.",
+        "Elle est prête à assumer plus de responsabilités."
+      ]
+    },
+    {
+      "word": "catch up",
+      "translations": [
+        "rattraper son retard",
+        "prendre des nouvelles"
+      ],
+      "senses": [
+        "Faire un travail qu’on n’a pas pu finir plus tôt.",
+        "Discuter brièvement pour savoir ce qui s’est passé récemment."
+      ],
+      "examples": [
+        "Je dois rattraper mon retard dans mes e-mails après mes vacances.",
+        "On peut faire le point après l’appel avec le client ?"
+      ]
+    },
+    {
+      "word": "progress update",
+      "translations": [
+        "point d’avancement",
+        "état d’avancement"
+      ],
+      "senses": [
+        "Nouvelles informations sur la part d’un travail déjà réalisée."
+      ],
+      "examples": [
+        "Le client veut un point d’avancement cet après-midi.",
+        "On fait un rapide point d’avancement à chaque réunion."
+      ]
+    },
+    {
+      "word": "prioritise",
+      "translations": [
+        "donner la priorité à",
+        "établir des priorités"
+      ],
+      "senses": [
+        "Décider quelles tâches sont les plus importantes et les faire en premier."
+      ],
+      "examples": [
+        "On doit donner la priorité aux commandes à livrer demain.",
+        "Mon responsable m’a aidé à établir des priorités quand tout semblait urgent."
+      ]
+    },
+    {
+      "word": "delegate",
+      "translations": [
+        "déléguer"
+      ],
+      "senses": [
+        "Confier une partie de son travail à quelqu’un d’autre."
+      ],
+      "examples": [
+        "Je peux déléguer le classement à notre nouvel assistant.",
+        "Elle a délégué les tâches courantes avant de partir en congé."
+      ]
+    },
+    {
+      "word": "ownership",
+      "translations": [
+        "responsabilité",
+        "prise en charge"
+      ],
+      "senses": [
+        "Fait de devoir veiller à ce qu’un travail soit fait."
+      ],
+      "examples": [
+        "Je prends en charge les réclamations concernant les fournisseurs.",
+        "Il faut définir clairement qui est responsable de chaque tâche."
+      ]
+    },
+    {
+      "word": "outstanding",
+      "translations": [
+        "en attente",
+        "en suspens",
+        "impayé"
+      ],
+      "senses": [
+        "Qui reste à faire, à payer ou à traiter."
+      ],
+      "examples": [
+        "J’ai deux tâches en suspens de la semaine dernière.",
+        "Merci de relancer le client pour la facture impayée avant vendredi."
+      ]
+    },
+    {
+      "word": "qualification",
+      "translations": [
+        "diplôme",
+        "qualification"
+      ],
+      "senses": [
+        "Certificat ou niveau de formation qui montre ce que tu sais faire."
+      ],
+      "examples": [
+        "Faut-il un diplôme d’enseignement pour ce poste ?",
+        "Ils m’ont demandé d’apporter des copies de mes diplômes."
+      ]
+    },
+    {
+      "word": "reference",
+      "translations": [
+        "recommandation",
+        "lettre de recommandation"
+      ],
+      "senses": [
+        "Avis sur le travail ou le caractère de quelqu’un, donné à un futur employeur."
+      ],
+      "examples": [
+        "Mon ancienne responsable a accepté de m’écrire une recommandation.",
+        "L’entreprise a demandé deux recommandations avant de me proposer le poste."
+      ]
+    },
+    {
+      "word": "internship",
+      "translations": [
+        "stage"
+      ],
+      "senses": [
+        "Courte période de travail qui permet d’acquérir une expérience pratique."
+      ],
+      "examples": [
+        "J’ai fait un stage dans un journal local.",
+        "Le stage dure de juin à août."
+      ]
+    },
+    {
+      "word": "apprenticeship",
+      "translations": [
+        "apprentissage",
+        "formation en alternance"
+      ],
+      "senses": [
+        "Période de travail payé et de formation à un métier qualifié."
+      ],
+      "examples": [
+        "Il a commencé un apprentissage chez un électricien du coin.",
+        "L’apprentissage comprend une journée de cours par semaine."
+      ]
+    },
+    {
+      "word": "trainee",
+      "translations": [
+        "stagiaire",
+        "apprenti"
+      ],
+      "senses": [
+        "Personne à qui l’on apprend à faire un travail."
+      ],
+      "examples": [
+        "Un stagiaire est resté avec moi pendant le service du matin.",
+        "L’entreprise prend deux stagiaires chaque automne."
+      ]
+    },
+    {
+      "word": "onboarding",
+      "translations": [
+        "intégration",
+        "accueil des nouveaux employés"
+      ],
+      "senses": [
+        "Processus qui aide les nouveaux employés à s’installer dans leur poste."
+      ],
+      "examples": [
+        "L’intégration comprend la création de ton adresse e-mail et la rencontre avec l’équipe.",
+        "Mon intégration a pris plus de temps parce que j’ai commencé à distance."
+      ]
+    },
+    {
+      "word": "induction",
+      "translations": [
+        "formation d’accueil",
+        "présentation de l’entreprise"
+      ],
+      "senses": [
+        "Présentation qui explique aux nouveaux employés comment fonctionne le lieu de travail."
+      ],
+      "examples": [
+        "Pendant la formation d’accueil, on a appris où étaient les issues de secours.",
+        "La présentation des bureaux dure environ une heure."
+      ]
+    },
+    {
+      "word": "freelance",
+      "translations": [
+        "indépendant",
+        "en freelance"
+      ],
+      "senses": [
+        "Qui travaille pour différents clients sans être employé de façon permanente par l’un d’eux."
+      ],
+      "examples": [
+        "On a engagé un graphiste indépendant pour la brochure.",
+        "Elle fait des traductions en freelance en plus de son emploi de bureau."
+      ]
+    },
+    {
+      "word": "self-employed",
+      "translations": [
+        "indépendant",
+        "à son compte"
+      ],
+      "senses": [
+        "Qui travaille pour soi-même au lieu de recevoir un salaire d’un employeur."
+      ],
+      "examples": [
+        "Je suis à mon compte depuis que j’ai quitté l’agence.",
+        "Comme plombier indépendant, je fixe mes propres horaires."
+      ]
+    },
+    {
+      "word": "permanent",
+      "translations": [
+        "permanent",
+        "fixe"
+      ],
+      "senses": [
+        "Sans date de fin prévue, surtout pour un emploi ou un contrat."
+      ],
+      "examples": [
+        "Le café m’a proposé un emploi fixe après l’été.",
+        "On cherche quelqu’un pour un poste permanent."
+      ]
+    },
+    {
+      "word": "temporary",
+      "translations": [
+        "temporaire",
+        "provisoire"
+      ],
+      "senses": [
+        "Qui dure pendant un temps limité."
+      ],
+      "examples": [
+        "J’ai pris un emploi temporaire en attendant de trouver quelque chose de fixe.",
+        "Ils ont engagé du personnel temporaire pour les vacances."
+      ]
+    },
+    {
+      "word": "seasonal",
+      "translations": [
+        "saisonnier"
+      ],
+      "senses": [
+        "Disponible ou nécessaire seulement à certaines périodes de l’année."
+      ],
+      "examples": [
+        "L’hôtel embauche du personnel saisonnier avant l’affluence de l’été.",
+        "J’ai fait un travail saisonnier : la cueillette des fraises."
+      ]
+    },
+    {
+      "word": "annual leave",
+      "translations": [
+        "congés payés",
+        "congés annuels"
+      ],
+      "senses": [
+        "Jours de repos payés qu’un employé peut prendre chaque année."
+      ],
+      "examples": [
+        "Il me reste trois jours de congés payés.",
+        "Merci de poser tes congés annuels avant la fin du mois de mai."
+      ]
+    },
+    {
+      "word": "sick leave",
+      "translations": [
+        "congé maladie",
+        "arrêt maladie"
+      ],
+      "senses": [
+        "Temps passé sans travailler parce qu’on est malade."
+      ],
+      "examples": [
+        "Notre réceptionniste est en arrêt maladie cette semaine.",
+        "Il a pris un congé maladie après l’opération."
+      ]
+    },
+    {
+      "word": "unpaid leave",
+      "translations": [
+        "congé sans solde"
+      ],
+      "senses": [
+        "Temps passé sans travailler et pour lequel on n’est pas payé."
+      ],
+      "examples": [
+        "J’ai demandé un congé sans solde pour aller voir mes parents.",
+        "Jules a pris un mois de congé sans solde."
+      ]
+    },
+    {
+      "word": "flexitime",
+      "translations": [
+        "horaires flexibles",
+        "horaires variables"
+      ],
+      "senses": [
+        "Système qui permet au personnel de choisir ses heures de début et de fin dans certaines limites."
+      ],
+      "examples": [
+        "Avec les horaires flexibles, je peux commencer après avoir déposé les enfants à l’école.",
+        "Notre équipe est passée aux horaires flexibles en janvier."
+      ]
+    },
+    {
+      "word": "rota",
+      "translations": [
+        "planning",
+        "tableau de service"
+      ],
+      "senses": [
+        "Liste qui indique qui travaille ou assure certaines tâches à différents moments."
+      ],
+      "examples": [
+        "Le planning du week-end est affiché sur le panneau.",
+        "Je ne suis pas sur le planning ce jeudi."
+      ]
+    },
+    {
+      "word": "night shift",
+      "translations": [
+        "service de nuit",
+        "poste de nuit"
+      ],
+      "senses": [
+        "Période de travail qui a lieu surtout pendant la nuit."
+      ],
+      "examples": [
+        "Je dors jusqu’à midi après un service de nuit.",
+        "Le service de nuit commence à la fermeture du magasin."
+      ]
+    },
+    {
+      "word": "remote",
+      "translations": [
+        "à distance"
+      ],
+      "senses": [
+        "Qui se fait loin du lieu de travail habituel, souvent à la maison."
+      ],
+      "examples": [
+        "L’entreprise propose le travail à distance le vendredi.",
+        "Je préférerais un poste entièrement à distance."
+      ]
+    },
+    {
+      "word": "hybrid",
+      "translations": [
+        "hybride",
+        "mixte"
+      ],
+      "senses": [
+        "Qui combine le travail au bureau et le travail depuis un autre endroit."
+      ],
+      "examples": [
+        "Avec le travail hybride, je suis au bureau deux fois par semaine.",
+        "C’est un poste hybride ou principalement au bureau ?"
+      ]
+    },
+    {
+      "word": "redundancy",
+      "translations": [
+        "licenciement économique",
+        "suppression de poste"
+      ],
+      "senses": [
+        "Perte d’un emploi parce que l’employeur n’a plus besoin de ce poste."
+      ],
+      "examples": [
+        "Le licenciement a été un choc après dix ans dans l’entreprise.",
+        "L’entreprise a proposé des formations supplémentaires au personnel menacé de licenciement."
+      ]
+    },
+    {
+      "word": "dismiss",
+      "translations": [
+        "licencier",
+        "renvoyer"
+      ],
+      "senses": [
+        "Mettre fin à l’emploi de quelqu’un, souvent à cause de son comportement ou de son travail."
+      ],
+      "examples": [
+        "L’entreprise a décidé de le licencier pour vol.",
+        "Elle a été renvoyée après avoir manqué son service à plusieurs reprises."
+      ]
+    },
+    {
+      "word": "understaffed",
+      "translations": [
+        "en sous-effectif",
+        "à court de personnel"
+      ],
+      "senses": [
+        "Qui n’a pas assez d’employés pour la quantité de travail."
+      ],
+      "examples": [
+        "On est en sous-effectif cette semaine parce que deux personnes sont absentes.",
+        "Le centre d’appels était en sous-effectif pendant l’affluence du soir."
+      ]
+    },
+    {
+      "word": "stationery",
+      "translations": [
+        "fournitures de bureau",
+        "papeterie"
+      ],
+      "senses": [
+        "Papier, stylos et autres articles utilisés pour écrire et travailler au bureau."
+      ],
+      "examples": [
+        "Le placard à fournitures est à côté de l’imprimante.",
+        "On a commandé des fournitures de bureau pour les nouveaux."
+      ]
+    },
+    {
+      "word": "filing cabinet",
+      "translations": [
+        "classeur à tiroirs",
+        "armoire à dossiers"
+      ],
+      "senses": [
+        "Meuble de bureau à tiroirs qui sert à ranger les documents."
+      ],
+      "examples": [
+        "Les contrats sont dans le tiroir du bas du classeur.",
+        "Tu pourrais fermer l’armoire à dossiers à clé avant de partir ?"
+      ]
+    },
+    {
+      "word": "photocopier",
+      "translations": [
+        "photocopieuse",
+        "photocopieur"
+      ],
+      "senses": [
+        "Machine de bureau qui fait des copies de pages."
+      ],
+      "examples": [
+        "La photocopieuse est tout le temps à court de papier.",
+        "Je te retrouve près de la photocopieuse dans cinq minutes."
+      ]
+    },
+    {
+      "word": "printout",
+      "translations": [
+        "version imprimée",
+        "sortie papier"
+      ],
+      "senses": [
+        "Copie sur papier d’un document imprimé à partir d’un ordinateur."
+      ],
+      "examples": [
+        "Apporte une version imprimée du planning à la réunion d’information.",
+        "Cette version imprimée ne contient pas les derniers chiffres."
+      ]
+    },
+    {
+      "word": "handout",
+      "translations": [
+        "document distribué",
+        "polycopié"
+      ],
+      "senses": [
+        "Feuille d’informations donnée aux personnes présentes à une réunion ou à un cours."
+      ],
+      "examples": [
+        "Le document distribué contient les coordonnées de l’équipe d’assistance.",
+        "J’ai laissé les documents sur la chaise de chacun."
+      ]
+    },
+    {
+      "word": "spreadsheet",
+      "translations": [
+        "feuille de calcul",
+        "tableur"
+      ],
+      "senses": [
+        "Document informatique qui organise des informations en lignes et en colonnes."
+      ],
+      "examples": [
+        "Note tes heures dans la feuille de calcul partagée.",
+        "J’ai créé une feuille de calcul pour suivre nos frais de déplacement."
+      ]
+    },
+    {
+      "word": "extension",
+      "translations": [
+        "poste",
+        "numéro de poste"
+      ],
+      "senses": [
+        "Numéro de téléphone court pour joindre quelqu’un à l’intérieur d’une organisation."
+      ],
+      "examples": [
+        "Quel est le numéro de poste du service comptabilité ?",
+        "Appelle le poste vingt si la porte d’entrée est fermée à clé."
+      ]
+    },
+    {
+      "word": "forward",
+      "translations": [
+        "transférer",
+        "faire suivre"
+      ],
+      "senses": [
+        "Envoyer à une autre personne un message que l’on a reçu."
+      ],
+      "examples": [
+        "Tu pourrais me transférer l’invitation à la réunion ?",
+        "J’ai fait suivre ton e-mail à la personne qui s’occupe des factures."
+      ]
+    },
+    {
+      "word": "draft",
+      "translations": [
+        "brouillon",
+        "ébauche"
+      ],
+      "senses": [
+        "Première version d’un texte, que l’on peut encore modifier."
+      ],
+      "examples": [
+        "Je t’enverrai une ébauche de la proposition demain.",
+        "Ce brouillon a besoin d’une conclusion plus claire."
+      ]
+    },
+    {
+      "word": "proofread",
+      "translations": [
+        "relire",
+        "corriger"
+      ],
+      "senses": [
+        "Lire un texte avec attention pour trouver et corriger les fautes."
+      ],
+      "examples": [
+        "Tu peux relire la lettre avant qu’elle parte ?",
+        "Je relis toujours les e-mails aux clients sur un plus grand écran."
+      ]
+    },
+    {
+      "word": "sign off",
+      "translations": [
+        "valider",
+        "approuver"
+      ],
+      "senses": [
+        "Donner son accord définitif pour un travail ou une décision."
+      ],
+      "examples": [
+        "Qui doit valider ces modifications ?",
+        "On ne peut pas l’imprimer tant que le client n’a pas donné son accord."
+      ]
+    },
+    {
+      "word": "fill in",
+      "translations": [
+        "remplir",
+        "compléter"
+      ],
+      "senses": [
+        "Écrire les informations demandées dans les cases d’un formulaire."
+      ],
+      "examples": [
+        "Merci de remplir le formulaire avant ton premier service.",
+        "J’ai oublié de remplir la dernière case."
+      ]
+    },
+    {
+      "word": "timesheet",
+      "translations": [
+        "feuille d’heures",
+        "relevé d’heures"
+      ],
+      "senses": [
+        "Document qui indique les heures de travail de quelqu’un."
+      ],
+      "examples": [
+        "Remets ta feuille d’heures avant vendredi midi.",
+        "J’ai noté les deux heures en plus sur ma feuille d’heures."
+      ]
+    },
+    {
+      "word": "payroll",
+      "translations": [
+        "paie",
+        "service de paie"
+      ],
+      "senses": [
+        "Système qu’une entreprise utilise pour enregistrer et payer ses employés."
+      ],
+      "examples": [
+        "Le service de paie a besoin de mes nouvelles coordonnées bancaires d’ici mercredi.",
+        "Je suis employé par l’agence jusqu’en septembre."
+      ]
+    },
+    {
+      "word": "invoice",
+      "translations": [
+        "facture"
+      ],
+      "senses": [
+        "Document qui demande le paiement de marchandises ou d’un travail."
+      ],
+      "examples": [
+        "Le fournisseur a envoyé une facture pour les chaises de bureau.",
+        "Merci d’indiquer le numéro de facture quand tu paies."
+      ]
+    },
+    {
+      "word": "reimburse",
+      "translations": [
+        "rembourser"
+      ],
+      "senses": [
+        "Rendre à quelqu’un l’argent qu’il a dépensé pour quelque chose."
+      ],
+      "examples": [
+        "Est-ce que l’entreprise me remboursera le billet de train ?",
+        "Ils m’ont remboursé le taxi la semaine suivante."
+      ]
+    },
+    {
+      "word": "expenses",
+      "translations": [
+        "frais professionnels",
+        "notes de frais"
+      ],
+      "senses": [
+        "Argent dépensé pour le travail et que l’employeur peut rembourser."
+      ],
+      "examples": [
+        "Garde le reçu si tu veux te faire rembourser tes frais.",
+        "Les frais de déplacement sont payés sur un budget séparé."
+      ]
+    },
+    {
+      "word": "allowance",
+      "translations": [
+        "indemnité",
+        "allocation",
+        "prime"
+      ],
+      "senses": [
+        "Somme d’argent donnée ou autorisée dans un but précis."
+      ],
+      "examples": [
+        "On reçoit une indemnité de repas pendant les déplacements professionnels avec une nuit sur place.",
+        "L’indemnité d’uniforme couvre deux chemises neuves par an."
+      ]
+    },
+    {
+      "word": "perk",
+      "translations": [
+        "avantage"
+      ],
+      "senses": [
+        "Petit plus dont tu profites grâce à ton emploi."
+      ],
+      "examples": [
+        "Les déjeuners gratuits sont un avantage agréable de ce travail.",
+        "Le meilleur avantage, c’est la réduction sur les billets de train."
+      ]
+    },
+    {
+      "word": "workshop",
+      "translations": [
+        "atelier",
+        "atelier pratique"
+      ],
+      "senses": [
+        "Réunion où l’on apprend une compétence en la pratiquant."
+      ],
+      "examples": [
+        "L’atelier nous a appris à gérer les appels difficiles.",
+        "J’ai réservé une place à l’atelier d’écriture."
+      ]
+    },
+    {
+      "word": "mentor",
+      "translations": [
+        "mentor",
+        "tuteur"
+      ],
+      "senses": [
+        "Personne expérimentée qui aide quelqu’un à développer ses compétences ou sa carrière."
+      ],
+      "examples": [
+        "Mon mentor m’a aidé à préparer l’entretien pour ma promotion.",
+        "Chaque stagiaire a un mentor dans un autre service."
+      ]
+    },
+    {
+      "word": "appraisal",
+      "translations": [
+        "entretien d’évaluation",
+        "évaluation"
+      ],
+      "senses": [
+        "Bilan officiel de la qualité du travail de quelqu’un."
+      ],
+      "examples": [
+        "On a parlé de mes besoins en formation lors de mon entretien d’évaluation annuel.",
+        "L’évaluation comprenait les commentaires de mon équipe."
+      ]
+    },
+    {
+      "word": "strength",
+      "translations": [
+        "point fort",
+        "qualité"
+      ],
+      "senses": [
+        "Compétence ou qualité qui t’aide à bien faire quelque chose."
+      ],
+      "examples": [
+        "L’organisation est l’un de ses points forts.",
+        "Ils m’ont demandé de décrire un point fort pendant l’entretien."
+      ]
+    },
+    {
+      "word": "teamwork",
+      "translations": [
+        "travail d’équipe",
+        "esprit d’équipe"
+      ],
+      "senses": [
+        "Fait de travailler ensemble pour atteindre le même résultat."
+      ],
+      "examples": [
+        "Un bon travail d’équipe nous a permis de passer la semaine la plus chargée.",
+        "L’entretien comprenait une question sur le travail d’équipe."
+      ]
+    },
+    {
+      "word": "punctual",
+      "translations": [
+        "ponctuel"
+      ],
+      "senses": [
+        "Qui arrive ou fait les choses à l’heure convenue."
+      ],
+      "examples": [
+        "Elle est toujours ponctuelle pour le service du matin.",
+        "Notre nouvel assistant est sympathique et ponctuel."
+      ]
+    }
+  ]
+}

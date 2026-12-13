@@ -1,0 +1,1363 @@
+{
+  "pack": "topic-food",
+  "lang": "fr",
+  "title": "Alimentation et cuisine",
+  "description": "Aliments, préparation des repas, saveurs, cafés et recettes",
+  "words": [
+    {
+      "word": "ingredient",
+      "translations": [
+        "ingrédient"
+      ],
+      "senses": [
+        "Aliment utilisé pour préparer un plat."
+      ],
+      "examples": [
+        "L’ail est le principal ingrédient de cette sauce.",
+        "Regarde les ingrédients avant d’acheter la soupe."
+      ]
+    },
+    {
+      "word": "recipe",
+      "translations": [
+        "recette"
+      ],
+      "senses": [
+        "Consignes pour préparer un plat, avec la liste de ce qu’il te faut."
+      ],
+      "examples": [
+        "Cette recette donne assez de soupe pour six personnes.",
+        "C’est ma tante qui m’a donné la recette."
+      ]
+    },
+    {
+      "word": "portion",
+      "translations": [
+        "portion"
+      ],
+      "senses": [
+        "Quantité de nourriture servie à une personne."
+      ],
+      "examples": [
+        "Une portion de frites a suffi pour nous deux.",
+        "Ils font des portions plus petites pour les enfants."
+      ]
+    },
+    {
+      "word": "leftovers",
+      "translations": [
+        "restes"
+      ],
+      "senses": [
+        "Nourriture qui reste une fois le repas terminé."
+      ],
+      "examples": [
+        "J’emporterai les restes au travail demain.",
+        "On a fait des sandwichs avec les restes du déjeuner de dimanche."
+      ]
+    },
+    {
+      "word": "ripe",
+      "translations": [
+        "mûr",
+        "à maturité"
+      ],
+      "senses": [
+        "Qui a fini de se développer et peut être mangé, en parlant surtout d’un fruit."
+      ],
+      "examples": [
+        "Ces poires devraient être mûres vendredi.",
+        "Utilise une banane mûre pour sucrer le porridge."
+      ]
+    },
+    {
+      "word": "stale",
+      "translations": [
+        "rassis",
+        "plus frais"
+      ],
+      "senses": [
+        "Qui a perdu sa fraîcheur parce qu’il a été conservé trop longtemps."
+      ],
+      "examples": [
+        "Le pain rassis fait une bonne chapelure.",
+        "Les biscuits apéritifs ont ramolli dans le paquet ouvert."
+      ]
+    },
+    {
+      "word": "sour",
+      "translations": [
+        "acide",
+        "aigre"
+      ],
+      "senses": [
+        "Qui a un goût marqué comme celui du jus de citron."
+      ],
+      "examples": [
+        "Ces prunes sont trop acides à mon goût.",
+        "Le lait sent l’aigre, alors je vais ouvrir une autre bouteille."
+      ]
+    },
+    {
+      "word": "spicy",
+      "translations": [
+        "épicé",
+        "piquant"
+      ],
+      "senses": [
+        "Qui a un goût prononcé à cause du piment ou d’autres épices."
+      ],
+      "examples": [
+        "La soupe aux haricots est-elle très épicée ?",
+        "Sers les ailes de poulet épicées avec une sauce fraîche au yaourt."
+      ]
+    },
+    {
+      "word": "chop",
+      "translations": [
+        "couper",
+        "hacher",
+        "découper"
+      ],
+      "senses": [
+        "Couper des aliments en morceaux avec un couteau."
+      ],
+      "examples": [
+        "Coupe les oignons pendant que je fais chauffer l’huile.",
+        "Elle a haché une poignée de persil pour la salade."
+      ]
+    },
+    {
+      "word": "slice",
+      "translations": [
+        "couper en tranches",
+        "couper en rondelles"
+      ],
+      "senses": [
+        "Couper un aliment en morceaux fins et plats."
+      ],
+      "examples": [
+        "Tu peux couper le concombre en rondelles un peu plus fines ?",
+        "J’ai coupé le pain en tranches avant de le congeler."
+      ]
+    },
+    {
+      "word": "peel",
+      "translations": [
+        "éplucher",
+        "peler"
+      ],
+      "senses": [
+        "Enlever la peau d’un fruit ou d’un légume."
+      ],
+      "examples": [
+        "Tu n’as pas besoin d’éplucher ces pommes.",
+        "Il a épluché les carottes directement au-dessus du bac à compost."
+      ]
+    },
+    {
+      "word": "stir",
+      "translations": [
+        "remuer",
+        "mélanger"
+      ],
+      "senses": [
+        "Faire tourner une cuillère pour mélanger un aliment ou un liquide."
+      ],
+      "examples": [
+        "Remue la sauce jusqu’à ce que le fromage fonde.",
+        "Mia a mélangé un peu de miel à son yaourt."
+      ]
+    },
+    {
+      "word": "fry",
+      "translations": [
+        "faire frire",
+        "faire revenir",
+        "faire cuire à la poêle"
+      ],
+      "senses": [
+        "Cuire des aliments dans de l’huile ou une autre matière grasse chaude."
+      ],
+      "examples": [
+        "Fais revenir les champignons en plusieurs fois pour qu’ils dorent uniformément.",
+        "En général, je fais cuire mes œufs à la poêle avec du beurre."
+      ]
+    },
+    {
+      "word": "bake",
+      "translations": [
+        "cuire au four",
+        "faire cuire au four"
+      ],
+      "senses": [
+        "Faire cuire au four des aliments comme du pain ou des gâteaux."
+      ],
+      "examples": [
+        "Le dimanche, on fait notre pain nous-mêmes.",
+        "Elle a fait un gâteau au citron pour le pique-nique."
+      ]
+    },
+    {
+      "word": "roast",
+      "translations": [
+        "rôtir",
+        "faire rôtir"
+      ],
+      "senses": [
+        "Cuire de la viande ou des légumes à la chaleur sèche, généralement au four."
+      ],
+      "examples": [
+        "Fais rôtir les poivrons jusqu’à ce que la peau noircisse.",
+        "Papa a fait rôtir un poulet au romarin et à l’ail."
+      ]
+    },
+    {
+      "word": "grill",
+      "translations": [
+        "griller",
+        "faire griller"
+      ],
+      "senses": [
+        "Cuire un aliment directement au-dessus ou sous une forte source de chaleur."
+      ],
+      "examples": [
+        "Fais griller le saumon côté peau.",
+        "On a fait griller du maïs dehors pendant que les invités arrivaient."
+      ]
+    },
+    {
+      "word": "season",
+      "translations": [
+        "assaisonner"
+      ],
+      "senses": [
+        "Ajouter du sel, des épices ou des herbes pour relever le goût d’un aliment."
+      ],
+      "examples": [
+        "Assaisonne les tomates juste avant de servir.",
+        "J’ai assaisonné le bouillon avec du poivre et des feuilles de laurier."
+      ]
+    },
+    {
+      "word": "drain",
+      "translations": [
+        "égoutter"
+      ],
+      "senses": [
+        "Retirer l’eau ou un autre liquide d’un aliment."
+      ],
+      "examples": [
+        "Égoutte les pâtes, puis mélange-les au pesto.",
+        "J’ai égoutté les haricots avant de les ajouter dans la casserole."
+      ]
+    },
+    {
+      "word": "oven",
+      "translations": [
+        "four"
+      ],
+      "senses": [
+        "Enceinte fermée qui chauffe pour cuire les aliments."
+      ],
+      "examples": [
+        "Le pain doit rester encore dix minutes au four.",
+        "Notre four met un temps fou à chauffer."
+      ]
+    },
+    {
+      "word": "frying pan",
+      "translations": [
+        "poêle"
+      ],
+      "senses": [
+        "Ustensile de cuisson peu profond qui permet de cuire des aliments dans de l’huile."
+      ],
+      "examples": [
+        "Les crêpes accrochent sans arrêt à cette poêle.",
+        "Fais chauffer la poêle avant d’ajouter le beurre."
+      ]
+    },
+    {
+      "word": "saucepan",
+      "translations": [
+        "casserole"
+      ],
+      "senses": [
+        "Récipient de cuisson profond muni d’un long manche."
+      ],
+      "examples": [
+        "Fais tiédir le lait dans une petite casserole.",
+        "Cette casserole est trop petite pour toutes ces pâtes."
+      ]
+    },
+    {
+      "word": "starter",
+      "translations": [
+        "entrée"
+      ],
+      "senses": [
+        "Petit plat servi au début du repas."
+      ],
+      "examples": [
+        "On a partagé une entrée avant que nos pizzas arrivent.",
+        "La soupe peut se prendre en entrée ou en plat principal."
+      ]
+    },
+    {
+      "word": "main course",
+      "translations": [
+        "plat principal"
+      ],
+      "senses": [
+        "Plat le plus important ou le plus copieux d’un repas."
+      ],
+      "examples": [
+        "En plat principal, on a pris de l’agneau rôti.",
+        "Le plat principal est-il servi avec des légumes ?"
+      ]
+    },
+    {
+      "word": "side dish",
+      "translations": [
+        "accompagnement",
+        "garniture"
+      ],
+      "senses": [
+        "Petit plat servi avec le plat principal."
+      ],
+      "examples": [
+        "Les haricots accompagnent très bien le poisson grillé.",
+        "Prenons des pommes de terre rôties en accompagnement."
+      ]
+    },
+    {
+      "word": "takeaway",
+      "translations": [
+        "plat à emporter",
+        "repas à emporter"
+      ],
+      "senses": [
+        "Repas préparé qu’on achète pour le manger ailleurs."
+      ],
+      "examples": [
+        "On prend quelque chose à emporter en rentrant ?",
+        "Notre repas est arrivé juste au début du match."
+      ]
+    },
+    {
+      "word": "crispy",
+      "translations": [
+        "croustillant"
+      ],
+      "senses": [
+        "Ferme à l’extérieur et qui craque facilement sous la dent."
+      ],
+      "examples": [
+        "J’aime les pommes de terre rôties bien croustillantes.",
+        "Laisse le canard à découvert pour que la peau reste croustillante."
+      ]
+    },
+    {
+      "word": "bland",
+      "translations": [
+        "fade",
+        "sans goût"
+      ],
+      "senses": [
+        "Qui a très peu de goût."
+      ],
+      "examples": [
+        "La soupe était fade avant que j’y ajoute du citron.",
+        "Je pensais que le curry serait fade."
+      ]
+    },
+    {
+      "word": "simmer",
+      "translations": [
+        "mijoter",
+        "faire cuire à petits frémissements"
+      ],
+      "senses": [
+        "Cuire dans un liquide qui fait de toutes petites bulles."
+      ],
+      "examples": [
+        "Laisse mijoter les lentilles jusqu’à ce qu’elles soient tendres.",
+        "Le ragoût a mijoté sur le feu tout l’après-midi."
+      ]
+    },
+    {
+      "word": "chopping board",
+      "translations": [
+        "planche à découper"
+      ],
+      "senses": [
+        "Planche plate qui protège le plan de travail quand on coupe des aliments."
+      ],
+      "examples": [
+        "Utilise une autre planche à découper pour le poulet cru.",
+        "La planche à découper en bois sent l’oignon."
+      ]
+    },
+    {
+      "word": "whisk",
+      "translations": [
+        "fouetter",
+        "battre"
+      ],
+      "senses": [
+        "Battre rapidement un liquide ou un mélange souple pour le rendre lisse ou léger."
+      ],
+      "examples": [
+        "Bats les œufs avec une pincée de sel.",
+        "J’ai fouetté la crème jusqu’à ce qu’elle se tienne."
+      ]
+    },
+    {
+      "word": "dough",
+      "translations": [
+        "pâte"
+      ],
+      "senses": [
+        "Mélange épais à base de farine et de liquide utilisé pour faire du pain ou de la pâtisserie."
+      ],
+      "examples": [
+        "La pâte a doublé de volume.",
+        "Étale la pâte au rouleau pour former un cercle approximatif."
+      ]
+    },
+    {
+      "word": "batter",
+      "translations": [
+        "pâte liquide",
+        "pâte à frire"
+      ],
+      "senses": [
+        "Mélange à base de farine assez liquide pour être versé avant la cuisson."
+      ],
+      "examples": [
+        "Verse un peu de pâte dans la poêle pour chaque crêpe.",
+        "Le poisson était enrobé d’une pâte à frire légère et croustillante."
+      ]
+    },
+    {
+      "word": "flour",
+      "translations": [
+        "farine"
+      ],
+      "senses": [
+        "Poudre fine obtenue en broyant des grains et utilisée pour cuisiner, notamment au four."
+      ],
+      "examples": [
+        "Farine le plan de travail pour que la pâte ne colle pas.",
+        "On s’est retrouvés à court de farine en plein milieu de la préparation du gâteau."
+      ]
+    },
+    {
+      "word": "yeast",
+      "translations": [
+        "levure",
+        "levure boulangère"
+      ],
+      "senses": [
+        "Substance qui fait lever la pâte à pain."
+      ],
+      "examples": [
+        "Ajoute la levure quand l’eau est tiède.",
+        "J’ai utilisé de la levure sèche pour ces petits pains."
+      ]
+    },
+    {
+      "word": "pastry",
+      "translations": [
+        "pâte à tarte",
+        "pâtisserie",
+        "viennoiserie"
+      ],
+      "senses": [
+        "Mélange de farine, de matière grasse et d’eau qui sert à faire des tartes et des tourtes.",
+        "Petit produit de pâtisserie cuit au four et préparé avec ce type de pâte."
+      ],
+      "examples": [
+        "Garde la pâte au frais jusqu’au moment de l’étaler.",
+        "Je vais prendre une viennoiserie avec mon café."
+      ]
+    },
+    {
+      "word": "oats",
+      "translations": [
+        "flocons d’avoine",
+        "avoine"
+      ],
+      "senses": [
+        "Grains que l’on écrase souvent en flocons pour préparer du porridge."
+      ],
+      "examples": [
+        "Je fais tremper les flocons d’avoine toute la nuit pour le petit déjeuner.",
+        "Mélange les flocons d’avoine à la banane écrasée et fais cuire au four jusqu’à ce que le tout soit doré."
+      ]
+    },
+    {
+      "word": "lentil",
+      "translations": [
+        "lentille"
+      ],
+      "senses": [
+        "Petite graine plate qu’on fait cuire dans les soupes, les plats mijotés et d’autres préparations."
+      ],
+      "examples": [
+        "Les lentilles corail cuisent plus vite que les vertes.",
+        "Cette soupe de lentilles est encore meilleure le lendemain."
+      ]
+    },
+    {
+      "word": "chickpea",
+      "translations": [
+        "pois chiche"
+      ],
+      "senses": [
+        "Graine ronde et claire utilisée dans des plats comme le houmous."
+      ],
+      "examples": [
+        "J’ai toujours une boîte de pois chiches dans le placard.",
+        "La salade de pois chiches est servie avec une sauce au citron."
+      ]
+    },
+    {
+      "word": "aubergine",
+      "translations": [
+        "aubergine"
+      ],
+      "senses": [
+        "Légume à la peau violet foncé et à la chair claire et tendre."
+      ],
+      "examples": [
+        "Coupe l’aubergine en deux et creuse le milieu avec une cuillère.",
+        "On a commandé des aubergines grillées au yaourt."
+      ]
+    },
+    {
+      "word": "courgette",
+      "translations": [
+        "courgette"
+      ],
+      "senses": [
+        "Légume vert et allongé à la chair claire, généralement consommé cuit."
+      ],
+      "examples": [
+        "Râpe la courgette et presse-la pour en faire sortir l’eau.",
+        "J’ai mis deux courgettes dans le ragoût de légumes."
+      ]
+    },
+    {
+      "word": "beetroot",
+      "translations": [
+        "betterave rouge",
+        "betterave"
+      ],
+      "senses": [
+        "Légume-racine rouge foncé au goût légèrement sucré."
+      ],
+      "examples": [
+        "La betterave rôtie se marie bien avec le fromage de chèvre.",
+        "La betterave m’a teint les mains en rose."
+      ]
+    },
+    {
+      "word": "cabbage",
+      "translations": [
+        "chou"
+      ],
+      "senses": [
+        "Légume dont les feuilles serrées forment une boule."
+      ],
+      "examples": [
+        "Émince finement le chou pour le coleslaw.",
+        "On a servi du chou rouge braisé avec les saucisses."
+      ]
+    },
+    {
+      "word": "cauliflower",
+      "translations": [
+        "chou-fleur"
+      ],
+      "senses": [
+        "Légume à la tête ferme, faite de petits bouquets généralement blancs."
+      ],
+      "examples": [
+        "Sépare le chou-fleur en petits bouquets.",
+        "Les enfants ont adoré le chou-fleur à la sauce au fromage."
+      ]
+    },
+    {
+      "word": "mushroom",
+      "translations": [
+        "champignon"
+      ],
+      "senses": [
+        "Champignon à pied et à chapeau, dont certaines espèces sont comestibles."
+      ],
+      "examples": [
+        "Je peux avoir le risotto aux champignons, s’il te plaît ?",
+        "Les champignons ont réduit à la cuisson."
+      ]
+    },
+    {
+      "word": "garlic",
+      "translations": [
+        "ail"
+      ],
+      "senses": [
+        "Bulbe au goût prononcé composé de petites parties appelées gousses."
+      ],
+      "examples": [
+        "Écrase deux gousses d’ail dans la vinaigrette.",
+        "J’ai fait brûler l’ail et j’ai dû recommencer la sauce."
+      ]
+    },
+    {
+      "word": "parsley",
+      "translations": [
+        "persil"
+      ],
+      "senses": [
+        "Herbe verte qu’on ajoute souvent aux plats salés juste avant de servir."
+      ],
+      "examples": [
+        "Parsème les pommes de terre de persil frais.",
+        "J’ai mélangé du persil haché au beurre."
+      ]
+    },
+    {
+      "word": "coriander",
+      "translations": [
+        "coriandre"
+      ],
+      "senses": [
+        "Plante dont on utilise les feuilles fraîches et les graines séchées en cuisine."
+      ],
+      "examples": [
+        "Tu peux préparer mes tacos sans coriandre ?",
+        "Fais griller les graines de coriandre avant de les écraser."
+      ]
+    },
+    {
+      "word": "cinnamon",
+      "translations": [
+        "cannelle"
+      ],
+      "senses": [
+        "Épice au parfum doux employée dans les plats sucrés comme salés."
+      ],
+      "examples": [
+        "Ajoute un peu de cannelle à la garniture aux pommes.",
+        "Elle a plongé un bâton de cannelle dans le cidre chaud."
+      ]
+    },
+    {
+      "word": "vinegar",
+      "translations": [
+        "vinaigre"
+      ],
+      "senses": [
+        "Liquide acide qui sert à assaisonner les aliments ou à conserver les légumes."
+      ],
+      "examples": [
+        "Tu veux du vinaigre sur tes frites ?",
+        "J’ai ajouté un trait de vinaigre à la sauce de la salade."
+      ]
+    },
+    {
+      "word": "olive oil",
+      "translations": [
+        "huile d’olive"
+      ],
+      "senses": [
+        "Huile extraite des olives, utilisée pour la cuisson et l’assaisonnement."
+      ],
+      "examples": [
+        "Verse un filet d’huile d’olive sur les tomates.",
+        "Rince les haricots, puis mélange-les avec de l’huile d’olive."
+      ]
+    },
+    {
+      "word": "mince",
+      "translations": [
+        "viande hachée"
+      ],
+      "senses": [
+        "Viande coupée en très petits morceaux, généralement à la machine."
+      ],
+      "examples": [
+        "Fais dorer la viande hachée avant d’ajouter les tomates.",
+        "On a préparé les boulettes avec de la dinde hachée."
+      ]
+    },
+    {
+      "word": "fillet",
+      "translations": [
+        "filet"
+      ],
+      "senses": [
+        "Morceau de poisson ou de viande dont on a retiré les arêtes ou les os."
+      ],
+      "examples": [
+        "J’ai commandé un filet de saumon avec des pommes de terre nouvelles.",
+        "Éponge les filets de poisson avec du papier absorbant."
+      ]
+    },
+    {
+      "word": "prawn",
+      "translations": [
+        "crevette"
+      ],
+      "senses": [
+        "Petit animal marin à carapace, consommé comme fruit de mer."
+      ],
+      "examples": [
+        "Il suffit de quelques minutes à la poêle pour cuire les crevettes.",
+        "Ma sœur a mangé un sandwich aux crevettes à midi."
+      ]
+    },
+    {
+      "word": "stock",
+      "translations": [
+        "bouillon de cuisson",
+        "fond",
+        "bouillon"
+      ],
+      "senses": [
+        "Liquide obtenu en faisant cuire des légumes, de la viande ou des os et qui sert de base à d’autres plats."
+      ],
+      "examples": [
+        "Ajoute le bouillon chaud petit à petit.",
+        "J’ai congelé le bouillon de poulet dans de petits récipients."
+      ]
+    },
+    {
+      "word": "broth",
+      "translations": [
+        "bouillon"
+      ],
+      "senses": [
+        "Soupe légère ou liquide obtenu en faisant bouillir de la viande ou des légumes."
+      ],
+      "examples": [
+        "Les nouilles étaient servies dans un bouillon clair au gingembre.",
+        "Après la balade, on a siroté du bouillon chaud dans des tasses."
+      ]
+    },
+    {
+      "word": "mild",
+      "translations": [
+        "doux",
+        "peu épicé"
+      ],
+      "senses": [
+        "Qui a un goût doux ou peu de piquant."
+      ],
+      "examples": [
+        "Tu peux préparer le mien peu épicé, s’il te plaît ?",
+        "Ce cheddar doux fond bien sur le pain grillé."
+      ]
+    },
+    {
+      "word": "savoury",
+      "translations": [
+        "salé",
+        "non sucré"
+      ],
+      "senses": [
+        "Qui a le type de goût qu’on trouve dans le fromage, la viande ou l’oignon."
+      ],
+      "examples": [
+        "Je préfère un petit déjeuner salé, comme des œufs sur du pain grillé.",
+        "La boulangerie vend des tourtes salées en plus des gâteaux."
+      ]
+    },
+    {
+      "word": "tangy",
+      "translations": [
+        "acidulé"
+      ],
+      "senses": [
+        "Qui a un goût vif ou légèrement acide, mais agréable."
+      ],
+      "examples": [
+        "Le yaourt donne une note acidulée à la sauce.",
+        "Leur tarte au citron acidulée va très bien avec de la crème."
+      ]
+    },
+    {
+      "word": "juicy",
+      "translations": [
+        "juteux",
+        "succulent"
+      ],
+      "senses": [
+        "Plein de jus ou agréablement moelleux à la dégustation."
+      ],
+      "examples": [
+        "Le poulet est resté juteux même après avoir été réchauffé.",
+        "Choisis une orange bien juteuse pour la salade."
+      ]
+    },
+    {
+      "word": "tender",
+      "translations": [
+        "tendre"
+      ],
+      "senses": [
+        "Souple et facile à couper ou à mâcher."
+      ],
+      "examples": [
+        "Fais cuire le bœuf lentement jusqu’à ce qu’il soit tendre.",
+        "Les pointes sont la partie la plus tendre des asperges."
+      ]
+    },
+    {
+      "word": "chewy",
+      "translations": [
+        "qui se mâche longtemps",
+        "moelleux",
+        "coriace"
+      ],
+      "senses": [
+        "Qui demande de mâcher assez longtemps avant de pouvoir l’avaler."
+      ],
+      "examples": [
+        "J’aime les cookies au cœur un peu moelleux.",
+        "Le steak était tellement coriace que j’en ai laissé la moitié."
+      ]
+    },
+    {
+      "word": "greasy",
+      "translations": [
+        "gras",
+        "huileux"
+      ],
+      "senses": [
+        "Qui contient trop d’huile ou de matière grasse ou en est recouvert."
+      ],
+      "examples": [
+        "Les frites étaient trop grasses à mon goût.",
+        "Les beignets étaient gras et ont laissé des traces dans l’assiette."
+      ]
+    },
+    {
+      "word": "undercooked",
+      "translations": [
+        "pas assez cuit",
+        "insuffisamment cuit"
+      ],
+      "senses": [
+        "Qui n’a pas cuit assez longtemps pour être prêt."
+      ],
+      "examples": [
+        "Le riz n’était pas assez cuit et croquait encore sous la dent.",
+        "J’ai renvoyé le poulet en cuisine parce qu’il n’était pas assez cuit."
+      ]
+    },
+    {
+      "word": "overcooked",
+      "translations": [
+        "trop cuit"
+      ],
+      "senses": [
+        "Qui a cuit trop longtemps et devient souvent sec ou trop mou."
+      ],
+      "examples": [
+        "Le brocoli était trop cuit et se défaisait.",
+        "Il y avait beaucoup de sauce pour accompagner le poisson un peu trop cuit."
+      ]
+    },
+    {
+      "word": "runny",
+      "translations": [
+        "coulant",
+        "trop liquide"
+      ],
+      "senses": [
+        "Assez liquide pour couler facilement, parfois plus que prévu."
+      ],
+      "examples": [
+        "J’aime les œufs au plat avec le jaune coulant.",
+        "Le glaçage est trop liquide pour être étalé sur le gâteau."
+      ]
+    },
+    {
+      "word": "crunchy",
+      "translations": [
+        "croquant",
+        "croustillant"
+      ],
+      "senses": [
+        "Ferme et qui fait un bruit net sous la dent."
+      ],
+      "examples": [
+        "Ajoute les noix pour obtenir une garniture croquante.",
+        "Les haricots verts doivent rester croquants."
+      ]
+    },
+    {
+      "word": "grate",
+      "translations": [
+        "râper"
+      ],
+      "senses": [
+        "Frotter un aliment sur un outil métallique rugueux pour le réduire en petits morceaux."
+      ],
+      "examples": [
+        "Râpe un peu de fromage sur les pâtes chaudes.",
+        "Il a râpé le gingembre directement dans le bol."
+      ]
+    },
+    {
+      "word": "crush",
+      "translations": [
+        "écraser",
+        "concasser"
+      ],
+      "senses": [
+        "Presser fortement un aliment pour le casser ou l’aplatir."
+      ],
+      "examples": [
+        "Écrase les biscuits avec un rouleau à pâtisserie.",
+        "J’ai écrasé l’ail avec le plat d’un couteau."
+      ]
+    },
+    {
+      "word": "squeeze",
+      "translations": [
+        "presser",
+        "exprimer le jus"
+      ],
+      "senses": [
+        "Comprimer quelque chose pour en faire sortir le liquide."
+      ],
+      "examples": [
+        "Presse un demi-citron sur le poisson.",
+        "Il a pressé les oranges à la main."
+      ]
+    },
+    {
+      "word": "knead",
+      "translations": [
+        "pétrir"
+      ],
+      "senses": [
+        "Presser et replier une pâte plusieurs fois jusqu’à ce qu’elle change de texture."
+      ],
+      "examples": [
+        "Pétris la pâte jusqu’à ce qu’elle soit lisse.",
+        "J’ai pétri la pâte sur une planche farinée."
+      ]
+    },
+    {
+      "word": "melt",
+      "translations": [
+        "fondre",
+        "faire fondre"
+      ],
+      "senses": [
+        "Devenir liquide sous l’effet de la chaleur, ou rendre quelque chose liquide de cette façon."
+      ],
+      "examples": [
+        "Fais fondre le beurre à feu doux.",
+        "Le chocolat a fondu pendant que je le remuais."
+      ]
+    },
+    {
+      "word": "toast",
+      "translations": [
+        "faire griller",
+        "torréfier"
+      ],
+      "senses": [
+        "Faire dorer du pain, des noix ou des graines à la chaleur sèche."
+      ],
+      "examples": [
+        "Fais légèrement griller le pain avant d’ajouter les tomates.",
+        "J’ai fait griller les amandes à sec dans une poêle."
+      ]
+    },
+    {
+      "word": "steam",
+      "translations": [
+        "cuire à la vapeur"
+      ],
+      "senses": [
+        "Faire cuire des aliments avec la vapeur dégagée par l’eau bouillante."
+      ],
+      "examples": [
+        "Fais cuire le brocoli à la vapeur pendant environ cinq minutes.",
+        "On a cuit les raviolis à la vapeur dans un panier en bambou."
+      ]
+    },
+    {
+      "word": "stew",
+      "translations": [
+        "ragoût",
+        "plat mijoté"
+      ],
+      "senses": [
+        "Plat de viande ou de légumes qui cuit lentement dans un liquide."
+      ],
+      "examples": [
+        "Il y a une cocotte de ragoût de bœuf sur le feu.",
+        "On a mangé le ragoût avec de grosses tranches de pain."
+      ]
+    },
+    {
+      "word": "marinate",
+      "translations": [
+        "faire mariner",
+        "mariner"
+      ],
+      "senses": [
+        "Laisser des aliments dans un liquide assaisonné avant de les cuire."
+      ],
+      "examples": [
+        "Fais mariner le tofu toute la nuit si tu as le temps.",
+        "On a fait mariner l’agneau dans du yaourt et de l’ail."
+      ]
+    },
+    {
+      "word": "defrost",
+      "translations": [
+        "décongeler",
+        "se décongeler"
+      ],
+      "senses": [
+        "Laisser un aliment se réchauffer jusqu’à ce qu’il ne soit plus congelé."
+      ],
+      "examples": [
+        "Décongèle les fruits rouges avant de préparer la garniture.",
+        "J’ai laissé le poisson décongeler toute la nuit au réfrigérateur."
+      ]
+    },
+    {
+      "word": "reheat",
+      "translations": [
+        "réchauffer"
+      ],
+      "senses": [
+        "Faire chauffer de nouveau un aliment qui a refroidi."
+      ],
+      "examples": [
+        "Je peux réchauffer cette soupe au micro-ondes ?",
+        "Elle a réchauffé la tourte pendant que je mettais la table."
+      ]
+    },
+    {
+      "word": "preheat",
+      "translations": [
+        "préchauffer"
+      ],
+      "senses": [
+        "Amener un four ou un récipient de cuisson à température avant d’y mettre les aliments."
+      ],
+      "examples": [
+        "Préchauffe le four pendant que tu mélanges la pâte.",
+        "J’ai oublié de préchauffer le four pour le gâteau."
+      ]
+    },
+    {
+      "word": "sift",
+      "translations": [
+        "tamiser"
+      ],
+      "senses": [
+        "Passer un ingrédient sec à travers un tamis fin pour enlever les grumeaux."
+      ],
+      "examples": [
+        "Tamise la farine directement dans le saladier.",
+        "Elle a tamisé du sucre glace au-dessus du gâteau encore chaud."
+      ]
+    },
+    {
+      "word": "serving",
+      "translations": [
+        "portion"
+      ],
+      "senses": [
+        "Quantité d’un aliment prévue pour une personne à un repas."
+      ],
+      "examples": [
+        "Le paquet contient quatre portions de semoule de couscous.",
+        "Chaque portion est servie avec une cuillerée de crème."
+      ]
+    },
+    {
+      "word": "helping",
+      "translations": [
+        "portion",
+        "part"
+      ],
+      "senses": [
+        "Quantité d’un plat servie à quelqu’un en une fois."
+      ],
+      "examples": [
+        "Tu veux reprendre de la purée ?",
+        "Papi m’a servi une part généreuse de crumble."
+      ]
+    },
+    {
+      "word": "refill",
+      "translations": [
+        "deuxième service",
+        "boisson resservie"
+      ],
+      "senses": [
+        "Quantité de boisson ajoutée dans le même verre ou la même tasse."
+      ],
+      "examples": [
+        "Je peux avoir un peu plus de thé, s’il te plaît ?",
+        "Le café filtre est resservi gratuitement dans ce café."
+      ]
+    },
+    {
+      "word": "dressing",
+      "translations": [
+        "sauce pour salade",
+        "vinaigrette"
+      ],
+      "senses": [
+        "Sauce que l’on verse sur une salade pour lui donner plus de goût."
+      ],
+      "examples": [
+        "Je peux avoir la vinaigrette à part ?",
+        "Secoue la vinaigrette dans un bocal avant de la verser."
+      ]
+    },
+    {
+      "word": "gravy",
+      "translations": [
+        "jus de viande",
+        "sauce au jus de viande"
+      ],
+      "senses": [
+        "Sauce chaude souvent préparée avec le jus qui reste après la cuisson de la viande."
+      ],
+      "examples": [
+        "N’oublie pas le jus de viande pour les puddings du Yorkshire.",
+        "J’ai versé la sauce sur ma purée de pommes de terre."
+      ]
+    },
+    {
+      "word": "topping",
+      "translations": [
+        "garniture",
+        "ingrédient ajouté dessus"
+      ],
+      "senses": [
+        "Aliment placé sur un plat pour lui donner du goût ou le décorer."
+      ],
+      "examples": [
+        "Quelles garnitures de pizza peut-on choisir ?",
+        "Ce que je préfère, c’est la garniture croustillante aux flocons d’avoine."
+      ]
+    },
+    {
+      "word": "filling",
+      "translations": [
+        "garniture",
+        "farce"
+      ],
+      "senses": [
+        "Préparation placée à l’intérieur d’une tourte, d’un sandwich ou d’un autre aliment."
+      ],
+      "examples": [
+        "Laisse refroidir la garniture avant de monter la tourte.",
+        "Le sandwich était garni de poulet et d’avocat."
+      ]
+    },
+    {
+      "word": "crust",
+      "translations": [
+        "croûte",
+        "fond de pâte"
+      ],
+      "senses": [
+        "Couche extérieure ferme d’un aliment cuit au four, comme le pain ou la tarte."
+      ],
+      "examples": [
+        "Mon fils laisse toujours les croûtes de ses tartines grillées.",
+        "La croûte de la tourte s’est fendue quand je l’ai soulevée."
+      ]
+    },
+    {
+      "word": "zest",
+      "translations": [
+        "zeste"
+      ],
+      "senses": [
+        "Partie colorée de l’écorce des agrumes, utilisée pour parfumer les aliments."
+      ],
+      "examples": [
+        "Incorpore le zeste d’orange à la pâte à gâteau.",
+        "Un zeste de citron relève une simple sauce pour les pâtes."
+      ]
+    },
+    {
+      "word": "pinch",
+      "translations": [
+        "pincée"
+      ],
+      "senses": [
+        "Quantité d’un ingrédient sec qu’on peut prendre entre deux doigts."
+      ],
+      "examples": [
+        "Une pincée de sel fait ressortir le goût du chocolat.",
+        "J’ai ajouté une pincée de noix de muscade à la purée."
+      ]
+    },
+    {
+      "word": "tablespoon",
+      "translations": [
+        "cuillère à soupe"
+      ],
+      "senses": [
+        "Grande cuillère ou mesure de cuisine d’environ quinze millilitres."
+      ],
+      "examples": [
+        "Ajoute deux cuillères à soupe d’eau si la pâte te semble sèche.",
+        "J’ai utilisé une cuillère à soupe pour prélever la pâte à biscuits."
+      ]
+    },
+    {
+      "word": "teaspoon",
+      "translations": [
+        "cuillère à café"
+      ],
+      "senses": [
+        "Petite cuillère ou mesure de cuisine d’environ cinq millilitres."
+      ],
+      "examples": [
+        "Une demi-cuillère à café de vanille suffit largement.",
+        "Elle a remué son thé avec une toute petite cuillère."
+      ]
+    },
+    {
+      "word": "ladle",
+      "translations": [
+        "louche"
+      ],
+      "senses": [
+        "Cuillère creuse à long manche qui sert à verser une soupe ou une sauce."
+      ],
+      "examples": [
+        "Il y a une louche à côté de la marmite de soupe.",
+        "Il me faut une louche pour verser la pâte proprement."
+      ]
+    },
+    {
+      "word": "colander",
+      "translations": [
+        "passoire"
+      ],
+      "senses": [
+        "Récipient percé de trous qui laisse l’eau s’écouler des aliments."
+      ],
+      "examples": [
+        "Verse les pâtes cuites dans la passoire.",
+        "Rince les fraises dans une passoire."
+      ]
+    },
+    {
+      "word": "spatula",
+      "translations": [
+        "spatule"
+      ],
+      "senses": [
+        "Ustensile de cuisine plat qui sert à retourner les aliments ou à racler un récipient."
+      ],
+      "examples": [
+        "Utilise une spatule pour retourner les crêpes.",
+        "J’ai raclé le reste de pâte avec une spatule."
+      ]
+    },
+    {
+      "word": "eat in",
+      "translations": [
+        "manger sur place"
+      ],
+      "senses": [
+        "Manger au café ou au restaurant où l’on a acheté le repas."
+      ],
+      "examples": [
+        "Tu veux manger sur place ou prendre à emporter ?",
+        "Mangeons sur place aujourd’hui pour pouvoir nous asseoir."
+      ]
+    },
+    {
+      "word": "order in",
+      "translations": [
+        "se faire livrer à manger"
+      ],
+      "senses": [
+        "Commander un repas préparé et le faire livrer, généralement chez soi."
+      ],
+      "examples": [
+        "Il est trop tard pour cuisiner, faisons-nous livrer à manger.",
+        "On se fait parfois livrer à manger quand des amis viennent chez nous."
+      ]
+    },
+    {
+      "word": "dish up",
+      "translations": [
+        "servir",
+        "dresser les assiettes"
+      ],
+      "senses": [
+        "Mettre la nourriture cuite dans les assiettes pour que chacun puisse manger."
+      ],
+      "examples": [
+        "Tu peux servir pendant que je vais chercher la salade.",
+        "Ne sers pas encore, les enfants ne sont pas rentrés."
+      ]
+    },
+    {
+      "word": "go off",
+      "translations": [
+        "se gâter",
+        "tourner"
+      ],
+      "senses": [
+        "Devenir trop vieux pour être mangé ou bu sans danger."
+      ],
+      "examples": [
+        "Le lait peut tourner vite dans une cuisine chaude.",
+        "Utilise ces fraises avant qu’elles se gâtent."
+      ]
+    },
+    {
+      "word": "bring to the boil",
+      "translations": [
+        "porter à ébullition",
+        "faire bouillir"
+      ],
+      "senses": [
+        "Chauffer un liquide jusqu’à ce que de grosses bulles remontent."
+      ],
+      "examples": [
+        "Porte à ébullition, puis baisse le feu.",
+        "Ajoute le bouillon et porte de nouveau à ébullition."
+      ]
+    },
+    {
+      "word": "cook from scratch",
+      "translations": [
+        "cuisiner à partir d’ingrédients bruts",
+        "tout préparer soi-même"
+      ],
+      "senses": [
+        "Préparer un repas à partir d’ingrédients de base, sans utiliser d’éléments déjà préparés."
+      ],
+      "examples": [
+        "Quand j’ai une soirée de libre, je prépare tout moi-même.",
+        "Cette soupe est économique et facile à préparer sans ingrédients tout prêts."
+      ]
+    }
+  ]
+}
