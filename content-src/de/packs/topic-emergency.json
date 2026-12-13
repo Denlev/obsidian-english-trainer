@@ -1,0 +1,1409 @@
+{
+  "pack": "topic-emergency",
+  "lang": "de",
+  "title": "Notfälle und Sicherheit",
+  "description": "Unfälle, Brände, Naturkatastrophen, Erste Hilfe und Einsatzkräfte",
+  "words": [
+    {
+      "word": "emergency",
+      "translations": [
+        "Notfall",
+        "Notsituation"
+      ],
+      "senses": [
+        "Eine ernste Lage, in der man sofort handeln muss."
+      ],
+      "examples": [
+        "Im Aufzug gibt es einen Knopf für Notfälle.",
+        "Die Polizei sperrte die Straße, während sie sich um den Notfall kümmerte."
+      ]
+    },
+    {
+      "word": "ambulance",
+      "translations": [
+        "Rettungswagen",
+        "Krankenwagen"
+      ],
+      "senses": [
+        "Ein Fahrzeug, das kranke oder verletzte Menschen ins Krankenhaus bringt."
+      ],
+      "examples": [
+        "Kann jemand einen Krankenwagen rufen?",
+        "Der Rettungswagen kam genau in dem Moment an, als die Menge zurückwich."
+      ]
+    },
+    {
+      "word": "paramedic",
+      "translations": [
+        "Notfallsanitäter",
+        "Notfallsanitäterin",
+        "Rettungskraft"
+      ],
+      "senses": [
+        "Jemand, der für die medizinische Versorgung in Notfällen ausgebildet ist, oft noch vor der Ankunft im Krankenhaus."
+      ],
+      "examples": [
+        "Eine Notfallsanitäterin fragte mich, wann die Schmerzen angefangen hatten.",
+        "Zwei Sanitäter trugen den Patienten auf einer Trage hinaus."
+      ]
+    },
+    {
+      "word": "firefighter",
+      "translations": [
+        "Feuerwehrmann",
+        "Feuerwehrfrau"
+      ],
+      "senses": [
+        "Jemand, der beruflich Brände löscht und Menschen rettet."
+      ],
+      "examples": [
+        "Ein Feuerwehrmann half dem Kind die Leiter hinunter.",
+        "Die Feuerwehrleute überprüften jede Wohnung, um sicherzugehen, dass niemand mehr drinnen war."
+      ]
+    },
+    {
+      "word": "fire brigade",
+      "translations": [
+        "Feuerwehr"
+      ],
+      "senses": [
+        "Der örtliche Dienst, der Brände löscht und bei anderen Notfällen hilft."
+      ],
+      "examples": [
+        "Unser Nachbar rief die Feuerwehr, als sich der Rauch im oberen Stockwerk ausbreitete.",
+        "Die Feuerwehr traf ein, bevor das Dach einstürzte."
+      ]
+    },
+    {
+      "word": "fire engine",
+      "translations": [
+        "Feuerwehrauto",
+        "Feuerwehrfahrzeug",
+        "Löschfahrzeug"
+      ],
+      "senses": [
+        "Ein Fahrzeug, das Feuerwehrleute und ihre Ausrüstung zum Brandort bringt."
+      ],
+      "examples": [
+        "Das Feuerwehrauto hielt vor der Bäckerei.",
+        "Die Autofahrer fuhren zur Seite, um das Feuerwehrauto vorbeizulassen."
+      ]
+    },
+    {
+      "word": "smoke alarm",
+      "translations": [
+        "Rauchmelder",
+        "Rauchwarnmelder"
+      ],
+      "senses": [
+        "Ein Gerät, das einen lauten Ton von sich gibt, wenn es Rauch erkennt."
+      ],
+      "examples": [
+        "Der Rauchmelder weckte alle im obersten Stockwerk.",
+        "Wir wechselten die Batterie im Rauchmelder oben."
+      ]
+    },
+    {
+      "word": "fire extinguisher",
+      "translations": [
+        "Feuerlöscher"
+      ],
+      "senses": [
+        "Ein tragbarer Behälter, aus dem ein Mittel zum Löschen eines kleinen Feuers versprüht wird."
+      ],
+      "examples": [
+        "Neben der Küchentür steht ein Feuerlöscher.",
+        "Der Feuerlöscher war schon benutzt worden."
+      ]
+    },
+    {
+      "word": "evacuation",
+      "translations": [
+        "Evakuierung",
+        "Räumung"
+      ],
+      "senses": [
+        "Das Wegbringen von Menschen aus einem Ort, weil es dort gefährlich ist."
+      ],
+      "examples": [
+        "Die Evakuierung begann, als das Wasser das Erdgeschoss erreichte.",
+        "Nach der Evakuierung überprüften die Mitarbeiter die Anwesenheitsliste."
+      ]
+    },
+    {
+      "word": "evacuate",
+      "translations": [
+        "evakuieren",
+        "räumen",
+        "sich in Sicherheit bringen"
+      ],
+      "senses": [
+        "Einen gefährlichen Ort verlassen oder Menschen von dort wegbringen."
+      ],
+      "examples": [
+        "Als der Fluss anstieg, mussten die Familien ihre Häuser verlassen.",
+        "Die Feuerwehr räumte die Wohnungen über dem Laden."
+      ]
+    },
+    {
+      "word": "rescue",
+      "translations": [
+        "retten",
+        "befreien"
+      ],
+      "senses": [
+        "Jemanden aus einer Gefahr oder von einem Ort befreien, den er alleine nicht verlassen kann."
+      ],
+      "examples": [
+        "Die Einsatzkräfte retteten die eingeschlossenen Bewohner mit einem Boot.",
+        "Die Feuerwehr rettete einen Hund aus dem überfluteten Keller."
+      ]
+    },
+    {
+      "word": "trapped",
+      "translations": [
+        "eingeschlossen",
+        "eingeklemmt",
+        "gefangen"
+      ],
+      "senses": [
+        "Nicht in der Lage, einen Ort zu verlassen oder sich aus einer Lage zu befreien."
+      ],
+      "examples": [
+        "Drei Fahrgäste waren im umgestürzten Bus eingeklemmt.",
+        "Wir hörten jemanden schreien, dass er oben eingeschlossen war."
+      ]
+    },
+    {
+      "word": "unconscious",
+      "translations": [
+        "bewusstlos",
+        "ohne Bewusstsein"
+      ],
+      "senses": [
+        "Nicht in der Lage, zu reagieren oder mitzubekommen, was um einen herum passiert."
+      ],
+      "examples": [
+        "Sie fanden den Fahrer bewusstlos neben dem Auto.",
+        "Sie war noch bewusstlos, als die Sanitäter eintrafen."
+      ]
+    },
+    {
+      "word": "injured",
+      "translations": [
+        "verletzt"
+      ],
+      "senses": [
+        "Mit einer körperlichen Verletzung, besonders nach einem Unfall."
+      ],
+      "examples": [
+        "Ein verletzter Radfahrer wartete auf einen Rettungswagen.",
+        "Die verletzten Fahrgäste wurden in verschiedene Krankenhäuser gebracht."
+      ]
+    },
+    {
+      "word": "bleeding",
+      "translations": [
+        "Blutung",
+        "Blutverlust"
+      ],
+      "senses": [
+        "Der Verlust von Blut, oft durch einen Schnitt oder eine andere Verletzung."
+      ],
+      "examples": [
+        "Als wir im Krankenhaus ankamen, hatte die Blutung aufgehört.",
+        "Der Sanitäter fragte, wann die Blutung begonnen hatte."
+      ]
+    },
+    {
+      "word": "burn",
+      "translations": [
+        "Verbrennung",
+        "Brandwunde"
+      ],
+      "senses": [
+        "Eine Hautverletzung durch Hitze, Chemikalien oder Strom."
+      ],
+      "examples": [
+        "Sie kam mit einer Verbrennung an der Hand ins Krankenhaus.",
+        "Zwei Arbeiter wurden nach dem Brand wegen Verbrennungen behandelt."
+      ]
+    },
+    {
+      "word": "wound",
+      "translations": [
+        "Wunde",
+        "Verletzung"
+      ],
+      "senses": [
+        "Eine Verletzung, bei der Haut oder Gewebe eingeschnitten oder eingerissen ist."
+      ],
+      "examples": [
+        "Der Sanitäter entdeckte eine Wunde knapp oberhalb seines Knöchels.",
+        "Die Glasscherben hinterließen eine tiefe Wunde an ihrem Arm."
+      ]
+    },
+    {
+      "word": "apply pressure",
+      "translations": [
+        "Druck ausüben",
+        "fest aufdrücken"
+      ],
+      "senses": [
+        "Fest auf eine Stelle drücken, zum Beispiel auf eine blutende Wunde."
+      ],
+      "examples": [
+        "Die Sanitäterin fragte, ob sie auf die Schnittwunde drücken könne.",
+        "Der Sanitäter drückte mit einer sauberen Kompresse auf die Stelle."
+      ]
+    },
+    {
+      "word": "fracture",
+      "translations": [
+        "Knochenbruch",
+        "Bruch",
+        "Fraktur"
+      ],
+      "senses": [
+        "Ein Bruch oder Riss in einem Knochen."
+      ],
+      "examples": [
+        "Auf dem Röntgenbild war ein kleiner Bruch nahe dem Handgelenk zu sehen.",
+        "Der Radfahrer erlitt bei dem Unfall zwei Knochenbrüche."
+      ]
+    },
+    {
+      "word": "dislocate",
+      "translations": [
+        "ausrenken",
+        "auskugeln"
+      ],
+      "senses": [
+        "Einen Knochen gewaltsam aus seiner normalen Lage im Gelenk bewegen."
+      ],
+      "examples": [
+        "Hat er sich beim Sturz die Schulter ausgekugelt?",
+        "Sie hat sich auf der Treppe das Knie ausgerenkt."
+      ]
+    },
+    {
+      "word": "choke",
+      "translations": [
+        "sich verschlucken",
+        "keine Luft bekommen"
+      ],
+      "senses": [
+        "Nicht atmen können, weil etwas im Hals die Atemwege blockiert."
+      ],
+      "examples": [
+        "Das Kleinkind verschluckte sich an einem Stück Brot und bekam keine Luft mehr.",
+        "Als ich den Tisch erreichte, rang sie nach Luft."
+      ]
+    },
+    {
+      "word": "call for help",
+      "translations": [
+        "um Hilfe rufen",
+        "Hilfe holen"
+      ],
+      "senses": [
+        "Durch Rufen oder per Telefon dringend um Hilfe bitten."
+      ],
+      "examples": [
+        "Ich versuchte, um Hilfe zu rufen, aber niemand hörte mich.",
+        "Wir riefen per Funk um Hilfe."
+      ]
+    },
+    {
+      "word": "stay calm",
+      "translations": [
+        "ruhig bleiben",
+        "Ruhe bewahren"
+      ],
+      "senses": [
+        "In einer schwierigen Lage weiter klar denken und nicht in Panik geraten."
+      ],
+      "examples": [
+        "Die Mitarbeiterin der Leitstelle sagte mir, ich solle ruhig bleiben und langsam sprechen.",
+        "Sie schaffte es, ruhig zu bleiben, bis die Türen aufgingen."
+      ]
+    },
+    {
+      "word": "first aid",
+      "translations": [
+        "Erste Hilfe"
+      ],
+      "senses": [
+        "Sofortige Versorgung von Verletzten oder Kranken, bis professionelle Hilfe eintrifft."
+      ],
+      "examples": [
+        "Ein Passant leistete dem verletzten Fahrer Erste Hilfe.",
+        "Bei uns im Büro gibt es jeden Frühling einen Erste-Hilfe-Kurs."
+      ]
+    },
+    {
+      "word": "emergency exit",
+      "translations": [
+        "Notausgang"
+      ],
+      "senses": [
+        "Ein gekennzeichneter Ausgang, den man in einem Notfall benutzen kann."
+      ],
+      "examples": [
+        "Der Notausgang ist am Ende des Flurs.",
+        "Jemand hatte Kartons vor dem Notausgang abgestellt."
+      ]
+    },
+    {
+      "word": "collapse",
+      "translations": [
+        "zusammenbrechen",
+        "kollabieren",
+        "einstürzen"
+      ],
+      "senses": [
+        "Plötzlich hinfallen, weil man sehr schwach, krank oder verletzt ist.",
+        "Plötzlich in sich zusammenfallen, etwa wenn ein Gebäude nicht mehr tragfähig ist."
+      ],
+      "examples": [
+        "Der Wachmann sah, wie ein Fahrgast auf dem Bahnsteig zusammenbrach.",
+        "Ein Teil des Dachs stürzte während des Brands ein."
+      ]
+    },
+    {
+      "word": "black out",
+      "translations": [
+        "ohnmächtig werden",
+        "kurz das Bewusstsein verlieren"
+      ],
+      "senses": [
+        "Für kurze Zeit das Bewusstsein verlieren."
+      ],
+      "examples": [
+        "Ich dachte, ich würde bei der Hitze gleich ohnmächtig werden.",
+        "Hast du das Bewusstsein verloren, nachdem du dir den Kopf gestoßen hattest?"
+      ]
+    },
+    {
+      "word": "light-headed",
+      "translations": [
+        "benommen",
+        "schwindelig"
+      ],
+      "senses": [
+        "Sich schwach fühlen, als würde man gleich ohnmächtig werden."
+      ],
+      "examples": [
+        "Ihm wurde schwindelig, und er setzte sich auf den Bordstein.",
+        "Sag dem Sanitäter, wenn dir immer noch schwindelig ist."
+      ]
+    },
+    {
+      "word": "dizziness",
+      "translations": [
+        "Schwindel",
+        "Schwindelgefühl"
+      ],
+      "senses": [
+        "Das Gefühl, dass sich alles dreht oder man das Gleichgewicht verlieren könnte."
+      ],
+      "examples": [
+        "Nachdem sie gestürzt war und sich den Kopf gestoßen hatte, setzte der Schwindel ein.",
+        "Der Sanitäter fragte, ob der Schwindel vorbei sei."
+      ]
+    },
+    {
+      "word": "vital signs",
+      "translations": [
+        "Vitalwerte",
+        "Vitalzeichen"
+      ],
+      "senses": [
+        "Werte wie Atemfrequenz und Puls, die zeigen, wie der Körper arbeitet."
+      ],
+      "examples": [
+        "Das Rettungsteam überprüfte im Krankenwagen seine Vitalwerte.",
+        "Als sie im Krankenhaus ankam, waren ihre Vitalwerte stabil."
+      ]
+    },
+    {
+      "word": "cardiac arrest",
+      "translations": [
+        "Herzstillstand",
+        "Kreislaufstillstand"
+      ],
+      "senses": [
+        "Ein medizinischer Notfall, bei dem das Herz kein Blut mehr pumpt."
+      ],
+      "examples": [
+        "Die Sanitäter trafen wenige Minuten nach dem Herzstillstand ein.",
+        "Der Patient erlitt am Bahnhof einen Herzstillstand."
+      ]
+    },
+    {
+      "word": "breathing",
+      "translations": [
+        "Atmung"
+      ],
+      "senses": [
+        "Das Ein- und Ausströmen von Luft in die Lunge und aus ihr heraus."
+      ],
+      "examples": [
+        "Die Mitarbeiterin der Leitstelle fragte, ob seine Atmung normal klang.",
+        "Auf dem Weg ins Krankenhaus wurde ihre Atmung gleichmäßiger."
+      ]
+    },
+    {
+      "word": "casualty",
+      "translations": [
+        "Verunglückter",
+        "Verletzter",
+        "Opfer"
+      ],
+      "senses": [
+        "Jemand, der bei einem Unfall, Angriff oder einer Katastrophe verletzt oder getötet wird."
+      ],
+      "examples": [
+        "Zum Glück kam bei dem Brand nur eine Person zu Schaden.",
+        "Die erste verletzte Person wurde auf einer Trage herausgebracht."
+      ]
+    },
+    {
+      "word": "stretcher",
+      "translations": [
+        "Trage",
+        "Krankentrage"
+      ],
+      "senses": [
+        "Ein Gestell, auf dem man einen verletzten oder kranken Menschen trägt."
+      ],
+      "examples": [
+        "Die Rettungskräfte ließen die Trage den Hang hinunter.",
+        "Der Patient wurde auf eine Trage gehoben."
+      ]
+    },
+    {
+      "word": "splint",
+      "translations": [
+        "Schiene"
+      ],
+      "senses": [
+        "Eine feste Stütze, die einen verletzten Körperteil ruhig hält."
+      ],
+      "examples": [
+        "Die Pflegekraft legte ihm eine Schiene am verletzten Finger an.",
+        "Sie kam mit einer Schiene am Handgelenk an."
+      ]
+    },
+    {
+      "word": "sterile",
+      "translations": [
+        "steril",
+        "keimfrei"
+      ],
+      "senses": [
+        "Völlig frei von lebenden Keimen."
+      ],
+      "examples": [
+        "Der Sanitäter öffnete eine Packung steriler Kompressen.",
+        "Im Erste-Hilfe-Kasten sind sterile Handschuhe."
+      ]
+    },
+    {
+      "word": "gauze",
+      "translations": [
+        "Mull",
+        "Verbandmull",
+        "Gaze"
+      ],
+      "senses": [
+        "Dünner Stoff mit kleinen Löchern, mit dem man häufig Wunden abdeckt."
+      ],
+      "examples": [
+        "Die Pflegekraft deckte die Wunde mit sauberem Mull ab.",
+        "Im Verbandkasten lag eine Rolle Mull."
+      ]
+    },
+    {
+      "word": "abrasion",
+      "translations": [
+        "Schürfwunde",
+        "Abschürfung"
+      ],
+      "senses": [
+        "Eine kleine Verletzung, bei der die oberste Hautschicht abgeschürft ist."
+      ],
+      "examples": [
+        "Sie hatte eine oberflächliche Schürfwunde am linken Ellbogen.",
+        "Vom Sturz hatte er eine Schürfwunde direkt unter dem Knie."
+      ]
+    },
+    {
+      "word": "bruising",
+      "translations": [
+        "blaue Flecken",
+        "Blutergüsse"
+      ],
+      "senses": [
+        "Dunkle Flecken unter der Haut, die nach einem Stoß oder einer Verletzung entstehen."
+      ],
+      "examples": [
+        "Der Arzt bemerkte blaue Flecken rund um seine Schulter.",
+        "Der Sicherheitsgurt hinterließ blaue Flecken auf ihrer Brust."
+      ]
+    },
+    {
+      "word": "scald",
+      "translations": [
+        "Verbrühung"
+      ],
+      "senses": [
+        "Eine Verbrennung durch heiße Flüssigkeit oder Dampf."
+      ],
+      "examples": [
+        "Das Kind hatte sich an verschüttetem Tee verbrüht.",
+        "Die Pflegekraft sah sich die Verbrühung an seinem Handgelenk an."
+      ]
+    },
+    {
+      "word": "poisoning",
+      "translations": [
+        "Vergiftung"
+      ],
+      "senses": [
+        "Eine Erkrankung oder ein Schaden durch einen Stoff, der in den Körper gelangt."
+      ],
+      "examples": [
+        "Die Familie wurde wegen einer Kohlenmonoxidvergiftung behandelt.",
+        "Nachdem mehrere Gäste erkrankt waren, vermuteten die Ärzte eine Lebensmittelvergiftung."
+      ]
+    },
+    {
+      "word": "overdose",
+      "translations": [
+        "Überdosis",
+        "Überdosierung"
+      ],
+      "senses": [
+        "Die Einnahme einer so großen Menge eines Medikaments oder einer Droge, dass sie ernsthaft schadet."
+      ],
+      "examples": [
+        "Sie rief wegen einer vermuteten Überdosis einen Rettungswagen.",
+        "Nach einer versehentlichen Überdosis kam er ins Krankenhaus."
+      ]
+    },
+    {
+      "word": "heatstroke",
+      "translations": [
+        "Hitzschlag"
+      ],
+      "senses": [
+        "Eine ernste Erkrankung, bei der der Körper gefährlich heiß wird."
+      ],
+      "examples": [
+        "Nach dem Rennen wurden mehrere Läufer wegen eines Hitzschlags behandelt.",
+        "Als der Wanderer verwirrt wirkte, vermutete der Sanitäter einen Hitzschlag."
+      ]
+    },
+    {
+      "word": "frostbite",
+      "translations": [
+        "Erfrierung"
+      ],
+      "senses": [
+        "Eine Schädigung der Haut oder anderer Körperteile durch extreme Kälte."
+      ],
+      "examples": [
+        "Zwei Bergsteiger erlitten Erfrierungen an den Zehen.",
+        "Der Arzt untersuchte ihre Fingerspitzen auf Erfrierungen."
+      ]
+    },
+    {
+      "word": "hypothermia",
+      "translations": [
+        "Unterkühlung",
+        "Hypothermie"
+      ],
+      "senses": [
+        "Ein gefährlicher Zustand, bei dem die Körpertemperatur zu stark absinkt."
+      ],
+      "examples": [
+        "Nach seiner Rettung wurde der Fischer wegen Unterkühlung behandelt.",
+        "Nach mehreren Stunden im Regen befürchteten die Retter eine Unterkühlung."
+      ]
+    },
+    {
+      "word": "suffocate",
+      "translations": [
+        "ersticken",
+        "zu ersticken drohen"
+      ],
+      "senses": [
+        "Nicht atmen können und dadurch schwer erkranken oder sterben."
+      ],
+      "examples": [
+        "Ohne Luft könnten die eingeschlossenen Arbeiter ersticken.",
+        "Die Feuerwehrleute erreichten ihn, bevor er erstickte."
+      ]
+    },
+    {
+      "word": "responsive",
+      "translations": [
+        "ansprechbar",
+        "reaktionsfähig"
+      ],
+      "senses": [
+        "In der Lage, auf eine Stimme, eine Berührung oder ein anderes Signal zu reagieren."
+      ],
+      "examples": [
+        "Der Patient war ansprechbar, als der Rettungswagen eintraf.",
+        "Die Mitarbeiterin der Leitstelle fragte, ob der Fahrer noch ansprechbar sei."
+      ]
+    },
+    {
+      "word": "regain consciousness",
+      "translations": [
+        "wieder zu Bewusstsein kommen",
+        "wieder zu sich kommen"
+      ],
+      "senses": [
+        "Nach einer Bewusstlosigkeit wieder mitbekommen, was um einen herum passiert."
+      ],
+      "examples": [
+        "Sie kam erst im Krankenhaus wieder zu Bewusstsein.",
+        "Kam er wieder zu sich, bevor der Rettungswagen eintraf?"
+      ]
+    },
+    {
+      "word": "stop the bleeding",
+      "translations": [
+        "die Blutung stoppen",
+        "die Blutung stillen"
+      ],
+      "senses": [
+        "Dafür sorgen, dass kein Blut mehr aus einer Wunde austritt."
+      ],
+      "examples": [
+        "Der Sanitäter konnte die Blutung im Rettungswagen stillen.",
+        "Die Pflegekraft fragte, womit die Blutung gestillt worden war."
+      ]
+    },
+    {
+      "word": "lose consciousness",
+      "translations": [
+        "das Bewusstsein verlieren",
+        "ohnmächtig werden"
+      ],
+      "senses": [
+        "Nicht mehr wach und bei Bewusstsein sein."
+      ],
+      "examples": [
+        "Hast du nach dem Sturz das Bewusstsein verloren?",
+        "Es sah so aus, als könnte der Radfahrer jeden Moment das Bewusstsein verlieren."
+      ]
+    },
+    {
+      "word": "collision",
+      "translations": [
+        "Zusammenstoß",
+        "Kollision"
+      ],
+      "senses": [
+        "Ein Unfall, bei dem sich bewegende Dinge aufeinanderprallen."
+      ],
+      "examples": [
+        "Der Zusammenstoß blockierte beide Fahrspuren.",
+        "Beim Zusammenstoß mit dem Lieferwagen wurde niemand verletzt."
+      ]
+    },
+    {
+      "word": "car accident",
+      "translations": [
+        "Autounfall",
+        "Verkehrsunfall"
+      ],
+      "senses": [
+        "Ein Ereignis, bei dem ein Auto gegen etwas stößt oder außer Kontrolle gerät."
+      ],
+      "examples": [
+        "Bei einem Autounfall brach sie sich das Handgelenk.",
+        "Ein Autounfall führte zu Verzögerungen am Kreisverkehr."
+      ]
+    },
+    {
+      "word": "wreck",
+      "translations": [
+        "Wrack",
+        "Unfallwrack"
+      ],
+      "senses": [
+        "Ein Fahrzeug oder Schiff, das nach einem Unfall schwer beschädigt zurückbleibt."
+      ],
+      "examples": [
+        "Die Feuerwehr zog den Fahrer aus dem Wrack.",
+        "Taucher suchten im Wrack nach Überlebenden."
+      ]
+    },
+    {
+      "word": "pile-up",
+      "translations": [
+        "Massenkarambolage",
+        "Kettenunfall"
+      ],
+      "senses": [
+        "Ein Verkehrsunfall, bei dem mehrere Fahrzeuge zusammenstoßen."
+      ],
+      "examples": [
+        "Dichter Nebel führte auf der Autobahn zu einer Massenkarambolage.",
+        "An dem Kettenunfall waren sechs Autos und ein Lkw beteiligt."
+      ]
+    },
+    {
+      "word": "skid",
+      "translations": [
+        "ins Schleudern geraten",
+        "wegrutschen"
+      ],
+      "senses": [
+        "Unkontrolliert rutschen, weil die Räder auf der Fahrbahn keinen Halt mehr finden."
+      ],
+      "examples": [
+        "Ich spürte, wie die Hinterräder auf dem Eis wegrutschten.",
+        "Der Lieferwagen rutschte in eine Hecke."
+      ]
+    },
+    {
+      "word": "rollover",
+      "translations": [
+        "Überschlag",
+        "Umkippen eines Fahrzeugs"
+      ],
+      "senses": [
+        "Ein Unfall, bei dem ein Fahrzeug auf die Seite oder aufs Dach kippt."
+      ],
+      "examples": [
+        "Bei dem Überschlag wurden zwei Menschen verletzt.",
+        "Nach dem Überschlag blockierte der Lieferwagen die innere Fahrspur."
+      ]
+    },
+    {
+      "word": "roadblock",
+      "translations": [
+        "Straßensperre",
+        "Absperrung"
+      ],
+      "senses": [
+        "Eine Barriere, die Fahrzeuge an der Weiterfahrt hindert."
+      ],
+      "examples": [
+        "In der Nähe der eingestürzten Brücke errichtete die Polizei eine Straßensperre.",
+        "Nur Einsatzfahrzeuge durften die Sperre passieren."
+      ]
+    },
+    {
+      "word": "hard shoulder",
+      "translations": [
+        "Standstreifen",
+        "Pannenstreifen"
+      ],
+      "senses": [
+        "Ein befestigter Streifen neben der Autobahn, auf dem Fahrzeuge im Notfall anhalten können."
+      ],
+      "examples": [
+        "Wegen eines Platten fuhr der Lkw auf den Standstreifen.",
+        "Auf dem Standstreifen wartete ein Rettungswagen."
+      ]
+    },
+    {
+      "word": "roadside",
+      "translations": [
+        "Straßenrand",
+        "Fahrbahnrand"
+      ],
+      "senses": [
+        "Der Bereich unmittelbar neben der Straße."
+      ],
+      "examples": [
+        "Beide Fahrer warteten am Straßenrand auf Hilfe.",
+        "Die Sanitäter versorgten ihn am Straßenrand."
+      ]
+    },
+    {
+      "word": "seat belt",
+      "translations": [
+        "Sicherheitsgurt",
+        "Gurt"
+      ],
+      "senses": [
+        "Ein Band, das dich bei plötzlichem Anhalten auf deinem Sitz hält."
+      ],
+      "examples": [
+        "Beim Unfall hielt der Sicherheitsgurt sie auf ihrem Sitz fest.",
+        "Der Fahrer prüfte, ob das Kind angeschnallt war."
+      ]
+    },
+    {
+      "word": "airbag",
+      "translations": [
+        "Airbag"
+      ],
+      "senses": [
+        "Ein Schutzkissen im Fahrzeug, das sich bei einem Aufprall rasch mit Gas füllt."
+      ],
+      "examples": [
+        "Als das Auto gegen die Wand prallte, löste der Airbag aus.",
+        "Beim Aufprall lösten beide Frontairbags aus."
+      ]
+    },
+    {
+      "word": "near miss",
+      "translations": [
+        "Beinaheunfall",
+        "Beinahezusammenstoß"
+      ],
+      "senses": [
+        "Eine Situation, in der es fast zu einem Unfall oder einer Verletzung kommt."
+      ],
+      "examples": [
+        "Am Fußgängerüberweg wäre es beinahe zu einem Unfall gekommen.",
+        "Der Fahrer meldete einen Beinaheunfall mit einem Radfahrer."
+      ]
+    },
+    {
+      "word": "tow",
+      "translations": [
+        "abschleppen",
+        "schleppen",
+        "in Schlepp nehmen"
+      ],
+      "senses": [
+        "Ein Fahrzeug oder Boot hinter einem anderen Fahrzeug oder Boot herziehen."
+      ],
+      "examples": [
+        "Sie mussten das Auto in eine Werkstatt abschleppen.",
+        "Ein Rettungsboot schleppte die beschädigte Jacht zurück in den Hafen."
+      ]
+    },
+    {
+      "word": "tow truck",
+      "translations": [
+        "Abschleppwagen",
+        "Abschleppfahrzeug"
+      ],
+      "senses": [
+        "Ein Fahrzeug, das Autos abtransportiert, die nicht mehr fahren können."
+      ],
+      "examples": [
+        "Der Abschleppwagen kam eine halbe Stunde später.",
+        "Ein Abschleppwagen holte den beschädigten Lieferwagen von der Kreuzung."
+      ]
+    },
+    {
+      "word": "hazard",
+      "translations": [
+        "Gefahr",
+        "Gefahrenquelle"
+      ],
+      "senses": [
+        "Etwas, das einen Unfall oder Schaden verursachen könnte."
+      ],
+      "examples": [
+        "Die Gemeinde entfernte einen heruntergefallenen Ast, der eine Gefahr darstellte.",
+        "Der Prüfer sagte, die blockierte Tür sei im Brandfall eine Gefahr."
+      ]
+    },
+    {
+      "word": "hazardous",
+      "translations": [
+        "gefährlich",
+        "gesundheitsschädlich"
+      ],
+      "senses": [
+        "So beschaffen, dass es leicht zu Schäden oder Verletzungen kommen kann."
+      ],
+      "examples": [
+        "Vor Sonnenaufgang machte Glatteis das Autofahren gefährlich.",
+        "Die Einsatzkräfte sperrten die Straße, nachdem eine gefährliche Chemikalie ausgelaufen war."
+      ]
+    },
+    {
+      "word": "flammable",
+      "translations": [
+        "leicht entzündlich",
+        "entflammbar",
+        "brennbar"
+      ],
+      "senses": [
+        "Kann leicht Feuer fangen."
+      ],
+      "examples": [
+        "Auf dem Warnhinweis stand, dass die Flüssigkeit leicht entzündlich ist.",
+        "Die Feuerwehr brachte die Behälter mit brennbarem Inhalt aus der Nähe des Feuers weg."
+      ]
+    },
+    {
+      "word": "smoke",
+      "translations": [
+        "Rauch"
+      ],
+      "senses": [
+        "Eine Wolke aus Gas und winzigen Teilchen, die beim Verbrennen entsteht."
+      ],
+      "examples": [
+        "Aus einem Fenster über dem Laden quoll Rauch.",
+        "Innerhalb weniger Minuten füllte sich das Treppenhaus mit dichtem Rauch."
+      ]
+    },
+    {
+      "word": "blaze",
+      "translations": [
+        "Großbrand",
+        "heftiges Feuer",
+        "Flammen"
+      ],
+      "senses": [
+        "Ein großes, heftiges Feuer, das hell lodert."
+      ],
+      "examples": [
+        "Der Brand griff auf das Nachbargebäude über.",
+        "Die Einsatzkräfte kämpften die ganze Nacht gegen die Flammen."
+      ]
+    },
+    {
+      "word": "fire blanket",
+      "translations": [
+        "Löschdecke",
+        "Feuerlöschdecke"
+      ],
+      "senses": [
+        "Eine Decke, mit der man ein kleines Feuer abdecken und ersticken kann."
+      ],
+      "examples": [
+        "Die Löschdecke hängt neben der Küchentür.",
+        "Der Kursleiter zeigte uns, wo die Löschdecke aufbewahrt wurde."
+      ]
+    },
+    {
+      "word": "fire drill",
+      "translations": [
+        "Feueralarmübung",
+        "Räumungsübung"
+      ],
+      "senses": [
+        "Eine Übung, bei der man lernt, ein Gebäude im Brandfall sicher zu verlassen."
+      ],
+      "examples": [
+        "Während der Feueralarmübung standen wir auf dem Schulhof.",
+        "Bei der Räumungsübung zeigte sich, dass einer der Ausgänge zu schmal war."
+      ]
+    },
+    {
+      "word": "fire escape",
+      "translations": [
+        "Feuertreppe",
+        "Fluchttreppe"
+      ],
+      "senses": [
+        "Eine Treppe, oft außen am Gebäude, über die man bei einem Brand fliehen kann."
+      ],
+      "examples": [
+        "Die Familie kam über die Feuertreppe ins Freie.",
+        "Der Prüfer entdeckte Kartons, die die Fluchttreppe versperrten."
+      ]
+    },
+    {
+      "word": "escape route",
+      "translations": [
+        "Fluchtweg",
+        "Rettungsweg"
+      ],
+      "senses": [
+        "Ein Weg, über den man sicher aus einer Gefahr entkommen kann."
+      ],
+      "examples": [
+        "Der Plan an der Wand zeigt den nächsten Fluchtweg.",
+        "Der Flur füllte sich mit Rauch und schnitt ihnen den Fluchtweg ab."
+      ]
+    },
+    {
+      "word": "sound the alarm",
+      "translations": [
+        "Alarm schlagen",
+        "Alarm auslösen"
+      ],
+      "senses": [
+        "Menschen vor einer Gefahr warnen, meistens mit einem lauten Signal."
+      ],
+      "examples": [
+        "Der Koch rannte in den Flur, um Alarm zu schlagen.",
+        "Das Personal wusste, wie man im Notfall Alarm auslöst."
+      ]
+    },
+    {
+      "word": "clear the area",
+      "translations": [
+        "den Bereich räumen",
+        "alle wegschicken"
+      ],
+      "senses": [
+        "Einen Ort verlassen oder dafür sorgen, dass ihn alle verlassen."
+      ],
+      "examples": [
+        "Die Polizei bat alle, den Bereich um den Bus zu räumen.",
+        "Es dauerte mehrere Minuten, bis der Bereich geräumt war."
+      ]
+    },
+    {
+      "word": "wildfire",
+      "translations": [
+        "Waldbrand",
+        "Flächenbrand",
+        "Vegetationsbrand"
+      ],
+      "senses": [
+        "Ein Feuer, das sich unkontrolliert durch Gras, Büsche oder Bäume ausbreitet."
+      ],
+      "examples": [
+        "Starker Wind trieb den Flächenbrand auf das Dorf zu.",
+        "Zwei Tage nach dem Brand wurde die Straße wieder geöffnet."
+      ]
+    },
+    {
+      "word": "flood",
+      "translations": [
+        "Überschwemmung",
+        "Hochwasser"
+      ],
+      "senses": [
+        "Große Wassermengen, die normalerweise trockenes Land bedecken."
+      ],
+      "examples": [
+        "Das Hochwasser reichte bis zu den Stufen des Rathauses.",
+        "Nach der Überschwemmung brauchten viele Familien eine vorübergehende Unterkunft."
+      ]
+    },
+    {
+      "word": "flash flood",
+      "translations": [
+        "Sturzflut",
+        "plötzliche Überschwemmung"
+      ],
+      "senses": [
+        "Eine Überschwemmung, die sehr schnell einsetzt, oft nach starkem Regen."
+      ],
+      "examples": [
+        "Eine Sturzflut fegte über den Campingplatz.",
+        "Bei einer Sturzflut wurde die Brücke weggespült."
+      ]
+    },
+    {
+      "word": "landslide",
+      "translations": [
+        "Erdrutsch",
+        "Hangrutsch"
+      ],
+      "senses": [
+        "Das plötzliche Abrutschen großer Mengen Erde oder Gestein an einem Hang."
+      ],
+      "examples": [
+        "Ein Erdrutsch blockierte die einzige Zufahrtsstraße zum Dorf.",
+        "Nach dem Erdrutsch untersuchten Fachleute den Hang."
+      ]
+    },
+    {
+      "word": "mudslide",
+      "translations": [
+        "Schlammlawine",
+        "Schlammstrom",
+        "Mure"
+      ],
+      "senses": [
+        "Eine große Masse nasser Erde, die schnell einen Hang hinunterrutscht."
+      ],
+      "examples": [
+        "Die Schlammlawine begrub am Fuß des Hügels mehrere Autos.",
+        "Die Bahnstrecke wurde gesperrt, nachdem eine Schlammlawine die Gleise bedeckt hatte."
+      ]
+    },
+    {
+      "word": "avalanche",
+      "translations": [
+        "Lawine",
+        "Schneelawine"
+      ],
+      "senses": [
+        "Eine große Menge Schnee, die plötzlich einen Berg hinabrutscht."
+      ],
+      "examples": [
+        "Eine Lawine verschüttete einen Teil der Skipiste.",
+        "Die Lawine ging kurz nach Mittag ab."
+      ]
+    },
+    {
+      "word": "earthquake",
+      "translations": [
+        "Erdbeben"
+      ],
+      "senses": [
+        "Eine plötzliche Erschütterung des Bodens durch Bewegungen im Erdinneren."
+      ],
+      "examples": [
+        "Das Erdbeben weckte uns kurz vor Sonnenaufgang.",
+        "Bei dem Erdbeben platzten Wasserleitungen."
+      ]
+    },
+    {
+      "word": "aftershock",
+      "translations": [
+        "Nachbeben"
+      ],
+      "senses": [
+        "Ein kleineres Erdbeben nach einem stärkeren Beben in derselben Gegend."
+      ],
+      "examples": [
+        "Bei einem Nachbeben fielen weitere Ziegel vom Dach.",
+        "Die Bewohner spürten an dem Abend ein starkes Nachbeben."
+      ]
+    },
+    {
+      "word": "tsunami",
+      "translations": [
+        "Tsunami"
+      ],
+      "senses": [
+        "Eine Reihe großer Meereswellen, meist durch ein Erdbeben unter Wasser ausgelöst."
+      ],
+      "examples": [
+        "Der Tsunami erreichte die Küste vor Sonnenaufgang.",
+        "Nach einer Tsunamiwarnung suchten die Bewohner Schutz auf höher gelegenem Gelände."
+      ]
+    },
+    {
+      "word": "hurricane",
+      "translations": [
+        "Hurrikan",
+        "tropischer Wirbelsturm"
+      ],
+      "senses": [
+        "Ein heftiger tropischer Wirbelsturm mit sehr starken Winden im Atlantik oder im östlichen Pazifik."
+      ],
+      "examples": [
+        "Der Hurrikan riss an der Küste die Dächer von den Häusern.",
+        "Als der Hurrikan die Insel traf, fiel der Strom aus."
+      ]
+    },
+    {
+      "word": "tornado",
+      "translations": [
+        "Tornado",
+        "Windhose"
+      ],
+      "senses": [
+        "Eine schnell rotierende Luftsäule, die von einer Wolke bis zum Boden reicht."
+      ],
+      "examples": [
+        "Der Tornado beschädigte nur in einem Teil der Stadt Häuser.",
+        "Ein Tornado zog über das Feld hinter der Schule."
+      ]
+    },
+    {
+      "word": "cyclone",
+      "translations": [
+        "Zyklon",
+        "tropischer Wirbelsturm"
+      ],
+      "senses": [
+        "Ein großer Sturm mit starken Winden, die sich um sein Zentrum drehen, besonders in tropischen Gebieten."
+      ],
+      "examples": [
+        "Der Zyklon brachte starken Regen an die Küste.",
+        "Nachdem der Zyklon vorübergezogen war, wurden die Versorgungsflüge wieder aufgenommen."
+      ]
+    },
+    {
+      "word": "storm surge",
+      "translations": [
+        "Sturmflut"
+      ],
+      "senses": [
+        "Ein ungewöhnlich starker Anstieg des Meeresspiegels durch einen Sturm."
+      ],
+      "examples": [
+        "Die Sturmflut überschwemmte die Straßen rund um den Hafen.",
+        "Eine Sturmflut drückte Meerwasser ins Dorf."
+      ]
+    },
+    {
+      "word": "lightning strike",
+      "translations": [
+        "Blitzeinschlag"
+      ],
+      "senses": [
+        "Ein Ereignis, bei dem ein Blitz einen Menschen, einen Ort oder einen Gegenstand trifft."
+      ],
+      "examples": [
+        "Ein Blitzeinschlag setzte die Scheune in Brand.",
+        "Der Turm wurde durch einen Blitzeinschlag beschädigt."
+      ]
+    },
+    {
+      "word": "debris",
+      "translations": [
+        "Trümmer",
+        "Bruchstücke",
+        "Überreste"
+      ],
+      "senses": [
+        "Stücke, die zurückbleiben, wenn etwas zerbricht oder zerstört wird."
+      ],
+      "examples": [
+        "Trümmer vom beschädigten Dach bedeckten den Gehweg.",
+        "Nach dem Sturm räumten Einsatzkräfte Trümmer von der Straße."
+      ]
+    },
+    {
+      "word": "rubble",
+      "translations": [
+        "Trümmer",
+        "Schutt",
+        "Trümmerhaufen"
+      ],
+      "senses": [
+        "Zerbrochene Ziegel, Steine und andere Teile, die nach dem Einsturz eines Gebäudes zurückbleiben."
+      ],
+      "examples": [
+        "Die Rettungskräfte hörten eine Stimme unter den Trümmern.",
+        "Ein Schutthaufen versperrte den Eingang."
+      ]
+    },
+    {
+      "word": "blackout",
+      "translations": [
+        "Stromausfall",
+        "großflächiger Stromausfall"
+      ],
+      "senses": [
+        "Ein Zeitraum, in dem ein Gebäude oder ein Gebiet keinen Strom hat."
+      ],
+      "examples": [
+        "Durch den Stromausfall ging in der ganzen Stadt die Straßenbeleuchtung aus.",
+        "Während des Stromausfalls setzte das Krankenhaus Notstromgeneratoren ein."
+      ]
+    },
+    {
+      "word": "power cut",
+      "translations": [
+        "Stromausfall",
+        "Unterbrechung der Stromversorgung"
+      ],
+      "senses": [
+        "Ein Zeitraum, in dem die Stromversorgung unterbrochen ist."
+      ],
+      "examples": [
+        "Beim Stromausfall blieb der Aufzug zwischen zwei Stockwerken stehen.",
+        "Ein umgestürzter Baum verursachte einen Stromausfall in unserer Straße."
+      ]
+    },
+    {
+      "word": "gas leak",
+      "translations": [
+        "Gasleck",
+        "Gasaustritt"
+      ],
+      "senses": [
+        "Das Austreten von Gas aus einer Leitung, einem Behälter oder einem Gerät."
+      ],
+      "examples": [
+        "Wegen eines vermuteten Gaslecks wurde die Schule geräumt.",
+        "Techniker führten das Gasleck auf eine beschädigte Leitung zurück."
+      ]
+    },
+    {
+      "word": "spill",
+      "translations": [
+        "ausgelaufene Flüssigkeit",
+        "Leckage"
+      ],
+      "senses": [
+        "Das unbeabsichtigte Austreten einer Flüssigkeit, die gefährlich sein oder Schaden anrichten kann."
+      ],
+      "examples": [
+        "Das ausgelaufene Öl erreichte noch vor Sonnenaufgang den Fluss.",
+        "Das Einsatzteam verhinderte, dass die ausgelaufene Flüssigkeit aus dem Lagerhaus austrat."
+      ]
+    },
+    {
+      "word": "chemical leak",
+      "translations": [
+        "Chemikalienaustritt",
+        "Chemikalienleck"
+      ],
+      "senses": [
+        "Das unbeabsichtigte Austreten einer Chemikalie aus einem Behälter oder einer Anlage."
+      ],
+      "examples": [
+        "Die Fabrik wurde geschlossen, nachdem Chemikalien ausgetreten waren.",
+        "Der Chemikalienaustritt wurde kurz vor Mitternacht gemeldet."
+      ]
+    },
+    {
+      "word": "dispatcher",
+      "translations": [
+        "Leitstellenmitarbeiter",
+        "Leitstellenmitarbeiterin",
+        "Notrufdisponent"
+      ],
+      "senses": [
+        "Jemand, der Notrufe entgegennimmt und die zuständigen Einsatzkräfte losschickt."
+      ],
+      "examples": [
+        "Der Leitstellenmitarbeiter fragte nach dem Namen der nächstgelegenen Straße.",
+        "Eine Mitarbeiterin der Leitstelle schickte einen Rettungswagen zu der Wohnung."
+      ]
+    },
+    {
+      "word": "emergency services",
+      "translations": [
+        "Rettungskräfte",
+        "Einsatzkräfte",
+        "Notfalldienste"
+      ],
+      "senses": [
+        "Organisationen wie Polizei und Feuerwehr, die bei Notfällen helfen."
+      ],
+      "examples": [
+        "Die Einsatzkräfte erreichten das Dorf mit dem Boot.",
+        "Ein Nachbar rief vom Gehweg aus die Einsatzkräfte."
+      ]
+    },
+    {
+      "word": "search party",
+      "translations": [
+        "Suchtrupp",
+        "Suchgruppe"
+      ],
+      "senses": [
+        "Eine Gruppe von Menschen, die gemeinsam nach einer vermissten Person sucht."
+      ],
+      "examples": [
+        "Bei Tagesanbruch machte sich ein Suchtrupp auf den Weg.",
+        "Der Suchtrupp fand den Wanderer in der Nähe eines Bachs."
+      ]
+    },
+    {
+      "word": "take shelter",
+      "translations": [
+        "Schutz suchen",
+        "sich in Sicherheit bringen",
+        "Unterschlupf suchen"
+      ],
+      "senses": [
+        "Sich an einen Ort begeben, der vor einer Gefahr oder schlechtem Wetter schützt."
+      ],
+      "examples": [
+        "Wir mussten im Bahnhof Schutz suchen.",
+        "Die Bewohner wurden aufgefordert, sich in Sicherheit zu bringen, bevor der Sturm losbrach."
+      ]
+    }
+  ]
+}

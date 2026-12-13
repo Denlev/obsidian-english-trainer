@@ -1,0 +1,1401 @@
+{
+  "pack": "topic-feelings",
+  "lang": "de",
+  "title": "Gefühle und Charakter",
+  "description": "Gefühle, Stimmungen und Charakterzüge",
+  "words": [
+    {
+      "word": "upset",
+      "translations": [
+        "aufgewühlt",
+        "traurig",
+        "verärgert"
+      ],
+      "senses": [
+        "Traurig, besorgt oder wütend sein, weil etwas Unangenehmes passiert ist."
+      ],
+      "examples": [
+        "Sie war traurig, weil niemand an ihren Geburtstag gedacht hatte.",
+        "Du klangst vorhin am Telefon ziemlich aufgewühlt."
+      ]
+    },
+    {
+      "word": "annoyed",
+      "translations": [
+        "genervt",
+        "verärgert"
+      ],
+      "senses": [
+        "Ein bisschen wütend sein, weil dich jemand oder etwas stört."
+      ],
+      "examples": [
+        "Es hat mich genervt, dass er mich dauernd unterbrochen hat.",
+        "Ärgerst du dich noch über den Lärm gestern Abend?"
+      ]
+    },
+    {
+      "word": "worried",
+      "translations": [
+        "besorgt",
+        "beunruhigt"
+      ],
+      "senses": [
+        "Sich Gedanken machen, weil etwas schiefgehen könnte."
+      ],
+      "examples": [
+        "Mama hat sich Sorgen gemacht, als ich nicht ans Telefon ging.",
+        "Ich mache mir Sorgen, wie er die Nachricht aufnehmen wird."
+      ]
+    },
+    {
+      "word": "nervous",
+      "translations": [
+        "nervös",
+        "aufgeregt"
+      ],
+      "senses": [
+        "Sich Sorgen machen oder sich unwohl fühlen, weil einem etwas bevorsteht."
+      ],
+      "examples": [
+        "Ich werde immer nervös, bevor ich neue Leute kennenlerne.",
+        "Er lachte nervös und schaute auf seine Schuhe."
+      ]
+    },
+    {
+      "word": "relieved",
+      "translations": [
+        "erleichtert"
+      ],
+      "senses": [
+        "Sich besser fühlen, weil eine Sorge oder ein Problem vorüber ist."
+      ],
+      "examples": [
+        "Ich war erleichtert, als ich meine Schlüssel im Mantel fand.",
+        "Papa sah erleichtert aus, als der Tierarzt zurückrief."
+      ]
+    },
+    {
+      "word": "disappointed",
+      "translations": [
+        "enttäuscht"
+      ],
+      "senses": [
+        "Traurig sein, weil etwas anders gelaufen ist als erhofft."
+      ],
+      "examples": [
+        "Er war enttäuscht, dass so wenige Freunde gekommen waren.",
+        "Ich bin von mir selbst enttäuscht, weil ich so schnell aufgegeben habe."
+      ]
+    },
+    {
+      "word": "embarrassed",
+      "translations": [
+        "verlegen",
+        "beschämt"
+      ],
+      "senses": [
+        "Sich unwohl fühlen, weil andere etwas bemerkt haben, das einem peinlich ist."
+      ],
+      "examples": [
+        "Es war mir peinlich, dass ich ihren Namen verwechselt habe.",
+        "Die ganze Aufmerksamkeit war ihm sichtlich unangenehm."
+      ]
+    },
+    {
+      "word": "proud",
+      "translations": [
+        "stolz"
+      ],
+      "senses": [
+        "Sich darüber freuen, was man selbst oder jemand, der einem nahesteht, geleistet hat."
+      ],
+      "examples": [
+        "Ich bin stolz auf dich, weil du deine Meinung gesagt hast.",
+        "Sie war stolz auf die Torte, die sie gebacken hatte."
+      ]
+    },
+    {
+      "word": "ashamed",
+      "translations": [
+        "beschämt",
+        "voller Scham"
+      ],
+      "senses": [
+        "Sich schlecht fühlen, weil man etwas Falsches getan oder sich schlecht benommen hat."
+      ],
+      "examples": [
+        "Ich schäme mich dafür, wie ich mit ihr gesprochen habe.",
+        "Er hat sich zu sehr geschämt, um seine Lüge zuzugeben."
+      ]
+    },
+    {
+      "word": "jealous",
+      "translations": [
+        "eifersüchtig",
+        "neidisch"
+      ],
+      "senses": [
+        "Angst haben, dass jemand, den man liebt, eine andere Person lieber mag.",
+        "Sich ärgern, weil jemand anderes etwas hat, das man selbst gern hätte."
+      ],
+      "examples": [
+        "Er wird eifersüchtig, wenn sie von ihrem Ex spricht.",
+        "Ich gebe zu, ich bin neidisch auf deinen Garten."
+      ]
+    },
+    {
+      "word": "lonely",
+      "translations": [
+        "einsam"
+      ],
+      "senses": [
+        "Traurig sein, weil einem Gesellschaft oder enge Freunde fehlen."
+      ],
+      "examples": [
+        "In meinem ersten Winter fern von zu Hause fühlte ich mich einsam.",
+        "Kann man sich in einem Raum voller Menschen einsam fühlen?"
+      ]
+    },
+    {
+      "word": "grateful",
+      "translations": [
+        "dankbar"
+      ],
+      "senses": [
+        "Sich freuen und dankbar sein, weil jemand freundlich war oder einem geholfen hat."
+      ],
+      "examples": [
+        "Ich bin dir dankbar, dass du mir zugehört hast, ohne mich zu verurteilen.",
+        "Wir waren dankbar für ein bisschen Ruhe zu zweit."
+      ]
+    },
+    {
+      "word": "anxious",
+      "translations": [
+        "besorgt",
+        "ängstlich",
+        "unruhig"
+      ],
+      "senses": [
+        "Sich Sorgen machen und sich deshalb kaum entspannen können."
+      ],
+      "examples": [
+        "Ich werde unruhig, wenn sich Pläne in letzter Minute ändern.",
+        "Je länger wir warteten, desto unruhiger wurde sie."
+      ]
+    },
+    {
+      "word": "frustrated",
+      "translations": [
+        "frustriert",
+        "entnervt"
+      ],
+      "senses": [
+        "Sich ärgern, weil man etwas nicht schafft oder nicht weiterkommt."
+      ],
+      "examples": [
+        "Sie war frustriert, weil die App ständig hängen blieb.",
+        "Es frustriert mich, dass ich mich immer noch nicht klar ausdrücken kann."
+      ]
+    },
+    {
+      "word": "excited",
+      "translations": [
+        "voller Vorfreude",
+        "aufgeregt"
+      ],
+      "senses": [
+        "Sich sehr über etwas freuen und es kaum erwarten können."
+      ],
+      "examples": [
+        "Die Kinder freuen sich schon sehr darauf, ihre Cousins und Cousinen wiederzusehen.",
+        "Am Abend davor war ich zu aufgeregt, um zu schlafen."
+      ]
+    },
+    {
+      "word": "calm",
+      "translations": [
+        "ruhig",
+        "gelassen"
+      ],
+      "senses": [
+        "Sich entspannt fühlen und auch bei Schwierigkeiten klar denken können."
+      ],
+      "examples": [
+        "Wie bist du bei dem Streit so ruhig geblieben?",
+        "Seit wir darüber geredet haben, bin ich ruhiger."
+      ]
+    },
+    {
+      "word": "shy",
+      "translations": [
+        "schüchtern",
+        "zurückhaltend"
+      ],
+      "senses": [
+        "Sich nicht recht trauen, mit anderen zu sprechen, besonders mit fremden Leuten."
+      ],
+      "examples": [
+        "Ich war zu schüchtern, um mich vorzustellen.",
+        "Am Anfang ist sie schüchtern, aber bald fängt sie an zu plaudern."
+      ]
+    },
+    {
+      "word": "cheerful",
+      "translations": [
+        "fröhlich",
+        "gut gelaunt"
+      ],
+      "senses": [
+        "So gut gelaunt sein, dass man es am Gesicht, an der Stimme oder am Verhalten merkt."
+      ],
+      "examples": [
+        "Du klingst fröhlich dafür, dass du kaum geschlafen hast.",
+        "Sie winkte uns fröhlich vom Fenster aus zu."
+      ]
+    },
+    {
+      "word": "friendly",
+      "translations": [
+        "freundlich",
+        "aufgeschlossen"
+      ],
+      "senses": [
+        "Anderen Menschen nett begegnen und ihnen das Gefühl geben, willkommen zu sein."
+      ],
+      "examples": [
+        "Die neuen Nachbarn wirken richtig freundlich.",
+        "Ein freundliches Lächeln hat mich vor dem Vorstellungsgespräch beruhigt."
+      ]
+    },
+    {
+      "word": "self-confident",
+      "translations": [
+        "selbstbewusst",
+        "selbstsicher"
+      ],
+      "senses": [
+        "Den eigenen Fähigkeiten und dem eigenen Urteil vertrauen."
+      ],
+      "examples": [
+        "Sie klingt viel selbstbewusster als letztes Jahr.",
+        "Er ist selbstbewusst genug, um zuzugeben, wenn er sich irrt."
+      ]
+    },
+    {
+      "word": "stubborn",
+      "translations": [
+        "stur",
+        "eigensinnig"
+      ],
+      "senses": [
+        "Bei seiner Meinung bleiben und nicht auf den Rat anderer hören wollen."
+      ],
+      "examples": [
+        "Er ist zu stur, um nach dem Weg zu fragen.",
+        "Ich kann ziemlich stur sein, wenn mir jemand sagt, was ich tun soll."
+      ]
+    },
+    {
+      "word": "generous",
+      "translations": [
+        "großzügig"
+      ],
+      "senses": [
+        "Sein Geld, seine Zeit oder seine Sachen gern mit anderen teilen."
+      ],
+      "examples": [
+        "Sie nimmt sich viel Zeit, wenn Freunde Hilfe brauchen.",
+        "Es war großzügig von ihnen, das Mittagessen für alle zu bezahlen."
+      ]
+    },
+    {
+      "word": "overwhelmed",
+      "translations": [
+        "überfordert",
+        "überwältigt"
+      ],
+      "senses": [
+        "Das Gefühl haben, dass einem alles zu viel wird und man es nicht mehr bewältigen kann.",
+        "Etwas so stark empfinden, dass man kaum weiß, wie man reagieren soll."
+      ],
+      "examples": [
+        "Bei all den Dingen, die sie erledigen musste, fühlte sie sich überfordert.",
+        "Nach dem Brand war ich von ihrer Freundlichkeit überwältigt."
+      ]
+    },
+    {
+      "word": "in a good mood",
+      "translations": [
+        "gut gelaunt"
+      ],
+      "senses": [
+        "Sich freuen und deshalb wahrscheinlich gelassen oder freundlich reagieren."
+      ],
+      "examples": [
+        "Für einen Montagmorgen bist du aber gut gelaunt.",
+        "Eine Tasse Tee mit meinen Nachbarn macht mir gute Laune."
+      ]
+    },
+    {
+      "word": "cheer up",
+      "translations": [
+        "wieder fröhlich werden",
+        "aufmuntern"
+      ],
+      "senses": [
+        "Wieder bessere Laune bekommen oder jemandem dabei helfen."
+      ],
+      "examples": [
+        "Ich dachte, ein bisschen frische Luft würde dich aufmuntern.",
+        "Er brachte seiner Schwester Blumen mit, um sie aufzuheitern."
+      ]
+    },
+    {
+      "word": "confused",
+      "translations": [
+        "verwirrt",
+        "ratlos"
+      ],
+      "senses": [
+        "Nicht wissen, was man denken oder tun soll, weil man etwas nicht versteht."
+      ],
+      "examples": [
+        "Ihr plötzlicher Stimmungswechsel hat mich verwirrt.",
+        "Er sah ganz verwirrt aus, als alle lachten."
+      ]
+    },
+    {
+      "word": "stressed",
+      "translations": [
+        "gestresst",
+        "angespannt"
+      ],
+      "senses": [
+        "Besorgt und angespannt sein, weil man zu viel zu bewältigen hat."
+      ],
+      "examples": [
+        "Seit meine Arbeitszeit gekürzt wurde, macht mir das Geld Stress.",
+        "Wenn ich gestresst bin, finde ich schon kleine Entscheidungen anstrengend."
+      ]
+    },
+    {
+      "word": "thrilled",
+      "translations": [
+        "begeistert",
+        "hin und weg"
+      ],
+      "senses": [
+        "Sich riesig über etwas freuen."
+      ],
+      "examples": [
+        "Wir haben uns riesig gefreut, als du gesagt hast, dass du kommen kannst.",
+        "Sie war von der Überraschungsparty begeistert."
+      ]
+    },
+    {
+      "word": "gloomy",
+      "translations": [
+        "niedergeschlagen",
+        "trübsinnig"
+      ],
+      "senses": [
+        "Traurig sein und kaum etwas Gutes erwarten."
+      ],
+      "examples": [
+        "Er wird trübsinnig, wenn er zu lange drinnen bleibt.",
+        "Sie klang wenig zuversichtlich, dass sie die Stelle bekommen würde."
+      ]
+    },
+    {
+      "word": "moody",
+      "translations": [
+        "launisch",
+        "mürrisch"
+      ],
+      "senses": [
+        "Oft plötzlich die Stimmung wechseln und dabei besonders leicht still oder missmutig werden."
+      ],
+      "examples": [
+        "Ich werde launisch, wenn ich zu wenig gegessen habe.",
+        "Er war den ganzen Nachmittag mürrisch und sagte kaum ein Wort."
+      ]
+    },
+    {
+      "word": "outgoing",
+      "translations": [
+        "aufgeschlossen",
+        "kontaktfreudig"
+      ],
+      "senses": [
+        "Freundlich auf neue Leute zugehen und leicht ein Gespräch anfangen können."
+      ],
+      "examples": [
+        "Mein Bruder ist kontaktfreudig und findet überall Freunde.",
+        "In kleinen Gruppen gehe ich leichter auf andere zu."
+      ]
+    },
+    {
+      "word": "sociable",
+      "translations": [
+        "gesellig"
+      ],
+      "senses": [
+        "Gern mit anderen zusammen sein und sich unterhalten."
+      ],
+      "examples": [
+        "Unsere Nachbarn sind gesellig und laden oft Leute ein.",
+        "Nach einer langen Schicht ist mir nicht nach Gesellschaft."
+      ]
+    },
+    {
+      "word": "thoughtful",
+      "translations": [
+        "aufmerksam",
+        "fürsorglich"
+      ],
+      "senses": [
+        "Merken lassen, dass man sich Gedanken darüber gemacht hat, was jemand brauchen oder mögen könnte."
+      ],
+      "examples": [
+        "Wie aufmerksam von dir, ihren Lieblingstee mitzubringen.",
+        "Er hinterließ seinem nervösen Kollegen eine liebe Nachricht."
+      ]
+    },
+    {
+      "word": "considerate",
+      "translations": [
+        "rücksichtsvoll",
+        "taktvoll"
+      ],
+      "senses": [
+        "Darauf achten, wie sich das eigene Verhalten auf das Wohlbefinden und die Gefühle anderer auswirkt."
+      ],
+      "examples": [
+        "Unsere Nachbarn über uns achten darauf, nachts leise zu sein.",
+        "Das war nicht besonders rücksichtsvoll von ihm."
+      ]
+    },
+    {
+      "word": "warm-hearted",
+      "translations": [
+        "herzlich",
+        "gutherzig"
+      ],
+      "senses": [
+        "Von Natur aus freundlich sein und sich gern um andere kümmern."
+      ],
+      "examples": [
+        "Sie ist herzlich und sorgt immer dafür, dass sich neue Nachbarn willkommen fühlen.",
+        "Mein Onkel klingt etwas brummig, ist aber eigentlich sehr herzlich."
+      ]
+    },
+    {
+      "word": "selfish",
+      "translations": [
+        "egoistisch",
+        "selbstsüchtig"
+      ],
+      "senses": [
+        "Vor allem an die eigenen Wünsche denken und die Bedürfnisse anderer übergehen."
+      ],
+      "examples": [
+        "Es war egoistisch von mir, dir die ganze Arbeit zu überlassen.",
+        "Er hat mich egoistisch genannt, weil ich das letzte Stück genommen habe."
+      ]
+    },
+    {
+      "word": "sensitive",
+      "translations": [
+        "empfindlich",
+        "verletzlich",
+        "einfühlsam"
+      ],
+      "senses": [
+        "Sich schnell von dem verletzt fühlen, was andere sagen oder tun.",
+        "Schnell merken und verstehen, wie es anderen geht."
+      ],
+      "examples": [
+        "Auf Witze über seinen Akzent reagiert er empfindlich.",
+        "Sie hat ein Gespür dafür, wie sich die anderen in einer Gruppe fühlen."
+      ]
+    },
+    {
+      "word": "honest",
+      "translations": [
+        "ehrlich",
+        "aufrichtig"
+      ],
+      "senses": [
+        "Bereit sein, auch dann die Wahrheit zu sagen, wenn es schwerfällt."
+      ],
+      "examples": [
+        "Sag mir bitte ehrlich, warum du so aufgebracht bist.",
+        "Ich vertraue darauf, dass sie mir ehrlich antwortet."
+      ]
+    },
+    {
+      "word": "dependable",
+      "translations": [
+        "zuverlässig",
+        "verlässlich"
+      ],
+      "senses": [
+        "Jemand, auf den man sich verlassen kann, weil er seine Versprechen hält."
+      ],
+      "examples": [
+        "Er ist zuverlässig und kommt immer, wenn er es versprochen hat.",
+        "Ich hatte noch nie einen zuverlässigeren Freund."
+      ]
+    },
+    {
+      "word": "patient",
+      "translations": [
+        "geduldig"
+      ],
+      "senses": [
+        "Warten oder mit Schwierigkeiten umgehen können, ohne sich zu ärgern."
+      ],
+      "examples": [
+        "Danke, dass du geduldig gewartet hast, bis ich die richtigen Worte gefunden habe.",
+        "Sie bleibt geduldig, wenn sie jemandem etwas zweimal erklären muss."
+      ]
+    },
+    {
+      "word": "impatient",
+      "translations": [
+        "ungeduldig"
+      ],
+      "senses": [
+        "Sich schnell ärgern, wenn man warten muss."
+      ],
+      "examples": [
+        "Ich werde ungeduldig, wenn alle um das Problem herumreden.",
+        "Er seufzte ungeduldig und schaute auf die Uhr."
+      ]
+    },
+    {
+      "word": "rude",
+      "translations": [
+        "unhöflich",
+        "grob"
+      ],
+      "senses": [
+        "So reden oder sich so benehmen, dass es respektlos oder schlecht erzogen wirkt."
+      ],
+      "examples": [
+        "War es unhöflich von mir, ohne Verabschiedung zu gehen?",
+        "Nur weil du müde bist, musst du nicht unhöflich werden."
+      ]
+    },
+    {
+      "word": "polite",
+      "translations": [
+        "höflich"
+      ],
+      "senses": [
+        "Andere mit Respekt behandeln und gute Manieren zeigen."
+      ],
+      "examples": [
+        "Sie blieb höflich, selbst als er laut wurde.",
+        "Ist es höflich zu fragen, warum jemand so aufgewühlt aussieht?"
+      ]
+    },
+    {
+      "word": "bossy",
+      "translations": [
+        "herrisch",
+        "bestimmerisch"
+      ],
+      "senses": [
+        "Anderen oft vorschreiben, was sie tun sollen, obwohl einem das nicht zusteht."
+      ],
+      "examples": [
+        "Wenn wir zusammen kochen, will meine Schwester immer bestimmen.",
+        "Ich möchte helfen, ohne herumzukommandieren."
+      ]
+    },
+    {
+      "word": "curious",
+      "translations": [
+        "neugierig",
+        "wissbegierig"
+      ],
+      "senses": [
+        "Mehr über etwas oder jemanden erfahren wollen."
+      ],
+      "examples": [
+        "Sie wollte wissen, was ihn zum Lachen gebracht hatte.",
+        "Ich wollte schon immer wissen, wie Menschen Freundschaften schließen."
+      ]
+    },
+    {
+      "word": "easy-going",
+      "translations": [
+        "locker",
+        "gelassen",
+        "unkompliziert"
+      ],
+      "senses": [
+        "Meist entspannt sein und sich über kleine Probleme kaum ärgern."
+      ],
+      "examples": [
+        "Mein Mitbewohner sieht das mit dem Besuch ganz locker.",
+        "Sie ist unkompliziert, deshalb stört es sie selten, wenn sich Pläne kurzfristig ändern."
+      ]
+    },
+    {
+      "word": "open-minded",
+      "translations": [
+        "aufgeschlossen",
+        "unvoreingenommen"
+      ],
+      "senses": [
+        "Bereit sein, auch Ideen zu bedenken, die sich von den eigenen unterscheiden."
+      ],
+      "examples": [
+        "Meine Eltern haben erstaunlich offen auf meine Entscheidung reagiert.",
+        "Versuch, offen zu bleiben, wenn jemand etwas anders sieht."
+      ]
+    },
+    {
+      "word": "down-to-earth",
+      "translations": [
+        "bodenständig",
+        "unkompliziert"
+      ],
+      "senses": [
+        "Praktisch denken und zugänglich sein, ohne andere beeindrucken zu wollen."
+      ],
+      "examples": [
+        "Sie ist bodenständig, und man kann gut mit ihr reden.",
+        "Ich mag, wie unkompliziert er auch schwierige Gespräche angeht."
+      ]
+    },
+    {
+      "word": "optimistic",
+      "translations": [
+        "optimistisch",
+        "zuversichtlich"
+      ],
+      "senses": [
+        "Erwarten, dass etwas Gutes passiert oder sich die Lage bessert."
+      ],
+      "examples": [
+        "Ich bin zuversichtlich, dass wir uns wieder verstehen werden.",
+        "Sie bleibt optimistisch, auch wenn es schlecht läuft."
+      ]
+    },
+    {
+      "word": "pessimistic",
+      "translations": [
+        "pessimistisch",
+        "wenig zuversichtlich"
+      ],
+      "senses": [
+        "Erwarten, dass etwas schiefläuft oder Probleme schlimmer werden."
+      ],
+      "examples": [
+        "Versuch, beim Thema Umzug nicht so pessimistisch zu klingen.",
+        "Er glaubt kaum, dass sie sich wieder vertragen."
+      ]
+    },
+    {
+      "word": "anger",
+      "translations": [
+        "Wut",
+        "Zorn"
+      ],
+      "senses": [
+        "Ein starkes Gefühl der Verärgerung, oft weil jemand dich unfair behandelt hat."
+      ],
+      "examples": [
+        "Als sie lachte, konnte er seine Wut kaum verbergen.",
+        "Ich bin spazieren gegangen, bis die Wut verflogen war."
+      ]
+    },
+    {
+      "word": "joy",
+      "translations": [
+        "Freude"
+      ],
+      "senses": [
+        "Ein starkes Gefühl von Glück oder Vergnügen."
+      ],
+      "examples": [
+        "Die Kinder jubelten vor Freude, als es zu schneien begann.",
+        "Ich habe mich sehr gefreut, meinen alten Freund wiederzusehen."
+      ]
+    },
+    {
+      "word": "sadness",
+      "translations": [
+        "Traurigkeit",
+        "Trauer"
+      ],
+      "senses": [
+        "Das Gefühl, das man hat, wenn man unglücklich ist oder jemanden vermisst."
+      ],
+      "examples": [
+        "Beim Abschied klang ihre Stimme traurig.",
+        "Immer wenn ich an seinem Haus vorbeiging, wurde ich wieder traurig."
+      ]
+    },
+    {
+      "word": "worry",
+      "translations": [
+        "Sorge",
+        "Besorgnis"
+      ],
+      "senses": [
+        "Das Gefühl, dass etwas schiefgehen könnte.",
+        "Ein Problem, über das man immer wieder nachdenkt."
+      ],
+      "examples": [
+        "Während ich auf den Anruf wartete, machte ich mir ständig Sorgen.",
+        "Meine größte Sorge ist, wie die Kinder reagieren werden."
+      ]
+    },
+    {
+      "word": "guilt",
+      "translations": [
+        "Schuldgefühl",
+        "schlechtes Gewissen"
+      ],
+      "senses": [
+        "Das unangenehme Gefühl, etwas Falsches getan zu haben."
+      ],
+      "examples": [
+        "Er hatte ein furchtbar schlechtes Gewissen, nachdem er seiner Schwester die Schuld gegeben hatte.",
+        "Ich habe immer noch ein schlechtes Gewissen, weil ich bei ihrer Abschlussfeier gefehlt habe."
+      ]
+    },
+    {
+      "word": "shame",
+      "translations": [
+        "Scham"
+      ],
+      "senses": [
+        "Ein schmerzhaftes Gefühl, weil man findet, dass das eigene Verhalten ein schlechtes Licht auf einen wirft."
+      ],
+      "examples": [
+        "Nachdem er die Wahrheit gesagt hatte, senkte er beschämt den Kopf.",
+        "Als ich ihre Tränen sah, überkam mich tiefe Scham."
+      ]
+    },
+    {
+      "word": "relief",
+      "translations": [
+        "Erleichterung"
+      ],
+      "senses": [
+        "Das gute Gefühl, wenn eine Sorge oder Schwierigkeit vorbei ist."
+      ],
+      "examples": [
+        "Was für eine Erleichterung, dass ihr beide in Sicherheit seid!",
+        "Sie schloss die Augen und seufzte erleichtert."
+      ]
+    },
+    {
+      "word": "gratitude",
+      "translations": [
+        "Dankbarkeit",
+        "Dank"
+      ],
+      "senses": [
+        "Das Gefühl, jemandem für etwas Gutes, das er für dich getan hat, dankbar zu sein."
+      ],
+      "examples": [
+        "Ich habe ihr ein paar Zeilen von Hand geschrieben, um mich bei ihr zu bedanken.",
+        "Er war den Menschen, die ihm geholfen hatten, einfach nur dankbar."
+      ]
+    },
+    {
+      "word": "sympathy",
+      "translations": [
+        "Mitgefühl",
+        "Anteilnahme",
+        "Beileid"
+      ],
+      "senses": [
+        "Mit jemandem mitfühlen, der gerade eine schwere Zeit durchmacht."
+      ],
+      "examples": [
+        "Nach dem Tod ihres Mannes haben ihre Nachbarn ihr Beileid ausgesprochen.",
+        "Ich habe viel Mitgefühl für erschöpfte Eltern mit einem Neugeborenen."
+      ]
+    },
+    {
+      "word": "empathy",
+      "translations": [
+        "Einfühlungsvermögen",
+        "Empathie"
+      ],
+      "senses": [
+        "Die Fähigkeit, sich vorzustellen und zu verstehen, wie sich jemand anderes fühlt."
+      ],
+      "examples": [
+        "Als ich ihr erzählte, warum ich gegangen war, zeigte sie viel Einfühlungsvermögen.",
+        "Wer zuhört und andere ausreden lässt, zeigt damit Einfühlungsvermögen."
+      ]
+    },
+    {
+      "word": "envy",
+      "translations": [
+        "Neid"
+      ],
+      "senses": [
+        "Das Gefühl, etwas haben zu wollen, das jemand anderes hat."
+      ],
+      "examples": [
+        "Als er ins Ausland zog, war ich ein bisschen neidisch.",
+        "Bei der Nachricht lächelte sie, obwohl sie ein bisschen neidisch war."
+      ]
+    },
+    {
+      "word": "resentment",
+      "translations": [
+        "Groll",
+        "Verbitterung"
+      ],
+      "senses": [
+        "Anhaltender Ärger, weil man sich unfair behandelt fühlt."
+      ],
+      "examples": [
+        "Jedes Mal, wenn seine Mühe unbemerkt blieb, wuchs sein Groll.",
+        "Noch Jahre später hegte sie Groll gegen ihren früheren Chef."
+      ]
+    },
+    {
+      "word": "irritation",
+      "translations": [
+        "Verärgerung",
+        "Gereiztheit"
+      ],
+      "senses": [
+        "Das Gefühl, leicht wütend zu sein, weil einen etwas stört."
+      ],
+      "examples": [
+        "Ich konnte den Ärger in ihrer Stimme hören.",
+        "Als das Telefon wieder klingelte, verdrehte er genervt die Augen."
+      ]
+    },
+    {
+      "word": "affection",
+      "translations": [
+        "Zuneigung",
+        "Verbundenheit"
+      ],
+      "senses": [
+        "Ein warmes Gefühl für jemanden, den man mag und der einem wichtig ist."
+      ],
+      "examples": [
+        "Sie zeigt ihre Zuneigung, indem sie für andere kocht.",
+        "Er sprach voller Zuneigung von seinem Großvater."
+      ]
+    },
+    {
+      "word": "admiration",
+      "translations": [
+        "Bewunderung",
+        "Anerkennung"
+      ],
+      "senses": [
+        "Das Gefühl von Respekt und Freude darüber, dass jemand etwas besonders gut macht."
+      ],
+      "examples": [
+        "Ich bewundere ihren Mut sehr.",
+        "Alle bewunderten ihn dafür, wie geduldig er mit den Kindern war."
+      ]
+    },
+    {
+      "word": "disgust",
+      "translations": [
+        "Ekel",
+        "Abscheu"
+      ],
+      "senses": [
+        "Ein starkes Gefühl der Ablehnung, weil etwas unangenehm oder grausam ist."
+      ],
+      "examples": [
+        "Sie wandte sich angewidert ab, als er sich über den Kellner lustig machte.",
+        "Sein angewiderter Blick machte deutlich, dass er genug hatte."
+      ]
+    },
+    {
+      "word": "contentment",
+      "translations": [
+        "Zufriedenheit",
+        "innere Ruhe"
+      ],
+      "senses": [
+        "Ein stilles Gefühl von Glück, weil man damit zufrieden ist, wie die Dinge sind."
+      ],
+      "examples": [
+        "Nach dem Abendessen fühlte sie sich ganz ruhig und zufrieden.",
+        "Er seufzte zufrieden und ließ sich aufs Sofa sinken."
+      ]
+    },
+    {
+      "word": "regret",
+      "translations": [
+        "Bedauern",
+        "Reue"
+      ],
+      "senses": [
+        "Das traurige Gefühl, etwas falsch gemacht oder eine Gelegenheit verpasst zu haben."
+      ],
+      "examples": [
+        "Am meisten bedauere ich, dass ich mich nie bei ihr bedankt habe.",
+        "Er sprach voller Bedauern darüber, wie ihre Freundschaft geendet hatte."
+      ]
+    },
+    {
+      "word": "resent",
+      "translations": [
+        "übel nehmen",
+        "sich über etwas empören"
+      ],
+      "senses": [
+        "Sich über etwas ärgern, weil es einem unfair vorkommt."
+      ],
+      "examples": [
+        "Es ärgert mich, dass ich mich entschuldigen soll, obwohl ich nichts falsch gemacht habe.",
+        "Sie nimmt es ihrem Bruder übel, dass er für sie spricht."
+      ]
+    },
+    {
+      "word": "admire",
+      "translations": [
+        "bewundern",
+        "hochschätzen"
+      ],
+      "senses": [
+        "Jemanden für seine Fähigkeiten oder sein Verhalten respektieren."
+      ],
+      "examples": [
+        "Ich bewundere, wie ruhig du bei dem Streit geblieben bist.",
+        "Ich habe immer bewundert, dass sie ihre Fehler zugeben kann."
+      ]
+    },
+    {
+      "word": "dread",
+      "translations": [
+        "sich vor etwas fürchten",
+        "Angst vor etwas haben"
+      ],
+      "senses": [
+        "Große Angst vor etwas haben, das noch bevorsteht."
+      ],
+      "examples": [
+        "Mir graut davor, ihm zu sagen, dass wir wegziehen.",
+        "Ihr graute davor, auf der Hochzeit ihren früheren Chef zu sehen."
+      ]
+    },
+    {
+      "word": "panic",
+      "translations": [
+        "in Panik geraten",
+        "panisch werden"
+      ],
+      "senses": [
+        "So plötzlich Angst bekommen, dass man kaum noch klar denken kann."
+      ],
+      "examples": [
+        "Ich gerate schnell in Panik, wenn ich niemanden erreichen kann.",
+        "Er geriet in Panik, als er merkte, dass er ihre Adresse vergessen hatte."
+      ]
+    },
+    {
+      "word": "blush",
+      "translations": [
+        "rot werden",
+        "erröten"
+      ],
+      "senses": [
+        "Aus Schüchternheit oder Verlegenheit im Gesicht rot werden."
+      ],
+      "examples": [
+        "Ich werde immer rot, wenn mir jemand ein Kompliment macht.",
+        "Sie wurde rot, als er ihr erstes Date erwähnte."
+      ]
+    },
+    {
+      "word": "sigh",
+      "translations": [
+        "seufzen"
+      ],
+      "senses": [
+        "Langsam und hörbar ausatmen, oft aus einem starken Gefühl heraus."
+      ],
+      "examples": [
+        "Ich hörte ihn seufzen, als ich den Streit zur Sprache brachte.",
+        "Sie seufzte erleichtert, als sie sich endlich einig waren."
+      ]
+    },
+    {
+      "word": "frown",
+      "translations": [
+        "die Stirn runzeln",
+        "die Augenbrauen zusammenziehen"
+      ],
+      "senses": [
+        "Die Augenbrauen zusammenziehen, weil man besorgt, ratlos oder unzufrieden ist."
+      ],
+      "examples": [
+        "Runzle nicht gleich die Stirn, wenn dir ein Fehler passiert.",
+        "Er runzelte die Stirn, als sie nichts erklären wollte."
+      ]
+    },
+    {
+      "word": "calm down",
+      "translations": [
+        "sich beruhigen",
+        "jemanden beruhigen"
+      ],
+      "senses": [
+        "Weniger wütend oder besorgt werden oder jemandem dabei helfen."
+      ],
+      "examples": [
+        "Ich brauche eine Minute, um mich zu beruhigen, bevor wir reden.",
+        "Ein paar langsame Atemzüge könnten dir helfen, dich zu beruhigen."
+      ]
+    },
+    {
+      "word": "lose your temper",
+      "translations": [
+        "die Beherrschung verlieren",
+        "aus der Haut fahren"
+      ],
+      "senses": [
+        "So wütend werden, dass man seine Reaktion nicht mehr im Griff hat."
+      ],
+      "examples": [
+        "Wer erschöpft ist, verliert leicht die Beherrschung.",
+        "Verlierst du bei den Kindern manchmal die Beherrschung?"
+      ]
+    },
+    {
+      "word": "take it personally",
+      "translations": [
+        "es persönlich nehmen",
+        "es als persönlichen Angriff auffassen"
+      ],
+      "senses": [
+        "Sich verletzt fühlen, weil man glaubt, dass eine Bemerkung oder Handlung gegen einen selbst gerichtet war."
+      ],
+      "examples": [
+        "Versuch, es nicht persönlich zu nehmen, wenn sie etwas Abstand braucht.",
+        "Würdest du es persönlich nehmen, wenn niemand lacht?"
+      ]
+    },
+    {
+      "word": "get on your nerves",
+      "translations": [
+        "auf die Nerven gehen",
+        "nerven"
+      ],
+      "senses": [
+        "Jemanden ärgern, besonders indem man immer wieder dasselbe tut."
+      ],
+      "examples": [
+        "Geht dir sein ständiges Pfeifen auf die Nerven?",
+        "Wenn du müde bist, können dir Kleinigkeiten auf die Nerven gehen."
+      ]
+    },
+    {
+      "word": "feel left out",
+      "translations": [
+        "sich ausgeschlossen fühlen",
+        "sich übergangen fühlen"
+      ],
+      "senses": [
+        "Traurig sein, weil andere etwas unternehmen, ohne einen einzubeziehen."
+      ],
+      "examples": [
+        "Ich fühle mich ausgeschlossen, wenn sie ohne mich Pläne machen.",
+        "Wir haben unsere Stühle so gerückt, dass sich niemand ausgeschlossen fühlt."
+      ]
+    },
+    {
+      "word": "be hard on yourself",
+      "translations": [
+        "streng mit sich sein",
+        "sich Vorwürfe machen"
+      ],
+      "senses": [
+        "Das eigene Verhalten allzu streng beurteilen."
+      ],
+      "examples": [
+        "Sei nicht so streng mit dir, nur weil ein Gespräch unangenehm gelaufen ist.",
+        "Du musst dir nicht jedes Mal solche Vorwürfe machen."
+      ]
+    },
+    {
+      "word": "temper",
+      "translations": [
+        "Jähzorn",
+        "Hitzigkeit"
+      ],
+      "senses": [
+        "Die Neigung, schnell oder plötzlich wütend zu werden."
+      ],
+      "examples": [
+        "Mein Vater braust schnell auf, ist aber nicht lange nachtragend.",
+        "Sie hat gelernt, auch im Streit die Beherrschung zu behalten."
+      ]
+    },
+    {
+      "word": "mood swing",
+      "translations": [
+        "Stimmungsschwankung"
+      ],
+      "senses": [
+        "Ein plötzlicher Stimmungswechsel ohne erkennbaren Grund."
+      ],
+      "examples": [
+        "Bei seinen Stimmungsschwankungen kommt man manchmal kaum mit.",
+        "Sie merkte, dass ihre Stimmung häufiger umschlug, wenn sie übermüdet war."
+      ]
+    },
+    {
+      "word": "homesick",
+      "translations": [
+        "voller Heimweh"
+      ],
+      "senses": [
+        "Traurig sein, weil man von zu Hause weg ist und es vermisst."
+      ],
+      "examples": [
+        "Sobald meine Eltern wegfuhren, hatte ich Heimweh.",
+        "Vertraute Stimmen zu hören hat mein Heimweh gelindert."
+      ]
+    },
+    {
+      "word": "insecure",
+      "translations": [
+        "unsicher",
+        "verunsichert"
+      ],
+      "senses": [
+        "Angst haben, nicht gut genug zu sein oder von anderen nicht gemocht zu werden."
+      ],
+      "examples": [
+        "Er wird unsicher, wenn er mit Leuten zusammen ist, die er beeindrucken will.",
+        "Ich war unsicher, ob ich meinen Freunden zeigen sollte, was ich geschrieben hatte."
+      ]
+    },
+    {
+      "word": "awkward",
+      "translations": [
+        "unangenehm",
+        "verlegen",
+        "unbeholfen"
+      ],
+      "senses": [
+        "Ein ungutes Gefühl auslösen, weil man nicht weiß, wie man sich verhalten soll.",
+        "Sich unter anderen Menschen unwohl fühlen und nicht wissen, wie man sich verhalten soll."
+      ],
+      "examples": [
+        "Auf seinen Witz folgte ein betretenes Schweigen.",
+        "Es war mir unangenehm, ein so teures Geschenk anzunehmen."
+      ]
+    },
+    {
+      "word": "composed",
+      "translations": [
+        "gefasst",
+        "beherrscht"
+      ],
+      "senses": [
+        "Seine Gefühle im Griff haben, besonders in einer schwierigen Lage."
+      ],
+      "examples": [
+        "Sie blieb gefasst, während alle anderen schrien.",
+        "Er klang gefasst, aber seine Hände zitterten."
+      ]
+    },
+    {
+      "word": "uneasy",
+      "translations": [
+        "beunruhigt",
+        "unbehaglich"
+      ],
+      "senses": [
+        "Sich etwas sorgen, weil einem etwas nicht richtig vorkommt."
+      ],
+      "examples": [
+        "Seine plötzliche Höflichkeit machte mich unruhig.",
+        "Ihr war unwohl bei dem Gedanken, einfach wortlos zu gehen."
+      ]
+    },
+    {
+      "word": "restless",
+      "translations": [
+        "unruhig",
+        "zappelig"
+      ],
+      "senses": [
+        "Vor Langeweile oder Sorge nicht still sitzen oder sich entspannen können."
+      ],
+      "examples": [
+        "Ich war unruhig und stand immer wieder auf.",
+        "Die Kinder wurden unruhig, während die Erwachsenen weiterredeten."
+      ]
+    },
+    {
+      "word": "irritable",
+      "translations": [
+        "reizbar",
+        "leicht gereizt"
+      ],
+      "senses": [
+        "Sich schnell ärgern, auch über Dinge, die einen sonst nicht stören würden."
+      ],
+      "examples": [
+        "Ich bin die ganze Woche schon gereizt, weil ich schlecht schlafe.",
+        "Wenn es zu Hause zu laut ist, wird sie gereizt."
+      ]
+    },
+    {
+      "word": "tense",
+      "translations": [
+        "angespannt",
+        "nervös"
+      ],
+      "senses": [
+        "Sich nicht entspannen können, weil man sich Sorgen über das macht, was passieren könnte."
+      ],
+      "examples": [
+        "Ich war schon angespannt, bevor das Gespräch überhaupt begann.",
+        "Er wirkte angespannt, bis wir ihm sagten, dass niemand wütend war."
+      ]
+    },
+    {
+      "word": "delighted",
+      "translations": [
+        "hoch erfreut",
+        "begeistert"
+      ],
+      "senses": [
+        "Sich sehr über etwas freuen, das passiert ist oder einem angeboten wurde."
+      ],
+      "examples": [
+        "Sie hat sich sehr gefreut, von ihrem früheren Nachbarn zu hören.",
+        "Ich freue mich riesig, dass du an unseren Jahrestag gedacht hast."
+      ]
+    },
+    {
+      "word": "miserable",
+      "translations": [
+        "todunglücklich",
+        "elend"
+      ],
+      "senses": [
+        "Eine Zeit lang sehr unglücklich sein."
+      ],
+      "examples": [
+        "Nach dem Streit mit meiner besten Freundin ging es mir richtig miserabel.",
+        "Er sah todunglücklich aus, als er beim Mittagessen allein dasaß."
+      ]
+    },
+    {
+      "word": "heartbroken",
+      "translations": [
+        "untröstlich",
+        "tieftraurig"
+      ],
+      "senses": [
+        "Sehr traurig sein, weil man jemanden oder etwas verloren hat, das man geliebt hat."
+      ],
+      "examples": [
+        "Nach der Trennung war sie untröstlich.",
+        "Wir waren untröstlich, als unser alter Hund gestorben ist."
+      ]
+    },
+    {
+      "word": "devastated",
+      "translations": [
+        "am Boden zerstört",
+        "zutiefst erschüttert"
+      ],
+      "senses": [
+        "Von einer schlechten Nachricht so getroffen sein, dass man sie kaum fassen kann."
+      ],
+      "examples": [
+        "Er war am Boden zerstört, als die Familie ihr Zuhause verlor.",
+        "Nachdem sie die Nachricht gelesen hatte, wirkte sie völlig erschüttert."
+      ]
+    },
+    {
+      "word": "indifferent",
+      "translations": [
+        "gleichgültig",
+        "teilnahmslos"
+      ],
+      "senses": [
+        "Sich für etwas kaum interessieren und sich aus dem Ergebnis wenig machen."
+      ],
+      "examples": [
+        "Es schien ihr gleichgültig zu sein, ob wir blieben oder gingen.",
+        "Ich war überrascht, wie gleichgültig er klang."
+      ]
+    },
+    {
+      "word": "defensive",
+      "translations": [
+        "schnell in die Defensive gehen",
+        "sich schnell rechtfertigen"
+      ],
+      "senses": [
+        "Sich schnell verteidigen, sobald man sich kritisiert fühlt."
+      ],
+      "examples": [
+        "Wenn jemand meine Entscheidungen infrage stellt, gehe ich schnell in die Defensive.",
+        "Er klang, als müsste er sich verteidigen, obwohl ihm niemand einen Vorwurf gemacht hatte."
+      ]
+    },
+    {
+      "word": "tactful",
+      "translations": [
+        "taktvoll",
+        "feinfühlig"
+      ],
+      "senses": [
+        "Seine Worte vorsichtig wählen, damit sich niemand verletzt fühlt."
+      ],
+      "examples": [
+        "Wie kann ich taktvoll sagen, dass ich etwas Abstand brauche?",
+        "Sie hat meinen Fehler sehr taktvoll angesprochen."
+      ]
+    },
+    {
+      "word": "reserved",
+      "translations": [
+        "zurückhaltend",
+        "verschlossen"
+      ],
+      "senses": [
+        "Seine Gefühle ungern zeigen oder darüber sprechen."
+      ],
+      "examples": [
+        "Bei Leuten, die sie kaum kennt, ist sie zurückhaltend.",
+        "Beim Abendessen hielt er sich zurück und ließ die anderen reden."
+      ]
+    },
+    {
+      "word": "resilient",
+      "translations": [
+        "widerstandsfähig",
+        "belastbar"
+      ],
+      "senses": [
+        "Sich nach Schwierigkeiten oder Veränderungen seelisch wieder erholen können."
+      ],
+      "examples": [
+        "Wenn ihre Pläne scheitern, fängt sie sich erstaunlich schnell wieder.",
+        "Freunde in der Nähe zu haben half ihm, besser mit Rückschlägen umzugehen."
+      ]
+    }
+  ]
+}

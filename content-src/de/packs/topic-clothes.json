@@ -1,0 +1,1391 @@
+{
+  "pack": "topic-clothes",
+  "lang": "de",
+  "title": "Kleidung und Aussehen",
+  "description": "Kleidung, Schuhe, Stoffe, Stil, Frisuren und Aussehen",
+  "words": [
+    {
+      "word": "outfit",
+      "translations": [
+        "Outfit",
+        "Kleiderkombination"
+      ],
+      "senses": [
+        "Mehrere Kleidungsstücke, die man zusammen trägt."
+      ],
+      "examples": [
+        "Ich brauche ein Outfit für die Hochzeit meines Cousins.",
+        "Mit diesen Stiefeln sieht das ganze Outfit weniger förmlich aus."
+      ]
+    },
+    {
+      "word": "jeans",
+      "translations": [
+        "Jeans",
+        "Jeanshose"
+      ],
+      "senses": [
+        "Eine Hose aus festem Baumwollstoff, der Denim heißt."
+      ],
+      "examples": [
+        "Diese Jeans ist am Bund etwas eng.",
+        "Zur Arbeit trägt er schwarze Jeans und ein weißes Hemd."
+      ]
+    },
+    {
+      "word": "trousers",
+      "translations": [
+        "Hose"
+      ],
+      "senses": [
+        "Ein Kleidungsstück, das bis zur Taille reicht und jedes Bein einzeln bedeckt."
+      ],
+      "examples": [
+        "Meine neue Hose muss um zwei Zentimeter gekürzt werden.",
+        "Häng deine Hose auf, bevor sie knittert."
+      ]
+    },
+    {
+      "word": "jumper",
+      "translations": [
+        "Pullover",
+        "Pulli"
+      ],
+      "senses": [
+        "Ein warmes gestricktes Oberteil, das man über den Kopf zieht."
+      ],
+      "examples": [
+        "Nimm einen Pullover mit, falls es heute Abend kalt wird.",
+        "Auf ihrem Pullover ist eine Reihe gelber Sterne."
+      ]
+    },
+    {
+      "word": "hoodie",
+      "translations": [
+        "Kapuzenpullover",
+        "Hoodie"
+      ],
+      "senses": [
+        "Ein weiches, warmes Oberteil mit einer Kapuze."
+      ],
+      "examples": [
+        "Sie trug einen Hoodie unter ihrer Lederjacke.",
+        "Mein grauer Kapuzenpullover hat vorn eine große Tasche."
+      ]
+    },
+    {
+      "word": "blouse",
+      "translations": [
+        "Bluse"
+      ],
+      "senses": [
+        "Ein leichtes hemdartiges Oberteil, das meist Frauen tragen."
+      ],
+      "examples": [
+        "Eine weiße Bluse würde gut zu dem grünen Rock passen.",
+        "Vorn auf meiner Bluse ist ein Kaffeefleck."
+      ]
+    },
+    {
+      "word": "cardigan",
+      "translations": [
+        "Strickjacke",
+        "Cardigan"
+      ],
+      "senses": [
+        "Ein gestricktes Oberteil, das sich vorn öffnen lässt."
+      ],
+      "examples": [
+        "Für diese Jahreszeit reicht eine dünne Strickjacke.",
+        "Meine Oma trägt zu Hause ihre blaue Strickjacke."
+      ]
+    },
+    {
+      "word": "sweatshirt",
+      "translations": [
+        "Sweatshirt",
+        "Sweater"
+      ],
+      "senses": [
+        "Ein dickes, weiches Oberteil mit langen Ärmeln, das man oft zu Sportkleidung trägt."
+      ],
+      "examples": [
+        "Vor dem Gassigehen zog ich schnell ein Sweatshirt an.",
+        "Das alte Sweatshirt ist innen immer noch weich."
+      ]
+    },
+    {
+      "word": "suit",
+      "translations": [
+        "Anzug",
+        "Kostüm"
+      ],
+      "senses": [
+        "Eine Jacke mit dazu passender Hose oder passendem Rock aus demselben Stoff."
+      ],
+      "examples": [
+        "Er trug beim Vorstellungsgespräch einen dunklen Anzug.",
+        "Ich hätte gern einen Anzug, den ich im Sommer tragen kann."
+      ]
+    },
+    {
+      "word": "jacket",
+      "translations": [
+        "Jacke",
+        "Sakko",
+        "Anzugjacke"
+      ],
+      "senses": [
+        "Ein kurzes Kleidungsstück, das man über einem Hemd oder einem anderen Oberteil trägt."
+      ],
+      "examples": [
+        "Ich habe eine Jeansjacke mit tiefen Innentaschen gekauft.",
+        "Du kannst das Sakko mit einer schlichten schwarzen Hose tragen."
+      ]
+    },
+    {
+      "word": "coat",
+      "translations": [
+        "Mantel"
+      ],
+      "senses": [
+        "Ein Kleidungsstück mit Ärmeln, das man draußen trägt, um warm oder trocken zu bleiben."
+      ],
+      "examples": [
+        "Häng deinen Mantel an den Haken neben der Tür.",
+        "Dieser Mantel hält auch bei Schnee warm."
+      ]
+    },
+    {
+      "word": "shorts",
+      "translations": [
+        "kurze Hose",
+        "Shorts"
+      ],
+      "senses": [
+        "Eine Hose, deren Beine am Knie oder darüber enden."
+      ],
+      "examples": [
+        "Bei Hitze darf das Personal im Café kurze Hosen tragen.",
+        "Meine Radhose trocknet in ein bis zwei Stunden."
+      ]
+    },
+    {
+      "word": "skirt",
+      "translations": [
+        "Rock"
+      ],
+      "senses": [
+        "Ein Kleidungsstück, das ab der Taille locker um beide Beine herabhängt."
+      ],
+      "examples": [
+        "Sie kombinierte einen langen Rock mit alten weißen Turnschuhen.",
+        "Der Wind wehte meinen Rock immer wieder hoch."
+      ]
+    },
+    {
+      "word": "trainer",
+      "translations": [
+        "Turnschuh",
+        "Sportschuh",
+        "Sneaker"
+      ],
+      "senses": [
+        "Ein bequemer Schuh für den Sport oder den Alltag."
+      ],
+      "examples": [
+        "Für die Sporthalle brauchst du saubere Turnschuhe.",
+        "Nach dem Spaziergang waren meine weißen Turnschuhe voller Schlamm."
+      ]
+    },
+    {
+      "word": "boot",
+      "translations": [
+        "Stiefel",
+        "Stiefelette"
+      ],
+      "senses": [
+        "Ein Schuh, der den Fuß bedeckt und bis zum Knöchel oder höher reicht."
+      ],
+      "examples": [
+        "In meinen Stiefeln blieben meine Füße den ganzen Nachmittag trocken.",
+        "Sie steckte die Hosenbeine in ihre hohen Lederstiefel."
+      ]
+    },
+    {
+      "word": "sandal",
+      "translations": [
+        "Sandale",
+        "Sandalette"
+      ],
+      "senses": [
+        "Ein offener Schuh, der von Riemen am Fuß gehalten wird."
+      ],
+      "examples": [
+        "Die Riemen dieser Sandalen scheuern an den Zehen.",
+        "Er packte Sandalen für den Strand und Schuhe fürs Abendessen ein."
+      ]
+    },
+    {
+      "word": "slipper",
+      "translations": [
+        "Hausschuh",
+        "Pantoffel"
+      ],
+      "senses": [
+        "Ein weicher Schuh, den man normalerweise zu Hause trägt."
+      ],
+      "examples": [
+        "Meine Hausschuhe stehen neben dem Bett.",
+        "Ihre Wollpantoffeln halten ihre Füße auf den Fliesen warm."
+      ]
+    },
+    {
+      "word": "scarf",
+      "translations": [
+        "Schal",
+        "Tuch"
+      ],
+      "senses": [
+        "Ein Stück Stoff, das man um den Hals oder auf dem Kopf trägt."
+      ],
+      "examples": [
+        "Wickel dir den Schal um den Hals, bevor wir rausgehen.",
+        "Ein Seidentuch bringt Farbe in ihren schwarzen Mantel."
+      ]
+    },
+    {
+      "word": "glove",
+      "translations": [
+        "Handschuh",
+        "Fingerhandschuh"
+      ],
+      "senses": [
+        "Ein Kleidungsstück für die Hand mit einem eigenen Teil für jeden Finger."
+      ],
+      "examples": [
+        "Ich zog die Handschuhe aus, um die Tür aufzuschließen.",
+        "Kannst du mit den Handschuhen dein Handy bedienen?"
+      ]
+    },
+    {
+      "word": "sock",
+      "translations": [
+        "Socke",
+        "Strumpf"
+      ],
+      "senses": [
+        "Ein weiches Kleidungsstück, das den Fuß und manchmal den Unterschenkel bedeckt."
+      ],
+      "examples": [
+        "Trag dicke Socken, bis die Stiefel weicher geworden sind.",
+        "Diese gestreiften Socken reichen mir kaum bis zu den Knöcheln."
+      ]
+    },
+    {
+      "word": "belt",
+      "translations": [
+        "Gürtel"
+      ],
+      "senses": [
+        "Ein langer, schmaler Streifen, den man um die Taille trägt, oft damit die Hose nicht rutscht."
+      ],
+      "examples": [
+        "Ohne Gürtel rutscht mir die Hose ständig runter.",
+        "Sie band einen Stoffgürtel um ihren Mantel."
+      ]
+    },
+    {
+      "word": "tie",
+      "translations": [
+        "Krawatte",
+        "Schlips"
+      ],
+      "senses": [
+        "Ein langes Stück Stoff, das man unter dem Hemdkragen um den Hals knotet."
+      ],
+      "examples": [
+        "Sobald die Besprechung vorbei war, lockerte er seine Krawatte.",
+        "Brauche ich zu diesem Anzug eine Krawatte?"
+      ]
+    },
+    {
+      "word": "sleeve",
+      "translations": [
+        "Ärmel"
+      ],
+      "senses": [
+        "Der Teil eines Hemds, Mantels oder anderen Kleidungsstücks, der den Arm bedeckt."
+      ],
+      "examples": [
+        "Ich bin mit dem Ärmel an der Türklinke hängen geblieben.",
+        "Die Ärmel meines neuen Mantels sind zu lang."
+      ]
+    },
+    {
+      "word": "button",
+      "translations": [
+        "Knopf"
+      ],
+      "senses": [
+        "Ein kleines Teil an der Kleidung, das man zum Schließen durch ein Loch schiebt."
+      ],
+      "examples": [
+        "Der oberste Knopf ist von meinem Hemd abgegangen.",
+        "In der Jacke ist ein Ersatzknopf eingenäht."
+      ]
+    },
+    {
+      "word": "zip",
+      "translations": [
+        "Reißverschluss"
+      ],
+      "senses": [
+        "Ein Verschluss mit zwei Zahnreihen, die sich durch einen Schieber verbinden lassen."
+      ],
+      "examples": [
+        "Der Reißverschluss an meinem Mantel klemmt ständig.",
+        "Der Rock hat an der Seite einen verdeckten Reißverschluss."
+      ]
+    },
+    {
+      "word": "raincoat",
+      "translations": [
+        "Regenmantel"
+      ],
+      "senses": [
+        "Ein Mantel, der einen im Regen trocken hält."
+      ],
+      "examples": [
+        "Mein Regenmantel lässt sich so klein zusammenfalten, dass er in meine Tasche passt.",
+        "Von seinem Regenmantel tropfte Wasser auf die Fußmatte."
+      ]
+    },
+    {
+      "word": "tights",
+      "translations": [
+        "Strumpfhose"
+      ],
+      "senses": [
+        "Ein dünnes oder dickes Kleidungsstück, das Füße und Beine bedeckt und bis zur Taille reicht."
+      ],
+      "examples": [
+        "Im Winter trage ich unter meinem Rock eine Wollstrumpfhose.",
+        "Meine Strumpfhose blieb an einer rauen Holzbank hängen."
+      ]
+    },
+    {
+      "word": "leggings",
+      "translations": [
+        "Leggings"
+      ],
+      "senses": [
+        "Eine eng anliegende Hose aus dehnbarem Stoff, die man oft beim Sport trägt."
+      ],
+      "examples": [
+        "Diese Leggings hat eine Tasche für mein Handy.",
+        "Vor dem Yogakurs zog sie Leggings an."
+      ]
+    },
+    {
+      "word": "underwear",
+      "translations": [
+        "Unterwäsche"
+      ],
+      "senses": [
+        "Kleidung, die man direkt auf der Haut unter anderen Sachen trägt."
+      ],
+      "examples": [
+        "Ich habe Unterwäsche für eine Woche eingepackt.",
+        "Saubere Unterwäsche ist in der obersten Schublade."
+      ]
+    },
+    {
+      "word": "bra",
+      "translations": [
+        "BH",
+        "Büstenhalter"
+      ],
+      "senses": [
+        "Ein Teil der Unterwäsche, der die Brüste stützt."
+      ],
+      "examples": [
+        "Ein BH-Träger rutscht mir ständig von der Schulter.",
+        "Beim Joggen trägt sie einen Sport-BH."
+      ]
+    },
+    {
+      "word": "pyjamas",
+      "translations": [
+        "Schlafanzug",
+        "Pyjama"
+      ],
+      "senses": [
+        "Ein lockeres Oberteil mit passender Hose, das man im Bett trägt."
+      ],
+      "examples": [
+        "Die Kinder blieben den ganzen Vormittag im Schlafanzug.",
+        "Dieser Baumwollpyjama fühlt sich in warmen Nächten angenehm kühl an."
+      ]
+    },
+    {
+      "word": "dressing gown",
+      "translations": [
+        "Morgenmantel",
+        "Hausmantel"
+      ],
+      "senses": [
+        "Ein lockerer Mantel für zu Hause, den man oft über dem Schlafanzug trägt."
+      ],
+      "examples": [
+        "Er machte im Morgenmantel die Tür auf.",
+        "Sie zog ihren Morgenmantel fest um sich."
+      ]
+    },
+    {
+      "word": "swimsuit",
+      "translations": [
+        "Badeanzug",
+        "Schwimmanzug"
+      ],
+      "senses": [
+        "Kleidung zum Schwimmen, die den Körper oft in einem Stück bedeckt."
+      ],
+      "examples": [
+        "Spül deinen Badeanzug nach dem Schwimmen mit klarem Wasser aus.",
+        "Ihr Badeanzug hat einen tiefen Rückenausschnitt und breite Träger."
+      ]
+    },
+    {
+      "word": "vest",
+      "translations": [
+        "Unterhemd"
+      ],
+      "senses": [
+        "Ein ärmelloses Oberteil, das man unter anderer Kleidung trägt, um warm zu bleiben."
+      ],
+      "examples": [
+        "Zieh unter dein Schulhemd ein Unterhemd an.",
+        "Nach dem Mittagessen braucht das Baby ein sauberes Unterhemd."
+      ]
+    },
+    {
+      "word": "waistcoat",
+      "translations": [
+        "Weste",
+        "Anzugweste"
+      ],
+      "senses": [
+        "Ein ärmelloses Kleidungsstück, das man über einem Hemd trägt, manchmal zum Anzug."
+      ],
+      "examples": [
+        "Er zog das Sakko aus, ließ die Weste aber an.",
+        "Die Weste passte zur Hose des Bräutigams."
+      ]
+    },
+    {
+      "word": "t-shirt",
+      "translations": [
+        "T-Shirt"
+      ],
+      "senses": [
+        "Ein leichtes Oberteil mit kurzen Ärmeln, meist aus Baumwolle."
+      ],
+      "examples": [
+        "Ich trug ein sauberes T-Shirt unter meinem Pullover.",
+        "Auf ihrem Lieblings-T-Shirt ist ein Fuchs abgebildet."
+      ]
+    },
+    {
+      "word": "uniform",
+      "translations": [
+        "Uniform",
+        "Dienstkleidung"
+      ],
+      "senses": [
+        "Besondere Kleidung für Menschen an derselben Schule oder im selben Beruf."
+      ],
+      "examples": [
+        "Zu unserer Schuluniform gehört ein grauer Pullover.",
+        "Auf der Brust der Uniform des Wachmanns stand sein Name."
+      ]
+    },
+    {
+      "word": "pocket",
+      "translations": [
+        "Tasche"
+      ],
+      "senses": [
+        "Ein kleines Fach aus Stoff an einem Kleidungsstück, in dem man etwas mitnehmen kann."
+      ],
+      "examples": [
+        "Ich fand eine alte Fahrkarte in meiner Manteltasche.",
+        "Die Taschen der Jacke sind groß genug für Handschuhe."
+      ]
+    },
+    {
+      "word": "cuff",
+      "translations": [
+        "Manschette",
+        "Ärmelbund"
+      ],
+      "senses": [
+        "Der eingefasste Abschluss eines Ärmels am Handgelenk."
+      ],
+      "examples": [
+        "Vor dem Händewaschen schlug er die Manschetten zurück.",
+        "Auf einer Manschette war ein Fleck, der nicht mehr herausging."
+      ]
+    },
+    {
+      "word": "hood",
+      "translations": [
+        "Kapuze"
+      ],
+      "senses": [
+        "Der Teil einer Jacke oder eines Oberteils, den man über den Kopf ziehen kann."
+      ],
+      "examples": [
+        "Setz die Kapuze auf, bevor wir losgehen.",
+        "Die Kapuze dieser Jacke lässt sich abnehmen."
+      ]
+    },
+    {
+      "word": "lining",
+      "translations": [
+        "Futter",
+        "Innenfutter"
+      ],
+      "senses": [
+        "Eine Stoffschicht, die in ein Kleidungsstück eingenäht ist."
+      ],
+      "examples": [
+        "Der Mantel hat ein leuchtend orangefarbenes Futter.",
+        "Meine Schlüssel rutschten durch ein Loch im Futter."
+      ]
+    },
+    {
+      "word": "sole",
+      "translations": [
+        "Sohle",
+        "Schuhsohle"
+      ],
+      "senses": [
+        "Die Unterseite eines Schuhs oder Stiefels, die den Boden berührt."
+      ],
+      "examples": [
+        "Die Sohlen meiner Stiefel haben auf nassen Steinen guten Halt.",
+        "In der Sohle steckt eine Reißzwecke."
+      ]
+    },
+    {
+      "word": "shoelace",
+      "translations": [
+        "Schnürsenkel",
+        "Schuhband"
+      ],
+      "senses": [
+        "Eine Schnur, die man festzieht und bindet, damit der Schuh am Fuß bleibt."
+      ],
+      "examples": [
+        "Dein Schnürsenkel ist schon wieder offen.",
+        "Ich habe die weißen Schnürsenkel durch rote ersetzt."
+      ]
+    },
+    {
+      "word": "denim",
+      "translations": [
+        "Jeansstoff",
+        "Denim"
+      ],
+      "senses": [
+        "Ein fester Baumwollstoff für Jeans und ähnliche Kleidung."
+      ],
+      "examples": [
+        "Der Jeansstoff wurde nach ein paar Wäschen weicher.",
+        "Ihr alter Jeansrock war an den Seiten ausgebleicht."
+      ]
+    },
+    {
+      "word": "cotton",
+      "translations": [
+        "Baumwolle",
+        "Baumwollstoff"
+      ],
+      "senses": [
+        "Weiche Pflanzenfasern, aus denen man Kleidung und Garn herstellt."
+      ],
+      "examples": [
+        "Dieses Hemd besteht aus reiner Baumwolle.",
+        "Ich trage lieber Baumwollsocken, weil mir schnell warm an den Füßen wird."
+      ]
+    },
+    {
+      "word": "wool",
+      "translations": [
+        "Wolle"
+      ],
+      "senses": [
+        "Das dichte Fell von Schafen oder ähnlichen Tieren, aus dem warme Kleidung gemacht wird."
+      ],
+      "examples": [
+        "Der Pullover besteht größtenteils aus Wolle und muss von Hand gewaschen werden.",
+        "Wolle kratzt mich am Hals, selbst durch ein dünnes Hemd hindurch."
+      ]
+    },
+    {
+      "word": "silk",
+      "translations": [
+        "Seide"
+      ],
+      "senses": [
+        "Ein glatter, feiner Stoff aus den Fäden bestimmter Insekten."
+      ],
+      "examples": [
+        "Die Seide fühlte sich kühl auf der Haut an.",
+        "Für den Abendempfang wählte sie eine Seidenbluse."
+      ]
+    },
+    {
+      "word": "leather",
+      "translations": [
+        "Leder"
+      ],
+      "senses": [
+        "Behandelte Tierhaut, aus der man haltbare Schuhe, Taschen und andere Dinge herstellt."
+      ],
+      "examples": [
+        "Das Leder dieser Stiefel müsste mal wieder ordentlich poliert werden.",
+        "Ihr Ledergürtel ist mit der Zeit dunkler geworden."
+      ]
+    },
+    {
+      "word": "linen",
+      "translations": [
+        "Leinen",
+        "Leinenstoff"
+      ],
+      "senses": [
+        "Ein leichter, fester Stoff aus der Flachspflanze."
+      ],
+      "examples": [
+        "Leinen knittert beim Einpacken leicht.",
+        "An den heißesten Tagen trug ich eine lockere Leinenhose."
+      ]
+    },
+    {
+      "word": "fleece",
+      "translations": [
+        "Fleece",
+        "Fleecejacke"
+      ],
+      "senses": [
+        "Ein weicher, dicker Stoff für warme Kleidung oder eine Jacke aus diesem Stoff."
+      ],
+      "examples": [
+        "Ich zog eine Fleecejacke unter meinem Regenmantel an.",
+        "Die Handschuhe sind mit weichem Fleece gefüttert."
+      ]
+    },
+    {
+      "word": "fabric",
+      "translations": [
+        "Stoff",
+        "Gewebe"
+      ],
+      "senses": [
+        "Material, aus dem man Kleidung macht oder mit dem man etwas bezieht."
+      ],
+      "examples": [
+        "Dieser Stoff kratzt am Hals.",
+        "Wie viel Stoff brauchen wir für einen Rock?"
+      ]
+    },
+    {
+      "word": "velvet",
+      "translations": [
+        "Samt"
+      ],
+      "senses": [
+        "Ein Stoff mit einer weichen Oberfläche aus sehr kurzen Fäden."
+      ],
+      "examples": [
+        "Bei der Winterhochzeit trug sie ein Samtkleid.",
+        "Der Samt an seinem Kragen war an den Rändern abgewetzt."
+      ]
+    },
+    {
+      "word": "striped",
+      "translations": [
+        "gestreift",
+        "in Streifen"
+      ],
+      "senses": [
+        "Mit Streifen, deren Farbe sich vom Untergrund abhebt."
+      ],
+      "examples": [
+        "Das gestreifte Hemd sieht gut aus, wenn du es in die Jeans steckst.",
+        "Zu seinem schlichten schwarzen Anzug trug er gestreifte Socken."
+      ]
+    },
+    {
+      "word": "checked",
+      "translations": [
+        "kariert",
+        "mit Karomuster"
+      ],
+      "senses": [
+        "Mit einem Muster aus Quadraten in zwei oder mehr Farben."
+      ],
+      "examples": [
+        "Sein kariertes Hemd erinnerte mich an eine Picknickdecke.",
+        "Ich entschied mich für eine karierte Hose und ein einfarbiges Oberteil."
+      ]
+    },
+    {
+      "word": "plain",
+      "translations": [
+        "einfarbig",
+        "unifarben",
+        "schlicht"
+      ],
+      "senses": [
+        "In einer Farbe und ohne Muster oder Verzierungen gestaltet."
+      ],
+      "examples": [
+        "Trag unter der Jacke ein schlichtes weißes T-Shirt.",
+        "Ich mag einfarbige Socken lieber als welche mit Logos."
+      ]
+    },
+    {
+      "word": "patterned",
+      "translations": [
+        "gemustert"
+      ],
+      "senses": [
+        "Mit Formen, Linien oder Bildern, die sich auf dem Stoff wiederholen."
+      ],
+      "examples": [
+        "Ein gemusterter Schal kann einen grauen Mantel aufpeppen.",
+        "Ihre gemusterte Strumpfhose war über und über mit kleinen Sternen bedeckt."
+      ]
+    },
+    {
+      "word": "floral",
+      "translations": [
+        "geblümt",
+        "mit Blumenmuster"
+      ],
+      "senses": [
+        "Mit Blumenbildern oder Blumenformen verziert."
+      ],
+      "examples": [
+        "In einem alten Koffer meiner Tante fand ich ein geblümtes Kleid.",
+        "Auf der geblümten Krawatte sind kleine gelbe Gänseblümchen."
+      ]
+    },
+    {
+      "word": "sleeveless",
+      "translations": [
+        "ärmellos",
+        "ohne Ärmel"
+      ],
+      "senses": [
+        "So geschnitten, dass die Arme frei bleiben."
+      ],
+      "examples": [
+        "Weil es im Saal warm war, trug ich ein ärmelloses Oberteil.",
+        "Das ärmellose Kleid sieht mit einer Strickjacke toll aus."
+      ]
+    },
+    {
+      "word": "waterproof",
+      "translations": [
+        "wasserdicht",
+        "wasserundurchlässig"
+      ],
+      "senses": [
+        "So gemacht, dass kein Wasser durch das Material dringt."
+      ],
+      "examples": [
+        "Sind diese Wanderschuhe wasserdicht?",
+        "Ich habe eine wasserdichte Jacke in meiner Fahrradtasche."
+      ]
+    },
+    {
+      "word": "baggy",
+      "translations": [
+        "schlabberig",
+        "sehr weit"
+      ],
+      "senses": [
+        "So weit, dass der Stoff in Falten am Körper herunterhängt."
+      ],
+      "examples": [
+        "Seine weite Jeans geriet ihm ständig unter die Fersen.",
+        "Nach einem Monat war der Pullover an den Ellbogen ausgeleiert."
+      ]
+    },
+    {
+      "word": "casual",
+      "translations": [
+        "lässig",
+        "leger",
+        "alltagstauglich"
+      ],
+      "senses": [
+        "Bequem und für den Alltag geeignet, wenn man keine förmliche Kleidung braucht."
+      ],
+      "examples": [
+        "Die meisten Gäste kamen in legerer Kleidung zum Grillen.",
+        "Mit hochgekrempelten Ärmeln wirkt die Jacke lässiger."
+      ]
+    },
+    {
+      "word": "scruffy",
+      "translations": [
+        "ungepflegt",
+        "schmuddelig"
+      ],
+      "senses": [
+        "Durch wenig gepflegte Kleidung oder Haare unordentlich aussehend."
+      ],
+      "examples": [
+        "Zum Gassigehen reichen die schmuddeligen Turnschuhe völlig.",
+        "Neben den anderen in ihren besten Sachen kam ich mir ungepflegt vor."
+      ]
+    },
+    {
+      "word": "smart",
+      "translations": [
+        "schick",
+        "adrett",
+        "elegant"
+      ],
+      "senses": [
+        "Gepflegt und gut angezogen, oft für einen besonderen Anlass."
+      ],
+      "examples": [
+        "In der dunkelblauen Jacke siehst du schick aus.",
+        "Pack neben den Turnschuhen auch schicke Schuhe ein."
+      ]
+    },
+    {
+      "word": "elegant",
+      "translations": [
+        "elegant",
+        "stilvoll"
+      ],
+      "senses": [
+        "Auf schlichte, anmutige Weise attraktiv."
+      ],
+      "examples": [
+        "In dem schlichten schwarzen Kleid sah sie elegant aus.",
+        "Das dünne silberne Gestell lässt die Brille elegant wirken."
+      ]
+    },
+    {
+      "word": "oversized",
+      "translations": [
+        "übergroß",
+        "im Oversize-Schnitt"
+      ],
+      "senses": [
+        "Als modischer Stil bewusst weiter oder größer geschnitten als üblich."
+      ],
+      "examples": [
+        "Sie trägt übergroße Pullover zu schmal geschnittenen Hosen.",
+        "Der übergroße Mantel verdeckte fast seine Hände."
+      ]
+    },
+    {
+      "word": "loose-fitting",
+      "translations": [
+        "locker geschnitten",
+        "weit geschnitten"
+      ],
+      "senses": [
+        "Mit genug Platz geschnitten, damit man sich frei bewegen kann."
+      ],
+      "examples": [
+        "Auf langen Flügen sind locker geschnittene Hosen bequemer.",
+        "Für den Tanzkurs suchte er sich ein locker geschnittenes Hemd aus."
+      ]
+    },
+    {
+      "word": "fasten",
+      "translations": [
+        "zumachen",
+        "schließen",
+        "befestigen"
+      ],
+      "senses": [
+        "Etwas mit einem Knopf, Reißverschluss oder einem anderen Verschluss schließen oder sichern."
+      ],
+      "examples": [
+        "Kannst du mir hinten die winzigen Knöpfe zumachen?",
+        "Sie schnallte den Gürtel im letzten Loch zu."
+      ]
+    },
+    {
+      "word": "unbutton",
+      "translations": [
+        "aufknöpfen",
+        "die Knöpfe öffnen"
+      ],
+      "senses": [
+        "Ein Kleidungsstück öffnen, indem man die Knöpfe aus den Knopflöchern zieht."
+      ],
+      "examples": [
+        "Er knöpfte sein Hemd oben auf.",
+        "Ich musste beide Manschetten aufknöpfen, um die Jacke auszuziehen."
+      ]
+    },
+    {
+      "word": "unzip",
+      "translations": [
+        "den Reißverschluss öffnen",
+        "aufzippen"
+      ],
+      "senses": [
+        "Ein Kleidungsstück oder eine Tasche am Reißverschluss öffnen."
+      ],
+      "examples": [
+        "Kannst du mir hinten den Reißverschluss vom Kleid öffnen?",
+        "Sobald ich drinnen bin, mache ich den Reißverschluss meines Mantels auf."
+      ]
+    },
+    {
+      "word": "shrink",
+      "translations": [
+        "einlaufen",
+        "schrumpfen"
+      ],
+      "senses": [
+        "Kleiner werden, wie es Kleidung manchmal nach dem Waschen tut."
+      ],
+      "examples": [
+        "Läuft dieser Wollpullover beim Waschen ein?",
+        "Badesachen können im heißen Wäschetrockner einlaufen."
+      ]
+    },
+    {
+      "word": "sew",
+      "translations": [
+        "nähen",
+        "annähen"
+      ],
+      "senses": [
+        "Mit Nadel und Faden Stoff verbinden oder etwas daran befestigen."
+      ],
+      "examples": [
+        "Kannst du mir diesen Aufnäher auf die Jacke nähen?",
+        "Sie brachte sich das Nähen bei, indem sie sich Röcke nähte."
+      ]
+    },
+    {
+      "word": "mend",
+      "translations": [
+        "flicken",
+        "ausbessern",
+        "zunähen"
+      ],
+      "senses": [
+        "Etwas Beschädigtes so reparieren, dass man es wieder benutzen kann."
+      ],
+      "examples": [
+        "Ich flicke das Loch in deinem Mantel am Wochenende.",
+        "Lohnt es sich, diese Jeans gegen Bezahlung flicken zu lassen?"
+      ]
+    },
+    {
+      "word": "hem",
+      "translations": [
+        "Saum"
+      ],
+      "senses": [
+        "Der umgeschlagene und festgenähte Rand eines Kleidungsstücks."
+      ],
+      "examples": [
+        "Der Saum meines Rocks schleifte durch eine Pfütze.",
+        "Der Schneider setzte den Saum ein Stück höher."
+      ]
+    },
+    {
+      "word": "tuck in",
+      "translations": [
+        "hineinstecken",
+        "in die Hose stecken"
+      ],
+      "senses": [
+        "Den unteren Teil eines Oberteils in die Hose oder in den Rock stecken."
+      ],
+      "examples": [
+        "Hier musst du dein Hemd nicht in die Hose stecken.",
+        "Kannst du das lose Stück Stoff hineinstecken?"
+      ]
+    },
+    {
+      "word": "zip up",
+      "translations": [
+        "den Reißverschluss schließen",
+        "zuziehen"
+      ],
+      "senses": [
+        "Ein Kleidungsstück oder eine Tasche mit dem Reißverschluss zumachen."
+      ],
+      "examples": [
+        "Mach deinen Mantel zu, bevor du rausgehst.",
+        "Mit dicken Socken kriege ich die Reißverschlüsse an den Stiefeln nicht zu."
+      ]
+    },
+    {
+      "word": "fringe",
+      "translations": [
+        "Pony",
+        "Stirnfransen"
+      ],
+      "senses": [
+        "Haare, die so geschnitten sind, dass sie über die Stirn fallen."
+      ],
+      "examples": [
+        "Ich hätte den Pony gern knapp über den Augenbrauen.",
+        "Der Wind wehte ihr den Pony ständig in die Augen."
+      ]
+    },
+    {
+      "word": "ponytail",
+      "translations": [
+        "Pferdeschwanz",
+        "Zopf"
+      ],
+      "senses": [
+        "Zusammengebundene Haare, die hinten vom Kopf herabhängen."
+      ],
+      "examples": [
+        "Vor dem Laufen band sie ihre Haare zu einem Pferdeschwanz zusammen.",
+        "Mein Pferdeschwanz verfängt sich ständig im Reißverschluss meines Mantels."
+      ]
+    },
+    {
+      "word": "bun",
+      "translations": [
+        "Dutt",
+        "Haarknoten"
+      ],
+      "senses": [
+        "Haare, die rund eingedreht und am Kopf festgesteckt sind."
+      ],
+      "examples": [
+        "Sie steckte ihre Haare zu einem lockeren Dutt hoch.",
+        "Ein paar Strähnen hatten sich aus dem Dutt gelöst."
+      ]
+    },
+    {
+      "word": "parting",
+      "translations": [
+        "Scheitel"
+      ],
+      "senses": [
+        "Die Linie auf dem Kopf, an der das Haar geteilt ist."
+      ],
+      "examples": [
+        "Der Friseur zog mir einen Seitenscheitel.",
+        "Ihr Scheitel verläuft genau in der Mitte."
+      ]
+    },
+    {
+      "word": "stubble",
+      "translations": [
+        "Bartstoppeln",
+        "Stoppeln"
+      ],
+      "senses": [
+        "Kurze, raue Haare, die schon bald nach dem Rasieren nachwachsen."
+      ],
+      "examples": [
+        "Am Abend hatte er schon wieder Stoppeln am Kinn.",
+        "Er mag es, wenn man ein paar Bartstoppeln sieht."
+      ]
+    },
+    {
+      "word": "beard",
+      "translations": [
+        "Bart"
+      ],
+      "senses": [
+        "Haare, die am Kinn und an den unteren Wangen wachsen."
+      ],
+      "examples": [
+        "Über den Winter ließ er sich einen Bart wachsen.",
+        "Sein Bart wurde vor seinem Kopfhaar grau."
+      ]
+    },
+    {
+      "word": "moustache",
+      "translations": [
+        "Schnurrbart",
+        "Oberlippenbart"
+      ],
+      "senses": [
+        "Haare, die über der Oberlippe wachsen."
+      ],
+      "examples": [
+        "Ohne seinen Schnurrbart hätte ich ihn fast nicht erkannt.",
+        "Er stutzt seinen Schnurrbart mit einer kleinen Schere."
+      ]
+    },
+    {
+      "word": "freckle",
+      "translations": [
+        "Sommersprosse"
+      ],
+      "senses": [
+        "Ein kleiner brauner Fleck auf der Haut, der in der Sonne oft dunkler wird."
+      ],
+      "examples": [
+        "Im Sommer sind ihre Sommersprossen deutlicher zu sehen.",
+        "Er hat direkt unter dem linken Auge eine Sommersprosse."
+      ]
+    },
+    {
+      "word": "complexion",
+      "translations": [
+        "Teint",
+        "Gesichtsfarbe"
+      ],
+      "senses": [
+        "Die natürliche Farbe und das allgemeine Aussehen der Gesichtshaut."
+      ],
+      "examples": [
+        "Dieser warme Grünton passt gut zu deinem Teint.",
+        "Sie hat einen hellen Teint und dunkle Augenbrauen."
+      ]
+    },
+    {
+      "word": "bald",
+      "translations": [
+        "mit Glatze",
+        "kahl"
+      ],
+      "senses": [
+        "Ohne oder mit sehr wenig Haar auf dem Kopf."
+      ],
+      "examples": [
+        "Mein Vater fing schon in seinen Zwanzigern an, eine Glatze zu bekommen.",
+        "Er trägt meistens eine Mütze, um seine Glatze zu verdecken."
+      ]
+    },
+    {
+      "word": "curly",
+      "translations": [
+        "lockig",
+        "gelockt"
+      ],
+      "senses": [
+        "In vielen kleinen Bögen oder Kreisen geformt, besonders bei Haaren."
+      ],
+      "examples": [
+        "Meine Haare werden lockig, wenn sie an der Luft trocknen.",
+        "Die Zwillinge haben beide kurze, lockige Haare."
+      ]
+    },
+    {
+      "word": "wavy",
+      "translations": [
+        "wellig",
+        "gewellt"
+      ],
+      "senses": [
+        "Mit sanften Bögen wie kleine Wellen geformt."
+      ],
+      "examples": [
+        "Ihr gewelltes Haar reichte ihr knapp über die Schultern.",
+        "Bei feuchtem Wetter wird mein Pony wellig."
+      ]
+    },
+    {
+      "word": "dye",
+      "translations": [
+        "färben",
+        "einfärben"
+      ],
+      "senses": [
+        "Die Farbe von Haaren oder Stoff mit einem Färbemittel verändern."
+      ],
+      "examples": [
+        "Sie möchte sich die Haarspitzen lila färben.",
+        "Können wir die ausgebleichte Jeans wieder schwarz färben?"
+      ]
+    },
+    {
+      "word": "trim",
+      "translations": [
+        "nachschneiden",
+        "kürzen",
+        "stutzen"
+      ],
+      "senses": [
+        "Ein kleines Stück abschneiden, damit etwas kürzer oder ordentlicher wird."
+      ],
+      "examples": [
+        "Kannst du diesmal nur die Spitzen schneiden?",
+        "Ich stutze meinen Bart, bevor er zu lang wird."
+      ]
+    },
+    {
+      "word": "slim",
+      "translations": [
+        "schlank",
+        "schmal"
+      ],
+      "senses": [
+        "Mit dünnem Körper oder schmaler Form."
+      ],
+      "examples": [
+        "Der Mantel ist für Menschen mit schlanker Statur geschnitten.",
+        "Er war schlank und trug ein lockeres Leinenhemd."
+      ]
+    },
+    {
+      "word": "blond",
+      "translations": [
+        "blond",
+        "blondhaarig"
+      ],
+      "senses": [
+        "Mit hellgelben oder hellgoldenen Haaren."
+      ],
+      "examples": [
+        "Als Kind war er blond.",
+        "Sie wollte ein paar blonde Strähnen ums Gesicht."
+      ]
+    },
+    {
+      "word": "earring",
+      "translations": [
+        "Ohrring",
+        "Ohrschmuck"
+      ],
+      "senses": [
+        "Ein Schmuckstück, das man am oder im Ohr trägt."
+      ],
+      "examples": [
+        "Ich habe meinen verlorenen Ohrring unter dem Sofa gefunden.",
+        "Die silbernen Ohrringe passen wunderbar zu deinem Kleid."
+      ]
+    },
+    {
+      "word": "necklace",
+      "translations": [
+        "Halskette",
+        "Kette",
+        "Collier"
+      ],
+      "senses": [
+        "Ein Schmuckstück, das man um den Hals trägt."
+      ],
+      "examples": [
+        "Die Kette blieb ständig an meinem Pullover hängen.",
+        "Zur Feier trug sie die Perlenkette ihrer Großmutter."
+      ]
+    },
+    {
+      "word": "bracelet",
+      "translations": [
+        "Armband"
+      ],
+      "senses": [
+        "Ein Schmuckstück, das man am Handgelenk trägt."
+      ],
+      "examples": [
+        "Mit einer Hand bekomme ich dieses Armband nicht zu.",
+        "Sein Holzarmband klackerte gegen den Schreibtisch."
+      ]
+    },
+    {
+      "word": "hairstyle",
+      "translations": [
+        "Frisur"
+      ],
+      "senses": [
+        "Die Art, wie jemandes Haare geschnitten oder frisiert sind."
+      ],
+      "examples": [
+        "Ich suche eine Frisur, die schnell trocknet.",
+        "Mit ihrer neuen Frisur kommen ihre Ohrringe richtig gut zur Geltung."
+      ]
+    },
+    {
+      "word": "braid",
+      "translations": [
+        "flechten",
+        "einen Zopf flechten"
+      ],
+      "senses": [
+        "Haarsträhnen abwechselnd übereinanderlegen, bis eine Art Strang entsteht."
+      ],
+      "examples": [
+        "Kannst du mir vor der Schule die Haare flechten?",
+        "Sie flicht ihrer Tochter gern Bänder ins Haar."
+      ]
+    },
+    {
+      "word": "roll up",
+      "translations": [
+        "hochkrempeln",
+        "umschlagen"
+      ],
+      "senses": [
+        "Ärmel oder Hosenbeine am Ende mehrmals nach oben umschlagen."
+      ],
+      "examples": [
+        "Beim Kochen kremple ich immer die Ärmel hoch.",
+        "Krempel deine Hosenbeine hoch, bevor du ins Wasser watest."
+      ]
+    },
+    {
+      "word": "button up",
+      "translations": [
+        "zuknöpfen",
+        "die Knöpfe schließen"
+      ],
+      "senses": [
+        "Ein Hemd, einen Mantel oder andere Kleidung mit den Knöpfen schließen."
+      ],
+      "examples": [
+        "Knöpf deinen Mantel zu, sonst frierst du.",
+        "Über dem Pullover konnte ich die Jacke nicht zuknöpfen."
+      ]
+    },
+    {
+      "word": "slip on",
+      "translations": [
+        "schnell anziehen",
+        "überziehen",
+        "hineinschlüpfen"
+      ],
+      "senses": [
+        "Kleidung oder Schuhe schnell und mühelos anziehen."
+      ],
+      "examples": [
+        "Ich schlüpfe schnell in meine Sandalen und treffe dich draußen.",
+        "Wenn es kühl wird, kannst du dir eine Strickjacke überziehen."
+      ]
+    },
+    {
+      "word": "go with",
+      "translations": [
+        "zu etwas passen",
+        "sich kombinieren lassen"
+      ],
+      "senses": [
+        "In Farbe oder Stil zu etwas anderem gut aussehen."
+      ],
+      "examples": [
+        "Passen diese Stiefel zu meinem Rock?",
+        "Ich brauche einen Schal, der zu diesem Mantel passt."
+      ]
+    }
+  ]
+}

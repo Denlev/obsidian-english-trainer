@@ -1,0 +1,497 @@
+{
+  "pack": "travel",
+  "lang": "de",
+  "title": "Reisen",
+  "description": "Flughafen, Hotel, Verkehrsmittel, Stadt und Restaurant",
+  "words": [
+    {
+      "word": "itinerary",
+      "translations": [
+        "Reiseplan",
+        "Reiseroute"
+      ],
+      "senses": [
+        "Genauer Plan für den Verlauf einer Reise."
+      ],
+      "examples": [
+        "Auf unserem Reiseplan stehen Rom und Florenz.",
+        "Schick mir bitte den Reiseplan."
+      ]
+    },
+    {
+      "word": "layover",
+      "translations": [
+        "Zwischenaufenthalt",
+        "Zwischenstopp"
+      ],
+      "senses": [
+        "Kurzer Aufenthalt zwischen zwei Flügen."
+      ],
+      "examples": [
+        "Wir haben drei Stunden Aufenthalt in Istanbul.",
+        "Muss man bei dieser Flugverbindung umsteigen?"
+      ]
+    },
+    {
+      "word": "boarding pass",
+      "translations": [
+        "Bordkarte"
+      ],
+      "senses": [
+        "Dokument, das dich zum Einsteigen ins Flugzeug berechtigt."
+      ],
+      "examples": [
+        "Zeig bitte deine Bordkarte vor.",
+        "Ich habe die Bordkarte auf meinem Handy."
+      ]
+    },
+    {
+      "word": "departure",
+      "translations": [
+        "Abfahrt",
+        "Abflug",
+        "Abreise"
+      ],
+      "senses": [
+        "Aufbruch von einem Ort, besonders zu Beginn einer Reise."
+      ],
+      "examples": [
+        "Die Abfahrt ist um 7:40 Uhr.",
+        "Schau auf die Abfahrtstafel."
+      ]
+    },
+    {
+      "word": "arrival",
+      "translations": [
+        "Ankunft",
+        "Eintreffen"
+      ],
+      "senses": [
+        "Eintreffen an einem Ort."
+      ],
+      "examples": [
+        "Wir kommen um 22 Uhr an.",
+        "Triff mich in der Ankunftshalle."
+      ]
+    },
+    {
+      "word": "delay",
+      "translations": [
+        "Verspätung",
+        "Verzögerung",
+        "verzögern"
+      ],
+      "senses": [
+        "Situation, in der etwas später passiert als geplant."
+      ],
+      "examples": [
+        "Der Flug hat zwei Stunden Verspätung.",
+        "Unser Zug hatte wegen des Schnees Verspätung."
+      ]
+    },
+    {
+      "word": "luggage",
+      "translations": [
+        "Gepäck"
+      ],
+      "senses": [
+        "Taschen und Koffer, die du auf eine Reise mitnimmst."
+      ],
+      "examples": [
+        "Wie viel Gepäck darf ich mitnehmen?",
+        "Mein Gepäck ist nicht angekommen."
+      ]
+    },
+    {
+      "word": "carry-on",
+      "translations": [
+        "Handgepäck"
+      ],
+      "senses": [
+        "Kleine Tasche oder kleiner Koffer, den du mit in die Flugzeugkabine nehmen darfst."
+      ],
+      "examples": [
+        "Ich reise nur mit Handgepäck.",
+        "Flüssigkeiten im Handgepäck müssen in Behältern mit weniger als 100 ml Fassungsvermögen sein."
+      ]
+    },
+    {
+      "word": "customs",
+      "translations": [
+        "Zoll"
+      ],
+      "senses": [
+        "Stelle an einer Grenze, an der Gepäck und Waren kontrolliert werden."
+      ],
+      "examples": [
+        "Wir waren schnell durch den Zoll.",
+        "Muss ich das beim Zoll anmelden?"
+      ]
+    },
+    {
+      "word": "declare",
+      "translations": [
+        "beim Zoll anmelden",
+        "deklarieren"
+      ],
+      "senses": [
+        "Den Behörden mitteilen, welche Waren oder Geldbeträge du in ein Land mitbringst."
+      ],
+      "examples": [
+        "Hast du etwas zu verzollen?",
+        "Bargeldbeträge über 10.000 Euro musst du anmelden."
+      ]
+    },
+    {
+      "word": "accommodation",
+      "translations": [
+        "Unterkunft",
+        "Übernachtungsmöglichkeit"
+      ],
+      "senses": [
+        "Ort, an dem du übernachten kannst, zum Beispiel ein Hotel oder eine Ferienwohnung."
+      ],
+      "examples": [
+        "Die Unterkunft ist im Preis enthalten.",
+        "Wir suchen eine günstige Unterkunft."
+      ]
+    },
+    {
+      "word": "reservation",
+      "translations": [
+        "Reservierung",
+        "Buchung"
+      ],
+      "senses": [
+        "Vereinbarung, dass ein Zimmer, Tisch oder Platz für dich freigehalten wird."
+      ],
+      "examples": [
+        "Ich habe für zwei Nächte reserviert.",
+        "Müssen wir fürs Abendessen einen Tisch reservieren?"
+      ]
+    },
+    {
+      "word": "check out",
+      "translations": [
+        "auschecken",
+        "aus dem Hotel abreisen"
+      ],
+      "senses": [
+        "Im Hotel die Rechnung begleichen und abreisen."
+      ],
+      "examples": [
+        "Wir müssen bis mittags auschecken.",
+        "Kann ich mein Gepäck nach dem Auschecken hier lassen?"
+      ]
+    },
+    {
+      "word": "amenities",
+      "translations": [
+        "Ausstattung",
+        "Annehmlichkeiten",
+        "Serviceangebote"
+      ],
+      "senses": [
+        "Nützliche oder angenehme Einrichtungen in einem Hotel oder in der Umgebung, etwa ein Pool oder Fitnessraum."
+      ],
+      "examples": [
+        "Das Hotel hat eine tolle Ausstattung.",
+        "Welche Angebote sind im Preis enthalten?"
+      ]
+    },
+    {
+      "word": "fare",
+      "translations": [
+        "Fahrpreis",
+        "Flugpreis",
+        "Tarif"
+      ],
+      "senses": [
+        "Betrag, den du für eine Fahrt oder einen Flug bezahlst."
+      ],
+      "examples": [
+        "Die Busfahrt kostet zwei Euro.",
+        "Im Sommer steigen die Flugpreise."
+      ]
+    },
+    {
+      "word": "round trip",
+      "translations": [
+        "Hin- und Rückfahrt",
+        "Hin- und Rückreise"
+      ],
+      "senses": [
+        "Reise zu einem Ort und wieder zurück."
+      ],
+      "examples": [
+        "Eine Fahrkarte für die Hin- und Rückfahrt ist günstiger.",
+        "Hin- und Rückfahrt dauern zusammen vier Stunden."
+      ]
+    },
+    {
+      "word": "destination",
+      "translations": [
+        "Reiseziel",
+        "Zielort"
+      ],
+      "senses": [
+        "Ort, zu dem jemand unterwegs ist."
+      ],
+      "examples": [
+        "Wir kamen nachts an unserem Ziel an.",
+        "Bali ist ein beliebtes Reiseziel."
+      ]
+    },
+    {
+      "word": "sightseeing",
+      "translations": [
+        "Besichtigung",
+        "Sightseeing"
+      ],
+      "senses": [
+        "Besuch interessanter Orte als Tourist."
+      ],
+      "examples": [
+        "Wir haben uns den ganzen Tag Sehenswürdigkeiten angesehen.",
+        "Bleibt Zeit, um sich etwas anzusehen?"
+      ]
+    },
+    {
+      "word": "landmark",
+      "translations": [
+        "Wahrzeichen",
+        "Orientierungspunkt",
+        "Sehenswürdigkeit"
+      ],
+      "senses": [
+        "Bekanntes Gebäude oder bekannter Ort, den du leicht wiedererkennst."
+      ],
+      "examples": [
+        "Der Turm ist das wichtigste Wahrzeichen der Stadt.",
+        "Orientiere dich an der Kirche."
+      ]
+    },
+    {
+      "word": "souvenir",
+      "translations": [
+        "Souvenir",
+        "Andenken"
+      ],
+      "senses": [
+        "Gegenstand, den du zur Erinnerung an einen besuchten Ort kaufst."
+      ],
+      "examples": [
+        "Ich habe einen Magneten als Andenken gekauft.",
+        "Die Souvenirläden hier sind teuer."
+      ]
+    },
+    {
+      "word": "currency",
+      "translations": [
+        "Währung"
+      ],
+      "senses": [
+        "Geld, das in einem bestimmten Land als Zahlungsmittel verwendet wird."
+      ],
+      "examples": [
+        "Welche Währung hat Japan?",
+        "Wo kann ich Geld wechseln?"
+      ]
+    },
+    {
+      "word": "exchange rate",
+      "translations": [
+        "Wechselkurs"
+      ],
+      "senses": [
+        "Verhältnis, zu dem du eine Währung gegen eine andere tauschen kannst."
+      ],
+      "examples": [
+        "Am Flughafen ist der Wechselkurs schlecht.",
+        "Schau vor dem Bezahlen auf den Wechselkurs."
+      ]
+    },
+    {
+      "word": "tip",
+      "translations": [
+        "Trinkgeld",
+        "Tipp",
+        "Ratschlag"
+      ],
+      "senses": [
+        "Zusätzliches Geld, das du zum Beispiel im Restaurant oder im Taxi gibst.",
+        "Nützlicher Rat."
+      ],
+      "examples": [
+        "Ist das Trinkgeld in der Rechnung enthalten?",
+        "Danke für den Tipp mit dem Museum!"
+      ]
+    },
+    {
+      "word": "bill",
+      "translations": [
+        "Rechnung"
+      ],
+      "senses": [
+        "Zettel, auf dem steht, wie viel du im Restaurant bezahlen musst."
+      ],
+      "examples": [
+        "Können wir bitte die Rechnung haben?",
+        "Teilen wir uns die Rechnung."
+      ]
+    },
+    {
+      "word": "cuisine",
+      "translations": [
+        "Küche",
+        "Kochtradition"
+      ],
+      "senses": [
+        "Art zu kochen, die für ein Land oder eine Region typisch ist."
+      ],
+      "examples": [
+        "Ich liebe die italienische Küche.",
+        "Das Restaurant serviert Gerichte aus der Region."
+      ]
+    },
+    {
+      "word": "vacancy",
+      "translations": [
+        "freies Zimmer"
+      ],
+      "senses": [
+        "Zimmer in einem Hotel, das noch gebucht werden kann."
+      ],
+      "examples": [
+        "Tut mir leid, wir haben keine Zimmer mehr frei.",
+        "Auf dem Schild steht „Zimmer frei“."
+      ]
+    },
+    {
+      "word": "commute",
+      "translations": [
+        "zur Arbeit pendeln",
+        "Arbeitsweg"
+      ],
+      "senses": [
+        "Regelmäßig zwischen Wohnung und Arbeitsstelle hin- und herfahren."
+      ],
+      "examples": [
+        "Ich pendle mit dem Zug zur Arbeit.",
+        "Mein Arbeitsweg dauert eine Stunde."
+      ]
+    },
+    {
+      "word": "platform",
+      "translations": [
+        "Bahnsteig",
+        "Gleis"
+      ],
+      "senses": [
+        "Bereich im Bahnhof, an dem du in einen Zug ein- oder aussteigst."
+      ],
+      "examples": [
+        "Der Zug fährt von Gleis 4 ab.",
+        "Warte auf dem Bahnsteig."
+      ]
+    },
+    {
+      "word": "rent",
+      "translations": [
+        "mieten",
+        "Miete"
+      ],
+      "senses": [
+        "Geld dafür bezahlen, dass du etwas eine Zeit lang nutzen kannst."
+      ],
+      "examples": [
+        "Wir haben für eine Woche ein Auto gemietet.",
+        "Die Miete ist am Montag fällig."
+      ]
+    },
+    {
+      "word": "insurance",
+      "translations": [
+        "Versicherung",
+        "Versicherungsschutz"
+      ],
+      "senses": [
+        "Vereinbarung, nach der ein Unternehmen bei einem bestimmten Schaden oder Ereignis die Kosten ganz oder teilweise übernimmt."
+      ],
+      "examples": [
+        "Reise nicht ohne Krankenversicherung.",
+        "Deckt die Versicherung verlorenes Gepäck ab?"
+      ]
+    },
+    {
+      "word": "overbooked",
+      "translations": [
+        "überbucht"
+      ],
+      "senses": [
+        "So stark gebucht, dass mehr Plätze oder Zimmer verkauft wurden, als vorhanden sind."
+      ],
+      "examples": [
+        "Der Flug war überbucht.",
+        "Das Hotel ist heute Nacht überbucht."
+      ]
+    },
+    {
+      "word": "stranded",
+      "translations": [
+        "gestrandet",
+        "festgesessen"
+      ],
+      "senses": [
+        "Wegen eines Verkehrsproblems an einem Ort feststeckend."
+      ],
+      "examples": [
+        "Wir saßen über Nacht am Flughafen fest.",
+        "Tausende Passagiere sitzen fest."
+      ]
+    },
+    {
+      "word": "get lost",
+      "translations": [
+        "sich verlaufen",
+        "sich verfahren",
+        "sich verirren"
+      ],
+      "senses": [
+        "Nicht mehr wissen, wo du bist oder wie du an dein Ziel kommst."
+      ],
+      "examples": [
+        "Wir haben uns in der Altstadt verlaufen.",
+        "Nimm eine Karte mit, damit du dich nicht verläufst."
+      ]
+    },
+    {
+      "word": "directions",
+      "translations": [
+        "Wegbeschreibung",
+        "Wegweisung"
+      ],
+      "senses": [
+        "Erklärung, wie du zu einem bestimmten Ort kommst."
+      ],
+      "examples": [
+        "Kannst du mir den Weg zum Bahnhof erklären?",
+        "Ich bin seiner Wegbeschreibung gefolgt."
+      ]
+    },
+    {
+      "word": "nearby",
+      "translations": [
+        "in der Nähe",
+        "nahe gelegen"
+      ],
+      "senses": [
+        "Nicht weit entfernt."
+      ],
+      "examples": [
+        "Gibt es in der Nähe eine Apotheke?",
+        "Wir übernachteten in einem nahe gelegenen Dorf."
+      ]
+    }
+  ]
+}

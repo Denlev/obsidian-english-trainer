@@ -1,0 +1,1401 @@
+{
+  "pack": "topic-talk",
+  "lang": "de",
+  "title": "Kommunikation und Gespräche",
+  "description": "Bitten, Entschuldigungen, Meinungsverschiedenheiten, Standpunkte und höfliche Wendungen",
+  "words": [
+    {
+      "word": "interrupt",
+      "translations": [
+        "unterbrechen",
+        "ins Wort fallen"
+      ],
+      "senses": [
+        "Anfangen zu reden, bevor jemand zu Ende gesprochen hat."
+      ],
+      "examples": [
+        "Wenn du mich unterbrichst, vergesse ich ständig, was ich sagen wollte.",
+        "Sie fiel ihm ins Wort, um zu fragen, was das Wort bedeutete."
+      ]
+    },
+    {
+      "word": "clarify",
+      "translations": [
+        "klarstellen",
+        "erläutern"
+      ],
+      "senses": [
+        "Etwas erklären, damit es leichter zu verstehen ist."
+      ],
+      "examples": [
+        "Was genau meinst du mit „dringend“?",
+        "Lass mich erklären, warum ich Nein gesagt habe."
+      ]
+    },
+    {
+      "word": "misunderstand",
+      "translations": [
+        "falsch verstehen",
+        "missverstehen"
+      ],
+      "senses": [
+        "Etwas anders auffassen, als es gemeint ist."
+      ],
+      "examples": [
+        "Versteh mich nicht falsch. Ich fand die Idee gut.",
+        "In einer Textnachricht kann man einen Witz leicht falsch verstehen."
+      ]
+    },
+    {
+      "word": "disagree",
+      "translations": [
+        "anderer Meinung sein",
+        "nicht zustimmen"
+      ],
+      "senses": [
+        "Eine andere Meinung haben als jemand anderes."
+      ],
+      "examples": [
+        "Was das Ende angeht, bin ich anderer Meinung als du.",
+        "Wir sind uns in vielen Dingen uneinig, aber trotzdem befreundet."
+      ]
+    },
+    {
+      "word": "argue",
+      "translations": [
+        "streiten",
+        "argumentieren"
+      ],
+      "senses": [
+        "Sich im Ärger mit jemandem auseinandersetzen, der anderer Meinung ist.",
+        "Gründe dafür anführen, warum du etwas für wahr oder richtig hältst."
+      ],
+      "examples": [
+        "Sie stritten den ganzen Abend darüber, wer an der Reihe war.",
+        "Eva argumentiert, dass eine kürzere Rede besser ankäme."
+      ]
+    },
+    {
+      "word": "persuade",
+      "translations": [
+        "überreden",
+        "überzeugen"
+      ],
+      "senses": [
+        "Jemanden durch ein Gespräch dazu bringen, etwas zu tun."
+      ],
+      "examples": [
+        "Kannst du ihn überreden, zum Abendessen zu bleiben?",
+        "Sie überredete mich, dem Buch noch eine Chance zu geben."
+      ]
+    },
+    {
+      "word": "convince",
+      "translations": [
+        "überzeugen"
+      ],
+      "senses": [
+        "Jemanden dazu bringen, etwas für wahr oder lohnenswert zu halten."
+      ],
+      "examples": [
+        "Ohne Beweise überzeugst du mich nicht.",
+        "Seine Geschichte überzeugte mich davon, dass er die Wahrheit gesagt hatte."
+      ]
+    },
+    {
+      "word": "insist",
+      "translations": [
+        "darauf bestehen",
+        "beharren"
+      ],
+      "senses": [
+        "Mit Nachdruck sagen, dass etwas geschehen muss oder wahr ist."
+      ],
+      "examples": [
+        "Er besteht darauf, dass er meine Nachricht nie bekommen hat.",
+        "Ich bleibe nur zum Tee, wenn du darauf bestehst."
+      ]
+    },
+    {
+      "word": "complaint",
+      "translations": [
+        "Beschwerde",
+        "Beanstandung"
+      ],
+      "senses": [
+        "Mündliche oder schriftliche Äußerung darüber, dass dich etwas stört."
+      ],
+      "examples": [
+        "Mich stört nur, dass du mich nie vorher fragst.",
+        "Er hörte sich ihre Beschwerde an, ohne sie zu unterbrechen."
+      ]
+    },
+    {
+      "word": "request",
+      "translations": [
+        "Bitte",
+        "Anfrage"
+      ],
+      "senses": [
+        "Handlung, bei der du jemanden um etwas bittest, oft höflich oder förmlich."
+      ],
+      "examples": [
+        "Sie lehnte meine Bitte ab, mich nach Hause zu fahren.",
+        "Ich habe eine Bitte. Das bleibt bitte unter uns."
+      ]
+    },
+    {
+      "word": "refuse",
+      "translations": [
+        "ablehnen",
+        "sich weigern"
+      ],
+      "senses": [
+        "Sagen, dass du etwas nicht tun oder annehmen wirst."
+      ],
+      "examples": [
+        "Du kannst ruhig Nein sagen, wenn du mehr Zeit brauchst.",
+        "Er wollte erst antworten, nachdem ich erklärt hatte, warum ich fragte."
+      ]
+    },
+    {
+      "word": "decline",
+      "translations": [
+        "ablehnen",
+        "höflich absagen"
+      ],
+      "senses": [
+        "Ein Angebot, eine Einladung oder eine Bitte meist höflich ablehnen."
+      ],
+      "examples": [
+        "Ich bedankte mich für die Einladung, musste aber absagen.",
+        "Als wir ihn nach dem Streit fragten, wollte er sich dazu nicht äußern."
+      ]
+    },
+    {
+      "word": "suggestion",
+      "translations": [
+        "Vorschlag",
+        "Idee"
+      ],
+      "senses": [
+        "Idee, die du anderen vorschlägst, damit sie darüber nachdenken können."
+      ],
+      "examples": [
+        "Dein Vorschlag, sich früher zu treffen, ergibt Sinn.",
+        "Hat jemand eine Idee, wie wir anfangen könnten?"
+      ]
+    },
+    {
+      "word": "remind",
+      "translations": [
+        "erinnern",
+        "in Erinnerung rufen"
+      ],
+      "senses": [
+        "Jemanden auf etwas hinweisen, das er vergessen könnte."
+      ],
+      "examples": [
+        "Kannst du mich daran erinnern, was wir vereinbart haben?",
+        "Er erinnerte mich daran, dass ich mit Sprechen dran war."
+      ]
+    },
+    {
+      "word": "reply",
+      "translations": [
+        "antworten"
+      ],
+      "senses": [
+        "Jemandem mündlich oder schriftlich eine Antwort geben."
+      ],
+      "examples": [
+        "Denk kurz nach, bevor du antwortest.",
+        "Antworte bitte auf meine Nachricht, sobald du mit deiner Schwester gesprochen hast."
+      ]
+    },
+    {
+      "word": "admit",
+      "translations": [
+        "zugeben",
+        "eingestehen"
+      ],
+      "senses": [
+        "Sagen, dass etwas wahr ist, vor allem wenn es dir schwerfällt."
+      ],
+      "examples": [
+        "Ich gebe zu, dass ich beim ersten Mal nicht richtig zugehört habe.",
+        "Er gab zu, dass er sich zu schnell ein Urteil gebildet hatte."
+      ]
+    },
+    {
+      "word": "deny",
+      "translations": [
+        "bestreiten",
+        "leugnen"
+      ],
+      "senses": [
+        "Sagen, dass etwas nicht stimmt oder nicht geschehen ist."
+      ],
+      "examples": [
+        "Hat sie bestritten, dich egoistisch genannt zu haben?",
+        "Du kannst nicht bestreiten, dass er einen guten Einwand hatte."
+      ]
+    },
+    {
+      "word": "point of view",
+      "translations": [
+        "Standpunkt",
+        "Sichtweise"
+      ],
+      "senses": [
+        "Art, wie jemand eine Situation sieht oder darüber denkt."
+      ],
+      "examples": [
+        "Versuch, es aus der Sicht deines Bruders zu sehen.",
+        "Diese Sichtweise war mir neu."
+      ]
+    },
+    {
+      "word": "excuse me",
+      "translations": [
+        "Entschuldigung",
+        "Entschuldige bitte"
+      ],
+      "senses": [
+        "Höfliche Wendung, um jemanden anzusprechen oder sich für eine kurze Unterbrechung zu entschuldigen."
+      ],
+      "examples": [
+        "Entschuldigung, weißt du, wem diese Tasche gehört?",
+        "Entschuldigung, darf ich mal vorbei?"
+      ]
+    },
+    {
+      "word": "sorry to interrupt",
+      "translations": [
+        "Entschuldige, dass ich dich unterbreche"
+      ],
+      "senses": [
+        "Höfliche Entschuldigung, bevor du jemanden beim Sprechen unterbrichst."
+      ],
+      "examples": [
+        "Entschuldige, dass ich dich unterbreche, aber dein Taxi ist da.",
+        "Entschuldige, dass ich dich unterbreche. Kannst du den Namen noch mal sagen?"
+      ]
+    },
+    {
+      "word": "would you mind",
+      "translations": [
+        "Könntest du bitte …?",
+        "Hättest du etwas dagegen, wenn …?"
+      ],
+      "senses": [
+        "Höfliche Art, jemanden um etwas oder um Erlaubnis zu bitten."
+      ],
+      "examples": [
+        "Könntest du bitte die Musik leiser machen?",
+        "Hättest du etwas dagegen, wenn ich einen Freund mitbringe?"
+      ]
+    },
+    {
+      "word": "could you repeat that",
+      "translations": [
+        "Kannst du das noch mal sagen?",
+        "Kannst du das bitte wiederholen?"
+      ],
+      "senses": [
+        "Höfliche Bitte, das gerade Gesagte noch einmal zu hören."
+      ],
+      "examples": [
+        "Kannst du das noch mal sagen? In der Leitung war plötzlich nichts mehr zu hören.",
+        "Entschuldigung, kannst du das etwas langsamer wiederholen?"
+      ]
+    },
+    {
+      "word": "i see your point",
+      "translations": [
+        "Ich verstehe, was du meinst.",
+        "Ich kann deinen Einwand nachvollziehen."
+      ],
+      "senses": [
+        "Wendung, mit der du zeigst, dass du die Gründe für die Meinung deines Gegenübers verstehst."
+      ],
+      "examples": [
+        "Ich verstehe, was du meinst, aber wir können nicht alle einladen.",
+        "Ich verstehe, warum du die Rede kurz halten möchtest."
+      ]
+    },
+    {
+      "word": "no offence",
+      "translations": [
+        "Nichts für ungut.",
+        "Sei mir nicht böse."
+      ],
+      "senses": [
+        "Wendung, die eine möglicherweise verletzende Bemerkung abmildern soll."
+      ],
+      "examples": [
+        "Nichts für ungut, aber es dauert ewig, diese Geschichte zu erzählen.",
+        "Sei mir nicht böse, ich suche mir meine Kleidung lieber selbst aus."
+      ]
+    },
+    {
+      "word": "fair enough",
+      "translations": [
+        "Na gut.",
+        "Das kann ich verstehen."
+      ],
+      "senses": [
+        "Wendung, mit der du zu erkennen gibst, dass du die Begründung oder Entscheidung deines Gegenübers nachvollziehbar findest."
+      ],
+      "examples": [
+        "Na gut. Wir können morgen darüber reden.",
+        "Wenn du lieber allein gehen möchtest, ist das in Ordnung."
+      ]
+    },
+    {
+      "word": "disagreement",
+      "translations": [
+        "Meinungsverschiedenheit",
+        "Uneinigkeit"
+      ],
+      "senses": [
+        "Situation, in der Menschen zu einer Sache verschiedene Meinungen haben."
+      ],
+      "examples": [
+        "Wir waren uns uneinig, wo die Party stattfinden sollte.",
+        "Bei ihrer Meinungsverschiedenheit ging es ums Geld und nicht um die Gästeliste."
+      ]
+    },
+    {
+      "word": "respond",
+      "translations": [
+        "antworten",
+        "reagieren"
+      ],
+      "senses": [
+        "Auf etwas Gesagtes mit Worten oder einer Handlung reagieren."
+      ],
+      "examples": [
+        "Wie hat sie reagiert, als du es ihr erzählt hast?",
+        "Ich wusste nicht, was ich auf so eine persönliche Frage antworten sollte."
+      ]
+    },
+    {
+      "word": "rephrase",
+      "translations": [
+        "anders formulieren",
+        "umformulieren"
+      ],
+      "senses": [
+        "Denselben Gedanken mit anderen Worten ausdrücken."
+      ],
+      "examples": [
+        "Kannst du die Frage für mich anders formulieren?",
+        "Ich formulierte meine Bitte um, damit sie weniger fordernd klang."
+      ]
+    },
+    {
+      "word": "repeat",
+      "translations": [
+        "wiederholen",
+        "noch mal sagen"
+      ],
+      "senses": [
+        "Etwas noch einmal sagen."
+      ],
+      "examples": [
+        "Kannst du den letzten Teil bitte wiederholen?",
+        "Er wiederholte die Adresse, damit ich sie aufschreiben konnte."
+      ]
+    },
+    {
+      "word": "elaborate",
+      "translations": [
+        "ausführen",
+        "genauer erklären"
+      ],
+      "senses": [
+        "Zu etwas, das du gesagt hast, weitere Einzelheiten nennen."
+      ],
+      "examples": [
+        "Kannst du genauer erzählen, was nach dem Mittagessen passiert ist?",
+        "Sie sagte, sie sei unzufrieden, wollte aber nicht näher darauf eingehen."
+      ]
+    },
+    {
+      "word": "summarise",
+      "translations": [
+        "zusammenfassen",
+        "auf den Punkt bringen"
+      ],
+      "senses": [
+        "Das Wichtigste sagen, ohne auf alle Einzelheiten einzugehen."
+      ],
+      "examples": [
+        "Kannst du kurz zusammenfassen, was wir vereinbart haben, bevor alle gehen?",
+        "Er fasste ihren Gedanken in einem einzigen Satz zusammen."
+      ]
+    },
+    {
+      "word": "pronounce",
+      "translations": [
+        "aussprechen"
+      ],
+      "senses": [
+        "Ein Wort oder einen Namen mit bestimmten Lauten sagen."
+      ],
+      "examples": [
+        "Wie spricht man deinen Nachnamen aus?",
+        "Sie sprach seinen Namen gleich beim ersten Versuch richtig aus."
+      ]
+    },
+    {
+      "word": "tone",
+      "translations": [
+        "Ton",
+        "Tonfall"
+      ],
+      "senses": [
+        "Art, wie deine Stimme klingt und deine Gefühle verrät."
+      ],
+      "examples": [
+        "Durch seinen Tonfall klang eine einfache Frage wie eine Drohung.",
+        "An ihrem Tonfall merkte ich, dass sie scherzte."
+      ]
+    },
+    {
+      "word": "wording",
+      "translations": [
+        "Formulierung",
+        "Wortlaut"
+      ],
+      "senses": [
+        "Die Wörter, die jemand für einen bestimmten Gedanken gewählt hat."
+      ],
+      "examples": [
+        "Seine Entschuldigung war etwas kühl formuliert.",
+        "Lass uns die Nachricht etwas freundlicher formulieren, bevor wir sie abschicken."
+      ]
+    },
+    {
+      "word": "emphasis",
+      "translations": [
+        "Betonung",
+        "Nachdruck"
+      ],
+      "senses": [
+        "Besondere Hervorhebung eines Wortes oder Gedankens, um zu zeigen, dass er wichtig ist."
+      ],
+      "examples": [
+        "Sie betonte das Wort „jetzt“ besonders stark.",
+        "Er wiederholte die Warnung, um ihr mehr Nachdruck zu verleihen."
+      ]
+    },
+    {
+      "word": "imply",
+      "translations": [
+        "andeuten",
+        "zu verstehen geben"
+      ],
+      "senses": [
+        "Etwas durchblicken lassen, ohne es direkt zu sagen."
+      ],
+      "examples": [
+        "Willst du damit sagen, dass ich die Vase kaputtgemacht habe?",
+        "Ich wollte damit nicht andeuten, dass du falschlagst."
+      ]
+    },
+    {
+      "word": "hint",
+      "translations": [
+        "Andeutung",
+        "Hinweis"
+      ],
+      "senses": [
+        "Bemerkung, die etwas anklingen lässt, ohne es klar auszusprechen."
+      ],
+      "examples": [
+        "Ich deutete an, wie müde ich war.",
+        "Er verstand den Wink und wechselte das Thema."
+      ]
+    },
+    {
+      "word": "overhear",
+      "translations": [
+        "zufällig mithören",
+        "versehentlich mitbekommen"
+      ],
+      "senses": [
+        "Hören, was andere sagen, ohne absichtlich zuzuhören."
+      ],
+      "examples": [
+        "An diesem Tisch bekommt man jedes Gespräch mit.",
+        "Reden wir draußen, damit uns niemand mithören kann."
+      ]
+    },
+    {
+      "word": "mishear",
+      "translations": [
+        "sich verhören",
+        "falsch verstehen"
+      ],
+      "senses": [
+        "Beim Zuhören ein anderes Wort oder einen anderen Laut heraushören als den, der gesagt wurde."
+      ],
+      "examples": [
+        "Habe ich mich verhört, oder hast du Dienstag gesagt?",
+        "Am Telefon verstehen viele meinen Nachnamen falsch."
+      ]
+    },
+    {
+      "word": "whisper",
+      "translations": [
+        "flüstern"
+      ],
+      "senses": [
+        "So leise sprechen, dass nur wenige es hören können."
+      ],
+      "examples": [
+        "Sie flüsterte die Antwort, damit niemand sonst sie hören konnte.",
+        "Du brauchst nicht zu flüstern. Wir sind allein."
+      ]
+    },
+    {
+      "word": "mumble",
+      "translations": [
+        "murmeln",
+        "nuscheln"
+      ],
+      "senses": [
+        "So leise oder undeutlich sprechen, dass andere dich kaum verstehen."
+      ],
+      "examples": [
+        "Er murmelte eine Entschuldigung und sah auf den Boden.",
+        "Nuschle bitte nicht, wenn du deinen Namen sagst."
+      ]
+    },
+    {
+      "word": "hesitate",
+      "translations": [
+        "zögern"
+      ],
+      "senses": [
+        "Aus Unsicherheit einen Moment warten, bevor du etwas sagst oder tust."
+      ],
+      "examples": [
+        "Sie zögerte, bevor sie ihn fragte, wie viel er verdiente.",
+        "Zögere nicht, mich zu unterbrechen, wenn ich zu schnell rede."
+      ]
+    },
+    {
+      "word": "pause",
+      "translations": [
+        "Pause"
+      ],
+      "senses": [
+        "Kurze Unterbrechung einer Tätigkeit oder beim Sprechen."
+      ],
+      "examples": [
+        "Es entstand eine lange Pause, bevor jemand antwortete.",
+        "In einer Gesprächspause brachte ich die Reise zur Sprache."
+      ]
+    },
+    {
+      "word": "chat",
+      "translations": [
+        "plaudern",
+        "sich unterhalten",
+        "quatschen"
+      ],
+      "senses": [
+        "Sich freundlich und ungezwungen unterhalten."
+      ],
+      "examples": [
+        "Wir plauderten bei einem Kaffee über unsere Nachbarn.",
+        "Können wir nach dem Abendessen kurz quatschen?"
+      ]
+    },
+    {
+      "word": "small talk",
+      "translations": [
+        "Smalltalk",
+        "lockere Unterhaltung"
+      ],
+      "senses": [
+        "Höfliches Gespräch über alltägliche Dinge mit Leuten, die du kaum kennst."
+      ],
+      "examples": [
+        "Während wir auf den Aufzug warteten, plauderten wir ein bisschen.",
+        "Mit dem Wetter als Smalltalkthema macht man selten etwas falsch."
+      ]
+    },
+    {
+      "word": "gossip",
+      "translations": [
+        "Klatsch",
+        "Tratsch"
+      ],
+      "senses": [
+        "Gerede über das Privatleben anderer, das oft auf Vermutungen beruht."
+      ],
+      "examples": [
+        "Ich versuche, mich aus dem Büroklatsch herauszuhalten.",
+        "Die Geschichte über unsere Nachbarn ist reiner Klatsch."
+      ]
+    },
+    {
+      "word": "rumour",
+      "translations": [
+        "Gerücht"
+      ],
+      "senses": [
+        "Geschichte, die Leute weitererzählen, ohne zu wissen, ob sie stimmt."
+      ],
+      "examples": [
+        "Wo hast du das Gerücht gehört, dass das Café schließt?",
+        "Sie setzte das Gerücht aus Spaß in die Welt."
+      ]
+    },
+    {
+      "word": "compliment",
+      "translations": [
+        "Kompliment",
+        "Lob"
+      ],
+      "senses": [
+        "Bemerkung, mit der du jemanden oder etwas, das die Person getan hat, anerkennend hervorhebst."
+      ],
+      "examples": [
+        "Danke für das Kompliment zu meiner Rede.",
+        "Das war als Kompliment gemeint und nicht als Witz."
+      ]
+    },
+    {
+      "word": "tease",
+      "translations": [
+        "necken",
+        "aufziehen"
+      ],
+      "senses": [
+        "Sich über jemanden lustig machen, oft auf freundliche Art."
+      ],
+      "examples": [
+        "Meine Freunde ziehen mich mit meinen schlechten Witzen auf.",
+        "Ganz ruhig, ich necke dich doch nur."
+      ]
+    },
+    {
+      "word": "reassure",
+      "translations": [
+        "beruhigen",
+        "jemandem die Sorge nehmen"
+      ],
+      "senses": [
+        "Etwas sagen oder tun, damit sich jemand weniger Sorgen macht."
+      ],
+      "examples": [
+        "Ich rief sie an, um ihr zu versichern, dass alle in Sicherheit waren.",
+        "Er beruhigte mich und sagte, niemand habe meinen Witz persönlich genommen."
+      ]
+    },
+    {
+      "word": "informal",
+      "translations": [
+        "locker",
+        "ungezwungen",
+        "informell"
+      ],
+      "senses": [
+        "Entspannt und passend für Gespräche mit Freunden oder Bekannten."
+      ],
+      "examples": [
+        "Ist diese Begrüßung für eine erste E-Mail zu locker?",
+        "Vor dem Vorstellungsgespräch unterhielten wir uns ungezwungen."
+      ]
+    },
+    {
+      "word": "formal",
+      "translations": [
+        "förmlich",
+        "offiziell"
+      ],
+      "senses": [
+        "In einem höflichen, sorgfältigen Stil, wie er bei offiziellen Anlässen üblich ist."
+      ],
+      "examples": [
+        "Sie drückt sich sogar dann förmlich aus, wenn sie scherzt.",
+        "Deine Antwort muss nicht ganz so förmlich klingen."
+      ]
+    },
+    {
+      "word": "respectful",
+      "translations": [
+        "respektvoll",
+        "achtungsvoll"
+      ],
+      "senses": [
+        "So, dass du zeigst, dass du andere Menschen oder deren Ansichten achtest."
+      ],
+      "examples": [
+        "Du kannst anderer Meinung sein und trotzdem respektvoll bleiben.",
+        "Sie stellte direkte Fragen, blieb dabei aber respektvoll."
+      ]
+    },
+    {
+      "word": "blunt",
+      "translations": [
+        "unverblümt",
+        "geradeheraus"
+      ],
+      "senses": [
+        "So direkt, dass jemand sich davon vor den Kopf gestoßen fühlen kann."
+      ],
+      "examples": [
+        "Um es ganz direkt zu sagen, ich glaube seiner Version nicht.",
+        "Sie antwortete mir ziemlich unverblümt und wechselte dann das Thema."
+      ]
+    },
+    {
+      "word": "abrupt",
+      "translations": [
+        "schroff",
+        "abrupt"
+      ],
+      "senses": [
+        "Plötzlich und so kurz oder direkt, dass es unfreundlich wirkt."
+      ],
+      "examples": [
+        "Nach seiner abrupten Verabschiedung fragten sich alle, was passiert war.",
+        "Entschuldige, dass ich am Telefon so schroff zu dir war."
+      ]
+    },
+    {
+      "word": "sarcastic",
+      "translations": [
+        "sarkastisch",
+        "spöttisch"
+      ],
+      "senses": [
+        "Spöttisch, indem du etwa das Gegenteil von dem sagst, was du meinst."
+      ],
+      "examples": [
+        "Ich konnte nicht einschätzen, ob sein Dank sarkastisch gemeint war.",
+        "Deine sarkastische Antwort hat den Streit noch verschärft."
+      ]
+    },
+    {
+      "word": "offensive",
+      "translations": [
+        "beleidigend",
+        "anstößig"
+      ],
+      "senses": [
+        "So respektlos, dass Menschen sich dadurch angegriffen fühlen können."
+      ],
+      "examples": [
+        "Mehrere Gäste fanden den Witz beleidigend.",
+        "Er nahm die beleidigende Bemerkung zurück und entschuldigte sich."
+      ]
+    },
+    {
+      "word": "impolite",
+      "translations": [
+        "unhöflich"
+      ],
+      "senses": [
+        "So, dass jemand die üblichen Umgangsformen missachtet."
+      ],
+      "examples": [
+        "Wäre es unhöflich, sie nach ihrem Alter zu fragen?",
+        "Er fand es unhöflich, ihr Gespräch zu unterbrechen."
+      ]
+    },
+    {
+      "word": "apologetic",
+      "translations": [
+        "bedauernd",
+        "zerknirscht"
+      ],
+      "senses": [
+        "So, dass man merkt, dass dir etwas leidtut, das du getan hast."
+      ],
+      "examples": [
+        "Als sie zurückrief, klang es, als täte es ihr leid.",
+        "Als er mich unterbrach, lächelte er entschuldigend."
+      ]
+    },
+    {
+      "word": "sincere",
+      "translations": [
+        "aufrichtig",
+        "ehrlich"
+      ],
+      "senses": [
+        "Ehrlich in dem, was du fühlst oder glaubst."
+      ],
+      "examples": [
+        "Für mich klang das nach einer aufrichtigen Entschuldigung.",
+        "Sie bedankte sich kurz, aber aufrichtig."
+      ]
+    },
+    {
+      "word": "diplomatic",
+      "translations": [
+        "diplomatisch",
+        "taktvoll"
+      ],
+      "senses": [
+        "Geschickt im Umgang mit anderen, ohne sie zu kränken oder Streit auszulösen."
+      ],
+      "examples": [
+        "Wie kann man taktvoll sagen, dass die Suppe kalt ist?",
+        "Sie äußerte sich diplomatisch über die furchtbare neue Frisur ihrer Freundin."
+      ]
+    },
+    {
+      "word": "assertive",
+      "translations": [
+        "selbstbewusst",
+        "bestimmt"
+      ],
+      "senses": [
+        "Fähig, ruhig und selbstsicher zu sagen, was du willst oder denkst."
+      ],
+      "examples": [
+        "Versuch bestimmt aufzutreten, wenn du dein Geld zurückverlangst.",
+        "Er antwortete klar und bestimmt, ohne laut zu werden."
+      ]
+    },
+    {
+      "word": "harsh",
+      "translations": [
+        "hart",
+        "scharf"
+      ],
+      "senses": [
+        "Sehr kritisch oder unfreundlich, sodass es jemanden verletzen kann."
+      ],
+      "examples": [
+        "Das war etwas hart. Er wollte doch nur helfen.",
+        "Sie bereute, dass sie in so einem scharfen Ton mit ihm gesprochen hatte."
+      ]
+    },
+    {
+      "word": "frankly",
+      "translations": [
+        "offen gesagt",
+        "ganz offen"
+      ],
+      "senses": [
+        "Offen und direkt, auch wenn es um etwas Unangenehmes geht."
+      ],
+      "examples": [
+        "Offen gesagt hat mich verletzt, was du gesagt hast.",
+        "Er sprach ganz offen darüber, warum ihre Freundschaft zu Ende gegangen war."
+      ]
+    },
+    {
+      "word": "personally",
+      "translations": [
+        "ich persönlich",
+        "meiner Meinung nach"
+      ],
+      "senses": [
+        "Ausdruck, mit dem du deine eigene Meinung oder deine Gefühle einleitest."
+      ],
+      "examples": [
+        "Ich persönlich würde ihm noch eine Chance geben.",
+        "Ich persönlich finde, du hast das Gespräch gut gemeistert."
+      ]
+    },
+    {
+      "word": "apparently",
+      "translations": [
+        "anscheinend",
+        "offenbar"
+      ],
+      "senses": [
+        "Ausdruck für etwas, das wahr zu sein scheint oder das dir jemand erzählt hat."
+      ],
+      "examples": [
+        "Anscheinend dachte sie, ich würde von jemand anderem sprechen.",
+        "Offenbar reden sie wieder miteinander."
+      ]
+    },
+    {
+      "word": "honestly",
+      "translations": [
+        "ehrlich",
+        "ehrlich gesagt"
+      ],
+      "senses": [
+        "So, dass du ausdrückst, was du wirklich denkst oder fühlst."
+      ],
+      "examples": [
+        "Ehrlich gesagt konnte ich der Hälfte von dem, was er sagte, nicht folgen.",
+        "Sag mir ehrlich, was dich an meiner Antwort gestört hat."
+      ]
+    },
+    {
+      "word": "criticise",
+      "translations": [
+        "kritisieren",
+        "bemängeln"
+      ],
+      "senses": [
+        "Sagen, was du an jemandem oder an etwas falsch findest."
+      ],
+      "examples": [
+        "Er kritisierte die Idee, ohne mich ausreden zu lassen.",
+        "Versuch, den Plan zu kritisieren, ohne der Person die Schuld zu geben."
+      ]
+    },
+    {
+      "word": "insult",
+      "translations": [
+        "beleidigen",
+        "beschimpfen"
+      ],
+      "senses": [
+        "Sich sehr respektlos gegenüber jemandem oder über jemanden äußern."
+      ],
+      "examples": [
+        "Du musst ihn nicht beleidigen, um deinen Standpunkt klarzumachen.",
+        "Sie verließ den Raum, nachdem er ihren Freund beleidigt hatte."
+      ]
+    },
+    {
+      "word": "offend",
+      "translations": [
+        "kränken",
+        "vor den Kopf stoßen"
+      ],
+      "senses": [
+        "Jemanden durch eine respektlose Bemerkung oder Handlung verletzen."
+      ],
+      "examples": [
+        "Ich wollte dich mit dem Witz nicht kränken.",
+        "Seine Frage kränkte sie, obwohl er sie für harmlos hielt."
+      ]
+    },
+    {
+      "word": "contradict",
+      "translations": [
+        "widersprechen"
+      ],
+      "senses": [
+        "Das Gegenteil von dem sagen, was jemand anderes gesagt hat."
+      ],
+      "examples": [
+        "Trau dich, mir zu widersprechen, wenn ich falschliege.",
+        "Sie widersprach ihm, sobald er das Datum erwähnte."
+      ]
+    },
+    {
+      "word": "objection",
+      "translations": [
+        "Einwand",
+        "Widerspruch"
+      ],
+      "senses": [
+        "Grund, den du gegen einen Plan oder eine Idee anführst."
+      ],
+      "examples": [
+        "Mein wichtigster Einwand ist, dass niemand die Nachbarn gefragt hat.",
+        "Hat jemand etwas dagegen, wenn wir uns am Sonntag treffen?"
+      ]
+    },
+    {
+      "word": "remark",
+      "translations": [
+        "Bemerkung",
+        "Äußerung"
+      ],
+      "senses": [
+        "Etwas, das du in einem Gespräch über jemanden oder etwas sagst."
+      ],
+      "examples": [
+        "Ihre Bemerkung über meine Haare kam für mich völlig überraschend.",
+        "Er lachte über eine Bemerkung, die ich nicht mitbekommen hatte."
+      ]
+    },
+    {
+      "word": "comment",
+      "translations": [
+        "Kommentar",
+        "Bemerkung"
+      ],
+      "senses": [
+        "Mündliche oder schriftliche Äußerung, mit der du deine Meinung oder Reaktion mitteilst."
+      ],
+      "examples": [
+        "Ihr Kommentar brachte mich dazu, das Problem anders zu sehen.",
+        "Er bat uns, unter dem Video Kommentare zu hinterlassen."
+      ]
+    },
+    {
+      "word": "let me finish",
+      "translations": [
+        "Lass mich ausreden.",
+        "Lass mich bitte zu Ende reden."
+      ],
+      "senses": [
+        "Bitte, mit der du jemanden aufforderst, dich weiterreden zu lassen."
+      ],
+      "examples": [
+        "Lass mich ausreden, dann kannst du mir sagen, was du denkst.",
+        "Lass mich bitte ausreden, bevor du antwortest."
+      ]
+    },
+    {
+      "word": "acknowledge",
+      "translations": [
+        "anerkennen",
+        "einräumen"
+      ],
+      "senses": [
+        "Zeigen, dass du eine Tatsache akzeptierst oder einen Einwand gelten lässt."
+      ],
+      "examples": [
+        "Sie räumte ein, dass meine Frage berechtigt war.",
+        "Gib erst einmal zu, womit er recht hat, bevor du ihm widersprichst."
+      ]
+    },
+    {
+      "word": "concede",
+      "translations": [
+        "zugestehen",
+        "einräumen"
+      ],
+      "senses": [
+        "Etwas als wahr anerkennen, nachdem du es zunächst bestritten oder dich dagegen gewehrt hast."
+      ],
+      "examples": [
+        "Ich gebe zu, dass du mich vor dem Verkehr gewarnt hast.",
+        "Schließlich räumte er ein, dass ihre Erklärung mehr Sinn ergab."
+      ]
+    },
+    {
+      "word": "sympathise",
+      "translations": [
+        "Mitgefühl haben",
+        "Verständnis zeigen"
+      ],
+      "senses": [
+        "Die Probleme oder Gefühle einer anderen Person verstehen und Anteil nehmen."
+      ],
+      "examples": [
+        "Ich verstehe dich, aber es hilft nichts, ihn anzuschreien.",
+        "Sie zeigte Verständnis, als ich ihr erzählte, was passiert war."
+      ]
+    },
+    {
+      "word": "subtly",
+      "translations": [
+        "unauffällig",
+        "auf subtile Weise"
+      ],
+      "senses": [
+        "Auf eine indirekte Art, die schwer zu bemerken ist."
+      ],
+      "examples": [
+        "Als das Geld zur Sprache kam, wechselte er unauffällig das Thema.",
+        "Sie ließ vorsichtig durchblicken, dass es Zeit war zu gehen."
+      ]
+    },
+    {
+      "word": "attentive",
+      "translations": [
+        "aufmerksam"
+      ],
+      "senses": [
+        "Genau zuhörend oder hinsehend und dabei Interesse zeigend."
+      ],
+      "examples": [
+        "Er hört aufmerksam zu, selbst wenn die Geschichte länger dauert.",
+        "Die Gruppe hörte aufmerksam zu, während sie ihre Idee erklärte."
+      ]
+    },
+    {
+      "word": "reasonable",
+      "translations": [
+        "vernünftig",
+        "nachvollziehbar",
+        "angemessen"
+      ],
+      "senses": [
+        "In der jeweiligen Situation fair und sinnvoll."
+      ],
+      "examples": [
+        "Das scheint mir eine berechtigte Bitte zu sein.",
+        "Sie erklärte nachvollziehbar, warum sie früher gegangen war."
+      ]
+    },
+    {
+      "word": "convincing",
+      "translations": [
+        "überzeugend"
+      ],
+      "senses": [
+        "So, dass andere etwas für wahr oder richtig halten."
+      ],
+      "examples": [
+        "Ich fand seine Ausrede wenig überzeugend.",
+        "Sie legte überzeugend dar, warum wir beide einladen sollten."
+      ]
+    },
+    {
+      "word": "hurtful",
+      "translations": [
+        "verletzend",
+        "kränkend"
+      ],
+      "senses": [
+        "So, dass es jemanden seelisch verletzt, besonders durch Worte."
+      ],
+      "examples": [
+        "Auch ein Witz kann manchmal verletzend sein.",
+        "Sie sagte ihm, wie sehr sein Schweigen sie verletzt hatte."
+      ]
+    },
+    {
+      "word": "constructive",
+      "translations": [
+        "konstruktiv",
+        "hilfreich"
+      ],
+      "senses": [
+        "Darauf gerichtet, etwas zu verbessern oder ein Problem zu lösen."
+      ],
+      "examples": [
+        "Versuch, hilfreiche Tipps zu geben, statt auf jeden Fehler hinzuweisen.",
+        "Das Gespräch wurde konstruktiver, nachdem alle zu Wort gekommen waren."
+      ]
+    },
+    {
+      "word": "flatter",
+      "translations": [
+        "schmeicheln",
+        "Komplimente machen"
+      ],
+      "senses": [
+        "Jemanden loben, oft weil du möchtest, dass er dich mag."
+      ],
+      "examples": [
+        "Schmeichle mir nicht. Sag mir, was du wirklich denkst.",
+        "Er versuchte, ihr zu schmeicheln, bevor er sie um einen Gefallen bat."
+      ]
+    },
+    {
+      "word": "banter",
+      "translations": [
+        "freundschaftliche Frotzeleien",
+        "Geplänkel"
+      ],
+      "senses": [
+        "Lockeres Gespräch, bei dem man sich gegenseitig aufzieht."
+      ],
+      "examples": [
+        "Mit ihren Sprüchen brachten sie den ganzen Tisch zum Lachen.",
+        "Es fing als Geplänkel an und wurde dann zu einem richtigen Streit."
+      ]
+    },
+    {
+      "word": "greet",
+      "translations": [
+        "begrüßen",
+        "grüßen",
+        "Hallo sagen"
+      ],
+      "senses": [
+        "Beim Treffen Hallo sagen oder jemanden willkommen heißen."
+      ],
+      "examples": [
+        "Wie würdest du jemanden begrüßen, den du bisher nur aus dem Internet kennst?",
+        "Als ich hereinkam, begrüßte sie mich mit meinem Namen."
+      ]
+    },
+    {
+      "word": "greeting",
+      "translations": [
+        "Begrüßung",
+        "Gruß"
+      ],
+      "senses": [
+        "Worte oder Gesten, mit denen du jemanden begrüßt."
+      ],
+      "examples": [
+        "Zur Begrüßung bekam ich nur ein kurzes Winken.",
+        "Ihre fröhliche Begrüßung nahm mir die Anspannung."
+      ]
+    },
+    {
+      "word": "warn",
+      "translations": [
+        "warnen",
+        "vorwarnen"
+      ],
+      "senses": [
+        "Jemanden auf eine mögliche Gefahr oder ein Problem aufmerksam machen."
+      ],
+      "examples": [
+        "Warn mich bitte vor, bevor du das Thema ansprichst.",
+        "Sie warnte ihn, seine Frage könnte unhöflich klingen."
+      ]
+    },
+    {
+      "word": "swear",
+      "translations": [
+        "schwören",
+        "fluchen"
+      ],
+      "senses": [
+        "Mit großem Nachdruck versichern, dass etwas stimmt oder geschehen wird.",
+        "Schimpfwörter benutzen, besonders wenn du wütend bist."
+      ],
+      "examples": [
+        "Ich schwöre, ich habe niemandem erzählt, was du gesagt hast.",
+        "Fluch bitte nicht vor den Kindern."
+      ]
+    },
+    {
+      "word": "proposal",
+      "translations": [
+        "Vorschlag",
+        "Entwurf"
+      ],
+      "senses": [
+        "Plan oder Idee, die anderen zur Diskussion oder Zustimmung vorgelegt wird."
+      ],
+      "examples": [
+        "Niemand hatte etwas gegen ihren Vorschlag, sich draußen zu treffen.",
+        "Möchte noch jemand über den Vorschlag sprechen, bevor wir abstimmen?"
+      ]
+    },
+    {
+      "word": "assume",
+      "translations": [
+        "annehmen",
+        "davon ausgehen"
+      ],
+      "senses": [
+        "Etwas für wahr halten, ohne es vorher zu prüfen."
+      ],
+      "examples": [
+        "Geh nicht davon aus, dass alle einverstanden sind, nur weil niemand etwas sagt.",
+        "Sie ging davon aus, dass ich wusste, warum alle so aufgebracht waren."
+      ]
+    },
+    {
+      "word": "exaggerate",
+      "translations": [
+        "übertreiben"
+      ],
+      "senses": [
+        "Etwas größer, schlimmer oder wichtiger darstellen, als es ist."
+      ],
+      "examples": [
+        "Du übertreibst. Ich war nur fünf Minuten zu spät.",
+        "Wenn er eine Geschichte erzählt, übertreibt er gern."
+      ]
+    },
+    {
+      "word": "sceptical",
+      "translations": [
+        "skeptisch",
+        "voller Zweifel"
+      ],
+      "senses": [
+        "Erst mit weiteren Informationen oder Beweisen bereit, etwas zu glauben."
+      ],
+      "examples": [
+        "Sie sah skeptisch aus, als ich sagte, er habe sich geändert.",
+        "Ich bin skeptisch, ob er sich an sein Versprechen hält, mich nicht mehr zu unterbrechen."
+      ]
+    },
+    {
+      "word": "grumble",
+      "translations": [
+        "murren",
+        "meckern"
+      ],
+      "senses": [
+        "Sich leise beschweren, oft über Kleinigkeiten."
+      ],
+      "examples": [
+        "Er murrte wegen des Lärms, blieb aber am Tisch sitzen.",
+        "Murre nicht vor dich hin. Sag uns, was los ist."
+      ]
+    },
+    {
+      "word": "ramble",
+      "translations": [
+        "abschweifen",
+        "weitschweifig reden"
+      ],
+      "senses": [
+        "Lange reden und dabei immer wieder vom eigentlichen Thema abkommen."
+      ],
+      "examples": [
+        "Wenn ich nervös bin, schweife ich beim Reden leicht ab.",
+        "Er redete weitschweifig weiter, bis ihm jemand eine direkte Frage stellte."
+      ]
+    },
+    {
+      "word": "bicker",
+      "translations": [
+        "sich zanken",
+        "sich wegen Kleinigkeiten streiten"
+      ],
+      "senses": [
+        "Sich gereizt über Dinge streiten, die kaum wichtig sind."
+      ],
+      "examples": [
+        "Sie zanken sich jedes Mal, wenn sie zusammen einen Film aussuchen.",
+        "Wir stritten die ganze Fahrt über den besten Weg."
+      ]
+    },
+    {
+      "word": "dialogue",
+      "translations": [
+        "Dialog",
+        "Gespräch"
+      ],
+      "senses": [
+        "Gespräch zwischen Menschen, das besonders dazu dienen kann, einander besser zu verstehen."
+      ],
+      "examples": [
+        "Beide Seiten sagten, sie wollten ein offenes Gespräch.",
+        "Mit Fragen kann aus einem Vortrag ein Gespräch werden."
+      ]
+    },
+    {
+      "word": "let's agree to disagree",
+      "translations": [
+        "Belassen wir es dabei.",
+        "Wir bleiben einfach unterschiedlicher Meinung."
+      ],
+      "senses": [
+        "Vorschlag, einen Streit zu beenden und die unterschiedlichen Meinungen stehen zu lassen."
+      ],
+      "examples": [
+        "Belassen wir es dabei. Wir kommen so nicht weiter.",
+        "Was das Ende angeht, bleiben wir einfach unterschiedlicher Meinung und bestellen Nachtisch."
+      ]
+    },
+    {
+      "word": "thanks anyway",
+      "translations": [
+        "Trotzdem danke.",
+        "Danke für deine Mühe."
+      ],
+      "senses": [
+        "Höfliche Wendung, um dich bei jemandem zu bedanken, dessen Hilfe dein Problem nicht gelöst hat."
+      ],
+      "examples": [
+        "Ich habe eine andere Mitfahrgelegenheit gefunden, aber trotzdem danke.",
+        "Nein, das ist der falsche Schlüssel. Trotzdem danke."
+      ]
+    }
+  ]
+}

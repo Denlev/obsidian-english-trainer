@@ -1,0 +1,1390 @@
+{
+  "pack": "topic-tech",
+  "lang": "de",
+  "title": "Geräte und Internet",
+  "description": "Smartphones, Apps, soziale Medien und Sicherheit",
+  "words": [
+    {
+      "word": "smartphone",
+      "translations": [
+        "Smartphone",
+        "Handy"
+      ],
+      "senses": [
+        "Mobiltelefon, auf dem Apps laufen und mit dem du ins Internet kannst."
+      ],
+      "examples": [
+        "Ich scanne Kassenbons mit meinem Smartphone.",
+        "Ihr Smartphone fiel zwischen die Sitze."
+      ]
+    },
+    {
+      "word": "app",
+      "translations": [
+        "App",
+        "Anwendung"
+      ],
+      "senses": [
+        "Programm, das du auf einem Handy, Tablet oder Computer benutzt."
+      ],
+      "examples": [
+        "Welche App benutzt du für Karten?",
+        "Die Banking-App fragt nach meinem Fingerabdruck."
+      ]
+    },
+    {
+      "word": "charger",
+      "translations": [
+        "Ladegerät"
+      ],
+      "senses": [
+        "Gerät, mit dem du einen Akku wieder auflädst."
+      ],
+      "examples": [
+        "Kann ich dein Ladegerät bis zum Mittagessen ausleihen?",
+        "Mit diesem Ladegerät können wir beide Handys aufladen."
+      ]
+    },
+    {
+      "word": "battery",
+      "translations": [
+        "Akku",
+        "Batterie"
+      ],
+      "senses": [
+        "Teil, das ein Gerät mit Strom versorgt, wenn es nicht angeschlossen ist."
+      ],
+      "examples": [
+        "Mein Akku hält kaum bis zur Mittagspause.",
+        "Den Akku auszutauschen war günstiger, als ein neues Handy zu kaufen."
+      ]
+    },
+    {
+      "word": "password",
+      "translations": [
+        "Passwort",
+        "Kennwort"
+      ],
+      "senses": [
+        "Geheimes Wort oder Zeichenfolge, mit der du Zugang bekommst."
+      ],
+      "examples": [
+        "Ich habe das Passwort für mein altes Konto vergessen.",
+        "Diese Website verlangt ein längeres Passwort."
+      ]
+    },
+    {
+      "word": "account",
+      "translations": [
+        "Konto",
+        "Benutzerkonto"
+      ],
+      "senses": [
+        "Persönlicher Zugang zu einem Onlinedienst."
+      ],
+      "examples": [
+        "Ich habe für die Arbeit ein eigenes Konto eingerichtet.",
+        "Kann ich dasselbe Konto auf beiden Tablets verwenden?"
+      ]
+    },
+    {
+      "word": "notification",
+      "translations": [
+        "Benachrichtigung",
+        "Mitteilung"
+      ],
+      "senses": [
+        "Meldung einer App oder eines Geräts, die dich über etwas Neues informiert."
+      ],
+      "examples": [
+        "Die Benachrichtigung erschien, während ich ein Video aufnahm.",
+        "Ich habe die Benachrichtigungen aus dem Gruppenchat ausgeschaltet."
+      ]
+    },
+    {
+      "word": "settings",
+      "translations": [
+        "Einstellungen"
+      ],
+      "senses": [
+        "Optionen, mit denen du ändern kannst, wie ein Gerät oder eine App funktioniert."
+      ],
+      "examples": [
+        "Öffne die Einstellungen und stell die Schrift größer.",
+        "In deinen Privatsphäre-Einstellungen siehst du, wer deine Beiträge sehen kann."
+      ]
+    },
+    {
+      "word": "screenshot",
+      "translations": [
+        "Screenshot",
+        "Bildschirmfoto"
+      ],
+      "senses": [
+        "Bild davon, was zu einem bestimmten Zeitpunkt auf deinem Bildschirm zu sehen ist."
+      ],
+      "examples": [
+        "Schick mir einen Screenshot von der Fehlermeldung.",
+        "Auf dem Screenshot steht die falsche Adresse."
+      ]
+    },
+    {
+      "word": "update",
+      "translations": [
+        "Update",
+        "Aktualisierung"
+      ],
+      "senses": [
+        "Neuere Version einer App oder eines Systems, die du installieren kannst."
+      ],
+      "examples": [
+        "Seit dem letzten Update funktioniert die Kamera wieder.",
+        "Das Update hat die Hälfte meines freien Speicherplatzes belegt."
+      ]
+    },
+    {
+      "word": "download",
+      "translations": [
+        "herunterladen",
+        "runterladen"
+      ],
+      "senses": [
+        "Etwas aus dem Internet auf das eigene Gerät kopieren."
+      ],
+      "examples": [
+        "Lade die Karte herunter, bevor wir losfahren.",
+        "Sie hat die Fotos auf ihr Tablet heruntergeladen."
+      ]
+    },
+    {
+      "word": "upload",
+      "translations": [
+        "hochladen"
+      ],
+      "senses": [
+        "Eine Datei vom eigenen Gerät an eine Website oder einen Onlinedienst übertragen."
+      ],
+      "examples": [
+        "Das Hochladen des Videos hat zehn Minuten gedauert.",
+        "Ich habe versehentlich das bearbeitete Foto hochgeladen."
+      ]
+    },
+    {
+      "word": "log in",
+      "translations": [
+        "sich anmelden",
+        "sich einloggen"
+      ],
+      "senses": [
+        "Sich mit dem eigenen Konto Zugang zu einer Website oder App verschaffen."
+      ],
+      "examples": [
+        "Du kannst dich mit deiner E-Mail-Adresse anmelden.",
+        "Seit ich meine Nummer geändert habe, kann ich mich nicht mehr einloggen."
+      ]
+    },
+    {
+      "word": "browser",
+      "translations": [
+        "Browser",
+        "Webbrowser"
+      ],
+      "senses": [
+        "Programm, mit dem du Webseiten aufrufst und ansiehst."
+      ],
+      "examples": [
+        "Versuch, den Link in einem anderen Browser zu öffnen.",
+        "Mein Browser merkt sich, welche Seiten ich offen hatte."
+      ]
+    },
+    {
+      "word": "wireless",
+      "translations": [
+        "kabellos",
+        "drahtlos"
+      ],
+      "senses": [
+        "So, dass ein Gerät ohne Kabel verbunden oder geladen werden kann."
+      ],
+      "examples": [
+        "Meine kabellose Maus verliert ständig die Verbindung.",
+        "Kann dieses Modell kabellos geladen werden?"
+      ]
+    },
+    {
+      "word": "username",
+      "translations": [
+        "Benutzername",
+        "Anmeldename"
+      ],
+      "senses": [
+        "Name, unter dem dich ein Dienst erkennt."
+      ],
+      "examples": [
+        "Dieser Benutzername ist schon vergeben.",
+        "Ihr Benutzername steht unter dem Foto."
+      ]
+    },
+    {
+      "word": "touchscreen",
+      "translations": [
+        "Touchscreen",
+        "Berührungsbildschirm"
+      ],
+      "senses": [
+        "Bildschirm, der auf Berührungen reagiert."
+      ],
+      "examples": [
+        "Wenn meine Finger nass sind, reagiert der Touchscreen nicht mehr.",
+        "Mit ihren Handschuhen kann man einen Touchscreen bedienen."
+      ]
+    },
+    {
+      "word": "profile",
+      "translations": [
+        "Profil",
+        "Profilseite"
+      ],
+      "senses": [
+        "Persönliche Seite auf einer Website mit Angaben über dich."
+      ],
+      "examples": [
+        "In meinem Profil ist noch mein altes Foto zu sehen.",
+        "Nach dem Streit stellte er sein Profil auf privat."
+      ]
+    },
+    {
+      "word": "install",
+      "translations": [
+        "installieren"
+      ],
+      "senses": [
+        "Ein Programm auf ein Gerät bringen und dort für die Benutzung einrichten."
+      ],
+      "examples": [
+        "Installiere die App aus dem offiziellen Store.",
+        "Ich habe das Update installiert, während mein Handy geladen wurde."
+      ]
+    },
+    {
+      "word": "tab",
+      "translations": [
+        "Tab",
+        "Registerkarte"
+      ],
+      "senses": [
+        "Teil eines Browsers oder einer App, über den du zwischen geöffneten Seiten wechseln kannst."
+      ],
+      "examples": [
+        "Lass das Rezept in einem anderen Tab offen.",
+        "Während des Anrufs habe ich den falschen Tab geschlossen."
+      ]
+    },
+    {
+      "word": "attachment",
+      "translations": [
+        "Anhang",
+        "Dateianhang"
+      ],
+      "senses": [
+        "Datei, die mit einer E-Mail oder einer anderen Nachricht verschickt wird."
+      ],
+      "examples": [
+        "Der Anhang ist zu groß für eine E-Mail.",
+        "Öffne nie einen Anhang von jemandem, den du nicht kennst."
+      ]
+    },
+    {
+      "word": "video call",
+      "translations": [
+        "Videoanruf"
+      ],
+      "senses": [
+        "Anruf, bei dem sich die Gesprächspartner live sehen können."
+      ],
+      "examples": [
+        "Wir hatten unseren ersten Videoanruf mit dem neuen Lehrer.",
+        "Mein Handy wurde während des Videoanrufs heiß."
+      ]
+    },
+    {
+      "word": "group chat",
+      "translations": [
+        "Gruppenchat"
+      ],
+      "senses": [
+        "Onlinegespräch, in dem mehrere Leute Nachrichten lesen und schreiben können."
+      ],
+      "examples": [
+        "Stell die Fotos vom Picknick in den Gruppenchat.",
+        "Nach dem Ende des Kurses bin ich aus dem Gruppenchat ausgetreten."
+      ]
+    },
+    {
+      "word": "mobile data",
+      "translations": [
+        "mobile Daten",
+        "mobiles Internet"
+      ],
+      "senses": [
+        "Internetzugang über das Mobilfunknetz."
+      ],
+      "examples": [
+        "Schalte die mobilen Daten aus, bevor du ihm dein Handy leihst.",
+        "Videos verbrauchen viel mobiles Datenvolumen."
+      ]
+    },
+    {
+      "word": "signal",
+      "translations": [
+        "Empfang",
+        "Signal"
+      ],
+      "senses": [
+        "Funkwellen, über die ein Handy oder ein anderes Gerät eine Verbindung aufbaut."
+      ],
+      "examples": [
+        "Im Keller gibt es keinen Empfang.",
+        "Am Fenster hat mein Handy besseren Empfang."
+      ]
+    },
+    {
+      "word": "scroll",
+      "translations": [
+        "scrollen",
+        "weiterblättern"
+      ],
+      "senses": [
+        "Den Bildschirminhalt verschieben, um einen anderen Teil davon zu sehen."
+      ],
+      "examples": [
+        "Scroll nach unten, um die älteren Kommentare zu sehen.",
+        "Ich bin dreimal an derselben Anzeige vorbeigescrollt."
+      ]
+    },
+    {
+      "word": "swipe",
+      "translations": [
+        "wischen",
+        "mit dem Finger streichen"
+      ],
+      "senses": [
+        "Den Finger in einer schnellen Bewegung über einen Touchscreen ziehen."
+      ],
+      "examples": [
+        "Wisch nach links, um das nächste Foto zu sehen.",
+        "Sie wischte die Benachrichtigung weg, ohne sie zu lesen."
+      ]
+    },
+    {
+      "word": "tap",
+      "translations": [
+        "antippen",
+        "tippen"
+      ],
+      "senses": [
+        "Den Bildschirm kurz mit dem Finger berühren."
+      ],
+      "examples": [
+        "Tipp auf die Glocke, um deine Benachrichtigungen zu sehen.",
+        "Ich habe versehentlich den falschen Kontakt angetippt."
+      ]
+    },
+    {
+      "word": "restart",
+      "translations": [
+        "neu starten",
+        "einen Neustart durchführen"
+      ],
+      "senses": [
+        "Ein Gerät oder Programm beenden und danach wieder starten."
+      ],
+      "examples": [
+        "Versuch, das Handy ohne angeschlossenes Kabel neu zu starten.",
+        "Das Tablet startete mitten im Update neu."
+      ]
+    },
+    {
+      "word": "storage",
+      "translations": [
+        "Speicherplatz",
+        "Speicher"
+      ],
+      "senses": [
+        "Platz auf einem Gerät oder im Internet, auf dem Dateien und Apps abgelegt werden."
+      ],
+      "examples": [
+        "Videos belegen den größten Teil des Speicherplatzes auf meinem Handy.",
+        "Wir bezahlen für zusätzlichen Speicherplatz für unsere Fotos."
+      ]
+    },
+    {
+      "word": "backup",
+      "translations": [
+        "Sicherungskopie",
+        "Datensicherung",
+        "Backup"
+      ],
+      "senses": [
+        "Zusätzliche Kopie von Dateien für den Fall, dass die Originale verloren gehen."
+      ],
+      "examples": [
+        "Mach eine Sicherungskopie, bevor du das Handy zurücksetzt.",
+        "Die Sicherung war auf meinem alten Laptop."
+      ]
+    },
+    {
+      "word": "spam",
+      "translations": [
+        "Spam",
+        "unerwünschte Nachrichten"
+      ],
+      "senses": [
+        "Unerwünschte Nachrichten, die gleichzeitig an viele Menschen verschickt werden."
+      ],
+      "examples": [
+        "Nachdem ich meine E-Mail-Adresse veröffentlicht hatte, ging es mit dem Spam los.",
+        "Markiere die gefälschte Rechnung als Spam."
+      ]
+    },
+    {
+      "word": "scam",
+      "translations": [
+        "Betrug",
+        "Betrugsmasche"
+      ],
+      "senses": [
+        "Trick, um an das Geld oder die persönlichen Daten einer Person zu kommen."
+      ],
+      "examples": [
+        "Die Nachricht über einen angeblichen Gewinn sieht nach Betrug aus.",
+        "Sie warnte unsere Nachbarn vor der Betrugsmasche mit den Zahlungen."
+      ]
+    },
+    {
+      "word": "privacy",
+      "translations": [
+        "Privatsphäre",
+        "Schutz persönlicher Daten"
+      ],
+      "senses": [
+        "Möglichkeit, persönliche Angaben vor anderen geheim zu halten."
+      ],
+      "examples": [
+        "Zum Schutz meiner Privatsphäre zeige ich meinen Geburtstag in sozialen Medien nicht an.",
+        "Die neue App schützt die Privatsphäre der Nutzer besser."
+      ]
+    },
+    {
+      "word": "block",
+      "translations": [
+        "blockieren",
+        "sperren"
+      ],
+      "senses": [
+        "Dafür sorgen, dass jemand dich online nicht mehr kontaktieren oder deine Aktivitäten sehen kann."
+      ],
+      "examples": [
+        "Ich habe das Konto blockiert, das ständig Werbung geschickt hat.",
+        "In den Einstellungen kannst du unbekannte Anrufer blockieren."
+      ]
+    },
+    {
+      "word": "report",
+      "translations": [
+        "melden",
+        "einen Verstoß melden"
+      ],
+      "senses": [
+        "Einem Onlinedienst mitteilen, dass Inhalte oder ein Verhalten gegen seine Regeln verstoßen."
+      ],
+      "examples": [
+        "Du kannst den Kommentar melden, ohne darauf zu antworten.",
+        "Wir haben ein Profil gemeldet, das ihr Foto verwendet hat."
+      ]
+    },
+    {
+      "word": "emoji",
+      "translations": [
+        "Emoji",
+        "Smiley"
+      ],
+      "senses": [
+        "Kleines Symbol, das du in eine Nachricht einfügen kannst."
+      ],
+      "examples": [
+        "Mama antwortete mit einem lachenden Emoji.",
+        "Durch das Herz-Emoji wirkte die Nachricht freundlicher."
+      ]
+    },
+    {
+      "word": "selfie",
+      "translations": [
+        "Selfie"
+      ],
+      "senses": [
+        "Foto, das du von dir selbst machst, oft mit dem Handy."
+      ],
+      "examples": [
+        "Wir machten vor dem Kino ein Selfie.",
+        "Die App hat meinem Selfie Katzenohren verpasst."
+      ]
+    },
+    {
+      "word": "hashtag",
+      "translations": [
+        "Hashtag",
+        "Schlagwort mit Raute"
+      ],
+      "senses": [
+        "Schlagwort mit einem Rautezeichen am Anfang, unter dem Beiträge zu einem Thema gesammelt werden."
+      ],
+      "examples": [
+        "Welchen Hashtag benutzen die Leute für das Festival?",
+        "Ich habe ihren Beitrag über einen lokalen Hashtag gefunden."
+      ]
+    },
+    {
+      "word": "inbox",
+      "translations": [
+        "Posteingang",
+        "Eingangsordner"
+      ],
+      "senses": [
+        "Bereich in einer App, in dem neue Nachrichten ankommen."
+      ],
+      "examples": [
+        "Die Bestätigung müsste in deinem Posteingang sein.",
+        "Mein Posteingang füllt sich jedes Mal, wenn ich mich irgendwo anmelde."
+      ]
+    },
+    {
+      "word": "uninstall",
+      "translations": [
+        "deinstallieren",
+        "eine App löschen"
+      ],
+      "senses": [
+        "Ein Programm von dem Gerät entfernen, auf dem es installiert war."
+      ],
+      "examples": [
+        "Ich musste zwei Spiele deinstallieren, um Platz zu schaffen.",
+        "Lösch die App, wenn sie dir ständig Werbung anzeigt."
+      ]
+    },
+    {
+      "word": "freeze",
+      "translations": [
+        "hängen bleiben",
+        "einfrieren"
+      ],
+      "senses": [
+        "Plötzlich nicht mehr reagieren, obwohl das Gerät noch eingeschaltet ist."
+      ],
+      "examples": [
+        "Bei Videoanrufen friert bei mir oft der Bildschirm ein.",
+        "Bleibt die App jedes Mal hängen, wenn du ein Foto öffnest?"
+      ]
+    },
+    {
+      "word": "glitch",
+      "translations": [
+        "Störung",
+        "kleiner Fehler"
+      ],
+      "senses": [
+        "Kleines technisches Problem, durch das etwas kurz nicht richtig funktioniert."
+      ],
+      "examples": [
+        "Wegen einer Störung zeigte der Chat jede Nachricht doppelt an.",
+        "Als ich zum Anruf dazukam, gab es eine Tonstörung."
+      ]
+    },
+    {
+      "word": "bug",
+      "translations": [
+        "Programmfehler",
+        "Bug"
+      ],
+      "senses": [
+        "Fehler in einem Programm, durch den es nicht richtig funktioniert."
+      ],
+      "examples": [
+        "Wegen eines Fehlers konnte die App meine Änderungen nicht speichern.",
+        "Mit dem gestrigen Update wurde der Fehler behoben."
+      ]
+    },
+    {
+      "word": "crash",
+      "translations": [
+        "abstürzen"
+      ],
+      "senses": [
+        "Wegen eines Fehlers plötzlich aufhören zu funktionieren."
+      ],
+      "examples": [
+        "Mein Browser stürzt ab, wenn ich den Link öffne.",
+        "Die App stürzte ab, bevor ich die Skizze speichern konnte."
+      ]
+    },
+    {
+      "word": "offline",
+      "translations": [
+        "offline",
+        "ohne Internetverbindung"
+      ],
+      "senses": [
+        "Ohne Verbindung zum Internet."
+      ],
+      "examples": [
+        "Kann ich diese Artikel offline lesen?",
+        "Speichere die Playlist, damit sie auch offline läuft."
+      ]
+    },
+    {
+      "word": "online",
+      "translations": [
+        "online",
+        "im Internet"
+      ],
+      "senses": [
+        "Mit dem Internet verbunden oder darin unterwegs."
+      ],
+      "examples": [
+        "Du kannst deinen Handytarif online ändern.",
+        "Wir haben bis Mitternacht online gespielt."
+      ]
+    },
+    {
+      "word": "zoom",
+      "translations": [
+        "zoomen",
+        "heranzoomen",
+        "herauszoomen"
+      ],
+      "senses": [
+        "Den sichtbaren Ausschnitt auf dem Bildschirm vergrößern oder verkleinern."
+      ],
+      "examples": [
+        "Zoom an die Seriennummer heran.",
+        "Wenn ich herauszoome, passt die ganze Karte auf den Bildschirm."
+      ]
+    },
+    {
+      "word": "mute",
+      "translations": [
+        "stummschalten",
+        "den Ton ausschalten"
+      ],
+      "senses": [
+        "Den Ton eines Geräts, einer App oder eines Gesprächsteilnehmers abschalten."
+      ],
+      "examples": [
+        "Schalte bitte dein Mikrofon stumm, solange der Wasserkocher läuft.",
+        "Ich habe den Chat bis Montag stummgeschaltet."
+      ]
+    },
+    {
+      "word": "unmute",
+      "translations": [
+        "den Ton einschalten",
+        "die Stummschaltung aufheben"
+      ],
+      "senses": [
+        "Den Ton wieder einschalten, nachdem er abgeschaltet war."
+      ],
+      "examples": [
+        "Wenn du dran bist, kannst du dein Mikrofon wieder einschalten.",
+        "Ich habe den Ton des Videos wieder eingeschaltet, um ihre Antwort zu hören."
+      ]
+    },
+    {
+      "word": "keyboard",
+      "translations": [
+        "Tastatur"
+      ],
+      "senses": [
+        "Tasten, mit denen du auf einem Gerät schreiben kannst."
+      ],
+      "examples": [
+        "Meine Tastatur hat keine Taste für dieses Zeichen.",
+        "Stell die Tastatur auf Englisch um, bevor du das Passwort eingibst."
+      ]
+    },
+    {
+      "word": "shortcut",
+      "translations": [
+        "Tastenkürzel",
+        "Verknüpfung"
+      ],
+      "senses": [
+        "Tastenkombination, mit der du einen Befehl ohne Menü ausführen kannst.",
+        "Symbol, über das du eine Datei, einen Ordner oder eine App direkt öffnest."
+      ],
+      "examples": [
+        "Gibt es ein Tastenkürzel, um einen neuen Tab zu öffnen?",
+        "Ich habe eine Verknüpfung zur App auf den Desktop gelegt."
+      ]
+    },
+    {
+      "word": "microphone",
+      "translations": [
+        "Mikrofon"
+      ],
+      "senses": [
+        "Gerät, das Ton aufnimmt, damit er gespeichert oder übertragen werden kann."
+      ],
+      "examples": [
+        "Die App braucht Zugriff auf das Mikrofon.",
+        "Hört man den Ventilator über dein Mikrofon?"
+      ]
+    },
+    {
+      "word": "speaker",
+      "translations": [
+        "Lautsprecher",
+        "Box"
+      ],
+      "senses": [
+        "Gerät oder Geräteteil, der Ton hörbar wiedergibt."
+      ],
+      "examples": [
+        "Über diesen Lautsprecher kann ich dich kaum hören.",
+        "Wir haben das Handy mit einem tragbaren Lautsprecher gekoppelt."
+      ]
+    },
+    {
+      "word": "webcam",
+      "translations": [
+        "Webcam"
+      ],
+      "senses": [
+        "Kamera, mit der du Videos über das Internet übertragen kannst."
+      ],
+      "examples": [
+        "Meine Webcam ist abgeklebt.",
+        "Auf dem Bild der Webcam sieht der Raum dunkler aus, als er ist."
+      ]
+    },
+    {
+      "word": "headset",
+      "translations": [
+        "Headset",
+        "Kopfhörer mit Mikrofon"
+      ],
+      "senses": [
+        "Kopfhörer mit Mikrofon zum Telefonieren oder Spielen."
+      ],
+      "examples": [
+        "Ich benutze ein Headset, damit ich mit meinen Anrufen niemanden störe.",
+        "Ihr Headset fiel mitten in der Besprechung aus."
+      ]
+    },
+    {
+      "word": "earbuds",
+      "translations": [
+        "Ohrhörer",
+        "In-Ear-Kopfhörer"
+      ],
+      "senses": [
+        "Kleine Kopfhörer, die direkt im Ohr sitzen."
+      ],
+      "examples": [
+        "Ich habe meine Ohrhörer im Ladeetui gelassen.",
+        "Beim Laufen fallen mir diese Ohrhörer ständig raus."
+      ]
+    },
+    {
+      "word": "tablet",
+      "translations": [
+        "Tablet"
+      ],
+      "senses": [
+        "Flacher, tragbarer Computer, den du über den Bildschirm bedienst."
+      ],
+      "examples": [
+        "Die Kinder schauen Zeichentrickfilme auf dem Tablet.",
+        "Ich zeichne mit einem Stift auf meinem Tablet."
+      ]
+    },
+    {
+      "word": "power bank",
+      "translations": [
+        "Powerbank",
+        "mobiler Zusatzakku"
+      ],
+      "senses": [
+        "Tragbarer Akku, mit dem du dein Handy oder andere kleine Geräte aufladen kannst."
+      ],
+      "examples": [
+        "Nimm eine Powerbank mit zum Festival.",
+        "Diese Powerbank kann beide Handys gleichzeitig laden."
+      ]
+    },
+    {
+      "word": "restore",
+      "translations": [
+        "wiederherstellen"
+      ],
+      "senses": [
+        "Verlorene Dateien zurückholen oder ein Gerät in einen früheren Zustand versetzen."
+      ],
+      "examples": [
+        "Können wir die fehlenden Kontakte aus einer Sicherung wiederherstellen?",
+        "Ich habe meine alten Einstellungen auf dem neuen Handy wiederhergestellt."
+      ]
+    },
+    {
+      "word": "sync",
+      "translations": [
+        "synchronisieren",
+        "abgleichen"
+      ],
+      "senses": [
+        "Dieselben Informationen an mehreren Stellen auf dem gleichen aktuellen Stand halten."
+      ],
+      "examples": [
+        "Meine Uhr synchronisiert sich nicht mit dieser Fitness-App.",
+        "Kann ich meinen Kalender mit dem Laptop synchronisieren?"
+      ]
+    },
+    {
+      "word": "malware",
+      "translations": [
+        "Schadsoftware",
+        "Schadprogramm"
+      ],
+      "senses": [
+        "Software, die Geräte beschädigen, Daten stehlen oder andere Probleme verursachen soll."
+      ],
+      "examples": [
+        "Bei der Überprüfung wurde Schadsoftware auf meinem Laptop gefunden.",
+        "Das gefälschte Update enthielt Schadsoftware."
+      ]
+    },
+    {
+      "word": "antivirus",
+      "translations": [
+        "Virenschutz",
+        "Antivirenprogramm"
+      ],
+      "senses": [
+        "Software, die schädliche Programme findet und entfernt."
+      ],
+      "examples": [
+        "Mein Virenschutz hat bei dem E-Mail-Anhang Alarm geschlagen.",
+        "Das Antivirenprogramm überprüft diesen Laptop jeden Freitag."
+      ]
+    },
+    {
+      "word": "phishing",
+      "translations": [
+        "Phishing",
+        "Erschleichen persönlicher Daten"
+      ],
+      "senses": [
+        "Versuch, Menschen mit gefälschten Nachrichten oder Websites zur Preisgabe persönlicher Daten zu verleiten."
+      ],
+      "examples": [
+        "Die Bank hat uns vor Phishing-Mails gewarnt.",
+        "Ich habe die SMS als Phishing gemeldet."
+      ]
+    },
+    {
+      "word": "encryption",
+      "translations": [
+        "Verschlüsselung"
+      ],
+      "senses": [
+        "Schutz von Informationen durch Umwandlung in einen Code, den nur berechtigte Personen entschlüsseln können."
+      ],
+      "examples": [
+        "Verwendet diese Messenger-App Verschlüsselung?",
+        "Wir haben die Verschlüsselung für unsere Sicherungskopien eingeschaltet."
+      ]
+    },
+    {
+      "word": "turn on flight mode",
+      "translations": [
+        "den Flugmodus einschalten"
+      ],
+      "senses": [
+        "Ein Gerät so einstellen, dass es sich nicht mehr mit Mobilfunknetzen verbindet."
+      ],
+      "examples": [
+        "Wenn ich mich konzentrieren muss, schalte ich den Flugmodus ein.",
+        "Schalte bitte vor dem Start den Flugmodus ein."
+      ]
+    },
+    {
+      "word": "firewall",
+      "translations": [
+        "Firewall"
+      ],
+      "senses": [
+        "System, das Verbindungen kontrolliert, um ein Gerät oder Netzwerk zu schützen."
+      ],
+      "examples": [
+        "Die Firewall hat die Verbindung zu meinem Drucker blockiert.",
+        "Ist die Firewall auf deinem neuen Laptop aktiviert?"
+      ]
+    },
+    {
+      "word": "passcode",
+      "translations": [
+        "Zugangscode",
+        "Entsperrcode",
+        "PIN"
+      ],
+      "senses": [
+        "Kurzer Code, oft aus Ziffern, mit dem du ein Gerät entsperrst."
+      ],
+      "examples": [
+        "Nach einem Neustart fragt mein Handy nach dem Entsperrcode.",
+        "Kann ich für diese App einen anderen Zugangscode einstellen?"
+      ]
+    },
+    {
+      "word": "fingerprint",
+      "translations": [
+        "Fingerabdruck"
+      ],
+      "senses": [
+        "Muster auf der Fingerkuppe, an dem dich manche Geräte erkennen."
+      ],
+      "examples": [
+        "Ich entsperre mein Handy mit meinem Fingerabdruck.",
+        "Durch die Handschuhe kann der Sensor meinen Fingerabdruck nicht lesen."
+      ]
+    },
+    {
+      "word": "security alert",
+      "translations": [
+        "Sicherheitswarnung"
+      ],
+      "senses": [
+        "Nachricht, die dich warnt, dass dein Gerät oder dein Konto gefährdet sein könnte."
+      ],
+      "examples": [
+        "Nachdem ich mich im Ausland angemeldet hatte, bekam ich eine Sicherheitswarnung.",
+        "In der Sicherheitswarnung stand etwas über ein unbekanntes Tablet."
+      ]
+    },
+    {
+      "word": "data breach",
+      "translations": [
+        "Datenpanne",
+        "Datenleck"
+      ],
+      "senses": [
+        "Vorfall, bei dem jemand unbefugt an vertrauliche Informationen gelangt."
+      ],
+      "examples": [
+        "Der Laden informierte seine Kunden per E-Mail über eine Datenpanne.",
+        "Nach dem Datenleck habe ich mein Passwort geändert."
+      ]
+    },
+    {
+      "word": "hacker",
+      "translations": [
+        "Hacker",
+        "Hackerin"
+      ],
+      "senses": [
+        "Person, die mit Computerkenntnissen ohne Erlaubnis auf Konten oder Systeme zugreift."
+      ],
+      "examples": [
+        "Ein Hacker hat mein altes E-Mail-Konto übernommen.",
+        "Der Hacker schickte Nachrichten über ihr Profil."
+      ]
+    },
+    {
+      "word": "reset a password",
+      "translations": [
+        "ein Passwort zurücksetzen"
+      ],
+      "senses": [
+        "Ein vergessenes oder unsicheres Passwort durch ein neues ersetzen."
+      ],
+      "examples": [
+        "Zum Zurücksetzen des Passworts brauchst du diese E-Mail-Adresse.",
+        "Wie kann ich auf dieser Website mein Passwort zurücksetzen?"
+      ]
+    },
+    {
+      "word": "filter",
+      "translations": [
+        "Filter"
+      ],
+      "senses": [
+        "Einstellung, die Einträge nach einer Regel anzeigt, ausblendet oder entfernt.",
+        "Effekt, der verändert, wie ein Foto oder Video aussieht."
+      ],
+      "examples": [
+        "Richte einen Filter ein, damit die Belege in diesem Ordner landen.",
+        "Mit diesem Filter sieht der Strand orange aus."
+      ]
+    },
+    {
+      "word": "pop-up",
+      "translations": [
+        "Pop-up",
+        "aufklappendes Fenster"
+      ],
+      "senses": [
+        "Kleines Fenster, das plötzlich vor dem erscheint, was du gerade ansiehst."
+      ],
+      "examples": [
+        "In einem Pop-up wurde nach meiner E-Mail-Adresse gefragt.",
+        "Hinter dem Pop-up konnte ich den Artikel nicht sehen."
+      ]
+    },
+    {
+      "word": "ad blocker",
+      "translations": [
+        "Werbeblocker"
+      ],
+      "senses": [
+        "Programm, das Werbung auf Websites ausblendet."
+      ],
+      "examples": [
+        "Diese Nachrichtenseite fordert mich auf, meinen Werbeblocker auszuschalten.",
+        "Mein Werbeblocker blendet die meisten Banner aus."
+      ]
+    },
+    {
+      "word": "link",
+      "translations": [
+        "Link",
+        "Verweis"
+      ],
+      "senses": [
+        "Text oder Bild, das du anklicken kannst, um eine andere Seite oder Datei zu öffnen."
+      ],
+      "examples": [
+        "Der Link öffnet das falsche Foto.",
+        "Ich habe einen Link zum ganzen Interview gepostet."
+      ]
+    },
+    {
+      "word": "bookmark",
+      "translations": [
+        "Lesezeichen"
+      ],
+      "senses": [
+        "Gespeicherte Webadresse, die du leicht wieder aufrufen kannst."
+      ],
+      "examples": [
+        "Setz ein Lesezeichen, damit wir die Seite wiederfinden.",
+        "Nach dem Browserupdate waren alle meine Lesezeichen weg."
+      ]
+    },
+    {
+      "word": "search engine",
+      "translations": [
+        "Suchmaschine"
+      ],
+      "senses": [
+        "Onlinedienst, der Webseiten zu deinen Suchbegriffen findet."
+      ],
+      "examples": [
+        "Welche Suchmaschine ist bei dir als Standard eingestellt?",
+        "Die Suchmaschine hat eine neuere Fassung des Artikels gefunden."
+      ]
+    },
+    {
+      "word": "homepage",
+      "translations": [
+        "Startseite",
+        "Hauptseite"
+      ],
+      "senses": [
+        "Hauptseite einer Website, auf der du normalerweise anfängst.",
+        "Seite, die dein Browser anzeigt, wenn du auf das Haussymbol klickst."
+      ],
+      "examples": [
+        "Auf der Startseite gibt es einen Link zu unseren neuesten Fotos.",
+        "Ich habe die Wetterseite als Startseite im Browser eingestellt."
+      ]
+    },
+    {
+      "word": "feed",
+      "translations": [
+        "Feed",
+        "Beitragsübersicht"
+      ],
+      "senses": [
+        "Liste mit Beiträgen oder Meldungen, die sich laufend um neue Inhalte ergänzt."
+      ],
+      "examples": [
+        "Mein Feed ist diese Woche voller Urlaubsfotos.",
+        "Als ich meinen Feed aktualisiert habe, war der Beitrag weg."
+      ]
+    },
+    {
+      "word": "follower",
+      "translations": [
+        "Follower",
+        "Abonnent",
+        "Abonnentin"
+      ],
+      "senses": [
+        "Person, die dir in sozialen Medien folgt, um deine Beiträge zu sehen."
+      ],
+      "examples": [
+        "Ein Follower fragte, wo ich das Foto gemacht hatte.",
+        "Nach dem Tutorial hatte sie fünfzig Follower mehr."
+      ]
+    },
+    {
+      "word": "unfollow",
+      "translations": [
+        "nicht mehr folgen",
+        "entfolgen"
+      ],
+      "senses": [
+        "Die Beiträge von jemandem in sozialen Medien nicht länger abonnieren."
+      ],
+      "examples": [
+        "Ich folge der Seite nicht mehr, weil sie zu oft Beiträge veröffentlicht hat.",
+        "Bekommen sie eine Nachricht, wenn ich ihnen nicht mehr folge?"
+      ]
+    },
+    {
+      "word": "livestream",
+      "translations": [
+        "Livestream",
+        "Liveübertragung"
+      ],
+      "senses": [
+        "Videoübertragung, die du im Internet ansehen kannst, während sie stattfindet."
+      ],
+      "examples": [
+        "Der Livestream blieb genau in dem Moment hängen, als sie meine Frage beantwortete.",
+        "Gibt es einen Link zum Livestream heute Abend?"
+      ]
+    },
+    {
+      "word": "send a voice note",
+      "translations": [
+        "eine Sprachnachricht schicken"
+      ],
+      "senses": [
+        "Eine kurze Tonaufnahme machen und sie jemandem als Nachricht schicken."
+      ],
+      "examples": [
+        "Schick eine Sprachnachricht, wenn das einfacher ist als Tippen.",
+        "Ich kann aus der App eine Sprachnachricht schicken."
+      ]
+    },
+    {
+      "word": "viral",
+      "translations": [
+        "viral",
+        "rasend schnell verbreitet"
+      ],
+      "senses": [
+        "Im Internet sehr schnell verbreitet, weil viele Menschen den Inhalt teilen."
+      ],
+      "examples": [
+        "Das Hundevideo ging über Nacht viral.",
+        "Der virale Beitrag zog Tausende Kommentare nach sich."
+      ]
+    },
+    {
+      "word": "meme",
+      "translations": [
+        "Meme"
+      ],
+      "senses": [
+        "Lustiges Bild, Video oder Motiv, das im Internet geteilt und oft abgewandelt wird."
+      ],
+      "examples": [
+        "Mein Bruder hat mir ein Meme über unseren miesen Empfang geschickt.",
+        "Aus dieser Reaktion wurde innerhalb weniger Stunden ein Meme."
+      ]
+    },
+    {
+      "word": "caption",
+      "translations": [
+        "Bildunterschrift",
+        "Videobeschreibung",
+        "Begleittext"
+      ],
+      "senses": [
+        "Kurzer Text, der ein Bild oder Video erklärt oder kommentiert."
+      ],
+      "examples": [
+        "Schreib eine Bildunterschrift, damit alle wissen, wo wir sind.",
+        "Ich habe den Witz erst verstanden, als ich die Bildunterschrift gelesen habe."
+      ]
+    },
+    {
+      "word": "tag",
+      "translations": [
+        "markieren",
+        "verlinken"
+      ],
+      "senses": [
+        "Das Konto einer Person in einem Beitrag oder auf einem Foto markieren."
+      ],
+      "examples": [
+        "Markier mich bitte nicht auf Fotos von der Party.",
+        "Er hat in den Kommentaren die falsche Person markiert."
+      ]
+    },
+    {
+      "word": "repost",
+      "translations": [
+        "erneut teilen",
+        "reposten"
+      ],
+      "senses": [
+        "Einen Beitrag im Internet noch einmal teilen, oft mit den eigenen Followern."
+      ],
+      "examples": [
+        "Darf ich dein Foto mit deinem Namen noch einmal teilen?",
+        "Sie teilte den Aufruf auf ihrer eigenen Seite."
+      ]
+    },
+    {
+      "word": "subscribe",
+      "translations": [
+        "abonnieren",
+        "ein Abo abschließen"
+      ],
+      "senses": [
+        "Sich für regelmäßige Meldungen oder den regelmäßigen Zugang zu einem Angebot anmelden."
+      ],
+      "examples": [
+        "Ich habe zwei Fotokanäle abonniert.",
+        "Für die erste Lektion brauchst du kein Abo."
+      ]
+    },
+    {
+      "word": "unsubscribe",
+      "translations": [
+        "ein Abo abbestellen",
+        "sich abmelden"
+      ],
+      "senses": [
+        "Einen Dienst auffordern, dir keine regelmäßigen Nachrichten oder Inhalte mehr zu schicken."
+      ],
+      "examples": [
+        "Die Schaltfläche zum Abbestellen ist ganz unten.",
+        "Ich habe mich abgemeldet, als sie anfingen, mir jeden Morgen eine E-Mail zu schicken."
+      ]
+    },
+    {
+      "word": "direct message",
+      "translations": [
+        "Direktnachricht",
+        "private Nachricht"
+      ],
+      "senses": [
+        "Nachricht, die du einer Person in sozialen Medien privat schickst."
+      ],
+      "examples": [
+        "Schick mir deine Nummer als Direktnachricht.",
+        "In meinem Posteingang landete eine Direktnachricht von jemandem, den ich nicht kannte."
+      ]
+    },
+    {
+      "word": "go online",
+      "translations": [
+        "ins Internet gehen",
+        "online gehen"
+      ],
+      "senses": [
+        "Eine Internetverbindung herstellen oder anfangen, das Internet zu nutzen."
+      ],
+      "examples": [
+        "Ich gehe ins Internet, wenn ich zurück in der Wohnung bin.",
+        "Du musst online gehen, um die Fotos zu verschicken."
+      ]
+    },
+    {
+      "word": "roaming",
+      "translations": [
+        "Roaming"
+      ],
+      "senses": [
+        "Nutzung des Handys über ein fremdes Mobilfunknetz, oft im Ausland."
+      ],
+      "examples": [
+        "Ist Roaming in meinem Tarif enthalten?",
+        "Sie ließ Roaming während der ganzen Reise ausgeschaltet."
+      ]
+    },
+    {
+      "word": "hotspot",
+      "translations": [
+        "Hotspot",
+        "WLAN-Zugangspunkt"
+      ],
+      "senses": [
+        "Ort oder Gerät, das in der näheren Umgebung drahtlosen Internetzugang bietet."
+      ],
+      "examples": [
+        "Kannst du dein Handy als Hotspot nutzen?",
+        "Für den Hotspot des Cafés braucht man ein Passwort."
+      ]
+    },
+    {
+      "word": "log out",
+      "translations": [
+        "sich abmelden",
+        "sich ausloggen"
+      ],
+      "senses": [
+        "Die eigene Sitzung auf einer Website oder in einer App beenden."
+      ],
+      "examples": [
+        "Denk daran, dich am Computer in der Bibliothek abzumelden.",
+        "Du musst dich nicht abmelden, um den Tab zu schließen."
+      ]
+    },
+    {
+      "word": "back up",
+      "translations": [
+        "sichern",
+        "eine Sicherungskopie machen"
+      ],
+      "senses": [
+        "Eine zusätzliche Kopie von Daten erstellen, um sie später wiederherstellen zu können."
+      ],
+      "examples": [
+        "Sichere die Fotos, bevor du alles auf deinem Handy löschst.",
+        "Ich sichere meine Dateien jeden Sonntag."
+      ]
+    },
+    {
+      "word": "run out of battery",
+      "translations": [
+        "leer werden",
+        "keinen Akku mehr haben"
+      ],
+      "senses": [
+        "Die gesamte Ladung im Akku eines Geräts verlieren."
+      ],
+      "examples": [
+        "Mein Handyakku könnte leer sein, bevor wir ankommen.",
+        "Bei Kälte sind Handyakkus schneller leer."
+      ]
+    },
+    {
+      "word": "turn off notifications",
+      "translations": [
+        "Benachrichtigungen ausschalten",
+        "Mitteilungen deaktivieren"
+      ],
+      "senses": [
+        "Dafür sorgen, dass eine App oder ein Gerät dir keine neuen Hinweise mehr anzeigt."
+      ],
+      "examples": [
+        "Ich schalte die Benachrichtigungen aus, bevor ich schlafen gehe.",
+        "Kannst du die Benachrichtigungen auch nur für eine App ausschalten?"
+      ]
+    }
+  ]
+}

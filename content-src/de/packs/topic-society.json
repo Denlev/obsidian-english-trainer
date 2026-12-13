@@ -1,0 +1,1389 @@
+{
+  "pack": "topic-society",
+  "lang": "de",
+  "title": "Nachrichten und Gesellschaft",
+  "description": "Politik, Wirtschaft, Recht und das Weltgeschehen",
+  "words": [
+    {
+      "word": "election",
+      "translations": [
+        "Wahl",
+        "Wahlen"
+      ],
+      "senses": [
+        "Abstimmung, bei der die Menschen eine Führungsperson oder ihre Vertreter wählen."
+      ],
+      "examples": [
+        "Der Bürgermeister verlor die Wahl mit einem Rückstand von vierzig Stimmen.",
+        "Nächsten Monat finden Kommunalwahlen statt."
+      ]
+    },
+    {
+      "word": "vote",
+      "translations": [
+        "abstimmen",
+        "wählen"
+      ],
+      "senses": [
+        "Bei einer Wahl oder einer gemeinsamen Entscheidung offiziell seine Stimme abgeben."
+      ],
+      "examples": [
+        "Ich wähle den Kandidaten, der sich für öffentliche Bibliotheken einsetzt.",
+        "Der Gemeinderat stimmte gegen die Schließung des Parks."
+      ]
+    },
+    {
+      "word": "candidate",
+      "translations": [
+        "Kandidat",
+        "Kandidatin"
+      ],
+      "senses": [
+        "Person, die sich um ein Amt bewirbt, das durch eine Wahl vergeben wird."
+      ],
+      "examples": [
+        "Alle Kandidaten sprachen jeweils fünf Minuten.",
+        "Der jüngste Kandidat bekam die meisten Stimmen."
+      ]
+    },
+    {
+      "word": "campaign",
+      "translations": [
+        "Kampagne",
+        "Wahlkampf"
+      ],
+      "senses": [
+        "Mehrere geplante Aktionen, um Unterstützung zu gewinnen oder etwas zu verändern."
+      ],
+      "examples": [
+        "Die Kampagne begann mit einem Treffen in der Bibliothek.",
+        "Unsere Kampagne überzeugte den Gemeinderat, den Spielplatz offen zu lassen."
+      ]
+    },
+    {
+      "word": "parliament",
+      "translations": [
+        "Parlament"
+      ],
+      "senses": [
+        "Versammlung, die über die Gesetze eines Landes berät und sie beschließt."
+      ],
+      "examples": [
+        "Das Parlament beriet zwei Tage lang über den Vorschlag.",
+        "Sie hofft, bei der nächsten Wahl ins Parlament einzuziehen."
+      ]
+    },
+    {
+      "word": "policy",
+      "translations": [
+        "Richtlinie",
+        "Politik",
+        "politischer Kurs"
+      ],
+      "senses": [
+        "Plan oder Regeln, an denen sich offizielle Entscheidungen orientieren."
+      ],
+      "examples": [
+        "Die Stadt änderte ihre Regeln für Parkausweise.",
+        "Die Wohnungspolitik war das Hauptthema der Debatte."
+      ]
+    },
+    {
+      "word": "protest",
+      "translations": [
+        "Protest",
+        "Protestaktion"
+      ],
+      "senses": [
+        "Aktion oder Veranstaltung, bei der Menschen öffentlich zeigen, dass sie entschieden gegen etwas sind."
+      ],
+      "examples": [
+        "Der Protest fand vor dem Rathaus statt.",
+        "Hunderte beteiligten sich am Protest gegen die Schließung von Bibliotheken."
+      ]
+    },
+    {
+      "word": "council",
+      "translations": [
+        "Gemeinderat",
+        "Stadtrat"
+      ],
+      "senses": [
+        "Gewähltes Gremium, das vor Ort Entscheidungen trifft und öffentliche Dienste organisiert."
+      ],
+      "examples": [
+        "Der Gemeinderat will die Fußgängerbrücke reparieren.",
+        "Ich habe der Stadt die kaputte Straßenlaterne gemeldet."
+      ]
+    },
+    {
+      "word": "mayor",
+      "translations": [
+        "Bürgermeister",
+        "Bürgermeisterin"
+      ],
+      "senses": [
+        "Person, die an der Spitze einer Stadt oder Gemeinde steht."
+      ],
+      "examples": [
+        "Der Bürgermeister eröffnete am Samstag die neue Bibliothek.",
+        "Anwohner fragten den Bürgermeister, warum weniger Busse fahren sollten."
+      ]
+    },
+    {
+      "word": "economy",
+      "translations": [
+        "Wirtschaft"
+      ],
+      "senses": [
+        "Die Art, wie in einem Gebiet Waren und Dienstleistungen hergestellt, verkauft und genutzt werden."
+      ],
+      "examples": [
+        "Ein großer Teil der örtlichen Wirtschaft lebt vom Tourismus.",
+        "Die Wirtschaft wuchs dieses Jahr langsamer."
+      ]
+    },
+    {
+      "word": "inflation",
+      "translations": [
+        "Inflation",
+        "allgemeiner Preisanstieg"
+      ],
+      "senses": [
+        "Anstieg der Preise insgesamt über einen längeren Zeitraum."
+      ],
+      "examples": [
+        "Die Inflation hat sich abgeschwächt, aber Lebensmittel kommen einem immer noch teuer vor.",
+        "Der Bericht vergleicht die Inflation in fünf Ländern."
+      ]
+    },
+    {
+      "word": "unemployment",
+      "translations": [
+        "Arbeitslosigkeit"
+      ],
+      "senses": [
+        "Situation, in der Menschen arbeiten möchten, aber keine Stelle finden."
+      ],
+      "examples": [
+        "Nach der Schließung der Fabriken stieg die Jugendarbeitslosigkeit.",
+        "Der Bürgermeister versprach, die Arbeitslosigkeit in der Region zu bekämpfen."
+      ]
+    },
+    {
+      "word": "recession",
+      "translations": [
+        "Rezession",
+        "Wirtschaftsabschwung"
+      ],
+      "senses": [
+        "Zeitraum, in dem die Wirtschaft eines Landes schrumpft und die Geschäfte schlechter laufen."
+      ],
+      "examples": [
+        "Während der Rezession verlor die Stadt mehrere Fabriken.",
+        "Fachleute sind sich uneinig, wie lange die Rezession dauern wird."
+      ]
+    },
+    {
+      "word": "cost of living",
+      "translations": [
+        "Lebenshaltungskosten"
+      ],
+      "senses": [
+        "Geld, das Menschen für alltägliche Dinge wie Lebensmittel und Wohnen ausgeben."
+      ],
+      "examples": [
+        "In der Hauptstadt sind die Lebenshaltungskosten höher.",
+        "Für viele Familien sind die steigenden Lebenshaltungskosten eine Belastung."
+      ]
+    },
+    {
+      "word": "tax",
+      "translations": [
+        "Steuer"
+      ],
+      "senses": [
+        "Geld, das Menschen oder Unternehmen an den Staat zahlen müssen."
+      ],
+      "examples": [
+        "Der Gemeinderat schlug eine neue Steuer auf leer stehende Wohnungen vor.",
+        "Im Ladenpreis ist die Steuer enthalten."
+      ]
+    },
+    {
+      "word": "minimum wage",
+      "translations": [
+        "Mindestlohn"
+      ],
+      "senses": [
+        "Niedrigster Lohn, den Arbeitgeber ihren Beschäftigten zahlen dürfen."
+      ],
+      "examples": [
+        "Die meisten neuen Beschäftigten bekommen hier zunächst den Mindestlohn.",
+        "Beide Kandidaten sprachen sich für einen höheren Mindestlohn aus."
+      ]
+    },
+    {
+      "word": "crime",
+      "translations": [
+        "Verbrechen",
+        "Straftat",
+        "Kriminalität"
+      ],
+      "senses": [
+        "Tat, die gegen das Gesetz verstößt und bestraft werden kann.",
+        "Straftaten, die in einem Gebiet oder in einer Gruppe ein Problem darstellen."
+      ],
+      "examples": [
+        "Die Polizei bat alle, die die Tat beobachtet hatten, sich telefonisch zu melden.",
+        "Im vergangenen Jahr ging die Kriminalität in der Innenstadt zurück."
+      ]
+    },
+    {
+      "word": "offence",
+      "translations": [
+        "Verstoß",
+        "Vergehen",
+        "Straftat"
+      ],
+      "senses": [
+        "Handlung, die gegen das Gesetz verstößt."
+      ],
+      "examples": [
+        "Er gab einen geringfügigen Verkehrsverstoß zu.",
+        "Das Gericht stufte die Tat als schweres Vergehen ein."
+      ]
+    },
+    {
+      "word": "arrest",
+      "translations": [
+        "festnehmen",
+        "verhaften"
+      ],
+      "senses": [
+        "Jemanden wegen des Verdachts auf eine Straftat in Polizeigewahrsam nehmen."
+      ],
+      "examples": [
+        "Die Polizei nahm zwei Verdächtige in der Nähe des Bahnhofs fest.",
+        "Später nahmen die Beamten eine dritte Person fest."
+      ]
+    },
+    {
+      "word": "suspect",
+      "translations": [
+        "Verdächtiger",
+        "Verdächtige"
+      ],
+      "senses": [
+        "Person, die nach Ansicht der Polizei eine Straftat begangen haben könnte."
+      ],
+      "examples": [
+        "Der Verdächtige beantwortete auf der Polizeiwache Fragen.",
+        "Die Polizei ließ den Verdächtigen später am selben Abend frei."
+      ]
+    },
+    {
+      "word": "witness",
+      "translations": [
+        "Zeuge",
+        "Zeugin"
+      ],
+      "senses": [
+        "Person, die etwas beobachtet hat oder vor Gericht darüber Auskunft gibt."
+      ],
+      "examples": [
+        "Ein Zeuge schilderte, was am Überweg passiert war.",
+        "Nach dem Mittagessen rief der Anwalt einen zweiten Zeugen auf."
+      ]
+    },
+    {
+      "word": "trial",
+      "translations": [
+        "Gerichtsprozess",
+        "Gerichtsverfahren"
+      ],
+      "senses": [
+        "Verfahren, in dem ein Gericht Beweise prüft und über einen Fall entscheidet."
+      ],
+      "examples": [
+        "Der Prozess wird voraussichtlich drei Wochen dauern.",
+        "Beide Seiten legten im Prozess Fotos vor."
+      ]
+    },
+    {
+      "word": "judge",
+      "translations": [
+        "Richter",
+        "Richterin"
+      ],
+      "senses": [
+        "Person, die ein Gerichtsverfahren leitet und rechtliche Entscheidungen trifft."
+      ],
+      "examples": [
+        "Der Richter bat den Zeugen, langsamer zu sprechen.",
+        "Der Richter wird das Urteil am Montag verkünden."
+      ]
+    },
+    {
+      "word": "guilty",
+      "translations": [
+        "schuldig"
+      ],
+      "senses": [
+        "Für eine Straftat verantwortlich, besonders wenn ein Gericht die Schuld festgestellt hat."
+      ],
+      "examples": [
+        "Die Geschworenen befanden ihn des Diebstahls für schuldig.",
+        "Sie bekannte sich zu Beginn des Prozesses schuldig."
+      ]
+    },
+    {
+      "word": "fine",
+      "translations": [
+        "Geldstrafe",
+        "Bußgeld"
+      ],
+      "senses": [
+        "Geld, das du zur Strafe zahlen musst, wenn du gegen eine Regel oder ein Gesetz verstoßen hast."
+      ],
+      "examples": [
+        "Sie bekam ein Bußgeld, weil sie auf dem Gehweg geparkt hatte.",
+        "Nach der Kontrolle musste das Unternehmen eine Geldstrafe zahlen."
+      ]
+    },
+    {
+      "word": "citizen",
+      "translations": [
+        "Staatsbürger",
+        "Staatsbürgerin"
+      ],
+      "senses": [
+        "Person, die die Staatsangehörigkeit eines Landes hat."
+      ],
+      "examples": [
+        "Nach vielen Jahren im Ausland erhielt sie die Staatsbürgerschaft.",
+        "Bürger können ihre gewählten Vertreter um Hilfe bitten."
+      ]
+    },
+    {
+      "word": "resident",
+      "translations": [
+        "Einwohner",
+        "Einwohnerin",
+        "Anwohner"
+      ],
+      "senses": [
+        "Person, die an einem bestimmten Ort wohnt."
+      ],
+      "examples": [
+        "Anwohner baten um einen sichereren Überweg in der Nähe der Schule.",
+        "Alle Einwohner erhielten einen Brief von der Gemeinde."
+      ]
+    },
+    {
+      "word": "refugee",
+      "translations": [
+        "Flüchtling",
+        "geflüchtete Person"
+      ],
+      "senses": [
+        "Person, die ihr Land verlassen muss, weil es dort für sie zu gefährlich ist."
+      ],
+      "examples": [
+        "Die Stadt nahm letzten Winter mehrere geflüchtete Familien auf.",
+        "Für die Abendnachrichten interviewte sie einen Flüchtling."
+      ]
+    },
+    {
+      "word": "human rights",
+      "translations": [
+        "Menschenrechte"
+      ],
+      "senses": [
+        "Grundlegende Freiheiten und Rechte, die jedem Menschen zustehen sollten."
+      ],
+      "examples": [
+        "In dem Vortrag ging es um Menschenrechte am Arbeitsplatz.",
+        "Örtliche Gruppen forderten einen besseren Schutz der Menschenrechte."
+      ]
+    },
+    {
+      "word": "discrimination",
+      "translations": [
+        "Diskriminierung",
+        "Benachteiligung"
+      ],
+      "senses": [
+        "Unfaire Behandlung etwa wegen des Alters, der Herkunft oder einer Behinderung."
+      ],
+      "examples": [
+        "Die Umfrage ergab Hinweise darauf, dass ältere Bewerber benachteiligt werden.",
+        "Bei einer Gemeinderatssitzung sprach sie über Diskriminierung auf dem Wohnungsmarkt."
+      ]
+    },
+    {
+      "word": "breaking news",
+      "translations": [
+        "Eilmeldung"
+      ],
+      "senses": [
+        "Nachricht über ein wichtiges Ereignis, das gerade stattfindet oder eben passiert ist."
+      ],
+      "examples": [
+        "Der Sender unterbrach das Programm für eine Eilmeldung.",
+        "Ich bekam eine Eilmeldung zum Wahlergebnis aufs Handy."
+      ]
+    },
+    {
+      "word": "public services",
+      "translations": [
+        "öffentliche Dienste",
+        "staatliche Leistungen"
+      ],
+      "senses": [
+        "Angebote für die Menschen vor Ort, die Behörden bereitstellen oder bezahlen."
+      ],
+      "examples": [
+        "Auf dem Land sind öffentliche Dienste schwerer zu erreichen.",
+        "Ziel der Kampagne war es, die öffentlichen Dienste zu verbessern."
+      ]
+    },
+    {
+      "word": "strike",
+      "translations": [
+        "Streik"
+      ],
+      "senses": [
+        "Zeitraum, in dem Beschäftigte die Arbeit niederlegen, um eine Änderung durchzusetzen."
+      ],
+      "examples": [
+        "Die Busfahrer streikten wegen ihrer Arbeitszeiten.",
+        "Während des Streiks verschob das Krankenhaus einige Termine."
+      ]
+    },
+    {
+      "word": "democracy",
+      "translations": [
+        "Demokratie"
+      ],
+      "senses": [
+        "Staatsform, in der die Menschen mitbestimmen, wie sie regiert werden."
+      ],
+      "examples": [
+        "Freie Wahlen sind ein wichtiger Teil der Demokratie.",
+        "Die Ausstellung zeigt, wie das Land zur Demokratie zurückkehrte."
+      ]
+    },
+    {
+      "word": "referendum",
+      "translations": [
+        "Referendum",
+        "Volksabstimmung"
+      ],
+      "senses": [
+        "Abstimmung der Bevölkerung über eine bestimmte Frage oder einen Vorschlag."
+      ],
+      "examples": [
+        "Die Stadt ließ die Bevölkerung über den Verkehrsplan abstimmen.",
+        "Das Ergebnis des Referendums lag kurz nach Mitternacht vor."
+      ]
+    },
+    {
+      "word": "reform",
+      "translations": [
+        "Reform",
+        "Umgestaltung"
+      ],
+      "senses": [
+        "Änderung, die ein Gesetz, ein System oder eine Organisation verbessern soll."
+      ],
+      "examples": [
+        "Die Reform würde Kommunalwahlen einfacher machen.",
+        "Lehrkräfte äußerten Bedenken wegen der geplanten Reform."
+      ]
+    },
+    {
+      "word": "debate",
+      "translations": [
+        "Debatte",
+        "Diskussion"
+      ],
+      "senses": [
+        "Gespräch, in dem verschiedene Standpunkte vorgetragen und hinterfragt werden."
+      ],
+      "examples": [
+        "Wir sahen uns die Debatte zwischen den Kandidaten für das Bürgermeisteramt an.",
+        "Der Vorschlag löste eine Debatte über die Finanzierung der Schulen aus."
+      ]
+    },
+    {
+      "word": "petition",
+      "translations": [
+        "Petition",
+        "Unterschriftensammlung"
+      ],
+      "senses": [
+        "Schriftliche Bitte, die viele Menschen unterschreiben, um eine Änderung zu erreichen."
+      ],
+      "examples": [
+        "Mit unserer Petition bitten wir den Gemeinderat, das Schwimmbad offen zu lassen.",
+        "Innerhalb eines Tages unterschrieben tausend Menschen die Petition."
+      ]
+    },
+    {
+      "word": "inequality",
+      "translations": [
+        "Ungleichheit"
+      ],
+      "senses": [
+        "Ungleiche Verteilung von Chancen, Rechten oder Mitteln zwischen Menschen."
+      ],
+      "examples": [
+        "Die Zahlen zeigen, dass die Ungleichheit zwischen den Regionen wächst.",
+        "Die Gruppe setzt sich gegen Ungleichheit im Bildungswesen ein."
+      ]
+    },
+    {
+      "word": "poverty",
+      "translations": [
+        "Armut"
+      ],
+      "senses": [
+        "Lage, in der Menschen zu wenig Geld für das Nötigste haben."
+      ],
+      "examples": [
+        "Die Hilfsorganisation arbeitet mit Kindern, die in Armut leben.",
+        "Der Bericht untersucht Armut unter Menschen im Ruhestand."
+      ]
+    },
+    {
+      "word": "coverage",
+      "translations": [
+        "Berichterstattung"
+      ],
+      "senses": [
+        "Berichte in Zeitungen, in Radio und Fernsehen oder im Internet über ein Thema oder Ereignis."
+      ],
+      "examples": [
+        "Die Zeitung berichtete ausführlicher über die Kommunalwahlen.",
+        "Die Liveberichterstattung vom Gipfel beginnt um neun Uhr."
+      ]
+    },
+    {
+      "word": "take effect",
+      "translations": [
+        "in Kraft treten"
+      ],
+      "senses": [
+        "Ab einem bestimmten Zeitpunkt gelten, etwa ein Gesetz oder eine Regel."
+      ],
+      "examples": [
+        "Die neuen Regeln treten im April in Kraft.",
+        "Ab wann gelten die Änderungen im öffentlichen Nahverkehr?"
+      ]
+    },
+    {
+      "word": "break the law",
+      "translations": [
+        "gegen das Gesetz verstoßen"
+      ],
+      "senses": [
+        "Etwas tun, das gesetzlich verboten ist."
+      ],
+      "examples": [
+        "Der Richter sagte, das Unternehmen habe nicht gegen das Gesetz verstoßen.",
+        "Manchmal verstoßen Menschen gegen das Gesetz, ohne es zu merken."
+      ]
+    },
+    {
+      "word": "voter",
+      "translations": [
+        "Wähler",
+        "Wählerin",
+        "Wahlberechtigter"
+      ],
+      "senses": [
+        "Person, die ihre Stimme abgibt oder das Recht dazu hat."
+      ],
+      "examples": [
+        "Vor dem Rathaus standen Menschen Schlange, die zum ersten Mal wählten.",
+        "Die Wähler fragten die Kandidaten nach den Buslinien."
+      ]
+    },
+    {
+      "word": "minister",
+      "translations": [
+        "Minister",
+        "Ministerin"
+      ],
+      "senses": [
+        "Regierungsmitglied, das für einen bestimmten Politikbereich zuständig ist."
+      ],
+      "examples": [
+        "Der Bildungsminister besuchte eine Schule in Leeds.",
+        "Der Minister beantwortete Fragen zum neuen Wohnungsbauplan."
+      ]
+    },
+    {
+      "word": "opposition",
+      "translations": [
+        "Opposition"
+      ],
+      "senses": [
+        "Parteien oder Politiker, die nicht an der Regierung beteiligt sind."
+      ],
+      "examples": [
+        "Die Opposition forderte eine weitere Debatte.",
+        "Bei den Kommunalwahlen gewann die Opposition Sitze hinzu."
+      ]
+    },
+    {
+      "word": "coalition",
+      "translations": [
+        "Koalition",
+        "Bündnis"
+      ],
+      "senses": [
+        "Zusammenschluss von mindestens zwei Gruppen oder Parteien mit einem gemeinsamen Ziel."
+      ],
+      "examples": [
+        "Die beiden Parteien bildeten nach der Wahl eine Koalition.",
+        "Drei kleinere Parteien verließen die Koalition."
+      ]
+    },
+    {
+      "word": "ballot",
+      "translations": [
+        "Abstimmung",
+        "Stimmzettel"
+      ],
+      "senses": [
+        "Abstimmung, bei der die Stimmabgabe in der Regel geheim ist.",
+        "Zettel, auf dem jemand seine Wahl ankreuzt."
+      ],
+      "examples": [
+        "Die Gewerkschaft ließ über das Angebot abstimmen.",
+        "Falte deinen Stimmzettel, bevor du ihn in die Urne wirfst."
+      ]
+    },
+    {
+      "word": "polling station",
+      "translations": [
+        "Wahllokal"
+      ],
+      "senses": [
+        "Ort, an dem Menschen bei einer Wahl ihre Stimme abgeben."
+      ],
+      "examples": [
+        "Mein Wahllokal ist in der Grundschule.",
+        "Das Wahllokal blieb bis zehn Uhr geöffnet."
+      ]
+    },
+    {
+      "word": "turnout",
+      "translations": [
+        "Wahlbeteiligung"
+      ],
+      "senses": [
+        "Anzahl oder Anteil der Wahlberechtigten, die ihre Stimme abgeben."
+      ],
+      "examples": [
+        "Trotz des Regens war die Wahlbeteiligung hoch.",
+        "In den kleineren Städten war die Wahlbeteiligung niedriger."
+      ]
+    },
+    {
+      "word": "majority",
+      "translations": [
+        "Mehrheit",
+        "Stimmenvorsprung"
+      ],
+      "senses": [
+        "Mehr als die Hälfte der Personen, Stimmen oder Sitze in einer Gruppe.",
+        "Anzahl der Stimmen, die eine Person oder Partei beim Wahlsieg mehr hat als die Konkurrenz."
+      ],
+      "examples": [
+        "Eine Mehrheit im Gemeinderat stimmte dem Vorschlag zu.",
+        "Der Bürgermeister gewann mit einem Vorsprung von vierzig Stimmen."
+      ]
+    },
+    {
+      "word": "minority",
+      "translations": [
+        "Minderheit"
+      ],
+      "senses": [
+        "Gruppe, die weniger als die Hälfte einer größeren Gruppe ausmacht.",
+        "Gruppe mit einer gemeinsamen Identität, die in der Gesamtbevölkerung weniger verbreitet ist."
+      ],
+      "examples": [
+        "Nur eine Minderheit der Wähler unterstützte den Vorschlag.",
+        "Der Sender strahlt Sendungen in mehreren Minderheitensprachen aus."
+      ]
+    },
+    {
+      "word": "run for office",
+      "translations": [
+        "sich zur Wahl stellen",
+        "für ein Amt kandidieren"
+      ],
+      "senses": [
+        "Sich um ein politisches Amt bewerben, das durch eine Wahl vergeben wird."
+      ],
+      "examples": [
+        "Nach der Schließung der Bibliothek beschloss sie, sich zur Wahl zu stellen.",
+        "Du musst wählbar sein, um für ein Amt zu kandidieren."
+      ]
+    },
+    {
+      "word": "cast a vote",
+      "translations": [
+        "seine Stimme abgeben",
+        "abstimmen"
+      ],
+      "senses": [
+        "Bei einer Wahl oder Abstimmung offiziell seine Entscheidung festhalten."
+      ],
+      "examples": [
+        "Alle im Saal durften ihre Stimme abgeben.",
+        "Du kannst deine Stimme per Brief abgeben."
+      ]
+    },
+    {
+      "word": "taxpayer",
+      "translations": [
+        "Steuerzahler",
+        "Steuerzahlerin"
+      ],
+      "senses": [
+        "Person oder Unternehmen, die oder das Steuern zahlt."
+      ],
+      "examples": [
+        "Die Reparatur der Brücke wurde mit Steuergeldern mitfinanziert.",
+        "Als Steuerzahlerin wollte sie die Zahlen sehen."
+      ]
+    },
+    {
+      "word": "subsidy",
+      "translations": [
+        "Zuschuss",
+        "Subvention"
+      ],
+      "senses": [
+        "Geld vom Staat, das hilft, eine Tätigkeit oder ein Angebot zu finanzieren."
+      ],
+      "examples": [
+        "Die Buslinie kann dank eines kommunalen Zuschusses weiterbetrieben werden.",
+        "Dank des Zuschusses wurde das Schulessen günstiger."
+      ]
+    },
+    {
+      "word": "welfare",
+      "translations": [
+        "Sozialhilfe",
+        "soziale Sicherung"
+      ],
+      "senses": [
+        "Staatliche Unterstützung für Menschen, die Hilfe brauchen, um das Nötigste zu bezahlen."
+      ],
+      "examples": [
+        "Der Bericht untersucht Lücken im Sozialsystem.",
+        "Das neue Gesetz ändert die Finanzierung der Sozialleistungen."
+      ]
+    },
+    {
+      "word": "benefits",
+      "translations": [
+        "Sozialleistungen",
+        "staatliche Unterstützung"
+      ],
+      "senses": [
+        "Geld vom Staat für Menschen, die Anspruch auf finanzielle Hilfe haben."
+      ],
+      "examples": [
+        "Die Gemeinde bietet eine Telefonberatung zum Wohngeld an.",
+        "Sie warteten monatelang darauf, dass ihre Sozialleistungen ausgezahlt wurden."
+      ]
+    },
+    {
+      "word": "public spending",
+      "translations": [
+        "Staatsausgaben",
+        "öffentliche Ausgaben"
+      ],
+      "senses": [
+        "Geld, das der Staat etwa für Dienstleistungen, Gebäude und andere Aufgaben ausgibt."
+      ],
+      "examples": [
+        "In der Debatte ging es vor allem um öffentliche Ausgaben im ländlichen Raum.",
+        "Die öffentlichen Ausgaben für Bibliotheken gingen letztes Jahr erneut zurück."
+      ]
+    },
+    {
+      "word": "living standards",
+      "translations": [
+        "Lebensstandard"
+      ],
+      "senses": [
+        "Maß dafür, wie viel Komfort und materiellen Wohlstand sich Menschen leisten können."
+      ],
+      "examples": [
+        "Steigende Preise machen es schwieriger, den Lebensstandard zu halten.",
+        "Die Studie vergleicht den Lebensstandard in Städten und Dörfern."
+      ]
+    },
+    {
+      "word": "shortage",
+      "translations": [
+        "Mangel",
+        "Knappheit"
+      ],
+      "senses": [
+        "Situation, in der weniger von etwas da ist, als die Menschen brauchen."
+      ],
+      "examples": [
+        "In der Nähe des Bahnhofs fehlt es an bezahlbaren Wohnungen.",
+        "Wegen Treibstoffmangels war der Busverkehr in der ganzen Region beeinträchtigt."
+      ]
+    },
+    {
+      "word": "economic growth",
+      "translations": [
+        "Wirtschaftswachstum"
+      ],
+      "senses": [
+        "Zunahme dessen, was ein Land oder eine Region an Waren und Dienstleistungen produziert."
+      ],
+      "examples": [
+        "Der Bericht stellt einen Zusammenhang zwischen Wirtschaftswachstum und Investitionen in die Bahn her.",
+        "Im Laufe des Sommers verlangsamte sich das Wirtschaftswachstum."
+      ]
+    },
+    {
+      "word": "pay gap",
+      "translations": [
+        "Lohnunterschied",
+        "Lohnlücke"
+      ],
+      "senses": [
+        "Unterschied beim durchschnittlichen Verdienst zweier Gruppen."
+      ],
+      "examples": [
+        "Die Umfrage deckte Lohnunterschiede unter den Büroangestellten auf.",
+        "Die Gewerkschaft forderte das Unternehmen auf, die Lohnlücke zu erklären."
+      ]
+    },
+    {
+      "word": "downturn",
+      "translations": [
+        "Rückgang",
+        "Abschwung"
+      ],
+      "senses": [
+        "Zeitraum, in dem die Geschäfte schlechter laufen oder die Nachfrage sinkt."
+      ],
+      "examples": [
+        "Der Abschwung traf kleine Geschäfte zuerst.",
+        "Weil weniger Touristen kamen, blieben viele Hotels leer."
+      ]
+    },
+    {
+      "word": "income tax",
+      "translations": [
+        "Einkommensteuer"
+      ],
+      "senses": [
+        "Steuer auf Geld, das Menschen verdienen oder als Einkommen erhalten."
+      ],
+      "examples": [
+        "Beide Parteien versprachen Änderungen bei der Einkommensteuer.",
+        "Die Einkommensteuer war das Hauptthema der Sitzung."
+      ]
+    },
+    {
+      "word": "affordable housing",
+      "translations": [
+        "bezahlbarer Wohnraum",
+        "bezahlbare Wohnungen"
+      ],
+      "senses": [
+        "Wohnungen, die sich Menschen mit kleinem oder mittlerem Einkommen leisten können."
+      ],
+      "examples": [
+        "Der Gemeinderat genehmigte Pläne für mehr bezahlbaren Wohnraum.",
+        "In der Nähe des neuen Krankenhauses gibt es kaum bezahlbare Wohnungen."
+      ]
+    },
+    {
+      "word": "make ends meet",
+      "translations": [
+        "mit dem Geld auskommen",
+        "über die Runden kommen"
+      ],
+      "senses": [
+        "Genug Geld haben, um das Nötigste zu bezahlen."
+      ],
+      "examples": [
+        "Viele Eltern übernahmen zusätzliche Schichten, um über die Runden zu kommen.",
+        "Seit die Miete gestiegen ist, ist es schwerer, mit dem Geld auszukommen."
+      ]
+    },
+    {
+      "word": "raise taxes",
+      "translations": [
+        "Steuern erhöhen"
+      ],
+      "senses": [
+        "Die Steuern anheben, die Menschen oder Unternehmen zahlen müssen."
+      ],
+      "examples": [
+        "Die Regierung will die Steuern auf leer stehende Wohnungen erhöhen.",
+        "Der Gemeinderat lehnte es ab, dieses Jahr die Steuern zu erhöhen."
+      ]
+    },
+    {
+      "word": "cut spending",
+      "translations": [
+        "Ausgaben senken",
+        "Ausgaben kürzen"
+      ],
+      "senses": [
+        "Weniger Geld für etwas ausgeben."
+      ],
+      "examples": [
+        "Die Gemeinde will bei der Straßenbeleuchtung sparen.",
+        "Die Abteilungen sollten ihre Ausgaben um zehn Prozent senken."
+      ]
+    },
+    {
+      "word": "testimony",
+      "translations": [
+        "Aussage",
+        "Zeugenaussage"
+      ],
+      "senses": [
+        "Offizielle Aussage, die als Beweismittel dient, meist vor Gericht."
+      ],
+      "examples": [
+        "Ihre Aussage dauerte weniger als eine Stunde.",
+        "Die Geschworenen hörten der Aussage des Nachbarn aufmerksam zu."
+      ]
+    },
+    {
+      "word": "jury",
+      "translations": [
+        "Geschworene",
+        "Geschworenengericht"
+      ],
+      "senses": [
+        "Ausgewählte Personen, die eine Gerichtsverhandlung verfolgen und über die Tatsachen oder den Schuldspruch entscheiden."
+      ],
+      "examples": [
+        "Die Geschworenen baten darum, die Fotos noch einmal zu sehen.",
+        "Die Geschworenen brauchten fünf Stunden, um zu einer Entscheidung zu kommen."
+      ]
+    },
+    {
+      "word": "verdict",
+      "translations": [
+        "Urteil",
+        "Richterspruch"
+      ],
+      "senses": [
+        "Offizielle Entscheidung der Geschworenen oder eines Richters in einem Gerichtsverfahren."
+      ],
+      "examples": [
+        "Das Urteil wurde kurz nach zwölf Uhr mittags verkündet.",
+        "Der Angeklagte zeigte keine Reaktion auf das Urteil."
+      ]
+    },
+    {
+      "word": "sentence",
+      "translations": [
+        "Strafe",
+        "Strafmaß",
+        "Urteil"
+      ],
+      "senses": [
+        "Strafe, die ein Gericht nach einem Schuldspruch verhängt."
+      ],
+      "examples": [
+        "Der Richter verurteilte ihn zu zwei Jahren Gefängnis.",
+        "Ihre Anwältin hielt die Strafe für zu hart."
+      ]
+    },
+    {
+      "word": "innocent",
+      "translations": [
+        "unschuldig",
+        "unbeteiligt"
+      ],
+      "senses": [
+        "Ohne Schuld an der Straftat, die einem vorgeworfen wird."
+      ],
+      "examples": [
+        "Neue Beweise zeigten, dass er unschuldig war.",
+        "Der Bericht warnte davor, unschuldige Menschen wie Verdächtige zu behandeln."
+      ]
+    },
+    {
+      "word": "acquit",
+      "translations": [
+        "freisprechen"
+      ],
+      "senses": [
+        "Vor Gericht entscheiden, dass jemand einer Straftat nicht schuldig ist."
+      ],
+      "examples": [
+        "Die Geschworenen sprachen sie in beiden Anklagepunkten frei.",
+        "Das Gericht sprach ihn nach einem einwöchigen Prozess frei."
+      ]
+    },
+    {
+      "word": "convict",
+      "translations": [
+        "verurteilen",
+        "schuldig sprechen"
+      ],
+      "senses": [
+        "Vor Gericht feststellen, dass jemand eine Straftat begangen hat."
+      ],
+      "examples": [
+        "Das Gericht verurteilte ihn wegen Betrugs.",
+        "Sie wurde nach einem sechstägigen Prozess schuldig gesprochen."
+      ]
+    },
+    {
+      "word": "appeal",
+      "translations": [
+        "Berufung",
+        "Rechtsmittel"
+      ],
+      "senses": [
+        "Förmlicher Antrag, eine Entscheidung noch einmal prüfen zu lassen."
+      ],
+      "examples": [
+        "Das Gericht verhandelte im Juni über seine Berufung.",
+        "Mit der Berufung wurde die Höhe der Strafe angefochten."
+      ]
+    },
+    {
+      "word": "defendant",
+      "translations": [
+        "Angeklagter",
+        "Angeklagte",
+        "Beklagte"
+      ],
+      "senses": [
+        "Person, der vor Gericht eine Straftat vorgeworfen wird.",
+        "Person oder Organisation, gegen die vor Gericht geklagt wird."
+      ],
+      "examples": [
+        "Der Angeklagte hörte zu, während die Zeugen aussagten.",
+        "Die Zeitung war in dem Verfahren die Beklagte."
+      ]
+    },
+    {
+      "word": "fraud",
+      "translations": [
+        "Betrug",
+        "Schwindel"
+      ],
+      "senses": [
+        "Täuschung, um an Geld zu kommen oder sich einen anderen Vorteil zu verschaffen."
+      ],
+      "examples": [
+        "Die Gemeinde meldete den Betrugsverdacht der Polizei.",
+        "Ein Richter verhandelte den Betrugsfall letzte Woche."
+      ]
+    },
+    {
+      "word": "theft",
+      "translations": [
+        "Diebstahl"
+      ],
+      "senses": [
+        "Straftat, bei der jemand etwas wegnimmt, das einer anderen Person gehört."
+      ],
+      "examples": [
+        "Nach dem Diebstahl blieb das Museum einen Tag lang geschlossen.",
+        "Rund um den Bahnhof gibt es häufig Beschwerden über Fahrraddiebstähle."
+      ]
+    },
+    {
+      "word": "lawsuit",
+      "translations": [
+        "Klage",
+        "Rechtsstreit"
+      ],
+      "senses": [
+        "Streit, den eine Person oder Organisation vor Gericht bringt, damit dort darüber entschieden wird."
+      ],
+      "examples": [
+        "Anwohner reichten wegen der Baupläne Klage ein.",
+        "Das Unternehmen legte den Rechtsstreit vor der Verhandlung bei."
+      ]
+    },
+    {
+      "word": "criminal record",
+      "translations": [
+        "Vorstrafen",
+        "Strafregistereintrag"
+      ],
+      "senses": [
+        "Amtliche Aufzeichnung der Straftaten, für die jemand verurteilt wurde."
+      ],
+      "examples": [
+        "Dem Artikel zufolge hatte er keine Vorstrafen.",
+        "In der Bewerbung wurde sie nach Vorstrafen gefragt."
+      ]
+    },
+    {
+      "word": "press charges",
+      "translations": [
+        "Anzeige erstatten",
+        "Strafverfolgung beantragen"
+      ],
+      "senses": [
+        "Die Behörden auffordern, wegen einer Straftat offiziell gegen jemanden vorzugehen."
+      ],
+      "examples": [
+        "Nach einem Gespräch mit einem Anwalt beschloss sie, Anzeige zu erstatten.",
+        "Der Eigentümer verzichtete darauf, Anzeige zu erstatten."
+      ]
+    },
+    {
+      "word": "stand trial",
+      "translations": [
+        "sich vor Gericht verantworten"
+      ],
+      "senses": [
+        "Wegen einer vorgeworfenen Straftat vor Gericht stehen."
+      ],
+      "examples": [
+        "Beide Männer müssen sich im September vor Gericht verantworten.",
+        "Der ehemalige Amtsträger soll nächsten Monat vor Gericht stehen."
+      ]
+    },
+    {
+      "word": "citizenship",
+      "translations": [
+        "Staatsangehörigkeit",
+        "Staatsbürgerschaft"
+      ],
+      "senses": [
+        "Rechtliche Zugehörigkeit zu einem bestimmten Staat."
+      ],
+      "examples": [
+        "Beide Schwestern beantragten im vergangenen Jahr die Staatsbürgerschaft.",
+        "Der Artikel erklärt, warum er seine Staatsbürgerschaft aufgegeben hat."
+      ]
+    },
+    {
+      "word": "immigrant",
+      "translations": [
+        "Einwanderer",
+        "Einwanderin"
+      ],
+      "senses": [
+        "Person, die in ein anderes Land gezogen ist, um dort zu leben."
+      ],
+      "examples": [
+        "Das Zentrum bietet Sprachkurse für Menschen an, die gerade eingewandert sind.",
+        "Ihr Großvater wanderte schon in jungen Jahren hierher ein."
+      ]
+    },
+    {
+      "word": "asylum",
+      "translations": [
+        "Asyl",
+        "politisches Asyl"
+      ],
+      "senses": [
+        "Schutz, den ein Land jemandem gewährt, der nicht sicher in sein Herkunftsland zurückkehren kann."
+      ],
+      "examples": [
+        "Die Familie beantragte nach ihrer Ankunft Asyl.",
+        "Der Artikel begleitete drei Menschen auf der Suche nach Asyl."
+      ]
+    },
+    {
+      "word": "border control",
+      "translations": [
+        "Grenzkontrolle"
+      ],
+      "senses": [
+        "Kontrolle von Personen und Waren bei der Ein- oder Ausreise."
+      ],
+      "examples": [
+        "Am neuen Grenzübergang gibt es eine eigene Spur für die Grenzkontrolle.",
+        "Beide Regierungen berieten über eine engere Zusammenarbeit bei den Grenzkontrollen."
+      ]
+    },
+    {
+      "word": "equal rights",
+      "translations": [
+        "gleiche Rechte",
+        "Gleichberechtigung"
+      ],
+      "senses": [
+        "Dieselben Grundrechte für alle Menschen, egal welcher Gruppe sie angehören."
+      ],
+      "examples": [
+        "Die Kampagne forderte gleiche Rechte für alle Beschäftigten.",
+        "Sie sprach auf einer Kundgebung für Gleichberechtigung."
+      ]
+    },
+    {
+      "word": "freedom of speech",
+      "translations": [
+        "Meinungsfreiheit",
+        "Redefreiheit"
+      ],
+      "senses": [
+        "Recht, seine Meinung ohne ungerechtfertigte Einschränkung oder Strafe zu äußern."
+      ],
+      "examples": [
+        "Studierende veranstalteten eine Debatte über Meinungsfreiheit.",
+        "Das Urteil löste eine Diskussion über Meinungsfreiheit im Internet aus."
+      ]
+    },
+    {
+      "word": "censorship",
+      "translations": [
+        "Zensur"
+      ],
+      "senses": [
+        "Kontrolle darüber, was Menschen veröffentlichen, sehen oder hören dürfen."
+      ],
+      "examples": [
+        "Schriftsteller protestierten gegen die Zensur ihrer Bücher.",
+        "Die Doku untersucht die Zensur im öffentlich-rechtlichen Fernsehen."
+      ]
+    },
+    {
+      "word": "trade union",
+      "translations": [
+        "Gewerkschaft"
+      ],
+      "senses": [
+        "Organisation, die Beschäftigte vertritt und sich für ihre Interessen einsetzt."
+      ],
+      "examples": [
+        "Die Gewerkschaft handelte einen neuen Tarifvertrag aus.",
+        "Neue Beschäftigte können jederzeit in die Gewerkschaft eintreten."
+      ]
+    },
+    {
+      "word": "march",
+      "translations": [
+        "Demonstrationszug",
+        "Marsch"
+      ],
+      "senses": [
+        "Organisierter Umzug, mit dem Menschen öffentlich protestieren oder ein Anliegen unterstützen."
+      ],
+      "examples": [
+        "Der Demonstrationszug begann auf dem Platz vor der Bibliothek.",
+        "Einwohner zogen bei einer Demonstration für sauberere Luft mit."
+      ]
+    },
+    {
+      "word": "ceasefire",
+      "translations": [
+        "Waffenruhe",
+        "Waffenstillstand"
+      ],
+      "senses": [
+        "Vereinbarung, die Kämpfe einzustellen, oft für begrenzte Zeit."
+      ],
+      "examples": [
+        "Beide Seiten einigten sich auf eine vorübergehende Waffenruhe.",
+        "Dank der Waffenruhe erreichten Hilfslieferungen die Stadt."
+      ]
+    },
+    {
+      "word": "treaty",
+      "translations": [
+        "internationaler Vertrag",
+        "Abkommen"
+      ],
+      "senses": [
+        "Förmliche Vereinbarung zwischen zwei oder mehr Staaten."
+      ],
+      "examples": [
+        "Vier Länder unterzeichneten das Abkommen über die Wassernutzung.",
+        "Dem Vertrag gingen monatelange Gespräche voraus."
+      ]
+    },
+    {
+      "word": "sanctions",
+      "translations": [
+        "Sanktionen",
+        "Strafmaßnahmen"
+      ],
+      "senses": [
+        "Offizielle Beschränkungen, die ein Land, eine Gruppe oder eine Person zu einem anderen Verhalten bewegen sollen."
+      ],
+      "examples": [
+        "Nach dem Scheitern der Gespräche verhängten mehrere Länder Sanktionen.",
+        "Der Rat forderte, die Sanktionen aufzuheben."
+      ]
+    },
+    {
+      "word": "summit",
+      "translations": [
+        "Gipfeltreffen",
+        "Gipfel"
+      ],
+      "senses": [
+        "Wichtiges Treffen von politischen Führungspersonen oder anderen hochrangigen Amtsträgern."
+      ],
+      "examples": [
+        "Bei dem Gipfeltreffen kamen die Spitzenvertreter aus zwölf Ländern zusammen.",
+        "Beim Gipfeltreffen der Bürgermeister ging es um Wohnraum."
+      ]
+    },
+    {
+      "word": "humanitarian aid",
+      "translations": [
+        "humanitäre Hilfe"
+      ],
+      "senses": [
+        "Lebensmittel, Medikamente oder andere Hilfe für Menschen in einer schweren Krise."
+      ],
+      "examples": [
+        "Nach den Überschwemmungen trafen die ersten humanitären Hilfslieferungen ein.",
+        "Freiwillige halfen, humanitäre Hilfe in Grenznähe zu verteilen."
+      ]
+    },
+    {
+      "word": "news outlet",
+      "translations": [
+        "Nachrichtenmedium",
+        "Nachrichtenredaktion"
+      ],
+      "senses": [
+        "Zeitung, Website, Sender oder andere Organisation, die über aktuelle Ereignisse berichtet."
+      ],
+      "examples": [
+        "Ein lokales Nachrichtenmedium berichtete über die Abstimmung im Gemeinderat.",
+        "Welches Medium hat den Minister interviewt?"
+      ]
+    },
+    {
+      "word": "eyewitness",
+      "translations": [
+        "Augenzeuge",
+        "Augenzeugin"
+      ],
+      "senses": [
+        "Person, die ein Ereignis selbst mit eigenen Augen gesehen hat."
+      ],
+      "examples": [
+        "Ein Augenzeuge beschrieb die Szene für Reporter aus der Gegend.",
+        "Die Zeitung veröffentlichte zwei Augenzeugenberichte."
+      ]
+    }
+  ]
+}

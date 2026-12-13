@@ -1,0 +1,1414 @@
+{
+  "pack": "topic-business",
+  "lang": "de",
+  "title": "Wirtschaft und Finanzen",
+  "description": "Unternehmen, Märkte, Investitionen, Steuern, Kredite und Geschäftsabschlüsse",
+  "words": [
+    {
+      "word": "profit",
+      "translations": [
+        "Gewinn"
+      ],
+      "senses": [
+        "Das Geld, das einem Unternehmen nach Abzug seiner Kosten bleibt."
+      ],
+      "examples": [
+        "Die Bäckerei machte im Juni endlich Gewinn.",
+        "Die Hälfte unserer Gewinne steckten wir in neue Geräte."
+      ]
+    },
+    {
+      "word": "revenue",
+      "translations": [
+        "Umsatz",
+        "Einnahmen"
+      ],
+      "senses": [
+        "Geld, das ein Unternehmen durch Verkäufe oder andere Geschäftstätigkeiten einnimmt."
+      ],
+      "examples": [
+        "Onlinebestellungen machen inzwischen den größten Teil unseres Umsatzes aus.",
+        "Als der Veranstaltungsort schloss, gingen die Einnahmen aus dem Kartenverkauf zurück."
+      ]
+    },
+    {
+      "word": "investment",
+      "translations": [
+        "Investition",
+        "Geldanlage"
+      ],
+      "senses": [
+        "Geld, das man einsetzt, um später damit mehr zu verdienen."
+      ],
+      "examples": [
+        "Die Inhaberin verkaufte ihre Wohnung, um die Anfangsinvestition zu finanzieren.",
+        "Unsere Investition in Solarmodule zahlte sich innerhalb von fünf Jahren aus."
+      ]
+    },
+    {
+      "word": "invest",
+      "translations": [
+        "investieren",
+        "Geld anlegen"
+      ],
+      "senses": [
+        "Geld in etwas stecken, das später Erträge bringen kann."
+      ],
+      "examples": [
+        "Ich lege jeden Monat einen kleinen Teil meines Gehalts an.",
+        "Die Firma investierte in eine zweite Produktionslinie."
+      ]
+    },
+    {
+      "word": "investor",
+      "translations": [
+        "Investor",
+        "Investorin",
+        "Anleger"
+      ],
+      "senses": [
+        "Jemand oder ein Unternehmen, das Geld einsetzt, um damit mehr zu verdienen."
+      ],
+      "examples": [
+        "Zwei Investoren aus der Gegend halfen uns, das Café zu eröffnen.",
+        "Der Investor wollte die Verkaufszahlen vom letzten Jahr sehen."
+      ]
+    },
+    {
+      "word": "expense",
+      "translations": [
+        "Ausgabe",
+        "Kostenpunkt"
+      ],
+      "senses": [
+        "Etwas, wofür jemand oder ein Unternehmen bezahlen muss."
+      ],
+      "examples": [
+        "Die Miete ist unsere größte monatliche Ausgabe.",
+        "Heb für jede Geschäftsausgabe den Beleg auf."
+      ]
+    },
+    {
+      "word": "shareholder",
+      "translations": [
+        "Aktionär",
+        "Aktionärin"
+      ],
+      "senses": [
+        "Jemand, der eine oder mehrere Aktien eines Unternehmens besitzt."
+      ],
+      "examples": [
+        "Die Aktionäre stimmten gegen den Verkauf der Fabrik.",
+        "Auch ein Kleinaktionär kann auf der Hauptversammlung Fragen stellen."
+      ]
+    },
+    {
+      "word": "dividend",
+      "translations": [
+        "Dividende"
+      ],
+      "senses": [
+        "Ein Betrag, den ein Unternehmen an diejenigen auszahlt, die seine Aktien besitzen."
+      ],
+      "examples": [
+        "Das Unternehmen zahlte eine Dividende von zehn Pence je Aktie.",
+        "Nach einem Jahr mit hohen Verlusten setzte der Vorstand die Dividendenzahlungen aus."
+      ]
+    },
+    {
+      "word": "cash flow",
+      "translations": [
+        "Cashflow",
+        "Geldfluss"
+      ],
+      "senses": [
+        "Das Geld, das in ein Unternehmen hinein- und aus ihm herausfließt."
+      ],
+      "examples": [
+        "Verspätete Zahlungen belasten unseren Cashflow.",
+        "Vor jeder größeren Bestellung prüfen wir den Cashflow."
+      ]
+    },
+    {
+      "word": "turnover",
+      "translations": [
+        "Umsatz"
+      ],
+      "senses": [
+        "Der Gesamtwert dessen, was ein Unternehmen in einem bestimmten Zeitraum verkauft."
+      ],
+      "examples": [
+        "Der Jahresumsatz erreichte eine Million Pfund.",
+        "Im Dezember verdoppelt sich der Umsatz des Ladens."
+      ]
+    },
+    {
+      "word": "margin",
+      "translations": [
+        "Marge"
+      ],
+      "senses": [
+        "Der Teil des Verkaufspreises, der nach Abzug der Kosten übrig bleibt."
+      ],
+      "examples": [
+        "Die höheren Lieferkosten haben unsere Margen gedrückt.",
+        "Bei Kaffee haben wir eine höhere Marge als bei belegten Broten."
+      ]
+    },
+    {
+      "word": "overhead",
+      "translations": [
+        "Gemeinkosten",
+        "Betriebskosten"
+      ],
+      "senses": [
+        "Regelmäßige Ausgaben für den Betrieb, etwa für Miete oder Heizung."
+      ],
+      "examples": [
+        "Weil wir von zu Hause arbeiten, bleiben unsere Gemeinkosten niedrig.",
+        "Die Versicherung ist ein Posten, den wir bei den Gemeinkosten vergessen haben."
+      ]
+    },
+    {
+      "word": "asset",
+      "translations": [
+        "Vermögenswert"
+      ],
+      "senses": [
+        "Etwas Wertvolles, das jemandem oder einem Unternehmen gehört."
+      ],
+      "examples": [
+        "Das Lagerhaus ist der größte Vermögenswert des Unternehmens.",
+        "Die Firma verkaufte einen Teil ihres Vermögens, um ihre Schulden zu bezahlen."
+      ]
+    },
+    {
+      "word": "liability",
+      "translations": [
+        "Verbindlichkeit",
+        "Zahlungsverpflichtung"
+      ],
+      "senses": [
+        "Schulden oder ein anderer Betrag, den ein Unternehmen zahlen muss."
+      ],
+      "examples": [
+        "Die noch offene Steuer steht weiterhin als Verbindlichkeit in unseren Büchern.",
+        "Die noch ausstehende Miete ist eine Verbindlichkeit gegenüber dem Vermieter."
+      ]
+    },
+    {
+      "word": "repayment",
+      "translations": [
+        "Rückzahlung",
+        "Tilgung",
+        "Kreditrate"
+      ],
+      "senses": [
+        "Das Zurückzahlen von geliehenem Geld oder eine einzelne Zahlung dafür."
+      ],
+      "examples": [
+        "Unsere erste Kreditrate ist nächsten Freitag fällig.",
+        "Die Bank kann für die vorzeitige Rückzahlung eine Gebühr verlangen."
+      ]
+    },
+    {
+      "word": "bankrupt",
+      "translations": [
+        "pleite",
+        "insolvent"
+      ],
+      "senses": [
+        "Offiziell zahlungsunfähig, weil man seine Schulden nicht mehr bezahlen kann."
+      ],
+      "examples": [
+        "Die Fluggesellschaft ging pleite, nachdem die Treibstoffpreise gestiegen waren.",
+        "Die insolvente Firma verkauft ihre Lieferwagen."
+      ]
+    },
+    {
+      "word": "break even",
+      "translations": [
+        "kostendeckend arbeiten",
+        "die Kosten decken"
+      ],
+      "senses": [
+        "Genau so viel einnehmen, dass die Kosten gedeckt sind und weder Gewinn noch Verlust entsteht."
+      ],
+      "examples": [
+        "Wir müssen fünfzig Mittagessen verkaufen, um die Kosten zu decken.",
+        "Die neue Filiale könnte bis Herbst kostendeckend arbeiten."
+      ]
+    },
+    {
+      "word": "raise capital",
+      "translations": [
+        "Kapital beschaffen",
+        "Geld einwerben"
+      ],
+      "senses": [
+        "Geld von Investoren oder Kreditgebern für ein Unternehmen bekommen."
+      ],
+      "examples": [
+        "Sie wollen durch den Verkauf von Aktien Kapital beschaffen.",
+        "Bevor wir einen weiteren Laden eröffnen, müssen wir Kapital beschaffen."
+      ]
+    },
+    {
+      "word": "sign a deal",
+      "translations": [
+        "einen Vertrag unterschreiben",
+        "ein Geschäft besiegeln"
+      ],
+      "senses": [
+        "Eine geschäftliche Vereinbarung durch die Unterschrift verbindlich machen."
+      ],
+      "examples": [
+        "Wir sind bereit, den Vertrag mit dem Vertriebspartner zu unterschreiben.",
+        "Unterschreib erst, wenn du die Zahlen geprüft hast."
+      ]
+    },
+    {
+      "word": "start-up",
+      "translations": [
+        "Start-up",
+        "junges Unternehmen"
+      ],
+      "senses": [
+        "Ein neu gegründetes Unternehmen, das oft auf einer neuen Idee beruht."
+      ],
+      "examples": [
+        "Ihr Start-up stellt Verpackungen aus Algen her.",
+        "Das Start-up hat letzte Woche seinen ersten Mitarbeiter eingestellt."
+      ]
+    },
+    {
+      "word": "entrepreneur",
+      "translations": [
+        "Unternehmer",
+        "Unternehmerin"
+      ],
+      "senses": [
+        "Jemand, der ein Unternehmen gründet und führt und dabei finanzielle Risiken eingeht."
+      ],
+      "examples": [
+        "Ein Unternehmer aus der Gegend kaufte das leer stehende Kino.",
+        "Der Kurs hilft Unternehmern, die Preise für ihre Produkte festzulegen."
+      ]
+    },
+    {
+      "word": "merger",
+      "translations": [
+        "Fusion",
+        "Zusammenschluss"
+      ],
+      "senses": [
+        "Der Zusammenschluss zweier Unternehmen zu einem einzigen."
+      ],
+      "examples": [
+        "Durch die Fusion bekommen beide Banken Zugang zu neuen Märkten.",
+        "Die Beschäftigten erfuhren aus dem Radio von der Fusion."
+      ]
+    },
+    {
+      "word": "acquisition",
+      "translations": [
+        "Übernahme",
+        "Erwerb"
+      ],
+      "senses": [
+        "Der Kauf eines Unternehmens oder eines wertvollen Vermögensgegenstands."
+      ],
+      "examples": [
+        "Durch die Übernahme wurde unser Unternehmen doppelt so groß.",
+        "Der Vorstand genehmigte den Kauf einer kleinen Softwarefirma."
+      ]
+    },
+    {
+      "word": "competitor",
+      "translations": [
+        "Konkurrent",
+        "Mitbewerber"
+      ],
+      "senses": [
+        "Ein Unternehmen, das dieselben Kunden gewinnen will wie ein anderes."
+      ],
+      "examples": [
+        "Ein Konkurrent hat auf der anderen Straßenseite einen Laden eröffnet.",
+        "Wir bieten längere Garantien als unsere Konkurrenten."
+      ]
+    },
+    {
+      "word": "negotiate",
+      "translations": [
+        "verhandeln",
+        "aushandeln"
+      ],
+      "senses": [
+        "Über Bedingungen sprechen, um sich zu einigen."
+      ],
+      "examples": [
+        "Wir haben für größere Bestellungen einen niedrigeren Preis ausgehandelt.",
+        "Sie fliegt nach Mailand, um mit einem möglichen Käufer zu verhandeln."
+      ]
+    },
+    {
+      "word": "profitable",
+      "translations": [
+        "profitabel",
+        "gewinnbringend",
+        "rentabel"
+      ],
+      "senses": [
+        "Mehr einbringen, als der Betrieb kostet."
+      ],
+      "examples": [
+        "Die Bäckerei macht seit März Gewinn.",
+        "Reparaturen sind unsere rentabelste Dienstleistung."
+      ]
+    },
+    {
+      "word": "competitive",
+      "translations": [
+        "wettbewerbsfähig",
+        "konkurrenzfähig",
+        "günstig"
+      ],
+      "senses": [
+        "Genauso gut oder besser als die Angebote anderer Unternehmen."
+      ],
+      "examples": [
+        "Können wir ihren Preis mitgehen und trotzdem wettbewerbsfähig bleiben?",
+        "Sie verkaufen Ersatzteile zu günstigen Preisen."
+      ]
+    },
+    {
+      "word": "market share",
+      "translations": [
+        "Marktanteil"
+      ],
+      "senses": [
+        "Der Anteil eines Unternehmens am gesamten Absatz oder Umsatz auf einem Markt."
+      ],
+      "examples": [
+        "Nach der Preissenkung stieg unser Marktanteil.",
+        "Die beiden größten Ketten kämpfen um Marktanteile."
+      ]
+    },
+    {
+      "word": "stock market",
+      "translations": [
+        "Aktienmarkt",
+        "Börse"
+      ],
+      "senses": [
+        "Das System, in dem Aktien von Unternehmen ge- und verkauft werden."
+      ],
+      "examples": [
+        "Sie legt jeden Monat ein bisschen Geld am Aktienmarkt an.",
+        "Nach der Ankündigung brach der Aktienmarkt ein."
+      ]
+    },
+    {
+      "word": "takeover",
+      "translations": [
+        "Übernahme"
+      ],
+      "senses": [
+        "Der Vorgang, bei dem ein Unternehmen die Kontrolle über ein anderes übernimmt."
+      ],
+      "examples": [
+        "Die Vorstände beider Unternehmen stimmten der Übernahme zu.",
+        "Nach der Übernahme behielt die Schokoladenmarke ihren Namen."
+      ]
+    },
+    {
+      "word": "subsidiary",
+      "translations": [
+        "Tochtergesellschaft",
+        "Tochterunternehmen"
+      ],
+      "senses": [
+        "Ein Unternehmen, das von einem anderen kontrolliert wird."
+      ],
+      "examples": [
+        "Die niederländische Tochtergesellschaft wickelt alle unsere Bestellungen aus Europa ab.",
+        "Sie gründeten ein Tochterunternehmen in Polen."
+      ]
+    },
+    {
+      "word": "distributor",
+      "translations": [
+        "Vertriebspartner",
+        "Händler"
+      ],
+      "senses": [
+        "Ein Unternehmen, das die Produkte eines Herstellers an Läden oder Kunden liefert."
+      ],
+      "examples": [
+        "Wir suchen einen Vertriebspartner für unser Olivenöl.",
+        "Unser Vertriebspartner beliefert kleine Läden in ganz Wales."
+      ]
+    },
+    {
+      "word": "franchise",
+      "translations": [
+        "Franchise",
+        "Franchiselizenz"
+      ],
+      "senses": [
+        "Das Recht, ein Geschäft unter dem Namen und nach dem Konzept einer anderen Firma zu führen."
+      ],
+      "examples": [
+        "Wir haben ein Franchise einer bekannten Kaffeekette gekauft.",
+        "Mit der Franchiselizenz bekommst du Zugang zu den Rezepten der Kette."
+      ]
+    },
+    {
+      "word": "headquarters",
+      "translations": [
+        "Zentrale",
+        "Hauptsitz"
+      ],
+      "senses": [
+        "Der Hauptstandort, von dem aus eine Organisation geleitet wird."
+      ],
+      "examples": [
+        "Die Firma verlegte ihren Hauptsitz nach Manchester.",
+        "Jede Filiale schickt ihre Verkaufszahlen an die Zentrale."
+      ]
+    },
+    {
+      "word": "partnership",
+      "translations": [
+        "Partnerschaft",
+        "Zusammenarbeit"
+      ],
+      "senses": [
+        "Eine Vereinbarung, bei der Menschen oder Unternehmen zusammenarbeiten."
+      ],
+      "examples": [
+        "Das Café ging eine Partnerschaft mit einer Buchhandlung vor Ort ein.",
+        "Unsere Partnerschaft endete, als sie ihre Hälfte des Unternehmens verkauften."
+      ]
+    },
+    {
+      "word": "founder",
+      "translations": [
+        "Gründer",
+        "Gründerin"
+      ],
+      "senses": [
+        "Jemand, der ein Unternehmen oder eine Organisation ins Leben ruft."
+      ],
+      "examples": [
+        "Die Gründerin fing damit an, an Wochenenden Seife auf Märkten zu verkaufen.",
+        "Ein ehemaliger Lehrer hat diese Sprachschule gegründet."
+      ]
+    },
+    {
+      "word": "stakeholder",
+      "translations": [
+        "Interessengruppe",
+        "Beteiligter",
+        "Stakeholder"
+      ],
+      "senses": [
+        "Eine Person oder Gruppe, die vom Handeln einer Organisation betroffen ist."
+      ],
+      "examples": [
+        "Die Lieferanten sind wichtige Beteiligte an dem Projekt.",
+        "Wir befragten die Betroffenen vor Ort zu der geplanten Fabrik."
+      ]
+    },
+    {
+      "word": "launch",
+      "translations": [
+        "auf den Markt bringen",
+        "einführen",
+        "starten"
+      ],
+      "senses": [
+        "Ein neues Produkt oder einen neuen Dienst zum ersten Mal anbieten."
+      ],
+      "examples": [
+        "Sie bringen im Mai ein günstigeres Modell auf den Markt.",
+        "Wir haben unseren Lieferdienst im Winter gestartet."
+      ]
+    },
+    {
+      "word": "expand",
+      "translations": [
+        "erweitern",
+        "expandieren",
+        "sich vergrößern"
+      ],
+      "senses": [
+        "Ein Unternehmen vergrößern oder in neuen Gebieten tätig werden."
+      ],
+      "examples": [
+        "Die Kette möchte nach Irland expandieren.",
+        "Wir haben unser Sortiment um Kinderschuhe erweitert."
+      ]
+    },
+    {
+      "word": "outsource",
+      "translations": [
+        "auslagern",
+        "an einen Dienstleister vergeben"
+      ],
+      "senses": [
+        "Ein anderes Unternehmen dafür bezahlen, dass es einen Teil der Arbeit übernimmt."
+      ],
+      "examples": [
+        "Wir lassen die Lohnabrechnung von einem kleinen Buchhaltungsbüro erledigen.",
+        "Als sie ihre Lieferwagen verkauften, lagerten sie die Lieferungen aus."
+      ]
+    },
+    {
+      "word": "make a profit",
+      "translations": [
+        "Gewinn machen",
+        "Gewinn erzielen"
+      ],
+      "senses": [
+        "Mit etwas mehr Geld einnehmen, als man dafür ausgibt."
+      ],
+      "examples": [
+        "Können wir bei diesen Preisen Gewinn machen?",
+        "Nur wenige Cafés machen im ersten Jahr Gewinn."
+      ]
+    },
+    {
+      "word": "take out a loan",
+      "translations": [
+        "einen Kredit aufnehmen",
+        "ein Darlehen aufnehmen"
+      ],
+      "senses": [
+        "Sich Geld leihen, das man später zurückzahlt."
+      ],
+      "examples": [
+        "Für die Reparaturen mussten wir einen Kredit aufnehmen.",
+        "Kann ein neues Unternehmen ohne Sicherheiten einen Kredit aufnehmen?"
+      ]
+    },
+    {
+      "word": "pay off a debt",
+      "translations": [
+        "eine Schuld begleichen",
+        "Schulden tilgen"
+      ],
+      "senses": [
+        "Den gesamten Betrag zurückzahlen, den man schuldet."
+      ],
+      "examples": [
+        "Sie verkaufte ihre Aktien, um eine Schuld zu begleichen.",
+        "Es dauerte drei Jahre, eine so hohe Schuld abzuzahlen."
+      ]
+    },
+    {
+      "word": "go out of business",
+      "translations": [
+        "das Geschäft aufgeben",
+        "den Betrieb einstellen"
+      ],
+      "senses": [
+        "Den Geschäftsbetrieb beenden, meist weil er zu wenig Geld einbringt."
+      ],
+      "examples": [
+        "Wenn die Mieten steigen, müssen kleine Läden womöglich schließen.",
+        "Muss die Fabrik ohne diesen Auftrag schließen?"
+      ]
+    },
+    {
+      "word": "cut costs",
+      "translations": [
+        "Kosten senken",
+        "Ausgaben kürzen"
+      ],
+      "senses": [
+        "Weniger Geld für ein Unternehmen oder Projekt ausgeben."
+      ],
+      "examples": [
+        "Wir haben zwei Lieferrouten zusammengelegt, um Kosten zu sparen.",
+        "Das Hotel muss vor dem Winter seine Kosten senken."
+      ]
+    },
+    {
+      "word": "accountant",
+      "translations": [
+        "Buchhalter",
+        "Buchhalterin"
+      ],
+      "senses": [
+        "Jemand, der beruflich Finanzunterlagen erstellt oder prüft."
+      ],
+      "examples": [
+        "Unser Buchhalter entdeckte eine Zahlung, die wir doppelt erfasst hatten.",
+        "Frag die Buchhalterin, wie viel Steuern wir noch zahlen müssen."
+      ]
+    },
+    {
+      "word": "audit",
+      "translations": [
+        "Audit",
+        "Rechnungsprüfung"
+      ],
+      "senses": [
+        "Eine formelle Prüfung der Finanzunterlagen eines Unternehmens."
+      ],
+      "examples": [
+        "Bei der Prüfung fiel auf, dass mehrere Belege fehlten.",
+        "Wir haben eine externe Firma mit der Prüfung beauftragt."
+      ]
+    },
+    {
+      "word": "tax return",
+      "translations": [
+        "Steuererklärung"
+      ],
+      "senses": [
+        "Ein Formular, mit dem man dem Finanzamt sein Einkommen meldet."
+      ],
+      "examples": [
+        "Ich habe vergessen, die Bankzinsen in meiner Steuererklärung anzugeben.",
+        "Sie gibt ihre Steuererklärung jedes Jahr im Januar online ab."
+      ]
+    },
+    {
+      "word": "taxable",
+      "translations": [
+        "steuerpflichtig",
+        "zu versteuern"
+      ],
+      "senses": [
+        "So beschaffen, dass darauf Steuern bezahlt werden müssen."
+      ],
+      "examples": [
+        "Sie fragten, ob der Bonus versteuert werden muss.",
+        "Betriebsausgaben können dein zu versteuerndes Einkommen senken."
+      ]
+    },
+    {
+      "word": "deduction",
+      "translations": [
+        "Abzug",
+        "Steuerabzug"
+      ],
+      "senses": [
+        "Ein Betrag, der von einer Summe abgezogen wird, etwa bei der Berechnung der Steuer."
+      ],
+      "examples": [
+        "Frag nach, welche Abzüge du in deiner Steuererklärung geltend machen kannst.",
+        "Auf der Gehaltsabrechnung ist jeder Abzug einzeln aufgeführt."
+      ]
+    },
+    {
+      "word": "bid",
+      "translations": [
+        "Angebot",
+        "Gebot"
+      ],
+      "senses": [
+        "Ein Angebot, einen bestimmten Preis zu zahlen oder eine Arbeit zu einem bestimmten Preis zu erledigen."
+      ],
+      "examples": [
+        "Unser Angebot für den Bau des Lagerhauses wurde angenommen.",
+        "Ein Konkurrent gab ein Gebot für die Fluggesellschaft ab."
+      ]
+    },
+    {
+      "word": "quote",
+      "translations": [
+        "Preisangebot",
+        "Kostenvoranschlag"
+      ],
+      "senses": [
+        "Der Preis, den ein Anbieter für etwas verlangt und im Voraus nennt."
+      ],
+      "examples": [
+        "Wir haben ein Angebot für den Druck von zweihundert Speisekarten eingeholt.",
+        "Der Kostenvoranschlag umfasst Lieferung und Einbau."
+      ]
+    },
+    {
+      "word": "funding",
+      "translations": [
+        "Fördermittel",
+        "Finanzierung",
+        "Geldmittel"
+      ],
+      "senses": [
+        "Geld, das für ein Projekt, eine Tätigkeit oder ein Unternehmen zur Verfügung gestellt wird."
+      ],
+      "examples": [
+        "Die Bäckerei konnte sich Geld für einen zweiten Ofen sichern.",
+        "Ohne Geldmittel kam die Idee nie über die ersten Entwürfe hinaus."
+      ]
+    },
+    {
+      "word": "financing",
+      "translations": [
+        "Finanzierung"
+      ],
+      "senses": [
+        "Die Beschaffung des Geldes, das man für einen Kauf oder für den Betrieb eines Unternehmens braucht."
+      ],
+      "examples": [
+        "Der Händler bietet eine Finanzierung für gebrauchte Transporter an.",
+        "Wir haben die Finanzierung über eine Bank vor Ort organisiert."
+      ]
+    },
+    {
+      "word": "lender",
+      "translations": [
+        "Kreditgeber",
+        "Darlehensgeber"
+      ],
+      "senses": [
+        "Eine Person oder Organisation, die anderen Geld leiht."
+      ],
+      "examples": [
+        "Der Kreditgeber wollte die Kontoauszüge der letzten drei Monate sehen.",
+        "Wir verglichen die Angebote mehrerer Kreditgeber."
+      ]
+    },
+    {
+      "word": "borrower",
+      "translations": [
+        "Kreditnehmer",
+        "Kreditnehmerin",
+        "Darlehensnehmer"
+      ],
+      "senses": [
+        "Jemand oder ein Unternehmen, das sich Geld leiht."
+      ],
+      "examples": [
+        "Der Kreditnehmer kann den Kredit vorzeitig zurückzahlen.",
+        "Neue Kreditnehmer müssen ihr Einkommen nachweisen."
+      ]
+    },
+    {
+      "word": "collateral",
+      "translations": [
+        "Sicherheit",
+        "Kreditsicherheit",
+        "Pfand"
+      ],
+      "senses": [
+        "Etwas Wertvolles, auf das der Kreditgeber zugreifen kann, wenn der Kredit nicht zurückgezahlt wird."
+      ],
+      "examples": [
+        "Sie nutzten das Lagerhaus als Sicherheit für den Kredit.",
+        "Bei kleinen Krediten verlangt dieser Kreditgeber keine Sicherheiten."
+      ]
+    },
+    {
+      "word": "credit rating",
+      "translations": [
+        "Bonität",
+        "Kreditwürdigkeit",
+        "Bonitätsbewertung"
+      ],
+      "senses": [
+        "Eine Einschätzung, wie wahrscheinlich es ist, dass jemand oder ein Unternehmen seine Schulden bezahlt."
+      ],
+      "examples": [
+        "Ausbleibende Zahlungen können deine Bonität verschlechtern.",
+        "Dank ihrer guten Bonität bekam die Firma eine günstigere Finanzierung."
+      ]
+    },
+    {
+      "word": "overdue",
+      "translations": [
+        "überfällig"
+      ],
+      "senses": [
+        "Nach dem vereinbarten Zahlungstermin noch unbezahlt."
+      ],
+      "examples": [
+        "Zwei unserer Rechnungen sind schon überfällig.",
+        "Wegen einer überfälligen Zahlung schickte die Bank eine Mahnung."
+      ]
+    },
+    {
+      "word": "upfront",
+      "translations": [
+        "im Voraus",
+        "vorab"
+      ],
+      "senses": [
+        "Zu Beginn, noch bevor die Arbeit beginnt oder die Ware geliefert wird."
+      ],
+      "examples": [
+        "Die Druckerei verlangt dreißig Prozent im Voraus.",
+        "Du kannst im Voraus zahlen oder die Kosten auf sechs Monate verteilen."
+      ]
+    },
+    {
+      "word": "default",
+      "translations": [
+        "mit Zahlungen in Verzug geraten",
+        "einen Kredit nicht bedienen"
+      ],
+      "senses": [
+        "Vereinbarte Zahlungen für eine Schuld nicht leisten."
+      ],
+      "examples": [
+        "Das Unternehmen geriet im April mit der Rückzahlung seines Kredits in Verzug.",
+        "Der Kreditgeber kann den Transporter verkaufen, wenn wir nicht mehr zahlen."
+      ]
+    },
+    {
+      "word": "gross",
+      "translations": [
+        "brutto",
+        "vor Abzügen"
+      ],
+      "senses": [
+        "Berechnet, bevor Steuern, Kosten oder andere Beträge abgezogen werden."
+      ],
+      "examples": [
+        "Ist das dein Bruttolohn oder das, was du ausgezahlt bekommst?",
+        "Der Bruttoumsatz erreichte im Mai zweihunderttausend Pfund."
+      ]
+    },
+    {
+      "word": "net",
+      "translations": [
+        "netto",
+        "nach Abzügen"
+      ],
+      "senses": [
+        "Was nach dem Abzug von Steuern, Kosten oder anderen Beträgen übrig bleibt."
+      ],
+      "examples": [
+        "Der Nettogewinn ging trotz höherer Umsätze zurück.",
+        "Im Formular wird nach deinem monatlichen Nettoeinkommen gefragt."
+      ]
+    },
+    {
+      "word": "earnings",
+      "translations": [
+        "Gewinn",
+        "Verdienst",
+        "Einkünfte"
+      ],
+      "senses": [
+        "Der Gewinn eines Unternehmens oder das Geld, das jemand durch Arbeit verdient."
+      ],
+      "examples": [
+        "Die Fluggesellschaft veröffentlicht am Donnerstag ihre neuesten Gewinnzahlen.",
+        "Ich habe die Hälfte meiner Einkünfte aus freiberuflicher Arbeit für die Steuer zurückgelegt."
+      ]
+    },
+    {
+      "word": "accounting",
+      "translations": [
+        "Buchhaltung",
+        "Buchführung"
+      ],
+      "senses": [
+        "Die Arbeit, die Finanzen eines Unternehmens zu erfassen und zu prüfen."
+      ],
+      "examples": [
+        "Unsere Buchhaltungssoftware erfasst offene Rechnungen.",
+        "Meine Schwester macht die Buchhaltung für beide Läden."
+      ]
+    },
+    {
+      "word": "portfolio",
+      "translations": [
+        "Portfolio",
+        "Anlageportfolio"
+      ],
+      "senses": [
+        "Alle Geldanlagen, die jemand oder ein Unternehmen besitzt."
+      ],
+      "examples": [
+        "In ihrem Portfolio sind Aktien mehrerer Energieunternehmen.",
+        "Wir überprüfen unser Portfolio alle sechs Monate."
+      ]
+    },
+    {
+      "word": "valuation",
+      "translations": [
+        "Bewertung",
+        "Wertermittlung"
+      ],
+      "senses": [
+        "Eine Schätzung, wie viel ein Unternehmen oder ein Vermögensgegenstand wert ist."
+      ],
+      "examples": [
+        "Die Gründer hielten die Bewertung für zu niedrig.",
+        "Die Bank ließ den Wert des Hotels ermitteln."
+      ]
+    },
+    {
+      "word": "diversify",
+      "translations": [
+        "breiter aufstellen",
+        "diversifizieren"
+      ],
+      "senses": [
+        "Das Risiko durch unterschiedliche Anlagen, Produkte oder Tätigkeiten verteilen."
+      ],
+      "examples": [
+        "Der Bauernhof möchte sich mit einem kleinen Campingplatz breiter aufstellen.",
+        "Wir sollten unser Geld auch in andere Dinge als Immobilien anlegen."
+      ]
+    },
+    {
+      "word": "share price",
+      "translations": [
+        "Aktienkurs",
+        "Aktienpreis"
+      ],
+      "senses": [
+        "Der Preis für eine einzelne Aktie eines Unternehmens."
+      ],
+      "examples": [
+        "Nach dem Brand in der Fabrik fiel der Aktienkurs.",
+        "Bei dem Aktienkurs behalte ich lieber meine Ersparnisse."
+      ]
+    },
+    {
+      "word": "manufacturer",
+      "translations": [
+        "Hersteller",
+        "Produzent"
+      ],
+      "senses": [
+        "Ein Unternehmen, das Waren herstellt, meist in großen Mengen."
+      ],
+      "examples": [
+        "Der Hersteller erhöhte die Preise, als Stahl teurer wurde.",
+        "Wir kaufen die Teile direkt beim Hersteller."
+      ]
+    },
+    {
+      "word": "import",
+      "translations": [
+        "importieren",
+        "einführen"
+      ],
+      "senses": [
+        "Waren aus dem Ausland ins Land bringen."
+      ],
+      "examples": [
+        "Der Laden importiert Käse aus Frankreich.",
+        "Es ist günstiger, den Stoff zu importieren, als ihn vor Ort zu kaufen."
+      ]
+    },
+    {
+      "word": "export",
+      "translations": [
+        "exportieren",
+        "ausführen"
+      ],
+      "senses": [
+        "Waren in ein anderes Land verkaufen und dorthin liefern."
+      ],
+      "examples": [
+        "Die Brauerei exportiert den größten Teil ihres Biers nach Deutschland.",
+        "Sie haben vor fünf Jahren angefangen, Möbel zu exportieren."
+      ]
+    },
+    {
+      "word": "levy",
+      "translations": [
+        "Abgabe",
+        "Umlage"
+      ],
+      "senses": [
+        "Ein Betrag, den eine Behörde ähnlich wie eine Steuer von Personen oder Unternehmen verlangt."
+      ],
+      "examples": [
+        "Die neue Abgabe gilt für Getränke mit zugesetztem Zucker.",
+        "Große Arbeitgeber zahlen eine Umlage zur Finanzierung von Ausbildungsplätzen."
+      ]
+    },
+    {
+      "word": "tariff",
+      "translations": [
+        "Zoll",
+        "Einfuhrzoll"
+      ],
+      "senses": [
+        "Eine Abgabe auf Waren, die aus einem anderen Land eingeführt werden."
+      ],
+      "examples": [
+        "Ein neuer Zoll verteuerte importierten Stahl.",
+        "Durch das Abkommen fallen die Zölle auf die meisten Lebensmitteleinfuhren weg."
+      ]
+    },
+    {
+      "word": "rebate",
+      "translations": [
+        "Rückerstattung",
+        "Rückvergütung",
+        "Steuererstattung"
+      ],
+      "senses": [
+        "Ein Betrag, den man zurückbekommt, nachdem man den vollen Preis bezahlt hat."
+      ],
+      "examples": [
+        "Im Juli bekamen wir eine Steuererstattung.",
+        "Der Lieferant bietet eine Rückvergütung für Bestellungen über fünftausend Pfund an."
+      ]
+    },
+    {
+      "word": "business plan",
+      "translations": [
+        "Geschäftsplan",
+        "Businessplan"
+      ],
+      "senses": [
+        "Ein schriftlicher Plan, der beschreibt, was ein Unternehmen tun und womit es Geld verdienen will."
+      ],
+      "examples": [
+        "Die Bank bat um eine Kopie unseres Geschäftsplans.",
+        "Ihr Geschäftsplan sieht Rücklagen für Reparaturen im Winter vor."
+      ]
+    },
+    {
+      "word": "sole trader",
+      "translations": [
+        "Einzelunternehmer",
+        "Einzelunternehmerin"
+      ],
+      "senses": [
+        "Jemand, der allein ein Unternehmen besitzt und führt."
+      ],
+      "examples": [
+        "Als ich mich selbstständig machte, meldete ich mich als Einzelunternehmer an.",
+        "Die Floristin führt ihr Geschäft seit zehn Jahren als Einzelunternehmerin."
+      ]
+    },
+    {
+      "word": "parent company",
+      "translations": [
+        "Muttergesellschaft",
+        "Mutterunternehmen"
+      ],
+      "senses": [
+        "Ein Unternehmen, dem ein anderes gehört oder das ein anderes kontrolliert."
+      ],
+      "examples": [
+        "Die Muttergesellschaft verdient den größten Teil ihres Geldes im Ausland.",
+        "Unsere Muttergesellschaft genehmigte den Umzug in ein größeres Lager."
+      ]
+    },
+    {
+      "word": "wholesaler",
+      "translations": [
+        "Großhändler",
+        "Großhandel"
+      ],
+      "senses": [
+        "Ein Unternehmen, das Waren in großen Mengen verkauft, meist an Läden."
+      ],
+      "examples": [
+        "Wir kaufen die Kaffeebohnen bei einem italienischen Großhändler.",
+        "Der Großhändler verkauft erst ab zehn Kartons."
+      ]
+    },
+    {
+      "word": "contractor",
+      "translations": [
+        "Auftragnehmer",
+        "Vertragsunternehmen"
+      ],
+      "senses": [
+        "Eine Person oder Firma, die per Vertrag mit bestimmten Arbeiten beauftragt wird."
+      ],
+      "examples": [
+        "Ein Handwerksbetrieb aus der Gegend baute die neuen Fenster im Laden ein.",
+        "Der Auftragnehmer berechnet das Material gesondert."
+      ]
+    },
+    {
+      "word": "sponsor",
+      "translations": [
+        "Sponsor",
+        "Sponsorin"
+      ],
+      "senses": [
+        "Jemand oder ein Unternehmen, das eine Veranstaltung oder Tätigkeit finanziell unterstützt."
+      ],
+      "examples": [
+        "Hauptsponsor des Festivals ist eine Bank aus der Gegend.",
+        "Die Namen der Sponsoren werden auf die Eintrittskarten gedruckt."
+      ]
+    },
+    {
+      "word": "negotiation",
+      "translations": [
+        "Verhandlung"
+      ],
+      "senses": [
+        "Ein Gespräch mit dem Ziel, sich über Bedingungen zu einigen."
+      ],
+      "examples": [
+        "Dem Verkauf gingen monatelange Verhandlungen voraus.",
+        "Über den Preis kann man noch verhandeln."
+      ]
+    },
+    {
+      "word": "acquire",
+      "translations": [
+        "erwerben",
+        "kaufen",
+        "übernehmen"
+      ],
+      "senses": [
+        "Ein Unternehmen oder einen Vermögensgegenstand kaufen oder anderweitig die Kontrolle darüber erlangen."
+      ],
+      "examples": [
+        "Der Verlag hat letztes Jahr einen kleineren Konkurrenten übernommen.",
+        "Wir hoffen, das Grundstück hinter der Fabrik kaufen zu können."
+      ]
+    },
+    {
+      "word": "corporate",
+      "translations": [
+        "Firmen-",
+        "Unternehmens-",
+        "auf ein Unternehmen bezogen"
+      ],
+      "senses": [
+        "Ein Unternehmen betreffend, besonders ein großes."
+      ],
+      "examples": [
+        "Das Hotel bietet Firmenkunden günstigere Preise.",
+        "Die Unternehmensgewinne stiegen in der gesamten Energiebranche."
+      ]
+    },
+    {
+      "word": "venture",
+      "translations": [
+        "Unternehmung",
+        "Geschäftsvorhaben"
+      ],
+      "senses": [
+        "Ein neues Geschäft oder Projekt, das ein gewisses Risiko mit sich bringt."
+      ],
+      "examples": [
+        "Die Eröffnung dieses Restaurants war ihr erstes eigenes Geschäftsvorhaben.",
+        "Beide Firmen investierten in das Gemeinschaftsunternehmen."
+      ]
+    },
+    {
+      "word": "stock exchange",
+      "translations": [
+        "Börse",
+        "Wertpapierbörse"
+      ],
+      "senses": [
+        "Eine Organisation, die einen Handelsplatz für den Kauf und Verkauf von Aktien bereitstellt."
+      ],
+      "examples": [
+        "Die Aktien des Unternehmens werden an der Londoner Börse gehandelt.",
+        "Die Börse öffnet morgen um acht."
+      ]
+    },
+    {
+      "word": "equity",
+      "translations": [
+        "Eigenkapital",
+        "Eigenanteil"
+      ],
+      "senses": [
+        "Der Wert des eigenen Vermögens nach Abzug der damit verbundenen Schulden."
+      ],
+      "examples": [
+        "Wir nutzten den bereits abbezahlten Teil unseres Hauses, um den Laden zu finanzieren.",
+        "Fallende Immobilienpreise verringerten das Eigenkapital des Unternehmens."
+      ]
+    },
+    {
+      "word": "stake",
+      "translations": [
+        "Anteil",
+        "Beteiligung",
+        "Aktienpaket"
+      ],
+      "senses": [
+        "Ein Teil eines Unternehmens, der jemandem gehört."
+      ],
+      "examples": [
+        "Der Investor kaufte einen Anteil an unserer Brauerei.",
+        "Beim Verkauf des Unternehmens behielt sie einen kleinen Anteil."
+      ]
+    },
+    {
+      "word": "broker",
+      "translations": [
+        "Makler",
+        "Vermittler",
+        "Broker"
+      ],
+      "senses": [
+        "Jemand, der Geschäfte vermittelt oder im Auftrag anderer kauft und verkauft."
+      ],
+      "examples": [
+        "Wir kauften die Aktien über einen Onlinebroker.",
+        "Der Makler fand einen Käufer für unser kleines Unternehmen."
+      ]
+    },
+    {
+      "word": "go public",
+      "translations": [
+        "an die Börse gehen"
+      ],
+      "senses": [
+        "Aktien eines Unternehmens erstmals öffentlich zum Kauf anbieten."
+      ],
+      "examples": [
+        "Die Gründer beschlossen im letzten Frühjahr, an die Börse zu gehen.",
+        "Sie warten auf einen besseren Zeitpunkt für den Börsengang."
+      ]
+    },
+    {
+      "word": "bankruptcy",
+      "translations": [
+        "Insolvenz",
+        "Konkurs"
+      ],
+      "senses": [
+        "Der rechtliche Zustand, in dem jemand seine Schulden nicht mehr bezahlen kann."
+      ],
+      "examples": [
+        "Nach jahrelangen Verlusten meldete die Kette Insolvenz an.",
+        "Ein Verkauf in letzter Minute rettete die Firma vor der Insolvenz."
+      ]
+    },
+    {
+      "word": "creditor",
+      "translations": [
+        "Gläubiger",
+        "Gläubigerin"
+      ],
+      "senses": [
+        "Jemand oder ein Unternehmen, dem jemand anderes Geld schuldet."
+      ],
+      "examples": [
+        "Wir haben unsere Gläubiger um mehr Zeit zum Bezahlen gebeten.",
+        "Die Bank ist der größte Gläubiger des Unternehmens."
+      ]
+    },
+    {
+      "word": "credit limit",
+      "translations": [
+        "Kreditlimit",
+        "Kreditrahmen"
+      ],
+      "senses": [
+        "Der Höchstbetrag, den man auf einem Kreditkonto in Anspruch nehmen darf."
+      ],
+      "examples": [
+        "Die Bank erhöhte unser Kreditlimit auf zehntausend Pfund.",
+        "Mit der Bestellung würden wir unser Kreditlimit überschreiten."
+      ]
+    },
+    {
+      "word": "purchase order",
+      "translations": [
+        "Bestellung",
+        "Bestellformular"
+      ],
+      "senses": [
+        "Ein Dokument, mit dem ein Käufer bei einem Lieferanten Waren oder Dienstleistungen bestellt."
+      ],
+      "examples": [
+        "Gib bitte die Bestellnummer auf der Rechnung an.",
+        "Ohne eine Bestellung verschicken sie die Schreibtische nicht."
+      ]
+    },
+    {
+      "word": "mark-up",
+      "translations": [
+        "Aufschlag",
+        "Preisaufschlag"
+      ],
+      "senses": [
+        "Der Betrag, den man auf die Kosten einer Ware aufschlägt, um ihren Verkaufspreis festzulegen."
+      ],
+      "examples": [
+        "Bei diesen Schuhen beträgt der Aufschlag zwanzig Prozent.",
+        "Wir senkten unseren Preisaufschlag, um mit den Preisen der Konkurrenz mitzuhalten."
+      ]
+    },
+    {
+      "word": "loss-making",
+      "translations": [
+        "verlustbringend",
+        "unrentabel",
+        "defizitär"
+      ],
+      "senses": [
+        "Im Betrieb mehr kosten, als man einnimmt."
+      ],
+      "examples": [
+        "Im Januar schlossen sie zwei unrentable Filialen.",
+        "Auf dieser Strecke können sogar volle Züge Verluste machen."
+      ]
+    },
+    {
+      "word": "cash reserve",
+      "translations": [
+        "Geldreserve",
+        "Liquiditätsreserve"
+      ],
+      "senses": [
+        "Geld, das ein Unternehmen für Notfälle oder künftige Ausgaben bereithält."
+      ],
+      "examples": [
+        "Wir haben die Reparaturen aus unserer Geldreserve bezahlt.",
+        "Eine Geldreserve hilft kleinen Geschäften, umsatzschwache Monate zu überstehen."
+      ]
+    },
+    {
+      "word": "shortfall",
+      "translations": [
+        "Fehlbetrag",
+        "Finanzierungslücke"
+      ],
+      "senses": [
+        "Der Betrag, der fehlt, um die nötigen Ausgaben zu decken."
+      ],
+      "examples": [
+        "Die Inhaber glichen den Fehlbetrag mit ihren Ersparnissen aus.",
+        "Weil die Einnahmen hinter den Erwartungen zurückblieben, mussten wir den Umzug verschieben."
+      ]
+    },
+    {
+      "word": "deduct",
+      "translations": [
+        "abziehen",
+        "einbehalten"
+      ],
+      "senses": [
+        "Einen Betrag von einer Gesamtsumme abziehen."
+      ],
+      "examples": [
+        "Die Plattform zieht ihre Gebühr ab, bevor sie die Verkäufer auszahlt.",
+        "Kann ich Fahrtkosten von meinem zu versteuernden Einkommen abziehen?"
+      ]
+    },
+    {
+      "word": "quarterly",
+      "translations": [
+        "vierteljährlich",
+        "quartalsweise"
+      ],
+      "senses": [
+        "Alle drei Monate stattfindend oder einen Zeitraum von drei Monaten umfassend."
+      ],
+      "examples": [
+        "Der Quartalsbericht zeigt, dass die Gewinne leicht gestiegen sind.",
+        "Wir bezahlen unseren Lieferanten in vierteljährlichen Raten."
+      ]
+    }
+  ]
+}

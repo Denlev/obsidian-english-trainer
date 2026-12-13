@@ -1,0 +1,1420 @@
+{
+  "pack": "topic-education",
+  "lang": "de",
+  "title": "Schule, Studium und Prüfungen",
+  "description": "Schule, Hochschule, Kurse, Prüfungen und Noten",
+  "words": [
+    {
+      "word": "classroom",
+      "translations": [
+        "Klassenzimmer",
+        "Unterrichtsraum"
+      ],
+      "senses": [
+        "Ein Raum, in dem Unterricht stattfindet."
+      ],
+      "examples": [
+        "Unser Klassenzimmer liegt neben der Bibliothek.",
+        "Lasst eure Taschen bitte vor dem Klassenzimmer stehen."
+      ]
+    },
+    {
+      "word": "homework",
+      "translations": [
+        "Hausaufgabe",
+        "Hausaufgaben"
+      ],
+      "senses": [
+        "Aufgaben, die eine Lehrkraft außerhalb des Unterrichts erledigen lässt."
+      ],
+      "examples": [
+        "Haben wir Hausaufgaben für Montag auf?",
+        "Ich habe meine Mathehausaufgaben im Bus liegen lassen."
+      ]
+    },
+    {
+      "word": "assignment",
+      "translations": [
+        "Aufgabe",
+        "schriftliche Arbeit"
+      ],
+      "senses": [
+        "Eine Arbeit, die man für einen Kurs erledigen muss."
+      ],
+      "examples": [
+        "Die erste Aufgabe ist ein kurzer Aufsatz.",
+        "Ich brauche noch einen Tag, um diese Aufgabe fertigzumachen."
+      ]
+    },
+    {
+      "word": "grade",
+      "translations": [
+        "Note",
+        "Bewertung"
+      ],
+      "senses": [
+        "Ein Buchstabe oder eine Zahl, die zeigt, wie gut jemand in der Schule oder im Studium abgeschnitten hat."
+      ],
+      "examples": [
+        "Welche Note hast du in Chemie bekommen?",
+        "Der Aufsatz zählt für deine Endnote."
+      ]
+    },
+    {
+      "word": "exam",
+      "translations": [
+        "Prüfung",
+        "Examen"
+      ],
+      "senses": [
+        "Ein offizieller Test, der zeigt, was jemand weiß oder kann."
+      ],
+      "examples": [
+        "Die Prüfung fängt Punkt neun an.",
+        "Bei der Prüfung dürfen wir einen Taschenrechner benutzen."
+      ]
+    },
+    {
+      "word": "subject",
+      "translations": [
+        "Fach",
+        "Unterrichtsfach"
+      ],
+      "senses": [
+        "Ein Wissensgebiet, das in der Schule oder an der Hochschule unterrichtet wird."
+      ],
+      "examples": [
+        "Geschichte war in der Schule mein Lieblingsfach.",
+        "Welche Fächer belegst du nächstes Jahr?"
+      ]
+    },
+    {
+      "word": "coursework",
+      "translations": [
+        "Kursleistungen",
+        "Kursaufgaben"
+      ],
+      "senses": [
+        "Aufgaben, die man während eines Kurses erledigt und die für die Note zählen können."
+      ],
+      "examples": [
+        "Die Hälfte der Punkte bekommt man für die Kursleistungen.",
+        "Maya holte am Sonntag liegen gebliebene Kursaufgaben nach."
+      ]
+    },
+    {
+      "word": "lecture",
+      "translations": [
+        "Vorlesung",
+        "Lehrvortrag"
+      ],
+      "senses": [
+        "Ein Vortrag, bei dem eine Gruppe etwas über ein Thema lernt."
+      ],
+      "examples": [
+        "Die Vorlesung über den Klimawandel war brechend voll.",
+        "Ich habe die ersten zehn Minuten der Vorlesung verpasst."
+      ]
+    },
+    {
+      "word": "degree",
+      "translations": [
+        "Studienabschluss",
+        "Hochschulabschluss",
+        "akademischer Grad"
+      ],
+      "senses": [
+        "Ein Abschluss, den man nach einem erfolgreich beendeten Hochschulstudium erhält."
+      ],
+      "examples": [
+        "Sie hat einen Studienabschluss in Geschichte.",
+        "Wie lange dauert ein Pflegestudium?"
+      ]
+    },
+    {
+      "word": "textbook",
+      "translations": [
+        "Lehrbuch",
+        "Schulbuch"
+      ],
+      "senses": [
+        "Ein Buch, mit dem man im Unterricht oder zu Hause für ein Fach lernt."
+      ],
+      "examples": [
+        "Schlag dein Lehrbuch auf Seite vierzig auf.",
+        "Ich habe ein gebrauchtes Physiklehrbuch gekauft."
+      ]
+    },
+    {
+      "word": "classmate",
+      "translations": [
+        "Mitschüler",
+        "Mitschülerin",
+        "Mitstudent"
+      ],
+      "senses": [
+        "Jemand, der mit dir in derselben Klasse oder Lerngruppe ist."
+      ],
+      "examples": [
+        "Meine Mitschülerin hat mir ihre Notizen geliehen.",
+        "Für das Projekt befragten alle jeweils jemanden aus ihrer Klasse."
+      ]
+    },
+    {
+      "word": "timetable",
+      "translations": [
+        "Stundenplan"
+      ],
+      "senses": [
+        "Eine Übersicht darüber, wann Unterricht oder andere Aktivitäten stattfinden."
+      ],
+      "examples": [
+        "In meinem Stundenplan ist ein Fehler.",
+        "Nach dem neuen Stundenplan haben wir freitags frei."
+      ]
+    },
+    {
+      "word": "term",
+      "translations": [
+        "Unterrichtsabschnitt",
+        "Schulabschnitt",
+        "Studienabschnitt"
+      ],
+      "senses": [
+        "Einer der Zeitabschnitte, in die ein Schul- oder Studienjahr eingeteilt ist."
+      ],
+      "examples": [
+        "Das Herbsttrimester endet kurz vor Weihnachten.",
+        "In diesem Trimester haben wir jeden Freitag Schwimmunterricht."
+      ]
+    },
+    {
+      "word": "lesson",
+      "translations": [
+        "Unterrichtsstunde",
+        "Stunde",
+        "Lektion"
+      ],
+      "senses": [
+        "Ein Zeitraum, in dem dir jemand ein Fach oder eine Fähigkeit beibringt."
+      ],
+      "examples": [
+        "Morgen haben wir unsere erste Französischstunde.",
+        "Zum Ende der Stunde spielten wir ein Spiel zum Bruchrechnen."
+      ]
+    },
+    {
+      "word": "revise",
+      "translations": [
+        "den Stoff wiederholen",
+        "für eine Prüfung lernen"
+      ],
+      "senses": [
+        "Gelernten Stoff noch einmal durchgehen, damit man ihn bei einer Prüfung im Kopf hat."
+      ],
+      "examples": [
+        "Nach dem Abendessen wiederhole ich den Chemiestoff.",
+        "Wir haben in der Bibliothek zusammen für die Prüfung gelernt."
+      ]
+    },
+    {
+      "word": "graduate",
+      "translations": [
+        "das Studium abschließen",
+        "den Abschluss machen"
+      ],
+      "senses": [
+        "Ein Hochschulstudium beenden und den Abschluss erwerben."
+      ],
+      "examples": [
+        "Meine Schwester macht im Juli ihren Uniabschluss.",
+        "Er war der Erste in seiner Familie, der ein Studium abschloss."
+      ]
+    },
+    {
+      "word": "campus",
+      "translations": [
+        "Campus",
+        "Hochschulgelände"
+      ],
+      "senses": [
+        "Die Gebäude und das Gelände, die eine Hochschule nutzt."
+      ],
+      "examples": [
+        "Können Erstsemester auf dem Campus wohnen?",
+        "Der Campus ist zehn Minuten vom Bahnhof entfernt."
+      ]
+    },
+    {
+      "word": "tuition",
+      "translations": [
+        "Unterricht",
+        "Einzelunterricht",
+        "Nachhilfe"
+      ],
+      "senses": [
+        "Unterricht für eine einzelne Person oder eine kleine Gruppe."
+      ],
+      "examples": [
+        "Samstags bekommt sie Nachhilfe in Mathe.",
+        "Das Zentrum bietet Einzelunterricht für Erwachsene an."
+      ]
+    },
+    {
+      "word": "scholarship",
+      "translations": [
+        "Stipendium"
+      ],
+      "senses": [
+        "Geld, das jemand zur Finanzierung des Studiums erhält."
+      ],
+      "examples": [
+        "Er bekam ein Stipendium für ein Ingenieurstudium.",
+        "Das Stipendium deckt die Kosten für Bücher und Miete."
+      ]
+    },
+    {
+      "word": "enrol",
+      "translations": [
+        "sich anmelden",
+        "sich einschreiben",
+        "jemanden anmelden"
+      ],
+      "senses": [
+        "Sich offiziell für einen Kurs anmelden oder jemanden auf die Teilnahmeliste setzen."
+      ],
+      "examples": [
+        "Kann ich mich online für den Abendkurs anmelden?",
+        "Wir haben unsere Tochter an der Schule vor Ort angemeldet."
+      ]
+    },
+    {
+      "word": "semester",
+      "translations": [
+        "Semester"
+      ],
+      "senses": [
+        "Einer der beiden großen Unterrichtsabschnitte eines Studienjahrs."
+      ],
+      "examples": [
+        "Ich belege dieses Semester vier Module.",
+        "Während des Semesters hat die Bibliothek länger geöffnet."
+      ]
+    },
+    {
+      "word": "diploma",
+      "translations": [
+        "Diplom",
+        "Abschlusszeugnis",
+        "Kursabschluss"
+      ],
+      "senses": [
+        "Ein Dokument oder eine Qualifikation, die man nach Abschluss eines Kurses erhält."
+      ],
+      "examples": [
+        "Sie machte einen Abschluss in Kinderbetreuung.",
+        "Sein Abschlusszeugnis kam letzte Woche mit der Post."
+      ]
+    },
+    {
+      "word": "curriculum",
+      "translations": [
+        "Lehrplan",
+        "Studienplan"
+      ],
+      "senses": [
+        "Die Fächer und Inhalte, die man in der Schule oder im Studium lernen soll."
+      ],
+      "examples": [
+        "Musik steht noch immer auf dem Lehrplan der Schule.",
+        "Im neuen Lehrplan stehen auch Grundlagen des Kochens."
+      ]
+    },
+    {
+      "word": "take an exam",
+      "translations": [
+        "eine Prüfung machen",
+        "eine Prüfung ablegen"
+      ],
+      "senses": [
+        "Einen offiziellen Test der eigenen Kenntnisse oder Fähigkeiten absolvieren."
+      ],
+      "examples": [
+        "Muss ich im Juni eine Prüfung ablegen?",
+        "Du kannst die Prüfung in einem Prüfungszentrum in der Nähe ablegen."
+      ]
+    },
+    {
+      "word": "attendance",
+      "translations": [
+        "Anwesenheit",
+        "Teilnahme"
+      ],
+      "senses": [
+        "Das Dabeisein im Unterricht oder die Regelmäßigkeit, mit der jemand zum Unterricht kommt."
+      ],
+      "examples": [
+        "Die Schule erfasst jeden Morgen, wer da ist.",
+        "Nach dem Klassenwechsel kam er regelmäßiger zum Unterricht."
+      ]
+    },
+    {
+      "word": "absent",
+      "translations": [
+        "abwesend",
+        "fehlend"
+      ],
+      "senses": [
+        "Nicht im Unterricht, obwohl man da sein sollte."
+      ],
+      "examples": [
+        "Ella fehlte wegen einer Erkältung in der Schule.",
+        "Wenn du morgen fehlst, frag jemanden nach seinen Mitschriften."
+      ]
+    },
+    {
+      "word": "hand in",
+      "translations": [
+        "abgeben",
+        "einreichen"
+      ],
+      "senses": [
+        "Eine Arbeit der Person geben, die sie bewerten soll."
+      ],
+      "examples": [
+        "Wo geben wir unsere Aufsätze ab?",
+        "Du kannst das Formular am Empfang abgeben."
+      ]
+    },
+    {
+      "word": "resit",
+      "translations": [
+        "eine Prüfung wiederholen",
+        "noch einmal antreten"
+      ],
+      "senses": [
+        "Eine Prüfung noch einmal ablegen, meistens weil man sie nicht bestanden hat."
+      ],
+      "examples": [
+        "Ich muss meine Matheprüfung im August wiederholen.",
+        "Kann ich nur den mündlichen Teil wiederholen?"
+      ]
+    },
+    {
+      "word": "mark",
+      "translations": [
+        "Punkt",
+        "Note"
+      ],
+      "senses": [
+        "Eine Zahl oder ein Buchstabe, die zeigen, wie gut eine Arbeit war."
+      ],
+      "examples": [
+        "Ich verlor einen Punkt, weil ich meinen Nachnamen falsch geschrieben hatte.",
+        "Jay erreichte im Rechtschreibtest die volle Punktzahl."
+      ]
+    },
+    {
+      "word": "pass mark",
+      "translations": [
+        "Mindestpunktzahl",
+        "Bestehensgrenze"
+      ],
+      "senses": [
+        "Die niedrigste Punktzahl, mit der man eine Prüfung besteht."
+      ],
+      "examples": [
+        "Zum Bestehen dieser Prüfung braucht man sechzig Prozent der Punkte.",
+        "Meine Punktzahl lag knapp unter der Bestehensgrenze."
+      ]
+    },
+    {
+      "word": "fail",
+      "translations": [
+        "durchfallen",
+        "nicht bestehen"
+      ],
+      "senses": [
+        "Zu wenig Punkte bekommen, um eine Prüfung oder einen Kurs zu bestehen."
+      ],
+      "examples": [
+        "Mir fehlten zwei Punkte, um die Prüfung zu bestehen.",
+        "Was passiert, wenn ich dieses Modul nicht bestehe?"
+      ]
+    },
+    {
+      "word": "oral",
+      "translations": [
+        "mündlich"
+      ],
+      "senses": [
+        "Durch Sprechen durchgeführt, etwa bei einer Prüfung oder einem Vortrag."
+      ],
+      "examples": [
+        "Meine mündliche Prüfung dauerte nur fünfzehn Minuten.",
+        "Jede Gruppe berichtet kurz mündlich."
+      ]
+    },
+    {
+      "word": "written",
+      "translations": [
+        "schriftlich"
+      ],
+      "senses": [
+        "In geschriebener Form, etwa bei einer Prüfung oder Aufgabe."
+      ],
+      "examples": [
+        "Wir schreiben jeden Freitag einen Test.",
+        "Meine Tutorin schrieb Anmerkungen zu meinem Aufsatz."
+      ]
+    },
+    {
+      "word": "worksheet",
+      "translations": [
+        "Arbeitsblatt",
+        "Aufgabenblatt"
+      ],
+      "senses": [
+        "Ein Blatt mit Fragen oder Aufgaben für Lernende."
+      ],
+      "examples": [
+        "Bearbeitet den ersten Teil des Arbeitsblatts zu zweit.",
+        "An der Tür liegen zusätzliche Arbeitsblätter."
+      ]
+    },
+    {
+      "word": "notebook",
+      "translations": [
+        "Heft",
+        "Notizbuch"
+      ],
+      "senses": [
+        "Ein Buch mit leeren oder linierten Seiten, in das man etwas schreiben kann."
+      ],
+      "examples": [
+        "Ich brauche ein eigenes Heft für französische Vokabeln.",
+        "Sie skizzierte das Diagramm in ihrem Heft."
+      ]
+    },
+    {
+      "word": "whiteboard",
+      "translations": [
+        "Whiteboard",
+        "weiße Schreibtafel"
+      ],
+      "senses": [
+        "Eine glatte weiße Tafel, auf der man mit besonderen Stiften schreibt."
+      ],
+      "examples": [
+        "Kannst du das Whiteboard abwischen, bevor du gehst?",
+        "Unsere Lehrerin zeichnete einen Zeitstrahl aufs Whiteboard."
+      ]
+    },
+    {
+      "word": "locker",
+      "translations": [
+        "Schließfach",
+        "Spind"
+      ],
+      "senses": [
+        "Ein kleines Fach oder ein kleiner Schrank, den man abschließen kann."
+      ],
+      "examples": [
+        "Meine Sportsachen sind noch im Schließfach.",
+        "Ich habe schon wieder den Code für meinen Spind vergessen."
+      ]
+    },
+    {
+      "word": "canteen",
+      "translations": [
+        "Kantine",
+        "Mensa"
+      ],
+      "senses": [
+        "Ein Ort in einer Schule oder einem Betrieb, an dem man Mahlzeiten bekommt."
+      ],
+      "examples": [
+        "Treffen wir uns zum Mittagessen in der Kantine.",
+        "In der Schulmensa gibt es donnerstags Suppe."
+      ]
+    },
+    {
+      "word": "headteacher",
+      "translations": [
+        "Schulleiter",
+        "Schulleiterin",
+        "Direktor"
+      ],
+      "senses": [
+        "Die Person, die eine Schule leitet."
+      ],
+      "examples": [
+        "Die Schulleiterin begrüßte die neuen Schüler bei der Schulversammlung.",
+        "Wir fragten den Schulleiter nach den Regeln zur Schuluniform."
+      ]
+    },
+    {
+      "word": "pupil",
+      "translations": [
+        "Schüler",
+        "Schülerin",
+        "Schulkind"
+      ],
+      "senses": [
+        "Ein Kind, das zur Schule geht."
+      ],
+      "examples": [
+        "Jedes Kind suchte sich ein Buch für zu Hause aus.",
+        "Ältere Schüler helfen in der Schulbibliothek mit."
+      ]
+    },
+    {
+      "word": "kindergarten",
+      "translations": [
+        "Kindergarten",
+        "Vorschulklasse"
+      ],
+      "senses": [
+        "Eine Gruppe oder Einrichtung für Kinder im Alter von etwa fünf Jahren."
+      ],
+      "examples": [
+        "Mein Sohn kommt im September in den Kindergarten.",
+        "Das Lied haben sie im Kindergarten gelernt."
+      ]
+    },
+    {
+      "word": "nursery",
+      "translations": [
+        "Kita",
+        "Kinderkrippe",
+        "Kindergarten"
+      ],
+      "senses": [
+        "Ein Ort, an dem kleine Kinder vor dem Schulalter betreut werden."
+      ],
+      "examples": [
+        "Ich hole meine Tochter um drei aus der Kita ab.",
+        "Die Kita hat einen Sandkasten und ein Gemüsebeet."
+      ]
+    },
+    {
+      "word": "preschool",
+      "translations": [
+        "Vorschule",
+        "Kindergarten"
+      ],
+      "senses": [
+        "Ein Ort, an dem kleine Kinder vor dem Schulbeginn lernen und spielen."
+      ],
+      "examples": [
+        "In der Vorschule lernte Leo, seinen eigenen Namen zu erkennen.",
+        "In der Vorschule wird jeden Morgen eine Geschichte vorgelesen."
+      ]
+    },
+    {
+      "word": "primary school",
+      "translations": [
+        "Grundschule"
+      ],
+      "senses": [
+        "In Großbritannien eine Schule für Kinder von etwa fünf bis elf Jahren."
+      ],
+      "examples": [
+        "Ich habe Ben in der Grundschule kennengelernt.",
+        "Am Ende unserer Straße ist eine Grundschule."
+      ]
+    },
+    {
+      "word": "secondary school",
+      "translations": [
+        "weiterführende Schule"
+      ],
+      "senses": [
+        "Eine Schule, die Kinder nach der Grundschule besuchen."
+      ],
+      "examples": [
+        "Unsere Zwillinge kommen diesen Herbst auf die weiterführende Schule.",
+        "Ihre weiterführende Schule hat ein kleines Theater."
+      ]
+    },
+    {
+      "word": "boarding school",
+      "translations": [
+        "Internat"
+      ],
+      "senses": [
+        "Eine Schule, in der die Schüler lernen und auch wohnen."
+      ],
+      "examples": [
+        "Mit dreizehn kam sie aufs Internat.",
+        "Am Wochenende dürfen die Schüler des Internats nach Hause fahren."
+      ]
+    },
+    {
+      "word": "detention",
+      "translations": [
+        "Nachsitzen"
+      ],
+      "senses": [
+        "Eine Strafe, bei der ein Schüler nach dem Unterricht in der Schule bleiben muss."
+      ],
+      "examples": [
+        "Ich musste nachsitzen, weil ich im Unterricht mit Papier geworfen hatte.",
+        "Sam verpasste das Fußballtraining, weil er nachsitzen musste."
+      ]
+    },
+    {
+      "word": "bullying",
+      "translations": [
+        "Mobbing",
+        "Schikane"
+      ],
+      "senses": [
+        "Wiederholtes Einschüchtern oder Verletzen einer Person, die sich nur schwer wehren kann."
+      ],
+      "examples": [
+        "An wen sollen sich Eltern bei Mobbing in der Schule wenden?",
+        "Die Schüler drehten einen Kurzfilm über Mobbing im Internet."
+      ]
+    },
+    {
+      "word": "school uniform",
+      "translations": [
+        "Schuluniform"
+      ],
+      "senses": [
+        "Die Kleidung, die alle Schüler einer bestimmten Schule tragen sollen."
+      ],
+      "examples": [
+        "Wo kann ich eine gebrauchte Schuluniform kaufen?",
+        "Beim Ausflug mussten wir keine Schuluniform tragen."
+      ]
+    },
+    {
+      "word": "assessment",
+      "translations": [
+        "Leistungsbewertung",
+        "Lernstandskontrolle"
+      ],
+      "senses": [
+        "Eine Aufgabe oder ein Verfahren, mit dem geprüft wird, wie gut jemand den Stoff lernt."
+      ],
+      "examples": [
+        "Zur Abschlussbewertung gehört ein kurzes Gespräch.",
+        "Regelmäßige Lernstandskontrollen helfen Lehrkräften, Lücken früh zu erkennen."
+      ]
+    },
+    {
+      "word": "tutorial",
+      "translations": [
+        "Tutorium",
+        "Kleingruppenunterricht",
+        "Einzelstunde"
+      ],
+      "senses": [
+        "Unterricht mit einer Lehrkraft für eine einzelne Person oder eine kleine Gruppe."
+      ],
+      "examples": [
+        "Im wöchentlichen Tutorium besprechen wir unsere Aufsätze.",
+        "Mein Tutorium überschneidet sich mit der Chemievorlesung."
+      ]
+    },
+    {
+      "word": "seminar",
+      "translations": [
+        "Seminar"
+      ],
+      "senses": [
+        "Eine Unterrichtsveranstaltung, in der eine Gruppe ein Thema ausführlich bespricht."
+      ],
+      "examples": [
+        "Lies das erste Kapitel vor dem Seminar am Donnerstag.",
+        "Diese Frage haben wir im Geschichtsseminar diskutiert."
+      ]
+    },
+    {
+      "word": "tutor",
+      "translations": [
+        "Nachhilfelehrer",
+        "Nachhilfelehrerin",
+        "Tutor"
+      ],
+      "senses": [
+        "Eine Lehrkraft, die einen einzelnen Lernenden oder eine kleine Gruppe unterstützt."
+      ],
+      "examples": [
+        "Ich habe einen Mathe-Nachhilfelehrer für meinen Sohn gefunden.",
+        "Meine Tutorin zeigte mir, wie ich einen Aufsatz aufbauen kann."
+      ]
+    },
+    {
+      "word": "lecturer",
+      "translations": [
+        "Dozent",
+        "Dozentin",
+        "Lehrbeauftragter"
+      ],
+      "senses": [
+        "Jemand, der beruflich an einer Hochschule unterrichtet."
+      ],
+      "examples": [
+        "Die Dozentin stellte nach dem Unterricht ihre Folien online.",
+        "Ich bat den Dozenten um eine Literaturliste."
+      ]
+    },
+    {
+      "word": "undergraduate",
+      "translations": [
+        "Bachelorstudent",
+        "Bachelorstudentin"
+      ],
+      "senses": [
+        "Jemand, der an einer Hochschule auf den ersten Studienabschluss hinarbeitet."
+      ],
+      "examples": [
+        "Während meines Bachelorstudiums arbeitete ich in der Bibliothek.",
+        "Das Labor nimmt jeden Sommer zwei Bachelorstudierende auf."
+      ]
+    },
+    {
+      "word": "postgraduate",
+      "translations": [
+        "Masterstudent",
+        "Masterstudentin",
+        "Promovierender"
+      ],
+      "senses": [
+        "Jemand, der nach dem ersten Hochschulabschluss weiterstudiert."
+      ],
+      "examples": [
+        "Der Lesesaal ist für Masterstudierende und Promovierende reserviert.",
+        "Der Fachbereich stellt allen Studierenden in weiterführenden Studiengängen einen Mentor zur Seite."
+      ]
+    },
+    {
+      "word": "dissertation",
+      "translations": [
+        "Abschlussarbeit",
+        "Dissertation"
+      ],
+      "senses": [
+        "Eine längere schriftliche Forschungsarbeit für einen Hochschulabschluss."
+      ],
+      "examples": [
+        "Ich schreibe meine Abschlussarbeit über die Lesegewohnheiten von Kindern.",
+        "Sie muss ihre Abschlussarbeit Ende Mai abgeben."
+      ]
+    },
+    {
+      "word": "thesis",
+      "translations": [
+        "Dissertation",
+        "wissenschaftliche Abschlussarbeit"
+      ],
+      "senses": [
+        "Eine längere Arbeit mit eigenen Forschungsergebnissen für einen weiterführenden Hochschulabschluss."
+      ],
+      "examples": [
+        "In ihrer Doktorarbeit untersucht sie, wie Kinder Verben lernen.",
+        "Ich habe ein Jahr lang Daten für meine Abschlussarbeit gesammelt."
+      ]
+    },
+    {
+      "word": "vocational",
+      "translations": [
+        "berufsbezogen",
+        "berufsbildend",
+        "berufspraktisch"
+      ],
+      "senses": [
+        "Darauf ausgerichtet, jemanden auf einen bestimmten Beruf vorzubereiten."
+      ],
+      "examples": [
+        "Die Berufsschule bietet Kurse für angehende Installateure an.",
+        "Nach der Schule entschied er sich für eine Berufsausbildung."
+      ]
+    },
+    {
+      "word": "placement",
+      "translations": [
+        "Praktikum",
+        "Praxisphase"
+      ],
+      "senses": [
+        "Eine Zeit, in der man im Rahmen einer Ausbildung oder eines Kurses arbeitet, um Erfahrung zu sammeln."
+      ],
+      "examples": [
+        "Morgen beginnt mein Schulpraktikum an einer Grundschule in der Nähe.",
+        "Wir müssen unsere Praktikumsplätze selbst organisieren."
+      ]
+    },
+    {
+      "word": "module",
+      "translations": [
+        "Modul",
+        "Kursabschnitt"
+      ],
+      "senses": [
+        "Ein Teil eines Kurses, der ein bestimmtes Thema behandelt."
+      ],
+      "examples": [
+        "Ich habe ein Modul über moderne Lyrik gewählt.",
+        "Für jedes Modul bekommst du eine neue Literaturliste."
+      ]
+    },
+    {
+      "word": "elective",
+      "translations": [
+        "Wahlfach",
+        "Wahlkurs"
+      ],
+      "senses": [
+        "Ein Fach, das man im Studium aus mehreren Angeboten auswählt."
+      ],
+      "examples": [
+        "Ich habe dieses Jahr Fotografie als Wahlfach genommen.",
+        "Im letzten Jahr belegen alle zwei Wahlfächer."
+      ]
+    },
+    {
+      "word": "compulsory",
+      "translations": [
+        "verpflichtend",
+        "obligatorisch",
+        "Pflicht"
+      ],
+      "senses": [
+        "Durch eine Regel für alle vorgeschrieben."
+      ],
+      "examples": [
+        "Mathe ist im ersten Jahr Pflicht.",
+        "Bevor wir ins Labor dürfen, müssen wir an einer Sicherheitseinweisung teilnehmen."
+      ]
+    },
+    {
+      "word": "optional",
+      "translations": [
+        "freiwillig",
+        "wahlweise",
+        "optional"
+      ],
+      "senses": [
+        "Verfügbar, wenn man es möchte, ohne dass man dazu verpflichtet ist."
+      ],
+      "examples": [
+        "Die zusätzliche Lektüre ist diese Woche freiwillig.",
+        "Wir können freiwillig einen Programmierkurs belegen."
+      ]
+    },
+    {
+      "word": "prerequisite",
+      "translations": [
+        "Voraussetzung",
+        "Zugangsvoraussetzung"
+      ],
+      "senses": [
+        "Etwas, das man schon haben oder erledigt haben muss, bevor man einen Kurs anfangen kann."
+      ],
+      "examples": [
+        "Grundkenntnisse in Algebra sind Voraussetzung für dieses Modul.",
+        "Gibt es Voraussetzungen für den Abendkurs?"
+      ]
+    },
+    {
+      "word": "syllabus",
+      "translations": [
+        "Kursplan",
+        "Prüfungsstoff",
+        "Lehrplan"
+      ],
+      "senses": [
+        "Eine Übersicht der Themen, die in einem Kurs oder einer Prüfung behandelt werden."
+      ],
+      "examples": [
+        "Müssen wir alles können, was im Kursplan steht?",
+        "Der neue Kursplan legt mehr Wert auf das Sprechen."
+      ]
+    },
+    {
+      "word": "prospectus",
+      "translations": [
+        "Infobroschüre",
+        "Studienbroschüre"
+      ],
+      "senses": [
+        "Ein Heft mit Informationen über eine Schule oder Hochschule für Interessierte."
+      ],
+      "examples": [
+        "In der Broschüre stehen alle Teilzeitkurse.",
+        "Kannst du mir eine Infobroschüre der Hochschule schicken?"
+      ]
+    },
+    {
+      "word": "open day",
+      "translations": [
+        "Tag der offenen Tür"
+      ],
+      "senses": [
+        "Ein Tag, an dem Besucher sich umsehen und Fragen stellen können."
+      ],
+      "examples": [
+        "Beim Tag der offenen Tür lernte ich zwei Ingenieurstudierende kennen.",
+        "Müssen wir uns für den Tag der offenen Tür anmelden?"
+      ]
+    },
+    {
+      "word": "admission",
+      "translations": [
+        "Zulassung",
+        "Aufnahme"
+      ],
+      "senses": [
+        "Die Erlaubnis, eine Schule oder einen Kurs zu besuchen, oder das Verfahren, mit dem sie erteilt wird."
+      ],
+      "examples": [
+        "Die Zulassung zum Kurs hängt von deinen Prüfungsergebnissen ab.",
+        "Wir haben uns an drei verschiedenen Hochschulen beworben."
+      ]
+    },
+    {
+      "word": "enrolment",
+      "translations": [
+        "Anmeldung",
+        "Einschreibung"
+      ],
+      "senses": [
+        "Der Vorgang, bei dem dein Name auf die offizielle Liste der Teilnehmer kommt."
+      ],
+      "examples": [
+        "Ab Montag kann man sich für die Abendkurse anmelden.",
+        "Bring zur Einschreibung einen Adressnachweis mit."
+      ]
+    },
+    {
+      "word": "apply for a place",
+      "translations": [
+        "sich um einen Platz bewerben",
+        "einen Platz beantragen"
+      ],
+      "senses": [
+        "Offiziell darum bitten, an einer Schule, Hochschule oder in einem Kurs aufgenommen zu werden."
+      ],
+      "examples": [
+        "Du kannst dich über die Website der Hochschule um einen Platz bewerben.",
+        "Kann ich mich schon bewerben, bevor ich meine Ergebnisse bekomme?"
+      ]
+    },
+    {
+      "word": "bursary",
+      "translations": [
+        "Studienbeihilfe",
+        "Sozialstipendium"
+      ],
+      "senses": [
+        "Geld für Studierende, die finanzielle Hilfe für ihr Studium brauchen."
+      ],
+      "examples": [
+        "Mit der Studienbeihilfe konnte ich meine Zugfahrten bezahlen.",
+        "Frag bei der Hochschule nach, ob du Anspruch auf eine Studienbeihilfe hast."
+      ]
+    },
+    {
+      "word": "student loan",
+      "translations": [
+        "Studienkredit",
+        "Studiendarlehen"
+      ],
+      "senses": [
+        "Geld, das man sich für das Studium oder für den Lebensunterhalt während des Studiums leiht."
+      ],
+      "examples": [
+        "Für meine Studiengebühren habe ich einen Studienkredit aufgenommen.",
+        "Wann muss ich meinen Studienkredit zurückzahlen?"
+      ]
+    },
+    {
+      "word": "tuition fees",
+      "translations": [
+        "Studiengebühren",
+        "Unterrichtsgebühren",
+        "Schulgeld"
+      ],
+      "senses": [
+        "Geld, das eine Schule oder Hochschule für den Unterricht verlangt."
+      ],
+      "examples": [
+        "Können wir die Studiengebühren in Raten bezahlen?",
+        "Das Stipendium deckt die Hälfte ihrer Studiengebühren."
+      ]
+    },
+    {
+      "word": "grant",
+      "translations": [
+        "Zuschuss",
+        "Fördermittel",
+        "Fördergeld"
+      ],
+      "senses": [
+        "Geld, das eine Organisation für einen bestimmten Zweck gibt, etwa für ein Studium."
+      ],
+      "examples": [
+        "Sie bekam einen Zuschuss für ein Auslandsstudium.",
+        "Der Zuschuss deckt die Kosten für Kursmaterial und Fahrtkosten."
+      ]
+    },
+    {
+      "word": "hall of residence",
+      "translations": [
+        "Studierendenwohnheim",
+        "Studentenwohnheim",
+        "Wohnheim"
+      ],
+      "senses": [
+        "Ein Hochschulgebäude, in dem Studierende während des Studienjahrs wohnen."
+      ],
+      "examples": [
+        "In meinem Wohnheim teilte ich mir eine Küche mit anderen.",
+        "Gibt es in deinem Wohnheim einen Waschraum?"
+      ]
+    },
+    {
+      "word": "fall behind",
+      "translations": [
+        "zurückfallen",
+        "mit dem Stoff nicht mitkommen"
+      ],
+      "senses": [
+        "Beim Lernen langsamer vorankommen als erwartet."
+      ],
+      "examples": [
+        "Wer Vorlesungen verpasst, kommt leicht mit dem Stoff ins Hintertreffen.",
+        "Bitte um Hilfe, wenn du in Mathe nicht mehr mitkommst."
+      ]
+    },
+    {
+      "word": "alumni",
+      "translations": [
+        "Ehemalige",
+        "Absolventen",
+        "Alumni"
+      ],
+      "senses": [
+        "Menschen, die früher eine bestimmte Schule oder Hochschule besucht haben."
+      ],
+      "examples": [
+        "Zum Berufsorientierungstag kamen einige Ehemalige zurück, um über ihre Berufe zu sprechen.",
+        "Die neue Bibliothek wurde von ehemaligen Schülern und Hochschulabsolventen finanziert."
+      ]
+    },
+    {
+      "word": "field trip",
+      "translations": [
+        "Exkursion",
+        "Lehrausflug"
+      ],
+      "senses": [
+        "Ein Ausflug mit der Schule oder Hochschule, bei dem man etwas vor Ort lernt."
+      ],
+      "examples": [
+        "Wir machen eine Exkursion an die Küste.",
+        "Bring wasserdichte Schuhe für die Erdkunde-Exkursion mit."
+      ]
+    },
+    {
+      "word": "extracurricular",
+      "translations": [
+        "außerunterrichtlich",
+        "außerhalb des Lehrplans"
+      ],
+      "senses": [
+        "Für Lernende organisiert, aber außerhalb des üblichen Unterrichtsprogramms."
+      ],
+      "examples": [
+        "Schach ist unser beliebtestes Freizeitangebot an der Schule.",
+        "Bietet die Schule Musik-AGs außerhalb des Unterrichts an?"
+      ]
+    },
+    {
+      "word": "literacy",
+      "translations": [
+        "Lese- und Schreibfähigkeit",
+        "Schriftkompetenz"
+      ],
+      "senses": [
+        "Die Fähigkeit, zu lesen und zu schreiben."
+      ],
+      "examples": [
+        "Die Bibliothek bietet Lese- und Schreibkurse für Erwachsene an.",
+        "Die Schule vermittelt Lesen und Schreiben mit Liedern und Geschichten."
+      ]
+    },
+    {
+      "word": "numeracy",
+      "translations": [
+        "Rechenfähigkeit",
+        "Alltagsrechnen"
+      ],
+      "senses": [
+        "Die Fähigkeit, Zahlen zu verstehen und im Alltag anzuwenden."
+      ],
+      "examples": [
+        "Wir üben das Rechnen, indem wir in einem Kaufladen Wechselgeld zählen.",
+        "Die Hochschule bietet einen kostenlosen Kurs für Erwachsene zum Rechnen im Alltag an."
+      ]
+    },
+    {
+      "word": "fluency",
+      "translations": [
+        "flüssiges Sprechen",
+        "Sprachgewandtheit"
+      ],
+      "senses": [
+        "Die Fähigkeit, eine Sprache leicht und ohne viel Stocken zu sprechen."
+      ],
+      "examples": [
+        "Wenn du regelmäßig Gespräche übst, sprichst du mit der Zeit flüssiger.",
+        "Im mündlichen Test zählt, wie flüssig und korrekt du sprichst."
+      ]
+    },
+    {
+      "word": "proficiency",
+      "translations": [
+        "sichere Beherrschung",
+        "Kompetenz",
+        "Sprachkenntnisse"
+      ],
+      "senses": [
+        "Die Fähigkeit, etwas gut zu können, besonders im Gebrauch einer Sprache."
+      ],
+      "examples": [
+        "Für die Einschreibung musst du deine Englischkenntnisse nachweisen.",
+        "Der Kurs hat mir geholfen, sicherer im wissenschaftlichen Schreiben zu werden."
+      ]
+    },
+    {
+      "word": "beginner",
+      "translations": [
+        "Anfänger",
+        "Anfängerin"
+      ],
+      "senses": [
+        "Jemand, der gerade erst anfängt, etwas zu lernen."
+      ],
+      "examples": [
+        "Ist dieser Französischkurs für Leute ganz ohne Vorkenntnisse geeignet?",
+        "Am Anfang brauchte ich bei jeder Übung Hilfe."
+      ]
+    },
+    {
+      "word": "intermediate",
+      "translations": [
+        "auf mittlerem Niveau",
+        "Mittelstufen-"
+      ],
+      "senses": [
+        "Vom Niveau her zwischen Anfängern und Fortgeschrittenen."
+      ],
+      "examples": [
+        "Ich mache diesen Sommer einen Spanischkurs auf mittlerem Niveau.",
+        "Nach dem Einstufungstest kam ich in die Mittelstufengruppe."
+      ]
+    },
+    {
+      "word": "bilingual",
+      "translations": [
+        "zweisprachig"
+      ],
+      "senses": [
+        "Zwei Sprachen beherrschend oder verwendend."
+      ],
+      "examples": [
+        "Meine Tochter ist zweisprachig und liest in beiden Sprachen.",
+        "An der zweisprachigen Schule findet der naturwissenschaftliche Unterricht auf Französisch statt."
+      ]
+    },
+    {
+      "word": "memorise",
+      "translations": [
+        "auswendig lernen",
+        "sich einprägen"
+      ],
+      "senses": [
+        "Etwas so lernen, dass man es genau im Gedächtnis behält."
+      ],
+      "examples": [
+        "Müssen wir das ganze Gedicht auswendig lernen?",
+        "Ich habe mir die Formeln eingeprägt, indem ich sie auf Karteikarten geschrieben habe."
+      ]
+    },
+    {
+      "word": "recite",
+      "translations": [
+        "aufsagen",
+        "auswendig vortragen"
+      ],
+      "senses": [
+        "Ein Gedicht oder einen anderen Text laut aus dem Gedächtnis vortragen."
+      ],
+      "examples": [
+        "Jedes Kind musste einen Vers auswendig aufsagen.",
+        "Die Kinder trugen das Gedicht bei der Schulversammlung vor."
+      ]
+    },
+    {
+      "word": "paraphrase",
+      "translations": [
+        "mit eigenen Worten wiedergeben",
+        "umformulieren",
+        "paraphrasieren"
+      ],
+      "senses": [
+        "Denselben Gedanken in anderen Worten ausdrücken."
+      ],
+      "examples": [
+        "Kannst du die Hauptaussage des Autors mit eigenen Worten wiedergeben?",
+        "Ich habe die Stelle umformuliert und die Quelle angegeben."
+      ]
+    },
+    {
+      "word": "plagiarism",
+      "translations": [
+        "Plagiat"
+      ],
+      "senses": [
+        "Fremde Arbeit oder fremde Ideen als eigene ausgeben."
+      ],
+      "examples": [
+        "Wer einen Absatz kopiert, ohne den Autor anzugeben, begeht ein Plagiat.",
+        "Die Universität prüft alle Abschlussarbeiten auf Plagiate."
+      ]
+    },
+    {
+      "word": "cheat sheet",
+      "translations": [
+        "Spickzettel",
+        "Merkblatt"
+      ],
+      "senses": [
+        "Eine kurze Liste mit Fakten oder Schritten, die als Gedächtnisstütze dient."
+      ],
+      "examples": [
+        "Ich habe mir einen Spickzettel für die unregelmäßigen Verben gemacht.",
+        "In der Statistikprüfung dürfen wir einen Spickzettel benutzen."
+      ]
+    },
+    {
+      "word": "mock exam",
+      "translations": [
+        "Probeprüfung",
+        "Übungsklausur"
+      ],
+      "senses": [
+        "Ein Test zur Übung, der der echten Prüfung ähnelt."
+      ],
+      "examples": [
+        "Die Probeprüfung hat mir gezeigt, was ich wiederholen muss.",
+        "Morgen haben wir eine Probeprüfung mit Zeitvorgabe."
+      ]
+    },
+    {
+      "word": "multiple choice",
+      "translations": [
+        "mit Antwortmöglichkeiten",
+        "Multiple Choice"
+      ],
+      "senses": [
+        "So aufgebaut, dass man eine Antwort aus mehreren Möglichkeiten auswählt."
+      ],
+      "examples": [
+        "Im ersten Teil des Tests gibt es Fragen zum Ankreuzen.",
+        "Unser Quiz jede Woche besteht immer aus Fragen mit vorgegebenen Antworten."
+      ]
+    },
+    {
+      "word": "cram",
+      "translations": [
+        "pauken",
+        "büffeln"
+      ],
+      "senses": [
+        "In kurzer Zeit sehr viel lernen, meistens direkt vor einer Prüfung."
+      ],
+      "examples": [
+        "Früher habe ich vor jeder Prüfung am Abend vorher gepaukt.",
+        "Wenn du den Stoff regelmäßig wiederholst, musst du vor der Prüfung nicht pauken."
+      ]
+    },
+    {
+      "word": "drop out",
+      "translations": [
+        "abbrechen",
+        "vorzeitig aufhören"
+      ],
+      "senses": [
+        "Einen Kurs oder eine Schule verlassen, bevor man fertig ist."
+      ],
+      "examples": [
+        "Nach meinem ersten Trimester hätte ich fast abgebrochen.",
+        "Warum brechen so viele diesen Kurs ab?"
+      ]
+    },
+    {
+      "word": "academic",
+      "translations": [
+        "akademisch",
+        "schulisch",
+        "wissenschaftlich"
+      ],
+      "senses": [
+        "Mit Bildung zu tun habend, besonders mit dem Lernen an einer Schule oder Hochschule."
+      ],
+      "examples": [
+        "Das Studienjahr beginnt im September.",
+        "Zum Kurs gehört ein Workshop zum wissenschaftlichen Schreiben."
+      ]
+    },
+    {
+      "word": "schooling",
+      "translations": [
+        "Schulbildung",
+        "Schulausbildung"
+      ],
+      "senses": [
+        "Die Bildung, die jemand in der Schule erhält."
+      ],
+      "examples": [
+        "Den größten Teil ihrer Schulzeit verbrachte sie in Schottland.",
+        "Durch den Umzug ins Ausland war sein Schulbesuch ein paar Monate unterbrochen."
+      ]
+    },
+    {
+      "word": "expel",
+      "translations": [
+        "von der Schule verweisen",
+        "ausschließen"
+      ],
+      "senses": [
+        "Jemanden zwingen, eine Schule oder Hochschule zu verlassen, meist wegen eines Regelverstoßes."
+      ],
+      "examples": [
+        "Bei schwerem Fehlverhalten kann die Schulleitung Schüler von der Schule verweisen.",
+        "Er wurde von der Schule verwiesen, weil er eine Waffe mitgebracht hatte."
+      ]
+    },
+    {
+      "word": "gap year",
+      "translations": [
+        "Auszeitjahr",
+        "Orientierungsjahr",
+        "Gap Year"
+      ],
+      "senses": [
+        "Ein Jahr Lernpause, oft zwischen Schulabschluss und Studienbeginn."
+      ],
+      "examples": [
+        "Während ihres Auszeitjahrs arbeitete sie in einer Bäckerei.",
+        "Vor dem Studium nehme ich mir ein Jahr Auszeit."
+      ]
+    }
+  ]
+}

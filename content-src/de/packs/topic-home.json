@@ -1,0 +1,1384 @@
+{
+  "pack": "topic-home",
+  "lang": "de",
+  "title": "Wohnen und Haushalt",
+  "description": "Zimmer, Möbel, Putzen, Reparaturen und Nachbarn",
+  "words": [
+    {
+      "word": "hallway",
+      "translations": [
+        "Flur",
+        "Eingangsbereich"
+      ],
+      "senses": [
+        "Der Raum gleich hinter der Haustür oder ein Gang, der Zimmer verbindet."
+      ],
+      "examples": [
+        "Du kannst deine Schuhe im Flur stehen lassen.",
+        "Das Bad ist am Ende des Flurs."
+      ]
+    },
+    {
+      "word": "wardrobe",
+      "translations": [
+        "Kleiderschrank"
+      ],
+      "senses": [
+        "Ein hoher Schrank, in dem man Kleidung aufbewahrt."
+      ],
+      "examples": [
+        "Häng dein Kleid in den Schrank, damit es nicht knittert.",
+        "In unserem Schlafzimmer gibt es einen Einbaukleiderschrank."
+      ]
+    },
+    {
+      "word": "cupboard",
+      "translations": [
+        "Schrank",
+        "Schränkchen"
+      ],
+      "senses": [
+        "Ein Stauraum mit einer Tür und meist mit Regalböden."
+      ],
+      "examples": [
+        "Die Becher stehen im Schrank über dem Wasserkocher.",
+        "Wir haben den Schrank unter der Treppe ausgeräumt."
+      ]
+    },
+    {
+      "word": "drawer",
+      "translations": [
+        "Schublade"
+      ],
+      "senses": [
+        "Ein Kasten, den man aus einem Möbelstück herausziehen kann."
+      ],
+      "examples": [
+        "Ersatzbatterien liegen bei mir in der obersten Schublade.",
+        "Diese Schublade geht nicht ganz zu."
+      ]
+    },
+    {
+      "word": "shelf",
+      "translations": [
+        "Regalbrett",
+        "Regalboden",
+        "Ablage"
+      ],
+      "senses": [
+        "Ein flaches Brett an der Wand oder in einem Möbelstück, auf das man Dinge stellt."
+      ],
+      "examples": [
+        "Kommst du an die Frühstücksflocken im obersten Fach?",
+        "Ich hätte gern ein schmales Regalbrett über der Heizung."
+      ]
+    },
+    {
+      "word": "armchair",
+      "translations": [
+        "Sessel"
+      ],
+      "senses": [
+        "Ein bequemer Stuhl mit Armlehnen."
+      ],
+      "examples": [
+        "Papa liest in dem alten Sessel die Zeitung.",
+        "Wir könnten den Sessel näher ans Fenster stellen."
+      ]
+    },
+    {
+      "word": "curtain",
+      "translations": [
+        "Vorhang",
+        "Gardine"
+      ],
+      "senses": [
+        "Ein Stück Stoff, das vor einem Fenster oder einer Öffnung hängt."
+      ],
+      "examples": [
+        "Kannst du die Vorhänge zuziehen, bevor es dunkel wird?",
+        "Durch diese dünne Gardine kann ich den Garten sehen."
+      ]
+    },
+    {
+      "word": "blinds",
+      "translations": [
+        "Jalousien",
+        "Rollos"
+      ],
+      "senses": [
+        "Ein Sicht- oder Sonnenschutz am Fenster, den man hochziehen, herunterlassen oder verstellen kann."
+      ],
+      "examples": [
+        "Lass die Jalousien runter, wenn dich die Sonne stört.",
+        "Wir haben in beiden Schlafzimmern Verdunkelungsrollos angebracht."
+      ]
+    },
+    {
+      "word": "chores",
+      "translations": [
+        "Hausarbeit",
+        "Arbeiten im Haushalt"
+      ],
+      "senses": [
+        "Kleine Arbeiten, die zu Hause regelmäßig anfallen."
+      ],
+      "examples": [
+        "Wir teilen die Hausarbeit auf, damit keiner alles allein machen muss.",
+        "Das meiste im Haushalt erledige ich am Samstagmorgen."
+      ]
+    },
+    {
+      "word": "laundry",
+      "translations": [
+        "Wäsche",
+        "Wäschewaschen"
+      ],
+      "senses": [
+        "Schmutzige Kleidung oder Bettwäsche oder auch das Waschen dieser Sachen."
+      ],
+      "examples": [
+        "Kannst du die Wäsche draußen aufhängen, bevor du gehst?",
+        "Ich wasche meistens am Sonntagabend."
+      ]
+    },
+    {
+      "word": "washing machine",
+      "translations": [
+        "Waschmaschine"
+      ],
+      "senses": [
+        "Eine Maschine, die Kleidung und andere Textilien wäscht."
+      ],
+      "examples": [
+        "Die Waschmaschine wackelt beim Schleudern.",
+        "Können diese Turnschuhe in die Waschmaschine?"
+      ]
+    },
+    {
+      "word": "vacuum cleaner",
+      "translations": [
+        "Staubsauger"
+      ],
+      "senses": [
+        "Ein Gerät, das Staub und Schmutz von Böden und anderen Oberflächen absaugt."
+      ],
+      "examples": [
+        "Der Staubsauger steht im Schrank unter der Treppe.",
+        "Für oben habe ich einen leiseren Staubsauger gekauft."
+      ]
+    },
+    {
+      "word": "do the dishes",
+      "translations": [
+        "abwaschen",
+        "Geschirr spülen"
+      ],
+      "senses": [
+        "Teller, Tassen und anderes Geschirr nach dem Essen sauber machen."
+      ],
+      "examples": [
+        "Ich spüle, wenn du abtrocknest.",
+        "Können wir abwaschen, wenn die Gäste gegangen sind?"
+      ]
+    },
+    {
+      "word": "tidy up",
+      "translations": [
+        "aufräumen",
+        "Ordnung machen"
+      ],
+      "senses": [
+        "Dinge wieder an ihren Platz räumen und so für Ordnung sorgen."
+      ],
+      "examples": [
+        "Lass uns aufräumen, bevor die Nachbarn vorbeikommen.",
+        "Ich brauche zehn Minuten, um das Wohnzimmer aufzuräumen."
+      ]
+    },
+    {
+      "word": "sweep",
+      "translations": [
+        "fegen",
+        "kehren"
+      ],
+      "senses": [
+        "Schmutz oder Laub mit einem Besen entfernen."
+      ],
+      "examples": [
+        "Ich fege die Küche, wenn wir gegessen haben.",
+        "Kannst du das Laub vom Weg zur Haustür fegen?"
+      ]
+    },
+    {
+      "word": "mop",
+      "translations": [
+        "Wischmopp",
+        "Bodenwischer"
+      ],
+      "senses": [
+        "Ein Gerät mit langem Stiel und weichem Wischkopf zum Wischen von Böden."
+      ],
+      "examples": [
+        "Nach dem Flurputzen spüle ich den Wischmopp draußen aus.",
+        "Dieser Wischmopp passt unter die niedrigen Küchenschränke."
+      ]
+    },
+    {
+      "word": "rubbish bin",
+      "translations": [
+        "Mülleimer",
+        "Mülltonne"
+      ],
+      "senses": [
+        "Ein Behälter für Dinge, die man wegwirft."
+      ],
+      "examples": [
+        "Der Mülleimer unter der Spüle ist voll.",
+        "Wirf die Verpackungen bitte in den Mülleimer."
+      ]
+    },
+    {
+      "word": "take out the rubbish",
+      "translations": [
+        "den Müll rausbringen"
+      ],
+      "senses": [
+        "Den Hausmüll nach draußen bringen, damit er abgeholt oder entsorgt werden kann."
+      ],
+      "examples": [
+        "Kannst du vor dem Abendessen den Müll rausbringen?",
+        "Ich habe gestern Abend vergessen, den Müll rauszubringen."
+      ]
+    },
+    {
+      "word": "leak",
+      "translations": [
+        "undichte Stelle",
+        "Leck"
+      ],
+      "senses": [
+        "Eine Stelle, an der Flüssigkeit oder Gas austritt, oder das Austreten selbst."
+      ],
+      "examples": [
+        "Unter der Küchenspüle ist etwas undicht.",
+        "Wir haben jemanden gerufen, um die undichte Stelle im Dach zu reparieren."
+      ]
+    },
+    {
+      "word": "plumber",
+      "translations": [
+        "Klempner",
+        "Sanitärinstallateur",
+        "Sanitärinstallateurin"
+      ],
+      "senses": [
+        "Jemand, der Wasserleitungen und die dazugehörigen Geräte einbaut oder repariert."
+      ],
+      "examples": [
+        "Ich rufe wegen der verstopften Spüle den Klempner an.",
+        "Der Installateur hat ein Rohr unter der Badewanne ausgetauscht."
+      ]
+    },
+    {
+      "word": "radiator",
+      "translations": [
+        "Heizkörper"
+      ],
+      "senses": [
+        "Ein Gerät aus Metall, das Wärme an den Raum abgibt."
+      ],
+      "examples": [
+        "Der Heizkörper im Schlafzimmer ist oben kalt.",
+        "Ich habe das Sofa von der Heizung weggerückt."
+      ]
+    },
+    {
+      "word": "socket",
+      "translations": [
+        "Steckdose"
+      ],
+      "senses": [
+        "Ein Anschluss, der ein Gerät mit Strom versorgt, wenn man einen Stecker hineinsteckt."
+      ],
+      "examples": [
+        "Hinter dem Nachttisch ist eine Steckdose.",
+        "Diese Steckdose in der Küche funktioniert nicht."
+      ]
+    },
+    {
+      "word": "landlord",
+      "translations": [
+        "Vermieter",
+        "Vermieterin"
+      ],
+      "senses": [
+        "Eine Person oder Organisation, die Wohnraum vermietet."
+      ],
+      "examples": [
+        "Unser Vermieter war damit einverstanden, die kaputte Waschmaschine zu ersetzen.",
+        "Ich werde den Vermieter fragen, bevor ich den Flur streiche."
+      ]
+    },
+    {
+      "word": "tenant",
+      "translations": [
+        "Mieter",
+        "Mieterin"
+      ],
+      "senses": [
+        "Jemand, der Miete zahlt, um in einem Haus oder einer Wohnung zu wohnen."
+      ],
+      "examples": [
+        "Der Vormieter hat einen Stuhl in der Küche stehen lassen.",
+        "Die neuen Mieter kommen morgen mit ihren Möbeln."
+      ]
+    },
+    {
+      "word": "flatmate",
+      "translations": [
+        "Mitbewohner",
+        "Mitbewohnerin"
+      ],
+      "senses": [
+        "Jemand, mit dem man sich eine Wohnung teilt."
+      ],
+      "examples": [
+        "Mein Mitbewohner arbeitet nachts, deshalb sauge ich abends Staub.",
+        "Ich habe einen Schlüssel für dich bei meiner Mitbewohnerin hinterlegt."
+      ]
+    },
+    {
+      "word": "landing",
+      "translations": [
+        "Treppenabsatz"
+      ],
+      "senses": [
+        "Eine ebene Fläche am oberen Ende einer Treppe oder zwischen zwei Treppenläufen."
+      ],
+      "examples": [
+        "Das Licht auf dem Treppenabsatz bleibt nachts an.",
+        "Oben von der Treppe aus ist mein Zimmer links."
+      ]
+    },
+    {
+      "word": "staircase",
+      "translations": [
+        "Treppe"
+      ],
+      "senses": [
+        "Eine Reihe von Stufen mit der dazugehörigen tragenden Konstruktion."
+      ],
+      "examples": [
+        "Die alte Holztreppe knarrt bei jedem Schritt.",
+        "Der Kleiderschrank lässt sich nicht über diese enge Treppe nach oben tragen."
+      ]
+    },
+    {
+      "word": "attic",
+      "translations": [
+        "Dachboden",
+        "Dachkammer"
+      ],
+      "senses": [
+        "Ein Raum oder Bereich direkt unter dem Dach eines Hauses."
+      ],
+      "examples": [
+        "Auf dem Dachboden haben wir alte Fotos gefunden.",
+        "An sonnigen Tagen wird es auf dem Dachboden sehr heiß."
+      ]
+    },
+    {
+      "word": "basement",
+      "translations": [
+        "Keller",
+        "Untergeschoss"
+      ],
+      "senses": [
+        "Ein Stockwerk, das teilweise oder ganz unter der Erde liegt."
+      ],
+      "examples": [
+        "Im Keller steht eine Waschmaschine.",
+        "Nach dem Sturm stand der Keller unter Wasser."
+      ]
+    },
+    {
+      "word": "porch",
+      "translations": [
+        "überdachter Eingangsbereich",
+        "überdachte Veranda"
+      ],
+      "senses": [
+        "Ein überdachter Bereich am Eingang eines Hauses."
+      ],
+      "examples": [
+        "Lass die matschigen Stiefel draußen unter dem Vordach stehen.",
+        "Der Paketbote hat das Paket im überdachten Eingangsbereich abgestellt."
+      ]
+    },
+    {
+      "word": "loft",
+      "translations": [
+        "Dachboden",
+        "Dachraum"
+      ],
+      "senses": [
+        "Der Raum unter dem Dach, in dem oft Sachen aufbewahrt werden."
+      ],
+      "examples": [
+        "Unsere Koffer stehen auf dem Dachboden über den Schlafzimmern.",
+        "Wir haben im letzten Winter den Dachboden gedämmt."
+      ]
+    },
+    {
+      "word": "utility room",
+      "translations": [
+        "Hauswirtschaftsraum",
+        "Waschküche"
+      ],
+      "senses": [
+        "Ein Raum zum Wäschewaschen oder zum Aufbewahren von Haushaltsgeräten."
+      ],
+      "examples": [
+        "Der Trockner steht im Hauswirtschaftsraum hinter der Küche.",
+        "Der Wischmopp steht bei mir in der Waschküche."
+      ]
+    },
+    {
+      "word": "spare room",
+      "translations": [
+        "freies Zimmer",
+        "Gästezimmer"
+      ],
+      "senses": [
+        "Ein zusätzliches Zimmer, das man für Gäste oder andere Zwecke nutzen kann."
+      ],
+      "examples": [
+        "Du kannst heute Nacht im Gästezimmer schlafen.",
+        "Wir haben aus dem freien Zimmer ein Arbeitszimmer gemacht."
+      ]
+    },
+    {
+      "word": "patio",
+      "translations": [
+        "Terrasse",
+        "gepflasterter Innenhof"
+      ],
+      "senses": [
+        "Eine befestigte Fläche im Freien am Haus, auf der man sitzen kann."
+      ],
+      "examples": [
+        "Wir haben draußen auf der Terrasse gefrühstückt.",
+        "Nach dem ganzen Wind muss die Terrasse gefegt werden."
+      ]
+    },
+    {
+      "word": "driveway",
+      "translations": [
+        "Einfahrt",
+        "Grundstückszufahrt"
+      ],
+      "senses": [
+        "Ein privater Zufahrtsweg von der Straße zum Haus oder zur Garage."
+      ],
+      "examples": [
+        "Du kannst heute Abend in unserer Einfahrt parken.",
+        "Bei Frost wird die Einfahrt glatt."
+      ]
+    },
+    {
+      "word": "doorstep",
+      "translations": [
+        "Stufe vor der Haustür",
+        "Türschwelle"
+      ],
+      "senses": [
+        "Die Stufe direkt vor der Haustür."
+      ],
+      "examples": [
+        "Vor der Haustür lag ein Blumenstrauß.",
+        "Sie hat ihre Stiefel auf der Stufe vor der Tür abgewischt."
+      ]
+    },
+    {
+      "word": "windowsill",
+      "translations": [
+        "Fensterbank",
+        "Fensterbrett"
+      ],
+      "senses": [
+        "Ein flacher Vorsprung unten am Fenster."
+      ],
+      "examples": [
+        "Die Katze schläft auf der sonnigen Fensterbank.",
+        "Ich habe die Setzlinge in der Küche aufs Fensterbrett gestellt."
+      ]
+    },
+    {
+      "word": "bookcase",
+      "translations": [
+        "Bücherregal",
+        "Bücherschrank"
+      ],
+      "senses": [
+        "Ein Möbelstück mit Regalböden für Bücher."
+      ],
+      "examples": [
+        "Das Bücherregal ist für diese Ecke zu hoch.",
+        "Wir haben das Bücherregal von der feuchten Wand weggerückt."
+      ]
+    },
+    {
+      "word": "chest of drawers",
+      "translations": [
+        "Kommode"
+      ],
+      "senses": [
+        "Ein niedriges Möbelstück mit mehreren Schubladen, oft für Kleidung."
+      ],
+      "examples": [
+        "Meine Socken sind in der Kommode.",
+        "Über der Kommode haben wir einen Spiegel aufgehängt."
+      ]
+    },
+    {
+      "word": "bedside table",
+      "translations": [
+        "Nachttisch",
+        "Nachtkästchen"
+      ],
+      "senses": [
+        "Ein kleiner Tisch neben dem Bett."
+      ],
+      "examples": [
+        "Stell ein Glas Wasser auf den Nachttisch.",
+        "Auf dem Nachttisch ist Platz für eine Lampe."
+      ]
+    },
+    {
+      "word": "stool",
+      "translations": [
+        "Hocker",
+        "Schemel"
+      ],
+      "senses": [
+        "Ein Sitz ohne Rückenlehne und ohne Armlehnen."
+      ],
+      "examples": [
+        "An der Küchentheke steht noch ein Hocker.",
+        "Sie zog sich einen Hocker heran und setzte sich neben mich."
+      ]
+    },
+    {
+      "word": "cushion",
+      "translations": [
+        "Kissen",
+        "Sofakissen"
+      ],
+      "senses": [
+        "Ein weiches Polster, das einen Sitz bequemer macht oder ihn schmückt."
+      ],
+      "examples": [
+        "Der Hund hat das größte Sofakissen für sich beansprucht.",
+        "Ich habe neue Bezüge für die Kissen genäht."
+      ]
+    },
+    {
+      "word": "detergent",
+      "translations": [
+        "Waschmittel",
+        "Reinigungsmittel"
+      ],
+      "senses": [
+        "Ein Mittel zum Waschen von Kleidung oder zum Reinigen von Oberflächen."
+      ],
+      "examples": [
+        "Dieses Waschmittel ist für empfindliche Stoffe gedacht.",
+        "Unser Waschmittel ist fast alle."
+      ]
+    },
+    {
+      "word": "fabric softener",
+      "translations": [
+        "Weichspüler"
+      ],
+      "senses": [
+        "Eine Flüssigkeit, die man beim Waschen dazugibt, damit sich die Wäsche weicher anfühlt."
+      ],
+      "examples": [
+        "Riecht dieser Weichspüler stark?",
+        "Handtücher wasche ich ohne Weichspüler."
+      ]
+    },
+    {
+      "word": "tumble dryer",
+      "translations": [
+        "Wäschetrockner",
+        "Trockner"
+      ],
+      "senses": [
+        "Eine Maschine, die nasse Wäsche in einer sich drehenden Trommel mit warmer Luft trocknet."
+      ],
+      "examples": [
+        "Der Pullover könnte im Trockner einlaufen.",
+        "Unten läuft noch der Trockner."
+      ]
+    },
+    {
+      "word": "clothesline",
+      "translations": [
+        "Wäscheleine"
+      ],
+      "senses": [
+        "Eine Leine, an die man nasse Wäsche zum Trocknen hängt."
+      ],
+      "examples": [
+        "Ich habe die Bettlaken auf die Wäscheleine gehängt.",
+        "Die Wäscheleine ist unter dem Gewicht der nassen Handtücher gerissen."
+      ]
+    },
+    {
+      "word": "peg",
+      "translations": [
+        "Wäscheklammer"
+      ],
+      "senses": [
+        "Eine kleine Klammer, mit der man Wäsche auf der Leine befestigt."
+      ],
+      "examples": [
+        "Nimm zwei Wäscheklammern, damit das Laken nicht wegweht.",
+        "Der Beutel mit den Wäscheklammern hängt neben der Hintertür."
+      ]
+    },
+    {
+      "word": "ironing board",
+      "translations": [
+        "Bügelbrett"
+      ],
+      "senses": [
+        "Ein gepolstertes Brett auf Beinen, auf dem man Wäsche bügelt."
+      ],
+      "examples": [
+        "Kannst du das Bügelbrett wegräumen, wenn du fertig bist?",
+        "Unser Bügelbrett lässt sich flach an die Wand klappen."
+      ]
+    },
+    {
+      "word": "dustpan",
+      "translations": [
+        "Kehrschaufel",
+        "Kehrblech"
+      ],
+      "senses": [
+        "Eine kleine flache Schaufel, auf die man Schmutz vom Boden fegt."
+      ],
+      "examples": [
+        "Feg die Krümel auf die Kehrschaufel.",
+        "Neben dem Mülleimer liegen Handfeger und Kehrblech."
+      ]
+    },
+    {
+      "word": "broom",
+      "translations": [
+        "Besen"
+      ],
+      "senses": [
+        "Eine Bürste mit langem Stiel zum Fegen von Böden oder Wegen."
+      ],
+      "examples": [
+        "Hol bitte den Besen, damit wir den Eingangsbereich fegen können.",
+        "Der Gartenbesen lehnt am Schuppen."
+      ]
+    },
+    {
+      "word": "bucket",
+      "translations": [
+        "Eimer"
+      ],
+      "senses": [
+        "Ein oben offener Behälter mit einem Henkel, in dem man Wasser oder andere Dinge trägt."
+      ],
+      "examples": [
+        "Füll den Eimer zur Hälfte, bevor du den Boden wischst.",
+        "Ich habe einen Eimer unter die undichte Stelle gestellt."
+      ]
+    },
+    {
+      "word": "sponge",
+      "translations": [
+        "Schwamm"
+      ],
+      "senses": [
+        "Ein weicher Gegenstand mit vielen kleinen Löchern, der Wasser aufsaugt."
+      ],
+      "examples": [
+        "Nimm für die Badewanne einen weichen Schwamm.",
+        "Der Küchenschwamm fing schon an zu riechen."
+      ]
+    },
+    {
+      "word": "cloth",
+      "translations": [
+        "Lappen",
+        "Tuch"
+      ],
+      "senses": [
+        "Ein kleines Stück Stoff zum Wischen oder Putzen."
+      ],
+      "examples": [
+        "Ich habe die Fensterbank mit einem feuchten Lappen abgewischt.",
+        "Nimm fürs Bad einen eigenen Putzlappen."
+      ]
+    },
+    {
+      "word": "duster",
+      "translations": [
+        "Staubtuch",
+        "Staubwedel"
+      ],
+      "senses": [
+        "Ein Tuch oder ein weicher Wedel zum Staubwischen."
+      ],
+      "examples": [
+        "Mit einem Staubwedel mit langem Griff kommst du oben auf die Schränke.",
+        "Gib mir bitte das Staubtuch für die Regale."
+      ]
+    },
+    {
+      "word": "mop up",
+      "translations": [
+        "aufwischen",
+        "aufsaugen"
+      ],
+      "senses": [
+        "Verschüttete Flüssigkeit mit einem Lappen oder Wischmopp aufnehmen."
+      ],
+      "examples": [
+        "Ich wische das Wasser an der Hintertür auf.",
+        "Nimm ein altes Handtuch, um die Flüssigkeit aufzuwischen."
+      ]
+    },
+    {
+      "word": "wipe down",
+      "translations": [
+        "abwischen",
+        "feucht abwischen"
+      ],
+      "senses": [
+        "Eine ganze Fläche mit einem Lappen sauber wischen."
+      ],
+      "examples": [
+        "Wisch nach dem Duschen bitte die Fliesen im Bad ab.",
+        "Nach dem Kochen wische ich immer die Arbeitsplatte ab."
+      ]
+    },
+    {
+      "word": "scrub",
+      "translations": [
+        "schrubben",
+        "abscheuern"
+      ],
+      "senses": [
+        "Etwas mit einer Bürste oder einem Schwamm kräftig reiben, um es zu reinigen."
+      ],
+      "examples": [
+        "Ich musste die Flecken von der Wand abschrubben.",
+        "Er schrubbte die Badewanne, bis sie fast wie neu aussah."
+      ]
+    },
+    {
+      "word": "rinse",
+      "translations": [
+        "abspülen",
+        "ausspülen"
+      ],
+      "senses": [
+        "Schmutz oder Seife mit sauberem Wasser entfernen."
+      ],
+      "examples": [
+        "Spül den Lappen aus, bevor du die Scheibe noch mal abwischst.",
+        "Ich habe die Tassen abgespült, damit keine Seifenreste antrocknen."
+      ]
+    },
+    {
+      "word": "soak",
+      "translations": [
+        "einweichen",
+        "einlegen"
+      ],
+      "senses": [
+        "Etwas eine Weile in einer Flüssigkeit liegen lassen, bis es ganz durchtränkt ist."
+      ],
+      "examples": [
+        "Ich habe das fleckige Hemd über Nacht eingeweicht.",
+        "Leg den Duschkopf in eine Lösung, damit sich der Kalk löst."
+      ]
+    },
+    {
+      "word": "drip",
+      "translations": [
+        "tropfen"
+      ],
+      "senses": [
+        "In einzelnen Tropfen fallen oder Flüssigkeit so fallen lassen."
+      ],
+      "examples": [
+        "Der Wasserhahn im Bad tropft die ganze Nacht.",
+        "Durch einen Riss in der Decke tropfte Wasser."
+      ]
+    },
+    {
+      "word": "plughole",
+      "translations": [
+        "Abfluss",
+        "Abflussöffnung"
+      ],
+      "senses": [
+        "Das Loch, durch das Wasser aus einem Becken oder einer Wanne abläuft."
+      ],
+      "examples": [
+        "Im Duschabfluss hängen Haare.",
+        "Mein Ohrring wäre fast in den Abfluss gefallen."
+      ]
+    },
+    {
+      "word": "thermostat",
+      "translations": [
+        "Thermostat",
+        "Temperaturregler"
+      ],
+      "senses": [
+        "Ein Regler, der einen Raum oder ein Gerät auf der eingestellten Temperatur hält."
+      ],
+      "examples": [
+        "Kannst du vor dem Schlafengehen den Thermostat runterdrehen?",
+        "Der Thermostat im Flur regelt alle Heizkörper im Erdgeschoss."
+      ]
+    },
+    {
+      "word": "boiler",
+      "translations": [
+        "Heizkessel",
+        "Warmwasserbereiter"
+      ],
+      "senses": [
+        "Ein Gerät, das Wasser für die Wasserhähne oder die Heizung eines Gebäudes erhitzt."
+      ],
+      "examples": [
+        "Ausgerechnet in der kältesten Nacht fiel der Heizkessel aus.",
+        "Nächste Woche lassen wir den Heizkessel warten."
+      ]
+    },
+    {
+      "word": "light bulb",
+      "translations": [
+        "Glühbirne",
+        "Lampe",
+        "Leuchtmittel"
+      ],
+      "senses": [
+        "Der Teil einer Lampe, der leuchtet, wenn Strom hindurchfließt."
+      ],
+      "examples": [
+        "Die Glühbirne über der Treppe ist kaputt.",
+        "Für die Flurlampe habe ich eine Birne mit wärmerem Licht eingesetzt."
+      ]
+    },
+    {
+      "word": "fuse",
+      "translations": [
+        "Sicherung",
+        "Schmelzsicherung"
+      ],
+      "senses": [
+        "Eine Vorrichtung, die den Strom unterbricht, wenn zu viel davon fließt."
+      ],
+      "examples": [
+        "Die Sicherung im Stecker war durchgebrannt.",
+        "Der Elektriker hat die Sicherung überprüft, bevor er die Lampe testete."
+      ]
+    },
+    {
+      "word": "extension lead",
+      "translations": [
+        "Verlängerungskabel"
+      ],
+      "senses": [
+        "Ein Kabel, mit dem man ein Elektrogerät weiter von der Steckdose entfernt benutzen kann."
+      ],
+      "examples": [
+        "Ich brauche ein Verlängerungskabel, das bis zur hinteren Wand reicht.",
+        "Das Verlängerungskabel liegt aufgerollt hinter dem Schreibtisch."
+      ]
+    },
+    {
+      "word": "hinge",
+      "translations": [
+        "Scharnier",
+        "Türangel"
+      ],
+      "senses": [
+        "Ein Bauteil, an dem sich eine Tür oder ein Deckel drehen lässt."
+      ],
+      "examples": [
+        "Ein Scharnier an der Schranktür hat sich gelockert.",
+        "Beim Öffnen quietschen die Türscharniere."
+      ]
+    },
+    {
+      "word": "latch",
+      "translations": [
+        "Riegel",
+        "Türfalle"
+      ],
+      "senses": [
+        "Eine kleine Vorrichtung, die eine Tür oder ein Tor geschlossen hält."
+      ],
+      "examples": [
+        "Der Riegel am Gartentor rastet nicht ein.",
+        "Ich hob den Riegel an und ließ den Hund raus."
+      ]
+    },
+    {
+      "word": "knob",
+      "translations": [
+        "Knauf",
+        "Drehknopf"
+      ],
+      "senses": [
+        "Ein kleines rundes Teil, an dem man zieht oder dreht, um etwas zu bedienen."
+      ],
+      "examples": [
+        "Der Knauf an der Schranktür ist abgegangen.",
+        "Einer der Drehknöpfe am Herd klemmt."
+      ]
+    },
+    {
+      "word": "screw",
+      "translations": [
+        "Schraube"
+      ],
+      "senses": [
+        "Ein Befestigungsteil aus Metall mit einem spiralförmigen Gewinde, das man hineindreht."
+      ],
+      "examples": [
+        "Für dieses Regal brauchen wir eine längere Schraube.",
+        "Im Möbelkarton habe ich zwei Ersatzschrauben gefunden."
+      ]
+    },
+    {
+      "word": "screwdriver",
+      "translations": [
+        "Schraubendreher",
+        "Schraubenzieher"
+      ],
+      "senses": [
+        "Ein Werkzeug, mit dem man Schrauben hinein- oder herausdreht."
+      ],
+      "examples": [
+        "Gib mir bitte den kleinen Schraubendreher aus dem Werkzeugkasten.",
+        "Für diese winzige Schraube ist der Schraubendreher zu breit."
+      ]
+    },
+    {
+      "word": "spanner",
+      "translations": [
+        "Schraubenschlüssel"
+      ],
+      "senses": [
+        "Ein Werkzeug, mit dem man Muttern und Schraubenköpfe greift und dreht."
+      ],
+      "examples": [
+        "Wir brauchen einen Schraubenschlüssel, um die Mutter festzuziehen.",
+        "Der Schraubenschlüssel ist abgerutscht und gegen das Rohr geschlagen."
+      ]
+    },
+    {
+      "word": "hammer",
+      "translations": [
+        "Hammer"
+      ],
+      "senses": [
+        "Ein Werkzeug mit schwerem Kopf, mit dem man auf etwas schlägt."
+      ],
+      "examples": [
+        "Kann ich mir deinen Hammer ausleihen, um ein Bild aufzuhängen?",
+        "Ich habe den Hammer in der Garage auf dem Boden liegen lassen."
+      ]
+    },
+    {
+      "word": "drill",
+      "translations": [
+        "Bohrmaschine"
+      ],
+      "senses": [
+        "Ein Werkzeug, das mit einem drehenden Aufsatz Löcher bohrt."
+      ],
+      "examples": [
+        "Mitten bei der Arbeit war der Akku der Bohrmaschine leer.",
+        "Um die Regale anzubringen, brauchst du eine Bohrmaschine."
+      ]
+    },
+    {
+      "word": "sealant",
+      "translations": [
+        "Dichtmasse",
+        "Dichtstoff"
+      ],
+      "senses": [
+        "Ein Material, mit dem man Spalten verschließt, um Wasser oder Luft fernzuhalten."
+      ],
+      "examples": [
+        "Die Dichtmasse rund um die Wanne ist schwarz geworden.",
+        "Wir haben die Dichtmasse am undichten Fenster erneuert."
+      ]
+    },
+    {
+      "word": "grout",
+      "translations": [
+        "Fugenmasse",
+        "Fugenmörtel"
+      ],
+      "senses": [
+        "Ein Material, mit dem man die schmalen Zwischenräume zwischen Fliesen füllt."
+      ],
+      "examples": [
+        "Die Fugen zwischen den Duschfliesen müssen sauber gemacht werden.",
+        "Für die Küchenfliesen haben wir graue Fugenmasse ausgesucht."
+      ]
+    },
+    {
+      "word": "skirting board",
+      "translations": [
+        "Fußleiste",
+        "Sockelleiste"
+      ],
+      "senses": [
+        "Eine Leiste unten an der Wand, wo sie an den Boden stößt."
+      ],
+      "examples": [
+        "An der Fußleiste ist Farbe abgeplatzt.",
+        "Wir haben das Kabel an der Fußleiste entlang verlegt."
+      ]
+    },
+    {
+      "word": "wallpaper",
+      "translations": [
+        "Tapete"
+      ],
+      "senses": [
+        "Papier, das man zur Dekoration an Innenwände klebt."
+      ],
+      "examples": [
+        "Vor dem Streichen haben wir die alte Tapete abgezogen.",
+        "Die Tapete hat ein Muster aus kleinen blauen Blättern."
+      ]
+    },
+    {
+      "word": "peeling",
+      "translations": [
+        "sich ablösend",
+        "abblätternd"
+      ],
+      "senses": [
+        "Sich in dünnen Stücken oder Streifen von einer Oberfläche lösen."
+      ],
+      "examples": [
+        "Wir haben die abblätternde Farbe vom Fensterrahmen abgekratzt.",
+        "Hinter dem Heizkörper löst sich die Tapete ab."
+      ]
+    },
+    {
+      "word": "mould",
+      "translations": [
+        "Schimmel"
+      ],
+      "senses": [
+        "Ein weicher Belag, der auf feuchten Wänden oder alten Lebensmitteln wächst."
+      ],
+      "examples": [
+        "Hinter dem Kleiderschrank haben wir Schimmel entdeckt.",
+        "Über der Dusche ist ein Schimmelfleck."
+      ]
+    },
+    {
+      "word": "next-door",
+      "translations": [
+        "direkt nebenan",
+        "benachbart"
+      ],
+      "senses": [
+        "In dem Haus, der Wohnung oder dem Zimmer direkt neben deinem."
+      ],
+      "examples": [
+        "Unser Nachbar von nebenan hat unsere Mülltonne reingeholt.",
+        "Die Wohnung nebenan steht seit März leer."
+      ]
+    },
+    {
+      "word": "neighbourhood",
+      "translations": [
+        "Viertel",
+        "Wohngegend",
+        "Nachbarschaft"
+      ],
+      "senses": [
+        "Ein Teil einer Stadt mit den Menschen, die dort wohnen."
+      ],
+      "examples": [
+        "Es ist ein nettes Viertel, in dem man sich kennt.",
+        "Wir suchen eine Wohnung in einer ruhigeren Gegend."
+      ]
+    },
+    {
+      "word": "communal",
+      "translations": [
+        "gemeinschaftlich",
+        "zur gemeinsamen Nutzung"
+      ],
+      "senses": [
+        "Von mehreren Menschen oder Haushalten gemeinsam genutzt."
+      ],
+      "examples": [
+        "Lass dein Fahrrad nicht im gemeinsamen Hausflur stehen.",
+        "Von allen Wohnungen aus hat man Zugang zum Gemeinschaftsgarten."
+      ]
+    },
+    {
+      "word": "shared entrance",
+      "translations": [
+        "gemeinsamer Eingang",
+        "Gemeinschaftseingang"
+      ],
+      "senses": [
+        "Ein Eingang, den die Bewohner mehrerer Wohnungen benutzen."
+      ],
+      "examples": [
+        "Zieh die gemeinsame Eingangstür bitte hinter dir zu.",
+        "Der gemeinsame Eingang liegt zwischen den beiden Geschäften."
+      ]
+    },
+    {
+      "word": "doorbell",
+      "translations": [
+        "Klingel",
+        "Türklingel"
+      ],
+      "senses": [
+        "Ein Knopf, den Besucher drücken, damit es drinnen klingelt."
+      ],
+      "examples": [
+        "Klingel zweimal, wenn niemand kommt.",
+        "Es klingelte an der Tür, gerade als ich in die Badewanne stieg."
+      ]
+    },
+    {
+      "word": "letterbox",
+      "translations": [
+        "Briefkasten",
+        "Briefschlitz"
+      ],
+      "senses": [
+        "Ein Schlitz in der Tür oder ein Kasten, in den die Post geworfen wird."
+      ],
+      "examples": [
+        "Ich werfe dir den Zettel durch den Briefschlitz.",
+        "Unser Briefkasten ist zu klein für einen gepolsterten Umschlag."
+      ]
+    },
+    {
+      "word": "doormat",
+      "translations": [
+        "Fußmatte",
+        "Türmatte"
+      ],
+      "senses": [
+        "Eine dicke Matte vor der Tür, an der man sich die Schuhe abstreift."
+      ],
+      "examples": [
+        "Streif die Stiefel an der Fußmatte ab, bevor du reinkommst.",
+        "Ich habe die Fußmatte über der Eingangsstufe ausgeschüttelt."
+      ]
+    },
+    {
+      "word": "parcel",
+      "translations": [
+        "Paket",
+        "Päckchen"
+      ],
+      "senses": [
+        "Etwas, das zum Verschicken oder Ausliefern verpackt ist."
+      ],
+      "examples": [
+        "Unser Nachbar hat ein Paket für uns angenommen.",
+        "Das Paket lag vor der Haustür."
+      ]
+    },
+    {
+      "word": "wheelie bin",
+      "translations": [
+        "Mülltonne mit Rädern",
+        "Rollmülltonne"
+      ],
+      "senses": [
+        "Ein großer Müllbehälter für draußen, den man auf Rädern bewegen kann."
+      ],
+      "examples": [
+        "Stell die Mülltonne am Dienstagabend raus.",
+        "Die Mülltonne ist im Sturm umgekippt."
+      ]
+    },
+    {
+      "word": "recycling bin",
+      "translations": [
+        "Wertstofftonne",
+        "Recyclingbehälter"
+      ],
+      "senses": [
+        "Ein Behälter für Dinge, aus denen durch Wiederverwertung neues Material gewonnen werden kann."
+      ],
+      "examples": [
+        "Kommt die Pappe in die Altpapiertonne?",
+        "Neben dem Kühlschrank steht ein kleiner Eimer für Wertstoffe."
+      ]
+    },
+    {
+      "word": "bin bag",
+      "translations": [
+        "Müllbeutel",
+        "Müllsack"
+      ],
+      "senses": [
+        "Ein Beutel für Abfälle, den man oft in einen Mülleimer einhängt."
+      ],
+      "examples": [
+        "Wir brauchen einen neuen Müllbeutel in der Küche.",
+        "Auf dem Weg nach draußen ist der Müllbeutel gerissen."
+      ]
+    },
+    {
+      "word": "clutter",
+      "translations": [
+        "Kram",
+        "Gerümpel",
+        "Unordnung"
+      ],
+      "senses": [
+        "Zu viele Dinge, die irgendwo herumliegen."
+      ],
+      "examples": [
+        "Wir haben den ganzen Kram vom Esstisch geräumt.",
+        "Mit einem Korb hält man das Durcheinander im Flur leichter in Schach."
+      ]
+    },
+    {
+      "word": "messy",
+      "translations": [
+        "unordentlich",
+        "unaufgeräumt"
+      ],
+      "senses": [
+        "So unordentlich, dass vieles nicht an seinem Platz liegt."
+      ],
+      "examples": [
+        "Immer wenn wir backen, herrscht Chaos in der Küche.",
+        "Sein Zimmer sah unaufgeräumt aus, aber er wusste, wo alles war."
+      ]
+    },
+    {
+      "word": "draughty",
+      "translations": [
+        "zugig"
+      ],
+      "senses": [
+        "So undicht, dass kalte Luft durch Ritzen oder Spalten hereinzieht."
+      ],
+      "examples": [
+        "Im Gästezimmer zieht es im Winter.",
+        "Wir haben die alte, zugige Haustür ausgetauscht."
+      ]
+    },
+    {
+      "word": "cosy",
+      "translations": [
+        "gemütlich",
+        "behaglich"
+      ],
+      "senses": [
+        "Warm, bequem und so angenehm, dass man gern dort bleibt."
+      ],
+      "examples": [
+        "Wenn die Lampen an sind, ist es im Wohnzimmer richtig gemütlich.",
+        "Sie haben am Fenster eine gemütliche Leseecke eingerichtet."
+      ]
+    },
+    {
+      "word": "move in",
+      "translations": [
+        "einziehen"
+      ],
+      "senses": [
+        "Anfangen, in einer neuen Wohnung oder einem neuen Haus zu wohnen."
+      ],
+      "examples": [
+        "Wir können einziehen, sobald die Teppiche da sind.",
+        "Wann ziehen die neuen Nachbarn ein?"
+      ]
+    },
+    {
+      "word": "put up a shelf",
+      "translations": [
+        "ein Regal anbringen",
+        "ein Regalbrett montieren"
+      ],
+      "senses": [
+        "Ein Brett an der Wand befestigen, damit man Dinge daraufstellen kann."
+      ],
+      "examples": [
+        "Ich würde gern ein Regal neben dem Bett anbringen.",
+        "Wir haben ein Regal für die Kochbücher angebracht."
+      ]
+    },
+    {
+      "word": "hang out the washing",
+      "translations": [
+        "die Wäsche draußen aufhängen"
+      ],
+      "senses": [
+        "Frisch gewaschene Wäsche draußen auf eine Leine hängen, damit sie trocknet."
+      ],
+      "examples": [
+        "Ich hänge die Wäsche draußen auf, solange noch die Sonne scheint.",
+        "Bei dem Regen können wir die Wäsche nicht draußen aufhängen."
+      ]
+    },
+    {
+      "word": "turn down the heating",
+      "translations": [
+        "die Heizung runterdrehen",
+        "die Heizung niedriger stellen"
+      ],
+      "senses": [
+        "Die Heizung auf eine niedrigere Stufe stellen."
+      ],
+      "examples": [
+        "Kannst du im Schlafzimmer die Heizung runterdrehen?",
+        "Wenn niemand zu Hause ist, drehen wir die Heizung runter."
+      ]
+    },
+    {
+      "word": "pop round",
+      "translations": [
+        "kurz vorbeikommen",
+        "kurz vorbeischauen"
+      ],
+      "senses": [
+        "Jemanden kurz zu Hause besuchen."
+      ],
+      "examples": [
+        "Ich komme später kurz vorbei und bringe dir deinen Ersatzschlüssel zurück.",
+        "Maya hat gesagt, wir können nach dem Mittagessen auf einen Tee vorbeikommen."
+      ]
+    }
+  ]
+}

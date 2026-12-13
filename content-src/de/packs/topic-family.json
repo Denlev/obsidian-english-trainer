@@ -1,0 +1,1366 @@
+{
+  "pack": "topic-family",
+  "lang": "de",
+  "title": "Familie und Beziehungen",
+  "description": "Verwandte, Freunde, Dates, Streit und Feiern",
+  "words": [
+    {
+      "word": "relative",
+      "translations": [
+        "Verwandter",
+        "Verwandte"
+      ],
+      "senses": [
+        "Jemand aus deiner Familie, zum Beispiel eine Tante oder ein Cousin."
+      ],
+      "examples": [
+        "Eine Verwandte hat uns fürs Wochenende ihre Wohnung überlassen.",
+        "Hast du Verwandte in der Nähe?"
+      ]
+    },
+    {
+      "word": "sibling",
+      "translations": [
+        "Bruder oder Schwester"
+      ],
+      "senses": [
+        "Ein Bruder oder eine Schwester."
+      ],
+      "examples": [
+        "Wohnt einer deiner Brüder oder eine deiner Schwestern noch zu Hause?",
+        "Als ältestes Geschwisterkind habe ich früher oft auf die Kleinen aufgepasst."
+      ]
+    },
+    {
+      "word": "cousin",
+      "translations": [
+        "Cousin",
+        "Cousine"
+      ],
+      "senses": [
+        "Ein Kind deiner Tante oder deines Onkels."
+      ],
+      "examples": [
+        "Mein Cousin und ich sind in derselben Straße aufgewachsen.",
+        "Zwei ihrer Cousinen kamen zum Abendessen vorbei."
+      ]
+    },
+    {
+      "word": "niece",
+      "translations": [
+        "Nichte"
+      ],
+      "senses": [
+        "Eine Tochter deines Bruders oder deiner Schwester oder eines Geschwisters deines Partners oder deiner Partnerin."
+      ],
+      "examples": [
+        "Meine Nichte wird am Samstag sechs.",
+        "Wir haben unsere Nichte vom Tanzunterricht abgeholt."
+      ]
+    },
+    {
+      "word": "nephew",
+      "translations": [
+        "Neffe"
+      ],
+      "senses": [
+        "Ein Sohn deines Bruders oder deiner Schwester oder eines Geschwisters deines Partners oder deiner Partnerin."
+      ],
+      "examples": [
+        "Mein Neffe fragt dauernd, ob er ein Kaninchen haben darf.",
+        "Ihre Neffen haben ihr zum Geburtstag Frühstück gemacht."
+      ]
+    },
+    {
+      "word": "friendship",
+      "translations": [
+        "Freundschaft"
+      ],
+      "senses": [
+        "Eine Beziehung zwischen Menschen, die befreundet sind und denen der andere wichtig ist."
+      ],
+      "examples": [
+        "Der Umzug hat unsere Freundschaft belastet.",
+        "Ihre Freundschaft begann am ersten Tag beim Mittagessen."
+      ]
+    },
+    {
+      "word": "date",
+      "translations": [
+        "Date",
+        "Verabredung"
+      ],
+      "senses": [
+        "Ein Treffen zwischen zwei Menschen, die romantisches Interesse aneinander haben."
+      ],
+      "examples": [
+        "Bei unserem zweiten Date waren wir bowlen.",
+        "Sie hatte ein Date mit jemandem aus ihrem Yogakurs."
+      ]
+    },
+    {
+      "word": "wedding",
+      "translations": [
+        "Hochzeit"
+      ],
+      "senses": [
+        "Die Trauung und die Feier, wenn zwei Menschen heiraten."
+      ],
+      "examples": [
+        "Sie haben im Mai im kleinen Kreis geheiratet.",
+        "Unsere Hochzeitsfotos sind gestern endlich angekommen."
+      ]
+    },
+    {
+      "word": "get along",
+      "translations": [
+        "sich gut verstehen",
+        "miteinander auskommen"
+      ],
+      "senses": [
+        "Ein freundschaftliches Verhältnis zu jemandem haben."
+      ],
+      "examples": [
+        "Meine Schwester und ich verstehen uns jetzt viel besser.",
+        "Verstehst du dich mit den Eltern deines Partners?"
+      ]
+    },
+    {
+      "word": "keep in touch",
+      "translations": [
+        "in Kontakt bleiben",
+        "Kontakt halten"
+      ],
+      "senses": [
+        "Jemandem über längere Zeit immer wieder schreiben oder mit der Person sprechen."
+      ],
+      "examples": [
+        "Wir bleiben in Kontakt, obwohl sie im Ausland lebt.",
+        "Wie hältst du Kontakt zu deinen Freunden aus der Schule?"
+      ]
+    },
+    {
+      "word": "boyfriend",
+      "translations": [
+        "fester Freund",
+        "Partner"
+      ],
+      "senses": [
+        "Ein Junge oder Mann, mit dem jemand zusammen ist."
+      ],
+      "examples": [
+        "Mein Freund hat am Sonntag meine Eltern kennengelernt.",
+        "Ihr Freund hat uns geholfen, das Zimmer zu schmücken."
+      ]
+    },
+    {
+      "word": "girlfriend",
+      "translations": [
+        "feste Freundin",
+        "Partnerin"
+      ],
+      "senses": [
+        "Ein Mädchen oder eine Frau, mit der jemand zusammen ist."
+      ],
+      "examples": [
+        "Meine Freundin und ich haben uns auf der Hochzeit eines Freundes kennengelernt.",
+        "Bringt Ben seine Freundin zum Abendessen mit?"
+      ]
+    },
+    {
+      "word": "make friends",
+      "translations": [
+        "Freunde finden",
+        "sich anfreunden"
+      ],
+      "senses": [
+        "Leute kennenlernen und sich mit ihnen anfreunden."
+      ],
+      "examples": [
+        "Nach dem Umzug fiel es mir schwer, Freunde zu finden.",
+        "Kinder freunden sich oft beim Spielen an."
+      ]
+    },
+    {
+      "word": "childhood",
+      "translations": [
+        "Kindheit"
+      ],
+      "senses": [
+        "Die Zeit in deinem Leben, in der du ein Kind bist."
+      ],
+      "examples": [
+        "Wir haben den größten Teil unserer Kindheit bei Oma verbracht.",
+        "Papa spricht selten über seine Kindheit."
+      ]
+    },
+    {
+      "word": "grow up",
+      "translations": [
+        "aufwachsen",
+        "erwachsen werden"
+      ],
+      "senses": [
+        "Vom Kind zum Erwachsenen werden."
+      ],
+      "examples": [
+        "Bist du in einer großen Familie aufgewachsen?",
+        "Ich möchte, dass meine Kinder in der Nähe ihrer Cousins und Cousinen aufwachsen."
+      ]
+    },
+    {
+      "word": "anniversary",
+      "translations": [
+        "Jahrestag",
+        "Jubiläum"
+      ],
+      "senses": [
+        "Ein Datum, an dem man sich an ein Ereignis aus einem früheren Jahr erinnert."
+      ],
+      "examples": [
+        "An unserem Jahrestag kochen wir immer zusammen Abendessen.",
+        "Oma plant eine Feier zur goldenen Hochzeit."
+      ]
+    },
+    {
+      "word": "invitation",
+      "translations": [
+        "Einladung"
+      ],
+      "senses": [
+        "Eine Nachricht, mit der man jemanden bittet, zu einer Veranstaltung zu kommen."
+      ],
+      "examples": [
+        "Haben sie schon alle Hochzeitseinladungen verschickt?",
+        "Danke für die Einladung zum Mittagessen an deinem Geburtstag."
+      ]
+    },
+    {
+      "word": "fall out",
+      "translations": [
+        "sich zerstreiten",
+        "sich überwerfen"
+      ],
+      "senses": [
+        "Sich so streiten, dass die Freundschaft oder Beziehung darunter leidet."
+      ],
+      "examples": [
+        "Hast du dich schon wieder mit deiner Schwester gestritten?",
+        "Ich will nicht, dass wir uns wegen Geld zerstreiten."
+      ]
+    },
+    {
+      "word": "apologise",
+      "translations": [
+        "sich entschuldigen",
+        "um Verzeihung bitten"
+      ],
+      "senses": [
+        "Sagen, dass einem etwas leidtut, das man getan hat."
+      ],
+      "examples": [
+        "Ich sollte mich dafür entschuldigen, dass ich an deinem Geburtstag nicht dabei war.",
+        "Sie hat sich bei ihrem Bruder entschuldigt, bevor sie ging."
+      ]
+    },
+    {
+      "word": "forgive",
+      "translations": [
+        "verzeihen",
+        "vergeben"
+      ],
+      "senses": [
+        "Jemandem etwas nicht mehr übel nehmen, das einen verletzt oder geärgert hat."
+      ],
+      "examples": [
+        "Ich hoffe, du kannst mir verzeihen, dass ich es vergessen habe.",
+        "Er konnte seinem Bruder nicht verzeihen, dass er es allen erzählt hatte."
+      ]
+    },
+    {
+      "word": "aunt",
+      "translations": [
+        "Tante"
+      ],
+      "senses": [
+        "Die Schwester eines deiner Elternteile oder die Frau deines Onkels oder deiner Tante."
+      ],
+      "examples": [
+        "Meine Tante bringt immer zu viel Kuchen mit.",
+        "Nach der Trauung saßen wir bei meiner Tante."
+      ]
+    },
+    {
+      "word": "uncle",
+      "translations": [
+        "Onkel"
+      ],
+      "senses": [
+        "Der Bruder eines deiner Elternteile oder der Mann deiner Tante oder deines Onkels."
+      ],
+      "examples": [
+        "Mein Onkel hat mir Fahrradfahren beigebracht.",
+        "Ihr Onkel konnte nicht zur Feier kommen."
+      ]
+    },
+    {
+      "word": "grandparent",
+      "translations": [
+        "Oma oder Opa",
+        "Großelternteil"
+      ],
+      "senses": [
+        "Die Mutter oder der Vater eines deiner Elternteile."
+      ],
+      "examples": [
+        "Zu jeder Schulaufführung kam entweder die Oma oder der Opa mit.",
+        "Ihre Großeltern wohnen etwas außerhalb von Bristol."
+      ]
+    },
+    {
+      "word": "grandchild",
+      "translations": [
+        "Enkelkind",
+        "Enkel",
+        "Enkelin"
+      ],
+      "senses": [
+        "Das Kind deines Sohnes oder deiner Tochter."
+      ],
+      "examples": [
+        "Papa war mit seinem jüngsten Enkelkind im Zoo.",
+        "Mein erstes Enkelkind ist im Juli zur Welt gekommen."
+      ]
+    },
+    {
+      "word": "toddler",
+      "translations": [
+        "Kleinkind"
+      ],
+      "senses": [
+        "Ein kleines Kind, das gerade laufen lernt oder es seit Kurzem kann."
+      ],
+      "examples": [
+        "Unsere Kleine will alles selbst machen.",
+        "Die Kleinkinder waren noch wach, als wir nach Hause kamen."
+      ]
+    },
+    {
+      "word": "teenager",
+      "translations": [
+        "Teenager",
+        "Jugendlicher",
+        "Jugendliche"
+      ],
+      "senses": [
+        "Jemand im Alter von dreizehn bis neunzehn Jahren."
+      ],
+      "examples": [
+        "Als Teenager war ich selten derselben Meinung wie meine Eltern.",
+        "Ihr Kind im Teenageralter feiert lieber mit Freunden."
+      ]
+    },
+    {
+      "word": "twin",
+      "translations": [
+        "Zwilling"
+      ],
+      "senses": [
+        "Eines von zwei Kindern, die von derselben Mutter bei derselben Geburt zur Welt kommen."
+      ],
+      "examples": [
+        "Mein Zwillingsbruder und ich teilen uns jedes Jahr eine Geburtstagstorte.",
+        "Die Zwillinge haben sich für die Feier ganz unterschiedlich angezogen."
+      ]
+    },
+    {
+      "word": "mate",
+      "translations": [
+        "Kumpel",
+        "Freund",
+        "Freundin"
+      ],
+      "senses": [
+        "Ein Freund oder eine Freundin, besonders im britischen Alltagsenglisch."
+      ],
+      "examples": [
+        "Ein Kumpel aus der Schule kommt später vorbei.",
+        "Sie ist meine beste Freundin, seit wir fünf sind."
+      ]
+    },
+    {
+      "word": "in-laws",
+      "translations": [
+        "Schwiegerfamilie",
+        "Schwiegereltern",
+        "Schwiegerverwandte"
+      ],
+      "senses": [
+        "Die Familie der Person, mit der du verheiratet bist, besonders deren Eltern."
+      ],
+      "examples": [
+        "Wir verbringen Silvester und Neujahr bei meinen Schwiegereltern.",
+        "Ihre Schwiegerfamilie hat geholfen, auf die Zwillinge aufzupassen."
+      ]
+    },
+    {
+      "word": "single parent",
+      "translations": [
+        "Alleinerziehender",
+        "Alleinerziehende"
+      ],
+      "senses": [
+        "Jemand, der ein Kind großzieht, ohne mit einem Partner oder einer Partnerin zusammenzuwohnen."
+      ],
+      "examples": [
+        "Als Alleinerziehende plant sie jedes Wochenende sorgfältig.",
+        "Mein Vater war mehrere Jahre alleinerziehend."
+      ]
+    },
+    {
+      "word": "celebrate",
+      "translations": [
+        "feiern"
+      ],
+      "senses": [
+        "Etwas Schönes unternehmen, um einen wichtigen Tag oder Anlass zu feiern."
+      ],
+      "examples": [
+        "Wir feiern ihren Geburtstag bei meiner Schwester.",
+        "Wie habt ihr eure Verlobung gefeiert?"
+      ]
+    },
+    {
+      "word": "breakup",
+      "translations": [
+        "Trennung"
+      ],
+      "senses": [
+        "Das Ende einer Liebesbeziehung."
+      ],
+      "examples": [
+        "Nach der Trennung bin ich wieder bei Mama eingezogen.",
+        "Keiner von beiden wollte über die Trennung reden."
+      ]
+    },
+    {
+      "word": "divorce",
+      "translations": [
+        "Scheidung"
+      ],
+      "senses": [
+        "Die rechtliche Auflösung einer Ehe."
+      ],
+      "examples": [
+        "Nach der Scheidung blieben sie befreundet.",
+        "Auch nach der Scheidung sehen die Kinder beide Elternteile."
+      ]
+    },
+    {
+      "word": "engaged",
+      "translations": [
+        "verlobt"
+      ],
+      "senses": [
+        "Mit jemandem vereinbart haben zu heiraten."
+      ],
+      "examples": [
+        "Meine Schwester hat sich in Spanien verlobt.",
+        "Wie lange wart ihr verlobt, bevor ihr geheiratet habt?"
+      ]
+    },
+    {
+      "word": "take after",
+      "translations": [
+        "nach jemandem kommen",
+        "jemandem ähneln"
+      ],
+      "senses": [
+        "So aussehen oder sich so verhalten wie jemand Älteres aus der Familie."
+      ],
+      "examples": [
+        "Die Leute sagen, ich komme nach meiner Tante.",
+        "Kommen die Zwillinge nach ihrem Vater?"
+      ]
+    },
+    {
+      "word": "hang out",
+      "translations": [
+        "Zeit verbringen",
+        "abhängen"
+      ],
+      "senses": [
+        "Ganz entspannt irgendwo oder mit jemandem Zeit verbringen."
+      ],
+      "examples": [
+        "Triffst du dich noch mit deinen Freunden aus der Schule?",
+        "Früher haben wir nach dem Unterricht oft bei Nina abgehangen."
+      ]
+    },
+    {
+      "word": "lose touch",
+      "translations": [
+        "den Kontakt verlieren"
+      ],
+      "senses": [
+        "Mit der Zeit aufhören, jemandem zu schreiben oder mit der Person zu sprechen."
+      ],
+      "examples": [
+        "Ich möchte nach der Schulzeit nicht den Kontakt zu euch verlieren.",
+        "Wenn man weit voneinander entfernt wohnt, verliert man leicht den Kontakt."
+      ]
+    },
+    {
+      "word": "reunion",
+      "translations": [
+        "Wiedersehen",
+        "Treffen"
+      ],
+      "senses": [
+        "Ein Treffen mit Verwandten oder Freunden, die sich eine Weile nicht gesehen haben."
+      ],
+      "examples": [
+        "Zu unserem Familientreffen kamen Cousins und Cousinen aus vier Ländern.",
+        "Beim Wiedersehen habe ich sie sofort an ihrer Stimme erkannt."
+      ]
+    },
+    {
+      "word": "supportive",
+      "translations": [
+        "hilfsbereit",
+        "verständnisvoll"
+      ],
+      "senses": [
+        "Jemandem helfen oder Mut machen, wenn er es braucht."
+      ],
+      "examples": [
+        "Meine Eltern haben uns unterstützt, als wir beschlossen haben, uns zu trennen.",
+        "Ich hätte nie gedacht, dass seine Familie uns so den Rücken stärkt."
+      ]
+    },
+    {
+      "word": "acquaintance",
+      "translations": [
+        "Bekannter",
+        "Bekannte"
+      ],
+      "senses": [
+        "Jemand, den du ein bisschen kennst und mit dem du nicht befreundet bist."
+      ],
+      "examples": [
+        "Sie ist eine Bekannte, die ich über meinen Cousin kennengelernt habe.",
+        "Auf der Hochzeit bin ich zufällig einem alten Bekannten begegnet."
+      ]
+    },
+    {
+      "word": "misunderstanding",
+      "translations": [
+        "Missverständnis"
+      ],
+      "senses": [
+        "Wenn man falsch versteht, was jemand meint oder möchte oder was vereinbart wurde."
+      ],
+      "examples": [
+        "Wegen eines Missverständnisses haben wir in zwei verschiedenen Cafés aufeinander gewartet.",
+        "Wir haben das Missverständnis vor der Feier geklärt."
+      ]
+    },
+    {
+      "word": "spouse",
+      "translations": [
+        "Ehepartner",
+        "Ehepartnerin"
+      ],
+      "senses": [
+        "Die Person, mit der du verheiratet bist."
+      ],
+      "examples": [
+        "Du kannst deinen Ehepartner oder deine Ehepartnerin zur Zeremonie mitbringen.",
+        "Sie hat ihren Ehepartner als Notfallkontakt angegeben."
+      ]
+    },
+    {
+      "word": "mother-in-law",
+      "translations": [
+        "Schwiegermutter"
+      ],
+      "senses": [
+        "Die Mutter der Person, mit der du verheiratet bist."
+      ],
+      "examples": [
+        "Ich habe meine Schwiegermutter nach ihrem Rezept für den Kuchen gefragt.",
+        "Meine Schwiegermutter wohnt diese Woche bei uns."
+      ]
+    },
+    {
+      "word": "father-in-law",
+      "translations": [
+        "Schwiegervater"
+      ],
+      "senses": [
+        "Der Vater der Person, mit der du verheiratet bist."
+      ],
+      "examples": [
+        "Mein Schwiegervater besteht darauf, das Familienfoto selbst zu machen.",
+        "Ihr Schwiegervater erzählte den Kindern von seiner Kindheit."
+      ]
+    },
+    {
+      "word": "stepmother",
+      "translations": [
+        "Stiefmutter"
+      ],
+      "senses": [
+        "Eine Frau, die mit einem deiner Elternteile verheiratet ist und nicht deine Mutter ist."
+      ],
+      "examples": [
+        "Meine Stiefmutter hat mir geholfen, ein Brautkleid auszusuchen.",
+        "Sonntags ist er bei seinem Vater und seiner Stiefmutter."
+      ]
+    },
+    {
+      "word": "stepfather",
+      "translations": [
+        "Stiefvater"
+      ],
+      "senses": [
+        "Ein Mann, der mit einem deiner Elternteile verheiratet ist und nicht dein Vater ist."
+      ],
+      "examples": [
+        "Mein Stiefvater hat mich nach der Party nach Hause begleitet.",
+        "Sie bat ihren Stiefvater, ihr mit dem Baby zu helfen."
+      ]
+    },
+    {
+      "word": "half-brother",
+      "translations": [
+        "Halbbruder"
+      ],
+      "senses": [
+        "Ein Bruder, mit dem du nur einen Elternteil gemeinsam hast."
+      ],
+      "examples": [
+        "Ich habe meinen Halbbruder kennengelernt, als ich achtzehn war.",
+        "Er und sein Halbbruder haben dieselbe Mutter, aber verschiedene Väter."
+      ]
+    },
+    {
+      "word": "half-sister",
+      "translations": [
+        "Halbschwester"
+      ],
+      "senses": [
+        "Eine Schwester, mit der du nur einen Elternteil gemeinsam hast."
+      ],
+      "examples": [
+        "Papa hat angerufen, um mir zu sagen, dass ich eine Halbschwester habe.",
+        "Meine Halbschwester und ich haben verschiedene Väter."
+      ]
+    },
+    {
+      "word": "only child",
+      "translations": [
+        "Einzelkind"
+      ],
+      "senses": [
+        "Ein Kind ohne Geschwister."
+      ],
+      "examples": [
+        "Als Einzelkind war ich immer gern bei meinen Cousins und Cousinen zu Besuch.",
+        "Lena war Einzelkind, bis sie zehn war."
+      ]
+    },
+    {
+      "word": "family tree",
+      "translations": [
+        "Stammbaum"
+      ],
+      "senses": [
+        "Eine Zeichnung, die zeigt, wie die Mitglieder einer Familie miteinander verwandt sind."
+      ],
+      "examples": [
+        "Opa hat unseren Stammbaum auf eine Serviette gezeichnet.",
+        "Auf diesem Stammbaum sind drei Generationen zu sehen."
+      ]
+    },
+    {
+      "word": "close-knit",
+      "translations": [
+        "eng verbunden",
+        "eingeschworen"
+      ],
+      "senses": [
+        "Sich nahestehen und einander viel Rückhalt geben."
+      ],
+      "examples": [
+        "Wir sind in einer Familie aufgewachsen, die eng zusammenhält.",
+        "Sie sind eine eingeschworene Gruppe und kennen sich seit der Schule."
+      ]
+    },
+    {
+      "word": "upbringing",
+      "translations": [
+        "Erziehung"
+      ],
+      "senses": [
+        "Die Art, wie man sich in deiner Kindheit um dich gekümmert und dich erzogen hat."
+      ],
+      "examples": [
+        "Ich wurde streng erzogen und durfte nur selten bei anderen übernachten.",
+        "Sie wurden sehr unterschiedlich erzogen, waren sich aber bei den Schlafenszeiten einig."
+      ]
+    },
+    {
+      "word": "raise",
+      "translations": [
+        "großziehen",
+        "erziehen"
+      ],
+      "senses": [
+        "Sich um Kinder kümmern und sie auf dem Weg ins Erwachsenenleben begleiten."
+      ],
+      "examples": [
+        "Papa hat drei Kinder allein großgezogen.",
+        "Sie möchten ihre Kinder in der Nähe der Großeltern großziehen."
+      ]
+    },
+    {
+      "word": "adopt",
+      "translations": [
+        "adoptieren"
+      ],
+      "senses": [
+        "Rechtlich Mutter oder Vater eines Kindes werden, das jemand anderes zur Welt gebracht hat."
+      ],
+      "examples": [
+        "Meine Tante und mein Onkel haben ein kleines Mädchen adoptiert.",
+        "Sie hatten jahrelang darüber gesprochen und beschlossen schließlich, ein Kind zu adoptieren."
+      ]
+    },
+    {
+      "word": "foster",
+      "translations": [
+        "als Pflegekind aufnehmen"
+      ],
+      "senses": [
+        "Ein Kind bei sich zu Hause betreuen, ohne rechtlich sein Elternteil zu werden."
+      ],
+      "examples": [
+        "Unsere Nachbarn haben zwei Brüder ein Jahr lang als Pflegekinder aufgenommen.",
+        "Könnten wir ein Pflegekind aufnehmen, auch wenn wir kein Zimmer frei haben?"
+      ]
+    },
+    {
+      "word": "orphan",
+      "translations": [
+        "Waise",
+        "Waisenkind"
+      ],
+      "senses": [
+        "Ein Kind, dessen Eltern gestorben sind."
+      ],
+      "examples": [
+        "Mein Großvater war mit acht Jahren schon Vollwaise.",
+        "Der Waisenjunge zog zu seiner Tante."
+      ]
+    },
+    {
+      "word": "guardian",
+      "translations": [
+        "Vormund",
+        "Vormundin"
+      ],
+      "senses": [
+        "Eine erwachsene Person, die rechtlich für die Betreuung einer anderen Person, oft eines Kindes, verantwortlich ist."
+      ],
+      "examples": [
+        "Meine Tante wurde mein Vormund, als ich zwölf war.",
+        "Ein Elternteil oder ein Vormund muss dieses Schulformular unterschreiben."
+      ]
+    },
+    {
+      "word": "babysitter",
+      "translations": [
+        "Babysitter",
+        "Babysitterin"
+      ],
+      "senses": [
+        "Jemand, der auf Kinder aufpasst, während ihre Eltern unterwegs sind."
+      ],
+      "examples": [
+        "Unser Babysitter kann nur bis zehn bleiben.",
+        "Für die Hochzeit haben wir keinen Babysitter gefunden."
+      ]
+    },
+    {
+      "word": "childcare",
+      "translations": [
+        "Kinderbetreuung"
+      ],
+      "senses": [
+        "Auf Kinder aufpassen und sie beschäftigen, wenn ihre Eltern zu tun haben oder weg sind."
+      ],
+      "examples": [
+        "Nach unserem Umzug sind die Kosten für die Kinderbetreuung gestiegen.",
+        "In den Ferien teilen wir uns die Kinderbetreuung mit einer anderen Familie."
+      ]
+    },
+    {
+      "word": "maternity leave",
+      "translations": [
+        "Mutterschaftsurlaub",
+        "Mutterschutz"
+      ],
+      "senses": [
+        "Eine Zeit rund um die Geburt, in der eine Mutter von der Arbeit freigestellt ist."
+      ],
+      "examples": [
+        "Sie geht im Mai in Mutterschutz.",
+        "Meine Schwester hat einen Teil ihres Mutterschaftsurlaubs bei uns verbracht."
+      ]
+    },
+    {
+      "word": "paternity leave",
+      "translations": [
+        "Vaterschaftsurlaub",
+        "Elternzeit für Väter"
+      ],
+      "senses": [
+        "Eine Freistellung von der Arbeit für einen Vater, wenn ein Kind in die Familie kommt."
+      ],
+      "examples": [
+        "Als die Zwillinge auf die Welt kamen, nahm er Elternzeit.",
+        "Ist dein Bruder noch in Elternzeit?"
+      ]
+    },
+    {
+      "word": "nappy",
+      "translations": [
+        "Windel"
+      ],
+      "senses": [
+        "Etwas Weiches, das ein Baby trägt, damit es sauber und trocken bleibt."
+      ],
+      "examples": [
+        "Kannst du dem Baby die Windel wechseln, bevor wir losgehen?",
+        "In der vorderen Tasche ist noch eine Ersatzwindel."
+      ]
+    },
+    {
+      "word": "pram",
+      "translations": [
+        "Kinderwagen"
+      ],
+      "senses": [
+        "Ein kleiner Wagen, in dem man ein Baby im Liegen schiebt."
+      ],
+      "examples": [
+        "Auf dem Heimweg ist sie im Kinderwagen eingeschlafen.",
+        "Im Flur ist kein Platz für den Kinderwagen."
+      ]
+    },
+    {
+      "word": "lullaby",
+      "translations": [
+        "Schlaflied",
+        "Wiegenlied"
+      ],
+      "senses": [
+        "Ein sanftes Lied, das einem Kind beim Einschlafen hilft."
+      ],
+      "examples": [
+        "Papa hat jeden Abend dasselbe Schlaflied gesungen.",
+        "Erinnert sich noch jemand an Omas Schlaflied?"
+      ]
+    },
+    {
+      "word": "bedtime",
+      "translations": [
+        "Schlafenszeit"
+      ],
+      "senses": [
+        "Die Zeit, zu der jemand, besonders ein Kind, normalerweise ins Bett geht."
+      ],
+      "examples": [
+        "Dürfen wir heute Abend länger aufbleiben als sonst?",
+        "Gebadet wird eine halbe Stunde vor dem Schlafengehen."
+      ]
+    },
+    {
+      "word": "household",
+      "translations": [
+        "Haushalt"
+      ],
+      "senses": [
+        "Alle Menschen, die zusammen in einer Wohnung oder einem Haus leben."
+      ],
+      "examples": [
+        "Bei uns helfen alle beim Kochen.",
+        "Ein Baby bringt den Alltag im ganzen Haushalt durcheinander."
+      ]
+    },
+    {
+      "word": "generation",
+      "translations": [
+        "Generation"
+      ],
+      "senses": [
+        "Menschen auf derselben Stufe eines Stammbaums, zum Beispiel alle Enkelkinder."
+      ],
+      "examples": [
+        "Drei Generationen saßen um den Tisch.",
+        "Mit jeder Generation kommen neue Namen zum Stammbaum dazu."
+      ]
+    },
+    {
+      "word": "surname",
+      "translations": [
+        "Nachname",
+        "Familienname"
+      ],
+      "senses": [
+        "Der Familienname, der im Englischen normalerweise hinter dem Vornamen steht."
+      ],
+      "examples": [
+        "Sie hat ihren Nachnamen nach der Hochzeit behalten.",
+        "Dan hat denselben Nachnamen wie sein Stiefvater."
+      ]
+    },
+    {
+      "word": "resemblance",
+      "translations": [
+        "Ähnlichkeit"
+      ],
+      "senses": [
+        "Wenn sich Menschen ähneln, besonders im Aussehen."
+      ],
+      "examples": [
+        "Die beiden Cousins sehen sich sehr ähnlich.",
+        "Wenn sie lacht, fällt mir die Ähnlichkeit auf."
+      ]
+    },
+    {
+      "word": "bring up",
+      "translations": [
+        "erziehen",
+        "großziehen"
+      ],
+      "senses": [
+        "Sich um ein Kind kümmern und ihm beim Aufwachsen etwas beibringen."
+      ],
+      "examples": [
+        "Sie haben beschlossen, ihre Kinder zweisprachig zu erziehen.",
+        "Ist es schwer, Zwillinge allein großzuziehen?"
+      ]
+    },
+    {
+      "word": "blended family",
+      "translations": [
+        "Patchworkfamilie"
+      ],
+      "senses": [
+        "Eine Familie mit Kindern aus früheren Beziehungen eines oder beider Partner."
+      ],
+      "examples": [
+        "Zu unserer Patchworkfamilie gehören vier Kinder und drei Katzen.",
+        "Als Patchworkfamilie haben wir neue Traditionen eingeführt."
+      ]
+    },
+    {
+      "word": "start a family",
+      "translations": [
+        "eine Familie gründen",
+        "Kinder bekommen"
+      ],
+      "senses": [
+        "Sein erstes Kind bekommen oder adoptieren."
+      ],
+      "examples": [
+        "Sie würden gern nächstes Jahr eine Familie gründen.",
+        "Nachdem wir näher zu Mama gezogen waren, haben wir beschlossen, Kinder zu bekommen."
+      ]
+    },
+    {
+      "word": "empty nest",
+      "translations": [
+        "leeres Nest"
+      ],
+      "senses": [
+        "Das Zuhause der Eltern, nachdem die Kinder ausgezogen sind."
+      ],
+      "examples": [
+        "Mama hat ihr leeres Nest mit Pflanzen gefüllt.",
+        "Sie haben sich noch nicht daran gewöhnt, dass die Kinder ausgezogen sind."
+      ]
+    },
+    {
+      "word": "godparent",
+      "translations": [
+        "Pate",
+        "Patin"
+      ],
+      "senses": [
+        "Jemand, der bei der Taufe eines Kindes ausgewählt wird, um es auf seinem Lebensweg zu begleiten und zu unterstützen."
+      ],
+      "examples": [
+        "Meine Schwester hat mich gefragt, ob ich die Patenschaft für ihr Baby übernehmen möchte.",
+        "Beide Paten kamen zum Geburtstagskaffee."
+      ]
+    },
+    {
+      "word": "pen pal",
+      "translations": [
+        "Brieffreund",
+        "Brieffreundin"
+      ],
+      "senses": [
+        "Jemand, mit dem du dich beim regelmäßigen Briefeschreiben anfreundest."
+      ],
+      "examples": [
+        "Letzten Sommer habe ich meinen Brieffreund endlich persönlich getroffen.",
+        "Meine Brieffreundin hat mir eine Karte aus Wales geschickt."
+      ]
+    },
+    {
+      "word": "bond",
+      "translations": [
+        "Bindung",
+        "Verbundenheit"
+      ],
+      "senses": [
+        "Ein starkes Gefühl von Nähe oder Vertrauen zwischen Menschen."
+      ],
+      "examples": [
+        "Die Zwillinge haben eine enge Bindung zueinander.",
+        "Beim gemeinsamen Kochen entstand eine enge Verbindung zwischen ihnen."
+      ]
+    },
+    {
+      "word": "estranged",
+      "translations": [
+        "entfremdet",
+        "zerstritten"
+      ],
+      "senses": [
+        "Mit dem Ehepartner oder einem Verwandten kein enges Verhältnis mehr haben."
+      ],
+      "examples": [
+        "Ihr Vater, zu dem sie keinen Kontakt mehr hatte, kam nicht zur Hochzeit.",
+        "Seit dem Tod ihrer Mutter haben sie keinen Kontakt mehr."
+      ]
+    },
+    {
+      "word": "confide",
+      "translations": [
+        "sich jemandem anvertrauen",
+        "etwas im Vertrauen erzählen"
+      ],
+      "senses": [
+        "Jemandem, dem du vertraust, etwas Persönliches erzählen."
+      ],
+      "examples": [
+        "Meiner Schwester kann ich alles anvertrauen.",
+        "Nach der Trennung hat er sich mir anvertraut."
+      ]
+    },
+    {
+      "word": "loyal",
+      "translations": [
+        "treu",
+        "loyal"
+      ],
+      "senses": [
+        "Auch in schwierigen Zeiten zu jemandem halten."
+      ],
+      "examples": [
+        "Sam hielt auch während des Streits zu seinem Freund.",
+        "Sie ist eine treue Freundin, die immer nachfragt, wie es mir geht."
+      ]
+    },
+    {
+      "word": "mutual friend",
+      "translations": [
+        "gemeinsamer Freund",
+        "gemeinsame Freundin"
+      ],
+      "senses": [
+        "Jemand, der mit zwei Menschen befreundet ist, die einander kennen."
+      ],
+      "examples": [
+        "Eine gemeinsame Freundin hat uns auf ihrer Geburtstagsfeier einander vorgestellt.",
+        "Wir haben durch einen gemeinsamen Freund von ihrer Verlobung erfahren."
+      ]
+    },
+    {
+      "word": "gathering",
+      "translations": [
+        "Treffen",
+        "Zusammenkunft"
+      ],
+      "senses": [
+        "Ein Anlass, zu dem eine Gruppe von Menschen zusammenkommt."
+      ],
+      "examples": [
+        "Zu Mamas Geburtstag sind wir im kleinen Kreis zusammengekommen.",
+        "Jedes Familientreffen endet damit, dass jemand diese Geschichte erzählt."
+      ]
+    },
+    {
+      "word": "quarrel",
+      "translations": [
+        "Streit",
+        "Zank"
+      ],
+      "senses": [
+        "Eine heftige Auseinandersetzung, oft zwischen Menschen, die sich gut kennen."
+      ],
+      "examples": [
+        "Der Streit fing wegen eines geliehenen Pullovers an.",
+        "Unser Streit gestern Abend tut mir sehr leid."
+      ]
+    },
+    {
+      "word": "apology",
+      "translations": [
+        "Entschuldigung",
+        "Bitte um Verzeihung"
+      ],
+      "senses": [
+        "Etwas, das du sagst oder schreibst, um zu zeigen, dass dir etwas leidtut."
+      ],
+      "examples": [
+        "Ich schulde dir eine Entschuldigung für das, was ich gesagt habe.",
+        "Sie nahm seine Entschuldigung an, brauchte aber noch etwas Abstand."
+      ]
+    },
+    {
+      "word": "reconcile",
+      "translations": [
+        "sich versöhnen",
+        "sich wieder vertragen"
+      ],
+      "senses": [
+        "Nach einem ernsten Streit oder einer Trennung wieder gut miteinander auskommen."
+      ],
+      "examples": [
+        "Nach einem langen Gespräch haben sich die Schwestern versöhnt.",
+        "Er möchte sich mit seinem Vater versöhnen."
+      ]
+    },
+    {
+      "word": "compromise",
+      "translations": [
+        "einen Kompromiss eingehen",
+        "nachgeben"
+      ],
+      "senses": [
+        "Sich einigen, indem man auf einen Teil dessen verzichtet, was man sich wünscht."
+      ],
+      "examples": [
+        "Wir haben uns darauf geeinigt, über Weihnachten beide Familien zu besuchen.",
+        "Bei der Gästeliste wollte keiner von beiden nachgeben."
+      ]
+    },
+    {
+      "word": "boundaries",
+      "translations": [
+        "persönliche Grenzen"
+      ],
+      "senses": [
+        "Grenzen, die du setzt, damit andere wissen, was für dich in einer Beziehung in Ordnung ist."
+      ],
+      "examples": [
+        "Sie haben ausgemacht, dass man vor einem Besuch erst anruft.",
+        "Meine Freunde respektieren meine Grenzen, wenn es darum geht, Geld zu verleihen."
+      ]
+    },
+    {
+      "word": "hug",
+      "translations": [
+        "umarmen",
+        "in den Arm nehmen"
+      ],
+      "senses": [
+        "Die Arme um jemanden legen, um Zuneigung zu zeigen oder Trost zu spenden."
+      ],
+      "examples": [
+        "Sie hat ihren Papa am Bahnhof umarmt.",
+        "Mein kleiner Cousin möchte zum Abschied immer alle umarmen."
+      ]
+    },
+    {
+      "word": "blind date",
+      "translations": [
+        "Blind Date"
+      ],
+      "senses": [
+        "Ein romantisches Treffen mit jemandem, dem du vorher noch nie begegnet bist."
+      ],
+      "examples": [
+        "Unsere Freunde haben ein Blind Date für uns arrangiert.",
+        "Mein erstes Blind Date hat fünf Minuten gedauert."
+      ]
+    },
+    {
+      "word": "engagement",
+      "translations": [
+        "Verlobung"
+      ],
+      "senses": [
+        "Das Versprechen zu heiraten oder die Zeit zwischen diesem Versprechen und der Hochzeit."
+      ],
+      "examples": [
+        "Beim Frühstück haben sie ihre Verlobung bekannt gegeben.",
+        "Wir haben unsere Verlobung eine Woche lang geheim gehalten."
+      ]
+    },
+    {
+      "word": "propose",
+      "translations": [
+        "einen Heiratsantrag machen",
+        "um jemandes Hand anhalten"
+      ],
+      "senses": [
+        "Jemanden fragen, ob er dich heiraten möchte."
+      ],
+      "examples": [
+        "Leah hat ihm am Strand einen Heiratsantrag gemacht.",
+        "Bei meinem Heiratsantrag wäre mir fast der Ring runtergefallen."
+      ]
+    },
+    {
+      "word": "bride",
+      "translations": [
+        "Braut"
+      ],
+      "senses": [
+        "Eine Frau am Tag ihrer Hochzeit oder kurz davor."
+      ],
+      "examples": [
+        "Die Braut trug die Halskette ihrer Mutter.",
+        "Die Braut bedankte sich bei allen für die weite Anreise."
+      ]
+    },
+    {
+      "word": "groom",
+      "translations": [
+        "Bräutigam"
+      ],
+      "senses": [
+        "Ein Mann am Tag seiner Hochzeit oder kurz davor."
+      ],
+      "examples": [
+        "Der Bräutigam hatte vergessen, wohin er die Ringe gelegt hatte.",
+        "Beim Essen saßen wir bei der Familie des Bräutigams."
+      ]
+    },
+    {
+      "word": "bridesmaid",
+      "translations": [
+        "Brautjungfer"
+      ],
+      "senses": [
+        "Eine Frau oder ein Mädchen, das die Braut bei der Hochzeit begleitet und unterstützt."
+      ],
+      "examples": [
+        "Meine Cousine hat mich gefragt, ob ich ihre Brautjungfer sein möchte.",
+        "Eine Brautjungfer hielt die Blumen, während die Braut unterschrieb."
+      ]
+    },
+    {
+      "word": "honeymoon",
+      "translations": [
+        "Flitterwochen",
+        "Hochzeitsreise"
+      ],
+      "senses": [
+        "Ein Urlaub, den ein Paar nach der Hochzeit macht."
+      ],
+      "examples": [
+        "Wir haben unsere Flitterwochen in einem Ferienhäuschen am Meer verbracht.",
+        "Sie haben ihre Hochzeitsreise auf September verschoben."
+      ]
+    },
+    {
+      "word": "separate",
+      "translations": [
+        "sich trennen",
+        "auseinandergehen"
+      ],
+      "senses": [
+        "Aufhören, als Paar zusammenzuleben."
+      ],
+      "examples": [
+        "Meine Eltern haben sich getrennt, als ich sechs war.",
+        "Sie haben beschlossen, sich noch vor dem Sommer zu trennen."
+      ]
+    },
+    {
+      "word": "celebration",
+      "translations": [
+        "Feier",
+        "Fest"
+      ],
+      "senses": [
+        "Eine besondere Veranstaltung zu einem schönen oder wichtigen Anlass."
+      ],
+      "examples": [
+        "Die Feier ging noch lange weiter, nachdem die Kinder eingeschlafen waren.",
+        "Unsere Nachbarn kamen nach dem Abendessen zur Feier dazu."
+      ]
+    },
+    {
+      "word": "guest list",
+      "translations": [
+        "Gästeliste"
+      ],
+      "senses": [
+        "Eine Liste mit den Namen der Menschen, die zu einer Veranstaltung eingeladen sind."
+      ],
+      "examples": [
+        "Tante Ruth steht noch nicht auf der Gästeliste.",
+        "Wir mussten die Gästeliste für die Hochzeit kürzen."
+      ]
+    },
+    {
+      "word": "host",
+      "translations": [
+        "Gastgeber",
+        "Gastgeberin"
+      ],
+      "senses": [
+        "Jemand, der andere zu einem Essen, einem Besuch oder einer Feier einlädt."
+      ],
+      "examples": [
+        "Unser Gastgeber hat uns auf der Party allen vorgestellt.",
+        "Wir haben der Gastgeberin Blumen mitgebracht."
+      ]
+    },
+    {
+      "word": "birthday card",
+      "translations": [
+        "Geburtstagskarte"
+      ],
+      "senses": [
+        "Eine Karte, die du jemandem zum Geburtstag schenkst oder schickst."
+      ],
+      "examples": [
+        "Die Zwillinge haben Papa eine Geburtstagskarte gebastelt.",
+        "Ich habe deine Geburtstagskarte unter einem Stapel Post gefunden."
+      ]
+    },
+    {
+      "word": "wrapping paper",
+      "translations": [
+        "Geschenkpapier"
+      ],
+      "senses": [
+        "Schönes Papier, in das man Geschenke einpackt."
+      ],
+      "examples": [
+        "Die Katze ist auf dem Geschenkpapier eingeschlafen.",
+        "Ich habe Geschenkpapier von meinem Geburtstag wiederverwendet."
+      ]
+    }
+  ]
+}

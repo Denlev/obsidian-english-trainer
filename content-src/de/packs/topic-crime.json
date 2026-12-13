@@ -1,0 +1,1414 @@
+{
+  "pack": "topic-crime",
+  "lang": "de",
+  "title": "Kriminalität und Recht",
+  "description": "Straftaten, Polizei, Gerichte, Strafen und Rechte",
+  "words": [
+    {
+      "word": "criminal case",
+      "translations": [
+        "Strafsache",
+        "Strafverfahren"
+      ],
+      "senses": [
+        "Ein Fall, den ein Gericht behandelt, weil jemand möglicherweise eine Straftat begangen hat."
+      ],
+      "examples": [
+        "Es dauerte zwei Jahre, bis die Strafsache vor Gericht kam.",
+        "Im Strafverfahren sagten mehrere Zeugen aus."
+      ]
+    },
+    {
+      "word": "thief",
+      "translations": [
+        "Dieb",
+        "Diebin"
+      ],
+      "senses": [
+        "Jemand, der etwas stiehlt, das einer anderen Person gehört."
+      ],
+      "examples": [
+        "Der Dieb stahl mein Fahrrad vor der Bibliothek.",
+        "Eine Kamera erfasste den Dieb, als er den Laden verließ."
+      ]
+    },
+    {
+      "word": "stolen goods",
+      "translations": [
+        "Diebesgut",
+        "gestohlene Waren"
+      ],
+      "senses": [
+        "Dinge, die ihren Besitzern gestohlen wurden."
+      ],
+      "examples": [
+        "Das Diebesgut wurde den Besitzern zurückgegeben.",
+        "Die Polizei fand im Lieferwagen gestohlene Waren."
+      ]
+    },
+    {
+      "word": "steal",
+      "translations": [
+        "stehlen",
+        "klauen"
+      ],
+      "senses": [
+        "Etwas ohne Erlaubnis mitnehmen, das jemand anderem gehört."
+      ],
+      "examples": [
+        "Vor dem Bahnhof hat jemand versucht, mein Fahrrad zu stehlen.",
+        "Aus dem Eingangsbereich wurden immer wieder Pakete geklaut."
+      ]
+    },
+    {
+      "word": "robbery",
+      "translations": [
+        "Raub",
+        "Raubüberfall"
+      ],
+      "senses": [
+        "Eine Straftat, bei der man anderen mit Gewalt oder Drohungen etwas wegnimmt."
+      ],
+      "examples": [
+        "Nach dem Raubüberfall schloss die Bank für den Rest des Tages.",
+        "Die Polizei ermittelt wegen eines Raubüberfalls auf die Tankstelle."
+      ]
+    },
+    {
+      "word": "rob",
+      "translations": [
+        "ausrauben",
+        "überfallen",
+        "berauben"
+      ],
+      "senses": [
+        "Einem Menschen oder einem Geschäft durch Gewalt oder Drohungen Geld oder andere Dinge wegnehmen."
+      ],
+      "examples": [
+        "Letzte Nacht versuchte ein Mann, den Laden an der Ecke auszurauben.",
+        "Dieselbe Bande überfiel in jenem Sommer zwei Banken."
+      ]
+    },
+    {
+      "word": "burglar",
+      "translations": [
+        "Einbrecher",
+        "Einbrecherin"
+      ],
+      "senses": [
+        "Jemand, der unerlaubt in ein Gebäude eindringt, um etwas zu stehlen."
+      ],
+      "examples": [
+        "Ein Einbrecher drang in unser Haus ein, als wir weg waren.",
+        "Der Einbrecher hinterließ schlammige Fußspuren im Flur."
+      ]
+    },
+    {
+      "word": "burglary",
+      "translations": [
+        "Einbruch",
+        "Einbruchdiebstahl"
+      ],
+      "senses": [
+        "Eine Straftat, bei der man unerlaubt in ein Gebäude eindringt, meist um zu stehlen."
+      ],
+      "examples": [
+        "Wir meldeten einen Einbruch im Haus unseres Nachbarn.",
+        "Nach dem Einbruch ließ die Familie die Schlösser austauschen."
+      ]
+    },
+    {
+      "word": "shoplifting",
+      "translations": [
+        "Ladendiebstahl"
+      ],
+      "senses": [
+        "Waren aus einem Geschäft mitnehmen, ohne zu bezahlen."
+      ],
+      "examples": [
+        "Zwei Jugendliche wurden wegen des Verdachts auf Ladendiebstahl angehalten.",
+        "Der Supermarkt meldete, dass mehr gestohlen wurde als zuvor."
+      ]
+    },
+    {
+      "word": "apprehend",
+      "translations": [
+        "festnehmen",
+        "fassen"
+      ],
+      "senses": [
+        "Jemanden fassen, der vermutlich gegen das Gesetz verstoßen hat."
+      ],
+      "examples": [
+        "Die Polizei hoffte, den Verdächtigen vor Einbruch der Dunkelheit zu fassen.",
+        "Die Beamten nahmen den Mann vor seinem Haus fest."
+      ]
+    },
+    {
+      "word": "tip-off",
+      "translations": [
+        "Hinweis",
+        "vertraulicher Tipp"
+      ],
+      "senses": [
+        "Eine vertraulich weitergegebene Information, mit der die Polizei oder jemand anderes etwas anfangen kann."
+      ],
+      "examples": [
+        "Nach einem anonymen Hinweis durchsuchte die Polizei das Lagerhaus.",
+        "Ein Hinweis führte die Beamten zu dem verschwundenen Gemälde."
+      ]
+    },
+    {
+      "word": "cross-examine",
+      "translations": [
+        "ins Kreuzverhör nehmen",
+        "im Kreuzverhör befragen"
+      ],
+      "senses": [
+        "Vor Gericht einen Zeugen befragen, den die Gegenseite aufgerufen hat."
+      ],
+      "examples": [
+        "Die Verteidigung wartete bis Dienstag, um den Zeugen ins Kreuzverhör zu nehmen.",
+        "Die Anwältin befragte den Beamten im Kreuzverhör zu seinen Notizen."
+      ]
+    },
+    {
+      "word": "proof",
+      "translations": [
+        "Beweis",
+        "Nachweis"
+      ],
+      "senses": [
+        "Tatsachen oder Informationen, die zeigen, dass etwas wahr ist."
+      ],
+      "examples": [
+        "Die Polizei fand keinen Beweis dafür, dass sie beteiligt war.",
+        "Der Anwalt bat um einen Zahlungsnachweis."
+      ]
+    },
+    {
+      "word": "unlawful",
+      "translations": [
+        "rechtswidrig",
+        "gesetzwidrig",
+        "unrechtmäßig"
+      ],
+      "senses": [
+        "Gegen das Gesetz verstoßend."
+      ],
+      "examples": [
+        "Das Gericht entschied, dass die Durchsuchung rechtswidrig war.",
+        "Laut Gericht wurden sie rechtswidrig festgehalten."
+      ]
+    },
+    {
+      "word": "wrongfully",
+      "translations": [
+        "zu Unrecht",
+        "unrechtmäßig"
+      ],
+      "senses": [
+        "Auf ungerechte Weise oder unter Verstoß gegen das Gesetz."
+      ],
+      "examples": [
+        "Sie wurde zu Unrecht verurteilt und später entlastet.",
+        "Das Gericht stellte fest, dass er unrechtmäßig festgehalten worden war."
+      ]
+    },
+    {
+      "word": "courtroom",
+      "translations": [
+        "Gerichtssaal"
+      ],
+      "senses": [
+        "Ein Raum, in dem ein Richter Fälle verhandelt."
+      ],
+      "examples": [
+        "Bevor wir den Gerichtssaal betraten, schalteten wir unsere Handys aus.",
+        "Als die Richterin zurückkam, wurde es im Gerichtssaal still."
+      ]
+    },
+    {
+      "word": "magistrate",
+      "translations": [
+        "Friedensrichter",
+        "Friedensrichterin"
+      ],
+      "senses": [
+        "Ein Richter, der sich meist mit weniger schwerwiegenden Fällen befasst."
+      ],
+      "examples": [
+        "Eine Friedensrichterin verhandelte den Fall am Montagmorgen.",
+        "Der Friedensrichter fragte, warum sie den Gerichtstermin verpasst hatte."
+      ]
+    },
+    {
+      "word": "punishable",
+      "translations": [
+        "strafbar",
+        "mit Strafe bedroht"
+      ],
+      "senses": [
+        "So, dass ein Gesetz oder eine Vorschrift eine Strafe dafür vorsieht."
+      ],
+      "examples": [
+        "Der Verstoß kann mit einer Geldstrafe geahndet werden.",
+        "Auf dem Schild stand, dass die Beschädigung des Denkmals strafbar ist."
+      ]
+    },
+    {
+      "word": "prison",
+      "translations": [
+        "Gefängnis",
+        "Haftanstalt"
+      ],
+      "senses": [
+        "Ein Ort, an dem Menschen zur Strafe oder bis zu ihrem Prozess festgehalten werden."
+      ],
+      "examples": [
+        "Er saß wegen Raubes drei Jahre im Gefängnis.",
+        "Samstags dürfen Familienangehörige die Gefangenen besuchen."
+      ]
+    },
+    {
+      "word": "jail term",
+      "translations": [
+        "Gefängnisstrafe",
+        "Haftstrafe"
+      ],
+      "senses": [
+        "Ein Zeitraum, den jemand nach einem Gerichtsurteil im Gefängnis verbringen muss."
+      ],
+      "examples": [
+        "Die Richterin verhängte eine Haftstrafe von sechs Monaten.",
+        "Ihre Haftstrafe endete kurz vor Weihnachten."
+      ]
+    },
+    {
+      "word": "ruling",
+      "translations": [
+        "Gerichtsentscheidung",
+        "Urteil",
+        "Beschluss"
+      ],
+      "senses": [
+        "Eine offizielle Entscheidung eines Richters oder Gerichts."
+      ],
+      "examples": [
+        "Dank der Gerichtsentscheidung durfte die Familie ihr Zuhause behalten.",
+        "Beide Anwälte waren bei der Verkündung im Gericht."
+      ]
+    },
+    {
+      "word": "lawyer",
+      "translations": [
+        "Anwalt",
+        "Anwältin",
+        "Jurist"
+      ],
+      "senses": [
+        "Jemand mit juristischer Ausbildung, der Menschen rechtlich berät oder vor Gericht vertritt."
+      ],
+      "examples": [
+        "Ich sprach mit einem Anwalt, bevor ich die Aussage unterschrieb.",
+        "Ihre Anwältin wollte die Aufnahmen der Überwachungskamera sehen."
+      ]
+    },
+    {
+      "word": "victim",
+      "translations": [
+        "Opfer",
+        "Geschädigter",
+        "Geschädigte"
+      ],
+      "senses": [
+        "Jemand, der durch eine Straftat zu Schaden kommt."
+      ],
+      "examples": [
+        "Das Opfer schilderte, was vor dem Bahnhof passiert war.",
+        "Die Hilfsorganisation unterstützt Opfer häuslicher Gewalt."
+      ]
+    },
+    {
+      "word": "face charges",
+      "translations": [
+        "angeklagt sein",
+        "sich vor Gericht verantworten müssen"
+      ],
+      "senses": [
+        "Offiziell beschuldigt werden, eine Straftat begangen zu haben."
+      ],
+      "examples": [
+        "Beide Männer sind wegen des Brands im Lagerhaus angeklagt.",
+        "Weil sie eine gestohlene Karte benutzt hat, könnte sie angeklagt werden."
+      ]
+    },
+    {
+      "word": "plead guilty",
+      "translations": [
+        "sich schuldig bekennen"
+      ],
+      "senses": [
+        "Vor Gericht offiziell erklären, dass man die Straftat begangen hat."
+      ],
+      "examples": [
+        "Sein Anwalt sagte, er wolle sich schuldig bekennen.",
+        "Sie entschied sich, sich schon beim ersten Termin schuldig zu bekennen."
+      ]
+    },
+    {
+      "word": "con artist",
+      "translations": [
+        "Betrüger",
+        "Betrügerin",
+        "Schwindler"
+      ],
+      "senses": [
+        "Jemand, der andere täuscht, um Geld oder Wertsachen von ihnen zu bekommen."
+      ],
+      "examples": [
+        "Der Betrüger behauptete, für die Bank zu arbeiten.",
+        "Die Polizei warnte vor einem Betrüger, der Menschen im Rentenalter ansprach."
+      ]
+    },
+    {
+      "word": "identity theft",
+      "translations": [
+        "Identitätsdiebstahl",
+        "Identitätsmissbrauch"
+      ],
+      "senses": [
+        "Unerlaubt fremde persönliche Daten benutzen, um sich als jemand anderes auszugeben."
+      ],
+      "examples": [
+        "Sie meldete Identitätsdiebstahl, nachdem sie Konten auf ihren Namen entdeckt hatte.",
+        "Die Polizei ging der Anzeige wegen Identitätsdiebstahls nach."
+      ]
+    },
+    {
+      "word": "pickpocket",
+      "translations": [
+        "Taschendieb",
+        "Taschendiebin"
+      ],
+      "senses": [
+        "Jemand, der unbemerkt etwas aus der Kleidung oder Tasche anderer stiehlt."
+      ],
+      "examples": [
+        "Ein Taschendieb klaute mein Handy in der Straßenbahn.",
+        "Am Eingang zum Markt fasste die Polizei einen Taschendieb."
+      ]
+    },
+    {
+      "word": "mugging",
+      "translations": [
+        "Raubüberfall auf der Straße"
+      ],
+      "senses": [
+        "Ein Überfall auf jemanden in der Öffentlichkeit, bei dem man ihm etwas stehlen will."
+      ],
+      "examples": [
+        "Nach dem Raubüberfall rief ein Zeuge die Polizei.",
+        "Gestern Abend wurde in der Nähe des Bahnhofs jemand überfallen und ausgeraubt."
+      ]
+    },
+    {
+      "word": "assault",
+      "translations": [
+        "Angriff",
+        "tätlicher Angriff",
+        "Körperverletzung"
+      ],
+      "senses": [
+        "Ein körperlicher Angriff auf eine andere Person."
+      ],
+      "examples": [
+        "Die Polizei ermittelt wegen eines tätlichen Angriffs vor der Kneipe.",
+        "Das Opfer zeigte den Angriff am nächsten Morgen an."
+      ]
+    },
+    {
+      "word": "vandalism",
+      "translations": [
+        "Vandalismus",
+        "Sachbeschädigung"
+      ],
+      "senses": [
+        "Absichtliches Beschädigen von fremdem oder öffentlichem Eigentum."
+      ],
+      "examples": [
+        "Durch Vandalismus waren mehrere Parkbänke nicht mehr benutzbar.",
+        "Das zerstörte Wartehäuschen war der jüngste Fall von Vandalismus."
+      ]
+    },
+    {
+      "word": "trespass",
+      "translations": [
+        "unerlaubt betreten",
+        "unbefugt eindringen"
+      ],
+      "senses": [
+        "Ohne Erlaubnis ein fremdes Grundstück betreten."
+      ],
+      "examples": [
+        "Die Wanderer wollten nicht unerlaubt Privatgelände betreten.",
+        "Er gab zu, den eingezäunten Hof ohne Erlaubnis betreten zu haben."
+      ]
+    },
+    {
+      "word": "kidnapping",
+      "translations": [
+        "Entführung",
+        "Menschenraub"
+      ],
+      "senses": [
+        "Eine Straftat, bei der jemand gegen seinen Willen verschleppt und festgehalten wird."
+      ],
+      "examples": [
+        "Ermittler befragten zwei Personen zu der Entführung.",
+        "Die Entführung wurde noch am selben Abend gemeldet."
+      ]
+    },
+    {
+      "word": "smuggling",
+      "translations": [
+        "Schmuggel"
+      ],
+      "senses": [
+        "Heimliches und unerlaubtes Verbringen von Waren oder Menschen über eine Grenze."
+      ],
+      "examples": [
+        "Der Zoll deckte im Hafen einen Schmugglerring auf.",
+        "Er wurde zum Schmuggel seltener Vögel befragt."
+      ]
+    },
+    {
+      "word": "bribery",
+      "translations": [
+        "Bestechung",
+        "Korruption"
+      ],
+      "senses": [
+        "Jemandem Geld oder Geschenke anbieten, damit er etwas Unredliches tut."
+      ],
+      "examples": [
+        "Der Beamte trat nach Ermittlungen wegen Bestechung zurück.",
+        "Der Auftragnehmer wurde wegen Bestechung angeklagt."
+      ]
+    },
+    {
+      "word": "blackmail",
+      "translations": [
+        "Erpressung"
+      ],
+      "senses": [
+        "Damit drohen, ein Geheimnis zu verraten, wenn jemand nicht zahlt oder nicht tut, was man verlangt."
+      ],
+      "examples": [
+        "Nach einer weiteren Drohnachricht zeigte sie die Erpressung an.",
+        "Die Nachrichten waren im Erpressungsfall von zentraler Bedeutung."
+      ]
+    },
+    {
+      "word": "arson",
+      "translations": [
+        "Brandstiftung"
+      ],
+      "senses": [
+        "Die Straftat, absichtlich etwas in Brand zu setzen, zum Beispiel ein Gebäude oder ein Fahrzeug."
+      ],
+      "examples": [
+        "Die Polizei vermutet Brandstiftung als Ursache für den Lagerhausbrand.",
+        "Nach dem Brand wurde ein Jugendlicher wegen Brandstiftung angeklagt."
+      ]
+    },
+    {
+      "word": "murder",
+      "translations": [
+        "Mord",
+        "vorsätzliche Tötung"
+      ],
+      "senses": [
+        "Eine Straftat, bei der jemand einen anderen Menschen absichtlich tötet."
+      ],
+      "examples": [
+        "Nach zehn Jahren nahmen die Ermittler den Mordfall wieder auf.",
+        "Die Geschworenen befanden ihn des Mordes für schuldig."
+      ]
+    },
+    {
+      "word": "manslaughter",
+      "translations": [
+        "Totschlag",
+        "fahrlässige Tötung"
+      ],
+      "senses": [
+        "Einen Menschen rechtswidrig töten, ohne dass die Tat rechtlich als Mord gilt."
+      ],
+      "examples": [
+        "Nach dem tödlichen Zusammenstoß stand der Fahrer wegen fahrlässiger Tötung vor Gericht.",
+        "Die Geschworenen sprachen ihn wegen Totschlags schuldig."
+      ]
+    },
+    {
+      "word": "misdemeanour",
+      "translations": [
+        "Vergehen",
+        "geringfügige Straftat"
+      ],
+      "senses": [
+        "Ein Gesetzesverstoß, den das Gesetz als weniger schwerwiegend einstuft."
+      ],
+      "examples": [
+        "Der Anwalt erklärte, dass die Anklage ein Vergehen betraf.",
+        "Ein Vergehen stand immer noch in seinem Strafregister."
+      ]
+    },
+    {
+      "word": "offender",
+      "translations": [
+        "Täter",
+        "Täterin",
+        "Straftäter"
+      ],
+      "senses": [
+        "Jemand, der gegen das Gesetz verstoßen hat."
+      ],
+      "examples": [
+        "Der Täter entschuldigte sich vor Gericht beim Ladenbesitzer.",
+        "Der Richter berücksichtigte das Alter des Täters."
+      ]
+    },
+    {
+      "word": "criminal",
+      "translations": [
+        "Verbrecher",
+        "Verbrecherin",
+        "Krimineller"
+      ],
+      "senses": [
+        "Jemand, der eine Straftat begangen hat."
+      ],
+      "examples": [
+        "Mit dem Foto konnte die Polizei den Täter identifizieren.",
+        "Die Bande warb Kriminelle an, die Erfahrung mit Betrug hatten."
+      ]
+    },
+    {
+      "word": "detective",
+      "translations": [
+        "Ermittler",
+        "Ermittlerin",
+        "Kriminalbeamter"
+      ],
+      "senses": [
+        "Jemand, der beruflich herausfindet, wie eine Straftat passiert ist."
+      ],
+      "examples": [
+        "Die Ermittlerin befragte alle, die das Auto gesehen hatten.",
+        "Heute Morgen klingelten zwei Ermittler bei uns."
+      ]
+    },
+    {
+      "word": "officer",
+      "translations": [
+        "Polizist",
+        "Polizistin",
+        "Polizeibeamter"
+      ],
+      "senses": [
+        "Jemand, der bei der Polizei arbeitet."
+      ],
+      "examples": [
+        "Eine Polizistin notierte meinen Namen und meine Telefonnummer.",
+        "Zwei Beamte überprüften die Überwachungskameras im Laden."
+      ]
+    },
+    {
+      "word": "patrol",
+      "translations": [
+        "Streife",
+        "Patrouille"
+      ],
+      "senses": [
+        "Ein regelmäßiger Rundgang oder eine Fahrt, um zu prüfen, ob in einem Gebiet alles in Ordnung ist.",
+        "Eine Gruppe, die zur Kontrolle eines Gebiets losgeschickt wird."
+      ],
+      "examples": [
+        "Auf ihrer Abendstreife fanden die Beamten das zurückgelassene Fahrrad.",
+        "Eine Polizeistreife hielt vor dem beschädigten Schaufenster."
+      ]
+    },
+    {
+      "word": "mugshot",
+      "translations": [
+        "Polizeifoto",
+        "Festnahmefoto"
+      ],
+      "senses": [
+        "Ein Foto, das die Polizei von jemandem macht, der festgenommen wurde."
+      ],
+      "examples": [
+        "Die Zeitung druckte ein Polizeifoto des Verdächtigen ab.",
+        "Am Dienstag veröffentlichte die Polizei sein Festnahmefoto."
+      ]
+    },
+    {
+      "word": "alibi",
+      "translations": [
+        "Alibi"
+      ],
+      "senses": [
+        "Der Nachweis oder die Behauptung, dass man zur Tatzeit woanders war."
+      ],
+      "examples": [
+        "Der Ermittler überprüfte sein Alibi anhand der Zugfahrzeiten.",
+        "Drei Freunde bestätigten ihr Alibi."
+      ]
+    },
+    {
+      "word": "commit a crime",
+      "translations": [
+        "eine Straftat begehen"
+      ],
+      "senses": [
+        "Etwas tun, das nach dem Gesetz eine Straftat ist."
+      ],
+      "examples": [
+        "Sie bestand darauf, dass sie niemals eine Straftat begehen würde.",
+        "Man kann eine Straftat begehen, ohne jemanden körperlich zu verletzen."
+      ]
+    },
+    {
+      "word": "break into",
+      "translations": [
+        "einbrechen",
+        "gewaltsam eindringen"
+      ],
+      "senses": [
+        "Sich mit Gewalt und ohne Erlaubnis Zugang zu einem Gebäude oder Fahrzeug verschaffen."
+      ],
+      "examples": [
+        "Letzte Nacht hat jemand versucht, in unsere Garage einzubrechen.",
+        "Das ist schon der zweite Versuch, in den Laden einzubrechen."
+      ]
+    },
+    {
+      "word": "turn yourself in",
+      "translations": [
+        "sich der Polizei stellen",
+        "sich stellen"
+      ],
+      "senses": [
+        "Freiwillig zur Polizei gehen, damit sie einen festnehmen kann."
+      ],
+      "examples": [
+        "Wenn nach dir gefahndet wird, kannst du dich stellen.",
+        "Wann hast du beschlossen, dich zu stellen?"
+      ]
+    },
+    {
+      "word": "prosecution",
+      "translations": [
+        "Staatsanwaltschaft",
+        "Anklage",
+        "Strafverfolgung"
+      ],
+      "senses": [
+        "Die Seite eines Strafverfahrens, die vor Gericht versucht, die Straftat nachzuweisen.",
+        "Das Vorgehen der Behörden, um eine Straftat vor Gericht zu verfolgen."
+      ],
+      "examples": [
+        "Die Staatsanwaltschaft rief am Freitag ihren letzten Zeugen auf.",
+        "Die Ermittlungen endeten, ohne dass Anklage erhoben wurde."
+      ]
+    },
+    {
+      "word": "prosecutor",
+      "translations": [
+        "Staatsanwalt",
+        "Staatsanwältin",
+        "Anklagevertreter"
+      ],
+      "senses": [
+        "Jemand, der vor Gericht die Anklage vertritt und versucht, die Straftat nachzuweisen."
+      ],
+      "examples": [
+        "Der Staatsanwalt bat den Zeugen, das Auto zu beschreiben.",
+        "Die Staatsanwältin zeigte den Geschworenen mehrere Fotos."
+      ]
+    },
+    {
+      "word": "defence",
+      "translations": [
+        "Verteidigung"
+      ],
+      "senses": [
+        "Die Personen und Argumente, die vor Gericht für jemanden sprechen, der einer Straftat beschuldigt wird."
+      ],
+      "examples": [
+        "Die Verteidigung bat um mehr Zeit, um die Unterlagen zu prüfen.",
+        "Ihre Anwältin stützte die Verteidigung auf die Kameraaufnahmen."
+      ]
+    },
+    {
+      "word": "the accused",
+      "translations": [
+        "Angeklagter",
+        "Angeklagte"
+      ],
+      "senses": [
+        "Die Person oder Personen, gegen die offiziell Anklage wegen einer Straftat erhoben wurde."
+      ],
+      "examples": [
+        "Die Angeklagte saß während der ganzen Verhandlung neben ihrer Anwältin.",
+        "Die Zeugin sagte, sie sei dem Angeklagten noch nie begegnet."
+      ]
+    },
+    {
+      "word": "juror",
+      "translations": [
+        "Geschworener",
+        "Geschworene"
+      ],
+      "senses": [
+        "Mitglied einer Gruppe, die sich einen Gerichtsfall anhört und über die Tatsachen entscheidet."
+      ],
+      "examples": [
+        "Ein Geschworener wollte das Foto noch einmal sehen.",
+        "Alle Geschworenen hörten vor Gericht dieselbe Aufnahme."
+      ]
+    },
+    {
+      "word": "retrial",
+      "translations": [
+        "neuer Prozess",
+        "erneute Verhandlung"
+      ],
+      "senses": [
+        "Eine neue Verhandlung in einem Fall, den ein Gericht schon einmal verhandelt hat."
+      ],
+      "examples": [
+        "Nachdem es einen schwerwiegenden Fehler festgestellt hatte, ordnete das Gericht einen neuen Prozess an.",
+        "Für den neuen Prozess wurden zwei Zeugen erneut geladen."
+      ]
+    },
+    {
+      "word": "hearing",
+      "translations": [
+        "Anhörung",
+        "Verhandlung",
+        "Gerichtstermin"
+      ],
+      "senses": [
+        "Ein Termin, bei dem ein Gericht Tatsachen und Argumente anhört."
+      ],
+      "examples": [
+        "Die Anhörung dauerte knapp eine Stunde.",
+        "Die Richterin verlegte den Termin auf nächsten Donnerstag."
+      ]
+    },
+    {
+      "word": "testify",
+      "translations": [
+        "aussagen",
+        "als Zeuge aussagen"
+      ],
+      "senses": [
+        "Vor Gericht erzählen, was man über einen Fall weiß."
+      ],
+      "examples": [
+        "Zwei Nachbarn erklärten sich bereit, darüber auszusagen, was sie gesehen hatten.",
+        "Der Beamte wird morgen bei der Anhörung aussagen."
+      ]
+    },
+    {
+      "word": "witness statement",
+      "translations": [
+        "Zeugenaussage"
+      ],
+      "senses": [
+        "Ein schriftlicher Bericht darüber, was ein Zeuge gesehen, gehört oder erfahren hat."
+      ],
+      "examples": [
+        "Sie unterschrieb ihre Zeugenaussage auf der Polizeiwache.",
+        "Der Anwalt las die Zeugenaussage vor Gericht laut vor."
+      ]
+    },
+    {
+      "word": "warrant",
+      "translations": [
+        "Haftbefehl",
+        "Durchsuchungsbeschluss"
+      ],
+      "senses": [
+        "Ein amtliches Dokument, das der Polizei erlaubt, jemanden festzunehmen oder einen Ort zu durchsuchen."
+      ],
+      "examples": [
+        "Die Beamten hatten einen Durchsuchungsbeschluss für die Wohnung.",
+        "Ein Richter erließ einen Haftbefehl gegen ihn."
+      ]
+    },
+    {
+      "word": "bail",
+      "translations": [
+        "Freilassung gegen Kaution",
+        "Kaution"
+      ],
+      "senses": [
+        "Die Erlaubnis, bis zum nächsten Gerichtstermin in Freiheit zu bleiben.",
+        "Geld, das man als Sicherheit dafür hinterlegt, dass man wieder vor Gericht erscheint."
+      ],
+      "examples": [
+        "Sie wurde bis zum nächsten Gerichtstermin gegen Kaution freigelassen.",
+        "Seine Familie brachte genug Geld auf, um die Kaution zu hinterlegen."
+      ]
+    },
+    {
+      "word": "custody",
+      "translations": [
+        "Gewahrsam",
+        "Haft"
+      ],
+      "senses": [
+        "Der Zustand, in dem jemand von der Polizei oder in einem Gefängnis festgehalten wird."
+      ],
+      "examples": [
+        "Der Verdächtige blieb über Nacht in Polizeigewahrsam.",
+        "Nach der Anhörung wurde sie in Gewahrsam genommen."
+      ]
+    },
+    {
+      "word": "plead not guilty",
+      "translations": [
+        "sich für nicht schuldig erklären",
+        "die Anklage bestreiten"
+      ],
+      "senses": [
+        "Vor Gericht offiziell erklären, dass man die Anklage bestreitet."
+      ],
+      "examples": [
+        "Ihr Anwalt sagte, sie werde sich für nicht schuldig erklären.",
+        "Alle drei Männer erklärten sich für nicht schuldig."
+      ]
+    },
+    {
+      "word": "conviction",
+      "translations": [
+        "Verurteilung",
+        "Schuldspruch",
+        "Vorstrafe"
+      ],
+      "senses": [
+        "Eine offizielle Entscheidung, dass jemand einer Straftat schuldig ist."
+      ],
+      "examples": [
+        "Wegen neuer Beweise hob das Gericht ihre Verurteilung auf.",
+        "Er ist bereits wegen Einbruchs vorbestraft."
+      ]
+    },
+    {
+      "word": "exonerate",
+      "translations": [
+        "entlasten",
+        "vom Vorwurf befreien"
+      ],
+      "senses": [
+        "Offiziell nachweisen, dass jemand unschuldig ist oder zu Unrecht beschuldigt wurde."
+      ],
+      "examples": [
+        "Die Anwältin hoffte, die Aufnahmen würden ihren Mandanten entlasten.",
+        "Neue Beweise entlasteten einen Mann, der wegen Raubes in Haft saß."
+      ]
+    },
+    {
+      "word": "acquittal",
+      "translations": [
+        "Freispruch"
+      ],
+      "senses": [
+        "Eine Gerichtsentscheidung, nach der jemand im Sinne der Anklage nicht schuldig ist."
+      ],
+      "examples": [
+        "Sein Freispruch beendete für die Familie eine monatelange Zeit der Ungewissheit.",
+        "Die Richterin verkündete den Freispruch kurz nach zwölf Uhr."
+      ]
+    },
+    {
+      "word": "overturn",
+      "translations": [
+        "aufheben",
+        "eine Entscheidung revidieren"
+      ],
+      "senses": [
+        "Eine Entscheidung eines Gerichts oder einer Behörde offiziell rückgängig machen."
+      ],
+      "examples": [
+        "Ihre Anwälte baten das Gericht, die Entscheidung aufzuheben.",
+        "Das Berufungsgericht hob seine Verurteilung letztes Jahr auf."
+      ]
+    },
+    {
+      "word": "uphold",
+      "translations": [
+        "bestätigen",
+        "aufrechterhalten"
+      ],
+      "senses": [
+        "Entscheiden, dass eine frühere amtliche Entscheidung weiter gilt."
+      ],
+      "examples": [
+        "Das höhere Gericht bestätigte die Entscheidung.",
+        "Das Gericht wird das Kontaktverbot gegenüber dem Zeugen aufrechterhalten."
+      ]
+    },
+    {
+      "word": "drop the charges",
+      "translations": [
+        "die Anklage fallen lassen",
+        "die Anklage zurückziehen"
+      ],
+      "senses": [
+        "Die offiziellen Vorwürfe gegen jemanden nicht weiterverfolgen."
+      ],
+      "examples": [
+        "Nach der Sichtung der Aufnahmen erklärte sich die Staatsanwaltschaft bereit, die Anklage fallen zu lassen.",
+        "Ihr Anwalt forderte, die Anklage sofort fallen zu lassen."
+      ]
+    },
+    {
+      "word": "sue",
+      "translations": [
+        "verklagen",
+        "Klage erheben"
+      ],
+      "senses": [
+        "Gegen jemanden vor Gericht ziehen, meist um Schadenersatz zu verlangen."
+      ],
+      "examples": [
+        "Sie will ihren Vermieter wegen der unsicheren Treppe verklagen.",
+        "Die Radfahrerin verklagte den Autofahrer auf Ersatz der Behandlungskosten."
+      ]
+    },
+    {
+      "word": "legal dispute",
+      "translations": [
+        "Rechtsstreit"
+      ],
+      "senses": [
+        "Eine Auseinandersetzung über Rechte oder Pflichten, die vor Gericht kommen kann."
+      ],
+      "examples": [
+        "Wegen eines Rechtsstreits verzögerte sich der Hausverkauf.",
+        "Die Nachbarn legten ihren Rechtsstreit ohne Gerichtsverhandlung bei."
+      ]
+    },
+    {
+      "word": "lawful",
+      "translations": [
+        "rechtmäßig",
+        "gesetzlich zulässig"
+      ],
+      "senses": [
+        "Nach dem Gesetz erlaubt."
+      ],
+      "examples": [
+        "Er argumentierte, die Durchsuchung sei rechtmäßig gewesen.",
+        "Der Eigentümer hatte einen rechtmäßigen Grund, den Zutritt zu verweigern."
+      ]
+    },
+    {
+      "word": "illegal",
+      "translations": [
+        "illegal",
+        "gesetzeswidrig",
+        "unerlaubt"
+      ],
+      "senses": [
+        "Vom Gesetz verboten."
+      ],
+      "examples": [
+        "Die Beamten beschlagnahmten illegale Kopien der Software.",
+        "Die Stadtverwaltung untersucht die illegale Müllentsorgung am Fluss."
+      ]
+    },
+    {
+      "word": "summon",
+      "translations": [
+        "vorladen",
+        "vor Gericht laden"
+      ],
+      "senses": [
+        "Jemanden offiziell auffordern, vor Gericht zu erscheinen."
+      ],
+      "examples": [
+        "Der Richter beschloss, einen zweiten Zeugen vorzuladen.",
+        "Beide Fahrer wurden für Juni vor Gericht geladen."
+      ]
+    },
+    {
+      "word": "serve a sentence",
+      "translations": [
+        "eine Strafe verbüßen",
+        "eine Strafe absitzen"
+      ],
+      "senses": [
+        "Eine vom Gericht angeordnete Strafe für die festgesetzte Zeit verbüßen."
+      ],
+      "examples": [
+        "Er kehrte nach Großbritannien zurück, um dort eine Strafe zu verbüßen.",
+        "Sie muss eine dreimonatige Strafe verbüßen."
+      ]
+    },
+    {
+      "word": "forgery",
+      "translations": [
+        "Fälschung",
+        "Urkundenfälschung"
+      ],
+      "senses": [
+        "Das Herstellen einer unechten Kopie, Unterschrift oder Urkunde, um jemanden zu täuschen.",
+        "Eine unechte Kopie, die echt aussehen soll."
+      ],
+      "examples": [
+        "Nach Ermittlungen der Bank wurde er wegen Fälschung angeklagt.",
+        "Die Sachverständigen waren sich einig, dass das Testament eine Fälschung war."
+      ]
+    },
+    {
+      "word": "counterfeit",
+      "translations": [
+        "gefälscht",
+        "falsch",
+        "unecht"
+      ],
+      "senses": [
+        "So hergestellt, dass man es mit dem echten Gegenstand verwechseln kann."
+      ],
+      "examples": [
+        "Die Kassiererin bemerkte einen falschen Geldschein in der Kasse.",
+        "Die Polizei beschlagnahmte auf dem Markt Hunderte gefälschte Uhren."
+      ]
+    },
+    {
+      "word": "extortion",
+      "translations": [
+        "Erpressung"
+      ],
+      "senses": [
+        "Jemanden durch Drohungen oder Gewalt dazu bringen, Geld oder andere Dinge herauszugeben."
+      ],
+      "examples": [
+        "Der Ladenbesitzer zeigte die Erpressung bei der Polizei an.",
+        "Zwei Mitglieder der Bande kamen wegen Erpressung ins Gefängnis."
+      ]
+    },
+    {
+      "word": "harassment",
+      "translations": [
+        "Belästigung",
+        "Schikane"
+      ],
+      "senses": [
+        "Wiederholtes unerwünschtes Verhalten, das jemanden belastet oder verängstigt."
+      ],
+      "examples": [
+        "Sie bewahrte die Nachrichten als Beweis für die Belästigung auf.",
+        "Die Polizei ging einer Anzeige wegen Belästigung durch einen Nachbarn nach."
+      ]
+    },
+    {
+      "word": "stalk",
+      "translations": [
+        "jemanden stalken",
+        "jemandem nachstellen"
+      ],
+      "senses": [
+        "Jemanden wiederholt verfolgen oder beobachten und ihm damit Angst machen."
+      ],
+      "examples": [
+        "Sie sagte der Polizei, ihr Ex habe angefangen, ihr nachzustellen.",
+        "Er wurde verurteilt, weil er seiner früheren Kollegin nachgestellt hatte."
+      ]
+    },
+    {
+      "word": "threaten",
+      "translations": [
+        "drohen",
+        "bedrohen"
+      ],
+      "senses": [
+        "Jemandem ankündigen, dass man ihm schaden oder etwas gegen ihn unternehmen könnte."
+      ],
+      "examples": [
+        "Hat dich vor der Anhörung jemand bedroht?",
+        "Der Anrufer drohte damit, den Laden zu beschädigen."
+      ]
+    },
+    {
+      "word": "raid",
+      "translations": [
+        "Razzia",
+        "Durchsuchungsaktion"
+      ],
+      "senses": [
+        "Ein überraschender Polizeieinsatz, um einen Ort zu durchsuchen oder jemanden festzunehmen."
+      ],
+      "examples": [
+        "Bei der Razzia fand die Polizei gestohlene Gemälde.",
+        "Die Razzia fand am frühen Freitagmorgen statt."
+      ]
+    },
+    {
+      "word": "seize",
+      "translations": [
+        "beschlagnahmen",
+        "sicherstellen"
+      ],
+      "senses": [
+        "Etwas mit amtlicher oder gesetzlicher Befugnis in Besitz nehmen."
+      ],
+      "examples": [
+        "Die Beamten stellten mehrere Handys in der Wohnung sicher.",
+        "Das Gericht erlaubte der Polizei, die Dokumente zu beschlagnahmen."
+      ]
+    },
+    {
+      "word": "confiscate",
+      "translations": [
+        "einziehen",
+        "konfiszieren"
+      ],
+      "senses": [
+        "Etwas offiziell wegnehmen, weil jemand gegen ein Gesetz oder eine Regel verstoßen hat."
+      ],
+      "examples": [
+        "Die Beamten konfiszierten die gefälschten Waren.",
+        "Das Gericht ordnete an, das beschlagnahmte Bargeld einzuziehen."
+      ]
+    },
+    {
+      "word": "handcuffs",
+      "translations": [
+        "Handschellen"
+      ],
+      "senses": [
+        "Zwei verbundene Metallringe, die um die Handgelenke geschlossen werden."
+      ],
+      "examples": [
+        "Der Verdächtige kam in Handschellen zum Gericht.",
+        "Vor der Befragung nahm ihm ein Beamter die Handschellen ab."
+      ]
+    },
+    {
+      "word": "prison cell",
+      "translations": [
+        "Gefängniszelle",
+        "Zelle"
+      ],
+      "senses": [
+        "Ein Raum im Gefängnis, in dem ein oder mehrere Gefangene festgehalten werden."
+      ],
+      "examples": [
+        "In der Gefängniszelle standen zwei Betten und ein Waschbecken.",
+        "Er teilte sich die Zelle mit einem anderen Gefangenen."
+      ]
+    },
+    {
+      "word": "parole",
+      "translations": [
+        "vorzeitige Entlassung auf Bewährung"
+      ],
+      "senses": [
+        "Die Erlaubnis, früher aus der Haft zu kommen, wenn man sich an bestimmte Auflagen hält."
+      ],
+      "examples": [
+        "Nach sechs Jahren Haft beantragte er die vorzeitige Entlassung auf Bewährung.",
+        "Sie wurde im September vorzeitig auf Bewährung entlassen."
+      ]
+    },
+    {
+      "word": "suspended sentence",
+      "translations": [
+        "Bewährungsstrafe",
+        "zur Bewährung ausgesetzte Freiheitsstrafe"
+      ],
+      "senses": [
+        "Eine Gefängnisstrafe, die man nur antreten muss, wenn man gegen bestimmte Auflagen verstößt."
+      ],
+      "examples": [
+        "Der Richter verhängte für die Tat eine Bewährungsstrafe.",
+        "Sie bekam eine Bewährungsstrafe und musste Entschädigung zahlen."
+      ]
+    },
+    {
+      "word": "inmate",
+      "translations": [
+        "Gefangener",
+        "Gefangene",
+        "Häftling"
+      ],
+      "senses": [
+        "Jemand, der im Gefängnis festgehalten wird."
+      ],
+      "examples": [
+        "Ein Häftling schrieb an das Gericht und bat um eine Überprüfung.",
+        "Mehrere Gefangene nahmen an einem Lese- und Schreibkurs teil."
+      ]
+    },
+    {
+      "word": "jail",
+      "translations": [
+        "Gefängnis",
+        "Haft"
+      ],
+      "senses": [
+        "Ein Ort, an dem Menschen aufgrund eines Gesetzes festgehalten werden, oft für kurze Zeit."
+      ],
+      "examples": [
+        "Vor der Anhörung verbrachte er zwei Nächte in Haft.",
+        "Die Richterin warnte ihn, dass ihm bei einem weiteren Verstoß Haft drohe."
+      ]
+    },
+    {
+      "word": "accuse",
+      "translations": [
+        "beschuldigen",
+        "vorwerfen"
+      ],
+      "senses": [
+        "Behaupten, dass jemand etwas Falsches oder Unerlaubtes getan hat."
+      ],
+      "examples": [
+        "Die Polizei warf ihm vor, gefälschte Eintrittskarten verkauft zu haben.",
+        "Der Ladenbesitzer wollte niemanden ohne Beweise beschuldigen."
+      ]
+    },
+    {
+      "word": "solitary confinement",
+      "translations": [
+        "Einzelhaft",
+        "Isolationshaft"
+      ],
+      "senses": [
+        "Einen Gefangenen allein und getrennt von anderen Gefangenen festhalten."
+      ],
+      "examples": [
+        "Der Häftling war eine Woche in Einzelhaft.",
+        "Der Bericht kritisierte, dass in dem Gefängnis Einzelhaft eingesetzt wurde."
+      ]
+    },
+    {
+      "word": "life sentence",
+      "translations": [
+        "lebenslange Freiheitsstrafe",
+        "lebenslange Haft"
+      ],
+      "senses": [
+        "Eine Gefängnisstrafe, die bis zum Lebensende dauern kann."
+      ],
+      "examples": [
+        "Der Richter verhängte wegen Mordes eine lebenslange Freiheitsstrafe.",
+        "Er verbüßt eine lebenslange Strafe in einem Hochsicherheitsgefängnis."
+      ]
+    },
+    {
+      "word": "community service",
+      "translations": [
+        "gemeinnützige Arbeit",
+        "Sozialstunden"
+      ],
+      "senses": [
+        "Unbezahlte Arbeit für die Allgemeinheit, die ein Gericht als Strafe anordnet."
+      ],
+      "examples": [
+        "Das Gericht verpflichtete ihn zu gemeinnütziger Arbeit.",
+        "Sie leistete ihre Sozialstunden in einem gemeinnützigen Secondhandladen ab."
+      ]
+    },
+    {
+      "word": "restraining order",
+      "translations": [
+        "Kontaktverbot",
+        "gerichtliches Näherungsverbot"
+      ],
+      "senses": [
+        "Eine gerichtliche Anordnung, die jemandem verbietet, eine andere Person zu kontaktieren oder sich ihr zu nähern."
+      ],
+      "examples": [
+        "Nach wiederholten Drohungen beantragte sie ein Kontaktverbot.",
+        "Er wurde festgenommen, weil er gegen das Kontaktverbot verstoßen hatte."
+      ]
+    },
+    {
+      "word": "legal aid",
+      "translations": [
+        "staatliche Rechtshilfe",
+        "Prozesskostenhilfe"
+      ],
+      "senses": [
+        "Staatliche Hilfe für Menschen, die sich Beratung oder ein Gerichtsverfahren sonst nicht leisten können."
+      ],
+      "examples": [
+        "Die Beraterin half ihr, staatliche Rechtshilfe zu beantragen.",
+        "Ohne staatliche Rechtshilfe hätte er sich keinen Anwalt leisten können."
+      ]
+    },
+    {
+      "word": "civil liberties",
+      "translations": [
+        "bürgerliche Freiheiten",
+        "bürgerliche Freiheitsrechte"
+      ],
+      "senses": [
+        "Grundlegende Freiheiten, die Menschen vor unberechtigten Eingriffen des Staates schützen."
+      ],
+      "examples": [
+        "Die Anwälte sagten, das Verbot gefährde die bürgerlichen Freiheiten.",
+        "Die Gruppe zog vor Gericht, um die bürgerlichen Freiheiten zu verteidigen."
+      ]
+    },
+    {
+      "word": "self-defence",
+      "translations": [
+        "Notwehr",
+        "Selbstverteidigung"
+      ],
+      "senses": [
+        "Sich schützen, wenn jemand angreift oder ein Angriff unmittelbar bevorsteht."
+      ],
+      "examples": [
+        "Sie sagte vor Gericht, sie habe in Notwehr gehandelt.",
+        "Die Geschworenen akzeptierten, dass er sich auf Notwehr berief."
+      ]
+    },
+    {
+      "word": "pay a fine",
+      "translations": [
+        "eine Geldstrafe zahlen",
+        "ein Bußgeld zahlen"
+      ],
+      "senses": [
+        "Für einen Verstoß gegen ein Gesetz oder eine Regel Geld als Strafe zahlen."
+      ],
+      "examples": [
+        "Er musste eine Geldstrafe zahlen, weil er ohne Versicherung gefahren war.",
+        "Der Ladenbesitzer erklärte sich bereit, ein Bußgeld zu zahlen."
+      ]
+    },
+    {
+      "word": "report a crime",
+      "translations": [
+        "eine Straftat melden",
+        "Anzeige erstatten"
+      ],
+      "senses": [
+        "Der Polizei mitteilen, dass eine Straftat passiert ist."
+      ],
+      "examples": [
+        "Ich möchte eine Straftat melden, die gestern passiert ist.",
+        "Sie ging zur Polizeiwache, um Anzeige zu erstatten."
+      ]
+    }
+  ]
+}

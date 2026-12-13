@@ -1,0 +1,1382 @@
+{
+  "pack": "topic-nature",
+  "lang": "de",
+  "title": "Natur und Wetter",
+  "description": "Wetter, Jahreszeiten, Tiere und Umwelt",
+  "words": [
+    {
+      "word": "forecast",
+      "translations": [
+        "Wettervorhersage",
+        "Wetterprognose"
+      ],
+      "senses": [
+        "Eine Vorhersage darüber, wie das Wetter voraussichtlich wird."
+      ],
+      "examples": [
+        "Hast du die Wettervorhersage für Samstag gesehen?",
+        "Laut Wetterbericht soll der Wind bis zum Mittag nachlassen."
+      ]
+    },
+    {
+      "word": "shower",
+      "translations": [
+        "Regenschauer",
+        "Schauer"
+      ],
+      "senses": [
+        "Ein kurzer Regen, der oft plötzlich einsetzt."
+      ],
+      "examples": [
+        "Wir haben unter einem Baum gewartet, bis der Schauer vorbei war.",
+        "An der Küste kann es ein paar Schauer geben."
+      ]
+    },
+    {
+      "word": "thunderstorm",
+      "translations": [
+        "Gewitter"
+      ],
+      "senses": [
+        "Ein Unwetter mit Blitz und Donner, oft auch mit starkem Regen."
+      ],
+      "examples": [
+        "Das Gewitter hat das ganze Haus geweckt.",
+        "Vor dem Gewitter zogen dunkle Wolken auf."
+      ]
+    },
+    {
+      "word": "breeze",
+      "translations": [
+        "leichter Wind",
+        "Brise"
+      ],
+      "senses": [
+        "Ein leichter Wind, der meistens angenehm ist."
+      ],
+      "examples": [
+        "Durch das offene Fenster wehte eine kühle Brise herein.",
+        "Im leichten Wind trocknete die Wäsche schnell."
+      ]
+    },
+    {
+      "word": "frost",
+      "translations": [
+        "Reif",
+        "Frost"
+      ],
+      "senses": [
+        "Eine dünne weiße Eisschicht auf Oberflächen nach einer kalten Nacht.",
+        "So niedrige Temperaturen, dass Wasser draußen gefriert."
+      ],
+      "examples": [
+        "Heute Morgen war die Windschutzscheibe mit Reif bedeckt.",
+        "Beim ersten Frost sind die Tomaten erfroren."
+      ]
+    },
+    {
+      "word": "drought",
+      "translations": [
+        "Dürre",
+        "Trockenheit"
+      ],
+      "senses": [
+        "Eine längere Zeit, in der es für den normalen Bedarf zu wenig regnet."
+      ],
+      "examples": [
+        "Der Dorfteich ist während der Dürre ausgetrocknet.",
+        "Junge Bäume haben die Dürre im Sommer nur schwer überstanden."
+      ]
+    },
+    {
+      "word": "chilly",
+      "translations": [
+        "kühl",
+        "frisch"
+      ],
+      "senses": [
+        "So kühl, dass man schon etwas friert."
+      ],
+      "examples": [
+        "Nach Sonnenuntergang wird es am See kühl.",
+        "Nimm einen Pulli mit, falls es morgens frisch ist."
+      ]
+    },
+    {
+      "word": "humid",
+      "translations": [
+        "feucht",
+        "mit hoher Luftfeuchtigkeit"
+      ],
+      "senses": [
+        "Viel Feuchtigkeit in der Luft enthalten."
+      ],
+      "examples": [
+        "Nach dem Gewitter fühlte sich die Luft feucht an.",
+        "Bei hoher Luftfeuchtigkeit brauchen selbst Handtücher ewig zum Trocknen."
+      ]
+    },
+    {
+      "word": "overcast",
+      "translations": [
+        "bewölkt",
+        "bedeckt"
+      ],
+      "senses": [
+        "So, dass Wolken den ganzen Himmel bedecken."
+      ],
+      "examples": [
+        "Es blieb den ganzen Tag bedeckt, aber es hat nicht geregnet.",
+        "Bei unserem Spaziergang hat sich der Himmel zugezogen."
+      ]
+    },
+    {
+      "word": "foggy",
+      "translations": [
+        "neblig"
+      ],
+      "senses": [
+        "Mit dichtem Nebel in der Luft, durch den man schlecht sehen kann."
+      ],
+      "examples": [
+        "Es war zu neblig, um das andere Flussufer zu sehen.",
+        "Vor Sonnenaufgang sind die Straßen hier oft neblig."
+      ]
+    },
+    {
+      "word": "wildlife",
+      "translations": [
+        "Wildtiere",
+        "wild lebende Tiere und Pflanzen"
+      ],
+      "senses": [
+        "Tiere und andere Lebewesen, die in einer Gegend in freier Natur vorkommen."
+      ],
+      "examples": [
+        "Halt deinen Hund bitte von den Wildtieren fern.",
+        "Der Teich zieht selbst mitten in der Stadt Wildtiere an."
+      ]
+    },
+    {
+      "word": "habitat",
+      "translations": [
+        "Lebensraum"
+      ],
+      "senses": [
+        "Die natürliche Umgebung, in der ein Tier oder eine Pflanze lebt."
+      ],
+      "examples": [
+        "Das Feuchtgebiet ist ein wichtiger Lebensraum für seltene Vögel.",
+        "Neue Straßen können den Lebensraum von Wildtieren zerschneiden."
+      ]
+    },
+    {
+      "word": "species",
+      "translations": [
+        "Art",
+        "Spezies"
+      ],
+      "senses": [
+        "Eine Gruppe ähnlicher Lebewesen, die normalerweise miteinander Nachkommen haben können."
+      ],
+      "examples": [
+        "In diesen Wäldern leben drei Fledermausarten.",
+        "Diese Froschart kommt nur auf der Insel vor."
+      ]
+    },
+    {
+      "word": "pollution",
+      "translations": [
+        "Umweltverschmutzung",
+        "Belastung"
+      ],
+      "senses": [
+        "Schädliche Stoffe in der Luft, im Wasser oder im Boden."
+      ],
+      "examples": [
+        "Wegen der Verschmutzung war es in diesem Flussabschnitt zu gefährlich zu schwimmen.",
+        "Die Bäume tragen dazu bei, die Luftverschmutzung an der Straße zu verringern."
+      ]
+    },
+    {
+      "word": "recycle",
+      "translations": [
+        "recyceln",
+        "wiederverwerten",
+        "zur Wiederverwertung geben"
+      ],
+      "senses": [
+        "Gebrauchte Materialien so aufbereiten, dass sie wieder verwendet werden können."
+      ],
+      "examples": [
+        "Bei uns im Dorf gibt es getrennte Sammelbehälter für Altglas.",
+        "Diesen Karton kannst du zum Altpapier geben."
+      ]
+    },
+    {
+      "word": "sunrise",
+      "translations": [
+        "Sonnenaufgang"
+      ],
+      "senses": [
+        "Der Zeitpunkt am Morgen, an dem die Sonne über dem Horizont erscheint."
+      ],
+      "examples": [
+        "Wir haben die Hügelkuppe kurz vor Sonnenaufgang erreicht.",
+        "Bei Sonnenaufgang färbte sich der Schnee auf den Gipfeln rosa."
+      ]
+    },
+    {
+      "word": "sunset",
+      "translations": [
+        "Sonnenuntergang"
+      ],
+      "senses": [
+        "Der Zeitpunkt am Abend, an dem die Sonne hinter dem Horizont verschwindet."
+      ],
+      "examples": [
+        "Bei Sonnenuntergang färbte sich der Himmel leuchtend orange.",
+        "Wir sind bis nach Sonnenuntergang am Strand geblieben."
+      ]
+    },
+    {
+      "word": "puddle",
+      "translations": [
+        "Pfütze"
+      ],
+      "senses": [
+        "Eine kleine, flache Wasseransammlung auf dem Boden."
+      ],
+      "examples": [
+        "Die Kinder sind auf dem Heimweg über Pfützen gesprungen.",
+        "Eine Pfütze am Tor war über Nacht zugefroren."
+      ]
+    },
+    {
+      "word": "snowfall",
+      "translations": [
+        "Schneefall",
+        "Neuschneemenge"
+      ],
+      "senses": [
+        "Wenn Schnee fällt oder wie viel Schnee dabei fällt."
+      ],
+      "examples": [
+        "Der Schneefall letzte Nacht hat alle Gartenwege zugedeckt.",
+        "In den Bergen fiel diesen Winter ungewöhnlich viel Schnee."
+      ]
+    },
+    {
+      "word": "pond",
+      "translations": [
+        "Teich"
+      ],
+      "senses": [
+        "Ein kleines stehendes Gewässer, das von Land umgeben ist."
+      ],
+      "examples": [
+        "Die Frösche haben im Gartenteich gelaicht.",
+        "Im Teich spiegelten sich die Bäume am anderen Ufer."
+      ]
+    },
+    {
+      "word": "tide",
+      "translations": [
+        "Gezeiten",
+        "Flut",
+        "Ebbe"
+      ],
+      "senses": [
+        "Das regelmäßige Steigen und Sinken des Meeresspiegels."
+      ],
+      "examples": [
+        "Wir haben den Strand verlassen, bevor die Flut kam.",
+        "Bei Ebbe kann man zwischen den Felsen Krabben sehen."
+      ]
+    },
+    {
+      "word": "lightning",
+      "translations": [
+        "Blitz"
+      ],
+      "senses": [
+        "Eine helle elektrische Entladung am Himmel bei einem Gewitter."
+      ],
+      "examples": [
+        "Ein Blitz erhellte für einen Moment die Hügel.",
+        "In diese alte Eiche hat letzten Sommer ein Blitz eingeschlagen."
+      ]
+    },
+    {
+      "word": "endangered",
+      "translations": [
+        "vom Aussterben bedroht",
+        "gefährdet"
+      ],
+      "senses": [
+        "In Gefahr sein, ganz zu verschwinden, besonders in freier Natur."
+      ],
+      "examples": [
+        "An diesen Klippen brütet eine vom Aussterben bedrohte Vogelart.",
+        "Im Schutzgebiet dürfen gefährdete Pflanzen nicht gepflückt werden."
+      ]
+    },
+    {
+      "word": "pour down",
+      "translations": [
+        "wie aus Eimern schütten",
+        "in Strömen regnen"
+      ],
+      "senses": [
+        "Sehr stark regnen."
+      ],
+      "examples": [
+        "Mitten beim Picknick fing es an, wie aus Eimern zu schütten.",
+        "Hier kann es selbst an einem Sommernachmittag in Strömen regnen."
+      ]
+    },
+    {
+      "word": "clear up",
+      "translations": [
+        "aufklaren",
+        "sich aufhellen"
+      ],
+      "senses": [
+        "Heller werden, wenn der Regen aufhört oder die Wolken wegziehen."
+      ],
+      "examples": [
+        "Warten wir hier mal ab, ob es aufklart.",
+        "Meinst du, dass es vor Sonnenuntergang noch aufklart?"
+      ]
+    },
+    {
+      "word": "drizzle",
+      "translations": [
+        "Nieselregen",
+        "Sprühregen"
+      ],
+      "senses": [
+        "Leichter Regen aus sehr feinen Tropfen."
+      ],
+      "examples": [
+        "Der Nieselregen hinterließ winzige Tropfen auf meiner Brille.",
+        "Wir sind im Nieselregen weitergelaufen."
+      ]
+    },
+    {
+      "word": "downpour",
+      "translations": [
+        "Platzregen",
+        "Wolkenbruch",
+        "heftiger Regenschauer"
+      ],
+      "senses": [
+        "Ein plötzlich einsetzender, sehr starker Regen."
+      ],
+      "examples": [
+        "Bei einem Platzregen rannten alle los, um sich unterzustellen.",
+        "Nach dem nächtlichen Wolkenbruch standen die Wege unter Wasser."
+      ]
+    },
+    {
+      "word": "thunder",
+      "translations": [
+        "Donner"
+      ],
+      "senses": [
+        "Das laute Geräusch, das man bei einem Gewitter nach einem Blitz hört."
+      ],
+      "examples": [
+        "Der Hund versteckte sich, sobald er den Donner hörte.",
+        "Ein Donnerschlag ließ die Fensterscheiben zittern."
+      ]
+    },
+    {
+      "word": "gust",
+      "translations": [
+        "Windstoß",
+        "Böe"
+      ],
+      "senses": [
+        "Ein plötzliches, kurzes Auffrischen des Winds."
+      ],
+      "examples": [
+        "Ein Windstoß wehte meine Mütze in den Teich.",
+        "Wir hielten das Tor gegen die Böen zu."
+      ]
+    },
+    {
+      "word": "scorching",
+      "translations": [
+        "glühend heiß",
+        "sengend"
+      ],
+      "senses": [
+        "Extrem heiß, besonders in der prallen Sonne."
+      ],
+      "examples": [
+        "An dem glühend heißen Nachmittag blieben wir drinnen.",
+        "Durch die sengende Hitze bekam der Boden Risse."
+      ]
+    },
+    {
+      "word": "muggy",
+      "translations": [
+        "schwül",
+        "drückend"
+      ],
+      "senses": [
+        "Unangenehm warm und feucht, wobei sich die Luft kaum bewegt."
+      ],
+      "examples": [
+        "Kurz vor dem Regen wurde es schwül.",
+        "An dem schwülen Abend halfen selbst die offenen Fenster nichts."
+      ]
+    },
+    {
+      "word": "damp",
+      "translations": [
+        "feucht",
+        "klamm"
+      ],
+      "senses": [
+        "Etwas nass, oft auf unangenehme Weise."
+      ],
+      "examples": [
+        "Nachdem ich durchs Gras gelaufen war, waren meine Socken ganz klamm.",
+        "In feuchten Ecken des Gartens wächst Moos besonders gut."
+      ]
+    },
+    {
+      "word": "hail",
+      "translations": [
+        "Hagel"
+      ],
+      "senses": [
+        "Kleine harte Eiskörner, die vom Himmel fallen."
+      ],
+      "examples": [
+        "Die Hagelkörner prallten vom Dach des Gewächshauses ab.",
+        "Der Hagel hat Dellen in der Motorhaube hinterlassen."
+      ]
+    },
+    {
+      "word": "sleet",
+      "translations": [
+        "Schneeregen",
+        "Regen mit nassem Schnee"
+      ],
+      "senses": [
+        "Regen und teilweise geschmolzener Schnee, die gleichzeitig fallen."
+      ],
+      "examples": [
+        "Bis zum Mittag ging der Regen in Schneeregen über.",
+        "Gegen den Schneeregen haben wir die Kapuzen hochgezogen."
+      ]
+    },
+    {
+      "word": "heatwave",
+      "translations": [
+        "Hitzewelle"
+      ],
+      "senses": [
+        "Mehrere Tage mit ungewöhnlich hohen Temperaturen."
+      ],
+      "examples": [
+        "Während der Hitzewelle war im Park nach Einbruch der Dunkelheit am meisten los.",
+        "Die Hitzewelle hielt bis weit in den September hinein an."
+      ]
+    },
+    {
+      "word": "brighten up",
+      "translations": [
+        "sich aufhellen",
+        "freundlicher werden"
+      ],
+      "senses": [
+        "Nach einer trüben Phase sonniger oder heller werden."
+      ],
+      "examples": [
+        "Über den Feldern begann sich der Himmel aufzuhellen.",
+        "Nach dem Mittagessen soll es etwas freundlicher werden."
+      ]
+    },
+    {
+      "word": "get caught in the rain",
+      "translations": [
+        "in den Regen geraten",
+        "vom Regen überrascht werden"
+      ],
+      "senses": [
+        "Draußen sein, wenn es unerwartet zu regnen beginnt."
+      ],
+      "examples": [
+        "Bist du auf dem Heimweg in den Regen geraten?",
+        "Nimm einen Schirm mit, falls dich der Regen überrascht."
+      ]
+    },
+    {
+      "word": "daylight",
+      "translations": [
+        "Tageslicht",
+        "Helligkeit am Tag"
+      ],
+      "senses": [
+        "Das natürliche Licht, das tagsüber vom Himmel kommt."
+      ],
+      "examples": [
+        "Für einen langen Spaziergang bleibt nicht mehr viel Tageslicht.",
+        "Wir haben gewartet, bis es hell war, bevor wir das Feld überquert haben."
+      ]
+    },
+    {
+      "word": "dawn",
+      "translations": [
+        "Morgendämmerung",
+        "Tagesanbruch"
+      ],
+      "senses": [
+        "Die Zeit am Morgen, in der es langsam hell wird."
+      ],
+      "examples": [
+        "Schon in der Morgendämmerung sangen die Vögel.",
+        "Kurz vor Tagesanbruch lag ein dünner Nebel über den Feldern."
+      ]
+    },
+    {
+      "word": "dusk",
+      "translations": [
+        "Abenddämmerung"
+      ],
+      "senses": [
+        "Die Zeit am Abend, in der nur noch wenig Licht da ist."
+      ],
+      "examples": [
+        "In der Dämmerung kommen Fledermäuse heraus, um Nahrung zu suchen.",
+        "In der Dämmerung war der Weg schwer zu erkennen."
+      ]
+    },
+    {
+      "word": "springtime",
+      "translations": [
+        "Frühling",
+        "Frühjahrszeit"
+      ],
+      "senses": [
+        "Die Jahreszeit, in der der Winter zu Ende geht und neue Pflanzen wachsen."
+      ],
+      "examples": [
+        "Im Frühling sind die Wälder voller Hasenglöckchen.",
+        "Ich mag den Duft des Gartens im Frühling."
+      ]
+    },
+    {
+      "word": "icy",
+      "translations": [
+        "vereist",
+        "eiskalt"
+      ],
+      "senses": [
+        "Mit Eis bedeckt oder extrem kalt."
+      ],
+      "examples": [
+        "Im Schatten waren die Gehwege noch vereist.",
+        "Ein eisiger Wind kam von den Hügeln herunter."
+      ]
+    },
+    {
+      "word": "slippery",
+      "translations": [
+        "rutschig",
+        "glatt"
+      ],
+      "senses": [
+        "So glatt, dass man beim Gehen leicht ausrutscht oder etwas schlecht festhalten kann."
+      ],
+      "examples": [
+        "Im Herbst machen nasse Blätter den Weg rutschig.",
+        "Pass auf den glatten Steinen am Bach auf."
+      ]
+    },
+    {
+      "word": "snowdrift",
+      "translations": [
+        "Schneeverwehung"
+      ],
+      "senses": [
+        "Ein Haufen Schnee, den der Wind zusammengeweht hat."
+      ],
+      "examples": [
+        "Eine Schneeverwehung versperrte das Tor zum Feld.",
+        "Wir mussten uns durch die Schneeverwehung graben, um zum Schuppen zu kommen."
+      ]
+    },
+    {
+      "word": "thaw",
+      "translations": [
+        "auftauen",
+        "tauen"
+      ],
+      "senses": [
+        "Nach dem Gefrieren wärmer und wieder weich oder flüssig werden."
+      ],
+      "examples": [
+        "In der Märzsonne begann der Boden aufzutauen.",
+        "Flache Teiche tauen schneller auf als tiefe Seen."
+      ]
+    },
+    {
+      "word": "sub-zero",
+      "translations": [
+        "unter null",
+        "im Minusbereich"
+      ],
+      "senses": [
+        "Unter null Grad, meist auf der Celsius-Skala."
+      ],
+      "examples": [
+        "Die Vögel überstanden mehrere Nächte mit Minusgraden.",
+        "Bei Minusgraden blieb der Schnee am Boden hart."
+      ]
+    },
+    {
+      "word": "blossom",
+      "translations": [
+        "Blüte",
+        "Baumblüte"
+      ],
+      "senses": [
+        "Eine einzelne Blüte oder alle Blüten an einem Baum oder Strauch."
+      ],
+      "examples": [
+        "Die Kirschbäume an der Straße standen in voller rosa Blüte.",
+        "Um die Apfelblüten schwirrten Bienen."
+      ]
+    },
+    {
+      "word": "bud",
+      "translations": [
+        "Knospe",
+        "Blütenknospe"
+      ],
+      "senses": [
+        "Eine kleine Verdickung an einer Pflanze, aus der ein Blatt oder eine Blüte wächst."
+      ],
+      "examples": [
+        "An den kahlen Zweigen zeigten sich winzige grüne Knospen.",
+        "Nach einem sonnigen Tag öffneten sich die Rosenknospen."
+      ]
+    },
+    {
+      "word": "bloom",
+      "translations": [
+        "blühen",
+        "aufblühen"
+      ],
+      "senses": [
+        "Blüten öffnen oder offene Blüten tragen."
+      ],
+      "examples": [
+        "Die Tulpen blühen normalerweise im April.",
+        "So spät im Jahr blühen nur noch wenige Pflanzen."
+      ]
+    },
+    {
+      "word": "evergreen",
+      "translations": [
+        "immergrün",
+        "ganzjährig grün"
+      ],
+      "senses": [
+        "Das ganze Jahr über grüne Blätter behalten."
+      ],
+      "examples": [
+        "Eine immergrüne Hecke ist auch im Januar noch grün.",
+        "Wir haben immergrüne Sträucher gepflanzt, um den Garten vor Wind zu schützen."
+      ]
+    },
+    {
+      "word": "bare",
+      "translations": [
+        "kahl",
+        "unbewachsen"
+      ],
+      "senses": [
+        "Ohne Blätter, Gras oder eine andere natürliche Bedeckung."
+      ],
+      "examples": [
+        "Bis November sind die meisten Bäume kahl.",
+        "Auf dem kahlen Boden wuchs ein bisschen Unkraut."
+      ]
+    },
+    {
+      "word": "frosty",
+      "translations": [
+        "frostig",
+        "mit Reif bedeckt"
+      ],
+      "senses": [
+        "Sehr kalt, mit Reif auf dem Boden oder anderen Oberflächen."
+      ],
+      "examples": [
+        "Der Morgen war frostig, deshalb trugen wir Handschuhe.",
+        "Der Hund hinterließ Spuren im reifbedeckten Gras."
+      ]
+    },
+    {
+      "word": "breezy",
+      "translations": [
+        "leicht windig",
+        "mit einer frischen Brise"
+      ],
+      "senses": [
+        "Ein bisschen windig, oft auf angenehme Weise."
+      ],
+      "examples": [
+        "Es wehte genug Wind, um einen Drachen steigen zu lassen.",
+        "Oben auf dem Hügel war es sonnig, aber es wehte eine frische Brise."
+      ]
+    },
+    {
+      "word": "shelter",
+      "translations": [
+        "Unterschlupf",
+        "Schutz"
+      ],
+      "senses": [
+        "Ein Ort oder etwas, das vor Wind, Regen oder anderen Gefahren schützt."
+      ],
+      "examples": [
+        "Wir haben in einer Steinhütte Schutz vor dem Regen gesucht.",
+        "Die Hecke bietet kleinen Vögeln im Winter Unterschlupf."
+      ]
+    },
+    {
+      "word": "shade",
+      "translations": [
+        "Schatten"
+      ],
+      "senses": [
+        "Ein kühlerer und dunklerer Ort, an den kein direktes Sonnenlicht kommt."
+      ],
+      "examples": [
+        "Nach dem Essen haben wir unsere Stühle in den Schatten gestellt.",
+        "Diese Pflanzen wachsen im Schatten besser."
+      ]
+    },
+    {
+      "word": "soaked",
+      "translations": [
+        "klatschnass",
+        "durchnässt"
+      ],
+      "senses": [
+        "Völlig nass, weil Wasser überall durchgedrungen ist."
+      ],
+      "examples": [
+        "Nach zehn Minuten im Regen war meine Jacke klatschnass.",
+        "Als wir ankamen, waren wir völlig durchnässt und Wasser tropfte von unseren Ärmeln."
+      ]
+    },
+    {
+      "word": "dry spell",
+      "translations": [
+        "Trockenperiode",
+        "Zeit ohne Regen"
+      ],
+      "senses": [
+        "Mehrere Tage oder Wochen mit wenig oder gar keinem Regen."
+      ],
+      "examples": [
+        "Während der Trockenperiode wurde der Rasen braun.",
+        "Eine kurze trockene Phase gab den Bauern Zeit zum Heumachen."
+      ]
+    },
+    {
+      "word": "drop below freezing",
+      "translations": [
+        "unter null fallen",
+        "unter den Gefrierpunkt sinken"
+      ],
+      "senses": [
+        "Kälter werden als die Temperatur, bei der Wasser gefriert."
+      ],
+      "examples": [
+        "Noch vor Tagesanbruch könnten die Temperaturen unter null fallen.",
+        "Hol die Pflanzentöpfe rein, wenn die Temperatur unter den Gefrierpunkt sinkt."
+      ]
+    },
+    {
+      "word": "mammal",
+      "translations": [
+        "Säugetier"
+      ],
+      "senses": [
+        "Ein Tier, dessen Junge sich von der Milch ihrer Mutter ernähren."
+      ],
+      "examples": [
+        "Ein Delfin ist ein Säugetier, das im Wasser lebt.",
+        "Fledermäuse sind die einzigen Säugetiere, die wirklich fliegen können."
+      ]
+    },
+    {
+      "word": "reptile",
+      "translations": [
+        "Reptil",
+        "Kriechtier"
+      ],
+      "senses": [
+        "Ein Tier mit trockener, schuppiger Haut, zum Beispiel eine Schlange oder Eidechse."
+      ],
+      "examples": [
+        "Wir haben ein kleines Reptil gesehen, das sich auf einem warmen Felsen sonnte.",
+        "Manche Reptilien verbringen den Winter unter der Erde."
+      ]
+    },
+    {
+      "word": "insect",
+      "translations": [
+        "Insekt"
+      ],
+      "senses": [
+        "Ein kleines Tier mit sechs Beinen, zum Beispiel eine Ameise oder eine Biene."
+      ],
+      "examples": [
+        "Ein Insekt landete auf der Blüte und klappte die Flügel zusammen.",
+        "Vögel suchen unter der Baumrinde nach Insekten."
+      ]
+    },
+    {
+      "word": "predator",
+      "translations": [
+        "Raubtier",
+        "Fressfeind"
+      ],
+      "senses": [
+        "Ein Tier, das andere Tiere jagt, um sie zu fressen."
+      ],
+      "examples": [
+        "Der Fuchs ist das wichtigste Raubtier in dieser Gegend.",
+        "Als sich ein Fressfeind näherte, stießen kleine Vögel Warnrufe aus."
+      ]
+    },
+    {
+      "word": "prey",
+      "translations": [
+        "Beute",
+        "Beutetier"
+      ],
+      "senses": [
+        "Tiere, die von anderen Tieren gejagt und gefressen werden."
+      ],
+      "examples": [
+        "Die Eule kann hören, wie sich ihre Beute unter dem Schnee bewegt.",
+        "Kleine Fische sind leichte Beute für Reiher."
+      ]
+    },
+    {
+      "word": "nest",
+      "translations": [
+        "Nest"
+      ],
+      "senses": [
+        "Ein Platz, den ein Vogel oder ein anderes Tier für seine Eier oder Jungen baut."
+      ],
+      "examples": [
+        "Eine Amsel hat in der Hecke ein Nest gebaut.",
+        "Wir beobachteten das Nest aus der Ferne, um die Küken nicht zu stören."
+      ]
+    },
+    {
+      "word": "burrow",
+      "translations": [
+        "Bau",
+        "Erdhöhle"
+      ],
+      "senses": [
+        "Ein Loch oder Gang, den ein Tier gräbt, um darin zu leben."
+      ],
+      "examples": [
+        "Ein Kaninchen verschwand in seinem Bau.",
+        "Rund um den Eingang des Baus lag frische Erde."
+      ]
+    },
+    {
+      "word": "feather",
+      "translations": [
+        "Feder"
+      ],
+      "senses": [
+        "Eines der leichten, flachen Gebilde, die den Körper eines Vogels bedecken."
+      ],
+      "examples": [
+        "Neben dem Teich habe ich eine gestreifte Feder aufgehoben.",
+        "Die Taube plusterte in der Kälte ihr Gefieder auf."
+      ]
+    },
+    {
+      "word": "fur",
+      "translations": [
+        "Fell",
+        "Pelz"
+      ],
+      "senses": [
+        "Die weichen, dichten Haare, die den Körper vieler Tiere bedecken."
+      ],
+      "examples": [
+        "Vor dem Winter bekommt der Fuchs ein dichteres Fell.",
+        "Im Fell des Fischotters hingen Wassertropfen."
+      ]
+    },
+    {
+      "word": "paw",
+      "translations": [
+        "Pfote",
+        "Tatze"
+      ],
+      "senses": [
+        "Der Fuß eines Tiers wie einer Katze oder eines Bären."
+      ],
+      "examples": [
+        "Wir haben Fuchsspuren im Schlamm gesehen.",
+        "Das Eichhörnchen hielt die Nuss zwischen seinen Pfoten."
+      ]
+    },
+    {
+      "word": "claw",
+      "translations": [
+        "Kralle",
+        "Klaue"
+      ],
+      "senses": [
+        "Ein spitzer, gebogener Nagel am Fuß eines Vogels oder eines anderen Tiers."
+      ],
+      "examples": [
+        "Die Eule hielt sich mit ihren Krallen am Ast fest.",
+        "Die Krallen des Dachses hinterließen Spuren in der weichen Erde."
+      ]
+    },
+    {
+      "word": "beak",
+      "translations": [
+        "Schnabel"
+      ],
+      "senses": [
+        "Der harte Teil am Kopf eines Vogels, mit dem er zum Beispiel Nahrung aufnimmt."
+      ],
+      "examples": [
+        "Die Krähe hielt einen Zweig im Schnabel.",
+        "Der Vogel knackte den Samen mit seinem kräftigen Schnabel."
+      ]
+    },
+    {
+      "word": "flock",
+      "translations": [
+        "Schwarm (Vögel)",
+        "Herde (Schafe)"
+      ],
+      "senses": [
+        "Eine Gruppe von Vögeln, die gemeinsam fliegen oder fressen, oder eine Gruppe von Schafen, die zusammen gehalten werden."
+      ],
+      "examples": [
+        "Ein Schwarm Gänse flog niedrig über die Felder.",
+        "Der Schäfer führte seine Herde den Hang hinunter."
+      ]
+    },
+    {
+      "word": "herd",
+      "translations": [
+        "Herde"
+      ],
+      "senses": [
+        "Eine Gruppe großer Tiere, die zusammenleben oder sich zusammen fortbewegen."
+      ],
+      "examples": [
+        "Im Morgengrauen zog eine Herde Hirsche über die Lichtung.",
+        "Die ganze Herde rannte zum Wasser."
+      ]
+    },
+    {
+      "word": "swarm",
+      "translations": [
+        "Schwarm"
+      ],
+      "senses": [
+        "Eine große Gruppe von Insekten, die sich gemeinsam fortbewegt."
+      ],
+      "examples": [
+        "Ein Bienenschwarm ließ sich auf dem Apfelbaum nieder.",
+        "Bei Sonnenuntergang tauchten ganze Mückenschwärme auf."
+      ]
+    },
+    {
+      "word": "hatch",
+      "translations": [
+        "schlüpfen",
+        "aus dem Ei kommen"
+      ],
+      "senses": [
+        "Aus einem Ei kommen oder sich öffnen, damit ein Jungtier herauskommt."
+      ],
+      "examples": [
+        "Die Meeresschildkröten schlüpfen nachts am Strand.",
+        "Bis Ende Mai sollten die Jungen aus den Eiern schlüpfen."
+      ]
+    },
+    {
+      "word": "hibernate",
+      "translations": [
+        "Winterschlaf halten",
+        "in den Winterschlaf fallen"
+      ],
+      "senses": [
+        "Die kalten Monate schlafend oder fast völlig inaktiv verbringen."
+      ],
+      "examples": [
+        "Einige Fledermäuse halten in Höhlen Winterschlaf.",
+        "Igel halten oft unter Laubhaufen Winterschlaf."
+      ]
+    },
+    {
+      "word": "migrate",
+      "translations": [
+        "wandern",
+        "ziehen",
+        "in andere Gebiete ziehen"
+      ],
+      "senses": [
+        "Zu bestimmten Jahreszeiten in eine andere Gegend ziehen."
+      ],
+      "examples": [
+        "Viele Schwalben ziehen im Herbst nach Süden.",
+        "Diese Fische wandern flussaufwärts, um zu laichen."
+      ]
+    },
+    {
+      "word": "nocturnal",
+      "translations": [
+        "nachtaktiv"
+      ],
+      "senses": [
+        "Hauptsächlich nachts aktiv sein und tagsüber meist ruhen."
+      ],
+      "examples": [
+        "Dachse sind überwiegend nachtaktiv, deshalb sehen wir sie selten.",
+        "Wir beobachteten, wie ein Nachtfalter die weißen Blüten anflog."
+      ]
+    },
+    {
+      "word": "squirrel",
+      "translations": [
+        "Eichhörnchen"
+      ],
+      "senses": [
+        "Ein kleines Tier mit buschigem Schwanz, das oft auf Bäume klettert."
+      ],
+      "examples": [
+        "Ein Eichhörnchen lief oben am Zaun entlang.",
+        "Die Eichhörnchen vergruben Nüsse unter der Eiche."
+      ]
+    },
+    {
+      "word": "hedgehog",
+      "translations": [
+        "Igel"
+      ],
+      "senses": [
+        "Ein kleines Tier mit spitzen Stacheln, das sich zu einer Kugel zusammenrollt."
+      ],
+      "examples": [
+        "Nach Einbruch der Dunkelheit raschelte ein Igel durchs Laub.",
+        "Wir haben unter dem Zaun eine Lücke für die Igel gelassen."
+      ]
+    },
+    {
+      "word": "owl",
+      "translations": [
+        "Eule"
+      ],
+      "senses": [
+        "Ein Vogel mit großen Augen, der oft nachts jagt."
+      ],
+      "examples": [
+        "Aus den Bäumen auf der anderen Seite des Feldes rief eine Eule.",
+        "Die Eule flog lautlos über die Wiese."
+      ]
+    },
+    {
+      "word": "meadow",
+      "translations": [
+        "Wiese"
+      ],
+      "senses": [
+        "Eine offene Grasfläche, auf der oft Wildblumen wachsen."
+      ],
+      "examples": [
+        "Im Juli war die Wiese voller Schmetterlinge.",
+        "Ein schmaler Fußweg führt durch die Wiese."
+      ]
+    },
+    {
+      "word": "riverbank",
+      "translations": [
+        "Flussufer",
+        "Ufer"
+      ],
+      "senses": [
+        "Der Landstreifen direkt neben einem Fluss."
+      ],
+      "examples": [
+        "Weidenzweige hingen tief über dem Flussufer.",
+        "Das Hochwasser hinterließ Äste und Laub am Flussufer."
+      ]
+    },
+    {
+      "word": "marsh",
+      "translations": [
+        "Sumpf",
+        "Sumpfgebiet"
+      ],
+      "senses": [
+        "Flaches, nasses Land mit weichem Boden und Pflanzen wie Schilf."
+      ],
+      "examples": [
+        "Ein Holzsteg führt durch das Sumpfgebiet hinter den Dünen.",
+        "Wir hörten die Frösche im Sumpf quaken."
+      ]
+    },
+    {
+      "word": "woodland",
+      "translations": [
+        "Wald",
+        "Waldgebiet"
+      ],
+      "senses": [
+        "Ein Gebiet, das vor allem mit Bäumen bewachsen ist."
+      ],
+      "examples": [
+        "Das Dorf ist von alten Wäldern umgeben.",
+        "In diesem Waldstück finden viele brütende Vögel Schutz."
+      ]
+    },
+    {
+      "word": "hedge",
+      "translations": [
+        "Hecke"
+      ],
+      "senses": [
+        "Eine Reihe von Sträuchern, die als natürlicher Zaun dient."
+      ],
+      "examples": [
+        "In der Hecke am Weg sammelten sich Spatzen.",
+        "Hinter der Hecke war der Wind viel schwächer."
+      ]
+    },
+    {
+      "word": "coastline",
+      "translations": [
+        "Küste",
+        "Küstenlinie"
+      ],
+      "senses": [
+        "Der Verlauf oder die Länge der Grenze zwischen Land und Meer."
+      ],
+      "examples": [
+        "Hinter dem Leuchtturm macht die Küste einen scharfen Bogen.",
+        "Dieser Küstenabschnitt wird langsam abgetragen."
+      ]
+    },
+    {
+      "word": "shore",
+      "translations": [
+        "Ufer",
+        "Küste"
+      ],
+      "senses": [
+        "Das Land am Rand eines Meeres oder Sees."
+      ],
+      "examples": [
+        "Die Wellen brachen sich sanft am Ufer.",
+        "Am schlammigen Ufer sahen wir Otterspuren."
+      ]
+    },
+    {
+      "word": "pebble",
+      "translations": [
+        "Kieselstein",
+        "Kiesel"
+      ],
+      "senses": [
+        "Ein kleiner, glatter Stein, den man am Wasser oder auf dem Boden findet."
+      ],
+      "examples": [
+        "Sie ließ einen flachen Kiesel übers Wasser hüpfen.",
+        "Am Flussufer glänzten die nassen Kieselsteine."
+      ]
+    },
+    {
+      "word": "litter",
+      "translations": [
+        "weggeworfener Müll",
+        "Abfall"
+      ],
+      "senses": [
+        "Müll, der an einem öffentlichen Ort oder in der Natur auf dem Boden liegt."
+      ],
+      "examples": [
+        "Freiwillige sammelten am Flussufer Müll auf.",
+        "An diesem Strand haben wir kaum Müll gefunden."
+      ]
+    },
+    {
+      "word": "compost",
+      "translations": [
+        "Kompost"
+      ],
+      "senses": [
+        "Verrottete Pflanzen- und Essensreste, mit denen man den Boden verbessert."
+      ],
+      "examples": [
+        "Wir haben Kompost um die jungen Bäume verteilt.",
+        "Herbstlaub kann sich nach und nach zu Kompost zersetzen."
+      ]
+    },
+    {
+      "word": "emissions",
+      "translations": [
+        "Ausstoß",
+        "Emissionen"
+      ],
+      "senses": [
+        "Gase oder andere Stoffe, die in die Luft abgegeben werden."
+      ],
+      "examples": [
+        "An den verkehrsreichsten Kreuzungen ist der Schadstoffausstoß durch den Verkehr am höchsten.",
+        "Eine bessere Dämmung kann die Emissionen beim Heizen senken."
+      ]
+    },
+    {
+      "word": "landfill",
+      "translations": [
+        "Mülldeponie",
+        "Deponie"
+      ],
+      "senses": [
+        "Ein Ort, an dem Müll unter Erdschichten abgelagert wird."
+      ],
+      "examples": [
+        "Die Stadt bringt inzwischen weniger Müll auf die Deponie.",
+        "An windigen Tagen sammeln sich Vögel in der Nähe der Deponie."
+      ]
+    },
+    {
+      "word": "renewable",
+      "translations": [
+        "erneuerbar"
+      ],
+      "senses": [
+        "Aus Quellen stammend, die sich auf natürliche Weise erneuern, etwa durch Sonne oder Wind."
+      ],
+      "examples": [
+        "Die Insel gewinnt einen großen Teil ihres Stroms aus erneuerbaren Quellen.",
+        "Wind ist eine wichtige Quelle für erneuerbare Energie."
+      ]
+    },
+    {
+      "word": "extinct",
+      "translations": [
+        "ausgestorben"
+      ],
+      "senses": [
+        "So, dass kein einziges Lebewesen dieser Art mehr am Leben ist."
+      ],
+      "examples": [
+        "Der Dodo ist vor Jahrhunderten ausgestorben.",
+        "Bis letztes Jahr hielt man diese Vogelart für ausgestorben."
+      ]
+    },
+    {
+      "word": "conservation",
+      "translations": [
+        "Naturschutz",
+        "Erhaltung"
+      ],
+      "senses": [
+        "Maßnahmen zum Schutz wild lebender Tiere und Pflanzen und ihrer Lebensräume."
+      ],
+      "examples": [
+        "Die Naturschutzgruppe hat am Bach Bäume gepflanzt.",
+        "Die Einnahmen aus den Eintrittskarten helfen, den Naturschutz im Schutzgebiet zu finanzieren."
+      ]
+    },
+    {
+      "word": "ecosystem",
+      "translations": [
+        "Ökosystem"
+      ],
+      "senses": [
+        "Die Lebewesen in einem Gebiet und die Umwelt, von der sie abhängen."
+      ],
+      "examples": [
+        "Schon ein kleiner Teich kann ein ganzes Ökosystem beherbergen.",
+        "Das ausgelaufene Öl hat das Ökosystem an der Küste geschädigt."
+      ]
+    },
+    {
+      "word": "biodiversity",
+      "translations": [
+        "Artenvielfalt",
+        "Biodiversität"
+      ],
+      "senses": [
+        "Die Vielfalt der Lebewesen, die in einem Gebiet vorkommen."
+      ],
+      "examples": [
+        "Alte Hecken tragen dazu bei, die Artenvielfalt auf landwirtschaftlichen Flächen zu erhalten.",
+        "Für seine Größe hat das Feuchtgebiet eine bemerkenswerte Artenvielfalt."
+      ]
+    },
+    {
+      "word": "carbon footprint",
+      "translations": [
+        "CO₂-Fußabdruck",
+        "Treibhausgasbilanz"
+      ],
+      "senses": [
+        "Die Menge an Treibhausgasen, die eine Tätigkeit, eine Person oder ein Produkt verursacht."
+      ],
+      "examples": [
+        "Wenn du mit der Bahn fährst, kannst du deinen CO₂-Fußabdruck verkleinern.",
+        "Wir haben den CO₂-Fußabdruck unseres Wocheneinkaufs ermittelt."
+      ]
+    },
+    {
+      "word": "cut down on waste",
+      "translations": [
+        "weniger Müll verursachen",
+        "Abfall reduzieren"
+      ],
+      "senses": [
+        "Weniger wegwerfen, indem man weniger verbraucht oder Dinge wiederverwendet."
+      ],
+      "examples": [
+        "Bring eine wiederbefüllbare Flasche mit, um Müll zu vermeiden.",
+        "Wir verursachen weniger Müll, indem wir Kleidung zu Hause flicken."
+      ]
+    },
+    {
+      "word": "die out",
+      "translations": [
+        "aussterben",
+        "verschwinden"
+      ],
+      "senses": [
+        "Verschwinden, weil alle Lebewesen einer Gruppe gestorben sind."
+      ],
+      "examples": [
+        "Die Frösche hier könnten aussterben, wenn der Teich trockengelegt wird.",
+        "Diese Pflanzen könnten hier verschwinden, wenn die Sommer immer heißer werden."
+      ]
+    }
+  ]
+}
