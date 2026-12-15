@@ -1,0 +1,88 @@
+{
+  "topic": "reported-commands",
+  "lang": "fr",
+  "title": "Rapporter une demande ou une consigne",
+  "summary": "Utilise ask pour une demande et tell pour une consigne : She told me to wait. He asked me not to go.",
+  "article": "### Elle m’a demandé de faire quelque chose\n\nPour rapporter une demande ou une consigne, suis ces modèles.\n\n| Situation | Formule | Exemple |\n| --- | --- | --- |\n| demande | asked + **à qui** + **to** + verbe | She **asked me to close** the door. |\n| consigne | told + **à qui** + **to** + verbe | He **told us to sit** down. |\n| éviter de faire quelque chose | asked / told + à qui + **not to** + verbe | She **asked me not to call** at night. |\n\n- “Please close the door.” → Ola **asked me to close** the door. — Ola m’a demandé de fermer la porte.\n- “Sit down.” → He **told us to sit** down. — Il nous a dit de nous asseoir.\n- “Don’t run!” → They **told us not to run**. — On nous a dit de ne pas courir.\n\n### Trois règles\n\n1. Place la **personne à qui on parle** juste après asked ou told : asked **me**, told **him**. Le to vient devant l’action.\n2. Pour indiquer cette personne, utilise **me, him, her, us, them**, selon le cas. Garde I et he pour la personne qui demande ou donne la consigne.\n3. Don’t devient **not to** : told him **not to** touch.\n\n### Une demande sous forme de question\n\n“Could you turn the light on, please?” est une façon polie de demander d’allumer la lumière. Rapporte la demande avec asked : He **asked me to turn** the light on.\n\n### Comment t’en souvenir\n\n- **Asked / told + me + to + verbe.**\n- **Don’t → not to.**\n\n### Erreurs fréquentes\n\n- ❌ She asked to me to wait. → ✅ She **asked me to wait**. — En français, on demande « à quelqu’un ». En anglais, place me directement après asked.\n- ❌ He told I to leave. → ✅ He **told me to leave**. — Après told, utilise me pour dire à qui il a parlé.\n- ❌ They told us don’t run. → ✅ They **told us not to run**. — Pour rapporter la consigne de ne pas courir, place not to devant run.",
+  "keyPoints": [
+    "Pour une demande, utilise asked + personne à qui on parle + to + verbe : asked me to close the door.",
+    "Pour une consigne, utilise told + personne à qui on parle + to + verbe : told us to sit down.",
+    "Pour rapporter Don’t…, utilise not to : told him not to run. Place la personne directement après asked ou told."
+  ],
+  "exercises": [
+    {
+      "explain": "Après asked, me indique que Dan s’adresse à toi. To bring indique ce qu’il demande.",
+      "translation": "Dan m’a demandé d’apporter une chaise."
+    },
+    {
+      "explain": "Utilise not to touch pour rapporter la consigne de ne pas toucher la poêle.",
+      "translation": "Maman nous a dit de ne pas toucher à la poêle."
+    },
+    {
+      "explain": "Jo s’adresse à Ali. Place Ali directement après asked.",
+      "translation": "Jo a demandé à Ali d’ouvrir la fenêtre."
+    },
+    {
+      "explain": "Le gardien s’adresse à la personne qui raconte. C’est me qu’il faut après told.",
+      "translation": "Le gardien m’a dit de me placer derrière la ligne."
+    },
+    {
+      "explain": "Avec asked us not to wake, tu rapportes la demande de Mia de ne pas réveiller le bébé.",
+      "translation": "Mia nous a demandé de ne pas réveiller le bébé."
+    },
+    {
+      "explain": "Place to take après told him pour rapporter la consigne d’enlever les bottes.",
+      "translation": "Papa a dit à Tim d’enlever ses bottes."
+    },
+    {
+      "explain": "La question polie est une demande. Mets to hold après Ana pour dire ce que Lea demande.",
+      "translation": "Lea a demandé à Ana de tenir son sac un instant."
+    },
+    {
+      "explain": "Mets them après told pour indiquer que la consigne s’adresse aux enfants.",
+      "translation": "J’ai dit aux enfants de ne pas donner à manger au chien."
+    },
+    {
+      "explain": "Place to turn down après asked me pour dire qu’elle a demandé de baisser le volume.",
+      "translation": "Elle m’a demandé de baisser la musique."
+    },
+    {
+      "explain": "Don’t park devient not to park quand tu rapportes la consigne.",
+      "translation": "Il nous a dit de ne pas nous garer là.",
+      "hint": "not / park ; not avant to"
+    },
+    {
+      "explain": "Emma reçoit la demande. Place her après asked.",
+      "translation": "J’ai demandé à Emma de m’aider.",
+      "hint": "she → la forme qui indique à qui tu t’adresses"
+    },
+    {
+      "explain": "Mets to write après told us pour dire ce que le professeur nous a demandé d’écrire.",
+      "translation": "Le professeur nous a dit d’écrire nos prénoms."
+    },
+    {
+      "explain": "Après asked, me indique à qui elle a parlé et to wait ce qu’elle a demandé.",
+      "translation": "Elle m’a demandé d’attendre."
+    },
+    {
+      "explain": "Mets us entre told et to leave, car c’est à nous qu’on a dit de partir.",
+      "translation": "Ils nous ont dit de partir."
+    },
+    {
+      "explain": "Place not devant to run pour rapporter l’interdiction de courir.",
+      "translation": "Papa lui a dit de ne pas courir."
+    },
+    {
+      "explain": "C’est à nous que Lea s’adresse. Mets us après asked.",
+      "translation": "Lea nous a demandé d’apporter des tasses."
+    },
+    {
+      "explain": "Mets to wait après told her pour rapporter la consigne d’attendre dehors.",
+      "translation": "L’entraîneur lui a dit d’attendre dehors."
+    },
+    {
+      "explain": "Utilise not to move pour rapporter la demande de laisser la chaise en place.",
+      "translation": "Elle m’a demandé de ne pas déplacer la chaise."
+    }
+  ]
+}

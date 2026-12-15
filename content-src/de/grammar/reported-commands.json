@@ -1,0 +1,88 @@
+{
+  "topic": "reported-commands",
+  "lang": "de",
+  "title": "Bitten und Anweisungen wiedergeben",
+  "summary": "Mit ask gibst du eine Bitte wieder, mit tell eine Anweisung. Danach kommen die Person, to und das Verb.",
+  "article": "### So erzählst du, worum dich jemand gebeten hat\n\nEine Bitte oder Anweisung gibst du so wieder:\n\n| Worum geht’s? | Formel | Beispiel |\n| --- | --- | --- |\n| Bitte | asked + **Person** + **to** + Verb | She **asked me to close** the door. |\n| Anweisung | told + **Person** + **to** + Verb | He **told us to sit** down. |\n| Etwas unterlassen | asked / told + Person + **not to** + Verb | She **asked me not to call** at night. |\n\n- “Please close the door.” → Ola **asked me to close** the door. — Ola hat mich gebeten, die Tür zu schließen.\n- “Sit down.” → He **told us to sit** down. — Er hat uns gesagt, wir sollen uns setzen.\n- “Don’t run!” → They **told us not to run**. — Sie haben uns gesagt, wir sollen nicht rennen.\n\n### Drei Regeln\n\n1. Die **Person** kommt direkt nach asked oder told, **ohne to**: asked **me**, told **him**.\n2. Für die Person nimmst du Formen wie **me, him, her, us, them**. So wird etwa aus „I“ hier „me“.\n3. Aus Don’t wird **not to**: told him **not to** touch.\n\n### Wenn eine Frage eigentlich eine Bitte ist\n\n“Could you turn the light on, please?” klingt wie eine Frage, ist aber eine Bitte. Die gibst du so wieder: He **asked me to turn** the light on.\n\n### So merkst du es dir\n\n- **Asked / told + me + to + Verb.**\n- **Don’t → not to.**\n\n### Häufige Fehler\n\n- ❌ She asked to me to wait. → ✅ She **asked me to wait**. — „Me“ kommt direkt nach „asked“.\n- ❌ He told I to leave. → ✅ He **told me to leave**. — Nach „told“ brauchst du hier „me“.\n- ❌ They told us don’t run. → ✅ They **told us not to run**. — Aus „don’t“ wird beim Wiedergeben „not to“.",
+  "keyPoints": [
+    "Bitte: asked + Person + to + Verb. Beispiel: asked me to close the door.",
+    "Anweisung: told + Person + to + Verb. Beispiel: told us to sit down.",
+    "Aus Don’t wird beim Wiedergeben not to: told him not to run. Die Person steht direkt nach asked oder told."
+  ],
+  "exercises": [
+    {
+      "explain": "Nach „asked“ steht „me“ für die Person, an die sich die Bitte richtet, dann „to bring“ für das Bringen des Stuhls.",
+      "translation": "Dan hat mich gebeten, einen Stuhl zu holen."
+    },
+    {
+      "explain": "Mit „not to touch“ gibst du die Anweisung wieder, die Pfanne nicht anzufassen.",
+      "translation": "Mama hat uns gesagt, wir sollen die Pfanne nicht anfassen."
+    },
+    {
+      "explain": "Die Bitte richtet sich an Ali. Der Name kommt direkt nach „asked“.",
+      "translation": "Jo hat Ali gebeten, das Fenster zu öffnen."
+    },
+    {
+      "explain": "Mit „me“ nach „told“ sagst du, dass der Wachmann dir die Anweisung gegeben hat.",
+      "translation": "Der Wachmann hat mir gesagt, ich soll mich hinter die Linie stellen."
+    },
+    {
+      "explain": "Mit „asked us not to wake“ gibst du Mias Bitte wieder, das Baby schlafen zu lassen.",
+      "translation": "Mia hat uns gebeten, das Baby nicht zu wecken."
+    },
+    {
+      "explain": "Nach „told him“ folgt „to take off“. Damit gibst du die Anweisung wieder, die Stiefel auszuziehen.",
+      "translation": "Papa hat Tim gesagt, er soll seine Stiefel ausziehen."
+    },
+    {
+      "explain": "Die höfliche Frage ist eine Bitte. Gib sie mit „to hold“ nach „asked Ana“ wieder.",
+      "translation": "Lea hat Ana gebeten, kurz ihre Tasche zu halten."
+    },
+    {
+      "explain": "Die Anweisung richtet sich an die Kinder. Setz dafür „them“ nach „told“.",
+      "translation": "Ich habe den Kindern gesagt, sie sollen den Hund nicht füttern."
+    },
+    {
+      "explain": "Nach „asked me“ kommt „to turn down“ für die Bitte, die Musik leiser zu machen.",
+      "translation": "Sie hat mich gebeten, die Musik leiser zu machen."
+    },
+    {
+      "explain": "Aus „Don’t park“ wird beim Wiedergeben „not to park“.",
+      "translation": "Er hat uns gesagt, wir sollen dort nicht parken.",
+      "hint": "not / park; not steht vor to"
+    },
+    {
+      "explain": "Die Bitte richtet sich an Emma. Deshalb steht nach „asked“ hier „her“.",
+      "translation": "Ich habe Emma gebeten, mir zu helfen.",
+      "hint": "she → Form für die Person, an die sich die Bitte richtet"
+    },
+    {
+      "explain": "Nach „told us“ steht „to write“ für die Anweisung, unsere Namen aufzuschreiben.",
+      "translation": "Der Lehrer hat uns gesagt, wir sollen unsere Namen aufschreiben."
+    },
+    {
+      "explain": "„Me“ zeigt, dass sie dich um etwas gebeten hat. „To wait“ sagt, worum sie dich gebeten hat.",
+      "translation": "Sie hat mich gebeten, zu warten."
+    },
+    {
+      "explain": "„Us“ kommt vor „to leave“, weil sich die Anweisung an uns richtet.",
+      "translation": "Sie haben uns gesagt, wir sollen gehen."
+    },
+    {
+      "explain": "„Not“ steht vor „to run“. So gibst du die Anweisung wieder, nicht zu rennen.",
+      "translation": "Papa hat ihm gesagt, er soll nicht rennen."
+    },
+    {
+      "explain": "Die Bitte richtet sich an uns. Deshalb kommt nach „asked“ hier „us“.",
+      "translation": "Lea hat uns gebeten, ein paar Tassen mitzubringen."
+    },
+    {
+      "explain": "Nach „told her“ steht „to wait“ für die Anweisung, draußen zu warten.",
+      "translation": "Der Trainer hat ihr gesagt, sie soll draußen warten."
+    },
+    {
+      "explain": "Mit „not to move“ gibst du die Bitte wieder, den Stuhl stehen zu lassen.",
+      "translation": "Sie hat mich gebeten, den Stuhl nicht zu verschieben."
+    }
+  ]
+}

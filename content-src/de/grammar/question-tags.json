@@ -1,0 +1,88 @@
+{
+  "topic": "question-tags",
+  "lang": "de",
+  "title": "Kurze Rückfragen mit question tags",
+  "summary": "Mit einer kurzen Rückfrage am Satzende holst du dir eine Bestätigung: It’s warm, isn’t it?",
+  "article": "### Eine kurze Rückfrage: „oder?“ oder „stimmt’s?“\n\nAuf Deutsch hängst du oft einfach „oder?“ an. Im Englischen passt du die kurze Rückfrage an den Satz davor an.\n\n- It’s warm in here, **isn’t it**? — Hier ist es warm, oder?\n- You don’t know Max, **do you**? — Du kennst Max doch nicht, oder?\n- They can help, **can’t they**? — Sie können doch helfen, oder?\n\n### Die Spiegelregel\n\n| Satz davor | Rückfrage zur Bestätigung |\n| --- | --- |\n| bejaht (zum Beispiel ohne not) | **mit not**: isn’t it? |\n| verneint (zum Beispiel mit not) | **ohne not**: do you? |\n\n### Welches Wort passt?\n\n1. Steht im Satz **eine Form von be** oder ein Wort wie **can**, **will** oder **have** als Helfer? Dann nimmst du es auch für die Rückfrage.\n2. Gibt es kein solches Wort, nimm **do**, **does** oder **did**. Welche Form passt, hängt davon ab, wer etwas tut und wann es passiert.\n3. Für einen Namen oder ein Ding nimmst du ein kurzes Wort wie **he**, **she**, **it** oder **they**.\n\n| Satz davor | Rückfrage |\n| --- | --- |\n| You **like** coffee, | **don’t you**? |\n| Alex **works** here, | **doesn’t he**? |\n| The bus **stopped**, | **didn’t it**? |\n| We **haven’t** met, | **have we**? |\n| Mary **was** there, | **wasn’t she**? |\n\n### Sonderfälle\n\n- **Never** — das Wort zählt schon als Verneinung. Die Rückfrage kommt ohne not aus: You never drive, **do you**?\n- Nach **I am** ist **aren’t I**? die übliche verneinte Rückfrage. In manchen Gegenden, etwa in Irland und Schottland, hörst du auch amn’t I?\n\n### So merkst du es dir\n\n- **Plus wird Minus, Minus wird Plus.**\n- **Ein Wort wie is oder can nimmst du mit. Sonst helfen do, does oder did.**\n\n### Häufige Fehler\n\n- ❌ He works here, isn’t he? → ✅ … **doesn’t he**? — Zu works passt does. Für die verneinte Rückfrage brauchst du doesn’t.\n- ❌ You weren’t there, weren’t you? → ✅ … **were you**? — Weren’t ist schon verneint. Die Rückfrage bleibt ohne not.\n- ❌ The twins are here, aren’t the twins? → ✅ … **aren’t they**? — In der Rückfrage steht they für the twins.",
+  "keyPoints": [
+    "Bei einer Rückfrage zur Bestätigung wird Plus zu Minus und Minus zu Plus: It’s warm, isn’t it? You don’t know, do you?",
+    "Nimm be oder einen Helfer wie can, have oder will aus dem Satz mit. Sonst nimm do, does oder did.",
+    "Nimm kurze Wörter wie he, she, it und they. Zu I am passt aren’t I? Nach never kommt die Rückfrage ohne not."
+  ],
+  "exercises": [
+    {
+      "explain": "Zu the door passt it. Aus dem Satz übernimmst du is und machst daraus isn’t.",
+      "translation": "Die Tür ist abgeschlossen, oder?"
+    },
+    {
+      "explain": "Don’t mind ist schon verneint. Die Rückfrage lautet deshalb do you.",
+      "translation": "Der Lärm stört dich doch nicht, oder?"
+    },
+    {
+      "explain": "Zu lives passt does. Für Kim steht in der Rückfrage she, also lautet sie doesn’t she.",
+      "translation": "Kim wohnt in der Nähe, oder?"
+    },
+    {
+      "explain": "Weren’t ist schon verneint. In der Rückfrage steht deshalb were they.",
+      "translation": "Die Jungen waren doch nicht in der Schule, oder?"
+    },
+    {
+      "explain": "Du übernimmst can und you aus dem Satz und setzt die Rückfrage mit can’t an.",
+      "translation": "Du kannst beide Taschen tragen, oder?"
+    },
+    {
+      "explain": "Called steht in der Vergangenheit. Deshalb fragst du mit didn’t she nach.",
+      "translation": "Mia hat doch gestern angerufen, oder?"
+    },
+    {
+      "explain": "Nach I am lautet die übliche verneinte Rückfrage aren’t I.",
+      "translation": "Ich bin zu spät, oder?"
+    },
+    {
+      "explain": "Never bedeutet „nie“. Damit ist die Aussage bereits verneint und die Rückfrage lautet do you.",
+      "translation": "Du nimmst doch nie Zucker, oder?"
+    },
+    {
+      "explain": "Haven’t paid ist schon verneint. Die Rückfrage lautet deshalb have they.",
+      "translation": "Sie haben noch nicht bezahlt, oder?",
+      "hint": "have / they; Rückfrage ohne not"
+    },
+    {
+      "explain": "Zu knows passt does und für Omar steht he. Zur Bestätigung fragst du mit doesn’t he nach.",
+      "translation": "Omar kennt deine Schwester, oder?"
+    },
+    {
+      "explain": "Didn’t see ist schon verneint. Die Rückfrage lautet deshalb did you.",
+      "translation": "Du hast das Schild nicht gesehen, oder?",
+      "hint": "did / you; Rückfrage ohne not"
+    },
+    {
+      "explain": "Du übernimmst should und we und fragst mit shouldn’t we nach.",
+      "translation": "Wir sollten bald los, oder?"
+    },
+    {
+      "explain": "Du übernimmst is und it aus it’s. Die Rückfrage lautet isn’t it.",
+      "translation": "Das gehört mir, oder?"
+    },
+    {
+      "explain": "Won’t come ist schon verneint. Die Rückfrage lautet deshalb will they.",
+      "translation": "Sie kommen doch nicht, oder?"
+    },
+    {
+      "explain": "Aus you’re nimmst du are und you mit und bildest aren’t you.",
+      "translation": "Du bist bereit, oder?"
+    },
+    {
+      "explain": "Works steht in der Gegenwart und hat keinen Helfer. Deshalb fragst du mit doesn’t it nach.",
+      "translation": "Dein Handy funktioniert jetzt, oder?"
+    },
+    {
+      "explain": "Windows steht in der Mehrzahl. Deshalb steht in der Rückfrage they.",
+      "translation": "Die Fenster sind offen, oder?"
+    },
+    {
+      "explain": "Didn’t take steht in der Vergangenheit und ist schon verneint. Die Rückfrage lautet deshalb did she.",
+      "translation": "Sie hat den Schlüssel nicht genommen, oder?"
+    }
+  ]
+}

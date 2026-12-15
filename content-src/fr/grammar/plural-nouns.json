@@ -1,0 +1,88 @@
+{
+  "topic": "plural-nouns",
+  "lang": "fr",
+  "title": "Le pluriel des noms",
+  "summary": "Forme le pluriel avec -s, -es ou -ies et retiens les formes particulières, comme children.",
+  "article": "### Quand s’en servir\n\nComme en français, quand tu parles de plusieurs personnes, animaux ou objets, le mot prend généralement la marque du pluriel, souvent **-s**, même après un nombre : trois billets, **three tickets**.\n\n- one ticket → three **tickets**\n- one cat → two **cats**\n\n### Comment écrire la terminaison\n\n| Le mot finit par | Ce que tu fais | Exemple |\n| --- | --- | --- |\n| la plupart des lettres | **-s** | bag → bags |\n| -s, -ss, -sh, -ch, -x, -z | **-es** (plus facile à prononcer) | class → classes, box → boxes |\n| consonne + y | y → **-ies** | city → cities |\n| voyelle + y | juste **-s** | key → keys |\n| -f, -fe (pour certains mots) | → **-ves** | leaf → leaves, knife → knives |\n\nÉcoute la fin de **boxes** : tu entends une syllabe de plus, comme « iz ». Si le **ch** se prononce « k », on ajoute simplement **-s**.\n\n### Les formes particulières à apprendre par deux\n\n| Un seul | Plusieurs |\n| --- | --- |\n| man, woman | **men, women** |\n| child | **children** |\n| person | **people** |\n| tooth, foot | **teeth, feet** |\n| mouse | **mice** |\n| sheep, fish | **sheep, fish** — formes habituelles |\n\n### Exemples\n\n- We need three **brushes**. — Il nous faut trois brosses.\n- The shop sells fresh **cherries**. — Le magasin vend des cerises fraîches.\n- Both **children** are asleep. — Les deux enfants dorment.\n\n### Comment t’en souvenir\n\n- **Plus d’un ? Pense au -s, même après un nombre.**\n- **Après les sons qui sifflent ou chuintent, pense à -es.**\n- **Apprends les formes particulières par deux** : child → children, man → men.\n\n### Erreurs fréquentes\n\n- ❌ We have two **desk**. → ✅ We have two **desks**. — Tu parles de deux bureaux. Comme en français, mets le mot au pluriel.\n- ❌ I bought three **boxs**. → ✅ I bought three **boxes**. — Après le **x** de **box**, ajoute **-es**.\n- ❌ These **keies** are yours. → ✅ These **keys** are yours. — Avant le **y**, il y a une voyelle. Ajoute seulement **-s**.\n- ❌ The **childs** are outside. → ✅ The **children** are outside. — Retiens la paire **child**, **children**.",
+  "keyPoints": [
+    "Au pluriel, on ajoute généralement -s, même après un nombre : three tickets.",
+    "Ajoute -es après un son comme à la fin de box. Avec consonne + y, écris -ies, comme dans cities.",
+    "Apprends les formes particulières par deux : child — children, man — men, foot — feet.",
+    "Sheep et fish gardent généralement la même forme au pluriel."
+  ],
+  "exercises": [
+    {
+      "explain": "Deux bus, c’est le pluriel. Comme bus se termine par s, ajoute -es.",
+      "translation": "Deux bus s’arrêtent ici avant huit heures."
+    },
+    {
+      "explain": "Dans family, le l avant le y est une consonne. Après three, écris families.",
+      "translation": "Trois familles vivent dans notre immeuble."
+    },
+    {
+      "explain": "Dans tray, le a avant le y est une voyelle. Ajoute seulement -s pour obtenir trays.",
+      "translation": "J’ai acheté deux plateaux pour la cuisine."
+    },
+    {
+      "explain": "Both désigne les deux pieds. Le pluriel de foot est feet.",
+      "translation": "Mes nouvelles chaussures me serrent aux deux pieds."
+    },
+    {
+      "explain": "Après two, utilise men, le pluriel de man.",
+      "translation": "Deux hommes m’ont aidé à porter le canapé."
+    },
+    {
+      "explain": "Même après four, sheep garde la même forme.",
+      "translation": "Nous avons vu quatre moutons près de la clôture."
+    },
+    {
+      "explain": "Glass se termine par -ss. Ajoute -es au pluriel.",
+      "translation": "Apporte deux verres d’eau, s’il te plaît."
+    },
+    {
+      "explain": "Après three, utilise mice, le pluriel de mouse.",
+      "translation": "Le fermier a trouvé trois souris dans la grange."
+    },
+    {
+      "explain": "Pour huit parts, ajoute -s à piece en gardant le e.",
+      "translation": "Papa a coupé le gâteau en huit parts."
+    },
+    {
+      "explain": "Dans strawberry, le y vient après le r. Au pluriel, remplace y par -ies.",
+      "translation": "J’ai laissé cinq fraises sur le plan de travail."
+    },
+    {
+      "explain": "Pour parler de plusieurs couteaux, remplace le -fe de knife par -ves.",
+      "translation": "Le magasin vend des couteaux de cuisine.",
+      "hint": "knife, au pluriel"
+    },
+    {
+      "explain": "Four se place devant apples, qui prend un -s.",
+      "translation": "Il nous faut quatre pommes."
+    },
+    {
+      "explain": "Commence par two bushes. Après le -sh de bush, ajoute -es.",
+      "translation": "Deux buissons bloquent le passage."
+    },
+    {
+      "explain": "Après three, écris leaves. Le -f de leaf devient -ves.",
+      "translation": "Trois feuilles sont tombées."
+    },
+    {
+      "explain": "Le b avant le y est une consonne. Pour deux bébés, écris babies.",
+      "translation": "Les deux bébés dorment."
+    },
+    {
+      "explain": "Pour parler des dents du chat, utilise teeth, le pluriel de tooth.",
+      "translation": "Le chat a les dents très pointues."
+    },
+    {
+      "explain": "Après two, utilise women, le pluriel de woman.",
+      "translation": "Nous avons rencontré deux femmes près du portail."
+    },
+    {
+      "explain": "Ajoute -es après le x de fox pour obtenir foxes.",
+      "translation": "Trois renards ont traversé la route."
+    }
+  ]
+}

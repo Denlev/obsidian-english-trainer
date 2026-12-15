@@ -1,0 +1,89 @@
+{
+  "topic": "embedded-questions",
+  "lang": "fr",
+  "title": "Une question dans une autre phrase",
+  "summary": "Garde l’ordre des mots d’une phrase ordinaire quand tu demandes si quelqu’un connaît la réponse. Do you know where she lives?",
+  "article": "### Vous savez où… ?\n\nPour poser une question poliment, tu peux commencer par **Do you know…?** ou **Could you tell me…?** Dans la petite question qui suit, garde **l’ordre des mots d’une phrase ordinaire**.\n\n- **Do you know where the bank is**? — Vous savez où se trouve la banque ?\n- **Could you tell me when the café opens**? — Vous pourriez me dire à quelle heure le café ouvre ?\n- I **don’t know how much it costs**. — Je ne sais pas combien ça coûte.\n\n### De la question directe à la question dans une phrase\n\n| Question directe | Dans une autre phrase |\n| --- | --- |\n| Where **is the bank**? | Do you know where **the bank is**? |\n| When **does the café open**? | Could you tell me when **the café opens**? |\n| Why **did Mia leave**? | I wonder why **Mia left**. |\n\n- Après le mot qui introduit la question, mets d’abord **de qui ou de quoi on parle**, puis **le verbe**.\n- Retire le do, does ou did qui servait à poser la question directe. Le verbe reprend la forme qu’il aurait dans une phrase ordinaire, comme opens ou left.\n- Garde le do de **Do you know** : il sert à poser la question principale avec know.\n\n### Pour une réponse par oui ou non, utilise if\n\nIs the door locked? → Do you know **if** the door is locked? Ici, if correspond à « si », comme dans « Tu sais si la porte est fermée à clé ? ». Tu peux aussi utiliser whether.\n\n### Le signe à la fin\n\nSi l’ensemble est une question (Do you know…), termine par un **point d’interrogation**. Avec une phrase comme I wonder… ou I don’t know…, mets un **point**.\n\n### Comment t’en souvenir\n\n- **Dans la petite question, garde l’ordre d’une phrase ordinaire :** where the bank **is**.\n- **Si la réponse est oui ou non, pense à if ou à whether.**\n\n### Erreurs fréquentes\n\n- ❌ Do you know where is the exit? → ✅ Do you know **where the exit is**? — Mets the exit avant is.\n- ❌ I wonder when does it start. → ✅ I wonder **when it starts**. — Enlève does et écris starts avec un s.\n- ❌ Could you tell me if is the bank open? → ✅ Could you tell me **if the bank is open**? — Après if, écris the bank avant is.",
+  "keyPoints": [
+    "Après Do you know… ou I don’t know…, garde l’ordre d’une phrase ordinaire : where the bank is.",
+    "Retire le do, does ou did de la question directe et donne au verbe la forme qui convient : when it starts, why Mia left.",
+    "Pour une réponse par oui ou non, commence la petite question par if ou whether : if the door is locked."
+  ],
+  "exercises": [
+    {
+      "explain": "Dans la petite question qui suit la demande polie, mets the bus stop devant is.",
+      "translation": "Vous pourriez me dire où est l’arrêt de bus ?"
+    },
+    {
+      "explain": "Après what time, écris the pool closes, sans does.",
+      "translation": "Tu sais à quelle heure la piscine ferme le dimanche ?"
+    },
+    {
+      "explain": "Utilise whether pour demander si le bureau de poste est ouvert.",
+      "translation": "Je me demande si la poste est ouverte aujourd’hui."
+    },
+    {
+      "explain": "Après what, garde l’ordre d’une phrase ordinaire : the label means.",
+      "translation": "Je ne sais pas ce que veut dire cette inscription."
+    },
+    {
+      "explain": "La question suit une demande. Après how, mets I avant can.",
+      "translation": "Vous pourriez m’indiquer comment aller à la gare ?"
+    },
+    {
+      "explain": "Pour demander si on peut se garer là, utilise if puis mets we avant can.",
+      "translation": "Tu sais si on peut se garer ici ?"
+    },
+    {
+      "explain": "Retire le did de la question directe et mets he left après why.",
+      "translation": "Je ne sais pas trop pourquoi il est parti."
+    },
+    {
+      "explain": "Après which key, écris this avant is.",
+      "translation": "Tu te souviens de quelle clé il s’agit ?"
+    },
+    {
+      "explain": "On peut répondre à la question sur la gratuité par oui ou par non. Commence-la par if ou whether.",
+      "translation": "Tu sais si l’entrée au musée est gratuite le dimanche ?",
+      "hint": "Mot qui introduit une question à laquelle on répond par oui ou non"
+    },
+    {
+      "explain": "Après where, écris the coats avant are.",
+      "translation": "Je ne sais pas où sont les manteaux."
+    },
+    {
+      "explain": "Dans la petite question, écris it costs après how much. Le does de la question directe disparaît.",
+      "translation": "Vous pourriez me dire combien ça coûte ?",
+      "hint": "it / cost ; au présent"
+    },
+    {
+      "explain": "Utilise if ou whether pour demander si on doit réserver.",
+      "translation": "Je me demande si on doit réserver une table.",
+      "hint": "Mot qui introduit une question à laquelle on répond par oui ou non"
+    },
+    {
+      "explain": "Après where, mets he avant is pour demander où il est.",
+      "translation": "Tu sais où il est ?"
+    },
+    {
+      "explain": "Après when, écris it avant ends pour demander à quel moment ça finit.",
+      "translation": "Je me demande quand ça va se terminer."
+    },
+    {
+      "explain": "Whether introduit la question sur l’utilité de la chose. Écris it avant helps.",
+      "translation": "Est-ce que je peux demander si ça aide ?"
+    },
+    {
+      "explain": "Après where, enlève le did de la question directe. Le passé de put s’écrit aussi put.",
+      "translation": "Tu sais où ils ont mis ma valise ?"
+    },
+    {
+      "explain": "Where introduit déjà la question sur le lieu où tu dois attendre. Enlève if.",
+      "translation": "Vous pourriez me dire où je dois attendre ?"
+    },
+    {
+      "explain": "Pour te demander si le magasin accepte les espèces, introduis la petite question avec if ou whether.",
+      "translation": "Je me demande s’ils acceptent les espèces."
+    }
+  ]
+}
