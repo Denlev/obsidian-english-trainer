@@ -45,7 +45,7 @@ npm run harness    # builds harness/dist: the real views in a browser with a stu
 
 Copy `main.js`, `manifest.json` and `styles.css` to `<vault>/.obsidian/plugins/english-words-trainer/`.
 
-For offline Spanish, French and German word and grammar translations, copy the generated `content/` folder from the same build alongside `main.js`, keeping its language subfolders intact. Replace it when upgrading.
+For offline Spanish, French and German word, grammar and free-course translations, copy the generated `content/` folder from the same build alongside `main.js`, keeping its language subfolders intact. Place the free course folders from `courses/` in the plugin's `materials/` folder.
 
 ## Word data
 

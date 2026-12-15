@@ -1,19 +1,60 @@
 // Usage: node --experimental-strip-types scripts/check-overlay.mjs <lang> [pack-id ...]
 //        node --experimental-strip-types scripts/check-overlay.mjs <lang> grammar [topic-id ...]
+//        node --experimental-strip-types scripts/check-overlay.mjs <lang> courses [course-id[/unit-id] ...]
 import { existsSync, readdirSync } from "node:fs";
 import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isLanguage } from "../src/i18n/language.ts";
+import { courseOverlayKey, FREE_COURSE_IDS } from "../src/i18n/course-overlay.ts";
 import { PACKS } from "../src/packs/index.ts";
-import { checkGrammarOverlay, checkOverlay, readGrammarTopics } from "./build-content.ts";
+import { checkCourseOverlay, checkGrammarOverlay, checkOverlay, readCourseSources, readGrammarTopics } from "./build-content.ts";
 
 const [lang, ...only] = process.argv.slice(2);
-if (!lang) throw new Error("usage: check-overlay.mjs <lang> [pack-id ...] | <lang> grammar [topic-id ...]");
+if (!lang) throw new Error("usage: check-overlay.mjs <lang> [pack-id ...] | <lang> grammar [topic-id ...] | <lang> courses [course-id[/unit-id] ...]");
 if (only[0] === "grammar") {
   if (!isLanguage(lang) || lang === "ru") throw new Error("grammar overlay language must be es, fr or de");
   process.exitCode = checkGrammar(only.slice(1));
+} else if (only[0] === "courses") {
+  if (!isLanguage(lang) || lang === "ru") throw new Error("course overlay language must be es, fr or de");
+  process.exitCode = checkCourses(only.slice(1));
 } else {
   process.exitCode = checkWords(only);
+}
+
+function checkCourses(ids) {
+  const root = fileURLToPath(new URL("../", import.meta.url));
+  const entries = new Map(readCourseSources(root).map((entry) => [courseOverlayKey(entry.course, entry.unit), entry]));
+  const folder = join(root, "content-src", lang, "courses");
+  if (!ids.length) {
+    ids = FREE_COURSE_IDS.flatMap((course) => {
+      const dir = join(folder, course);
+      return existsSync(dir) ? readdirSync(dir).filter((file) => file.endsWith(".json")).map((file) =>
+        courseOverlayKey(course, file === "course.json" ? undefined : basename(file, ".json"))) : [];
+    });
+  }
+  let errors = 0;
+  let warnings = 0;
+  let done = 0;
+  for (const id of new Set(ids)) {
+    const entry = entries.get(id);
+    if (!entry) {
+      console.error(`${id}: unknown free course or unit`);
+      errors++;
+      continue;
+    }
+    try {
+      checkCourseOverlay(join(folder, entry.course, `${entry.unit ?? "course"}.json`), entry, lang, (message) => {
+        console.warn(`${id}: warning: ${message}`);
+        warnings++;
+      });
+      done++;
+    } catch (error) {
+      console.error(`${id}: ${error.message}`);
+      errors++;
+    }
+  }
+  console.log(`${lang}: ${done} course files checked, ${errors} problems, ${warnings} warnings`);
+  return errors ? 1 : 0;
 }
 
 function checkWords(only) {

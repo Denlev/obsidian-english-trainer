@@ -5,6 +5,7 @@ import { formatSenses, lines, normalizeWord, stripMd } from "../table.ts";
 import type { Pack, StudyRow, WordEntry } from "../types.ts";
 import type { I18n } from "./index.ts";
 import type { Language } from "./language.ts";
+import { applyCourseFields, courseOverlayKey, isBundledCourse, isCourseOverlay, needsLearnerLanguage } from "./course-overlay.ts";
 import { isGrammarOverlay } from "./grammar-overlay.ts";
 import { isWordOverlay } from "./word-overlay.ts";
 
@@ -202,15 +203,24 @@ export async function readLearnerGrammar(topics: GrammarTopic[], language: Langu
   return learnerGrammar(topics, language, overlays);
 }
 
-// Courses outside the bundled set are user-supplied and retain their original text.
-const BUILT_IN_COURSES = new Set(["classics", "phrases", "stories-a1-a2", "voa-news", "sample"]);
+export type CourseOverlays = Record<string, unknown>;
 
-export function isBundledCourse(id: string): boolean {
-  return BUILT_IN_COURSES.has(id);
+export async function readCourseOverlays(language: Language, read: (path: string) => Promise<string>): Promise<CourseOverlays> {
+  if (language !== "ru") {
+    try {
+      const overlays: unknown = JSON.parse(await read(`content/${language}/courses.json`));
+      if (overlays !== null && typeof overlays === "object" && !Array.isArray(overlays)) return overlays as CourseOverlays;
+    } catch {
+      // A missing or unreadable asset uses the existing fallback for every course.
+    }
+  }
+  return {};
 }
 
-export function learnerCourse(course: CourseInfo, i18n: I18n): CourseInfo {
-  if (i18n.language === "ru" || !isBundledCourse(course.id)) return course;
+export function learnerCourse(course: CourseInfo, i18n: I18n, overlays?: CourseOverlays, folder = course.id): CourseInfo {
+  if (i18n.language === "ru" || course.id !== folder || !isBundledCourse(folder)) return course;
+  const overlay = overlays?.[course.id];
+  if (isCourseOverlay(overlay, course, course.id, i18n.language)) return applyCourseFields(course, overlay.fields);
   return {
     ...course,
     title: course.id === "phrases" ? "Phrases for every day" : course.id === "voa-news" ? "VOA Learning English" : course.title,
@@ -231,14 +241,16 @@ export function learnerCourse(course: CourseInfo, i18n: I18n): CourseInfo {
 }
 
 function englishCourseExercise(ex: CourseExercise): CourseExercise {
-  const instruction = /\b(?:russian|russia)\b/i.test(ex.instruction) && /\b(?:translate|translation|match|equivalent)\b/i.test(ex.instruction);
+  const instruction = needsLearnerLanguage(ex.instruction);
   const display = JSON.stringify({ text: ex.text, box: ex.box, items: ex.items });
   // Keep the original item indexes and scores. A partial rewrite could change what is graded.
   return { ...ex, ru: undefined, unavailable: instruction || !english(ex.instruction) || !english(display) };
 }
 
-export function learnerCourseUnit(courseId: string, unit: CourseUnit, i18n: I18n): CourseUnit {
+export function learnerCourseUnit(courseId: string, unit: CourseUnit, i18n: I18n, overlays?: CourseOverlays, fileId = unit.id): CourseUnit {
   if (i18n.language === "ru" || !isBundledCourse(courseId)) return unit;
+  const overlay = overlays?.[courseOverlayKey(courseId, fileId)];
+  if (unit.id === fileId && isCourseOverlay(overlay, unit, courseId, i18n.language)) return applyCourseFields(unit, overlay.fields);
   return {
     ...unit,
     title: english(unit.title) ? unit.title : i18n.t("courseUnit", { number: unit.number }),

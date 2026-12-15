@@ -1,7 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { allUnits, type CourseInfo, type CourseUnit } from "../src/course.ts";
 import type { GrammarTopic } from "../src/grammar.ts";
+import { courseFingerprint, courseOverlayKey, courseOverlayProblem, FREE_COURSE_IDS, type BuiltCourseOverlay, type CourseOverlay } from "../src/i18n/course-overlay.ts";
 import { grammarFingerprint, grammarOverlayProblem, type BuiltGrammarOverlay, type GrammarOverlay } from "../src/i18n/grammar-overlay.ts";
 import { isGloss, isGlossList, packFingerprint, type WordGlosses, type WordOverlay } from "../src/i18n/word-overlay.ts";
 import { LANGUAGES } from "../src/i18n/language.ts";
@@ -101,8 +103,66 @@ export function buildGrammarContent(topics: GrammarTopic[], source: string, outp
   }
 }
 
+interface CourseSource {
+  course: string;
+  unit?: string;
+  source: CourseInfo | CourseUnit;
+}
+
+export function readCourseSources(root: string): CourseSource[] {
+  return FREE_COURSE_IDS.flatMap((course): CourseSource[] => {
+    const folder = join(root, "courses", course);
+    const source: CourseInfo = JSON.parse(readFileSync(join(folder, "course.json"), "utf8"));
+    if (source.id !== course) throw new Error(`${course}: wrong course ID in source`);
+    return [{ course, source }, ...allUnits(source).filter((ref) => ref.ready).map(({ id: unit }) => {
+      if (!/^[a-z0-9-]+$/.test(unit)) throw new Error(`${course}: invalid unit ID ${unit}`);
+      const source: CourseUnit = JSON.parse(readFileSync(join(folder, "units", `${unit}.json`), "utf8"));
+      if (source.id !== unit) throw new Error(`${course}/${unit}: wrong unit ID in source`);
+      return { course, unit, source };
+    })];
+  });
+}
+
+export function checkCourseOverlay(file: string, entry: CourseSource, lang: string, warn = console.warn): BuiltCourseOverlay {
+  let value: unknown;
+  try {
+    value = JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") throw new Error("missing");
+    throw new Error("cannot read overlay JSON");
+  }
+  const problem = courseOverlayProblem(value, entry.source, entry.course, lang, warn);
+  if (problem) throw new Error(problem);
+  return { ...value as CourseOverlay, fingerprint: courseFingerprint(entry.source) };
+}
+
+export function buildCourseContent(entries: CourseSource[], source: string, output: string, warn = console.warn): void {
+  for (const lang of Object.keys(LANGUAGES).filter((lang) => lang !== "ru")) {
+    const overlays: Record<string, BuiltCourseOverlay> = Object.create(null);
+    let missing = 0;
+    for (const entry of entries) {
+      const { course, unit } = entry;
+      const key = courseOverlayKey(course, unit);
+      const where = `${lang}/courses/${key}`;
+      try {
+        overlays[key] = checkCourseOverlay(join(source, lang, "courses", course, `${unit ?? "course"}.json`), entry, lang,
+          (message) => warn(`${where}: warning: ${message}`));
+      } catch (error) {
+        const { message } = error as Error;
+        if (message === "missing") missing++;
+        else warn(`${where}: ${message}; omitted`);
+      }
+    }
+    if (missing) warn(`${lang}: missing course overlays for ${missing}/${entries.length} files`);
+    const folder = join(output, lang);
+    mkdirSync(folder, { recursive: true });
+    writeFileSync(join(folder, "courses.json"), JSON.stringify(overlays));
+  }
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const root = fileURLToPath(new URL("../", import.meta.url));
   buildWordContent(PACKS, join(root, "content-src"), join(root, "content"));
   buildGrammarContent(readGrammarTopics(root), join(root, "content-src"), join(root, "content"));
+  buildCourseContent(readCourseSources(root), join(root, "content-src"), join(root, "content"));
 }

@@ -95,7 +95,7 @@ function tableRows(line: string): string[] | null {
   return line.includes("|") ? splitRow(line.trimStart().startsWith("|") ? line : "|" + line) : null;
 }
 
-function tables(lines: string[]): string[][][] {
+export function tables(lines: string[]): string[][][] {
   const rows = lines.map(tableRows);
   const result: string[][][] = [];
   for (let i = 1; i < rows.length; i++) {

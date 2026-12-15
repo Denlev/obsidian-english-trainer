@@ -1,7 +1,7 @@
 import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { loadI18n, russian, type LabelKey, type Language } from "./i18n/index.ts";
-import { learnerCourse, learnerCourseUnit, learnerRows, readLearnerGrammar, readLearnerPacks } from "./i18n/content.ts";
+import { learnerCourse, learnerCourseUnit, learnerRows, readCourseOverlays, readLearnerGrammar, readLearnerPacks, type CourseOverlays } from "./i18n/content.ts";
 import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
@@ -91,6 +91,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   i18n = russian;
   packs: Pack[] = PACKS;
   grammar: GrammarTopic[] = GRAMMAR;
+  private courseOverlays: CourseOverlays = {};
   private settingsTab?: SettingsTab;
   private writes: Promise<void> = Promise.resolve();
   private languageRequest = 0;
@@ -107,8 +108,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async onload(): Promise<void> {
     this.data = mergeData(await this.loadData());
     const i18n = await loadI18n(this.data.settings.language);
-    const [packs, grammar] = await this.readContent(i18n);
-    this.applyLocale(i18n, packs, grammar);
+    this.applyLocale(i18n, ...await this.readContent(i18n));
     this.srs = await Srs.create();
     this.loadVoices();
 
@@ -160,15 +160,20 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     }
   }
 
-  private readContent(i18n: typeof russian): Promise<[Pack[], GrammarTopic[]]> {
+  private readContent(i18n: typeof russian): Promise<[Pack[], GrammarTopic[], CourseOverlays]> {
     const read = (path: string) => this.app.vault.adapter.read(`${this.pluginDir()}/${path}`);
-    return Promise.all([readLearnerPacks(PACKS, i18n, read), readLearnerGrammar(GRAMMAR, i18n.language, read)]);
+    return Promise.all([
+      readLearnerPacks(PACKS, i18n, read),
+      readLearnerGrammar(GRAMMAR, i18n.language, read),
+      readCourseOverlays(i18n.language, read),
+    ]);
   }
 
-  private applyLocale(i18n: typeof russian, packs: Pack[], grammar: GrammarTopic[]): void {
+  private applyLocale(i18n: typeof russian, packs: Pack[], grammar: GrammarTopic[], courseOverlays: CourseOverlays): void {
     this.i18n = i18n;
     this.packs = packs;
     this.grammar = grammar;
+    this.courseOverlays = courseOverlays;
   }
 
   async setLanguage(language: Language): Promise<boolean> {
@@ -176,7 +181,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     try {
       if (this.i18n.language === language) return await this.enqueueWrite(async () => request === this.languageRequest);
       const i18n = await loadI18n(language);
-      const [packs, grammar] = await this.readContent(i18n);
+      const content = await this.readContent(i18n);
       if (request !== this.languageRequest) return false;
       return await this.enqueueWrite(async () => {
         if (request !== this.languageRequest) return false;
@@ -190,7 +195,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
         this.data.settings.language = language;
         this.speechRequest++;
         window.speechSynthesis?.cancel();
-        this.applyLocale(i18n, packs, grammar);
+        this.applyLocale(i18n, ...content);
         if (!this.commandsNeedReload) {
           try {
             this.registerCommands(true);
@@ -322,23 +327,23 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     const adapter = this.app.vault.adapter;
     const root = this.materialsDir();
     if (!(await adapter.exists(root))) return [];
-    const courses: CourseInfo[] = [];
+    const courses: { course: CourseInfo; folder: string }[] = [];
     for (const folder of (await adapter.list(root)).folders) {
       try {
         const course = JSON.parse(await adapter.read(`${folder}/course.json`)) as CourseInfo;
-        if (course?.id && Array.isArray(course.sections)) courses.push(course);
+        if (course?.id && Array.isArray(course.sections)) courses.push({ course, folder: folder.split("/").at(-1)! });
       } catch {
         // Not a course folder or a broken file: skip it.
       }
     }
-    return courses.map((course) => learnerCourse(course, this.i18n))
+    return courses.map(({ course, folder }) => learnerCourse(course, this.i18n, this.courseOverlays, folder))
       .sort((x, y) => this.i18n.language === "ru" ? x.title.localeCompare(y.title) : this.i18n.collator.compare(x.title, y.title));
   }
 
   async readCourseUnit(courseId: string, unitId: string): Promise<CourseUnit | null> {
     try {
       const unit = JSON.parse(await this.app.vault.adapter.read(`${this.materialsDir()}/${courseId}/units/${unitId}.json`)) as CourseUnit;
-      return learnerCourseUnit(courseId, unit, this.i18n);
+      return learnerCourseUnit(courseId, unit, this.i18n, this.courseOverlays, unitId);
     } catch {
       return null;
     }

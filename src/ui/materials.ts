@@ -1,5 +1,7 @@
 import type { I18n } from "../i18n/index.ts";
+import { isBundledCourse } from "../i18n/course-overlay.ts";
 import type { Ctx, PageIntent } from "../controller.ts";
+import { withoutAccents } from "../search.ts";
 import {
   allUnits,
   answerMatches,
@@ -15,6 +17,7 @@ import {
   type RuleBlock,
 } from "../course.ts";
 import { button, h, icon, inline, progressBar, View } from "./dom.ts";
+import { addHints } from "./hints.ts";
 import { listenControls } from "./listen.ts";
 import { attachWordLookup, wrapLookupWords } from "./word-lookup.ts";
 
@@ -138,8 +141,9 @@ export class MaterialsView extends View {
     search.value = this.query;
     const list = h("div", { cls: "ew-mat-sections" });
     const draw = () => {
-      const q = this.query.trim().toLowerCase();
-      const match = (u: CourseUnitRef) => !q || u.number.toLowerCase() === q || u.title.toLowerCase().includes(q) || (u.ru ?? "").toLowerCase().includes(q);
+      const fold = (text: string) => this.ctx.i18n.language === "ru" ? text.toLowerCase() : withoutAccents(text.toLowerCase());
+      const q = fold(this.query.trim());
+      const match = (u: CourseUnitRef) => !q || fold(u.number) === q || fold(u.title).includes(q) || fold(u.ru ?? "").includes(q);
       const sections = course.sections
         .map((s) => ({ s, units: s.units.filter(match) }))
         .filter((x) => x.units.length);
@@ -245,7 +249,9 @@ export class MaterialsView extends View {
       this.tabButton(this.ctx.i18n.t("exercisesTab", { count: unit.exercises.length }), "pencil", tab === "exercises", () => this.go({ kind: "unit", course, ref, tab: "exercises" })),
     ]);
     const body = h("div", { cls: "ew-mat-body" });
-    this.setContent(this.unitHeader(course, ref, unit), unit.ru ? h("p", { cls: "ew-mat-unit-ru", text: unit.ru }) : null, tabs, body, this.unitFoot(course, ref, unit, tab));
+    const summary = unit.ru ? h("p", { cls: "ew-mat-unit-ru", text: unit.ru }) : null;
+    if (summary && this.localizedCourse(course)) addHints(summary, this.ctx.i18n.language);
+    this.setContent(this.unitHeader(course, ref, unit), summary, tabs, body, this.unitFoot(course, ref, unit, tab));
     if (tab === "rules") {
       this.mdCleanups.push(attachWordLookup(body, this.ctx, unit.glossary));
       await this.drawRules(course, unit, body, seq);
@@ -289,20 +295,35 @@ export class MaterialsView extends View {
 
   private async drawRules(course: CourseInfo, unit: CourseUnit, host: HTMLElement, seq: number): Promise<void> {
     if (!unit.rules.length && this.ctx.i18n.language !== "ru") host.append(h("p", { cls: "ew-muted", text: this.ctx.i18n.t("courseTextUnavailable") }));
+    const localized = this.localizedCourse(course);
     for (const block of unit.rules) {
-      const el = await this.ruleBlock(course, block, seq);
-      if (unit.kind === "story") this.addListen(el);
+      const story = unit.kind === "story";
+      const el = await this.ruleBlock(course, block, seq, localized && !story);
       if (seq !== this.seq) return;
+      if (story) this.addListen(el, localized);
+      if (localized) addHints(el, this.ctx.i18n.language);
+      el.querySelectorAll<HTMLElement>(".ew-mat-md").forEach(wrapLookupWords);
       host.append(el);
     }
   }
 
+  private localizedCourse(course: CourseInfo): boolean {
+    return this.ctx.i18n.language !== "ru" && isBundledCourse(course.id);
+  }
+
   /** «Слушать» on a story block: the built-in voice reads its English text; a second tap stops it. */
-  private addListen(block: HTMLElement): void {
+  private addListen(block: HTMLElement, localized: boolean): void {
     const text = [...block.querySelectorAll<HTMLElement>(".ew-mat-md")]
-      .flatMap((md) => md.innerText.split(/\n+/))
-      // Russian lines (attribution, notes) are not for the English voice.
-      .filter((line) => line.trim() && !/[а-яё]/i.test(line))
+      .flatMap((md) => {
+        // The free stories put credits in an italic paragraph and the original audio in a link.
+        const passage = localized ? md.cloneNode(true) as HTMLElement : md;
+        if (localized) {
+          for (const el of passage.querySelectorAll("p > em:only-child, p > a:only-child")) {
+            if (el.parentElement?.textContent === el.textContent && (el.matches("a") || el.querySelector("a"))) el.parentElement?.remove();
+          }
+        }
+        return passage.innerText.split(/\n+/).filter((line) => line.trim() && !/[а-яё]/i.test(line));
+      })
       .join("\n");
     if (!text) return;
     const b = button(this.ctx.i18n.t("listen"), () => {
@@ -313,7 +334,7 @@ export class MaterialsView extends View {
     block.prepend(b);
   }
 
-  private async ruleBlock(course: CourseInfo, block: RuleBlock, seq: number): Promise<HTMLElement> {
+  private async ruleBlock(course: CourseInfo, block: RuleBlock, seq: number, localizedMarkdown: boolean): Promise<HTMLElement> {
     const el = h("section", { cls: "ew-card ew-mat-rule" }, [
       block.label || block.title
         ? h("h3", { cls: "ew-mat-rule-head" }, [block.label ? h("span", { cls: "ew-mat-label", text: block.label }) : null, block.title ? h("span", { text: block.title }) : null])
@@ -324,7 +345,7 @@ export class MaterialsView extends View {
       if ("img" in part) {
         el.append(this.picture(course, part.img, part.alt, part.width));
       } else {
-        const md = h("div", { cls: "ew-mat-md ew-article markdown-rendered", attr: { lang: "en" } });
+        const md = h("div", { cls: "ew-mat-md ew-article markdown-rendered", attr: { lang: localizedMarkdown ? this.ctx.i18n.language : "en" } });
         el.append(md);
         const cleanup = await this.ctx.renderMarkdown(part.md, md);
         if (seq !== this.seq) {
@@ -333,7 +354,6 @@ export class MaterialsView extends View {
         }
         this.mdCleanups.push(cleanup);
         breakAfterSlash(md);
-        wrapLookupWords(md);
       }
     }
     return el;

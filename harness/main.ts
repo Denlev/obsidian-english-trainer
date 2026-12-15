@@ -1,7 +1,8 @@
 import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
 import { isLanguage, loadI18n } from "../src/i18n/index.ts";
-import { isBundledCourse, learnerCourse, learnerCourseUnit, learnerRows, readLearnerGrammar, readLearnerPacks } from "../src/i18n/content.ts";
+import { learnerCourse, learnerCourseUnit, learnerRows, readCourseOverlays, readLearnerGrammar, readLearnerPacks } from "../src/i18n/content.ts";
+import { isBundledCourse } from "../src/i18n/course-overlay.ts";
 import { renderSettings, type SettingsContext } from "../src/ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "../src/course.ts";
 import { recordExercise } from "../src/course.ts";
@@ -34,9 +35,10 @@ async function boot() {
   const preferred = params.get("lang") ?? localStorage.getItem("ew-harness-language");
   if (isLanguage(preferred)) data.settings.language = preferred;
   let i18n = await loadI18n(data.settings.language);
-  let [packs, grammar] = await Promise.all([
+  let [packs, grammar, courseOverlays] = await Promise.all([
     readLearnerPacks(PACKS, i18n, readContent),
     readLearnerGrammar(GRAMMAR, i18n.language, readContent),
+    readCourseOverlays(i18n.language, readContent),
   ]);
   let languageRequest = 0;
   document.documentElement.lang = i18n.language;
@@ -110,9 +112,10 @@ async function boot() {
       if (i18n.language === language) return true;
       try {
         const next = await loadI18n(language);
-        const [nextPacks, nextGrammar] = await Promise.all([
+        const [nextPacks, nextGrammar, nextCourseOverlays] = await Promise.all([
           readLearnerPacks(PACKS, next, readContent),
           readLearnerGrammar(GRAMMAR, next.language, readContent),
+          readCourseOverlays(next.language, readContent),
         ]);
         if (request !== languageRequest) return false;
         localStorage.setItem("ew-harness-language", language);
@@ -120,6 +123,7 @@ async function boot() {
         i18n = next;
         packs = nextPacks;
         grammar = nextGrammar;
+        courseOverlays = nextCourseOverlays;
       } catch {
         return false;
       }
@@ -149,13 +153,15 @@ async function boot() {
     listCourses: async () => {
       const ids: string[] = await fetch("materials/index.json").then((r) => (r.ok ? r.json() : []), () => []);
       const visible = params.has("bundled") ? ids.filter(isBundledCourse) : ids;
-      const courses = await Promise.all(visible.map((id) => fetch(`materials/${id}/course.json`).then((r) => (r.ok ? r.json() : null), () => null)));
-      return (courses.filter(Boolean) as CourseInfo[]).map((course) => learnerCourse(course, i18n))
+      const courses = await Promise.all(visible.map((folder) => fetch(`materials/${folder}/course.json`)
+        .then((r) => (r.ok ? r.json() as Promise<CourseInfo> : null), () => null)
+        .then((course) => ({ folder, course }))));
+      return courses.flatMap(({ folder, course }) => course ? [learnerCourse(course, i18n, courseOverlays, folder)] : [])
         .sort((a, b) => i18n.language === "ru" ? a.title.localeCompare(b.title) : i18n.collator.compare(a.title, b.title));
     },
     readCourseUnit: async (courseId, unitId) => {
       const unit = await fetch(`materials/${courseId}/units/${unitId}.json`).then((r) => (r.ok ? r.json() as Promise<CourseUnit> : null), () => null);
-      return unit ? learnerCourseUnit(courseId, unit, i18n) : null;
+      return unit ? learnerCourseUnit(courseId, unit, i18n, courseOverlays, unitId) : null;
     },
     courseFileUrl: (courseId, path) => `materials/${courseId}/${path}`,
     readStudyRows: async () => learnerRows(parseStudyTable(md), packs, i18n.language),
