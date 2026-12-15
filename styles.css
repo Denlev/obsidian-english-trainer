@@ -3476,6 +3476,10 @@
 .ew-mat-sections {
   gap: 18px;
 }
+.ew-root .ew-mat-download > .ew-btn {
+  min-height: 44px;
+  white-space: normal;
+}
 .ew-mat-section {
   display: flex;
   flex-direction: column;

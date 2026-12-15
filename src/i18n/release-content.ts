@@ -44,7 +44,7 @@ async function matches(bytes: ArrayBuffer, expected: Checksum): Promise<boolean>
 }
 
 export function checkCancelled(signal: AbortSignal): void {
-  if (signal.aborted) throw new Error("Language selection cancelled");
+  if (signal.aborted) throw new Error("Content download cancelled");
 }
 
 type ContentAdapter = Pick<DataAdapter, "exists" | "readBinary" | "mkdir" | "writeBinary" | "rename" | "remove">;
@@ -102,14 +102,19 @@ export class ReleaseContentStore {
     return this.cached("shared", this.release.shared);
   }
 
+  async prepareShared(signal: AbortSignal, progress: LanguageProgressCallback): Promise<ContentFiles> {
+    const shared = await this.readShared();
+    return shared ?? await this.download("shared", this.release.shared, "shared", signal, progress);
+  }
+
   async prepare(language: DownloadLanguage, signal: AbortSignal, progress: LanguageProgressCallback): Promise<{
     files: ContentFiles;
     shared: ContentFiles;
   }> {
     progress("checking");
-    const [local, shared] = await Promise.all([this.readLanguage(language), this.readShared()]);
+    const local = await this.readLanguage(language);
     const files = local.complete ? local.files : await this.download(language, this.release.languages[language], "language", signal, progress);
-    return { files, shared: shared ?? await this.download("shared", this.release.shared, "shared", signal, progress) };
+    return { files, shared: await this.prepareShared(signal, progress) };
   }
 
   private async download(

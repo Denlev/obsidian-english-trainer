@@ -2,10 +2,13 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import test from "node:test";
+import { setTimeout as delay } from "node:timers/promises";
 import { buildSync } from "esbuild";
 import type { RequestUrlParam, RequestUrlResponse } from "obsidian";
 import type { PluginData } from "../src/data.ts";
 import type EnglishWordsPlugin from "../src/main.ts";
+import type { MaterialsView } from "../src/ui/materials.ts";
+import { FREE_COURSE_IDS } from "../src/i18n/course-overlay.ts";
 import { LANGUAGE_FILES, type LanguageProgress, type ReleaseContent } from "../src/i18n/release-content.ts";
 
 const root = "test-plugin/content";
@@ -39,6 +42,10 @@ class MemoryAdapter {
   moves: string[] = [];
 
   async exists(path: string) { return this.dirs.has(path) || this.files.has(path); }
+  async list(path: string) {
+    return { folders: [...this.dirs].filter((dir) => dir.startsWith(`${path}/`) && !dir.slice(path.length + 1).includes("/")), files: [] };
+  }
+  async read(path: string) { return new TextDecoder().decode(await this.readBinary(path)); }
   async readBinary(path: string) {
     const bytes = this.files.get(path);
     if (!bytes) throw new Error("Missing file");
@@ -55,6 +62,50 @@ class MemoryAdapter {
     this.moves.push(to);
   }
 }
+
+class Element extends EventTarget {
+  className = "";
+  hidden = false;
+  disabled = false;
+  style = { setProperty() {} };
+  private text = "";
+  private children: Element[] = [];
+
+  set textContent(text: string) { this.text = text; this.children = []; }
+  get textContent(): string { return this.text + this.children.map((child) => child.textContent).join(""); }
+  setAttribute() {}
+  focus() {}
+  contains(element: Element): boolean {
+    return element === this || this.children.some((child) => child.contains(element));
+  }
+  append(...children: Element[]) { this.children.push(...children); }
+  replaceChildren(...children: Element[]) { this.children = children; }
+  find(match: (element: Element) => boolean): Element | undefined {
+    if (match(this)) return this;
+    for (const child of this.children) {
+      const found = child.find(match);
+      if (found) return found;
+    }
+  }
+}
+
+async function waitForElement(root: Element, match: (element: Element) => boolean): Promise<Element> {
+  for (let i = 0; i < 200; i++) {
+    const element = root.find(match);
+    if (element) return element;
+    await delay(5);
+  }
+  throw new Error("Materials did not render the expected element");
+}
+
+const hasClass = (name: string) => (el: Element) => el.className.split(" ").includes(name);
+const buttonWith = (label: string) => (el: Element) => !el.hidden && hasClass("ew-btn")(el) && el.textContent === label;
+const courseWith = (title: string) => (el: Element) => hasClass("ew-mat-course-title")(el) && el.textContent === title;
+const click = (el: Element) => {
+  assert.equal(el.disabled, false);
+  assert.equal(el.hidden, false);
+  el.dispatchEvent(new Event("click"));
+};
 
 function response(arrayBuffer: ArrayBuffer): RequestUrlResponse {
   return { status: 200, arrayBuffer, headers: {}, text: "", json: null };
@@ -97,6 +148,7 @@ async function setup(
     FuzzySuggestModal: class {},
     PluginSettingTab: class { containerEl = { isConnected: false }; },
     normalizePath: (path: string) => path,
+    setIcon() {},
     requestUrl: async (request: RequestUrlParam) => {
       requests.push(request.url);
       return options.request(request);
@@ -105,22 +157,113 @@ async function setup(
   let code = compiled.get(content.release.version);
   if (code === undefined) {
     code = buildSync({
-      entryPoints: ["src/main.ts"], bundle: true, write: false, platform: "node", external: ["obsidian"],
+      stdin: {
+        contents: 'export { default as Plugin } from "./src/main.ts"; export { MaterialsView } from "./src/ui/materials.ts";',
+        resolveDir: process.cwd(), loader: "ts",
+      },
+      bundle: true, write: false, platform: "node", external: ["obsidian"],
       define: { __DEV__: "false", __RELEASE_CONTENT__: JSON.stringify(content.release) },
     }).outputFiles[0].text;
     compiled.set(content.release.version, code);
   }
-  const module = { exports: {} as { default: new () => EnglishWordsPlugin } };
-  new Function("module", "exports", "require", "window", code)(
-    module, module.exports, (id: string) => id === "obsidian" ? obsidian : requireDependency(id), {},
+  const module = { exports: {} as { Plugin: new () => EnglishWordsPlugin; MaterialsView: typeof MaterialsView } };
+  const document = { createElement: () => new Element() };
+  new Function("module", "exports", "require", "window", "document", code)(
+    module, module.exports, (id: string) => id === "obsidian" ? obsidian : requireDependency(id), {}, document,
   );
-  const plugin = new module.exports.default();
+  const plugin = new module.exports.Plugin();
   await plugin.onload();
-  return { plugin, requests, saves, adapter, options };
+  const openMaterials = () => {
+    const view = new module.exports.MaterialsView(plugin);
+    view.render();
+    return view.root as unknown as Element;
+  };
+  return { plugin, requests, saves, adapter, options, openMaterials };
 }
 
 const select = (plugin: EnglishWordsPlugin, language: "es" | "ru" = "es") =>
   plugin.setLanguage(language, new AbortController().signal, () => {});
+
+const sharedUrl = "https://github.com/Denlev/obsidian-english-trainer/releases/download/1.0.0/free-courses.json";
+const sharedPath = `${root}/shared/${first.shared.sha256}.json`;
+const downloadLabel = "Скачать бесплатные курсы (0,6 МБ)";
+
+function installCourse(adapter: MemoryAdapter, id: string, title: string) {
+  const root = "test-plugin/materials";
+  adapter.dirs.add(root);
+  adapter.dirs.add(`${root}/${id}`);
+  adapter.files.set(`${root}/${id}/course.json`, encode(JSON.stringify({ id, title, sections: [] })));
+}
+
+test("Russian Materials downloads only the shared courses and shows them in place", async () => {
+  const adapter = new MemoryAdapter();
+  installCourse(adapter, "private", "Private course");
+  const privateFiles = new Map(adapter.files);
+  const pending = deferred<RequestUrlResponse>();
+  const requested = deferred<void>();
+  const { plugin, requests, saves, openMaterials } = await setup(first, "ru", adapter, async () => {
+    requested.resolve();
+    return pending.promise;
+  });
+  const materials = openMaterials();
+  const download = await waitForElement(materials, buttonWith(downloadLabel));
+  assert.ok(materials.find(courseWith("Private course")));
+  assert.deepEqual(requests, []);
+  click(download);
+  await requested.promise;
+  assert.ok(materials.find(buttonWith("Отмена")));
+  assert.ok(materials.textContent.includes("Скачиваем с GitHub: Бесплатные курсы английского…"));
+  assert.ok(!materials.find(courseWith("Classics")));
+  pending.resolve(response(first.sharedBytes));
+  await waitForElement(materials, courseWith("Classics"));
+  assert.ok(materials.find(courseWith("Private course")));
+  assert.ok(!materials.find(buttonWith(downloadLabel)));
+  assert.equal(plugin.i18n.language, "ru");
+  assert.deepEqual(requests, [sharedUrl]);
+  assert.deepEqual(saves, []);
+  assert.deepEqual(adapter.moves, [sharedPath]);
+  assert.deepEqual(adapter.files, new Map([...privateFiles, [sharedPath, first.sharedBytes]]));
+});
+
+test("Materials shows cached or installed free courses without a download button", async () => {
+  const cached = new MemoryAdapter();
+  cached.files.set(sharedPath, first.sharedBytes);
+  const installed = new MemoryAdapter();
+  for (const id of FREE_COURSE_IDS) installCourse(installed, id, id === "classics" ? "Classics" : id);
+  for (const adapter of [cached, installed]) {
+    const { openMaterials, requests } = await setup(first, "ru", adapter);
+    const materials = openMaterials();
+    await waitForElement(materials, courseWith("Classics"));
+    assert.ok(!materials.find(buttonWith(downloadLabel)));
+    assert.deepEqual(requests, []);
+  }
+});
+
+test("Materials can retry a failed download and cancel while waiting for GitHub", async () => {
+  const { adapter, openMaterials, options, requests } = await setup();
+  options.request = async () => ({ ...response(first.sharedBytes), status: 503 });
+  const materials = openMaterials();
+  click(await waitForElement(materials, buttonWith(downloadLabel)));
+  const retry = await waitForElement(materials, buttonWith("Повторить"));
+  assert.ok(materials.textContent.includes("Не удалось скачать файлы с GitHub."));
+  assert.deepEqual(adapter.moves, []);
+  const pending = deferred<RequestUrlResponse>();
+  const requested = deferred<void>();
+  options.request = async () => {
+    requested.resolve();
+    return pending.promise;
+  };
+  click(retry);
+  await requested.promise;
+  click(await waitForElement(materials, buttonWith("Отмена")));
+  assert.ok(materials.textContent.includes("Загрузка отменена."));
+  pending.resolve(response(first.sharedBytes));
+  options.request = async () => response(first.sharedBytes);
+  click(retry);
+  await waitForElement(materials, courseWith("Classics"));
+  assert.deepEqual(requests, [sharedUrl, sharedUrl, sharedUrl]);
+  assert.deepEqual(adapter.moves, [sharedPath]);
+});
 
 test("requestUrl downloads matching release assets and switches only after both are verified", async () => {
   const shared = deferred<RequestUrlResponse>();

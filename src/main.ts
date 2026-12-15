@@ -94,15 +94,19 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   packs: Pack[] = PACKS;
   grammar: GrammarTopic[] = GRAMMAR;
   private courseOverlays: CourseOverlays = {};
-  private sharedCourses: ContentFiles = {};
+  private sharedCourses?: ContentFiles;
   private localCourseIds = new Set<string>();
   private contentStore!: ReleaseContentStore;
-  languageContentMissing = false;
+  private languageFilesComplete = true;
   private settingsTab?: SettingsTab;
   private writes: Promise<void> = Promise.resolve();
   private languageRequest?: AbortController;
   private speechRequest = 0;
   private commandRefreshFailed = false;
+
+  get languageContentMissing(): boolean {
+    return this.i18n.language !== "ru" && (!this.languageFilesComplete || !this.sharedCourses);
+  }
 
   get commandsNeedReload(): boolean {
     return this.commandRefreshFailed || typeof this.removeCommand !== "function";
@@ -119,8 +123,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
       this.contentStore.readLanguage(i18n.language),
       this.contentStore.readShared(),
     ]);
-    this.sharedCourses = shared ?? {};
-    this.languageContentMissing = i18n.language !== "ru" && (!local.complete || !shared);
+    this.sharedCourses = shared;
+    this.languageFilesComplete = local.complete;
     this.applyLocale(i18n, ...await this.readContent(i18n, local.files));
     this.srs = await Srs.create();
     this.loadVoices();
@@ -221,7 +225,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
           window.speechSynthesis?.cancel();
         }
         if (prepared) this.sharedCourses = prepared.shared;
-        this.languageContentMissing = false;
+        this.languageFilesComplete = true;
         this.applyLocale(i18n, ...content);
         if (changed && !this.commandsNeedReload) {
           try {
@@ -355,6 +359,25 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     return `${this.pluginDir()}/materials`;
   }
 
+  get freeCoursesAvailable(): boolean {
+    return !!this.sharedCourses || FREE_COURSE_IDS.every((id) => this.localCourseIds.has(id));
+  }
+
+  async downloadFreeCourses(cancel: AbortSignal, progress: LanguageProgressCallback): Promise<LanguageResult> {
+    try {
+      checkCancelled(cancel);
+      if (this.freeCoursesAvailable) return "success";
+      progress("checking");
+      const shared = await this.contentStore.prepareShared(cancel, progress);
+      checkCancelled(cancel);
+      this.sharedCourses = shared;
+      return "success";
+    } catch (error) {
+      if (cancel.aborted) return "cancelled";
+      return error instanceof ContentDownloadError ? error.kind : "failed";
+    }
+  }
+
   async listCourses(): Promise<CourseInfo[]> {
     const adapter = this.app.vault.adapter;
     const root = this.materialsDir();
@@ -370,7 +393,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     }
     this.localCourseIds = new Set(courses.map(({ course }) => course.id));
     for (const folder of FREE_COURSE_IDS) {
-      const text = this.sharedCourses[`${folder}/course.json`];
+      const text = this.sharedCourses?.[`${folder}/course.json`];
       if (text && !this.localCourseIds.has(folder)) courses.push({ course: JSON.parse(text) as CourseInfo, folder });
     }
     return courses.map(({ course, folder }) => learnerCourse(course, this.i18n, this.courseOverlays, folder))
@@ -380,7 +403,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async readCourseUnit(courseId: string, unitId: string): Promise<CourseUnit | null> {
     try {
       const path = `${courseId}/units/${unitId}.json`;
-      const shared = !this.localCourseIds.has(courseId) ? this.sharedCourses[path] : undefined;
+      const shared = !this.localCourseIds.has(courseId) ? this.sharedCourses?.[path] : undefined;
       const unit = JSON.parse(shared ?? await this.app.vault.adapter.read(`${this.materialsDir()}/${path}`)) as CourseUnit;
       return learnerCourseUnit(courseId, unit, this.i18n, this.courseOverlays, unitId);
     } catch {
@@ -389,7 +412,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   courseFileUrl(courseId: string, path: string): string {
-    const image = this.sharedCourses[`${courseId}/${path}`];
+    const image = this.sharedCourses?.[`${courseId}/${path}`];
     if (!this.localCourseIds.has(courseId) && path.endsWith(".svg") && image) {
       return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(image)}`;
     }

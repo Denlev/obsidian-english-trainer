@@ -45,7 +45,9 @@ export interface Ctx {
   recordGrammar(id: string, result: { correct: number; total: number; shown: number[]; practice: boolean }): GrammarProgress;
   /** Turns reviews of a topic in training on or off. */
   setGrammarReview(id: string, on: boolean): void;
-  /** Extra materials: courses found in the plugin's materials folder. */
+  readonly freeCoursesAvailable: boolean;
+  downloadFreeCourses(cancel: AbortSignal, progress: LanguageProgressCallback): Promise<LanguageResult>;
+  /** Extra materials: courses from the shared cache and the plugin's materials folder. */
   listCourses(): Promise<CourseInfo[]>;
   readCourseUnit(courseId: string, unitId: string): Promise<CourseUnit | null>;
   /** A URL for a picture of a course (path relative to the course folder). */

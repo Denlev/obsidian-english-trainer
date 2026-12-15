@@ -1,29 +1,30 @@
 import type { Ctx } from "../controller.ts";
-import { LANGUAGES, type LabelKey, type Language } from "../i18n/index.ts";
-import type { LanguageResult } from "../i18n/release-content.ts";
+import { LANGUAGES, type I18n, type LabelKey, type Language } from "../i18n/index.ts";
+import type { LanguageProgressCallback, LanguageResult } from "../i18n/release-content.ts";
 import { button, h, openSheet, sheetOption } from "./dom.ts";
 
 const resultMessages = {
   cancelled: "languageCancelled",
   network: "languageNetworkFailed",
   integrity: "languageIntegrityFailed",
-  failed: "languageFailed",
-} satisfies Record<Exclude<LanguageResult, "success">, LabelKey>;
+} satisfies Record<Exclude<LanguageResult, "success" | "failed">, LabelKey>;
 
-export function languageDownload(
-  ctx: Pick<Ctx, "i18n" | "setLanguage">,
+type Download = (signal: AbortSignal, progress: LanguageProgressCallback) => Promise<LanguageResult>;
+
+export function contentDownload(
+  i18n: I18n,
   onPending: (pending: boolean) => void,
   onDone: (result: LanguageResult) => void,
+  messages: { checking: LabelKey; failed: LabelKey } = { checking: "languageChecking", failed: "languageFailed" },
 ) {
-  const { i18n } = ctx;
   const status = h("p", { cls: "ew-muted ew-small", attr: { role: "status" } });
   let attempt: AbortController | undefined;
-  let selected: Language;
+  let restart: (() => void) | undefined;
   const cancelButton = button(i18n.t("languageCancel"), () => {
     stop();
     showResult("cancelled");
   });
-  const retry = button(i18n.t("languageRetry"), () => void start(selected));
+  const retry = button(i18n.t("languageRetry"), () => restart?.());
   cancelButton.hidden = retry.hidden = true;
   const el = h("div", { cls: "ew-language-download" }, [status, cancelButton, retry]);
 
@@ -35,27 +36,27 @@ export function languageDownload(
   function showResult(result: LanguageResult): void {
     cancelButton.hidden = true;
     retry.hidden = result === "success";
-    status.textContent = result === "success" ? "" : i18n.t(resultMessages[result]);
+    status.textContent = result === "success" ? "" : i18n.t(result === "failed" ? messages.failed : resultMessages[result]);
     onPending(false);
     onDone(result);
     if (!retry.hidden) retry.focus({ preventScroll: true });
   }
 
-  async function start(language: Language): Promise<void> {
+  async function start(download: Download, languageAsset = i18n.t("languageFreeCourses")): Promise<void> {
     if (attempt) return;
-    selected = language;
+    restart = () => void start(download, languageAsset);
     const controller = new AbortController();
     attempt = controller;
     onPending(true);
-    status.textContent = i18n.t("languageChecking");
+    status.textContent = i18n.t(messages.checking);
     retry.hidden = true;
     cancelButton.hidden = false;
     cancelButton.focus({ preventScroll: true });
-    const result = await ctx.setLanguage(language, controller.signal, (phase) => {
+    const result = await download(controller.signal, (phase) => {
       if (attempt !== controller) return;
-      status.textContent = phase === "checking" ? i18n.t("languageChecking")
+      status.textContent = phase === "checking" ? i18n.t(messages.checking)
         : phase === "verifying" ? i18n.t("languageVerifying")
-        : i18n.t("languageDownloading", { asset: phase === "shared" ? i18n.t("languageFreeCourses") : LANGUAGES[language] });
+        : i18n.t("languageDownloading", { asset: phase === "shared" ? i18n.t("languageFreeCourses") : languageAsset });
     });
     if (attempt !== controller) return;
     attempt = undefined;
@@ -63,6 +64,18 @@ export function languageDownload(
   }
 
   return { el, start, stop };
+}
+
+export function languageDownload(
+  ctx: Pick<Ctx, "i18n" | "setLanguage">,
+  onPending: (pending: boolean) => void,
+  onDone: (result: LanguageResult) => void,
+) {
+  const download = contentDownload(ctx.i18n, onPending, onDone);
+  return {
+    ...download,
+    start: (language: Language) => download.start((signal, progress) => ctx.setLanguage(language, signal, progress), LANGUAGES[language]),
+  };
 }
 
 export function languageButton(ctx: Ctx, host: HTMLElement): HTMLButtonElement {

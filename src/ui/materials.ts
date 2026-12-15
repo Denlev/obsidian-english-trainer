@@ -18,6 +18,7 @@ import {
 } from "../course.ts";
 import { button, h, icon, inline, progressBar, View } from "./dom.ts";
 import { addHints } from "./hints.ts";
+import { contentDownload } from "./language.ts";
 import { listenControls } from "./listen.ts";
 import { attachWordLookup, wrapLookupWords } from "./word-lookup.ts";
 
@@ -39,6 +40,7 @@ export class MaterialsView extends View {
   private intent: PageIntent;
   private query = "";
   private mdCleanups: (() => void)[] = [];
+  private downloadCard?: HTMLElement;
   /** Bumped on every screen change, so a unit that finishes loading late doesn't draw over a newer screen. */
   private seq = 0;
 
@@ -55,8 +57,9 @@ export class MaterialsView extends View {
 
   private async load(): Promise<void> {
     const seq = this.seq;
-    this.courses = await this.ctx.listCourses();
+    const courses = await this.ctx.listCourses();
     if (seq !== this.seq) return;
+    this.courses = courses;
     const { course: cid, unit: uid, exercises } = this.intent;
     this.intent = {};
     // The page always opens on the list of materials; a course opens only when asked for by id.
@@ -90,6 +93,31 @@ export class MaterialsView extends View {
 
   // ---------- courses ----------
 
+  private freeCoursesCard(): HTMLElement {
+    if (this.downloadCard) return this.downloadCard;
+    const { i18n } = this.ctx;
+    const trigger = button(i18n.t("materialsDownloadFreeCourses"), () => {
+      void download.start((signal, progress) => this.ctx.downloadFreeCourses(signal, progress));
+    }, { cls: "ew-btn-primary", icon: "download" });
+    const download = contentDownload(i18n, (pending) => { trigger.disabled = pending; }, async (result) => {
+      if (result !== "success") return;
+      const courses = await this.ctx.listCourses();
+      if (this.downloadCard !== card) return;
+      this.courses = courses;
+      if (this.root.contains(card)) {
+        this.focus();
+        this.renderList();
+      }
+    }, { checking: "materialsCheckingFreeCourses", failed: "materialsFreeCoursesFailed" });
+    const card = h("section", { cls: "ew-card ew-mat-download" }, [trigger, download.el]);
+    this.downloadCard = card;
+    this.cleanups.push(() => {
+      download.stop();
+      this.downloadCard = undefined;
+    });
+    return card;
+  }
+
   private renderList(): void {
     const header = h("header", { cls: "ew-header" }, [
       h("div", {}, [
@@ -97,7 +125,8 @@ export class MaterialsView extends View {
         h("p", { cls: "ew-subtitle", text: this.ctx.i18n.t("materialsDescription") }),
       ]),
     ]);
-    if (!this.courses.length) {
+    const download = this.ctx.freeCoursesAvailable ? null : this.freeCoursesCard();
+    if (!this.courses.length && !download) {
       this.setContent(
         header,
         h("section", { cls: "ew-card ew-empty" }, [
@@ -110,6 +139,7 @@ export class MaterialsView extends View {
     }
     this.setContent(
       header,
+      download,
       h("div", { cls: "ew-mat-courses" }, this.courses.map((c) => {
         const units = allUnits(c);
         const ready = units.filter((u) => u.ready).length;

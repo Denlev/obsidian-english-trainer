@@ -42,6 +42,9 @@ async function boot() {
     readCourseOverlays(i18n.language, readContent),
   ]);
   let languageRequest = 0;
+  // ?courses=missing shows the Materials download card. Add &download=failure to try Retry.
+  let freeCoursesAvailable = params.get("courses") !== "missing";
+  let failCourseDownload = params.get("download") === "failure";
   document.documentElement.lang = i18n.language;
   const seeded = params.get("empty") !== "1";
   let md = seeded ? `${TABLE_HEADER}\n${USER_ROWS}\n` : `${tableHeader(i18n)}\n`;
@@ -134,6 +137,7 @@ async function boot() {
         packs = nextPacks;
         grammar = nextGrammar;
         courseOverlays = nextCourseOverlays;
+        if (language !== "ru") freeCoursesAvailable = true;
       } catch {
         return signal.aborted ? "cancelled" : "failed";
       }
@@ -159,10 +163,23 @@ async function boot() {
       (data.grammar[id] ??= { review: on }).review = on;
       emit();
     },
+    get freeCoursesAvailable() { return freeCoursesAvailable; },
+    downloadFreeCourses: async (signal, progress) => {
+      progress("shared");
+      await new Promise<void>((resolve) => window.setTimeout(resolve, 1000));
+      if (signal.aborted) return "cancelled";
+      if (failCourseDownload) {
+        failCourseDownload = false;
+        return "network";
+      }
+      progress("verifying");
+      freeCoursesAvailable = true;
+      return "success";
+    },
     // Courses are served from dist/materials (build.mjs writes index.json with the folder names).
     listCourses: async () => {
       const ids: string[] = await fetch("materials/index.json").then((r) => (r.ok ? r.json() : []), () => []);
-      const visible = params.has("bundled") ? ids.filter(isBundledCourse) : ids;
+      const visible = ids.filter((id) => isBundledCourse(id) ? freeCoursesAvailable : !params.has("bundled"));
       const courses = await Promise.all(visible.map((folder) => fetch(`materials/${folder}/course.json`)
         .then((r) => (r.ok ? r.json() as Promise<CourseInfo> : null), () => null)
         .then((course) => ({ folder, course }))));

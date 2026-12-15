@@ -46,12 +46,12 @@ Requires Obsidian **1.5.0 or newer**.
 ## Get started
 
 1. Click the English Trainer icon in the ribbon, or search for **English Trainer** in the command palette.
-2. On Home, click the globe to choose your language. On a fresh install, select Spanish, French, or German once to download the free courses. You can then switch back to Russian and open them in **Materials**.
+2. On Home, click the globe to choose your language. To use the free courses for the first time, open **Materials** and choose **Download free courses** if prompted.
 3. Start **Today’s lesson** on Home and follow the steps.
 
 ## Network use and privacy
 
-Selecting Spanish, French, or German downloads the corresponding `content-es.json`, `content-fr.json`, or `content-de.json` if it’s missing or outdated. It also downloads `free-courses.json` (0.60 MB) if the shared courses aren’t already cached. Downloads run only when you select a language, request a refresh, or tap **Retry**. Both the verified language packs and the shared courses work offline.
+Select **Download free courses** in **Materials** to download `free-courses.json` (0.6 MB). Selecting or refreshing Spanish, French, or German downloads the corresponding `content-es.json`, `content-fr.json`, or `content-de.json` if it’s missing or outdated. This also downloads the free courses if they aren’t already cached. Downloads start only when you take one of these actions or tap **Retry**. Both the verified language packs and the shared courses work offline.
 
 The plugin’s network requests only fetch those release files. It sends no vault data or study activity and has no telemetry or account. Progress and settings stay in the plugin’s `data.json` inside your vault. Original audio links in course units open external sites. For offline speech, use a local English voice on your device.
 
