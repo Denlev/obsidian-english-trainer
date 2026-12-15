@@ -3,9 +3,10 @@ import type { Ctx } from "../controller.ts";
 import { dayKey, DEFAULT_STUDY_FILE } from "../data.ts";
 import { LANGUAGES, isLanguage } from "../i18n/index.ts";
 import { englishVoices, voiceLabel } from "../voices.ts";
-import { h } from "./dom.ts";
+import { button, h } from "./dom.ts";
+import { languageDownload } from "./language.ts";
 
-export interface SettingsContext extends Pick<Ctx, "data" | "i18n" | "setLanguage" | "commandsNeedReload" | "speak" | "notice"> {
+export interface SettingsContext extends Pick<Ctx, "data" | "i18n" | "setLanguage" | "languageContentMissing" | "commandsNeedReload" | "speak" | "notice"> {
   save(): void;
   saveNow(): Promise<void>;
   countRows(path: string): Promise<number | null>;
@@ -51,26 +52,30 @@ export function renderSettings(containerEl: HTMLElement, ctx: SettingsContext): 
   const preference = new Setting(containerEl)
     .setName(i18n.t("language"))
     .setDesc(i18n.t("languageDescription") + (ctx.commandsNeedReload ? " " + i18n.t("languageCommandsReload") : ""));
-  const status = h("div", { cls: "setting-item-description", attr: { role: "status" } });
-  preference.settingEl.append(status);
+  preference.settingEl.classList.add("ew-language-setting");
   preference.addDropdown((dropdown) => {
     for (const [language, name] of Object.entries(LANGUAGES)) dropdown.addOption(language, name);
     for (const option of dropdown.selectEl.options) option.lang = option.value;
     dropdown.selectEl.setAttribute("aria-label", i18n.t("language"));
-    dropdown.setValue(s.language).onChange(async (language) => {
-      if (!isLanguage(language) || language === s.language) return;
-      dropdown.selectEl.disabled = true;
-      status.textContent = i18n.t("languageLoading");
-      if (await ctx.setLanguage(language)) {
+    const refresh = button(i18n.t("languageDownload"), () => void download.start(s.language), { cls: "ew-language-refresh" });
+    refresh.hidden = !ctx.languageContentMissing;
+    const download = languageDownload(ctx, (pending) => {
+      dropdown.selectEl.disabled = pending;
+      refresh.disabled = pending;
+    }, (result) => {
+      if (result === "success") {
         if (dropdown.selectEl.isConnected) redraw();
-        containerEl.querySelector("select")?.focus();
+        containerEl.querySelector<HTMLSelectElement>(".ew-language-setting select")?.focus();
       } else {
-        status.textContent = i18n.t("languageFailed");
-        dropdown.selectEl.disabled = false;
         dropdown.setValue(s.language);
-        dropdown.selectEl.focus();
       }
     });
+    dropdown.setValue(s.language).onChange((language) => {
+      if (!isLanguage(language) || language === s.language) return;
+      dropdown.setValue(s.language);
+      void download.start(language);
+    });
+    containerEl.append(download.el, refresh);
   });
 
   new Setting(containerEl).setName(ctx.i18n.t("wordTable")).setHeading();

@@ -1,5 +1,6 @@
 import esbuild from "esbuild";
 import { builtinModules } from "node:module";
+import { buildReleaseAssets } from "./scripts/release-assets.ts";
 
 const mode = process.argv[2] ?? "watch"; // production | development | watch
 const prod = mode === "production";
@@ -15,7 +16,10 @@ const ctx = await esbuild.context({
   minify: prod,
   charset: "utf8",
   treeShaking: true,
-  define: { __DEV__: prod ? "false" : "true" },
+  define: {
+    __DEV__: prod ? "false" : "true",
+    __RELEASE_CONTENT__: JSON.stringify(buildReleaseAssets().release),
+  },
   outfile: "main.js",
 });
 

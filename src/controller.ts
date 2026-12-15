@@ -1,5 +1,6 @@
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import type { I18n, Language } from "./i18n/index.ts";
+import type { LanguageProgressCallback, LanguageResult } from "./i18n/release-content.ts";
 import type { PluginData } from "./data.ts";
 import type { GrammarProgress, GrammarTopic } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
@@ -32,7 +33,8 @@ export interface Ctx {
   readonly data: PluginData;
   readonly i18n: I18n;
   readonly commandsNeedReload: boolean;
-  setLanguage(language: Language): Promise<boolean>;
+  readonly languageContentMissing: boolean;
+  setLanguage(language: Language, cancel: AbortSignal, progress: LanguageProgressCallback): Promise<LanguageResult>;
   readonly packs: Pack[];
   /** Grammar topics, easy to hard. */
   readonly grammar: GrammarTopic[];

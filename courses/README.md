@@ -12,7 +12,7 @@ courses/<course-id>/SOURCES.md       every unit: title, author, link, licence, w
 courses/<course-id>/img/             pictures, only if their licence allows it
 ```
 
-Installing copies each course folder into the plugin's `materials/` folder; the harness serves them too.
+The release script packages these courses once as `free-courses.json`. A local install includes this asset, and the harness serves the original course folders. Manually installed courses in the plugin's `materials/` folder are still supported.
 
 ## Rules
 

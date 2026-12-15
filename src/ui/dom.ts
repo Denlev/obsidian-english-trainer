@@ -57,7 +57,7 @@ export function button(
  * A small window over the page with a short list to choose from (a bottom sheet on phones).
  * Closes on Esc, a click outside, or the close button; returns the function that closes it.
  */
-export function openSheet(i18n: I18n, host: HTMLElement, opts: { title: string; subtitle?: string; body: Child[]; foot?: Child[] }): () => void {
+export function openSheet(i18n: I18n, host: HTMLElement, opts: { title: string; subtitle?: string; body: Child[]; foot?: Child[]; onClose?: () => void }): () => void {
   const prevFocus = document.activeElement as HTMLElement | null;
   const panel = h("div", { cls: "ew-sheet", attr: { role: "dialog", "aria-modal": "true", "aria-label": opts.title } }, [
     h("div", { cls: "ew-sheet-head" }, [
@@ -76,6 +76,7 @@ export function openSheet(i18n: I18n, host: HTMLElement, opts: { title: string; 
     }
   };
   function close(): void {
+    opts.onClose?.();
     backdrop.removeEventListener("keydown", onKey);
     backdrop.remove();
     prevFocus?.focus?.({ preventScroll: true });

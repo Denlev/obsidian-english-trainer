@@ -1,6 +1,7 @@
 // Copies the built plugin into a vault: npm run install-vault -- "/path/to/Vault"
-import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync } from "node:fs";
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { sharedCoursesAsset } from "./release-assets.ts";
 
 const vault = process.argv[2];
 if (!vault) {
@@ -17,5 +18,9 @@ const target = join(root, ".obsidian", "plugins", id);
 mkdirSync(target, { recursive: true });
 for (const file of ["main.js", "manifest.json", "styles.css"]) copyFileSync(file, join(target, file));
 cpSync("content", join(target, "content"), { recursive: true });
+const { bytes, descriptor } = sharedCoursesAsset();
+const shared = join(target, "content", "shared");
+mkdirSync(shared, { recursive: true });
+writeFileSync(join(shared, `${descriptor.sha256}.json`), bytes);
 console.log(`Installed ${id} into ${target}`);
 console.log("Enable it in Obsidian: Settings → Community plugins → English Trainer (or reload Obsidian if it was already enabled).");

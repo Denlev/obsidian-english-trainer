@@ -2,6 +2,7 @@ import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
 import { isLanguage, loadI18n } from "../src/i18n/index.ts";
 import { learnerCourse, learnerCourseUnit, learnerRows, readCourseOverlays, readLearnerGrammar, readLearnerPacks } from "../src/i18n/content.ts";
+import { checkCancelled } from "../src/i18n/release-content.ts";
 import { isBundledCourse } from "../src/i18n/course-overlay.ts";
 import { renderSettings, type SettingsContext } from "../src/ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "../src/course.ts";
@@ -107,17 +108,26 @@ async function boot() {
     get packs() { return packs; },
     get grammar() { return grammar; },
     commandsNeedReload: false,
-    setLanguage: async (language) => {
+    languageContentMissing: false,
+    setLanguage: async (language, signal, progress) => {
       const request = ++languageRequest;
-      if (i18n.language === language) return true;
+      if (i18n.language === language) return "success";
       try {
+        const simulated = params.get("download");
+        if (language !== "ru" && (simulated === "success" || simulated === "failure")) {
+          progress("language");
+          await new Promise<void>((resolve) => window.setTimeout(resolve, 1000));
+          checkCancelled(signal);
+          if (simulated === "failure") return "network";
+          progress("verifying");
+        }
         const next = await loadI18n(language);
         const [nextPacks, nextGrammar, nextCourseOverlays] = await Promise.all([
           readLearnerPacks(PACKS, next, readContent),
           readLearnerGrammar(GRAMMAR, next.language, readContent),
           readCourseOverlays(next.language, readContent),
         ]);
-        if (request !== languageRequest) return false;
+        if (signal.aborted || request !== languageRequest) return "cancelled";
         localStorage.setItem("ew-harness-language", language);
         data.settings.language = language;
         i18n = next;
@@ -125,13 +135,13 @@ async function boot() {
         grammar = nextGrammar;
         courseOverlays = nextCourseOverlays;
       } catch {
-        return false;
+        return signal.aborted ? "cancelled" : "failed";
       }
       document.documentElement.lang = language;
       window.speechSynthesis?.cancel();
       shell.refreshLanguage();
       if (settingsDialog.open) drawSettings();
-      return true;
+      return "success";
     },
     renderMarkdown: async (markdown, el) => {
       el.innerHTML = await marked.parse(markdown);

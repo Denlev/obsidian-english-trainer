@@ -1,7 +1,9 @@
-import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, requestUrl, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { loadI18n, russian, type LabelKey, type Language } from "./i18n/index.ts";
 import { learnerCourse, learnerCourseUnit, learnerRows, readCourseOverlays, readLearnerGrammar, readLearnerPacks, type CourseOverlays } from "./i18n/content.ts";
+import { checkCancelled, ContentDownloadError, ReleaseContentStore, type ContentFiles, type LanguageResult, type LanguageProgressCallback } from "./i18n/release-content.ts";
+import { FREE_COURSE_IDS } from "./i18n/course-overlay.ts";
 import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
@@ -92,9 +94,13 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   packs: Pack[] = PACKS;
   grammar: GrammarTopic[] = GRAMMAR;
   private courseOverlays: CourseOverlays = {};
+  private sharedCourses: ContentFiles = {};
+  private localCourseIds = new Set<string>();
+  private contentStore!: ReleaseContentStore;
+  languageContentMissing = false;
   private settingsTab?: SettingsTab;
   private writes: Promise<void> = Promise.resolve();
-  private languageRequest = 0;
+  private languageRequest?: AbortController;
   private speechRequest = 0;
   private commandRefreshFailed = false;
 
@@ -108,7 +114,14 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async onload(): Promise<void> {
     this.data = mergeData(await this.loadData());
     const i18n = await loadI18n(this.data.settings.language);
-    this.applyLocale(i18n, ...await this.readContent(i18n));
+    this.contentStore = new ReleaseContentStore(`${this.pluginDir()}/content`, this.app.vault.adapter, __RELEASE_CONTENT__, requestUrl);
+    const [local, shared] = await Promise.all([
+      this.contentStore.readLanguage(i18n.language),
+      this.contentStore.readShared(),
+    ]);
+    this.sharedCourses = shared ?? {};
+    this.languageContentMissing = i18n.language !== "ru" && (!local.complete || !shared);
+    this.applyLocale(i18n, ...await this.readContent(i18n, local.files));
     this.srs = await Srs.create();
     this.loadVoices();
 
@@ -160,8 +173,12 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     }
   }
 
-  private readContent(i18n: typeof russian): Promise<[Pack[], GrammarTopic[], CourseOverlays]> {
-    const read = (path: string) => this.app.vault.adapter.read(`${this.pluginDir()}/${path}`);
+  private readContent(i18n: typeof russian, files: ContentFiles): Promise<[Pack[], GrammarTopic[], CourseOverlays]> {
+    const read = async (path: string) => {
+      const file = path.split("/").at(-1) ?? "";
+      if (!Object.hasOwn(files, file)) throw new Error(`Missing local content: ${path}`);
+      return files[file];
+    };
     return Promise.all([
       readLearnerPacks(PACKS, i18n, read),
       readLearnerGrammar(GRAMMAR, i18n.language, read),
@@ -176,27 +193,37 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.courseOverlays = courseOverlays;
   }
 
-  async setLanguage(language: Language): Promise<boolean> {
-    const request = ++this.languageRequest;
+  async setLanguage(language: Language, cancel: AbortSignal, progress: LanguageProgressCallback): Promise<LanguageResult> {
+    if (cancel.aborted) return "cancelled";
+    this.languageRequest?.abort();
+    const request = new AbortController();
+    this.languageRequest = request;
+    const abort = () => request.abort();
+    cancel.addEventListener("abort", abort, { once: true });
     try {
-      if (this.i18n.language === language) return await this.enqueueWrite(async () => request === this.languageRequest);
+      if (language === this.i18n.language && !this.languageContentMissing) return "success";
       const i18n = await loadI18n(language);
-      const content = await this.readContent(i18n);
-      if (request !== this.languageRequest) return false;
+      const prepared = language === "ru" ? undefined : await this.contentStore.prepare(language, request.signal, progress);
+      checkCancelled(request.signal);
+      const content = await this.readContent(i18n, prepared?.files ?? {});
       return await this.enqueueWrite(async () => {
-        if (request !== this.languageRequest) return false;
-        if (this.i18n.language === language) return true;
-        // Keep the current language live until the preference has been saved.
-        await this.saveData({ ...this.data, settings: { ...this.data.settings, language } });
-        if (request !== this.languageRequest) {
-          await this.saveData(this.data);
-          return false;
+        checkCancelled(request.signal);
+        const changed = this.i18n.language !== language;
+        if (changed) {
+          // Keep the current language live until the preference has been saved.
+          await this.saveData({ ...this.data, settings: { ...this.data.settings, language } });
+          if (request.signal.aborted) {
+            await this.saveData(this.data);
+            return "cancelled";
+          }
+          this.data.settings.language = language;
+          this.speechRequest++;
+          window.speechSynthesis?.cancel();
         }
-        this.data.settings.language = language;
-        this.speechRequest++;
-        window.speechSynthesis?.cancel();
+        if (prepared) this.sharedCourses = prepared.shared;
+        this.languageContentMissing = false;
         this.applyLocale(i18n, ...content);
-        if (!this.commandsNeedReload) {
+        if (changed && !this.commandsNeedReload) {
           try {
             this.registerCommands(true);
           } catch {
@@ -207,10 +234,14 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
           (view as EnglishWordsView).refreshLanguage();
         }
         this.settingsTab?.refreshLanguage();
-        return true;
+        return "success";
       });
-    } catch {
-      return false;
+    } catch (error) {
+      if (request.signal.aborted) return "cancelled";
+      return error instanceof ContentDownloadError ? error.kind : "failed";
+    } finally {
+      cancel.removeEventListener("abort", abort);
+      if (this.languageRequest === request) this.languageRequest = undefined;
     }
   }
 
@@ -231,6 +262,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   onunload(): void {
+    this.languageRequest?.abort();
     if (this.saveTimer !== null) {
       window.clearTimeout(this.saveTimer);
       this.persist();
@@ -326,15 +358,20 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async listCourses(): Promise<CourseInfo[]> {
     const adapter = this.app.vault.adapter;
     const root = this.materialsDir();
-    if (!(await adapter.exists(root))) return [];
+    const folders = await adapter.exists(root) ? (await adapter.list(root)).folders : [];
     const courses: { course: CourseInfo; folder: string }[] = [];
-    for (const folder of (await adapter.list(root)).folders) {
+    for (const folder of folders) {
       try {
         const course = JSON.parse(await adapter.read(`${folder}/course.json`)) as CourseInfo;
         if (course?.id && Array.isArray(course.sections)) courses.push({ course, folder: folder.split("/").at(-1)! });
       } catch {
-        // Not a course folder or a broken file: skip it.
+        // Skip folders without a readable course.
       }
+    }
+    this.localCourseIds = new Set(courses.map(({ course }) => course.id));
+    for (const folder of FREE_COURSE_IDS) {
+      const text = this.sharedCourses[`${folder}/course.json`];
+      if (text && !this.localCourseIds.has(folder)) courses.push({ course: JSON.parse(text) as CourseInfo, folder });
     }
     return courses.map(({ course, folder }) => learnerCourse(course, this.i18n, this.courseOverlays, folder))
       .sort((x, y) => this.i18n.language === "ru" ? x.title.localeCompare(y.title) : this.i18n.collator.compare(x.title, y.title));
@@ -342,7 +379,9 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   async readCourseUnit(courseId: string, unitId: string): Promise<CourseUnit | null> {
     try {
-      const unit = JSON.parse(await this.app.vault.adapter.read(`${this.materialsDir()}/${courseId}/units/${unitId}.json`)) as CourseUnit;
+      const path = `${courseId}/units/${unitId}.json`;
+      const shared = !this.localCourseIds.has(courseId) ? this.sharedCourses[path] : undefined;
+      const unit = JSON.parse(shared ?? await this.app.vault.adapter.read(`${this.materialsDir()}/${path}`)) as CourseUnit;
       return learnerCourseUnit(courseId, unit, this.i18n, this.courseOverlays, unitId);
     } catch {
       return null;
@@ -350,6 +389,10 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   }
 
   courseFileUrl(courseId: string, path: string): string {
+    const image = this.sharedCourses[`${courseId}/${path}`];
+    if (!this.localCourseIds.has(courseId) && path.endsWith(".svg") && image) {
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(image)}`;
+    }
     return this.app.vault.adapter.getResourcePath(normalizePath(`${this.materialsDir()}/${courseId}/${path}`));
   }
 

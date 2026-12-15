@@ -4030,7 +4030,7 @@ button.ew-term:focus-visible {
 /* The selector shares the Home header on wide screens and gets its own row on phones. */
 .ew-home-header > .ew-language-button {
   margin-inline-start: auto;
-  min-height: 36px;
+  min-height: 44px;
   flex-shrink: 0;
 }
 
@@ -4046,8 +4046,25 @@ button.ew-term:focus-visible {
 }
 
 .ew-home-test-language .ew-language-button,
-.ew-language-options .ew-sheet-option {
+.ew-language-options .ew-sheet-option,
+.ew-sheet:has(.ew-language-options) .ew-sheet-head button,
+.ew-language-setting select,
+.ew-language-refresh,
+.ew-language-download button {
   min-height: 44px;
+}
+
+.ew-sheet:has(.ew-language-options) .ew-sheet-head button {
+  min-width: 44px;
+}
+
+.ew-language-download button[hidden],
+.ew-language-refresh[hidden] {
+  display: none;
+}
+
+.ew-language-download p:empty {
+  margin: 0;
 }
 
 @media (max-width: 480px) {

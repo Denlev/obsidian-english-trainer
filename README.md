@@ -40,12 +40,19 @@ npm run build:dev  # one-off dev build
 npm run build      # production build
 npm test           # logic tests: table parsing, quiz options, FSRS, streaks, grammar
 npm run validate:grammar  # checks every grammar topic (build merges valid ones into data/grammar.json)
+npm run release-assets # prepares the optional content files to attach to the manifest version
 npm run harness    # builds harness/dist: the real views in a browser with a stubbed Obsidian API
 ```
 
 Copy `main.js`, `manifest.json` and `styles.css` to `<vault>/.obsidian/plugins/english-words-trainer/`.
 
-For offline Spanish, French and German word, grammar and free-course translations, copy the generated `content/` folder from the same build alongside `main.js`, keeping its language subfolders intact. Place the free course folders from `courses/` in the plugin's `materials/` folder.
+For offline Spanish, French and German word, grammar and free-course translations, copy the generated `content/` folder from the same build alongside `main.js`, keeping its language subfolders intact. For an entirely offline local install, `npm run install-vault -- /path/to/Vault` also includes the shared free courses.
+
+To exercise download feedback in the browser harness, use `?download=success` or `?download=failure`. Both use local content files.
+
+## Network use
+
+Choosing Spanish, French or German in Home or Settings downloads missing or outdated word, grammar and course translations from the [GitHub release](https://github.com/Denlev/obsidian-english-trainer/releases) for the installed plugin version. The first selection also downloads the shared free English courses (0.60 MB). Current language assets are Spanish 4.25 MB, French 4.59 MB and German 4.48 MB. The plugin verifies and caches the files locally. Re-select the language to refresh its content after an update. Downloads start only when you select a language, request a refresh, or tap Retry. Russian and bundled English fallback are available offline, and no vault data is sent.
 
 ## Word data
 
