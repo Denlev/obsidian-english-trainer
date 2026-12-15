@@ -18,7 +18,7 @@ The window follows your theme (light/dark, any accent colour). Pronunciation use
 
 Choose **Русский**, **Español**, **Français** or **Deutsch** from the globe on Home or from the interface language setting. Russian is the default. Progress and existing notes carry over when you switch. New Markdown word tables use the selected language for their headers. Tables you add yourself are always shown as you wrote them.
 
-Spanish, French and German localize the interface and use dictionary translations where available. Packs without translations use English definitions. Grammar and course practice in these languages uses the English material available for each exercise.
+Spanish, French and German use localized interface text, dictionary entries and grammar topics where available. Packs without translations use English definitions. Grammar topics without translations and bundled courses use the available English practice.
 
 ## Disclosures
 
@@ -45,7 +45,7 @@ npm run harness    # builds harness/dist: the real views in a browser with a stu
 
 Copy `main.js`, `manifest.json` and `styles.css` to `<vault>/.obsidian/plugins/english-words-trainer/`.
 
-For offline Spanish, French and German word translations, copy the generated `content/` folder from the same build alongside `main.js`, keeping its language subfolders intact. Replace it when upgrading. Packs without a matching translation file use English definitions.
+For offline Spanish, French and German word and grammar translations, copy the generated `content/` folder from the same build alongside `main.js`, keeping its language subfolders intact. Replace it when upgrading.
 
 ## Word data
 

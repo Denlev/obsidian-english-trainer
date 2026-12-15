@@ -10,7 +10,7 @@ export interface Found {
 
 const fold = (s: string) => s.toLowerCase().replace(/ё/g, "е").replace(/\s+/g, " ").trim();
 const canonical = (s: string) => fold(s.normalize("NFC"));
-const withoutAccents = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
+export const withoutAccents = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
 
 /** How well `text` matches `q`: 0 exact, 1 starts with, 2 a word in it starts with, 3 contains; null — no match. */
 function score(t: string, q: string): number | null {

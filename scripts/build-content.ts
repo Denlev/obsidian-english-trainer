@@ -1,6 +1,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import type { GrammarTopic } from "../src/grammar.ts";
+import { grammarFingerprint, grammarOverlayProblem, type BuiltGrammarOverlay, type GrammarOverlay } from "../src/i18n/grammar-overlay.ts";
 import { isGloss, isGlossList, packFingerprint, type WordGlosses, type WordOverlay } from "../src/i18n/word-overlay.ts";
 import { LANGUAGES } from "../src/i18n/language.ts";
 import { PACKS } from "../src/packs/index.ts";
@@ -55,7 +57,52 @@ export function buildWordContent(packs: Pack[], source: string, output: string, 
   }
 }
 
+export function readGrammarTopics(root: string): GrammarTopic[] {
+  const folder = join(root, "data", "grammar");
+  const syllabus: GrammarTopic[] = JSON.parse(readFileSync(join(folder, "topics.json"), "utf8"));
+  return syllabus.map((topic) => ({
+    ...topic,
+    ...JSON.parse(readFileSync(join(folder, "topics", `${topic.id}.json`), "utf8")),
+  }));
+}
+
+export function checkGrammarOverlay(file: string, topic: GrammarTopic, lang: string, warn = console.warn): BuiltGrammarOverlay {
+  let value: unknown;
+  try {
+    value = JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") throw new Error("missing");
+    throw new Error("cannot read overlay JSON");
+  }
+  const problem = grammarOverlayProblem(value, topic, lang, warn);
+  if (problem) throw new Error(problem);
+  return { ...value as GrammarOverlay, fingerprint: grammarFingerprint(topic.exercises) };
+}
+
+export function buildGrammarContent(topics: GrammarTopic[], source: string, output: string, warn = console.warn): void {
+  for (const lang of Object.keys(LANGUAGES).filter((lang) => lang !== "ru")) {
+    const overlays: Record<string, BuiltGrammarOverlay> = Object.create(null);
+    const missing: string[] = [];
+    for (const topic of topics) {
+      const where = `${lang}/grammar/${topic.id}`;
+      try {
+        overlays[topic.id] = checkGrammarOverlay(join(source, lang, "grammar", `${topic.id}.json`), topic, lang,
+          (message) => warn(`${where}: warning: ${message}`));
+      } catch (error) {
+        const { message } = error as Error;
+        if (message === "missing") missing.push(topic.id);
+        else warn(`${where}: ${message}; omitted`);
+      }
+    }
+    if (missing.length) warn(`${lang}: missing grammar overlays for ${missing.length}/${topics.length} topics`);
+    const folder = join(output, lang);
+    mkdirSync(folder, { recursive: true });
+    writeFileSync(join(folder, "grammar.json"), JSON.stringify(overlays));
+  }
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const root = fileURLToPath(new URL("../", import.meta.url));
   buildWordContent(PACKS, join(root, "content-src"), join(root, "content"));
+  buildGrammarContent(readGrammarTopics(root), join(root, "content-src"), join(root, "content"));
 }

@@ -248,7 +248,7 @@ export class ExerciseCard {
     const explain = h("div", { cls: "ew-ex-explain" }, [
       icon("lightbulb"), h("span", { text: ex.explain || this.i18n.t("grammarExplanationUnavailable") }),
     ]);
-    if (ex.explain) addHints(explain);
+    if (ex.explain) addHints(explain, this.i18n.language);
     return h("section", { cls: `ew-card ew-reveal ew-ex-feedback is-${right ? "correct" : "wrong"}`, attr: { role: "status" } }, [
       h("div", { cls: "ew-reveal-head" }, [
         h("span", { cls: "ew-verdict" }, [icon(right ? "check-circle-2" : "x-circle"), h("span", { text: right ? this.i18n.t("correct") : this.i18n.t("incorrect") })]),

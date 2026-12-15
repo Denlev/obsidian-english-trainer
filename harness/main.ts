@@ -1,7 +1,7 @@
 import type { Ctx, Page, PageIntent } from "../src/controller.ts";
 import { marked } from "marked";
 import { isLanguage, loadI18n } from "../src/i18n/index.ts";
-import { isBundledCourse, learnerCourse, learnerCourseUnit, learnerGrammar, learnerRows, readLearnerPacks } from "../src/i18n/content.ts";
+import { isBundledCourse, learnerCourse, learnerCourseUnit, learnerRows, readLearnerGrammar, readLearnerPacks } from "../src/i18n/content.ts";
 import { renderSettings, type SettingsContext } from "../src/ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "../src/course.ts";
 import { recordExercise } from "../src/course.ts";
@@ -34,8 +34,10 @@ async function boot() {
   const preferred = params.get("lang") ?? localStorage.getItem("ew-harness-language");
   if (isLanguage(preferred)) data.settings.language = preferred;
   let i18n = await loadI18n(data.settings.language);
-  let packs = await readLearnerPacks(PACKS, i18n, readContent);
-  let grammar = learnerGrammar(GRAMMAR, i18n.language);
+  let [packs, grammar] = await Promise.all([
+    readLearnerPacks(PACKS, i18n, readContent),
+    readLearnerGrammar(GRAMMAR, i18n.language, readContent),
+  ]);
   let languageRequest = 0;
   document.documentElement.lang = i18n.language;
   const seeded = params.get("empty") !== "1";
@@ -108,9 +110,11 @@ async function boot() {
       if (i18n.language === language) return true;
       try {
         const next = await loadI18n(language);
-        const nextPacks = await readLearnerPacks(PACKS, next, readContent);
+        const [nextPacks, nextGrammar] = await Promise.all([
+          readLearnerPacks(PACKS, next, readContent),
+          readLearnerGrammar(GRAMMAR, next.language, readContent),
+        ]);
         if (request !== languageRequest) return false;
-        const nextGrammar = learnerGrammar(GRAMMAR, language);
         localStorage.setItem("ew-harness-language", language);
         data.settings.language = language;
         i18n = next;

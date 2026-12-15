@@ -12,6 +12,7 @@ import {
   type TopicStatus,
 } from "../grammar.ts";
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
+import { withoutAccents } from "../search.ts";
 import { dueLabel } from "../srs.ts";
 import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, progressBar, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
@@ -99,12 +100,13 @@ export class GrammarView extends View {
       return;
     }
     const levels = new Set(this.levels());
-    const q = this.query.trim().toLowerCase();
+    const fold = (text: string) => this.ctx.i18n.language === "ru" ? text.toLowerCase() : withoutAccents(text.toLowerCase());
+    const q = fold(this.query.trim());
     const shown = all.filter(
       (t) =>
         levels.has(t.level) &&
         (this.category === "all" || t.category === this.category) &&
-        (!q || `${t.title} ${t.titleEn} ${t.summary}`.toLowerCase().includes(q)),
+        (!q || fold(`${t.title} ${t.titleEn} ${t.summary}`).includes(q)),
     );
     const due = dueTopics(all, this.ctx.data.grammar);
     const next = all.find((t) => levels.has(t.level) && !this.progress(t.id)?.practicedAt);
@@ -225,6 +227,7 @@ export class GrammarView extends View {
   }
 
   private async renderTopic(topic: GrammarTopic): Promise<void> {
+    const { language } = this.ctx.i18n;
     this.ctx.markGrammarRead(topic.id);
     const p = this.progress(topic.id);
     const article = h("div", { cls: "ew-article markdown-rendered" });
@@ -244,12 +247,12 @@ export class GrammarView extends View {
       h("section", { cls: "ew-gr-hero" }, [
         h("h2", { cls: "ew-title", text: topic.title }),
         topic.titleEn && topic.titleEn !== topic.title ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: topic.titleEn, attr: { lang: "en" } }) : null,
-        topic.summary ? addHints(inline(topic.summary, "ew-subtitle", "p")) : null,
+        topic.summary ? addHints(inline(topic.summary, "ew-subtitle", "p"), language) : null,
       ]),
       topic.article ? article : h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarArticleUnavailable") }),
       topic.keyPoints.length ? h("section", { cls: "ew-card ew-gr-key" }, [
         h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") })]),
-        addHints(h("ul", {}, topic.keyPoints.map((k) => h("li", {}, [inline(k)])))),
+        addHints(h("ul", {}, topic.keyPoints.map((k) => h("li", {}, [inline(k)]))), language),
       ]) : null,
       n ? h("section", { cls: "ew-card ew-start ew-gr-cta" }, [
         h("p", { cls: "ew-strong", text: this.ctx.i18n.plural("grammarExerciseCount", n) }),
@@ -271,7 +274,7 @@ export class GrammarView extends View {
       return;
     }
     this.articleCleanup = cleanup;
-    addHints(article);
+    addHints(article, language);
   }
 
   private openTopic(t: GrammarTopic): void {

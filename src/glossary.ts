@@ -1,8 +1,8 @@
 /**
- * Parts-of-speech hints for grammar texts: finds the Russian names of parts of speech
- * (in any case and number) in a string. No DOM here; src/ui/hints.ts turns matches into
- * tap-hints.
+ * Parts-of-speech names and their inflections in grammar texts.
+ * src/ui/hints.ts turns matches into tap-hints.
  */
+import type { Language } from "./i18n/language.ts";
 
 export interface GlossaryTerm {
   id: string;
@@ -31,24 +31,60 @@ export const GLOSSARY: GlossaryTerm[] = [
   { id: "numeral", name: "числительное", hint: "Число: one, two, first", pattern: `числительн${ADJ}` },
 ];
 
+const TERMS: Record<Language, GlossaryTerm[]> = {
+  ru: GLOSSARY,
+  es: [
+    { id: "noun", name: "sustantivo", hint: "Nombra personas, cosas o ideas. Ejemplos: book, friend, water.", pattern: "sustantivos?" },
+    { id: "adjective", name: "adjetivo", hint: "Describe cómo es alguien o algo. Ejemplos: big, happy, red.", pattern: "adjetiv[oa]s?" },
+    { id: "adverb", name: "adverbio", hint: "Indica cómo, cuándo o dónde. Ejemplos: quickly, often, here.", pattern: "adverbios?" },
+    { id: "pronoun", name: "pronombre", hint: "Sustituye a un sustantivo. Ejemplos: I, you, he, it, them.", pattern: "pronombres?" },
+    { id: "preposition", name: "preposición", hint: "Relaciona palabras e indica, por ejemplo, lugar o tiempo. Ejemplos: in, on, at, to.", pattern: "preposici(?:ón|ones)" },
+    { id: "article", name: "artículo", hint: "Acompaña a un sustantivo. En inglés: a, an, the.", pattern: "artículos?" },
+    { id: "verb", name: "verbo", hint: "Expresa una acción o un estado. Ejemplos: go, read, be.", pattern: "verbos?" },
+    { id: "numeral", name: "numeral", hint: "Indica cantidad u orden. Ejemplos: one, two, first.", pattern: "numeral(?:es)?" },
+  ],
+  fr: [
+    { id: "noun", name: "nom", hint: "Désigne une personne, une chose ou une idée. Exemples : book, friend, water.", pattern: "noms?" },
+    { id: "adjective", name: "adjectif", hint: "Décrit une personne ou une chose. Exemples : big, happy, red.", pattern: "adjecti(?:f|ve)s?" },
+    { id: "adverb", name: "adverbe", hint: "Indique comment, quand ou où. Exemples : quickly, often, here.", pattern: "adverbes?" },
+    { id: "pronoun", name: "pronom", hint: "Peut remplacer un nom. Exemples : I, you, he, it, them.", pattern: "pronoms?" },
+    { id: "preposition", name: "préposition", hint: "Relie des mots et peut indiquer le lieu ou le moment. Exemples : in, on, at, to.", pattern: "prépositions?" },
+    { id: "article", name: "article", hint: "Accompagne un nom. En anglais : a, an, the.", pattern: "articles?" },
+    { id: "verb", name: "verbe", hint: "Exprime une action ou un état. Exemples : go, read, be.", pattern: "verbes?" },
+    { id: "numeral", name: "numéral", hint: "Indique une quantité ou un rang. Exemples : one, two, first.", pattern: "numéra(?:l|ux|le|les)" },
+  ],
+  de: [
+    { id: "noun", name: "Substantiv", hint: "Bezeichnet Menschen, Dinge oder Ideen. Beispiele: book, friend, water.", pattern: "(?:Substantiv(?:s|es|e|en)?|Nom(?:en|ens|ina))" },
+    { id: "adjective", name: "Adjektiv", hint: "Beschreibt, wie jemand oder etwas ist. Beispiele: big, happy, red.", pattern: "Adjektiv(?:s|es|e|en)?" },
+    { id: "adverb", name: "Adverb", hint: "Sagt, wie, wann oder wo etwas geschieht. Beispiele: quickly, often, here.", pattern: "Adverb(?:s|es|ien)?" },
+    { id: "pronoun", name: "Pronomen", hint: "Kann ein Substantiv ersetzen. Beispiele: I, you, he, it, them.", pattern: "Pronom(?:en|ens|ina)" },
+    { id: "preposition", name: "Präposition", hint: "Verbindet Wörter und kann Ort oder Zeit angeben. Beispiele: in, on, at, to.", pattern: "Präposition(?:en)?" },
+    { id: "article", name: "Artikel", hint: "Begleitet ein Substantiv. Im Englischen: a, an, the.", pattern: "Artikel[ns]?" },
+    { id: "verb", name: "Verb", hint: "Drückt eine Handlung oder einen Zustand aus. Beispiele: go, read, be.", pattern: "Verb(?:s|es|en)?" },
+    { id: "numeral", name: "Zahlwort", hint: "Gibt eine Anzahl oder Reihenfolge an. Beispiele: one, two, first.", pattern: "(?:Zahlwort(?:s|es|e|en)?|Zahlwörter[n]?|Numerale(?:s)?|Numeral(?:ien|ia))" },
+  ],
+};
+
 export interface GlossaryMatch {
   term: GlossaryTerm;
   start: number;
   end: number;
 }
 
-const LETTER = "А-Яа-яЁё";
-const RE = new RegExp(`(?<![${LETTER}])(?:${GLOSSARY.map((t) => `(${t.pattern})`).join("|")})(?![${LETTER}-])`, "giu");
+function termPattern(language: Language): RegExp {
+  const letter = language === "ru" ? "А-Яа-яЁё" : "\\p{L}\\p{M}";
+  const terms = TERMS[language].map((term) => `(${term.pattern})`).join("|");
+  return new RegExp(`(?<![${letter}])(?:${terms})(?![${letter}-])`, "giu");
+}
 
-/**
- * Parts-of-speech names in `text`, in order. A word glued to a hyphen ("глагол-помощник")
- * is a different notion, so it is left alone.
- */
-export function findTerms(text: string): GlossaryMatch[] {
+const PATTERNS = { ru: termPattern("ru"), es: termPattern("es"), fr: termPattern("fr"), de: termPattern("de") };
+
+/** Parts-of-speech names in text order, excluding terms followed by a hyphenated suffix. */
+export function findTerms(text: string, language: Language = "ru"): GlossaryMatch[] {
   const out: GlossaryMatch[] = [];
-  for (const m of text.matchAll(RE)) {
+  for (const m of text.matchAll(PATTERNS[language])) {
     const i = m.slice(1).findIndex((g) => g !== undefined);
-    out.push({ term: GLOSSARY[i], start: m.index, end: m.index + m[0].length });
+    out.push({ term: TERMS[language][i], start: m.index, end: m.index + m[0].length });
   }
   return out;
 }

@@ -1,7 +1,7 @@
 import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { loadI18n, russian, type LabelKey, type Language } from "./i18n/index.ts";
-import { learnerCourse, learnerCourseUnit, learnerGrammar, learnerRows, readLearnerPacks } from "./i18n/content.ts";
+import { learnerCourse, learnerCourseUnit, learnerRows, readLearnerGrammar, readLearnerPacks } from "./i18n/content.ts";
 import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
@@ -107,7 +107,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   async onload(): Promise<void> {
     this.data = mergeData(await this.loadData());
     const i18n = await loadI18n(this.data.settings.language);
-    this.applyLocale(i18n, await this.readPacks(i18n), learnerGrammar(GRAMMAR, i18n.language));
+    const [packs, grammar] = await this.readContent(i18n);
+    this.applyLocale(i18n, packs, grammar);
     this.srs = await Srs.create();
     this.loadVoices();
 
@@ -159,8 +160,9 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     }
   }
 
-  private readPacks(i18n: typeof russian): Promise<Pack[]> {
-    return readLearnerPacks(PACKS, i18n, (path) => this.app.vault.adapter.read(`${this.pluginDir()}/${path}`));
+  private readContent(i18n: typeof russian): Promise<[Pack[], GrammarTopic[]]> {
+    const read = (path: string) => this.app.vault.adapter.read(`${this.pluginDir()}/${path}`);
+    return Promise.all([readLearnerPacks(PACKS, i18n, read), readLearnerGrammar(GRAMMAR, i18n.language, read)]);
   }
 
   private applyLocale(i18n: typeof russian, packs: Pack[], grammar: GrammarTopic[]): void {
@@ -174,9 +176,8 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     try {
       if (this.i18n.language === language) return await this.enqueueWrite(async () => request === this.languageRequest);
       const i18n = await loadI18n(language);
-      const packs = await this.readPacks(i18n);
+      const [packs, grammar] = await this.readContent(i18n);
       if (request !== this.languageRequest) return false;
-      const grammar = learnerGrammar(GRAMMAR, language);
       return await this.enqueueWrite(async () => {
         if (request !== this.languageRequest) return false;
         if (this.i18n.language === language) return true;

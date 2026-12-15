@@ -8,6 +8,7 @@
  * a tap on the phone. Where the Popover API is missing, the term keeps a plain title.
  */
 import { findTerms, type GlossaryTerm } from "../glossary.ts";
+import type { Language } from "../i18n/language.ts";
 import { h } from "./dom.ts";
 
 const SKIP = "code, pre, a, button, h1, h2, h3, h4, h5, h6, [lang='en'], .ew-term, .ew-term-tip";
@@ -17,19 +18,19 @@ export const hasPopover = (): boolean => typeof HTMLElement !== "undefined" && "
 const canHover = (): boolean => window.matchMedia?.("(hover: hover) and (pointer: fine)").matches ?? false;
 
 /** Turns parts-of-speech names inside `root` into tap-hints and returns `root`. Safe to call twice. */
-export function addHints<T extends HTMLElement>(root: T): T {
+export function addHints<T extends HTMLElement>(root: T, language: Language): T {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: (n) => (n.parentElement?.closest(SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
   });
   const nodes: Text[] = [];
   while (walker.nextNode()) nodes.push(walker.currentNode as Text);
-  for (const node of nodes) wrapTerms(node);
+  for (const node of nodes) wrapTerms(node, language);
   return root;
 }
 
-function wrapTerms(node: Text): void {
+function wrapTerms(node: Text, language: Language): void {
   const text = node.data;
-  const found = findTerms(text);
+  const found = findTerms(text, language);
   if (!found.length) return;
   const parts: Node[] = [];
   let at = 0;

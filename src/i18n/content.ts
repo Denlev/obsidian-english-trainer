@@ -5,6 +5,7 @@ import { formatSenses, lines, normalizeWord, stripMd } from "../table.ts";
 import type { Pack, StudyRow, WordEntry } from "../types.ts";
 import type { I18n } from "./index.ts";
 import type { Language } from "./language.ts";
+import { isGrammarOverlay } from "./grammar-overlay.ts";
 import { isWordOverlay } from "./word-overlay.ts";
 
 const CYRILLIC = /\p{Script=Cyrillic}/u;
@@ -158,16 +159,47 @@ function englishExercise(exercise: Exercise): Exercise {
   return base;
 }
 
-export function learnerGrammar(topics: GrammarTopic[], language: Language): GrammarTopic[] {
+export function learnerGrammar(topics: GrammarTopic[], language: Language, overlays?: unknown): GrammarTopic[] {
   if (language === "ru") return topics;
-  return topics.map((topic) => ({
-    ...topic,
-    title: topic.titleEn,
-    summary: "",
-    article: "",
-    keyPoints: [],
-    exercises: topic.exercises.map(englishExercise),
-  }));
+  return topics.map((topic) => {
+    const overlay = overlays && typeof overlays === "object" && Object.hasOwn(overlays, topic.id)
+      ? (overlays as Record<string, unknown>)[topic.id] : null;
+    if (isGrammarOverlay(overlay, topic, language)) {
+      const { title, summary, article, keyPoints } = overlay;
+      return {
+        ...topic,
+        title,
+        summary,
+        article,
+        keyPoints,
+        exercises: topic.exercises.map((exercise, i) => {
+          const { explain, translation, hint } = overlay.exercises[i];
+          const localized = { ...exercise, explain, ru: translation };
+          return localized.type === "input" && hint !== undefined ? { ...localized, hint } : localized;
+        }),
+      };
+    }
+    return {
+      ...topic,
+      title: topic.titleEn,
+      summary: "",
+      article: "",
+      keyPoints: [],
+      exercises: topic.exercises.map(englishExercise),
+    };
+  });
+}
+
+export async function readLearnerGrammar(topics: GrammarTopic[], language: Language, read: (path: string) => Promise<string>): Promise<GrammarTopic[]> {
+  let overlays: unknown;
+  if (language !== "ru") {
+    try {
+      overlays = JSON.parse(await read(`content/${language}/grammar.json`));
+    } catch {
+      // A missing or unreadable asset uses English practice for every topic.
+    }
+  }
+  return learnerGrammar(topics, language, overlays);
 }
 
 // Courses outside the bundled set are user-supplied and retain their original text.

@@ -14,6 +14,10 @@ export interface WordOverlay {
 export function packFingerprint(pack: Pack): string {
   const source = JSON.stringify(pack.words.map(({ word, senses, examples }) =>
     [word, senses.map(({ en }) => en), examples.map(({ en }) => en)]));
+  return contentFingerprint(source);
+}
+
+export function contentFingerprint(source: string): string {
   let hash = 0x811c9dc5;
   for (let i = 0; i < source.length; i++) hash = Math.imul(hash ^ source.charCodeAt(i), 0x01000193);
   return (hash >>> 0).toString(16).padStart(8, "0");
