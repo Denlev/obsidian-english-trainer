@@ -32,7 +32,8 @@ function fixture(version: string) {
     "classics/img/cover.svg": "<svg/>",
   }));
   const shared = { name: "free-courses.json", ...checksum(sharedBytes) };
-  const release: ReleaseContent = { version, languages: { es, fr: es, de: es }, shared };
+  const pt = { ...es, name: "content-pt.json" };
+  const release: ReleaseContent = { version, languages: { es, fr: es, de: es, pt }, shared };
   return { release, files, bytes, sharedBytes, es, shared };
 }
 
@@ -308,6 +309,31 @@ test("same-size hash mismatches, wrong sizes and network errors leave the prefer
   assert.equal(plugin.data.settings.language, "ru");
   assert.deepEqual(saves, []);
   assert.equal(adapter.files.size, 0);
+});
+
+test("Portuguese uses English content with a missing or empty pack and downloads on selection", async () => {
+  const { plugin, requests, saves, adapter, options } = await setup(first, "pt");
+  assert.equal(plugin.i18n.t("newWords"), "Palavras novas");
+  assert.equal(plugin.languageContentMissing, true);
+  assert.equal(plugin.packs[0].words[0].glossLanguage, "en");
+  assert.equal(plugin.grammar[0].title, plugin.grammar[0].titleEn);
+  assert.deepEqual(requests, []);
+
+  const portugueseUrl = "https://github.com/Denlev/obsidian-english-trainer/releases/download/1.0.0/content-pt.json";
+  options.request = async () => ({ ...response(first.bytes), status: 404 });
+  assert.equal(await plugin.setLanguage("pt", new AbortController().signal, () => {}), "network");
+  assert.equal(plugin.languageContentMissing, true);
+  assert.equal(plugin.i18n.language, "pt");
+  assert.equal(await select(plugin, "ru"), "success");
+  options.request = async ({ url }) => response(url === sharedUrl ? first.sharedBytes : first.bytes);
+  assert.equal(await plugin.setLanguage("pt", new AbortController().signal, () => {}), "success");
+  assert.equal(plugin.i18n.language, "pt");
+  assert.equal(plugin.languageContentMissing, false);
+  assert.equal(plugin.packs[0].words[0].glossLanguage, "en");
+  assert.equal((await plugin.readCourseUnit("classics", "u1"))?.title, "First story");
+  assert.deepEqual(requests, [portugueseUrl, portugueseUrl, sharedUrl]);
+  assert.deepEqual(saves.map(({ settings }) => settings.language), ["ru", "pt"]);
+  assert.deepEqual(adapter.moves, [`${root}/pt/${first.release.languages.pt.sha256}.json`, sharedPath]);
 });
 
 test("valid preinstalled language files and the shared cache avoid any download", async () => {

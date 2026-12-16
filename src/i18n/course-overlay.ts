@@ -28,6 +28,7 @@ const LANGUAGE_NAMES: Record<string, RegExp> = {
   es: /\b(?:español|castellano)\b/i,
   fr: /\bfrançais\b/i,
   de: /\bdeutsch\w*\b/i,
+  pt: /\bportuguês\b/i,
 };
 
 export function isBundledCourse(id: string): boolean {

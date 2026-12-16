@@ -6,6 +6,7 @@ import { en } from "../src/i18n/en.ts";
 import { es } from "../src/i18n/es.ts";
 import { de } from "../src/i18n/de.ts";
 import { fr } from "../src/i18n/fr.ts";
+import { pt } from "../src/i18n/pt.ts";
 import { ru } from "../src/i18n/ru.ts";
 import { learnerCourse, learnerCourseUnit, learnerGrammar, learnerPacks, learnerRows } from "../src/i18n/content.ts";
 import { appendEntry, parseStudyTable, tableHeader, TABLE_HEADER } from "../src/table.ts";
@@ -15,7 +16,7 @@ import { pickPractice, type GrammarTopic } from "../src/grammar.ts";
 import { sampleVocabQuestions, vocabBands } from "../src/vocab-test.ts";
 import type { Pack, WordEntry } from "../src/types.ts";
 
-const catalogs = { ru, es, fr, de };
+const catalogs = { ru, es, fr, de, pt };
 const slots = (text: string) => [...new Set(Array.from(text.matchAll(/\{(\w+)\}/g), (match) => match[1]))].sort();
 
 for (const [language, catalog] of Object.entries(catalogs)) {
@@ -39,7 +40,7 @@ for (const [language, catalog] of Object.entries(catalogs)) {
   });
 }
 
-test("Intl plural rules cover Russian endings, French zero and English per-key fallback", async () => {
+test("Intl plural rules cover Russian endings, French and Brazilian Portuguese zero and English per-key fallback", async () => {
   const ru = new I18n("ru");
   assert.deepEqual([0, 1, 2, 5, 11, 12, 21, 22, 25].map((n) => ru.plural("wordCount", n)), [
     "0 слов", "1 слово", "2 слова", "5 слов", "11 слов", "12 слов", "21 слово", "22 слова", "25 слов",
@@ -47,9 +48,13 @@ test("Intl plural rules cover Russian endings, French zero and English per-key f
   const es = new I18n("es");
   const fr = new I18n("fr");
   const de = new I18n("de");
+  const portuguese = await loadI18n("pt");
   assert.deepEqual([0, 1, 2].map((n) => es.plural("wordCount", n)), ["0 palabras", "1 palabra", "2 palabras"]);
   assert.deepEqual([0, 1, 2].map((n) => fr.plural("wordCount", n)), ["0 mot", "1 mot", "2 mots"]);
   assert.deepEqual([0, 1, 2].map((n) => de.plural("wordCount", n)), ["0 Wörter", "1 Wort", "2 Wörter"]);
+  assert.deepEqual([0, 1, 2, 1_000_000].map((n) => portuguese.plural("wordCount", n)), [
+    "0 palavra", "1 palavra", "2 palavras", "1.000.000 palavras",
+  ]);
 
   const partial = await loadI18n("fr", async () => ({ home: "Accueil" }));
   assert.equal(partial.t("home"), "Accueil");
@@ -59,6 +64,16 @@ test("Intl plural rules cover Russian endings, French zero and English per-key f
   assert.equal(new I18n("de", { wordCount: { other: "{count} Wörter" } }).plural("wordCount", 1), "1 Wörter");
   assert.equal(de.number(5000), "5.000");
   assert.match(fr.date(new Date(2020, 0, 2), { month: "long" }), /janvier/);
+});
+
+test("Brazilian Portuguese formats numbers, dates and lists using pt-BR", () => {
+  const portuguese = new I18n("pt");
+  const date = new Date(2020, 0, 2);
+  assert.equal(LANGUAGES.pt, "Português (Brasil)");
+  assert.equal(portuguese.number(1234.5), "1.234,5");
+  assert.equal(portuguese.date(date, { dateStyle: "long" }), "2 de janeiro de 2020");
+  assert.equal(portuguese.list(["celular", "ônibus", "café da manhã"]), "celular, ônibus e café da manhã");
+  assert.equal(portuguese.collator.resolvedOptions().locale, new Intl.Collator("pt-BR").resolvedOptions().locale);
 });
 
 test("language migration keeps shared progress and accepts only learner languages", () => {
@@ -73,7 +88,7 @@ test("language migration keeps shared progress and accepts only learner language
   today(current).reviewed = 2;
   const { language, ...oldSettings } = current.settings;
   assert.equal(language, "ru");
-  for (const preference of [undefined, null, "en", "constructor", "es", "fr", "de", "ru"]) {
+  for (const preference of [undefined, null, "en", "constructor", ...Object.keys(LANGUAGES)]) {
     const restored = mergeData({ ...current, settings: { ...oldSettings, language: preference } });
     assert.equal(restored.settings.language, preference && Object.hasOwn(LANGUAGES, preference) ? preference : "ru");
     assert.deepEqual({ ...restored, settings: current.settings }, current);
@@ -94,6 +109,7 @@ test("localized headers and tagged rows round trip without rewriting legacy note
     es: "| Palabra | Traducción | Definición | Ejemplo | # |",
     fr: "| Mot | Traduction | Définition | Exemple | # |",
     de: "| Wort | Übersetzung | Erklärung | Beispiel | # |",
+    pt: "| Palavra | Tradução | Definição | Exemplo | # |",
   };
   for (const language of Object.keys(LANGUAGES) as Language[]) {
     const i18n = new I18n(language);
@@ -120,6 +136,13 @@ test("localized headers and tagged rows round trip without rewriting legacy note
   assert.ok(merged.startsWith(legacy));
   assert.deepEqual(parseStudyTable(merged)[0], parseStudyTable(legacy)[0]);
   assert.equal(parseStudyTable(merged)[1].glossLanguage, "en");
+  const portugueseEntry = { ...entry, word: "phone", glossLanguage: "pt" as const,
+    translations: ["celular"], senses: [{ en: "A device for calls", ru: "Aparelho para fazer ligações" }],
+    examples: [{ en: "I picked up my phone.", ru: "Peguei meu celular." }] };
+  const [portugueseRow] = parseStudyTable(appendEntry(`${TABLE_HEADER}\n`, portugueseEntry)!);
+  assert.equal(portugueseRow.glossLanguage, "pt");
+  assert.deepEqual(portugueseRow.examples, portugueseEntry.examples);
+  assert.deepEqual(rowsToPack("test.md", [portugueseRow], new I18n("pt")).words[0].senses, portugueseEntry.senses);
   assert.equal(parseStudyTable(legacy.replace("Слово", "Word")).length, 1);
 });
 

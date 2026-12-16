@@ -26,3 +26,19 @@ test("Russian query: a word whose main translation matches comes first", () => {
   const p = pack("p", [w("place", "место", "дом"), w("house", "дом", "здание")]);
   assert.deepEqual(searchWords([p], "дом").map((f) => f.entry.word), ["house", "place"]);
 });
+
+test("Brazilian Portuguese search folds accents and ranks exact spellings first", () => {
+  const sample = pack("pt", [
+    w("heart", "coração"), w("breakfast", "café da manhã"), w("bus", "ônibus"),
+    w("you", "você"), w("buttons", "botões"), w("water", "água"),
+    w("grandfather", "avô"), w("grandmother", "avó"),
+  ]);
+  const find = (query: string) => searchWords([sample], query, 30, "pt").map(({ entry }) => entry.word);
+  assert.deepEqual(find("coracao"), ["heart"]);
+  assert.deepEqual(find("cafe da manha"), ["breakfast"]);
+  assert.deepEqual(find("onibus"), ["bus"]);
+  assert.deepEqual(find("voce"), ["you"]);
+  assert.deepEqual(find("botoes"), ["buttons"]);
+  assert.deepEqual(find("agua"), ["water"]);
+  assert.deepEqual(find("avo\u0301"), ["grandmother", "grandfather"]);
+});

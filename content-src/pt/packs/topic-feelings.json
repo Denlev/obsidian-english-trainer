@@ -1,0 +1,1374 @@
+{
+  "pack": "topic-feelings",
+  "lang": "pt",
+  "title": "Emoções e personalidade",
+  "description": "Sentimentos, humor e traços de personalidade",
+  "words": [
+    {
+      "word": "upset",
+      "translations": [
+        "chateado",
+        "abalado"
+      ],
+      "senses": [
+        "Triste, preocupado ou irritado porque aconteceu algo desagradável."
+      ],
+      "examples": [
+        "Ela ficou chateada quando ninguém se lembrou do aniversário dela.",
+        "Pela sua voz no telefone mais cedo, parecia que você estava chateado."
+      ]
+    },
+    {
+      "word": "annoyed",
+      "translations": [
+        "irritado",
+        "incomodado"
+      ],
+      "senses": [
+        "Um pouco bravo porque alguém ou alguma coisa está incomodando."
+      ],
+      "examples": [
+        "Fiquei irritado porque ele não parava de me interromper.",
+        "Você ainda está irritado com o barulho de ontem à noite?"
+      ]
+    },
+    {
+      "word": "worried",
+      "translations": [
+        "preocupado"
+      ],
+      "senses": [
+        "Com medo de que alguma coisa dê errado."
+      ],
+      "examples": [
+        "Minha mãe ficou preocupada quando não atendi às ligações dela.",
+        "Estou preocupado com a reação dele à notícia."
+      ]
+    },
+    {
+      "word": "nervous",
+      "translations": [
+        "nervoso"
+      ],
+      "senses": [
+        "Preocupado ou desconfortável com algo que você está prestes a fazer."
+      ],
+      "examples": [
+        "Sempre fico nervoso antes de conhecer gente nova.",
+        "Ele deu uma risada nervosa e olhou pros próprios sapatos."
+      ]
+    },
+    {
+      "word": "relieved",
+      "translations": [
+        "aliviado"
+      ],
+      "senses": [
+        "Que se sente melhor porque uma preocupação ou um problema passou."
+      ],
+      "examples": [
+        "Fiquei aliviado quando achei minhas chaves no casaco.",
+        "Meu pai pareceu aliviado quando o veterinário ligou de volta."
+      ]
+    },
+    {
+      "word": "disappointed",
+      "translations": [
+        "decepcionado"
+      ],
+      "senses": [
+        "Triste porque as coisas não saíram como você esperava."
+      ],
+      "examples": [
+        "Ele ficou decepcionado por terem vindo tão poucos amigos.",
+        "Estou decepcionado comigo mesmo por ter desistido tão rápido."
+      ]
+    },
+    {
+      "word": "embarrassed",
+      "translations": [
+        "com vergonha",
+        "constrangido"
+      ],
+      "senses": [
+        "Desconfortável porque outras pessoas perceberam algo que você queria que passasse despercebido."
+      ],
+      "examples": [
+        "Fiquei com vergonha quando errei o nome dela.",
+        "Ele pareceu constrangido com toda aquela atenção."
+      ]
+    },
+    {
+      "word": "proud",
+      "translations": [
+        "orgulhoso"
+      ],
+      "senses": [
+        "Feliz com algo que você ou alguém próximo fez."
+      ],
+      "examples": [
+        "Tenho orgulho de você por ter falado o que pensava.",
+        "Ela estava orgulhosa do bolo que tinha feito."
+      ]
+    },
+    {
+      "word": "ashamed",
+      "translations": [
+        "envergonhado",
+        "com vergonha"
+      ],
+      "senses": [
+        "Que se sente mal por algo que fez ou pela forma como agiu."
+      ],
+      "examples": [
+        "Tenho vergonha de como falei com ela.",
+        "Ele ficou com vergonha demais pra admitir que tinha mentido."
+      ]
+    },
+    {
+      "word": "jealous",
+      "translations": [
+        "ciumento",
+        "invejoso"
+      ],
+      "senses": [
+        "Com medo de que alguém que você ama goste mais de outra pessoa.",
+        "Incomodado porque outra pessoa tem algo que você queria ter."
+      ],
+      "examples": [
+        "Ele fica com ciúme quando ela fala do ex.",
+        "Admito que tenho inveja do seu jardim."
+      ]
+    },
+    {
+      "word": "lonely",
+      "translations": [
+        "solitário"
+      ],
+      "senses": [
+        "Triste por sentir falta de companhia ou de amigos próximos."
+      ],
+      "examples": [
+        "Me senti sozinho no meu primeiro inverno longe de casa.",
+        "Dá pra se sentir sozinho numa sala cheia de gente?"
+      ]
+    },
+    {
+      "word": "grateful",
+      "translations": [
+        "grato",
+        "agradecido"
+      ],
+      "senses": [
+        "Feliz e agradecido pelo que alguém fez de bom por você."
+      ],
+      "examples": [
+        "Agradeço por você ter me ouvido sem me julgar.",
+        "Ficamos gratos por poder passar um tempo tranquilo juntos."
+      ]
+    },
+    {
+      "word": "anxious",
+      "translations": [
+        "ansioso",
+        "apreensivo"
+      ],
+      "senses": [
+        "Preocupado a ponto de ter dificuldade pra relaxar."
+      ],
+      "examples": [
+        "Fico ansioso quando os planos mudam de última hora.",
+        "Quanto mais a gente esperava, mais ansiosa ela ficava."
+      ]
+    },
+    {
+      "word": "frustrated",
+      "translations": [
+        "frustrado"
+      ],
+      "senses": [
+        "Irritado porque não consegue fazer algo ou avançar em alguma coisa."
+      ],
+      "examples": [
+        "Ela ficou frustrada porque o aplicativo vivia travando.",
+        "É frustrante ainda não conseguir me expressar com clareza."
+      ]
+    },
+    {
+      "word": "excited",
+      "translations": [
+        "animado",
+        "empolgado"
+      ],
+      "senses": [
+        "Muito feliz com algo e com vontade de que aconteça logo."
+      ],
+      "examples": [
+        "As crianças estão animadas pra rever os primos.",
+        "Eu estava tão empolgado que nem consegui dormir na véspera."
+      ]
+    },
+    {
+      "word": "calm",
+      "translations": [
+        "calmo",
+        "tranquilo"
+      ],
+      "senses": [
+        "Relaxado e capaz de pensar com clareza mesmo quando as coisas ficam difíceis."
+      ],
+      "examples": [
+        "Como você conseguiu manter a calma durante a discussão?",
+        "Me sinto mais tranquilo depois de conversar com você sobre tudo."
+      ]
+    },
+    {
+      "word": "shy",
+      "translations": [
+        "tímido"
+      ],
+      "senses": [
+        "Nervoso ao falar com outras pessoas, principalmente com quem você não conhece."
+      ],
+      "examples": [
+        "Eu era tímido demais pra me apresentar.",
+        "Ela é tímida no começo, mas logo começa a conversar."
+      ]
+    },
+    {
+      "word": "cheerful",
+      "translations": [
+        "alegre",
+        "bem-disposto"
+      ],
+      "senses": [
+        "Feliz de um jeito que dá pra perceber no rosto, na voz ou nas atitudes."
+      ],
+      "examples": [
+        "Você parece bem alegre pra quem mal dormiu.",
+        "Ela acenou alegremente pra gente da janela."
+      ]
+    },
+    {
+      "word": "friendly",
+      "translations": [
+        "simpático",
+        "amigável"
+      ],
+      "senses": [
+        "Agradável e receptivo no jeito de tratar os outros."
+      ],
+      "examples": [
+        "Os vizinhos novos parecem muito simpáticos.",
+        "Um sorriso simpático me ajudou a relaxar antes da entrevista."
+      ]
+    },
+    {
+      "word": "self-confident",
+      "translations": [
+        "confiante",
+        "seguro de si"
+      ],
+      "senses": [
+        "Que confia nas próprias capacidades e no próprio julgamento."
+      ],
+      "examples": [
+        "Ela parece bem mais confiante do que no ano passado.",
+        "Ele é seguro de si o bastante pra admitir quando está errado."
+      ]
+    },
+    {
+      "word": "stubborn",
+      "translations": [
+        "teimoso"
+      ],
+      "senses": [
+        "Que não quer mudar de ideia nem ouvir os conselhos dos outros."
+      ],
+      "examples": [
+        "Ele é teimoso demais pra perguntar o caminho.",
+        "Posso ser teimoso quando alguém me diz o que fazer."
+      ]
+    },
+    {
+      "word": "generous",
+      "translations": [
+        "generoso"
+      ],
+      "senses": [
+        "Que tem prazer em compartilhar dinheiro, tempo ou coisas com os outros."
+      ],
+      "examples": [
+        "Ela sempre arranja tempo pra ajudar os amigos quando precisam.",
+        "Foi muito generoso da parte deles pagar o almoço de todo mundo."
+      ]
+    },
+    {
+      "word": "overwhelmed",
+      "translations": [
+        "sobrecarregado",
+        "tomado pela emoção"
+      ],
+      "senses": [
+        "Com a sensação de não dar conta de tudo o que está acontecendo ao redor.",
+        "Sentindo uma emoção tão forte que você mal sabe como reagir."
+      ],
+      "examples": [
+        "Ela se sentiu sobrecarregada com tudo o que precisava fazer.",
+        "Fiquei muito comovido com a gentileza deles depois do incêndio."
+      ]
+    },
+    {
+      "word": "in a good mood",
+      "translations": [
+        "de bom humor"
+      ],
+      "senses": [
+        "Alegre e com disposição pra reagir bem às coisas."
+      ],
+      "examples": [
+        "Você está de bom humor pra uma segunda de manhã.",
+        "Tomar chá com meus vizinhos me deixa de bom humor."
+      ]
+    },
+    {
+      "word": "cheer up",
+      "translations": [
+        "se animar",
+        "animar alguém"
+      ],
+      "senses": [
+        "Começar a se sentir mais alegre ou ajudar alguém a se sentir assim."
+      ],
+      "examples": [
+        "Achei que tomar um ar pudesse animar você.",
+        "Ele trouxe flores pra animar a irmã."
+      ]
+    },
+    {
+      "word": "confused",
+      "translations": [
+        "confuso",
+        "sem entender"
+      ],
+      "senses": [
+        "Sem saber direito o que pensar ou fazer porque algo não faz sentido."
+      ],
+      "examples": [
+        "Fiquei confuso com a mudança repentina de humor dela.",
+        "Ele ficou com cara de quem não entendeu quando todo mundo riu."
+      ]
+    },
+    {
+      "word": "stressed",
+      "translations": [
+        "estressado",
+        "tenso"
+      ],
+      "senses": [
+        "Preocupado e tenso por ter muita coisa com que lidar."
+      ],
+      "examples": [
+        "Ando estressado com dinheiro desde que reduziram minhas horas de trabalho.",
+        "Quando estou estressado, até tomar pequenas decisões me cansa."
+      ]
+    },
+    {
+      "word": "thrilled",
+      "translations": [
+        "radiante",
+        "muito feliz"
+      ],
+      "senses": [
+        "Extremamente feliz e empolgado com alguma coisa."
+      ],
+      "examples": [
+        "Ficamos muito felizes quando você disse que podia vir.",
+        "Ela ficou radiante com a festa surpresa."
+      ]
+    },
+    {
+      "word": "gloomy",
+      "translations": [
+        "desanimado",
+        "sombrio"
+      ],
+      "senses": [
+        "Triste e sem esperar que muita coisa boa aconteça."
+      ],
+      "examples": [
+        "Ele fica desanimado quando passa muito tempo dentro de casa.",
+        "Ela parecia desanimada com as chances de conseguir o emprego."
+      ]
+    },
+    {
+      "word": "moody",
+      "translations": [
+        "mal-humorado",
+        "de humor instável"
+      ],
+      "senses": [
+        "Que muda de humor de repente com frequência, principalmente ficando calado ou triste."
+      ],
+      "examples": [
+        "Fico mal-humorado quando não como o suficiente.",
+        "Ele ficou mal-humorado a tarde toda e mal disse uma palavra."
+      ]
+    },
+    {
+      "word": "outgoing",
+      "translations": [
+        "extrovertido",
+        "comunicativo"
+      ],
+      "senses": [
+        "Simpático e à vontade pra puxar conversa com gente nova."
+      ],
+      "examples": [
+        "Meu irmão é extrovertido e faz amigos aonde quer que vá.",
+        "Sou mais extrovertido em grupos pequenos."
+      ]
+    },
+    {
+      "word": "sociable",
+      "translations": [
+        "sociável"
+      ],
+      "senses": [
+        "Que gosta de passar tempo e conversar com outras pessoas."
+      ],
+      "examples": [
+        "Nossos vizinhos são sociáveis e vivem convidando gente pra ir à casa deles.",
+        "Depois de um turno longo, não estou muito a fim de socializar."
+      ]
+    },
+    {
+      "word": "thoughtful",
+      "translations": [
+        "atencioso",
+        "cuidadoso"
+      ],
+      "senses": [
+        "Que mostra que você pensou no que alguém poderia precisar ou gostar."
+      ],
+      "examples": [
+        "Que atencioso da sua parte trazer o chá favorito dela.",
+        "Ele deixou um bilhete carinhoso pra colega que estava nervosa."
+      ]
+    },
+    {
+      "word": "considerate",
+      "translations": [
+        "atencioso",
+        "respeitoso"
+      ],
+      "senses": [
+        "Que leva em conta como suas atitudes afetam os sentimentos ou o conforto de outras pessoas."
+      ],
+      "examples": [
+        "Nossos vizinhos de cima tomam cuidado com o barulho à noite.",
+        "Isso foi falta de consideração da parte dele."
+      ]
+    },
+    {
+      "word": "warm-hearted",
+      "translations": [
+        "bondoso",
+        "de bom coração"
+      ],
+      "senses": [
+        "Que é naturalmente gentil e carinhoso com os outros."
+      ],
+      "examples": [
+        "Ela tem um bom coração e sempre faz os novos vizinhos se sentirem bem-vindos.",
+        "Meu tio parece meio carrancudo, mas tem um coração enorme."
+      ]
+    },
+    {
+      "word": "selfish",
+      "translations": [
+        "egoísta"
+      ],
+      "senses": [
+        "Que pensa principalmente no que quer e deixa de lado as necessidades dos outros."
+      ],
+      "examples": [
+        "Fui egoísta deixando todo o trabalho pra você.",
+        "Ele me chamou de egoísta por pegar a última fatia."
+      ]
+    },
+    {
+      "word": "sensitive",
+      "translations": [
+        "sensível"
+      ],
+      "senses": [
+        "Que se magoa ou se chateia facilmente com o que os outros dizem ou fazem.",
+        "Que percebe e entende rapidamente como as outras pessoas se sentem."
+      ],
+      "examples": [
+        "Ele fica magoado com piadas sobre o sotaque dele.",
+        "Ela percebe como as outras pessoas do grupo estão se sentindo."
+      ]
+    },
+    {
+      "word": "honest",
+      "translations": [
+        "honesto",
+        "sincero"
+      ],
+      "senses": [
+        "Que se dispõe a falar a verdade mesmo quando é difícil."
+      ],
+      "examples": [
+        "Por favor, diga com sinceridade por que você está chateado.",
+        "Confio que ela vai me dar uma resposta sincera."
+      ]
+    },
+    {
+      "word": "dependable",
+      "translations": [
+        "confiável",
+        "de confiança"
+      ],
+      "senses": [
+        "Pessoa em quem você pode confiar pra cumprir o que prometeu."
+      ],
+      "examples": [
+        "Ele é de confiança e sempre aparece quando diz que vai aparecer.",
+        "Nunca tive um amigo mais confiável."
+      ]
+    },
+    {
+      "word": "patient",
+      "translations": [
+        "paciente"
+      ],
+      "senses": [
+        "Que consegue esperar ou lidar com problemas sem se irritar."
+      ],
+      "examples": [
+        "Valeu pela paciência enquanto eu procurava as palavras certas.",
+        "Ela é paciente com quem precisa ouvir uma explicação duas vezes."
+      ]
+    },
+    {
+      "word": "impatient",
+      "translations": [
+        "impaciente"
+      ],
+      "senses": [
+        "Que se irrita logo quando tem que esperar."
+      ],
+      "examples": [
+        "Fico impaciente quando todo mundo fica dando voltas e não vai direto ao problema.",
+        "Ele suspirou, impaciente, e olhou pro relógio."
+      ]
+    },
+    {
+      "word": "rude",
+      "translations": [
+        "grosseiro",
+        "mal-educado"
+      ],
+      "senses": [
+        "Que fala ou age de um jeito que mostra falta de educação."
+      ],
+      "examples": [
+        "Fui mal-educado por sair sem me despedir?",
+        "Você não precisa ser grosseiro só porque está cansado."
+      ]
+    },
+    {
+      "word": "polite",
+      "translations": [
+        "educado",
+        "cortês"
+      ],
+      "senses": [
+        "Que trata as pessoas com respeito e boas maneiras."
+      ],
+      "examples": [
+        "Ela continuou educada mesmo quando ele levantou a voz.",
+        "É educado perguntar por que alguém parece chateado?"
+      ]
+    },
+    {
+      "word": "bossy",
+      "translations": [
+        "mandão"
+      ],
+      "senses": [
+        "Que vive dizendo aos outros o que fazer sem ter autoridade pra isso."
+      ],
+      "examples": [
+        "Minha irmã fica mandona quando a gente cozinha junto.",
+        "Quero ajudar sem parecer mandão."
+      ]
+    },
+    {
+      "word": "curious",
+      "translations": [
+        "curioso"
+      ],
+      "senses": [
+        "Que quer saber mais sobre coisas ou pessoas."
+      ],
+      "examples": [
+        "Ela ficou curiosa pra saber o que tinha feito ele rir.",
+        "Sempre tive curiosidade de saber como as pessoas fazem amigos."
+      ]
+    },
+    {
+      "word": "easy-going",
+      "translations": [
+        "tranquilo",
+        "de boa"
+      ],
+      "senses": [
+        "Geralmente relaxado e pouco propenso a se irritar com problemas pequenos."
+      ],
+      "examples": [
+        "A pessoa que divide o apartamento comigo é tranquila com visitas.",
+        "Ela é tranquila, então uma mudança de planos de última hora raramente incomoda."
+      ]
+    },
+    {
+      "word": "open-minded",
+      "translations": [
+        "de mente aberta",
+        "aberto a novas ideias"
+      ],
+      "senses": [
+        "Que aceita considerar ideias diferentes das suas."
+      ],
+      "examples": [
+        "Meus pais foram surpreendentemente abertos à minha decisão.",
+        "Tente manter a mente aberta quando alguém enxergar as coisas de outro jeito."
+      ]
+    },
+    {
+      "word": "down-to-earth",
+      "translations": [
+        "pé no chão",
+        "sem pose"
+      ],
+      "senses": [
+        "Pessoa prática e fácil de conversar, que não fica tentando impressionar ninguém."
+      ],
+      "examples": [
+        "Ela tem os pés no chão e é fácil conversar com ela.",
+        "Gosto do jeito prático dele de lidar com conversas difíceis."
+      ]
+    },
+    {
+      "word": "optimistic",
+      "translations": [
+        "otimista"
+      ],
+      "senses": [
+        "Que espera que coisas boas aconteçam ou que uma situação melhore."
+      ],
+      "examples": [
+        "Estou otimista com a chance de a gente voltar a se dar bem.",
+        "Ela continua otimista mesmo quando as coisas dão errado."
+      ]
+    },
+    {
+      "word": "pessimistic",
+      "translations": [
+        "pessimista"
+      ],
+      "senses": [
+        "Que espera que as coisas deem errado ou que os problemas piorem."
+      ],
+      "examples": [
+        "Tente falar da mudança com menos pessimismo.",
+        "Ele acha difícil que eles façam as pazes."
+      ]
+    },
+    {
+      "word": "anger",
+      "translations": [
+        "raiva",
+        "ira"
+      ],
+      "senses": [
+        "Sentimento forte de irritação, muitas vezes por sofrer uma injustiça."
+      ],
+      "examples": [
+        "Ele teve dificuldade pra esconder a raiva quando ela riu.",
+        "Saí pra caminhar até a raiva passar."
+      ]
+    },
+    {
+      "word": "joy",
+      "translations": [
+        "alegria"
+      ],
+      "senses": [
+        "Sentimento forte de felicidade ou prazer."
+      ],
+      "examples": [
+        "As crianças gritaram de alegria quando começou a nevar.",
+        "Rever meu velho amigo me encheu de alegria."
+      ]
+    },
+    {
+      "word": "sadness",
+      "translations": [
+        "tristeza"
+      ],
+      "senses": [
+        "Sentimento que aparece quando você está infeliz ou sente falta de alguém."
+      ],
+      "examples": [
+        "Dava pra ouvir a tristeza na voz dela ao se despedir.",
+        "A tristeza voltava sempre que eu passava pela casa dele."
+      ]
+    },
+    {
+      "word": "worry",
+      "translations": [
+        "preocupação",
+        "inquietação"
+      ],
+      "senses": [
+        "Sentimento que aparece quando você acha que algo pode dar errado.",
+        "Problema em que você fica pensando o tempo todo."
+      ],
+      "examples": [
+        "Esperar pela ligação era uma preocupação constante.",
+        "Minha maior preocupação é como as crianças vão reagir."
+      ]
+    },
+    {
+      "word": "guilt",
+      "translations": [
+        "culpa",
+        "sentimento de culpa"
+      ],
+      "senses": [
+        "Mal-estar que você sente quando acha que fez algo errado."
+      ],
+      "examples": [
+        "Ele ficou se sentindo muito culpado depois de culpar a irmã.",
+        "Ainda me sinto culpado por não ter ido à formatura dela."
+      ]
+    },
+    {
+      "word": "shame",
+      "translations": [
+        "vergonha"
+      ],
+      "senses": [
+        "Sentimento doloroso de achar que algo que você fez dá uma imagem ruim de você."
+      ],
+      "examples": [
+        "Ele baixou a cabeça de vergonha depois de contar a verdade.",
+        "Bateu uma vergonha enorme quando vi as lágrimas dela."
+      ]
+    },
+    {
+      "word": "relief",
+      "translations": [
+        "alívio"
+      ],
+      "senses": [
+        "Sensação que dá quando acaba uma preocupação ou uma dificuldade."
+      ],
+      "examples": [
+        "Que alívio saber que vocês dois estão em segurança.",
+        "Ela fechou os olhos e suspirou de alívio."
+      ]
+    },
+    {
+      "word": "gratitude",
+      "translations": [
+        "gratidão"
+      ],
+      "senses": [
+        "Sentimento de agradecimento por algo de bom que alguém fez por você."
+      ],
+      "examples": [
+        "Mandei um bilhete escrito à mão pra expressar minha gratidão.",
+        "Ele só sentia gratidão pelas pessoas que ajudaram."
+      ]
+    },
+    {
+      "word": "sympathy",
+      "translations": [
+        "solidariedade",
+        "compaixão",
+        "condolências"
+      ],
+      "senses": [
+        "Sentimento de carinho e tristeza por alguém que está passando por um momento difícil."
+      ],
+      "examples": [
+        "Os vizinhos dela deram os pêsames depois que o marido dela morreu.",
+        "Sinto muita solidariedade pelos pais de primeira viagem que estão exaustos."
+      ]
+    },
+    {
+      "word": "empathy",
+      "translations": [
+        "empatia"
+      ],
+      "senses": [
+        "Capacidade de imaginar e entender como outra pessoa se sente."
+      ],
+      "examples": [
+        "Ela mostrou muita empatia quando contei por que tinha ido embora.",
+        "Ouvir sem interromper é uma maneira de mostrar empatia."
+      ]
+    },
+    {
+      "word": "envy",
+      "translations": [
+        "inveja"
+      ],
+      "senses": [
+        "Vontade de ter algo que outra pessoa tem."
+      ],
+      "examples": [
+        "Senti um pouco de inveja quando ele se mudou pro exterior.",
+        "Ela sorriu ao saber da notícia, embora sentisse um pouco de inveja."
+      ]
+    },
+    {
+      "word": "resentment",
+      "translations": [
+        "rancor",
+        "ressentimento"
+      ],
+      "senses": [
+        "Raiva que dura porque você sente que sofreu uma injustiça."
+      ],
+      "examples": [
+        "O ressentimento dele aumentava cada vez que o esforço passava despercebido.",
+        "Anos depois, ela ainda guardava rancor do ex-chefe."
+      ]
+    },
+    {
+      "word": "irritation",
+      "translations": [
+        "irritação"
+      ],
+      "senses": [
+        "Sensação de estar um pouco bravo com algo que incomoda."
+      ],
+      "examples": [
+        "Dava pra ouvir a irritação na voz dela.",
+        "Ele revirou os olhos de irritação quando o telefone tocou de novo."
+      ]
+    },
+    {
+      "word": "affection",
+      "translations": [
+        "carinho",
+        "afeto"
+      ],
+      "senses": [
+        "Sentimento bom de gostar de alguém e se importar com essa pessoa."
+      ],
+      "examples": [
+        "Ela demonstra carinho cozinhando pros outros.",
+        "Ele falou do avô com muito carinho."
+      ]
+    },
+    {
+      "word": "admiration",
+      "translations": [
+        "admiração"
+      ],
+      "senses": [
+        "Respeito e satisfação pelo que alguém faz bem."
+      ],
+      "examples": [
+        "Tenho muita admiração pela coragem dela.",
+        "A paciência dele com as crianças conquistou a admiração de todo mundo."
+      ]
+    },
+    {
+      "word": "disgust",
+      "translations": [
+        "nojo",
+        "repulsa"
+      ],
+      "senses": [
+        "Forte aversão provocada por algo desagradável ou cruel."
+      ],
+      "examples": [
+        "Ela virou o rosto, enojada, quando ele tirou sarro do garçom.",
+        "A cara de repulsa dele deixou claro que já estava de saco cheio."
+      ]
+    },
+    {
+      "word": "contentment",
+      "translations": [
+        "satisfação",
+        "contentamento"
+      ],
+      "senses": [
+        "Sensação tranquila de estar feliz com as coisas do jeito que estão."
+      ],
+      "examples": [
+        "Ela sentiu uma satisfação tranquila depois do jantar.",
+        "Ele suspirou, satisfeito, e se afundou no sofá."
+      ]
+    },
+    {
+      "word": "regret",
+      "translations": [
+        "arrependimento",
+        "pesar"
+      ],
+      "senses": [
+        "Tristeza por algo que você fez ou gostaria de ter feito de outra forma."
+      ],
+      "examples": [
+        "Meu maior arrependimento é nunca ter agradecido a ela.",
+        "Ele falou com pesar sobre como a amizade deles acabou."
+      ]
+    },
+    {
+      "word": "resent",
+      "translations": [
+        "se ressentir de",
+        "ficar indignado com"
+      ],
+      "senses": [
+        "Sentir raiva de algo por achar que é injusto."
+      ],
+      "examples": [
+        "Fico indignado por ter que pedir desculpas quando não fiz nada de errado.",
+        "Ela fica ressentida quando o irmão fala por ela."
+      ]
+    },
+    {
+      "word": "admire",
+      "translations": [
+        "admirar"
+      ],
+      "senses": [
+        "Ter respeito por alguém por suas habilidades ou pelo jeito de agir."
+      ],
+      "examples": [
+        "Admiro a calma com que você lidou com aquela discussão.",
+        "Sempre admirei a disposição dela de admitir os próprios erros."
+      ]
+    },
+    {
+      "word": "dread",
+      "translations": [
+        "morrer de medo de",
+        "temer"
+      ],
+      "senses": [
+        "Ficar muito preocupado com algo que vai acontecer."
+      ],
+      "examples": [
+        "Morro de medo de contar pra ele que a gente vai se mudar.",
+        "Ela morria de medo de encontrar o ex-chefe no casamento."
+      ]
+    },
+    {
+      "word": "panic",
+      "translations": [
+        "entrar em pânico",
+        "se desesperar"
+      ],
+      "senses": [
+        "Ficar com tanto medo de repente que fica difícil pensar direito."
+      ],
+      "examples": [
+        "Costumo entrar em pânico quando não consigo falar com ninguém.",
+        "Ele entrou em pânico quando percebeu que tinha esquecido o endereço deles."
+      ]
+    },
+    {
+      "word": "blush",
+      "translations": [
+        "ficar vermelho",
+        "corar"
+      ],
+      "senses": [
+        "Ficar com o rosto vermelho por timidez ou vergonha."
+      ],
+      "examples": [
+        "Sempre fico vermelho quando alguém me elogia.",
+        "Ela corou quando ele mencionou o primeiro encontro dos dois."
+      ]
+    },
+    {
+      "word": "sigh",
+      "translations": [
+        "suspirar"
+      ],
+      "senses": [
+        "Soltar o ar devagar, fazendo barulho, geralmente por causa de uma emoção forte."
+      ],
+      "examples": [
+        "Ouvi ele suspirar quando toquei no assunto da briga.",
+        "Ela suspirou de alívio quando eles finalmente chegaram a um acordo."
+      ]
+    },
+    {
+      "word": "frown",
+      "translations": [
+        "franzir a testa"
+      ],
+      "senses": [
+        "Juntar as sobrancelhas por preocupação, dúvida ou desagrado."
+      ],
+      "examples": [
+        "Não faça cara feia pra si mesmo toda vez que errar.",
+        "Ele franziu a testa quando ela se recusou a explicar."
+      ]
+    },
+    {
+      "word": "calm down",
+      "translations": [
+        "se acalmar",
+        "acalmar"
+      ],
+      "senses": [
+        "Ficar menos irritado ou preocupado, ou ajudar alguém a ficar assim."
+      ],
+      "examples": [
+        "Preciso de um minuto pra me acalmar antes de a gente conversar.",
+        "Respirar devagar algumas vezes pode ajudar você a se acalmar."
+      ]
+    },
+    {
+      "word": "lose your temper",
+      "translations": [
+        "perder a paciência",
+        "perder a cabeça"
+      ],
+      "senses": [
+        "Ficar com tanta raiva que você perde o controle da sua reação."
+      ],
+      "examples": [
+        "É fácil perder a paciência quando você está exausto.",
+        "Você já perdeu a paciência com as crianças?"
+      ]
+    },
+    {
+      "word": "take it personally",
+      "translations": [
+        "levar pro lado pessoal"
+      ],
+      "senses": [
+        "Ficar magoado por achar que um comentário ou uma atitude foi contra você."
+      ],
+      "examples": [
+        "Tente não levar pro lado pessoal se ela quiser ficar um pouco sozinha.",
+        "Você levaria pro lado pessoal se ninguém risse?"
+      ]
+    },
+    {
+      "word": "get on your nerves",
+      "translations": [
+        "dar nos nervos",
+        "irritar"
+      ],
+      "senses": [
+        "Incomodar você, especialmente fazendo a mesma coisa várias vezes."
+      ],
+      "examples": [
+        "Esse assobio sem parar dele dá nos seus nervos?",
+        "Coisinhas podem irritar você quando está cansado."
+      ]
+    },
+    {
+      "word": "feel left out",
+      "translations": [
+        "se sentir de fora",
+        "se sentir excluído"
+      ],
+      "senses": [
+        "Ficar triste porque outras pessoas estão fazendo algo sem você."
+      ],
+      "examples": [
+        "Me sinto de fora quando eles fazem planos sem mim.",
+        "Mudamos as cadeiras de lugar pra ninguém se sentir de fora."
+      ]
+    },
+    {
+      "word": "be hard on yourself",
+      "translations": [
+        "se cobrar demais",
+        "pegar pesado consigo mesmo"
+      ],
+      "senses": [
+        "Se julgar com rigor demais por algo que fez."
+      ],
+      "examples": [
+        "Não se cobre tanto por causa de uma conversa que saiu meio sem jeito.",
+        "Você não precisa se cobrar tanto toda vez."
+      ]
+    },
+    {
+      "word": "temper",
+      "translations": [
+        "temperamento",
+        "pavio curto"
+      ],
+      "senses": [
+        "Tendência a ficar com raiva de repente ou com facilidade."
+      ],
+      "examples": [
+        "Meu pai tem pavio curto, mas perdoa logo.",
+        "Ela aprendeu a controlar o temperamento durante as discussões."
+      ]
+    },
+    {
+      "word": "mood swing",
+      "translations": [
+        "mudança brusca de humor",
+        "oscilação de humor"
+      ],
+      "senses": [
+        "Mudança repentina no jeito como você se sente, sem um motivo claro."
+      ],
+      "examples": [
+        "Pode ser difícil acompanhar as mudanças de humor dele.",
+        "Ela percebeu que o humor variava mais quando estava cansada demais."
+      ]
+    },
+    {
+      "word": "homesick",
+      "translations": [
+        "com saudade de casa"
+      ],
+      "senses": [
+        "Triste por estar longe de casa e sentir falta dela."
+      ],
+      "examples": [
+        "Senti saudade de casa assim que meus pais foram embora de carro.",
+        "Ouvir vozes conhecidas me ajudou a sentir menos saudade de casa."
+      ]
+    },
+    {
+      "word": "insecure",
+      "translations": [
+        "inseguro"
+      ],
+      "senses": [
+        "Preocupado por achar que não é bom o suficiente ou que os outros não gostam de você."
+      ],
+      "examples": [
+        "Ele fica inseguro perto de quem quer impressionar.",
+        "Me senti inseguro de mostrar o que escrevo pros meus amigos."
+      ]
+    },
+    {
+      "word": "awkward",
+      "translations": [
+        "constrangedor",
+        "sem jeito"
+      ],
+      "senses": [
+        "Que deixa alguém desconfortável por não saber como agir.",
+        "Desconfortável e sem saber como agir perto dos outros."
+      ],
+      "examples": [
+        "Depois da piada dele, ficou um silêncio constrangedor.",
+        "Fiquei sem jeito de aceitar um presente tão caro."
+      ]
+    },
+    {
+      "word": "composed",
+      "translations": [
+        "calmo",
+        "controlado"
+      ],
+      "senses": [
+        "Que mantém o controle das emoções, principalmente numa situação difícil."
+      ],
+      "examples": [
+        "Ela manteve a calma enquanto todo mundo gritava.",
+        "Ele parecia calmo pela voz, mas as mãos estavam tremendo."
+      ]
+    },
+    {
+      "word": "uneasy",
+      "translations": [
+        "inquieto",
+        "apreensivo"
+      ],
+      "senses": [
+        "Um pouco preocupado por sentir que algo não está certo."
+      ],
+      "examples": [
+        "A educação repentina dele me deixou inquieto.",
+        "Ela ficou inquieta com a ideia de ir embora sem dizer nada."
+      ]
+    },
+    {
+      "word": "restless",
+      "translations": [
+        "inquieto",
+        "agitado"
+      ],
+      "senses": [
+        "Sem conseguir ficar parado ou relaxar por tédio ou preocupação."
+      ],
+      "examples": [
+        "Eu estava inquieto e não parava de levantar da cadeira.",
+        "As crianças foram ficando agitadas enquanto os adultos continuavam conversando."
+      ]
+    },
+    {
+      "word": "irritable",
+      "translations": [
+        "irritadiço"
+      ],
+      "senses": [
+        "Que se irrita facilmente até com coisas que normalmente não incomodariam."
+      ],
+      "examples": [
+        "Ando irritadiço a semana toda porque estou dormindo mal.",
+        "Ela fica irritadiça quando tem muito barulho em casa."
+      ]
+    },
+    {
+      "word": "tense",
+      "translations": [
+        "tenso",
+        "nervoso"
+      ],
+      "senses": [
+        "Sem conseguir relaxar por preocupação com o que pode acontecer."
+      ],
+      "examples": [
+        "Fiquei tenso antes mesmo de a conversa começar.",
+        "Ele parecia tenso até a gente dizer que ninguém estava bravo."
+      ]
+    },
+    {
+      "word": "delighted",
+      "translations": [
+        "muito contente",
+        "encantado"
+      ],
+      "senses": [
+        "Muito feliz com algo que aconteceu ou que ofereceram a você."
+      ],
+      "examples": [
+        "Ela ficou muito feliz com as notícias do antigo vizinho.",
+        "Fiquei muito feliz por você ter lembrado do nosso aniversário de casamento."
+      ]
+    },
+    {
+      "word": "miserable",
+      "translations": [
+        "arrasado",
+        "infeliz"
+      ],
+      "senses": [
+        "Muito triste por um tempo."
+      ],
+      "examples": [
+        "Fiquei arrasado depois de brigar com meu melhor amigo.",
+        "Ele parecia triste, sentado sozinho no almoço."
+      ]
+    },
+    {
+      "word": "heartbroken",
+      "translations": [
+        "de coração partido",
+        "arrasado"
+      ],
+      "senses": [
+        "Extremamente triste por perder alguém ou algo que amava."
+      ],
+      "examples": [
+        "Ela ficou de coração partido quando o namoro acabou.",
+        "Ficamos arrasados quando nosso cachorro velho morreu."
+      ]
+    },
+    {
+      "word": "devastated",
+      "translations": [
+        "arrasado",
+        "devastado"
+      ],
+      "senses": [
+        "Tão abalado com uma notícia ruim que custa a acreditar."
+      ],
+      "examples": [
+        "Ele ficou arrasado quando perderam a casa da família.",
+        "Ela parecia devastada depois de ler a mensagem."
+      ]
+    },
+    {
+      "word": "indifferent",
+      "translations": [
+        "indiferente"
+      ],
+      "senses": [
+        "Sem interesse por algo e sem se importar muito com o resultado."
+      ],
+      "examples": [
+        "Parecia que pra ela tanto fazia se a gente ficava ou ia embora.",
+        "Me surpreendeu a indiferença na voz dele."
+      ]
+    },
+    {
+      "word": "defensive",
+      "translations": [
+        "na defensiva"
+      ],
+      "senses": [
+        "Que logo tenta se defender quando acha que alguém está criticando você."
+      ],
+      "examples": [
+        "Fico na defensiva quando questionam minhas decisões.",
+        "Ele falou na defensiva, embora ninguém tivesse culpado ele."
+      ]
+    },
+    {
+      "word": "tactful",
+      "translations": [
+        "discreto",
+        "delicado"
+      ],
+      "senses": [
+        "Que tem cuidado com o que diz pra ninguém ficar magoado."
+      ],
+      "examples": [
+        "Tem um jeito delicado de dizer que preciso de um tempo pra mim?",
+        "Ela teve muito tato ao falar do erro que eu tinha cometido."
+      ]
+    },
+    {
+      "word": "reserved",
+      "translations": [
+        "reservado"
+      ],
+      "senses": [
+        "Que prefere mostrar pouca emoção e falar pouco dos próprios sentimentos."
+      ],
+      "examples": [
+        "Ela é reservada perto de gente que não conhece bem.",
+        "No jantar, ele ficou mais na dele e deixou os outros falarem."
+      ]
+    },
+    {
+      "word": "resilient",
+      "translations": [
+        "resiliente"
+      ],
+      "senses": [
+        "Que consegue se recuperar emocionalmente depois de dificuldades ou mudanças."
+      ],
+      "examples": [
+        "Ela lida muito bem com a situação quando os planos dão errado.",
+        "Ter amigos por perto ajudou ele a se recuperar melhor dos problemas."
+      ]
+    }
+  ]
+}

@@ -63,7 +63,7 @@ function headerLanguage(cells: string[]): Language | null {
 
 // An invisible Markdown comment keeps the row's language when it differs from the header.
 const ROW_LANGUAGE = /<!-- ew-lang:(\w+) -->/;
-const GLOSS_LANGUAGE = /^\[(ru|es|fr|de)\]\s+(.+)$/;
+const GLOSS_LANGUAGE = /^\[(ru|es|fr|de|pt)\]\s+(.+)$/;
 
 export function taggedGloss(text: string, language: StudyRow["glossLanguage"]): string | undefined {
   const match = GLOSS_LANGUAGE.exec(text);

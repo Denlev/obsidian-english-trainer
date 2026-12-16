@@ -65,6 +65,18 @@ test("course overlay checks exact paths, identity and target language", () => {
   assert.match(check({ ...overlay, fields: { ...overlay.fields, "exercises.0.instruction": "Choisissez en russe." } })!, /learner's language/);
 });
 
+test("Portuguese course overlays must name português in translation instructions", () => {
+  const source: CourseUnit = {
+    id: "u2", title: "Boxes", number: "2", rules: [],
+    exercises: [{ id: "1", instruction: "Choose the Russian translation.", items: [] }],
+  };
+  const checkLanguage = (instruction: string) => courseOverlayProblem({
+    course: course.id, unit: source.id, lang: "pt", fields: { "exercises.0.instruction": instruction },
+  }, source, course.id, "pt");
+  assert.equal(checkLanguage("Escolha a tradução em português."), undefined);
+  assert.match(checkLanguage("Escolha a tradução em inglês.")!, /learner's language/);
+});
+
 test("course overlay checks structure and credits, and warns on changed English", () => {
   const withMd = (text: string) => ({ ...overlay, fields: { ...overlay.fields, "rules.0.parts.0.md": text } });
   const warnings: string[] = [];
@@ -134,6 +146,7 @@ test("built course overlays load per locale and fall back independently per file
   const corrupt = await readCourseOverlays("fr", async () => "{?");
   assert.deepEqual(learnerCourseUnit(course.id, unit, french, corrupt), learnerCourseUnit(course.id, unit, french));
   assert.deepEqual(await readCourseOverlays("es", read), {});
+  assert.deepEqual(await readCourseOverlays("pt", read), {});
   const de = await readCourseOverlays("de", read);
   assert.equal(learnerCourseUnit(course.id, unit, new I18n("de"), de).ru, "Kisten");
   let russianReads = 0;

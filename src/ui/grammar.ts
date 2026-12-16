@@ -17,6 +17,7 @@ import { dueLabel } from "../srs.ts";
 import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, progressBar, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 import { addHints } from "./hints.ts";
+import { grammarKeyPoints } from "./grammar-key-points.ts";
 
 interface PracticeItem {
   index: number;
@@ -252,7 +253,7 @@ export class GrammarView extends View {
       topic.article ? article : h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarArticleUnavailable") }),
       topic.keyPoints.length ? h("section", { cls: "ew-card ew-gr-key" }, [
         h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") })]),
-        addHints(h("ul", {}, topic.keyPoints.map((k) => h("li", {}, [inline(k)]))), language),
+        grammarKeyPoints(topic, language),
       ]) : null,
       n ? h("section", { cls: "ew-card ew-start ew-gr-cta" }, [
         h("p", { cls: "ew-strong", text: this.ctx.i18n.plural("grammarExerciseCount", n) }),

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { defaultData, dayKey } from "../src/data.ts";
+import { defaultData, dayKey, mergeData } from "../src/data.ts";
 import {
   checkInput,
   checkOrder,
@@ -108,6 +108,47 @@ test("practice schedules a review; due topics come back", async () => {
   assert.deepEqual(dueTopics([TOPIC], data.grammar, later).map((t) => t.id), [TOPIC.id]);
   p.review = false;
   assert.deepEqual(dueTopics([TOPIC], data.grammar, later), []);
+});
+
+test("the first grammar review is tomorrow at every practice score", async () => {
+  const srs = await Srs.create();
+  const start = new Date("2026-12-01T10:00:00Z");
+  for (const correct of [3, 7, 10]) {
+    const p = recordGrammar(defaultData(), srs, TOPIC, { correct, total: 10, shown: [], practice: true }, start);
+    const rated = srs.review(undefined, gradeFrom(correct, 10), start);
+    assert.deepEqual(p.card, { ...rated, cardId: p.card!.cardId, dueAt: "2026-12-02T10:00:00.000Z", scheduledDays: 1 });
+  }
+});
+
+test("successful early reviews come after 3 and 7 days; FSRS can schedule weak reviews sooner", async () => {
+  const srs = await Srs.create();
+  const data = defaultData();
+  const start = new Date("2026-12-01T10:00:00Z");
+  const p = recordGrammar(data, srs, TOPIC, { correct: 10, total: 10, shown: [], practice: true }, start);
+  const review = { correct: 3, total: 3, shown: [], practice: false };
+  const weak = structuredClone(data);
+  const firstDue = new Date(p.card!.dueAt);
+  const retry = recordGrammar(weak, srs, TOPIC, { ...review, correct: 0 }, firstDue);
+  assert.ok(Date.parse(retry.card!.dueAt) < Date.parse("2026-12-05T10:00:00Z"));
+  for (const due of ["2026-12-05T10:00:00.000Z", "2026-12-12T10:00:00.000Z"]) {
+    recordGrammar(data, srs, TOPIC, review, new Date(p.card!.dueAt));
+    assert.equal(p.card!.dueAt, due);
+  }
+  const at = new Date(p.card!.dueAt);
+  const next = srs.review(p.card, "good", at);
+  assert.deepEqual(recordGrammar(data, srs, TOPIC, review, at).card, next);
+});
+
+test("loading existing grammar progress preserves cards and their scheduled dates", async () => {
+  const srs = await Srs.create();
+  const start = new Date("2026-12-01T10:00:00Z");
+  const card = srs.review(undefined, "good", start);
+  const raw = { grammar: { [TOPIC.id]: { review: true, card, practicedAt: start.toISOString(), recent: [1, 2], last: 100 } } };
+  const saved = JSON.stringify(raw);
+  const data = mergeData(JSON.parse(saved));
+  assert.equal(topicStatus(data.grammar[TOPIC.id], new Date(Date.parse(card.dueAt) - 1)), "practiced");
+  assert.deepEqual(dueTopics([TOPIC], data.grammar, new Date(card.dueAt)), [TOPIC]);
+  assert.deepEqual(data.grammar, JSON.parse(saved).grammar);
 });
 
 test("grammar exercises are spread between word cards, topics alternate", () => {

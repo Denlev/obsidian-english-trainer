@@ -1,0 +1,1333 @@
+{
+  "pack": "topic-science",
+  "lang": "pt",
+  "title": "Ciência e espaço",
+  "description": "Experimentos, descobertas, física, química, biologia e espaço",
+  "words": [
+    {
+      "word": "experiment",
+      "translations": [
+        "experimento",
+        "experiência"
+      ],
+      "senses": [
+        "Teste que você faz pra descobrir ou verificar alguma coisa."
+      ],
+      "examples": [
+        "Nosso experimento comparou a rapidez com que dois líquidos esfriavam.",
+        "O primeiro experimento deu mais certo do que a gente esperava."
+      ]
+    },
+    {
+      "word": "discovery",
+      "translations": [
+        "descoberta"
+      ],
+      "senses": [
+        "Algo que se encontrou ou aprendeu e que ninguém conhecia antes."
+      ],
+      "examples": [
+        "A descoberta de água congelada na Lua surpreendeu os pesquisadores.",
+        "A equipe dela anunciou a descoberta de um novo planeta."
+      ]
+    },
+    {
+      "word": "laboratory",
+      "translations": [
+        "laboratório"
+      ],
+      "senses": [
+        "Sala ou prédio com equipamentos pra testes e pesquisas científicas."
+      ],
+      "examples": [
+        "As amostras já estão no laboratório.",
+        "Os visitantes precisam usar óculos de proteção no laboratório."
+      ]
+    },
+    {
+      "word": "scientist",
+      "translations": [
+        "cientista"
+      ],
+      "senses": [
+        "Pessoa que estuda o mundo natural ou físico como profissão."
+      ],
+      "examples": [
+        "Uma cientista explicou por que o céu parece azul.",
+        "Os cientistas acharam fósseis minúsculos na rocha."
+      ]
+    },
+    {
+      "word": "researcher",
+      "translations": [
+        "pesquisador"
+      ],
+      "senses": [
+        "Pessoa que estuda um assunto com cuidado pra saber mais sobre ele."
+      ],
+      "examples": [
+        "A pesquisadora conferiu a temperatura de hora em hora.",
+        "Os pesquisadores acompanharam as aves por cinco anos."
+      ]
+    },
+    {
+      "word": "physics",
+      "translations": [
+        "física"
+      ],
+      "senses": [
+        "Ciência que estuda a matéria, a energia e como as coisas se movem e interagem."
+      ],
+      "examples": [
+        "Hoje aprendemos sobre ímãs na aula de física.",
+        "Este brinquedo é um bom jeito de demonstrar alguns conceitos básicos de física."
+      ]
+    },
+    {
+      "word": "chemistry",
+      "translations": [
+        "química"
+      ],
+      "senses": [
+        "Ciência que estuda as substâncias e o que muda quando elas reagem."
+      ],
+      "examples": [
+        "Nossa primeira aula de química foi sobre ácidos.",
+        "Assar pão envolve fenômenos químicos interessantes."
+      ]
+    },
+    {
+      "word": "biology",
+      "translations": [
+        "biologia"
+      ],
+      "senses": [
+        "Ciência que estuda os seres vivos e como eles funcionam."
+      ],
+      "examples": [
+        "Na aula de biologia, olhamos uma folha no microscópio.",
+        "Ela se interessa pela biologia dos peixes de águas profundas."
+      ]
+    },
+    {
+      "word": "hypothesis",
+      "translations": [
+        "hipótese",
+        "suposição"
+      ],
+      "senses": [
+        "Ideia que você pode testar sobre como algo funciona."
+      ],
+      "examples": [
+        "Nossa hipótese era que as mudas precisavam de mais luz.",
+        "Os novos dados não sustentaram a hipótese dela."
+      ]
+    },
+    {
+      "word": "theory",
+      "translations": [
+        "teoria científica",
+        "teoria"
+      ],
+      "senses": [
+        "Explicação de como algo funciona, sustentada por evidências científicas."
+      ],
+      "examples": [
+        "A teoria de Einstein explica como a gravidade afeta a luz.",
+        "A teoria da evolução ajuda a explicar semelhanças entre os animais."
+      ]
+    },
+    {
+      "word": "observe",
+      "translations": [
+        "observar"
+      ],
+      "senses": [
+        "Olhar algo com cuidado pra descobrir o que acontece."
+      ],
+      "examples": [
+        "Observamos as formigas sem perturbar o formigueiro.",
+        "Você pode observar Júpiter com um telescópio pequeno."
+      ]
+    },
+    {
+      "word": "sample",
+      "translations": [
+        "amostra"
+      ],
+      "senses": [
+        "Quantidade pequena retirada de algo maior pra fazer um teste."
+      ],
+      "examples": [
+        "Coletamos uma amostra da água do lago.",
+        "A amostra de solo continha pedacinhos de concha."
+      ]
+    },
+    {
+      "word": "measurement",
+      "translations": [
+        "medida",
+        "resultado da medição"
+      ],
+      "senses": [
+        "Número que indica o tamanho, a quantidade ou o nível de algo."
+      ],
+      "examples": [
+        "Minha segunda medida foi dois milímetros menor.",
+        "As medições mostraram um aumento constante da temperatura."
+      ]
+    },
+    {
+      "word": "analyse",
+      "translations": [
+        "analisar",
+        "examinar"
+      ],
+      "senses": [
+        "Examinar algo com cuidado pra entender como é ou descobrir o que tem dentro."
+      ],
+      "examples": [
+        "O laboratório vai analisar a água do lago amanhã.",
+        "Analisamos os números e percebemos um padrão claro."
+      ]
+    },
+    {
+      "word": "findings",
+      "translations": [
+        "resultados da pesquisa",
+        "conclusões"
+      ],
+      "senses": [
+        "O que você descobre depois de estudar ou testar algo."
+      ],
+      "examples": [
+        "Os resultados deles saíram numa revista científica.",
+        "Nossos resultados sugerem que o lago está ficando mais quente."
+      ]
+    },
+    {
+      "word": "accurate",
+      "translations": [
+        "preciso",
+        "exato"
+      ],
+      "senses": [
+        "Muito próximo do valor real ou correto nos detalhes."
+      ],
+      "examples": [
+        "Esta balança é precisa o suficiente pra pesar a amostra?",
+        "Com a câmera bem firme, conseguimos medições mais precisas."
+      ]
+    },
+    {
+      "word": "detect",
+      "translations": [
+        "detectar",
+        "identificar"
+      ],
+      "senses": [
+        "Perceber ou encontrar algo difícil de ver ou medir."
+      ],
+      "examples": [
+        "O sensor consegue detectar pequenas mudanças de temperatura.",
+        "Astrônomos detectaram um sinal fraco vindo de uma estrela distante."
+      ]
+    },
+    {
+      "word": "prove",
+      "translations": [
+        "provar",
+        "demonstrar"
+      ],
+      "senses": [
+        "Mostrar que algo é verdade usando fatos ou argumentos claros."
+      ],
+      "examples": [
+        "Um único resultado não basta pra provar essa afirmação.",
+        "Você consegue provar que aqueles dois ângulos são iguais?"
+      ]
+    },
+    {
+      "word": "disprove",
+      "translations": [
+        "refutar",
+        "desmentir"
+      ],
+      "senses": [
+        "Mostrar que uma ideia ou afirmação está errada."
+      ],
+      "examples": [
+        "Uma única exceção clara pode refutar uma regra geral.",
+        "Novas medições ajudaram a refutar a explicação original."
+      ]
+    },
+    {
+      "word": "record the results",
+      "translations": [
+        "registrar os resultados",
+        "anotar os resultados"
+      ],
+      "senses": [
+        "Anotar ou guardar o que um teste mostrou."
+      ],
+      "examples": [
+        "Use esta tabela pra anotar os resultados.",
+        "Você registrou os resultados antes de apagar o que estava no visor?"
+      ]
+    },
+    {
+      "word": "collect data",
+      "translations": [
+        "coletar dados"
+      ],
+      "senses": [
+        "Reunir informações ou medições pra um estudo."
+      ],
+      "examples": [
+        "Coletamos dados sobre a chuva toda manhã.",
+        "Os alunos foram à praia pra coletar dados."
+      ]
+    },
+    {
+      "word": "microscope",
+      "translations": [
+        "microscópio"
+      ],
+      "senses": [
+        "Instrumento que permite ver coisas pequenas demais pra enxergar a olho nu."
+      ],
+      "examples": [
+        "Ajuste o microscópio até o contorno ficar nítido.",
+        "Consegui ver as células no microscópio."
+      ]
+    },
+    {
+      "word": "test tube",
+      "translations": [
+        "tubo de ensaio"
+      ],
+      "senses": [
+        "Recipiente estreito de vidro, fechado numa ponta, usado em experimentos."
+      ],
+      "examples": [
+        "Identifique cada tubo de ensaio antes de começar.",
+        "Apareceram bolhinhas no tubo de ensaio."
+      ]
+    },
+    {
+      "word": "control group",
+      "translations": [
+        "grupo de controle"
+      ],
+      "senses": [
+        "Grupo usado pra comparação que não recebe o tratamento que está sendo testado."
+      ],
+      "examples": [
+        "O grupo de controle recebeu só água, sem fertilizante.",
+        "Por que as mudas do grupo de controle cresceram mais rápido?"
+      ]
+    },
+    {
+      "word": "variable",
+      "translations": [
+        "variável"
+      ],
+      "senses": [
+        "Algo que pode mudar e afetar o resultado de um experimento."
+      ],
+      "examples": [
+        "A temperatura foi a única variável que mudamos.",
+        "Tente mudar uma variável de cada vez."
+      ]
+    },
+    {
+      "word": "telescope",
+      "translations": [
+        "telescópio"
+      ],
+      "senses": [
+        "Instrumento que permite ver objetos distantes, especialmente no céu."
+      ],
+      "examples": [
+        "Dá pra ver os anéis de Saturno com este telescópio?",
+        "Eles apontaram o telescópio logo acima do horizonte."
+      ]
+    },
+    {
+      "word": "astronomy",
+      "translations": [
+        "astronomia"
+      ],
+      "senses": [
+        "Ciência que estuda estrelas, planetas e outros objetos no espaço."
+      ],
+      "examples": [
+        "Nosso clube de astronomia se reúne em noites de céu limpo.",
+        "Comecei a me interessar por astronomia depois de ver um cometa."
+      ]
+    },
+    {
+      "word": "astronomer",
+      "translations": [
+        "astrônomo"
+      ],
+      "senses": [
+        "Pessoa que estuda estrelas, planetas ou outros objetos no espaço."
+      ],
+      "examples": [
+        "Um astrônomo amador viu o cometa primeiro.",
+        "Os astrônomos conseguem descobrir do que as estrelas são feitas estudando a luz delas."
+      ]
+    },
+    {
+      "word": "planet",
+      "translations": [
+        "planeta"
+      ],
+      "senses": [
+        "Objeto grande e quase redondo que gira em torno de uma estrela."
+      ],
+      "examples": [
+        "Qual planeta fica mais perto do Sol?",
+        "O planeta leva só três dias pra dar a volta em torno da estrela."
+      ]
+    },
+    {
+      "word": "star",
+      "translations": [
+        "estrela"
+      ],
+      "senses": [
+        "Enorme esfera de gás quente no espaço que emite luz."
+      ],
+      "examples": [
+        "O Sol é a estrela mais próxima da Terra.",
+        "Algumas estrelas brilham tão pouco que só dá pra ver com telescópio."
+      ]
+    },
+    {
+      "word": "solar system",
+      "translations": [
+        "Sistema Solar"
+      ],
+      "senses": [
+        "O Sol e todos os planetas e outros objetos que giram em torno dele."
+      ],
+      "examples": [
+        "Júpiter é o maior planeta do nosso Sistema Solar.",
+        "A turma montou uma maquete do Sistema Solar."
+      ]
+    },
+    {
+      "word": "orbit",
+      "translations": [
+        "órbita"
+      ],
+      "senses": [
+        "Trajetória que um objeto faz em torno de um planeta, estrela ou lua."
+      ],
+      "examples": [
+        "O satélite já está em órbita em torno da Terra.",
+        "A órbita de Marte é maior que a da Terra."
+      ]
+    },
+    {
+      "word": "satellite",
+      "translations": [
+        "satélite"
+      ],
+      "senses": [
+        "Objeto que gira em torno de um planeta, seja natural, seja lançado por pessoas."
+      ],
+      "examples": [
+        "Um satélite meteorológico tirou esta imagem da tempestade.",
+        "A Lua é o único satélite natural da Terra."
+      ]
+    },
+    {
+      "word": "astronaut",
+      "translations": [
+        "astronauta"
+      ],
+      "senses": [
+        "Pessoa treinada pra viajar e trabalhar no espaço."
+      ],
+      "examples": [
+        "Os astronautas passaram seis meses em órbita.",
+        "Todo astronauta treina como sair da nave com segurança."
+      ]
+    },
+    {
+      "word": "rocket",
+      "translations": [
+        "foguete"
+      ],
+      "senses": [
+        "Veículo com motor potente usado pra levar coisas ao espaço."
+      ],
+      "examples": [
+        "Vimos o foguete decolar do litoral.",
+        "O foguete colocou dois satélites em órbita."
+      ]
+    },
+    {
+      "word": "spacecraft",
+      "translations": [
+        "nave espacial",
+        "veículo espacial"
+      ],
+      "senses": [
+        "Veículo projetado pra viajar pelo espaço."
+      ],
+      "examples": [
+        "A nave espacial enviou imagens de Marte de volta à Terra.",
+        "A nave se acoplou à estação espacial durante a noite."
+      ]
+    },
+    {
+      "word": "spacesuit",
+      "translations": [
+        "traje espacial"
+      ],
+      "senses": [
+        "Roupa especial que protege os astronautas e permite que respirem no espaço."
+      ],
+      "examples": [
+        "Quanto tempo leva pra vestir um traje espacial?",
+        "O museu exibe um traje usado numa caminhada espacial."
+      ]
+    },
+    {
+      "word": "space station",
+      "translations": [
+        "estação espacial",
+        "estação orbital"
+      ],
+      "senses": [
+        "Estrutura grande no espaço onde pessoas podem morar e trabalhar."
+      ],
+      "examples": [
+        "Vimos a estação espacial passar sobre a gente ontem à noite.",
+        "Tem plantas crescendo numa pequena câmara a bordo da estação espacial."
+      ]
+    },
+    {
+      "word": "launch into space",
+      "translations": [
+        "lançar ao espaço",
+        "ser lançado ao espaço"
+      ],
+      "senses": [
+        "Sair da Terra a bordo de um foguete ou ser enviado pra fora da atmosfera."
+      ],
+      "examples": [
+        "A nave será lançada ao espaço no domingo.",
+        "Este telescópio é pequeno o suficiente pra ser lançado ao espaço."
+      ]
+    },
+    {
+      "word": "land on the moon",
+      "translations": [
+        "pousar na Lua"
+      ],
+      "senses": [
+        "Chegar à superfície da Lua numa nave espacial."
+      ],
+      "examples": [
+        "Quando os seres humanos pousaram na Lua pela primeira vez?",
+        "A sonda deve pousar na Lua amanhã."
+      ]
+    },
+    {
+      "word": "gravity",
+      "translations": [
+        "gravidade"
+      ],
+      "senses": [
+        "Força que atrai entre si os objetos que têm massa."
+      ],
+      "examples": [
+        "A gravidade da Lua é mais fraca que a da Terra.",
+        "A gravidade puxa a bola pra baixo assim que você solta."
+      ]
+    },
+    {
+      "word": "galaxy",
+      "translations": [
+        "galáxia"
+      ],
+      "senses": [
+        "Grupo enorme de estrelas, gás e poeira mantidos juntos pela gravidade."
+      ],
+      "examples": [
+        "Nossa galáxia se chama Via Láctea.",
+        "Aquela foto mostra uma galáxia com braços em espiral brilhantes."
+      ]
+    },
+    {
+      "word": "universe",
+      "translations": [
+        "universo"
+      ],
+      "senses": [
+        "Todo o espaço e tudo o que existe nele."
+      ],
+      "examples": [
+        "O universo continua se expandindo.",
+        "Como os cientistas estimam a idade do universo?"
+      ]
+    },
+    {
+      "word": "black hole",
+      "translations": [
+        "buraco negro"
+      ],
+      "senses": [
+        "Região do espaço onde a gravidade é tão forte que nem a luz consegue escapar."
+      ],
+      "examples": [
+        "Há um buraco negro no centro da nossa galáxia.",
+        "A imagem mostra gás brilhante ao redor de um buraco negro."
+      ]
+    },
+    {
+      "word": "eclipse",
+      "translations": [
+        "eclipse"
+      ],
+      "senses": [
+        "Evento em que o Sol ou a Lua fica total ou parcialmente oculto."
+      ],
+      "examples": [
+        "Observamos o eclipse solar com óculos especiais.",
+        "As nuvens esconderam a Lua durante quase todo o eclipse."
+      ]
+    },
+    {
+      "word": "comet",
+      "translations": [
+        "cometa"
+      ],
+      "senses": [
+        "Objeto de gelo que gira em torno do Sol e pode formar uma cauda brilhante."
+      ],
+      "examples": [
+        "Dava pra ver o cometa logo depois do pôr do sol.",
+        "A cauda do cometa ficou mais comprida conforme ele se aproximava do Sol."
+      ]
+    },
+    {
+      "word": "asteroid",
+      "translations": [
+        "asteroide"
+      ],
+      "senses": [
+        "Objeto rochoso menor que um planeta que gira em torno do Sol."
+      ],
+      "examples": [
+        "A sonda coletou poeira da superfície de um asteroide.",
+        "Os astrônomos calcularam a órbita do asteroide."
+      ]
+    },
+    {
+      "word": "crater",
+      "translations": [
+        "cratera"
+      ],
+      "senses": [
+        "Cavidade redonda que muitas vezes se forma quando uma rocha do espaço atinge uma superfície."
+      ],
+      "examples": [
+        "É fácil ver as crateras da Lua com binóculos.",
+        "O veículo explorador parou na beira de uma cratera."
+      ]
+    },
+    {
+      "word": "lunar",
+      "translations": [
+        "lunar"
+      ],
+      "senses": [
+        "Relacionado à Lua."
+      ],
+      "examples": [
+        "Ficamos acordados até tarde pra ver o eclipse lunar.",
+        "Uma poeira fina cobre boa parte da superfície lunar."
+      ]
+    },
+    {
+      "word": "solar",
+      "translations": [
+        "solar"
+      ],
+      "senses": [
+        "Relacionado ao Sol ou movido pela luz dele."
+      ],
+      "examples": [
+        "Uma tempestade solar pode afetar os sinais de rádio.",
+        "O veículo explorador recebe energia de painéis solares."
+      ]
+    },
+    {
+      "word": "element",
+      "translations": [
+        "elemento químico"
+      ],
+      "senses": [
+        "Substância formada por apenas um tipo de átomo."
+      ],
+      "examples": [
+        "O ferro é um dos elementos encontrados nesta rocha.",
+        "Qual elemento tem o símbolo O?"
+      ]
+    },
+    {
+      "word": "atom",
+      "translations": [
+        "átomo"
+      ],
+      "senses": [
+        "Menor unidade de um elemento químico."
+      ],
+      "examples": [
+        "Os átomos são pequenos demais pra enxergar com este microscópio.",
+        "Um átomo de ferro é mais pesado que um de carbono."
+      ]
+    },
+    {
+      "word": "molecule",
+      "translations": [
+        "molécula"
+      ],
+      "senses": [
+        "Grupo de dois ou mais átomos unidos por ligações químicas."
+      ],
+      "examples": [
+        "Uma molécula de água tem três átomos.",
+        "A figura mostra como as duas moléculas se encaixam."
+      ]
+    },
+    {
+      "word": "particle",
+      "translations": [
+        "partícula"
+      ],
+      "senses": [
+        "Pedaço ou unidade muito pequena de matéria."
+      ],
+      "examples": [
+        "O filtro segura partículas minúsculas de poeira.",
+        "As partículas de um gás se movem em todas as direções."
+      ]
+    },
+    {
+      "word": "compound",
+      "translations": [
+        "composto químico"
+      ],
+      "senses": [
+        "Substância que se forma quando átomos de elementos diferentes se unem quimicamente."
+      ],
+      "examples": [
+        "A água é um composto de hidrogênio e oxigênio.",
+        "Este composto dá ao vidro sua cor verde."
+      ]
+    },
+    {
+      "word": "chemical",
+      "translations": [
+        "substância química",
+        "reagente"
+      ],
+      "senses": [
+        "Substância produzida ou usada num processo químico."
+      ],
+      "examples": [
+        "Esta substância fica rosa-vivo numa solução alcalina.",
+        "Nunca jogue substâncias químicas desconhecidas na pia do laboratório."
+      ]
+    },
+    {
+      "word": "reaction",
+      "translations": [
+        "reação química"
+      ],
+      "senses": [
+        "Transformação em que uma ou mais substâncias formam outras substâncias."
+      ],
+      "examples": [
+        "A reação liberou calor suficiente pra aquecer o béquer.",
+        "Misturar vinagre com bicarbonato de sódio provoca uma reação."
+      ]
+    },
+    {
+      "word": "react",
+      "translations": [
+        "reagir"
+      ],
+      "senses": [
+        "Sofrer uma mudança química, muitas vezes ao entrar em contato com outra substância."
+      ],
+      "examples": [
+        "O ferro reage com o oxigênio e forma ferrugem.",
+        "Os dois líquidos reagiram assim que entraram em contato."
+      ]
+    },
+    {
+      "word": "mixture",
+      "translations": [
+        "mistura"
+      ],
+      "senses": [
+        "Duas ou mais substâncias juntas, sem formar uma nova substância."
+      ],
+      "examples": [
+        "Você consegue separar uma mistura de areia e sal?",
+        "Descobrimos que o pó era uma mistura de dois minerais."
+      ]
+    },
+    {
+      "word": "substance",
+      "translations": [
+        "substância"
+      ],
+      "senses": [
+        "Tipo de material com propriedades próprias."
+      ],
+      "examples": [
+        "A substância branca no fundo era sal.",
+        "Algumas substâncias mudam de cor quando aquecidas."
+      ]
+    },
+    {
+      "word": "liquid",
+      "translations": [
+        "líquido"
+      ],
+      "senses": [
+        "Material que flui e toma a forma do recipiente onde está."
+      ],
+      "examples": [
+        "O líquido da parte de cima era de outra cor.",
+        "Quando o gelo derrete, a água passa pro estado líquido."
+      ]
+    },
+    {
+      "word": "solid",
+      "translations": [
+        "sólido",
+        "material sólido"
+      ],
+      "senses": [
+        "Substância que tem forma própria e não flui."
+      ],
+      "examples": [
+        "Gelo e açúcar são sólidos a esta temperatura.",
+        "O líquido vira sólido quando esfria."
+      ]
+    },
+    {
+      "word": "vapour",
+      "translations": [
+        "vapor"
+      ],
+      "senses": [
+        "Gás que se forma quando um líquido ou sólido muda de estado."
+      ],
+      "examples": [
+        "O ar quente pode conter mais vapor de água que o ar frio.",
+        "O vapor esfriou dentro do tubo e formou gotas."
+      ]
+    },
+    {
+      "word": "dissolve",
+      "translations": [
+        "dissolver",
+        "se dissolver"
+      ],
+      "senses": [
+        "Misturar completamente a um líquido até o material original deixar de ser visível."
+      ],
+      "examples": [
+        "O sal se dissolveu mais rápido na água morna.",
+        "Quanto açúcar dá pra dissolver numa xícara de água?"
+      ]
+    },
+    {
+      "word": "evaporate",
+      "translations": [
+        "evaporar"
+      ],
+      "senses": [
+        "Passar do estado líquido pro gasoso pela superfície."
+      ],
+      "examples": [
+        "A água evaporou e deixou sal no prato.",
+        "Por que a água evapora mais rápido em dias de vento?"
+      ]
+    },
+    {
+      "word": "boil",
+      "translations": [
+        "ferver"
+      ],
+      "senses": [
+        "Esquentar até começarem a se formar bolhas de gás por todo o líquido."
+      ],
+      "examples": [
+        "Em altitudes elevadas, a água ferve a uma temperatura mais baixa.",
+        "Anote a temperatura quando o líquido começar a ferver."
+      ]
+    },
+    {
+      "word": "condense",
+      "translations": [
+        "se condensar",
+        "condensar"
+      ],
+      "senses": [
+        "Passar do estado gasoso pro líquido, geralmente quando esfria."
+      ],
+      "examples": [
+        "O vapor de água se condensou no vidro frio.",
+        "O vapor vai se condensar em gotinhas."
+      ]
+    },
+    {
+      "word": "boiling point",
+      "translations": [
+        "ponto de ebulição",
+        "temperatura de ebulição"
+      ],
+      "senses": [
+        "Temperatura em que um líquido começa a ferver."
+      ],
+      "examples": [
+        "Medimos o ponto de ebulição da água pura.",
+        "Uma pressão atmosférica menor reduz o ponto de ebulição da água."
+      ]
+    },
+    {
+      "word": "pressure",
+      "translations": [
+        "pressão"
+      ],
+      "senses": [
+        "Força exercida por unidade de área de uma superfície."
+      ],
+      "examples": [
+        "A pressão da água aumenta conforme você vai mais fundo.",
+        "O balão estourou quando a pressão interna ficou alta demais."
+      ]
+    },
+    {
+      "word": "density",
+      "translations": [
+        "densidade"
+      ],
+      "senses": [
+        "Quantidade de massa de um material em relação ao volume que ele ocupa."
+      ],
+      "examples": [
+        "O óleo flutua na água porque tem densidade menor.",
+        "Calculamos a densidade de um bloquinho de madeira."
+      ]
+    },
+    {
+      "word": "volume",
+      "translations": [
+        "volume"
+      ],
+      "senses": [
+        "Quantidade de espaço que algo ocupa ou comporta."
+      ],
+      "examples": [
+        "Como podemos medir o volume desta pedra?",
+        "O volume do gás diminuiu conforme ele esfriou."
+      ]
+    },
+    {
+      "word": "mass",
+      "translations": [
+        "massa"
+      ],
+      "senses": [
+        "Quantidade de matéria que há num objeto."
+      ],
+      "examples": [
+        "A Lua tem menos massa que a Terra.",
+        "Os dois blocos têm a mesma massa, mas tamanhos diferentes."
+      ]
+    },
+    {
+      "word": "friction",
+      "translations": [
+        "atrito",
+        "força de atrito"
+      ],
+      "senses": [
+        "Força entre duas superfícies que dificulta que uma deslize sobre a outra."
+      ],
+      "examples": [
+        "O atrito fez o bloco perder velocidade ao deslizar pela mesa.",
+        "Esfregue as mãos e sinta o calor do atrito."
+      ]
+    },
+    {
+      "word": "magnet",
+      "translations": [
+        "ímã"
+      ],
+      "senses": [
+        "Objeto que atrai ferro e alguns outros metais."
+      ],
+      "examples": [
+        "Um ímã pegou os clipes de aço.",
+        "Vire um dos ímãs e os dois vão se repelir."
+      ]
+    },
+    {
+      "word": "magnetic",
+      "translations": [
+        "magnético"
+      ],
+      "senses": [
+        "Relacionado a ímãs ou que pode ser atraído por um ímã."
+      ],
+      "examples": [
+        "A agulha da bússola se alinha ao campo magnético da Terra.",
+        "Este pedaço de ferro é magnético, mas o de cobre não é."
+      ]
+    },
+    {
+      "word": "conduct",
+      "translations": [
+        "conduzir"
+      ],
+      "senses": [
+        "Permitir a passagem de calor ou eletricidade."
+      ],
+      "examples": [
+        "O cobre conduz eletricidade melhor que o ferro.",
+        "Este cabo não conduz bem o calor."
+      ]
+    },
+    {
+      "word": "radiation",
+      "translations": [
+        "radiação"
+      ],
+      "senses": [
+        "Energia que se propaga em ondas ou partículas em movimento."
+      ],
+      "examples": [
+        "O instrumento mede a radiação do Sol.",
+        "Alguns materiais absorvem mais radiação que outros."
+      ]
+    },
+    {
+      "word": "visible",
+      "translations": [
+        "visível"
+      ],
+      "senses": [
+        "Que pode ser visto pelo olho humano."
+      ],
+      "examples": [
+        "Marte está visível logo acima do horizonte esta noite.",
+        "A luz visível é só uma parte do espectro."
+      ]
+    },
+    {
+      "word": "transparent",
+      "translations": [
+        "transparente"
+      ],
+      "senses": [
+        "Que deixa a luz passar e permite ver com clareza o que está atrás."
+      ],
+      "examples": [
+        "Usamos uma tampa transparente pra ver o gelo derreter.",
+        "Alguns minerais ficam transparentes quando cortados em fatias bem finas."
+      ]
+    },
+    {
+      "word": "reflect",
+      "translations": [
+        "refletir"
+      ],
+      "senses": [
+        "Fazer a luz, o calor ou o som voltarem ao atingir uma superfície."
+      ],
+      "examples": [
+        "A Lua reflete a luz do Sol.",
+        "Uma superfície lisa de metal reflete o feixe de luz com nitidez."
+      ]
+    },
+    {
+      "word": "absorb",
+      "translations": [
+        "absorver"
+      ],
+      "senses": [
+        "Captar um líquido, gás ou energia, como a luz."
+      ],
+      "examples": [
+        "A cartolina preta absorve mais luz que a branca.",
+        "As raízes absorvem água do solo."
+      ]
+    },
+    {
+      "word": "wavelength",
+      "translations": [
+        "comprimento de onda"
+      ],
+      "senses": [
+        "Distância entre o topo de uma onda e o topo da seguinte."
+      ],
+      "examples": [
+        "A luz vermelha tem comprimento de onda maior que a azul.",
+        "O instrumento mede a luz em vários comprimentos de onda."
+      ]
+    },
+    {
+      "word": "spectrum",
+      "translations": [
+        "espectro"
+      ],
+      "senses": [
+        "Faixa de cores ou de comprimentos de onda que compõem a luz ou outra radiação."
+      ],
+      "examples": [
+        "Um prisma separa a luz branca num espectro de cores.",
+        "O espectro da estrela pode indicar quais gases ela contém."
+      ]
+    },
+    {
+      "word": "cell",
+      "translations": [
+        "célula"
+      ],
+      "senses": [
+        "Menor unidade viva de uma planta, animal ou outro organismo."
+      ],
+      "examples": [
+        "Aqui dá pra ver o contorno de cada célula.",
+        "A maioria das células é pequena demais pra enxergar sem microscópio."
+      ]
+    },
+    {
+      "word": "organism",
+      "translations": [
+        "organismo",
+        "ser vivo"
+      ],
+      "senses": [
+        "Ser vivo individual, mesmo que tenha só uma célula."
+      ],
+      "examples": [
+        "Alguns organismos conseguem viver sem luz solar.",
+        "Encontramos vários tipos de organismos minúsculos no lago."
+      ]
+    },
+    {
+      "word": "evolution",
+      "translations": [
+        "evolução"
+      ],
+      "senses": [
+        "Mudança gradual em grupos de seres vivos ao longo de muitas gerações."
+      ],
+      "examples": [
+        "Os fósseis contam como a vida na Terra evoluiu.",
+        "A exposição mostra as etapas da evolução das baleias."
+      ]
+    },
+    {
+      "word": "evolve",
+      "translations": [
+        "evoluir"
+      ],
+      "senses": [
+        "Mudar aos poucos ao longo de muitas gerações."
+      ],
+      "examples": [
+        "As aves evoluíram a partir de um grupo de dinossauros.",
+        "Estas plantas evoluíram num clima seco."
+      ]
+    },
+    {
+      "word": "adapt",
+      "translations": [
+        "se adaptar",
+        "se ajustar"
+      ],
+      "senses": [
+        "Mudar de um jeito que ajuda a viver em condições diferentes."
+      ],
+      "examples": [
+        "Alguns animais se adaptam bem à vida nas cidades.",
+        "Estas plantas se adaptaram a longos períodos sem chuva."
+      ]
+    },
+    {
+      "word": "fossil",
+      "translations": [
+        "fóssil"
+      ],
+      "senses": [
+        "Resto ou marca de um ser vivo antigo preservado na rocha."
+      ],
+      "examples": [
+        "Achei um fóssil de concha na praia.",
+        "O fóssil ainda mostra o desenho da folha."
+      ]
+    },
+    {
+      "word": "gene",
+      "translations": [
+        "gene"
+      ],
+      "senses": [
+        "Trecho de DNA que carrega informações passadas dos pais pros descendentes."
+      ],
+      "examples": [
+        "Vários genes ajudam a determinar a cor dos olhos de uma pessoa.",
+        "Cada um dos pais transmite uma cópia do gene."
+      ]
+    },
+    {
+      "word": "genetic",
+      "translations": [
+        "genético",
+        "hereditário"
+      ],
+      "senses": [
+        "Relacionado aos genes ou transmitido por eles dos pais aos descendentes."
+      ],
+      "examples": [
+        "Gêmeos idênticos normalmente têm informações genéticas quase iguais.",
+        "Algumas diferenças na cor da pelagem são genéticas."
+      ]
+    },
+    {
+      "word": "inherit",
+      "translations": [
+        "herdar"
+      ],
+      "senses": [
+        "Receber genes ou características dos pais biológicos."
+      ],
+      "examples": [
+        "Herdamos genes tanto da mãe quanto do pai biológico.",
+        "Os gatinhos herdaram da mãe a cauda curta."
+      ]
+    },
+    {
+      "word": "photosynthesis",
+      "translations": [
+        "fotossíntese"
+      ],
+      "senses": [
+        "Processo em que as plantas usam luz pra produzir açúcares a partir de água e gás carbônico."
+      ],
+      "examples": [
+        "A maior parte da fotossíntese acontece nas folhas.",
+        "As plantas liberam oxigênio durante a fotossíntese."
+      ]
+    },
+    {
+      "word": "oxygen",
+      "translations": [
+        "oxigênio"
+      ],
+      "senses": [
+        "Gás presente no ar de que os seres humanos e a maioria dos animais precisam pra respirar."
+      ],
+      "examples": [
+        "Os peixes absorvem oxigênio pelas brânquias.",
+        "O pote lacrado tinha pouquíssimo oxigênio."
+      ]
+    },
+    {
+      "word": "under the microscope",
+      "translations": [
+        "no microscópio",
+        "ao microscópio"
+      ],
+      "senses": [
+        "Visto ou examinado com um microscópio."
+      ],
+      "examples": [
+        "Olhe a película da cebola no microscópio.",
+        "No microscópio, os cristais parecem estrelinhas."
+      ]
+    },
+    {
+      "word": "light year",
+      "translations": [
+        "ano-luz"
+      ],
+      "senses": [
+        "Distância que a luz percorre em um ano."
+      ],
+      "examples": [
+        "Aquela estrela fica a cerca de quatro anos-luz daqui.",
+        "Um ano-luz é uma medida de distância."
+      ]
+    },
+    {
+      "word": "constellation",
+      "translations": [
+        "constelação"
+      ],
+      "senses": [
+        "Grupo de estrelas com nome que parece formar um desenho no céu."
+      ],
+      "examples": [
+        "Você consegue encontrar esta constelação sem um mapa estelar?",
+        "Órion é a constelação que mais gosto de procurar."
+      ]
+    },
+    {
+      "word": "weightless",
+      "translations": [
+        "sem peso aparente",
+        "em gravidade zero"
+      ],
+      "senses": [
+        "Sem peso aparente, como na queda livre ou durante uma viagem em órbita."
+      ],
+      "examples": [
+        "Os astronautas tiveram a sensação de não pesar nada quando a nave entrou em órbita.",
+        "Ficamos em gravidade zero por alguns segundos durante o voo."
+      ]
+    },
+    {
+      "word": "atmosphere",
+      "translations": [
+        "atmosfera"
+      ],
+      "senses": [
+        "Camada de gases em volta de um planeta ou lua."
+      ],
+      "examples": [
+        "O meteoro se desintegrou na atmosfera da Terra.",
+        "Marte tem uma atmosfera muito mais rarefeita que a da Terra."
+      ]
+    },
+    {
+      "word": "draw a conclusion",
+      "translations": [
+        "tirar uma conclusão"
+      ],
+      "senses": [
+        "Decidir o que os fatos ou resultados indicam."
+      ],
+      "examples": [
+        "Precisamos de mais observações antes de tirar uma conclusão.",
+        "Dá pra tirar uma conclusão só com este gráfico?"
+      ]
+    }
+  ]
+}

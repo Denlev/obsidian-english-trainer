@@ -1,0 +1,1361 @@
+{
+  "pack": "topic-nature",
+  "lang": "pt",
+  "title": "Natureza e clima",
+  "description": "Tempo, estações do ano, animais e ecologia",
+  "words": [
+    {
+      "word": "forecast",
+      "translations": [
+        "previsão do tempo"
+      ],
+      "senses": [
+        "Informação sobre como o tempo deve ficar."
+      ],
+      "examples": [
+        "Você viu a previsão do tempo pra sábado?",
+        "A previsão diz que o vento vai perder força até o meio-dia."
+      ]
+    },
+    {
+      "word": "shower",
+      "translations": [
+        "pancada de chuva",
+        "chuva passageira"
+      ],
+      "senses": [
+        "Chuva curta que muitas vezes começa de repente."
+      ],
+      "examples": [
+        "Esperamos debaixo de uma árvore até a chuva passar.",
+        "Pode haver algumas pancadas de chuva no litoral."
+      ]
+    },
+    {
+      "word": "thunderstorm",
+      "translations": [
+        "tempestade com raios e trovões"
+      ],
+      "senses": [
+        "Tempestade com trovões e raios, muitas vezes acompanhada de chuva forte."
+      ],
+      "examples": [
+        "A tempestade acordou todo mundo em casa.",
+        "Nuvens escuras estavam se juntando antes da tempestade."
+      ]
+    },
+    {
+      "word": "breeze",
+      "translations": [
+        "brisa",
+        "vento leve"
+      ],
+      "senses": [
+        "Vento leve que costuma ser agradável."
+      ],
+      "examples": [
+        "Uma brisa fresca entrou pela janela aberta.",
+        "A roupa secou rápido com a brisa."
+      ]
+    },
+    {
+      "word": "frost",
+      "translations": [
+        "geada"
+      ],
+      "senses": [
+        "Camada fina e branca de gelo que aparece sobre superfícies depois de uma noite fria.",
+        "Frio suficiente pra congelar a água ao ar livre."
+      ],
+      "examples": [
+        "A geada cobriu o para-brisa hoje de manhã.",
+        "A primeira geada matou os tomateiros."
+      ]
+    },
+    {
+      "word": "drought",
+      "translations": [
+        "seca",
+        "estiagem"
+      ],
+      "senses": [
+        "Período longo em que chove menos do que o necessário."
+      ],
+      "examples": [
+        "O lago do vilarejo secou durante a estiagem.",
+        "As árvores jovens tiveram dificuldade de sobreviver à seca do verão."
+      ]
+    },
+    {
+      "word": "chilly",
+      "translations": [
+        "frio",
+        "fresquinho"
+      ],
+      "senses": [
+        "Frio a ponto de causar um pouco de desconforto."
+      ],
+      "examples": [
+        "Fica frio perto do lago depois do pôr do sol.",
+        "Leve um agasalho se estiver frio de manhã."
+      ]
+    },
+    {
+      "word": "humid",
+      "translations": [
+        "úmido"
+      ],
+      "senses": [
+        "Com muita umidade no ar."
+      ],
+      "examples": [
+        "O ar ficou úmido depois da tempestade.",
+        "Em tempo úmido, até as toalhas levam uma eternidade pra secar."
+      ]
+    },
+    {
+      "word": "overcast",
+      "translations": [
+        "nublado",
+        "encoberto"
+      ],
+      "senses": [
+        "Com nuvens cobrindo o céu inteiro."
+      ],
+      "examples": [
+        "Ficou nublado o dia todo, mas não choveu.",
+        "O céu ficou encoberto durante a caminhada."
+      ]
+    },
+    {
+      "word": "foggy",
+      "translations": [
+        "com neblina",
+        "com nevoeiro"
+      ],
+      "senses": [
+        "Com névoa espessa que dificulta enxergar."
+      ],
+      "examples": [
+        "Tinha neblina demais pra enxergar o outro lado do rio.",
+        "As estradas daqui costumam ter neblina antes de o sol nascer."
+      ]
+    },
+    {
+      "word": "wildlife",
+      "translations": [
+        "vida selvagem",
+        "animais silvestres"
+      ],
+      "senses": [
+        "Animais e outros seres vivos que vivem naturalmente numa região."
+      ],
+      "examples": [
+        "Por favor, mantenha seu cachorro longe dos animais silvestres.",
+        "O lago atrai animais silvestres mesmo no meio da cidade."
+      ]
+    },
+    {
+      "word": "habitat",
+      "translations": [
+        "habitat",
+        "ambiente natural"
+      ],
+      "senses": [
+        "Lugar onde um animal ou uma planta vive naturalmente."
+      ],
+      "examples": [
+        "A área alagada é um habitat importante pra aves raras.",
+        "Construir estradas novas pode dividir o habitat dos animais silvestres."
+      ]
+    },
+    {
+      "word": "species",
+      "translations": [
+        "espécie"
+      ],
+      "senses": [
+        "Grupo de seres vivos parecidos que geralmente podem se reproduzir entre si."
+      ],
+      "examples": [
+        "Três espécies de morcego vivem nesta mata.",
+        "Esta espécie de sapo só é encontrada na ilha."
+      ]
+    },
+    {
+      "word": "pollution",
+      "translations": [
+        "poluição"
+      ],
+      "senses": [
+        "Presença de substâncias prejudiciais no ar, na água ou no solo."
+      ],
+      "examples": [
+        "A poluição deixou este trecho do rio impróprio pra nadar.",
+        "As árvores ajudam a reduzir a poluição do ar perto da estrada."
+      ]
+    },
+    {
+      "word": "recycle",
+      "translations": [
+        "reciclar",
+        "mandar pra reciclagem"
+      ],
+      "senses": [
+        "Transformar materiais usados em algo que possa ser usado de novo."
+      ],
+      "examples": [
+        "No nosso vilarejo, o vidro é separado em coletores próprios pra reciclagem.",
+        "Você pode mandar esta caixa pra reciclagem junto com o papel."
+      ]
+    },
+    {
+      "word": "sunrise",
+      "translations": [
+        "nascer do sol",
+        "amanhecer"
+      ],
+      "senses": [
+        "Hora da manhã em que o sol começa a aparecer."
+      ],
+      "examples": [
+        "Chegamos ao topo do morro pouco antes de o sol nascer.",
+        "Ao nascer do sol, a neve no topo das montanhas ficou cor-de-rosa."
+      ]
+    },
+    {
+      "word": "sunset",
+      "translations": [
+        "pôr do sol"
+      ],
+      "senses": [
+        "Hora do fim da tarde em que o sol some abaixo do horizonte."
+      ],
+      "examples": [
+        "O céu ficou de um laranja vivo no pôr do sol.",
+        "Ficamos na praia até depois do pôr do sol."
+      ]
+    },
+    {
+      "word": "puddle",
+      "translations": [
+        "poça"
+      ],
+      "senses": [
+        "Pequeno acúmulo raso de água no chão."
+      ],
+      "examples": [
+        "As crianças pularam as poças no caminho pra casa.",
+        "Uma poça perto do portão congelou durante a noite."
+      ]
+    },
+    {
+      "word": "snowfall",
+      "translations": [
+        "queda de neve",
+        "volume de neve"
+      ],
+      "senses": [
+        "Ocasião em que neva ou quantidade de neve que cai."
+      ],
+      "examples": [
+        "A neve que caiu ontem à noite cobriu todos os caminhos do jardim.",
+        "Nas montanhas, nevou bem mais que o normal neste inverno."
+      ]
+    },
+    {
+      "word": "pond",
+      "translations": [
+        "lago pequeno",
+        "lagoa"
+      ],
+      "senses": [
+        "Área pequena de água parada cercada por terra."
+      ],
+      "examples": [
+        "Os sapos puseram ovos no laguinho do jardim.",
+        "O lago refletia as árvores do outro lado."
+      ]
+    },
+    {
+      "word": "tide",
+      "translations": [
+        "maré"
+      ],
+      "senses": [
+        "Subida e descida regular do nível do mar."
+      ],
+      "examples": [
+        "Saímos da praia antes de a maré subir.",
+        "Na maré baixa, dá pra ver caranguejos entre as pedras."
+      ]
+    },
+    {
+      "word": "lightning",
+      "translations": [
+        "relâmpago",
+        "raio"
+      ],
+      "senses": [
+        "Clarão causado por uma descarga elétrica no céu durante uma tempestade."
+      ],
+      "examples": [
+        "Um relâmpago iluminou os morros por um segundo.",
+        "Aquele carvalho velho foi atingido por um raio no verão passado."
+      ]
+    },
+    {
+      "word": "endangered",
+      "translations": [
+        "ameaçado de extinção"
+      ],
+      "senses": [
+        "Em risco de desaparecer por completo, principalmente na natureza."
+      ],
+      "examples": [
+        "Uma ave ameaçada de extinção faz ninhos nestes penhascos.",
+        "A reserva protege plantas ameaçadas de extinção pra que ninguém as arranque."
+      ]
+    },
+    {
+      "word": "pour down",
+      "translations": [
+        "chover forte",
+        "cair um toró"
+      ],
+      "senses": [
+        "Chover com muita intensidade."
+      ],
+      "examples": [
+        "Começou a cair um toró no meio do nosso piquenique.",
+        "Aqui pode cair um toró até numa tarde de verão."
+      ]
+    },
+    {
+      "word": "clear up",
+      "translations": [
+        "abrir o tempo"
+      ],
+      "senses": [
+        "Ficar mais claro porque a chuva para ou as nuvens se afastam."
+      ],
+      "examples": [
+        "Vamos esperar aqui pra ver se o tempo abre.",
+        "Você acha que o tempo vai abrir antes do pôr do sol?"
+      ]
+    },
+    {
+      "word": "drizzle",
+      "translations": [
+        "garoa",
+        "chuvisco"
+      ],
+      "senses": [
+        "Chuva fraca de gotas bem pequenas."
+      ],
+      "examples": [
+        "A garoa deixou gotinhas nos meus óculos.",
+        "Continuamos andando na garoa."
+      ]
+    },
+    {
+      "word": "downpour",
+      "translations": [
+        "chuvarada",
+        "temporal"
+      ],
+      "senses": [
+        "Chuva muito forte que começa de repente."
+      ],
+      "examples": [
+        "Uma chuvarada fez todo mundo correr pra se abrigar.",
+        "Os caminhos alagaram depois da chuvarada da madrugada."
+      ]
+    },
+    {
+      "word": "thunder",
+      "translations": [
+        "trovão"
+      ],
+      "senses": [
+        "Som alto que você ouve depois de um relâmpago durante uma tempestade."
+      ],
+      "examples": [
+        "O cachorro se escondeu assim que ouviu o trovão.",
+        "Um trovão fez as janelas tremerem."
+      ]
+    },
+    {
+      "word": "gust",
+      "translations": [
+        "rajada de vento"
+      ],
+      "senses": [
+        "Aumento repentino e breve da força do vento."
+      ],
+      "examples": [
+        "Uma rajada de vento levou meu boné pro lago.",
+        "Seguramos o portão fechado por causa das rajadas."
+      ]
+    },
+    {
+      "word": "scorching",
+      "translations": [
+        "escaldante",
+        "abrasador"
+      ],
+      "senses": [
+        "Extremamente quente, principalmente sob o sol direto."
+      ],
+      "examples": [
+        "Ficamos dentro de casa naquela tarde escaldante.",
+        "O chão rachou com o calor escaldante."
+      ]
+    },
+    {
+      "word": "muggy",
+      "translations": [
+        "abafado"
+      ],
+      "senses": [
+        "Quente e úmido de um jeito desconfortável, com pouco vento."
+      ],
+      "examples": [
+        "O tempo ficou abafado pouco antes da chuva.",
+        "Naquela noite abafada, nem as janelas abertas adiantaram."
+      ]
+    },
+    {
+      "word": "damp",
+      "translations": [
+        "úmido",
+        "meio molhado"
+      ],
+      "senses": [
+        "Um pouco molhado, muitas vezes de um jeito desagradável."
+      ],
+      "examples": [
+        "Minhas meias ficaram úmidas depois que andei na grama.",
+        "O musgo cresce bem nos cantos úmidos do jardim."
+      ]
+    },
+    {
+      "word": "hail",
+      "translations": [
+        "granizo"
+      ],
+      "senses": [
+        "Pedrinhas duras de gelo que caem do céu."
+      ],
+      "examples": [
+        "O granizo quicou no telhado da estufa.",
+        "O granizo deixou amassados no capô do carro."
+      ]
+    },
+    {
+      "word": "sleet",
+      "translations": [
+        "chuva com neve",
+        "neve molhada"
+      ],
+      "senses": [
+        "Chuva e neve parcialmente derretida que caem juntas."
+      ],
+      "examples": [
+        "A chuva da manhã virou chuva com neve perto do almoço.",
+        "Pusemos os capuzes pra nos proteger da chuva com neve."
+      ]
+    },
+    {
+      "word": "heatwave",
+      "translations": [
+        "onda de calor"
+      ],
+      "senses": [
+        "Vários dias seguidos de calor acima do normal."
+      ],
+      "examples": [
+        "Durante a onda de calor, o parque ficava mais cheio depois de escurecer.",
+        "A onda de calor continuou por boa parte de setembro."
+      ]
+    },
+    {
+      "word": "brighten up",
+      "translations": [
+        "clarear",
+        "abrir o tempo"
+      ],
+      "senses": [
+        "Ficar mais claro ou ensolarado depois de um período sem sol."
+      ],
+      "examples": [
+        "O céu começou a clarear sobre os campos.",
+        "O tempo deve abrir um pouco depois do almoço."
+      ]
+    },
+    {
+      "word": "get caught in the rain",
+      "translations": [
+        "pegar chuva",
+        "ser pego pela chuva"
+      ],
+      "senses": [
+        "Estar do lado de fora quando começa a chover de repente."
+      ],
+      "examples": [
+        "Você pegou chuva no caminho pra casa?",
+        "Leve um guarda-chuva pro caso de pegar chuva."
+      ]
+    },
+    {
+      "word": "daylight",
+      "translations": [
+        "luz do dia",
+        "claridade do dia"
+      ],
+      "senses": [
+        "Luz natural que vem do céu durante o dia."
+      ],
+      "examples": [
+        "Não resta muita luz do dia pra uma caminhada longa.",
+        "Esperamos o dia clarear antes de atravessar o campo."
+      ]
+    },
+    {
+      "word": "dawn",
+      "translations": [
+        "amanhecer",
+        "alvorada"
+      ],
+      "senses": [
+        "Momento em que começa a clarear de manhã."
+      ],
+      "examples": [
+        "Os pássaros já estavam cantando ao amanhecer.",
+        "Uma neblina fina cobria os campos pouco antes do amanhecer."
+      ]
+    },
+    {
+      "word": "dusk",
+      "translations": [
+        "anoitecer",
+        "crepúsculo"
+      ],
+      "senses": [
+        "Momento em que resta pouca luz no fim do dia."
+      ],
+      "examples": [
+        "Os morcegos saem pra se alimentar ao anoitecer.",
+        "Era difícil enxergar o caminho na penumbra do anoitecer."
+      ]
+    },
+    {
+      "word": "springtime",
+      "translations": [
+        "primavera"
+      ],
+      "senses": [
+        "Época do ano em que acaba o inverno e novas plantas começam a crescer."
+      ],
+      "examples": [
+        "Na primavera, a mata fica cheia de flores de jacinto-silvestre.",
+        "Adoro o cheiro do jardim na primavera."
+      ]
+    },
+    {
+      "word": "icy",
+      "translations": [
+        "coberto de gelo",
+        "gelado"
+      ],
+      "senses": [
+        "Coberto de gelo ou extremamente frio."
+      ],
+      "examples": [
+        "As calçadas na sombra ainda estavam cobertas de gelo.",
+        "Um vento gelado desceu dos morros."
+      ]
+    },
+    {
+      "word": "slippery",
+      "translations": [
+        "escorregadio"
+      ],
+      "senses": [
+        "Difícil de pisar ou de segurar sem escorregar."
+      ],
+      "examples": [
+        "As folhas molhadas deixam este caminho escorregadio no outono.",
+        "Tome cuidado com aquelas pedras escorregadias perto do riacho."
+      ]
+    },
+    {
+      "word": "snowdrift",
+      "translations": [
+        "monte de neve",
+        "acúmulo de neve"
+      ],
+      "senses": [
+        "Monte de neve que o vento juntou num só lugar."
+      ],
+      "examples": [
+        "Um monte de neve bloqueou o portão do campo.",
+        "Cavamos uma passagem na neve acumulada pra chegar ao galpão."
+      ]
+    },
+    {
+      "word": "thaw",
+      "translations": [
+        "descongelar",
+        "derreter"
+      ],
+      "senses": [
+        "Aquecer depois de congelar e ficar mole ou líquido."
+      ],
+      "examples": [
+        "O solo começou a descongelar com o sol de março.",
+        "Lagos rasos descongelam mais rápido que lagos fundos."
+      ]
+    },
+    {
+      "word": "sub-zero",
+      "translations": [
+        "abaixo de zero"
+      ],
+      "senses": [
+        "Abaixo de zero grau, geralmente na escala Celsius."
+      ],
+      "examples": [
+        "As aves sobreviveram a várias noites com temperaturas abaixo de zero.",
+        "A neve acumulada ficou dura porque a temperatura do ar estava abaixo de zero."
+      ]
+    },
+    {
+      "word": "blossom",
+      "translations": [
+        "flor de árvore",
+        "flores de árvore"
+      ],
+      "senses": [
+        "Uma flor ou todas as flores de uma árvore ou arbusto."
+      ],
+      "examples": [
+        "As cerejeiras à beira da estrada estavam cobertas de flores cor-de-rosa.",
+        "As abelhas se juntaram em volta das flores da macieira."
+      ]
+    },
+    {
+      "word": "bud",
+      "translations": [
+        "broto",
+        "botão de flor"
+      ],
+      "senses": [
+        "Parte pequena que cresce numa planta e se abre em folha ou flor."
+      ],
+      "examples": [
+        "Brotinhos verdes apareceram nos galhos sem folhas.",
+        "Os botões de rosa se abriram depois de um dia de sol."
+      ]
+    },
+    {
+      "word": "bloom",
+      "translations": [
+        "florescer",
+        "florir"
+      ],
+      "senses": [
+        "Abrir as flores ou ficar coberto de flores abertas."
+      ],
+      "examples": [
+        "As tulipas geralmente florescem em abril.",
+        "Poucas plantas florescem tão tarde no ano."
+      ]
+    },
+    {
+      "word": "evergreen",
+      "translations": [
+        "sempre-verde",
+        "de folhas perenes"
+      ],
+      "senses": [
+        "Que mantém as folhas verdes o ano inteiro."
+      ],
+      "examples": [
+        "Uma cerca viva sempre-verde continua verde em janeiro.",
+        "Plantamos arbustos de folhas perenes pra proteger o jardim do vento."
+      ]
+    },
+    {
+      "word": "bare",
+      "translations": [
+        "sem folhas",
+        "sem vegetação",
+        "descoberto"
+      ],
+      "senses": [
+        "Sem folhas, grama ou outra cobertura natural."
+      ],
+      "examples": [
+        "Em novembro, a maioria das árvores já está sem folhas.",
+        "Algumas ervas daninhas cresceram no solo descoberto."
+      ]
+    },
+    {
+      "word": "frosty",
+      "translations": [
+        "com geada",
+        "muito frio"
+      ],
+      "senses": [
+        "Muito frio, com geada no chão ou em outras superfícies."
+      ],
+      "examples": [
+        "Era uma manhã com geada, então usamos luvas.",
+        "O cachorro deixou pegadas na grama coberta de geada."
+      ]
+    },
+    {
+      "word": "breezy",
+      "translations": [
+        "com uma brisa",
+        "com vento leve"
+      ],
+      "senses": [
+        "Com um pouco de vento, geralmente agradável."
+      ],
+      "examples": [
+        "Tinha vento suficiente pra soltar pipa.",
+        "No topo do morro, fazia sol, mas batia uma brisa."
+      ]
+    },
+    {
+      "word": "shelter",
+      "translations": [
+        "abrigo",
+        "proteção"
+      ],
+      "senses": [
+        "Lugar ou coisa que protege você do vento, da chuva ou de outros perigos."
+      ],
+      "examples": [
+        "A gente se abrigou da chuva numa cabana de pedra.",
+        "A cerca viva serve de abrigo pra aves pequenas no inverno."
+      ]
+    },
+    {
+      "word": "shade",
+      "translations": [
+        "sombra"
+      ],
+      "senses": [
+        "Lugar mais fresco e escuro onde a luz direta do sol não chega."
+      ],
+      "examples": [
+        "Depois do almoço, levamos as cadeiras pra sombra.",
+        "Estas plantas crescem melhor na sombra."
+      ]
+    },
+    {
+      "word": "soaked",
+      "translations": [
+        "encharcado"
+      ],
+      "senses": [
+        "Completamente molhado porque a água atravessou todo o material."
+      ],
+      "examples": [
+        "Minha jaqueta ficou encharcada depois de dez minutos na chuva.",
+        "Chegamos encharcados, com água pingando das mangas."
+      ]
+    },
+    {
+      "word": "dry spell",
+      "translations": [
+        "período sem chuva",
+        "período de estiagem"
+      ],
+      "senses": [
+        "Período de dias ou semanas em que chove pouco ou nada."
+      ],
+      "examples": [
+        "O gramado ficou marrom durante a estiagem.",
+        "Um breve período sem chuva deu tempo pros agricultores cortarem o feno."
+      ]
+    },
+    {
+      "word": "drop below freezing",
+      "translations": [
+        "cair abaixo de zero"
+      ],
+      "senses": [
+        "Ficar mais frio que a temperatura em que a água congela."
+      ],
+      "examples": [
+        "As temperaturas podem cair abaixo de zero antes do amanhecer.",
+        "Traga os vasos pra dentro se a temperatura cair abaixo de zero."
+      ]
+    },
+    {
+      "word": "mammal",
+      "translations": [
+        "mamífero"
+      ],
+      "senses": [
+        "Animal cujos filhotes se alimentam do leite da mãe."
+      ],
+      "examples": [
+        "O golfinho é um mamífero que vive na água.",
+        "Os morcegos são os únicos mamíferos que conseguem voar de verdade."
+      ]
+    },
+    {
+      "word": "reptile",
+      "translations": [
+        "réptil"
+      ],
+      "senses": [
+        "Animal de pele seca e com escamas, como a cobra ou o lagarto."
+      ],
+      "examples": [
+        "Vimos um réptil pequeno tomando sol numa pedra morna.",
+        "Alguns répteis passam o inverno debaixo da terra."
+      ]
+    },
+    {
+      "word": "insect",
+      "translations": [
+        "inseto"
+      ],
+      "senses": [
+        "Animal pequeno com seis patas, como formiga ou abelha."
+      ],
+      "examples": [
+        "Um inseto pousou na flor e fechou as asas.",
+        "As aves procuram insetos debaixo da casca das árvores."
+      ]
+    },
+    {
+      "word": "predator",
+      "translations": [
+        "predador"
+      ],
+      "senses": [
+        "Animal que caça outros animais pra se alimentar."
+      ],
+      "examples": [
+        "A raposa é o principal predador desta área.",
+        "Os pássaros pequenos deram sinais de alerta quando um predador se aproximou."
+      ]
+    },
+    {
+      "word": "prey",
+      "translations": [
+        "presa"
+      ],
+      "senses": [
+        "Animal que é caçado e comido por outro animal."
+      ],
+      "examples": [
+        "A coruja consegue ouvir a presa se mexendo debaixo da neve.",
+        "Peixes pequenos são presas fáceis pras garças."
+      ]
+    },
+    {
+      "word": "nest",
+      "translations": [
+        "ninho"
+      ],
+      "senses": [
+        "Lugar que uma ave ou outro animal faz pros ovos ou filhotes."
+      ],
+      "examples": [
+        "Um melro fez um ninho na cerca viva.",
+        "Observamos o ninho de longe pra não incomodar os filhotes."
+      ]
+    },
+    {
+      "word": "burrow",
+      "translations": [
+        "toca"
+      ],
+      "senses": [
+        "Buraco ou túnel que um animal cava pra morar."
+      ],
+      "examples": [
+        "Um coelho sumiu dentro da toca.",
+        "Tinha terra recém-revirada em volta da entrada da toca."
+      ]
+    },
+    {
+      "word": "feather",
+      "translations": [
+        "pena"
+      ],
+      "senses": [
+        "Uma das estruturas leves e achatadas que cobrem o corpo de uma ave."
+      ],
+      "examples": [
+        "Peguei uma pena listrada perto do lago.",
+        "O pombo eriçou as penas no frio."
+      ]
+    },
+    {
+      "word": "fur",
+      "translations": [
+        "pelo",
+        "pelagem"
+      ],
+      "senses": [
+        "Conjunto de pelos macios e densos que cobre muitos animais."
+      ],
+      "examples": [
+        "A pelagem da raposa fica mais grossa antes do inverno.",
+        "Gotas de água ficaram grudadas no pelo da lontra."
+      ]
+    },
+    {
+      "word": "paw",
+      "translations": [
+        "pata"
+      ],
+      "senses": [
+        "Pé de um animal como gato ou urso."
+      ],
+      "examples": [
+        "Vimos pegadas de raposa na lama.",
+        "O esquilo segurou a noz entre as patas."
+      ]
+    },
+    {
+      "word": "claw",
+      "translations": [
+        "garra"
+      ],
+      "senses": [
+        "Unha afiada e curva na pata de um animal ou de uma ave."
+      ],
+      "examples": [
+        "A coruja segurou o galho com as garras.",
+        "As garras do texugo deixaram marcas na terra macia."
+      ]
+    },
+    {
+      "word": "beak",
+      "translations": [
+        "bico"
+      ],
+      "senses": [
+        "Parte dura da boca de uma ave, usada pra pegar comida."
+      ],
+      "examples": [
+        "O corvo segurava um graveto no bico.",
+        "A ave quebrou a semente com seu bico forte."
+      ]
+    },
+    {
+      "word": "flock",
+      "translations": [
+        "bando de aves",
+        "rebanho de ovelhas"
+      ],
+      "senses": [
+        "Grupo de aves que voam ou se alimentam juntas, ou grupo de ovelhas criadas juntas."
+      ],
+      "examples": [
+        "Um bando de gansos voou baixo sobre os campos.",
+        "O pastor conduziu o rebanho pela encosta abaixo."
+      ]
+    },
+    {
+      "word": "herd",
+      "translations": [
+        "manada",
+        "rebanho"
+      ],
+      "senses": [
+        "Grupo de animais grandes que vivem ou andam juntos."
+      ],
+      "examples": [
+        "Uma manada de veados atravessou a clareira ao amanhecer.",
+        "O rebanho inteiro correu em direção à água."
+      ]
+    },
+    {
+      "word": "swarm",
+      "translations": [
+        "enxame"
+      ],
+      "senses": [
+        "Grupo grande de insetos que se movem juntos."
+      ],
+      "examples": [
+        "Um enxame de abelhas pousou na macieira.",
+        "Nuvens de mosquitos apareceram quando o sol se pôs."
+      ]
+    },
+    {
+      "word": "hatch",
+      "translations": [
+        "sair do ovo",
+        "eclodir"
+      ],
+      "senses": [
+        "Sair do ovo ou, quando se fala do ovo, se abrir pra deixar o filhote sair."
+      ],
+      "examples": [
+        "As tartarugas marinhas saem dos ovos na praia à noite.",
+        "Os filhotes devem sair dos ovos até o fim de maio."
+      ]
+    },
+    {
+      "word": "hibernate",
+      "translations": [
+        "hibernar"
+      ],
+      "senses": [
+        "Passar os meses frios dormindo ou quase sem atividade."
+      ],
+      "examples": [
+        "Alguns morcegos hibernam em cavernas durante o inverno.",
+        "Ouriços costumam hibernar debaixo de montes de folhas."
+      ]
+    },
+    {
+      "word": "migrate",
+      "translations": [
+        "migrar"
+      ],
+      "senses": [
+        "Mudar de região em determinadas épocas do ano."
+      ],
+      "examples": [
+        "Muitas andorinhas migram pro sul no outono.",
+        "Esses peixes sobem o rio pra pôr ovos."
+      ]
+    },
+    {
+      "word": "nocturnal",
+      "translations": [
+        "noturno",
+        "ativo à noite"
+      ],
+      "senses": [
+        "Que fica ativo principalmente à noite e costuma descansar de dia."
+      ],
+      "examples": [
+        "Os texugos são principalmente noturnos, então raramente vemos um.",
+        "Vimos uma mariposa noturna visitar as flores brancas."
+      ]
+    },
+    {
+      "word": "squirrel",
+      "translations": [
+        "esquilo"
+      ],
+      "senses": [
+        "Animal pequeno com cauda peluda que costuma subir em árvores."
+      ],
+      "examples": [
+        "Um esquilo correu pelo topo da cerca.",
+        "Os esquilos enterraram nozes debaixo do carvalho."
+      ]
+    },
+    {
+      "word": "hedgehog",
+      "translations": [
+        "ouriço"
+      ],
+      "senses": [
+        "Animal pequeno com espinhos pontudos que se enrola como uma bola."
+      ],
+      "examples": [
+        "Um ouriço passou devagar pelo meio das folhas depois que escureceu.",
+        "Deixamos uma abertura embaixo da cerca pros ouriços."
+      ]
+    },
+    {
+      "word": "owl",
+      "translations": [
+        "coruja"
+      ],
+      "senses": [
+        "Ave de olhos grandes que costuma caçar à noite."
+      ],
+      "examples": [
+        "Uma coruja piou nas árvores do outro lado do campo.",
+        "A coruja voou em silêncio por cima do prado."
+      ]
+    },
+    {
+      "word": "meadow",
+      "translations": [
+        "campo gramado",
+        "prado"
+      ],
+      "senses": [
+        "Área aberta coberta de grama, onde muitas vezes crescem flores silvestres."
+      ],
+      "examples": [
+        "Em julho, o prado estava cheio de borboletas.",
+        "Uma trilha estreita atravessa o campo."
+      ]
+    },
+    {
+      "word": "riverbank",
+      "translations": [
+        "margem do rio"
+      ],
+      "senses": [
+        "Faixa de terra que fica bem à beira de um rio."
+      ],
+      "examples": [
+        "Os galhos dos salgueiros pendiam rente à margem do rio.",
+        "A enchente deixou galhos e folhas ao longo da margem."
+      ]
+    },
+    {
+      "word": "marsh",
+      "translations": [
+        "brejo",
+        "pântano"
+      ],
+      "senses": [
+        "Terreno plano e encharcado, com solo mole e plantas como juncos."
+      ],
+      "examples": [
+        "Uma passarela de madeira atravessa o brejo atrás das dunas.",
+        "Ouvimos os sapos coaxando no brejo."
+      ]
+    },
+    {
+      "word": "woodland",
+      "translations": [
+        "mata",
+        "bosque"
+      ],
+      "senses": [
+        "Área coberta principalmente de árvores."
+      ],
+      "examples": [
+        "O vilarejo é cercado por uma mata antiga.",
+        "Este trecho de mata abriga muitas aves fazendo seus ninhos."
+      ]
+    },
+    {
+      "word": "hedge",
+      "translations": [
+        "cerca viva"
+      ],
+      "senses": [
+        "Fileira de arbustos plantados pra formar uma cerca natural."
+      ],
+      "examples": [
+        "Pardais se juntaram na cerca viva à beira do caminho.",
+        "O vento era bem mais fraco atrás da cerca viva."
+      ]
+    },
+    {
+      "word": "coastline",
+      "translations": [
+        "linha da costa",
+        "litoral"
+      ],
+      "senses": [
+        "Contorno ou extensão da terra que fica junto ao mar."
+      ],
+      "examples": [
+        "A linha da costa faz uma curva fechada depois do farol.",
+        "Esta parte do litoral está sofrendo erosão aos poucos."
+      ]
+    },
+    {
+      "word": "shore",
+      "translations": [
+        "beira do mar",
+        "margem do lago"
+      ],
+      "senses": [
+        "Faixa de terra na beira de um mar ou lago."
+      ],
+      "examples": [
+        "As ondas quebravam de leve na beira do mar.",
+        "Vimos pegadas de lontra na margem enlameada."
+      ]
+    },
+    {
+      "word": "pebble",
+      "translations": [
+        "pedrinha",
+        "seixo"
+      ],
+      "senses": [
+        "Pedra pequena e lisa encontrada perto da água ou no chão."
+      ],
+      "examples": [
+        "Ela jogou uma pedrinha chata que quicou na água.",
+        "As pedrinhas molhadas brilhavam ao longo da margem do rio."
+      ]
+    },
+    {
+      "word": "litter",
+      "translations": [
+        "lixo jogado no chão"
+      ],
+      "senses": [
+        "Lixo deixado no chão de um lugar público ou na natureza."
+      ],
+      "examples": [
+        "Voluntários recolheram lixo ao longo do rio.",
+        "Não achamos quase nada de lixo nesta praia."
+      ]
+    },
+    {
+      "word": "compost",
+      "translations": [
+        "composto orgânico"
+      ],
+      "senses": [
+        "Material feito de plantas ou alimentos decompostos, usado pra melhorar o solo."
+      ],
+      "examples": [
+        "Espalhamos composto orgânico em volta das árvores jovens.",
+        "As folhas do outono podem se decompor aos poucos e virar composto orgânico."
+      ]
+    },
+    {
+      "word": "emissions",
+      "translations": [
+        "emissões"
+      ],
+      "senses": [
+        "Gases ou outras substâncias liberadas no ar."
+      ],
+      "examples": [
+        "As emissões dos veículos são maiores perto dos cruzamentos mais movimentados.",
+        "Melhorar o isolamento térmico pode reduzir as emissões do aquecimento das casas."
+      ]
+    },
+    {
+      "word": "landfill",
+      "translations": [
+        "aterro sanitário",
+        "aterro de lixo"
+      ],
+      "senses": [
+        "Local onde o lixo é enterrado sob camadas de terra."
+      ],
+      "examples": [
+        "A cidade agora manda menos lixo pro aterro.",
+        "As aves se juntam perto do aterro nos dias de vento."
+      ]
+    },
+    {
+      "word": "renewable",
+      "translations": [
+        "renovável"
+      ],
+      "senses": [
+        "Que vem de fontes que a natureza repõe, como o sol ou o vento."
+      ],
+      "examples": [
+        "Boa parte da eletricidade da ilha vem de fontes renováveis.",
+        "O vento é uma fonte importante de energia renovável."
+      ]
+    },
+    {
+      "word": "extinct",
+      "translations": [
+        "extinto"
+      ],
+      "senses": [
+        "Que já não tem nenhum indivíduo vivo daquele tipo."
+      ],
+      "examples": [
+        "O dodô foi extinto há séculos.",
+        "Até o ano passado, achava-se que essa ave estava extinta."
+      ]
+    },
+    {
+      "word": "conservation",
+      "translations": [
+        "conservação da natureza",
+        "preservação"
+      ],
+      "senses": [
+        "Trabalho de proteger animais e plantas silvestres e os lugares onde vivem."
+      ],
+      "examples": [
+        "O grupo de conservação plantou árvores ao longo do riacho.",
+        "A venda de ingressos ajuda a financiar a conservação na reserva."
+      ]
+    },
+    {
+      "word": "ecosystem",
+      "translations": [
+        "ecossistema"
+      ],
+      "senses": [
+        "Seres vivos de uma área e o ambiente de que dependem."
+      ],
+      "examples": [
+        "Até um lago pequeno pode sustentar um ecossistema inteiro.",
+        "O vazamento de petróleo prejudicou o ecossistema costeiro."
+      ]
+    },
+    {
+      "word": "biodiversity",
+      "translations": [
+        "biodiversidade"
+      ],
+      "senses": [
+        "Variedade de seres vivos que se encontra numa área."
+      ],
+      "examples": [
+        "Cercas vivas antigas ajudam a manter a biodiversidade nas fazendas.",
+        "A área alagada tem uma biodiversidade impressionante pro seu tamanho."
+      ]
+    },
+    {
+      "word": "carbon footprint",
+      "translations": [
+        "pegada de carbono"
+      ],
+      "senses": [
+        "Quantidade de gases de efeito estufa gerada por uma atividade, pessoa ou produto."
+      ],
+      "examples": [
+        "Viajar de trem pode reduzir sua pegada de carbono.",
+        "Medimos a pegada de carbono das nossas compras da semana."
+      ]
+    },
+    {
+      "word": "cut down on waste",
+      "translations": [
+        "reduzir o lixo",
+        "gerar menos resíduos"
+      ],
+      "senses": [
+        "Jogar menos coisas fora usando menos ou reaproveitando o que você já tem."
+      ],
+      "examples": [
+        "Leve uma garrafa reutilizável pra gerar menos lixo.",
+        "Reduzimos o lixo consertando roupas em casa."
+      ]
+    },
+    {
+      "word": "die out",
+      "translations": [
+        "desaparecer",
+        "se extinguir"
+      ],
+      "senses": [
+        "Desaparecer porque todos os indivíduos de um grupo morreram."
+      ],
+      "examples": [
+        "Os sapos da região podem desaparecer se esvaziarem a lagoa.",
+        "Estas plantas podem desaparecer daqui à medida que os verões ficarem mais quentes."
+      ]
+    }
+  ]
+}

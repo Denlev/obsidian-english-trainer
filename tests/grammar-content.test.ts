@@ -7,7 +7,7 @@ import { buildGrammarContent, checkGrammarOverlay } from "../scripts/build-conte
 import { pickPractice, type GrammarTopic } from "../src/grammar.ts";
 import { learnerGrammar, readLearnerGrammar } from "../src/i18n/content.ts";
 import { grammarFingerprint, grammarOverlayProblem, type GrammarOverlay } from "../src/i18n/grammar-overlay.ts";
-import { loadI18n } from "../src/i18n/index.ts";
+import { loadI18n, type Language } from "../src/i18n/index.ts";
 
 const topic: GrammarTopic = {
   id: "fixture",
@@ -72,6 +72,7 @@ test("the grammar build writes minified language assets and omits bad or missing
   assert.equal(readFileSync(spanish, "utf8"), JSON.stringify({ [topic.id]: expected }));
   assert.equal(readFileSync(join(out, "fr", "grammar.json"), "utf8"), "{}");
   assert.equal(readFileSync(join(out, "de", "grammar.json"), "utf8"), "{}");
+  assert.equal(readFileSync(join(out, "pt", "grammar.json"), "utf8"), "{}");
   assert.throws(() => readFileSync(join(out, "ru", "grammar.json")), /ENOENT/);
   assert.ok(reports.some((message) => message.includes("broken: cannot read overlay JSON")));
   assert.ok(reports.some((message) => message.includes("invalid: exercises: expected 5 items")));
@@ -93,13 +94,14 @@ test("grammar switch applies complete topic overlays and preserves English exerc
     const built = { ...overlay, fingerprint: grammarFingerprint(topic.exercises) };
     if (path === "content/fr/grammar.json") return JSON.stringify({ [topic.id]: { ...built, lang: "fr", title: "Titre de test" } });
     if (path === "content/de/grammar.json") return JSON.stringify({ [topic.id]: { ...built, lang: "de", title: "Testtitel" } });
+    if (path === "content/pt/grammar.json") throw new Error("missing");
     return JSON.stringify({
       [topic.id]: built,
       stale: { ...built, topic: stale.id },
       corrupt: { ...built, topic: corrupt.id, article: "<p>Broken</p>" },
     });
   };
-  const select = async (language: "es" | "fr" | "de" | "ru") => {
+  const select = async (language: Language) => {
     const i18n = await loadI18n(language);
     return readLearnerGrammar(topics, i18n.language, read);
   };
@@ -126,9 +128,10 @@ test("grammar switch applies complete topic overlays and preserves English exerc
   const [german, ...germanFallbacks] = await select("de");
   assert.deepEqual(german, { ...localized, title: "Testtitel" });
   assert.deepEqual(germanFallbacks, fallbacks);
+  assert.deepEqual(await select("pt"), learnerGrammar(topics, "pt"));
   assert.equal(await select("ru"), topics);
   assert.deepEqual(topics, before);
-  assert.deepEqual(paths, ["content/es/grammar.json", "content/fr/grammar.json", "content/de/grammar.json"]);
+  assert.deepEqual(paths, ["content/es/grammar.json", "content/fr/grammar.json", "content/de/grammar.json", "content/pt/grammar.json"]);
   const missing = await readLearnerGrammar(topics, "fr", async () => { throw new Error("missing"); });
   assert.deepEqual(missing, learnerGrammar(topics, "fr"));
   assert.equal(missing[0].title, topic.titleEn);

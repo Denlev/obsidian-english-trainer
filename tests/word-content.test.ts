@@ -48,7 +48,7 @@ test("the asset build strips English fields and omits stale, invalid and missing
   assert.ok(warnings.some((warning) => warning.includes("es/stale") && warning.includes("word #0")));
   assert.ok(warnings.some((warning) => warning.includes("es/invalid") && warning.includes("JSON")));
   assert.ok(warnings.some((warning) => warning.includes("es: missing overlays for missing")));
-  for (const lang of ["fr", "de"]) assert.equal(readFileSync(join(output, lang, "words.json"), "utf8"), "{}");
+  for (const lang of ["fr", "de", "pt"]) assert.equal(readFileSync(join(output, lang, "words.json"), "utf8"), "{}");
 });
 
 test("a bad pack falls back independently and the bundled Russian path never reads an asset", async () => {
@@ -169,7 +169,7 @@ test("Spanish rows round trip and only the plugin table is localized", () => {
   const legacyRows = parseStudyTable(legacy);
   assert.deepEqual(learnerRows(legacyRows, packs, "es")[0], rows[0]);
   assert.deepEqual(learnerRows(rows.slice(0, 1), [food], "ru")[0], { ...legacyRows[0], glossLanguage: undefined });
-  for (const language of ["ru", "es", "fr", "de"] as const) {
+  for (const language of ["ru", "es", "fr", "de", "pt"] as const) {
     const own = rowsToPack("My words.md", legacyRows, new I18n(language));
     assert.deepEqual(own.words[0].translations, food.words[0].translations);
     assert.deepEqual(own.words[0].senses, food.words[0].senses);

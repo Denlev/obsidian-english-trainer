@@ -1,0 +1,1359 @@
+{
+  "pack": "topic-leisure",
+  "lang": "pt",
+  "title": "Cinema, música e hobbies",
+  "description": "Filmes, séries, shows, livros e passatempos",
+  "words": [
+    {
+      "word": "hobby",
+      "translations": [
+        "hobby",
+        "passatempo"
+      ],
+      "senses": [
+        "Atividade que você faz com frequência por prazer, fora do trabalho ou da escola."
+      ],
+      "examples": [
+        "O hobby novo dela é fazer casinhas em miniatura.",
+        "Seu hobby faz você sair de casa?"
+      ]
+    },
+    {
+      "word": "cinema",
+      "translations": [
+        "cinema"
+      ],
+      "senses": [
+        "Lugar onde as pessoas pagam pra ver filmes numa tela grande."
+      ],
+      "examples": [
+        "O cinema da King Street tem ingressos mais baratos às segundas.",
+        "Vamos ao cinema depois do jantar?"
+      ]
+    },
+    {
+      "word": "concert",
+      "translations": [
+        "show",
+        "concerto"
+      ],
+      "senses": [
+        "Evento em que músicos se apresentam pro público."
+      ],
+      "examples": [
+        "Que horas começa o show?",
+        "A gente ouviu o show da praça lá fora."
+      ]
+    },
+    {
+      "word": "episode",
+      "translations": [
+        "episódio"
+      ],
+      "senses": [
+        "Parte de uma história ou programa lançado em várias partes."
+      ],
+      "examples": [
+        "Vimos o primeiro episódio durante o jantar.",
+        "O próximo episódio sai na sexta."
+      ]
+    },
+    {
+      "word": "series",
+      "translations": [
+        "série"
+      ],
+      "senses": [
+        "Conjunto de programas relacionados, muitas vezes contando uma história ao longo de vários episódios."
+      ],
+      "examples": [
+        "Você já terminou aquela série policial?",
+        "Esta série acompanha três famílias ao longo de vinte anos."
+      ]
+    },
+    {
+      "word": "plot",
+      "translations": [
+        "enredo",
+        "trama"
+      ],
+      "senses": [
+        "Principais acontecimentos de uma história, filme ou peça."
+      ],
+      "examples": [
+        "O enredo fica confuso na metade.",
+        "Adorei o cenário, mas achei a trama previsível."
+      ]
+    },
+    {
+      "word": "character",
+      "translations": [
+        "personagem"
+      ],
+      "senses": [
+        "Pessoa ou outra figura que aparece numa história, peça ou filme."
+      ],
+      "examples": [
+        "De qual personagem você mais gostou?",
+        "O personagem principal desaparece no meio do livro."
+      ]
+    },
+    {
+      "word": "novel",
+      "translations": [
+        "romance"
+      ],
+      "senses": [
+        "História longa, normalmente em livro, sobre pessoas ou acontecimentos inventados."
+      ],
+      "examples": [
+        "Levei um romance policial pras férias.",
+        "O segundo romance dela se passa em Glasgow."
+      ]
+    },
+    {
+      "word": "book tickets",
+      "translations": [
+        "reservar ingressos",
+        "comprar ingressos com antecedência"
+      ],
+      "senses": [
+        "Garantir lugares num evento com antecedência, normalmente pagando antes."
+      ],
+      "examples": [
+        "Você pode reservar ingressos pra matinê de domingo?",
+        "Vamos garantir os ingressos antes que acabem os melhores lugares."
+      ]
+    },
+    {
+      "word": "subtitles",
+      "translations": [
+        "legendas"
+      ],
+      "senses": [
+        "Texto na tela que mostra o que está sendo dito, às vezes em outro idioma."
+      ],
+      "examples": [
+        "Ativei as legendas porque as falas estavam muito baixas.",
+        "Estas legendas são pequenas demais pra ler do sofá."
+      ]
+    },
+    {
+      "word": "trailer",
+      "translations": [
+        "trailer"
+      ],
+      "senses": [
+        "Vídeo curto que mostra trechos de um filme ou programa pra atrair o público."
+      ],
+      "examples": [
+        "O trailer estragou a surpresa da piada mais engraçada.",
+        "Vi o trailer e comprei os ingressos na hora."
+      ]
+    },
+    {
+      "word": "cast",
+      "translations": [
+        "elenco"
+      ],
+      "senses": [
+        "Conjunto dos atores de um filme, programa ou peça."
+      ],
+      "examples": [
+        "O elenco inteiro veio agradecer os aplausos.",
+        "Reconheci só uma pessoa do elenco."
+      ]
+    },
+    {
+      "word": "scene",
+      "translations": [
+        "cena"
+      ],
+      "senses": [
+        "Trecho de um filme, peça ou história que mostra um conjunto de acontecimentos."
+      ],
+      "examples": [
+        "Eles filmaram aquela cena no terraço em Glasgow.",
+        "Perdi a primeira cena porque meu celular tocou."
+      ]
+    },
+    {
+      "word": "comedy",
+      "translations": [
+        "comédia"
+      ],
+      "senses": [
+        "Filme, peça ou programa feito pra fazer as pessoas rirem."
+      ],
+      "examples": [
+        "Escolhemos uma comédia leve pra sexta à noite.",
+        "Eu tinha esquecido como aquela comédia antiga era engraçada."
+      ]
+    },
+    {
+      "word": "thriller",
+      "translations": [
+        "suspense",
+        "thriller"
+      ],
+      "senses": [
+        "História ou filme que prende sua atenção e deixa você tenso pra saber o que vem depois."
+      ],
+      "examples": [
+        "O suspense me deixou acordado até bem depois da meia-noite.",
+        "Vimos um suspense que se passa numa ilha isolada."
+      ]
+    },
+    {
+      "word": "documentary",
+      "translations": [
+        "documentário"
+      ],
+      "senses": [
+        "Filme ou programa sobre pessoas, fatos ou assuntos reais."
+      ],
+      "examples": [
+        "Aquele documentário sobre abelhas mudou o jeito como eu vejo meu jardim.",
+        "O documentário inclui imagens dos anos 1960."
+      ]
+    },
+    {
+      "word": "gig",
+      "translations": [
+        "show",
+        "apresentação"
+      ],
+      "senses": [
+        "Apresentação ao vivo, principalmente de uma banda ou de um músico."
+      ],
+      "examples": [
+        "Vimos o primeiro show deles num bar minúsculo.",
+        "Eles vão fazer um show de graça amanhã à noite."
+      ]
+    },
+    {
+      "word": "venue",
+      "translations": [
+        "local do evento",
+        "espaço de eventos"
+      ],
+      "senses": [
+        "Lugar onde acontece um show, uma apresentação ou outro evento."
+      ],
+      "examples": [
+        "Neste espaço cabem só umas duzentas pessoas.",
+        "Passamos pelo local do evento sem perceber onde era a entrada."
+      ]
+    },
+    {
+      "word": "audience",
+      "translations": [
+        "público",
+        "plateia"
+      ],
+      "senses": [
+        "Pessoas que assistem ou escutam uma apresentação ou programa."
+      ],
+      "examples": [
+        "O público começou a cantar antes da banda.",
+        "Só metade da plateia continuou lá depois do intervalo."
+      ]
+    },
+    {
+      "word": "festival",
+      "translations": [
+        "festival"
+      ],
+      "senses": [
+        "Evento organizado com várias apresentações ou outras atividades, muitas vezes ao longo de vários dias."
+      ],
+      "examples": [
+        "O festival tem dois palcos ao ar livre este ano.",
+        "Vimos quatro curtas no festival."
+      ]
+    },
+    {
+      "word": "soundtrack",
+      "translations": [
+        "trilha sonora"
+      ],
+      "senses": [
+        "Música que toca num filme, programa ou jogo."
+      ],
+      "examples": [
+        "Comprei a trilha sonora antes de ver o filme.",
+        "A trilha sonora deixou aquela última cena ainda mais triste."
+      ]
+    },
+    {
+      "word": "playlist",
+      "translations": [
+        "playlist",
+        "lista de reprodução"
+      ],
+      "senses": [
+        "Conjunto de músicas ou vídeos escolhidos pra tocar numa determinada ordem."
+      ],
+      "examples": [
+        "Montei uma playlist pra volta pra casa de carro.",
+        "A playlist começa com uma música de soul antiga."
+      ]
+    },
+    {
+      "word": "album",
+      "translations": [
+        "álbum"
+      ],
+      "senses": [
+        "Conjunto de músicas ou peças musicais lançadas juntas."
+      ],
+      "examples": [
+        "Ouvi o álbum inteiro no trem.",
+        "O álbum novo deles sai na sexta que vem."
+      ]
+    },
+    {
+      "word": "board game",
+      "translations": [
+        "jogo de tabuleiro"
+      ],
+      "senses": [
+        "Jogo feito sobre um tabuleiro, geralmente com peças movidas de acordo com regras."
+      ],
+      "examples": [
+        "Vamos levar um jogo de tabuleiro caso chova.",
+        "Aquele jogo de tabuleiro leva horas pra acabar."
+      ]
+    },
+    {
+      "word": "puzzle",
+      "translations": [
+        "quebra-cabeça",
+        "enigma"
+      ],
+      "senses": [
+        "Jogo ou problema que você resolve pensando com cuidado."
+      ],
+      "examples": [
+        "Resolvemos o último enigma pouco antes de o local fechar.",
+        "O desafio de hoje tem uma resposta surpreendentemente simples."
+      ]
+    },
+    {
+      "word": "recommend",
+      "translations": [
+        "recomendar",
+        "indicar"
+      ],
+      "senses": [
+        "Sugerir algo porque você acha que outra pessoa vai gostar."
+      ],
+      "examples": [
+        "Você pode indicar um audiolivro engraçado pra viagem?",
+        "Recomendei a série pra todo mundo no trabalho."
+      ]
+    },
+    {
+      "word": "stream",
+      "translations": [
+        "assistir online",
+        "ouvir online",
+        "transmitir pela internet"
+      ],
+      "senses": [
+        "Assistir ou ouvir pela internet à medida que o vídeo ou som é enviado.",
+        "Enviar vídeo ou áudio pela internet pra que outras pessoas assistam ou escutem."
+      ],
+      "examples": [
+        "Dá pra assistir à série inteira online a partir de segunda.",
+        "O teatro transmitiu a última apresentação de graça pela internet."
+      ]
+    },
+    {
+      "word": "spoiler",
+      "translations": [
+        "spoiler"
+      ],
+      "senses": [
+        "Informação que revela uma surpresa importante da história antes de você chegar a ela."
+      ],
+      "examples": [
+        "Fiquei longe das redes sociais pra evitar spoilers.",
+        "Ela soltou um spoiler sem perceber."
+      ]
+    },
+    {
+      "word": "fiction",
+      "translations": [
+        "ficção"
+      ],
+      "senses": [
+        "Literatura baseada em histórias inventadas por quem escreve."
+      ],
+      "examples": [
+        "Leio ficção quando quero desligar a cabeça.",
+        "Na biblioteca, os livros de ficção ficam no andar de baixo."
+      ]
+    },
+    {
+      "word": "non-fiction",
+      "translations": [
+        "não ficção"
+      ],
+      "senses": [
+        "Textos sobre pessoas, acontecimentos ou ideias reais."
+      ],
+      "examples": [
+        "Eu costumava ler principalmente livros de não ficção.",
+        "Pra variar, nosso clube do livro escolheu uma obra de não ficção."
+      ]
+    },
+    {
+      "word": "audiobook",
+      "translations": [
+        "audiolivro"
+      ],
+      "senses": [
+        "Gravação da leitura em voz alta de um livro."
+      ],
+      "examples": [
+        "A própria autora narra o audiolivro.",
+        "Ouvimos um audiolivro no caminho de carro até York."
+      ]
+    },
+    {
+      "word": "paperback",
+      "translations": [
+        "livro de capa mole",
+        "edição em brochura"
+      ],
+      "senses": [
+        "Livro com capa fina e flexível."
+      ],
+      "examples": [
+        "A edição em brochura sai em outubro.",
+        "Coloquei um livro de capa mole no bolso do casaco."
+      ]
+    },
+    {
+      "word": "live music",
+      "translations": [
+        "música ao vivo"
+      ],
+      "senses": [
+        "Música tocada por pessoas que estão se apresentando naquele momento."
+      ],
+      "examples": [
+        "Tem música ao vivo naquele bar às sextas?",
+        "Dava pra ouvir música ao vivo do pátio."
+      ]
+    },
+    {
+      "word": "take up a hobby",
+      "translations": [
+        "começar um hobby",
+        "adotar um passatempo"
+      ],
+      "senses": [
+        "Começar a praticar regularmente uma atividade nova por prazer."
+      ],
+      "examples": [
+        "Eu queria começar um hobby que não precisasse de tela.",
+        "Você começou algum hobby enquanto ficou afastado do trabalho?"
+      ]
+    },
+    {
+      "word": "stage",
+      "translations": [
+        "palco"
+      ],
+      "senses": [
+        "Área onde músicos, atores ou outros artistas se apresentam pro público."
+      ],
+      "examples": [
+        "Ficamos perto o bastante pra ver o palco todo.",
+        "Tinha um piano de um lado do palco."
+      ]
+    },
+    {
+      "word": "exhibition",
+      "translations": [
+        "exposição",
+        "mostra"
+      ],
+      "senses": [
+        "Evento em que obras de arte ou outros objetos são mostrados ao público."
+      ],
+      "examples": [
+        "A exposição de fotografia termina no fim de março.",
+        "Pulamos a coleção permanente e fomos ver a exposição nova."
+      ]
+    },
+    {
+      "word": "screening",
+      "translations": [
+        "sessão de cinema",
+        "exibição"
+      ],
+      "senses": [
+        "Ocasião em que um filme é mostrado pro público."
+      ],
+      "examples": [
+        "A sessão mais cedo ainda tem lugares perto do fundo.",
+        "Teve uma sessão de cinema ao ar livre no parque."
+      ]
+    },
+    {
+      "word": "premiere",
+      "translations": [
+        "estreia"
+      ],
+      "senses": [
+        "Primeira exibição pública de um filme ou de outra obra nova."
+      ],
+      "examples": [
+        "O diretor respondeu a perguntas depois da estreia.",
+        "Ganhamos dois ingressos pra estreia em Londres."
+      ]
+    },
+    {
+      "word": "sequel",
+      "translations": [
+        "continuação"
+      ],
+      "senses": [
+        "Filme, livro ou jogo que dá sequência a uma história anterior."
+      ],
+      "examples": [
+        "A continuação se passa dez anos depois.",
+        "Gostei mais da continuação do que do original."
+      ]
+    },
+    {
+      "word": "karaoke",
+      "translations": [
+        "karaokê"
+      ],
+      "senses": [
+        "Atividade de cantar com música gravada, geralmente lendo a letra na tela."
+      ],
+      "examples": [
+        "Acabamos cantando no karaokê até meia-noite.",
+        "É a minha vez de escolher uma música pro karaokê."
+      ]
+    },
+    {
+      "word": "season finale",
+      "translations": [
+        "final da temporada",
+        "último episódio da temporada"
+      ],
+      "senses": [
+        "Último episódio de uma temporada de uma série."
+      ],
+      "examples": [
+        "O final da temporada deixou várias perguntas sem resposta.",
+        "Podemos ver o final da temporada juntos amanhã?"
+      ]
+    },
+    {
+      "word": "horror",
+      "translations": [
+        "terror"
+      ],
+      "senses": [
+        "Tipo de história ou filme feito pra assustar as pessoas."
+      ],
+      "examples": [
+        "Pra mim, tudo bem ver terror, desde que não tenha sangue demais.",
+        "O cinema faz uma noite de terror todo mês de outubro."
+      ]
+    },
+    {
+      "word": "sitcom",
+      "translations": [
+        "série de comédia",
+        "sitcom"
+      ],
+      "senses": [
+        "Série engraçada em que os mesmos personagens passam por situações diferentes."
+      ],
+      "examples": [
+        "Colocamos uma série de comédia pra assistir enquanto fazíamos o jantar.",
+        "A série de comédia inteira se passa num escritório."
+      ]
+    },
+    {
+      "word": "animation",
+      "translations": [
+        "animação",
+        "filme de animação"
+      ],
+      "senses": [
+        "Imagens em movimento feitas com desenhos, modelos ou computação gráfica.",
+        "Filme feito com desenhos, modelos ou imagens de computador em movimento."
+      ],
+      "examples": [
+        "A animação de abertura foi feita com recortes de papel.",
+        "O festival abriu com um curta de animação sobre uma raposa."
+      ]
+    },
+    {
+      "word": "remake",
+      "translations": [
+        "nova versão",
+        "refilmagem",
+        "remake"
+      ],
+      "senses": [
+        "Nova versão de um filme ou programa que já tinha sido feito."
+      ],
+      "examples": [
+        "A nova versão dá outro final pra história.",
+        "Meu pai se recusou a ver o remake."
+      ]
+    },
+    {
+      "word": "dubbed",
+      "translations": [
+        "dublado"
+      ],
+      "senses": [
+        "Que teve as falas originais substituídas por vozes em outro idioma."
+      ],
+      "examples": [
+        "Alugamos a versão dublada sem querer.",
+        "Esse filme é dublado em inglês?"
+      ]
+    },
+    {
+      "word": "binge-watch",
+      "translations": [
+        "maratonar"
+      ],
+      "senses": [
+        "Assistir a muitos episódios de uma série de uma vez."
+      ],
+      "examples": [
+        "Maratonamos a série num fim de semana chuvoso.",
+        "Prefiro assistir aos poucos do que maratonar tudo."
+      ]
+    },
+    {
+      "word": "performer",
+      "translations": [
+        "artista"
+      ],
+      "senses": [
+        "Pessoa que entretém o público cantando, dançando ou atuando, por exemplo."
+      ],
+      "examples": [
+        "A artista mais jovem cantou sem microfone.",
+        "Todos os artistas voltaram pro palco pra última música."
+      ]
+    },
+    {
+      "word": "headline",
+      "translations": [
+        "ser a atração principal"
+      ],
+      "senses": [
+        "Ser o artista principal de um show, festival ou outra apresentação."
+      ],
+      "examples": [
+        "Uma banda local vai ser a atração principal do festival este ano.",
+        "Ela foi a atração principal por duas noites no mesmo local."
+      ]
+    },
+    {
+      "word": "encore",
+      "translations": [
+        "bis"
+      ],
+      "senses": [
+        "Música ou peça extra tocada depois que o público pede mais."
+      ],
+      "examples": [
+        "Eles guardaram o maior sucesso pro bis.",
+        "Ficamos pro bis e perdemos o ônibus."
+      ]
+    },
+    {
+      "word": "applause",
+      "translations": [
+        "aplausos",
+        "palmas"
+      ],
+      "senses": [
+        "Som das palmas das pessoas mostrando que gostaram de algo."
+      ],
+      "examples": [
+        "Os aplausos continuaram depois que as luzes se acenderam.",
+        "Ela sorriu quando ouviu os aplausos."
+      ]
+    },
+    {
+      "word": "clap",
+      "translations": [
+        "bater palmas",
+        "aplaudir"
+      ],
+      "senses": [
+        "Bater uma mão na outra, muitas vezes pra mostrar que gostou da apresentação."
+      ],
+      "examples": [
+        "Todo mundo aplaudiu quando a baterista terminou o solo.",
+        "As crianças começaram a bater palmas no ritmo da música."
+      ]
+    },
+    {
+      "word": "rehearsal",
+      "translations": [
+        "ensaio"
+      ],
+      "senses": [
+        "Sessão de prática antes de uma peça, show ou outra apresentação."
+      ],
+      "examples": [
+        "A banda passou o ensaio pra quinta-feira.",
+        "Finalmente acertamos o final no ensaio."
+      ]
+    },
+    {
+      "word": "setlist",
+      "translations": [
+        "lista de músicas",
+        "repertório do show"
+      ],
+      "senses": [
+        "Lista das músicas que um artista pretende tocar em determinada ordem."
+      ],
+      "examples": [
+        "Alguém postou a lista de músicas de ontem à noite na página da banda.",
+        "Minha música favorita não estava no repertório do show."
+      ]
+    },
+    {
+      "word": "acoustic",
+      "translations": [
+        "acústico"
+      ],
+      "senses": [
+        "Tocado com instrumentos que produzem som sem precisar de eletricidade."
+      ],
+      "examples": [
+        "Eles encerraram o show com um bloco acústico.",
+        "Prefiro a versão acústica daquela música."
+      ]
+    },
+    {
+      "word": "instrument",
+      "translations": [
+        "instrumento musical"
+      ],
+      "senses": [
+        "Objeto feito pra produzir música."
+      ],
+      "examples": [
+        "Nunca é tarde pra aprender a tocar um instrumento.",
+        "Três músicos trocaram de instrumento na metade do show."
+      ]
+    },
+    {
+      "word": "lyrics",
+      "translations": [
+        "letra da música"
+      ],
+      "senses": [
+        "Palavras que as pessoas cantam numa música."
+      ],
+      "examples": [
+        "Eu sabia a melodia, mas vivia esquecendo a letra.",
+        "Ela escreve letras no ônibus voltando pra casa."
+      ]
+    },
+    {
+      "word": "chorus",
+      "translations": [
+        "refrão"
+      ],
+      "senses": [
+        "Parte da música que se repete depois das estrofes."
+      ],
+      "examples": [
+        "O público cantou junto no refrão.",
+        "A gente só lembrava do refrão."
+      ]
+    },
+    {
+      "word": "duet",
+      "translations": [
+        "dueto"
+      ],
+      "senses": [
+        "Peça musical pra duas pessoas cantarem ou tocarem."
+      ],
+      "examples": [
+        "Meu irmão e eu cantamos um dueto no show.",
+        "O dueto de piano ficou melhor num ritmo mais lento."
+      ]
+    },
+    {
+      "word": "opening act",
+      "translations": [
+        "atração de abertura",
+        "show de abertura"
+      ],
+      "senses": [
+        "Artista ou grupo que se apresenta antes da atração principal."
+      ],
+      "examples": [
+        "Gostei mais da atração de abertura do que da banda principal.",
+        "Chegamos tarde demais pro show de abertura."
+      ]
+    },
+    {
+      "word": "standing ovation",
+      "translations": [
+        "aplausos de pé",
+        "ovação de pé"
+      ],
+      "senses": [
+        "Demonstração de aprovação em que o público se levanta e bate palmas."
+      ],
+      "examples": [
+        "O elenco foi aplaudido de pé na noite de estreia.",
+        "Até a vovó se levantou pra aplaudir."
+      ]
+    },
+    {
+      "word": "go on stage",
+      "translations": [
+        "subir ao palco",
+        "entrar no palco"
+      ],
+      "senses": [
+        "Ir pra frente do público pra começar a se apresentar."
+      ],
+      "examples": [
+        "A gente sobe ao palco logo depois do intervalo.",
+        "Fico nervoso bem antes de entrar no palco."
+      ]
+    },
+    {
+      "word": "play by ear",
+      "translations": [
+        "tocar de ouvido"
+      ],
+      "senses": [
+        "Tocar uma música com base no que você ouve, sem ler a partitura."
+      ],
+      "examples": [
+        "O vovô consegue tocar piano de ouvido.",
+        "Tive que tocar de ouvido porque perdi a partitura."
+      ]
+    },
+    {
+      "word": "hardback",
+      "translations": [
+        "livro de capa dura",
+        "edição de capa dura"
+      ],
+      "senses": [
+        "Livro com uma capa rígida que não dobra facilmente."
+      ],
+      "examples": [
+        "Comprei a edição de capa dura de presente pra minha mãe.",
+        "Este livro de capa dura não cabe na prateleira."
+      ]
+    },
+    {
+      "word": "e-book",
+      "translations": [
+        "livro digital",
+        "e-book"
+      ],
+      "senses": [
+        "Livro em formato digital que você lê numa tela."
+      ],
+      "examples": [
+        "Num livro digital, consigo aumentar o tamanho do texto.",
+        "A biblioteca empresta livros digitais e exemplares impressos."
+      ]
+    },
+    {
+      "word": "short story",
+      "translations": [
+        "conto"
+      ],
+      "senses": [
+        "História de ficção bem mais curta que um romance."
+      ],
+      "examples": [
+        "Li um conto enquanto esperava o ônibus.",
+        "O primeiro conto dela saiu numa revista literária."
+      ]
+    },
+    {
+      "word": "narrator",
+      "translations": [
+        "narrador"
+      ],
+      "senses": [
+        "Pessoa ou voz que conta a história num livro, filme ou programa."
+      ],
+      "examples": [
+        "O narrador é uma criança que entende errado o que os adultos querem dizer.",
+        "O narrador só fala no começo do filme."
+      ]
+    },
+    {
+      "word": "reread",
+      "translations": [
+        "reler"
+      ],
+      "senses": [
+        "Ler de novo algo que você já leu."
+      ],
+      "examples": [
+        "Costumo reler aquele romance no inverno.",
+        "Talvez você queira reler a última página."
+      ]
+    },
+    {
+      "word": "biography",
+      "translations": [
+        "biografia"
+      ],
+      "senses": [
+        "História da vida de uma pessoa escrita por outra."
+      ],
+      "examples": [
+        "A biografia que ele escreveu sobre o cantor ganhou um prêmio.",
+        "Comprei uma biografia do ator que interpretou Hamlet."
+      ]
+    },
+    {
+      "word": "memoir",
+      "translations": [
+        "livro de memórias",
+        "memórias"
+      ],
+      "senses": [
+        "Livro em que alguém conta as próprias experiências."
+      ],
+      "examples": [
+        "No livro de memórias, ela conta como foi crescer num apartamento em cima de um teatro.",
+        "Terminei o livro de memórias numa noite."
+      ]
+    },
+    {
+      "word": "poetry",
+      "translations": [
+        "poesia",
+        "poemas"
+      ],
+      "senses": [
+        "Tipo de escrita que usa sons, ritmo e palavras escolhidas com cuidado pra expressar ideias ou sentimentos."
+      ],
+      "examples": [
+        "Fomos a uma leitura de poesia na livraria.",
+        "Ela começou a escrever poesia durante o isolamento."
+      ]
+    },
+    {
+      "word": "poem",
+      "translations": [
+        "poema"
+      ],
+      "senses": [
+        "Texto escrito em versos, muitas vezes com um ritmo definido."
+      ],
+      "examples": [
+        "Ele leu um poema no fim da apresentação.",
+        "Você consegue recitar o poema inteiro de cor?"
+      ]
+    },
+    {
+      "word": "detective story",
+      "translations": [
+        "história policial",
+        "conto policial"
+      ],
+      "senses": [
+        "História em que alguém tenta descobrir quem cometeu um crime."
+      ],
+      "examples": [
+        "Sempre dou um palpite errado nas histórias policiais.",
+        "A história policial começa com o sumiço de um quadro."
+      ]
+    },
+    {
+      "word": "bestseller",
+      "translations": [
+        "livro campeão de vendas",
+        "best-seller"
+      ],
+      "senses": [
+        "Livro que vende muito mais exemplares que a maioria dos outros."
+      ],
+      "examples": [
+        "O livro de estreia dela virou um best-seller em menos de um mês.",
+        "A livraria tem uma prateleira inteira pros mais vendidos."
+      ]
+    },
+    {
+      "word": "blurb",
+      "translations": [
+        "sinopse",
+        "texto de apresentação"
+      ],
+      "senses": [
+        "Descrição curta na capa ou na página de venda de um livro, feita pra despertar o interesse de quem lê."
+      ],
+      "examples": [
+        "Pela sinopse, parecia uma comédia.",
+        "Comprei sem nem ler a sinopse."
+      ]
+    },
+    {
+      "word": "publisher",
+      "translations": [
+        "editora",
+        "editor"
+      ],
+      "senses": [
+        "Pessoa ou empresa que publica livros pra venda ou leitura."
+      ],
+      "examples": [
+        "A editora lançou uma edição com letras maiores.",
+        "Ela autografou exemplares no lançamento do livro pela editora."
+      ]
+    },
+    {
+      "word": "bookshop",
+      "translations": [
+        "livraria"
+      ],
+      "senses": [
+        "Loja que vende livros."
+      ],
+      "examples": [
+        "Tem um sebo atrás do teatro.",
+        "Passamos uma hora na livraria depois do almoço."
+      ]
+    },
+    {
+      "word": "bookmark a page",
+      "translations": [
+        "marcar uma página"
+      ],
+      "senses": [
+        "Marcar uma página pra poder encontrar de novo com facilidade."
+      ],
+      "examples": [
+        "Você pode marcar a página tocando no canto.",
+        "Às vezes marco uma página pra compartilhar uma frase de que gostei."
+      ]
+    },
+    {
+      "word": "library card",
+      "translations": [
+        "carteirinha da biblioteca"
+      ],
+      "senses": [
+        "Cartão que identifica quem pode pegar itens emprestados na biblioteca."
+      ],
+      "examples": [
+        "Posso renovar minha carteirinha da biblioteca pela internet?",
+        "Usei minha carteirinha pra pegar um audiolivro emprestado."
+      ]
+    },
+    {
+      "word": "book club",
+      "translations": [
+        "clube do livro",
+        "clube de leitura"
+      ],
+      "senses": [
+        "Grupo que se reúne pra conversar sobre livros que os membros leram."
+      ],
+      "examples": [
+        "Nosso clube do livro se reúne na primeira terça-feira do mês.",
+        "Entrei num clube do livro pra diversificar minhas leituras."
+      ]
+    },
+    {
+      "word": "page-turner",
+      "translations": [
+        "livro que prende a atenção",
+        "leitura envolvente"
+      ],
+      "senses": [
+        "Livro que dá vontade de continuar lendo pra saber o que acontece."
+      ],
+      "examples": [
+        "Parecia chato, mas era daqueles livros que você não consegue largar.",
+        "Eu queria um livro que me prendesse durante a longa viagem de trem."
+      ]
+    },
+    {
+      "word": "gripping",
+      "translations": [
+        "envolvente",
+        "que prende a atenção"
+      ],
+      "senses": [
+        "Tão interessante ou empolgante que prende toda a sua atenção."
+      ],
+      "examples": [
+        "É um romance envolvente sobre duas irmãs desaparecidas.",
+        "A primeira cena foi a que mais me prendeu."
+      ]
+    },
+    {
+      "word": "pastime",
+      "translations": [
+        "passatempo"
+      ],
+      "senses": [
+        "Algo que você gosta de fazer no tempo livre."
+      ],
+      "examples": [
+        "Fazer palavras cruzadas é meu passatempo favorito em viagens longas de trem.",
+        "Pintar virou um passatempo frequente depois que me aposentei."
+      ]
+    },
+    {
+      "word": "jigsaw",
+      "translations": [
+        "quebra-cabeça de peças",
+        "quebra-cabeça"
+      ],
+      "senses": [
+        "Jogo em que peças pequenas se encaixam pra formar uma imagem."
+      ],
+      "examples": [
+        "Montamos o quebra-cabeça quase todo, mas faltava uma peça.",
+        "Um quebra-cabeça de mil peças ocupava a mesa da cozinha."
+      ]
+    },
+    {
+      "word": "crossword",
+      "translations": [
+        "palavras cruzadas"
+      ],
+      "senses": [
+        "Jogo em que cada resposta a uma pista encaixa numa linha ou coluna de quadradinhos."
+      ],
+      "examples": [
+        "Faço as palavras cruzadas enquanto tomo café de manhã.",
+        "Tem três pistas que não consigo resolver nestas palavras cruzadas."
+      ]
+    },
+    {
+      "word": "quiz",
+      "translations": [
+        "jogo de perguntas e respostas",
+        "quiz"
+      ],
+      "senses": [
+        "Jogo em que as pessoas respondem a perguntas, muitas vezes pra ganhar pontos."
+      ],
+      "examples": [
+        "O quiz do bar começa às oito às quartas.",
+        "Nossa equipe ganhou o quiz de música por um ponto."
+      ]
+    },
+    {
+      "word": "sketch",
+      "translations": [
+        "esboçar",
+        "fazer um rascunho"
+      ],
+      "senses": [
+        "Desenhar algo rapidamente sem mostrar todos os detalhes."
+      ],
+      "examples": [
+        "Sentamos à beira do rio pra fazer esboços dos barcos.",
+        "Desenhei o cantor rapidinho no verso do ingresso."
+      ]
+    },
+    {
+      "word": "watercolour",
+      "translations": [
+        "aquarela"
+      ],
+      "senses": [
+        "Tinta misturada com água ou pintura feita com essa tinta."
+      ],
+      "examples": [
+        "Ela faz aula de aquarela aos sábados.",
+        "Pendurei uma aquarela pequena acima do piano."
+      ]
+    },
+    {
+      "word": "knitting",
+      "translations": [
+        "tricô"
+      ],
+      "senses": [
+        "Técnica de fazer roupas ou outras coisas com fios e agulhas compridas."
+      ],
+      "examples": [
+        "Levei meu tricô pro clube do livro.",
+        "Fazer tricô me ajuda a relaxar enquanto ouço música."
+      ]
+    },
+    {
+      "word": "crochet",
+      "translations": [
+        "crochê"
+      ],
+      "senses": [
+        "Técnica de fazer tecidos ou formas puxando o fio por laços com uma agulha de gancho."
+      ],
+      "examples": [
+        "Minha tia me ensinou a fazer crochê nas férias.",
+        "Montamos um grupo de crochê na biblioteca."
+      ]
+    },
+    {
+      "word": "pottery",
+      "translations": [
+        "cerâmica",
+        "produção de peças de cerâmica"
+      ],
+      "senses": [
+        "Atividade de fazer tigelas, xícaras e outros objetos com argila.",
+        "Vasos e outros objetos feitos de argila e endurecidos com calor."
+      ],
+      "examples": [
+        "Vamos experimentar fazer cerâmica hoje à noite no centro comunitário.",
+        "O museu expõe peças de cerâmica da região."
+      ]
+    },
+    {
+      "word": "scrapbook",
+      "translations": [
+        "álbum de recortes",
+        "álbum de lembranças"
+      ],
+      "senses": [
+        "Álbum em que você guarda fotos, ingressos ou outras coisas que coleciona."
+      ],
+      "examples": [
+        "Colei os ingressos do show no álbum de lembranças.",
+        "O álbum de recortes dela está cheio de cartões-postais e fotos antigas."
+      ]
+    },
+    {
+      "word": "photography",
+      "translations": [
+        "fotografia"
+      ],
+      "senses": [
+        "Atividade ou arte de tirar fotos."
+      ],
+      "examples": [
+        "Comecei a me interessar por fotografia numa viagem ao País de Gales.",
+        "O grupo de fotografia dele se reúne no parque aos domingos."
+      ]
+    },
+    {
+      "word": "model kit",
+      "translations": [
+        "kit de montagem de miniatura",
+        "kit de modelismo"
+      ],
+      "senses": [
+        "Conjunto de peças pra montar uma cópia pequena de algo."
+      ],
+      "examples": [
+        "O kit de montagem veio com tintas e um pincel.",
+        "Passei o domingo montando uma miniatura com minha sobrinha."
+      ]
+    },
+    {
+      "word": "paint by numbers",
+      "translations": [
+        "pintar por números"
+      ],
+      "senses": [
+        "Preencher as áreas numeradas de uma figura com as cores correspondentes."
+      ],
+      "examples": [
+        "Aprendemos a pintar por números durante umas férias chuvosas.",
+        "Pinto por números quando preciso de uma noite tranquila."
+      ]
+    },
+    {
+      "word": "improvise",
+      "translations": [
+        "improvisar"
+      ],
+      "senses": [
+        "Inventar música, falas ou ações na hora da apresentação."
+      ],
+      "examples": [
+        "O guitarrista improvisou por quase cinco minutos.",
+        "Tivemos que improvisar quando Tom esqueceu as falas dele."
+      ]
+    },
+    {
+      "word": "read aloud",
+      "translations": [
+        "ler em voz alta"
+      ],
+      "senses": [
+        "Ler um texto dizendo as palavras de um jeito que alguém possa ouvir."
+      ],
+      "examples": [
+        "A gente se reveza na leitura em voz alta no clube do livro.",
+        "Os poemas soam melhor quando você lê em voz alta."
+      ]
+    },
+    {
+      "word": "dress up",
+      "translations": [
+        "se fantasiar",
+        "se arrumar"
+      ],
+      "senses": [
+        "Vestir uma fantasia ou colocar uma roupa elegante pra uma ocasião especial."
+      ],
+      "examples": [
+        "Os fãs costumam se fantasiar de personagens do filme.",
+        "As pessoas se arrumam pra noite de estreia naquele teatro?"
+      ]
+    },
+    {
+      "word": "put on a show",
+      "translations": [
+        "montar um espetáculo",
+        "fazer uma apresentação"
+      ],
+      "senses": [
+        "Organizar e fazer uma apresentação pro público."
+      ],
+      "examples": [
+        "Nosso grupo de teatro vai montar um espetáculo em junho.",
+        "Decidimos fazer uma apresentação no salão comunitário do vilarejo."
+      ]
+    },
+    {
+      "word": "get hooked on",
+      "translations": [
+        "se viciar em",
+        "se apaixonar por"
+      ],
+      "senses": [
+        "Começar a gostar tanto de algo que você continua fazendo aquilo."
+      ],
+      "examples": [
+        "É fácil viciar naquela série.",
+        "Como você pegou gosto por palavras cruzadas?"
+      ]
+    }
+  ]
+}

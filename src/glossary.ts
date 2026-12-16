@@ -63,6 +63,16 @@ const TERMS: Record<Language, GlossaryTerm[]> = {
     { id: "verb", name: "Verb", hint: "Drückt eine Handlung oder einen Zustand aus. Beispiele: go, read, be.", pattern: "Verb(?:s|es|en)?" },
     { id: "numeral", name: "Zahlwort", hint: "Gibt eine Anzahl oder Reihenfolge an. Beispiele: one, two, first.", pattern: "(?:Zahlwort(?:s|es|e|en)?|Zahlwörter[n]?|Numerale(?:s)?|Numeral(?:ien|ia))" },
   ],
+  pt: [
+    { id: "noun", name: "substantivo", hint: "Dá nome a pessoas, coisas ou ideias. Ex.: book, friend, water.", pattern: "substantivos?" },
+    { id: "adjective", name: "adjetivo", hint: "Descreve como alguém ou algo é. Ex.: big, happy, red.", pattern: "adjetiv[oa]s?" },
+    { id: "adverb", name: "advérbio", hint: "Indica como, quando ou onde. Ex.: quickly, often, here.", pattern: "advérbios?" },
+    { id: "pronoun", name: "pronome", hint: "Pode substituir um substantivo. Ex.: I, you, he, it, them.", pattern: "pronomes?" },
+    { id: "preposition", name: "preposição", hint: "Liga palavras e pode indicar lugar ou tempo. Ex.: in, on, at, to.", pattern: "preposiç(?:ão|ões)" },
+    { id: "article", name: "artigo", hint: "Acompanha um substantivo. Em inglês: a, an, the.", pattern: "artigos?" },
+    { id: "verb", name: "verbo", hint: "Indica uma ação ou um estado. Ex.: go, read, be.", pattern: "verbos?" },
+    { id: "numeral", name: "numeral", hint: "Indica quantidade ou ordem. Ex.: one, two, first.", pattern: "numera(?:l|is)" },
+  ],
 };
 
 export interface GlossaryMatch {
@@ -77,7 +87,7 @@ function termPattern(language: Language): RegExp {
   return new RegExp(`(?<![${letter}])(?:${terms})(?![${letter}-])`, "giu");
 }
 
-const PATTERNS = { ru: termPattern("ru"), es: termPattern("es"), fr: termPattern("fr"), de: termPattern("de") };
+const PATTERNS = { ru: termPattern("ru"), es: termPattern("es"), fr: termPattern("fr"), de: termPattern("de"), pt: termPattern("pt") };
 
 /** Parts-of-speech names in text order, excluding terms followed by a hyphenated suffix. */
 export function findTerms(text: string, language: Language = "ru"): GlossaryMatch[] {

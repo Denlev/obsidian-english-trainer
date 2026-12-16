@@ -2,6 +2,7 @@ import { en } from "./en.ts";
 import { de } from "./de.ts";
 import { es } from "./es.ts";
 import { fr } from "./fr.ts";
+import { pt } from "./pt.ts";
 import { ru } from "./ru.ts";
 import type { Language } from "./language.ts";
 import type { Catalog, MessageArgs, MessageKey, PluralKey, PluralMessage } from "./types.ts";
@@ -9,7 +10,7 @@ import type { Catalog, MessageArgs, MessageKey, PluralKey, PluralMessage } from 
 export { LANGUAGES, isLanguage, type Language } from "./language.ts";
 export type { LabelKey, MessageKey } from "./types.ts";
 
-const bundled: Record<Language, Catalog> = { ru, es, fr, de };
+const bundled: Record<Language, Catalog> = { ru, es, fr, de, pt };
 export type CatalogLoader = (language: Language) => Catalog | Promise<Catalog>;
 const loadBundled: CatalogLoader = (language) => bundled[language];
 
@@ -35,6 +36,7 @@ function parameters(message: string): string {
 
 export class I18n {
   readonly language: Language;
+  private readonly locale: string;
   private readonly catalog: Catalog;
   private readonly pluralRules: Intl.PluralRules;
   private readonly englishPluralRules = new Intl.PluralRules("en");
@@ -45,10 +47,11 @@ export class I18n {
 
   constructor(language: Language = "ru", catalog: Catalog = bundled[language]) {
     this.language = language;
+    this.locale = language === "pt" ? "pt-BR" : language;
     this.catalog = catalog;
-    this.pluralRules = new Intl.PluralRules(language);
-    this.listFormatter = new Intl.ListFormat(language, { type: "conjunction" });
-    this.collator = new Intl.Collator(language);
+    this.pluralRules = new Intl.PluralRules(this.locale);
+    this.listFormatter = new Intl.ListFormat(this.locale, { type: "conjunction" });
+    this.collator = new Intl.Collator(this.locale);
   }
 
   t<K extends MessageKey>(key: K, ...args: MessageArgs<K>): string {
@@ -75,7 +78,7 @@ export class I18n {
     const key = JSON.stringify(options);
     let formatter = this.numbers.get(key);
     if (!formatter) {
-      formatter = new Intl.NumberFormat(this.language, options);
+      formatter = new Intl.NumberFormat(this.locale, options);
       this.numbers.set(key, formatter);
     }
     return formatter.format(value);
@@ -85,7 +88,7 @@ export class I18n {
     const key = JSON.stringify(options);
     let formatter = this.dates.get(key);
     if (!formatter) {
-      formatter = new Intl.DateTimeFormat(this.language, options);
+      formatter = new Intl.DateTimeFormat(this.locale, options);
       this.dates.set(key, formatter);
     }
     return formatter.format(value);

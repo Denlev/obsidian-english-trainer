@@ -35,6 +35,7 @@ export class Shell {
   private badge: HTMLElement;
   private historyFilter: HistoryFilter = "all";
   private current: View | null = null;
+  private pausedTraining: TrainView | null = null;
   private onPage: (page: ShellPage) => void;
   private unsubscribe: () => void;
   private focusLanguage = false;
@@ -81,6 +82,8 @@ export class Shell {
   }
 
   refreshLanguage(): void {
+    this.pausedTraining?.destroy();
+    this.pausedTraining = null;
     const active = document.activeElement;
     this.focusLanguage = !!active && this.root.contains(active)
       && !!active.closest(".ew-language-button, .ew-sheet");
@@ -102,14 +105,23 @@ export class Shell {
       this.current = null;
     }
     this.page = page;
-    this.current?.destroy();
+    if (page === "grammar" && intent.fromTraining && this.current instanceof TrainView) {
+      this.pausedTraining = this.current;
+    } else {
+      this.current?.destroy();
+    }
+    const resume = page === "train" && Object.keys(intent).length === 0 ? this.pausedTraining : null;
+    if (page === "train") {
+      if (!resume) this.pausedTraining?.destroy();
+      this.pausedTraining = null;
+    }
     this.host.replaceChildren();
     for (const [p, b] of this.tabs) {
       b.classList.toggle("is-active", p === page);
       b.setAttribute("aria-selected", String(p === page));
     }
     this.current =
-      page === "learn"
+      resume ?? (page === "learn"
         ? new LearnView(this.ctx, intent)
         : page === "grammar"
           ? new GrammarView(this.ctx, intent)
@@ -121,8 +133,9 @@ export class Shell {
                 ? new WordsView(this.ctx)
                 : page === "materials"
                   ? new MaterialsView(this.ctx, intent)
-                  : new HomeView(this.ctx, this.focusLanguage);
+                  : new HomeView(this.ctx, this.focusLanguage));
     this.current.mount(this.host);
+    resume?.root.focus({ preventScroll: true });
     this.root.parentElement?.scrollTo?.({ top: 0 });
     this.onPage(page);
     void this.updateBadge();
@@ -139,6 +152,8 @@ export class Shell {
   destroy(): void {
     this.current?.destroy();
     this.current = null;
+    this.pausedTraining?.destroy();
+    this.pausedTraining = null;
     this.unsubscribe();
   }
 }

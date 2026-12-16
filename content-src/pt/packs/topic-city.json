@@ -1,0 +1,1381 @@
+{
+  "pack": "topic-city",
+  "lang": "pt",
+  "title": "Cidade e transporte",
+  "description": "Ruas, bairros, transporte público, direção e estacionamento",
+  "words": [
+    {
+      "word": "pavement",
+      "translations": [
+        "calçada"
+      ],
+      "senses": [
+        "Caminho com piso firme ao lado da rua por onde as pessoas andam."
+      ],
+      "examples": [
+        "A calçada é estreita demais para duas pessoas passarem.",
+        "Uma van de entregas estava estacionada atravessada na calçada."
+      ]
+    },
+    {
+      "word": "pedestrian",
+      "translations": [
+        "pedestre"
+      ],
+      "senses": [
+        "Pessoa que se desloca a pé, especialmente em locais com trânsito."
+      ],
+      "examples": [
+        "Os ciclistas devem dar preferência aos pedestres neste caminho.",
+        "O farol ficou vermelho enquanto o último pedestre atravessava."
+      ]
+    },
+    {
+      "word": "crossing",
+      "translations": [
+        "faixa de pedestres"
+      ],
+      "senses": [
+        "Local sinalizado onde as pessoas podem atravessar a rua com segurança."
+      ],
+      "examples": [
+        "Tem uma faixa de pedestres logo depois da padaria.",
+        "A faixa em frente à escola tem luzes piscantes."
+      ]
+    },
+    {
+      "word": "junction",
+      "translations": [
+        "cruzamento",
+        "entroncamento"
+      ],
+      "senses": [
+        "Lugar onde duas ou mais vias se cruzam ou se encontram."
+      ],
+      "examples": [
+        "Vire à esquerda no próximo cruzamento.",
+        "Sempre se forma uma fila de carros naquele cruzamento na hora da saída da escola."
+      ]
+    },
+    {
+      "word": "roundabout",
+      "translations": [
+        "rotatória"
+      ],
+      "senses": [
+        "Cruzamento em que os veículos contornam uma ilha central antes de seguir para a saída desejada."
+      ],
+      "examples": [
+        "Pegue a segunda saída na rotatória.",
+        "Demos duas voltas na rotatória procurando o supermercado."
+      ]
+    },
+    {
+      "word": "traffic lights",
+      "translations": [
+        "semáforo",
+        "farol",
+        "sinal"
+      ],
+      "senses": [
+        "Luzes vermelha, amarela e verde que indicam quando parar ou seguir no trânsito."
+      ],
+      "examples": [
+        "Vire à direita logo antes do semáforo.",
+        "O semáforo perto da ponte está com defeito."
+      ]
+    },
+    {
+      "word": "kerb",
+      "translations": [
+        "meio-fio",
+        "guia"
+      ],
+      "senses": [
+        "Borda elevada, geralmente de pedra ou concreto, entre a calçada e a rua."
+      ],
+      "examples": [
+        "Raspei uma roda no meio-fio.",
+        "O ônibus parou bem junto ao meio-fio."
+      ]
+    },
+    {
+      "word": "cycle lane",
+      "translations": [
+        "ciclofaixa",
+        "faixa para bicicletas"
+      ],
+      "senses": [
+        "Parte da rua sinalizada para a circulação de bicicletas."
+      ],
+      "examples": [
+        "A ciclofaixa acaba logo antes da ponte.",
+        "Dois táxis estavam bloqueando a ciclofaixa hoje de manhã."
+      ]
+    },
+    {
+      "word": "one-way street",
+      "translations": [
+        "rua de mão única"
+      ],
+      "senses": [
+        "Rua onde os veículos só podem circular em um sentido."
+      ],
+      "examples": [
+        "Você não pode virar à esquerda para entrar naquela rua de mão única.",
+        "Moramos em uma rua tranquila de mão única."
+      ]
+    },
+    {
+      "word": "side street",
+      "translations": [
+        "rua lateral",
+        "rua secundária"
+      ],
+      "senses": [
+        "Rua pequena que sai de outra maior e mais movimentada."
+      ],
+      "examples": [
+        "O café fica escondido numa rua lateral.",
+        "Achamos uma vaga na próxima rua lateral."
+      ]
+    },
+    {
+      "word": "alley",
+      "translations": [
+        "beco",
+        "viela"
+      ],
+      "senses": [
+        "Passagem estreita entre prédios ou atrás deles."
+      ],
+      "examples": [
+        "Uma viela estreita leva aos fundos dos apartamentos.",
+        "As lixeiras ficam no beco atrás da padaria."
+      ]
+    },
+    {
+      "word": "avenue",
+      "translations": [
+        "avenida",
+        "alameda"
+      ],
+      "senses": [
+        "Rua ou caminho largo, às vezes com árvores dos dois lados."
+      ],
+      "examples": [
+        "A avenida é cheia de cafés e lojinhas dos dois lados.",
+        "Descemos a avenida a pé em direção ao rio."
+      ]
+    },
+    {
+      "word": "high street",
+      "translations": [
+        "rua principal do comércio"
+      ],
+      "senses": [
+        "Rua onde se concentra o comércio de uma cidade ou bairro no Reino Unido."
+      ],
+      "examples": [
+        "O último banco da rua principal do comércio fechou em maio.",
+        "Abriu uma livraria nova na rua principal do comércio."
+      ]
+    },
+    {
+      "word": "suburb",
+      "translations": [
+        "subúrbio",
+        "bairro afastado"
+      ],
+      "senses": [
+        "Área residencial nos arredores ou perto dos limites de uma cidade."
+      ],
+      "examples": [
+        "Eles se mudaram para um bairro afastado com uma linha direta de trem.",
+        "Os ônibus passam com menos frequência nos bairros mais distantes."
+      ]
+    },
+    {
+      "word": "outskirts",
+      "translations": [
+        "arredores",
+        "periferia"
+      ],
+      "senses": [
+        "Áreas da cidade mais distantes do centro."
+      ],
+      "examples": [
+        "O novo hospital fica nos arredores da cidade.",
+        "Deixamos o carro nos arredores e pegamos um ônibus."
+      ]
+    },
+    {
+      "word": "city centre",
+      "translations": [
+        "centro da cidade"
+      ],
+      "senses": [
+        "Região principal de uma cidade, onde se concentram muitas lojas e empresas."
+      ],
+      "examples": [
+        "É mais rápido ir de bicicleta até o centro da cidade.",
+        "Eles têm um apartamento pequeno no centro da cidade."
+      ]
+    },
+    {
+      "word": "residential",
+      "translations": [
+        "residencial"
+      ],
+      "senses": [
+        "Ocupado principalmente por moradias, como uma rua ou um bairro."
+      ],
+      "examples": [
+        "Os fundos da escola dão para uma rua residencial tranquila.",
+        "Caminhões não podem circular nessa área residencial à noite."
+      ]
+    },
+    {
+      "word": "housing estate",
+      "translations": [
+        "conjunto habitacional",
+        "conjunto residencial"
+      ],
+      "senses": [
+        "Grupo de moradias construídas juntas como parte de um mesmo projeto."
+      ],
+      "examples": [
+        "Ela cresceu em um conjunto habitacional perto do cais.",
+        "Agora o ônibus passa pelo novo conjunto residencial."
+      ]
+    },
+    {
+      "word": "block of flats",
+      "translations": [
+        "prédio de apartamentos"
+      ],
+      "senses": [
+        "Edifício dividido em moradias separadas, muitas vezes em vários andares."
+      ],
+      "examples": [
+        "Nosso prédio tem um bicicletário no térreo.",
+        "Construíram um prédio de apartamentos ao lado da estação."
+      ]
+    },
+    {
+      "word": "town hall",
+      "translations": [
+        "prefeitura",
+        "sede da prefeitura"
+      ],
+      "senses": [
+        "Prédio onde trabalham as autoridades municipais ou onde acontecem reuniões públicas da cidade."
+      ],
+      "examples": [
+        "A feira acontece em frente à prefeitura.",
+        "Fui à prefeitura resolver uma questão com a minha autorização para estacionar."
+      ]
+    },
+    {
+      "word": "square",
+      "translations": [
+        "praça"
+      ],
+      "senses": [
+        "Espaço aberto em uma cidade, cercado de prédios."
+      ],
+      "examples": [
+        "Me encontre perto do relógio na praça principal.",
+        "A praça fica cheia de barracas de comida todo sábado."
+      ]
+    },
+    {
+      "word": "fountain",
+      "translations": [
+        "fonte",
+        "chafariz"
+      ],
+      "senses": [
+        "Estrutura que lança água para o alto como enfeite."
+      ],
+      "examples": [
+        "O chafariz é ligado ao meio-dia todos os dias.",
+        "Sentamos em um banco ao lado da fonte."
+      ]
+    },
+    {
+      "word": "underpass",
+      "translations": [
+        "passagem subterrânea",
+        "passagem inferior"
+      ],
+      "senses": [
+        "Caminho ou via que passa por baixo de outra via ou de uma linha de trem."
+      ],
+      "examples": [
+        "Use a passagem subterrânea para chegar à entrada do parque.",
+        "A passagem subterrânea alaga depois de chuvas fortes."
+      ]
+    },
+    {
+      "word": "footbridge",
+      "translations": [
+        "passarela",
+        "ponte para pedestres"
+      ],
+      "senses": [
+        "Ponte feita para quem está a pé."
+      ],
+      "examples": [
+        "A passarela leva direto à plataforma dois.",
+        "Tem uma passarela de madeira sobre o canal."
+      ]
+    },
+    {
+      "word": "streetlight",
+      "translations": [
+        "poste de luz",
+        "luminária pública"
+      ],
+      "senses": [
+        "Lâmpada, geralmente em um poste alto, que ilumina uma rua."
+      ],
+      "examples": [
+        "A luz do poste em frente ao nosso apartamento está piscando.",
+        "Alguém amarrou um balão no poste de luz."
+      ]
+    },
+    {
+      "word": "motorway",
+      "translations": [
+        "autoestrada",
+        "rodovia expressa"
+      ],
+      "senses": [
+        "Rodovia larga feita para o trânsito rápido entre cidades."
+      ],
+      "examples": [
+        "Saímos da autoestrada na saída oito.",
+        "A neblina deixou a viagem pela rodovia mais lenta e cansativa."
+      ]
+    },
+    {
+      "word": "ring road",
+      "translations": [
+        "anel viário",
+        "rodovia de contorno"
+      ],
+      "senses": [
+        "Via que dá a volta em uma cidade."
+      ],
+      "examples": [
+        "Pegue o anel viário para evitar o centro da cidade.",
+        "O trânsito no anel viário fica pesado perto do centro comercial."
+      ]
+    },
+    {
+      "word": "bypass",
+      "translations": [
+        "via de contorno",
+        "desvio rodoviário"
+      ],
+      "senses": [
+        "Via que permite contornar uma cidade ou área movimentada."
+      ],
+      "examples": [
+        "A nova via de contorno tira os caminhões de dentro do vilarejo.",
+        "Depois da ponte, siga as placas para a via de contorno."
+      ]
+    },
+    {
+      "word": "dual carriageway",
+      "translations": [
+        "via de pista dupla",
+        "rodovia duplicada"
+      ],
+      "senses": [
+        "Via com uma barreira ou faixa separando os veículos que trafegam em sentidos opostos."
+      ],
+      "examples": [
+        "A pista dupla termina logo antes da rotatória.",
+        "Passei direto pela entrada da rodovia de pista dupla."
+      ]
+    },
+    {
+      "word": "lay-by",
+      "translations": [
+        "recuo para parada",
+        "área de parada"
+      ],
+      "senses": [
+        "Área pequena na lateral da estrada onde é possível parar o veículo com segurança."
+      ],
+      "examples": [
+        "Paramos num recuo à beira da estrada para conferir o mapa.",
+        "Tem uma área de parada logo depois da curva."
+      ]
+    },
+    {
+      "word": "bus stop",
+      "translations": [
+        "ponto de ônibus",
+        "parada de ônibus"
+      ],
+      "senses": [
+        "Local sinalizado onde o ônibus para para embarque e desembarque."
+      ],
+      "examples": [
+        "Me espere no ponto de ônibus em frente à biblioteca.",
+        "Mudaram o ponto de ônibus para mais abaixo na ladeira."
+      ]
+    },
+    {
+      "word": "bus lane",
+      "translations": [
+        "faixa de ônibus",
+        "faixa exclusiva de ônibus"
+      ],
+      "senses": [
+        "Parte da via reservada aos ônibus e, em alguns casos, a outros veículos autorizados."
+      ],
+      "examples": [
+        "A faixa fica reservada para ônibus até as sete.",
+        "Vimos um táxi ficar preso na faixa de ônibus."
+      ]
+    },
+    {
+      "word": "bus shelter",
+      "translations": [
+        "abrigo de ponto de ônibus"
+      ],
+      "senses": [
+        "Estrutura coberta do ponto de ônibus onde os passageiros podem esperar."
+      ],
+      "examples": [
+        "Quando começou a chover, nos esprememos debaixo da cobertura do ponto.",
+        "Alguém deixou um guarda-chuva no abrigo do ponto de ônibus."
+      ]
+    },
+    {
+      "word": "tram",
+      "translations": [
+        "bonde"
+      ],
+      "senses": [
+        "Veículo que transporta passageiros sobre trilhos, muitas vezes pelas ruas da cidade."
+      ],
+      "examples": [
+        "O bonde passa de dez em dez minutos pelo nosso prédio.",
+        "Dá para ir de bonde até o estádio de futebol?"
+      ]
+    },
+    {
+      "word": "underground",
+      "translations": [
+        "metrô"
+      ],
+      "senses": [
+        "Sistema de trens urbanos com boa parte dos trilhos sob as ruas."
+      ],
+      "examples": [
+        "Costumamos cruzar Londres de metrô.",
+        "O metrô ainda funciona depois da meia-noite?"
+      ]
+    },
+    {
+      "word": "commuter",
+      "translations": [
+        "passageiro habitual",
+        "pessoa que faz o trajeto casa-trabalho"
+      ],
+      "senses": [
+        "Pessoa que se desloca regularmente entre a casa e o trabalho, muitas vezes indo para uma cidade."
+      ],
+      "examples": [
+        "A plataforma ficou cheia de gente indo para o trabalho antes de o primeiro trem chegar.",
+        "No trajeto diário para o trabalho, ouço podcasts no trem."
+      ]
+    },
+    {
+      "word": "carriage",
+      "translations": [
+        "vagão de passageiros",
+        "vagão"
+      ],
+      "senses": [
+        "Cada uma das partes de um trem que têm assentos para passageiros."
+      ],
+      "examples": [
+        "O primeiro vagão estava cheio, então fomos mais para trás.",
+        "As bicicletas vão no vagão com a porta azul."
+      ]
+    },
+    {
+      "word": "terminus",
+      "translations": [
+        "ponto final",
+        "estação terminal"
+      ],
+      "senses": [
+        "Última estação ou parada de uma linha de ônibus ou trem."
+      ],
+      "examples": [
+        "O motorista me acordou no ponto final do bonde.",
+        "O aeroporto é a estação final da nova linha."
+      ]
+    },
+    {
+      "word": "bus pass",
+      "translations": [
+        "passe de ônibus",
+        "cartão de ônibus"
+      ],
+      "senses": [
+        "Cartão que permite andar de ônibus sem comprar uma passagem para cada viagem."
+      ],
+      "examples": [
+        "Ela guarda o passe de ônibus na capinha do celular.",
+        "Meu passe de ônibus funciona nas linhas noturnas?"
+      ]
+    },
+    {
+      "word": "season ticket",
+      "translations": [
+        "passe de transporte",
+        "passe por período"
+      ],
+      "senses": [
+        "Bilhete que dá direito a várias viagens durante um período determinado."
+      ],
+      "examples": [
+        "Comprei um passe para ir de trem ao trabalho.",
+        "Meu passe vence no fim de junho."
+      ]
+    },
+    {
+      "word": "rush hour",
+      "translations": [
+        "horário de pico",
+        "hora do rush"
+      ],
+      "senses": [
+        "Horário de maior movimento no trânsito, quando as pessoas vão para o trabalho ou voltam para casa."
+      ],
+      "examples": [
+        "No horário de pico, muitas vezes é mais rápido ir de bicicleta do que de carro.",
+        "O horário de pico da tarde começa mais cedo às sextas-feiras."
+      ]
+    },
+    {
+      "word": "off-peak",
+      "translations": [
+        "fora do horário de pico"
+      ],
+      "senses": [
+        "Que acontece ou é válido quando há menos passageiros."
+      ],
+      "examples": [
+        "Uma passagem fora do horário de pico custa cinco libras a menos.",
+        "Escolhemos um trem fora do horário de pico, com bastante lugar."
+      ]
+    },
+    {
+      "word": "congestion",
+      "translations": [
+        "congestionamento",
+        "trânsito pesado"
+      ],
+      "senses": [
+        "Situação em que o trânsito fica lento porque há veículos demais."
+      ],
+      "examples": [
+        "O trânsito na região da ponte fica pior às seis.",
+        "A nova linha de bonde deve aliviar o trânsito no centro."
+      ]
+    },
+    {
+      "word": "traffic jam",
+      "translations": [
+        "engarrafamento",
+        "congestionamento"
+      ],
+      "senses": [
+        "Fila longa de veículos que mal consegue andar."
+      ],
+      "examples": [
+        "Perdemos o começo por causa de um engarrafamento.",
+        "O engarrafamento ia até o túnel."
+      ]
+    },
+    {
+      "word": "roadworks",
+      "translations": [
+        "obras na pista",
+        "obras viárias"
+      ],
+      "senses": [
+        "Trabalhos de construção, reparo ou mudança em uma via."
+      ],
+      "examples": [
+        "Saia com dez minutos de antecedência por causa das obras perto da estação.",
+        "As obras na pista estão impedindo que os ônibus cheguem à nossa rua."
+      ]
+    },
+    {
+      "word": "diversion",
+      "translations": [
+        "desvio",
+        "rota alternativa"
+      ],
+      "senses": [
+        "Caminho temporário usado quando um trecho da via está fechado."
+      ],
+      "examples": [
+        "Siga as placas amarelas do desvio.",
+        "Nosso ônibus fez um desvio pela praça do mercado."
+      ]
+    },
+    {
+      "word": "road closure",
+      "translations": [
+        "interdição de via",
+        "bloqueio de rua"
+      ],
+      "senses": [
+        "Período em que uma via fica fechada ao trânsito."
+      ],
+      "examples": [
+        "O desfile levou ao fechamento de várias ruas no domingo.",
+        "A pista está fechada logo depois do posto."
+      ]
+    },
+    {
+      "word": "pothole",
+      "translations": [
+        "buraco na pista",
+        "buraco no asfalto"
+      ],
+      "senses": [
+        "Buraco que se forma quando a superfície de uma via se desgasta ou quebra."
+      ],
+      "examples": [
+        "Passei por cima de um buraco e ouvi um estrondo.",
+        "Apareceram vários buracos na pista depois que a neve derreteu."
+      ]
+    },
+    {
+      "word": "speed bump",
+      "translations": [
+        "lombada",
+        "quebra-molas"
+      ],
+      "senses": [
+        "Elevação que atravessa a pista para fazer os motoristas reduzirem a velocidade."
+      ],
+      "examples": [
+        "Diminua a velocidade na lombada perto da escola.",
+        "A van trepidou ao passar pela lombada."
+      ]
+    },
+    {
+      "word": "bus route",
+      "translations": [
+        "linha de ônibus",
+        "itinerário de ônibus"
+      ],
+      "senses": [
+        "Caminho que o ônibus percorre regularmente entre o primeiro e o último ponto."
+      ],
+      "examples": [
+        "Essa linha de ônibus liga o hospital à estação.",
+        "Estamos procurando um apartamento em uma rua por onde passe ônibus."
+      ]
+    },
+    {
+      "word": "windscreen",
+      "translations": [
+        "para-brisa"
+      ],
+      "senses": [
+        "Vidro grande que fica na frente do veículo."
+      ],
+      "examples": [
+        "Tirei o gelo do para-brisa antes de sair.",
+        "Uma pedra fez uma pequena rachadura no para-brisa."
+      ]
+    },
+    {
+      "word": "indicator",
+      "translations": [
+        "seta",
+        "pisca"
+      ],
+      "senses": [
+        "Luz que pisca para indicar para que lado o veículo vai virar."
+      ],
+      "examples": [
+        "A seta esquerda dele ainda estava piscando na rodovia.",
+        "Dê seta antes de mudar de faixa."
+      ]
+    },
+    {
+      "word": "headlight",
+      "translations": [
+        "farol"
+      ],
+      "senses": [
+        "Luz forte na frente do veículo que ilumina a pista."
+      ],
+      "examples": [
+        "Um dos meus faróis parou de funcionar.",
+        "Acenda os faróis antes de entrar no túnel."
+      ]
+    },
+    {
+      "word": "brake",
+      "translations": [
+        "frear",
+        "pisar no freio"
+      ],
+      "senses": [
+        "Usar os freios para reduzir a velocidade ou parar o veículo."
+      ],
+      "examples": [
+        "O ciclista freou com força para não bater na porta aberta.",
+        "Freie suavemente quando a pista estiver molhada."
+      ]
+    },
+    {
+      "word": "clutch",
+      "translations": [
+        "embreagem",
+        "pedal da embreagem"
+      ],
+      "senses": [
+        "Pedal que você pressiona para trocar de marcha em um carro manual."
+      ],
+      "examples": [
+        "Tire o pé da embreagem um pouco mais devagar.",
+        "Pise na embreagem antes de engatar a primeira marcha."
+      ]
+    },
+    {
+      "word": "accelerator",
+      "translations": [
+        "acelerador",
+        "pedal do acelerador"
+      ],
+      "senses": [
+        "Pedal que você pressiona para fazer o veículo ganhar velocidade."
+      ],
+      "examples": [
+        "Aliviei o pé no acelerador quando chegamos perto da curva.",
+        "O pé dela escorregou do acelerador."
+      ]
+    },
+    {
+      "word": "gear",
+      "translations": [
+        "marcha"
+      ],
+      "senses": [
+        "Cada uma das posições do câmbio que permitem ao veículo rodar a diferentes velocidades."
+      ],
+      "examples": [
+        "Reduza para a segunda nessa ladeira íngreme.",
+        "Nunca consigo acertar a marcha nessa van."
+      ]
+    },
+    {
+      "word": "steering wheel",
+      "translations": [
+        "volante"
+      ],
+      "senses": [
+        "Peça circular que o motorista gira para mudar a direção do veículo."
+      ],
+      "examples": [
+        "Mantenha as duas mãos no volante.",
+        "Parece que o volante está com folga quando viro à esquerda."
+      ]
+    },
+    {
+      "word": "handbrake",
+      "translations": [
+        "freio de mão"
+      ],
+      "senses": [
+        "Freio acionado com a mão para manter o veículo parado quando está estacionado."
+      ],
+      "examples": [
+        "Puxe o freio de mão antes de sair do carro.",
+        "Esqueci de soltar o freio de mão quando arranquei."
+      ]
+    },
+    {
+      "word": "reverse",
+      "translations": [
+        "dar ré",
+        "andar de ré"
+      ],
+      "senses": [
+        "Fazer o veículo andar para trás."
+      ],
+      "examples": [
+        "Dei ré para entrar numa vaga perto do muro.",
+        "Você pode dar um pouquinho de ré para eu passar?"
+      ]
+    },
+    {
+      "word": "overtake",
+      "translations": [
+        "ultrapassar"
+      ],
+      "senses": [
+        "Passar à frente de alguém que está seguindo no mesmo sentido."
+      ],
+      "examples": [
+        "Espere a pista ficar mais larga para ultrapassar o ônibus.",
+        "Esperamos ser seguro ultrapassar o trator."
+      ]
+    },
+    {
+      "word": "indicate",
+      "translations": [
+        "dar seta",
+        "sinalizar"
+      ],
+      "senses": [
+        "Mostrar aos outros que você vai virar ou mudar de faixa."
+      ],
+      "examples": [
+        "Dê seta para a esquerda ao sair da rotatória.",
+        "O motorista mudou de faixa sem dar seta."
+      ]
+    },
+    {
+      "word": "swerve",
+      "translations": [
+        "desviar bruscamente",
+        "dar uma guinada"
+      ],
+      "senses": [
+        "Mudar de direção de repente enquanto está em movimento, geralmente para evitar algo."
+      ],
+      "examples": [
+        "Desviei de repente para não cair num buraco.",
+        "O ônibus teve que desviar de repente quando um gato correu para a rua."
+      ]
+    },
+    {
+      "word": "accelerate",
+      "translations": [
+        "acelerar",
+        "ganhar velocidade"
+      ],
+      "senses": [
+        "Começar a se mover mais rápido, especialmente em um veículo."
+      ],
+      "examples": [
+        "Acelere aos poucos ao entrar na rodovia.",
+        "O táxi acelerou assim que o sinal abriu."
+      ]
+    },
+    {
+      "word": "steer",
+      "translations": [
+        "guiar",
+        "controlar a direção"
+      ],
+      "senses": [
+        "Controlar o rumo em que o veículo se move."
+      ],
+      "examples": [
+        "Ela guiou a van pelo portão estreito.",
+        "Desvie da tampa do bueiro se der."
+      ]
+    },
+    {
+      "word": "pull over",
+      "translations": [
+        "encostar",
+        "parar no acostamento"
+      ],
+      "senses": [
+        "Levar o veículo até a lateral da via e parar."
+      ],
+      "examples": [
+        "Você pode encostar em algum lugar seguro?",
+        "Tive que encostar para verificar o pneu."
+      ]
+    },
+    {
+      "word": "pull out",
+      "translations": [
+        "entrar na pista",
+        "sair para a via"
+      ],
+      "senses": [
+        "Sair com o veículo da beira da via ou de uma rua lateral e entrar no fluxo do trânsito."
+      ],
+      "examples": [
+        "Veja se vem algum ciclista antes de entrar na pista.",
+        "Tive que frear quando uma van começou a entrar na pista."
+      ]
+    },
+    {
+      "word": "give way",
+      "translations": [
+        "dar preferência",
+        "dar passagem"
+      ],
+      "senses": [
+        "Deixar outro motorista, ciclista ou pedestre passar primeiro."
+      ],
+      "examples": [
+        "Os motoristas devem dar preferência aos ônibus que saem deste ponto.",
+        "Dê preferência aos veículos que já estão na rotatória."
+      ]
+    },
+    {
+      "word": "turn off",
+      "translations": [
+        "sair da via",
+        "pegar outra via"
+      ],
+      "senses": [
+        "Sair de uma via virando para entrar em outra."
+      ],
+      "examples": [
+        "Saia da via principal perto do posto de gasolina.",
+        "Precisamos pegar a próxima saída."
+      ]
+    },
+    {
+      "word": "driving licence",
+      "translations": [
+        "carteira de motorista",
+        "carteira de habilitação"
+      ],
+      "senses": [
+        "Documento oficial que comprova que você tem permissão para dirigir."
+      ],
+      "examples": [
+        "Minha carteira de motorista vence no fim de maio.",
+        "Leve a carteira de motorista quando for buscar o carro alugado."
+      ]
+    },
+    {
+      "word": "number plate",
+      "translations": [
+        "placa do veículo",
+        "placa"
+      ],
+      "senses": [
+        "Placa que mostra as letras e os números do registro oficial do veículo."
+      ],
+      "examples": [
+        "A lama cobriu a placa traseira.",
+        "Digite a placa do carro na máquina do estacionamento."
+      ]
+    },
+    {
+      "word": "speed limit",
+      "translations": [
+        "limite de velocidade"
+      ],
+      "senses": [
+        "Velocidade máxima permitida em uma via."
+      ],
+      "examples": [
+        "O limite de velocidade cai para vinte perto da escola.",
+        "Eu não vi a placa com o novo limite de velocidade."
+      ]
+    },
+    {
+      "word": "road sign",
+      "translations": [
+        "placa de trânsito",
+        "sinal de trânsito"
+      ],
+      "senses": [
+        "Placa na via com orientações, regras ou avisos."
+      ],
+      "examples": [
+        "A placa estava meio escondida pelos galhos.",
+        "As placas marrons indicam pontos de interesse."
+      ]
+    },
+    {
+      "word": "tyre",
+      "translations": [
+        "pneu"
+      ],
+      "senses": [
+        "Parte de borracha que envolve a roda."
+      ],
+      "examples": [
+        "Meu pneu dianteiro parece meio murcho.",
+        "Confira a pressão dos pneus antes da viagem longa."
+      ]
+    },
+    {
+      "word": "puncture",
+      "translations": [
+        "furo no pneu"
+      ],
+      "senses": [
+        "Pequeno buraco no pneu por onde o ar escapa."
+      ],
+      "examples": [
+        "Furei o pneu da bicicleta ao passar por cima de cacos de vidro.",
+        "A oficina consertou o furo no pneu enquanto eu esperava."
+      ]
+    },
+    {
+      "word": "car park",
+      "translations": [
+        "estacionamento"
+      ],
+      "senses": [
+        "Área ou prédio onde é possível deixar o carro estacionado."
+      ],
+      "examples": [
+        "O estacionamento atrás do teatro fecha às onze.",
+        "Deixamos o carro no estacionamento do supermercado."
+      ]
+    },
+    {
+      "word": "parking space",
+      "translations": [
+        "vaga de estacionamento",
+        "vaga"
+      ],
+      "senses": [
+        "Espaço com tamanho suficiente para estacionar um carro."
+      ],
+      "examples": [
+        "Tem uma vaga livre ao lado da van azul.",
+        "Nosso apartamento tem direito a uma vaga de garagem."
+      ]
+    },
+    {
+      "word": "parking meter",
+      "translations": [
+        "parquímetro"
+      ],
+      "senses": [
+        "Máquina usada para pagar pelo tempo em que o veículo fica estacionado."
+      ],
+      "examples": [
+        "O parquímetro só aceita moedas.",
+        "O parquímetro me deu um minuto a mais."
+      ]
+    },
+    {
+      "word": "parking ticket",
+      "translations": [
+        "multa de estacionamento",
+        "comprovante de estacionamento"
+      ],
+      "senses": [
+        "Aviso de que você precisa pagar uma multa por estacionar onde era proibido.",
+        "Bilhete que comprova que você pagou para estacionar."
+      ],
+      "examples": [
+        "Levei uma multa por parar num trecho com duas linhas amarelas.",
+        "Deixe o comprovante de estacionamento onde dê para ver pelo para-brisa."
+      ]
+    },
+    {
+      "word": "parking permit",
+      "translations": [
+        "autorização para estacionar",
+        "licença de estacionamento"
+      ],
+      "senses": [
+        "Permissão oficial para estacionar em determinada área."
+      ],
+      "examples": [
+        "Os moradores podem pedir autorização para estacionar pela internet.",
+        "A pessoa que me hospedou me emprestou uma autorização para visitantes estacionarem."
+      ]
+    },
+    {
+      "word": "multi-storey",
+      "translations": [
+        "de vários andares"
+      ],
+      "senses": [
+        "Que tem vários andares, como certos prédios de estacionamento."
+      ],
+      "examples": [
+        "Deixei o carro no terceiro andar do edifício-garagem.",
+        "Estão construindo um estacionamento de vários andares atrás da estação."
+      ]
+    },
+    {
+      "word": "disabled bay",
+      "translations": [
+        "vaga reservada a pessoas com deficiência",
+        "vaga PCD"
+      ],
+      "senses": [
+        "Vaga reservada a quem tem credencial de estacionamento para pessoas com deficiência."
+      ],
+      "examples": [
+        "A vaga reservada mais perto da entrada estava livre.",
+        "Você precisa de uma credencial para usar essa vaga reservada."
+      ]
+    },
+    {
+      "word": "pay and display",
+      "translations": [
+        "estacionamento com comprovante à vista"
+      ],
+      "senses": [
+        "Sistema em que você paga para estacionar e deixa o comprovante à vista por dentro do para-brisa."
+      ],
+      "examples": [
+        "É preciso pagar e deixar o comprovante à vista até as seis da tarde.",
+        "Tem uma máquina para pagar e imprimir o comprovante ao lado da escada."
+      ]
+    },
+    {
+      "word": "breakdown",
+      "translations": [
+        "pane",
+        "avaria"
+      ],
+      "senses": [
+        "Falha que faz o veículo parar de funcionar."
+      ],
+      "examples": [
+        "Um veículo com pane bloqueou uma faixa da rodovia.",
+        "Para quem eu ligo se o carro der pane?"
+      ]
+    },
+    {
+      "word": "satnav",
+      "translations": [
+        "GPS",
+        "navegador GPS"
+      ],
+      "senses": [
+        "Aparelho que usa sinais de satélite para indicar o caminho."
+      ],
+      "examples": [
+        "O GPS fez a gente pegar uma estradinha estreita de fazenda.",
+        "Digite o código postal no GPS antes de sairmos."
+      ]
+    },
+    {
+      "word": "drop off",
+      "translations": [
+        "deixar",
+        "desembarcar"
+      ],
+      "senses": [
+        "Levar alguém em um veículo e deixá-lo no destino."
+      ],
+      "examples": [
+        "Onde dá para deixar os passageiros na estação?",
+        "Preciso deixar as crianças antes de ir para o trabalho."
+      ]
+    },
+    {
+      "word": "pick up",
+      "translations": [
+        "buscar",
+        "pegar"
+      ],
+      "senses": [
+        "Passar em algum lugar para levar alguém de carro ou em outro veículo."
+      ],
+      "examples": [
+        "Você pode buscar a Maya na rodoviária?",
+        "Os táxis não podem pegar passageiros nessa esquina."
+      ]
+    },
+    {
+      "word": "get around",
+      "translations": [
+        "se locomover",
+        "circular"
+      ],
+      "senses": [
+        "Ir de um lugar para outro dentro de uma região."
+      ],
+      "examples": [
+        "É fácil se locomover de bonde por aqui.",
+        "Como você se locomove sem carro?"
+      ]
+    },
+    {
+      "word": "miss the bus",
+      "translations": [
+        "perder o ônibus"
+      ],
+      "senses": [
+        "Chegar tarde demais para pegar o ônibus que você queria."
+      ],
+      "examples": [
+        "Vamos perder o ônibus se pararmos para tomar café.",
+        "Se você perder o ônibus, me ligue que eu te dou uma carona."
+      ]
+    },
+    {
+      "word": "step-free",
+      "translations": [
+        "sem degraus"
+      ],
+      "senses": [
+        "Que dá para acessar ou usar sem subir ou descer degraus."
+      ],
+      "examples": [
+        "Dá para chegar da rua às duas plataformas sem passar por degraus.",
+        "Tem algum acesso sem degraus ao shopping?"
+      ]
+    },
+    {
+      "word": "car-free",
+      "translations": [
+        "sem carros",
+        "fechado para carros"
+      ],
+      "senses": [
+        "Sem circulação de carros, muitas vezes porque a entrada deles é proibida."
+      ],
+      "examples": [
+        "A praça principal fica fechada para carros nos dias de feira.",
+        "Um domingo sem carros atraiu ciclistas ao centro da cidade."
+      ]
+    },
+    {
+      "word": "walkable",
+      "translations": [
+        "bom para andar a pé",
+        "a uma distância que dá para ir a pé"
+      ],
+      "senses": [
+        "Fácil de percorrer a pé ou perto o suficiente para ir andando."
+      ],
+      "examples": [
+        "É um bairro bom para andar a pé, com lojas em cada esquina.",
+        "Dá para ir a pé do nosso apartamento até a estação."
+      ]
+    },
+    {
+      "word": "bustling",
+      "translations": [
+        "movimentado",
+        "agitado"
+      ],
+      "senses": [
+        "Cheio de gente circulando e fazendo coisas."
+      ],
+      "examples": [
+        "Gosto das ruas movimentadas perto da estação.",
+        "Aos sábados, às nove da manhã a praça já está cheia de movimento."
+      ]
+    },
+    {
+      "word": "suburban",
+      "translations": [
+        "de subúrbio",
+        "dos arredores da cidade"
+      ],
+      "senses": [
+        "Que fica ou é típico das áreas residenciais nos arredores da cidade."
+      ],
+      "examples": [
+        "Os trens suburbanos param de circular mais cedo aos domingos.",
+        "Saímos da via principal e entramos numa rua de um bairro da periferia."
+      ]
+    },
+    {
+      "word": "paved",
+      "translations": [
+        "pavimentado",
+        "com piso firme"
+      ],
+      "senses": [
+        "Coberto com uma superfície dura, como pedra, tijolo ou concreto."
+      ],
+      "examples": [
+        "Um caminho pavimentado liga os dois pontos de ônibus.",
+        "O pátio pavimentado é mais fresco que a rua."
+      ]
+    },
+    {
+      "word": "cobbled",
+      "translations": [
+        "calçado com paralelepípedos",
+        "pavimentado com pedras"
+      ],
+      "senses": [
+        "Coberto de pequenas pedras encaixadas umas nas outras."
+      ],
+      "examples": [
+        "A mala fez um barulhão ao passar pela rua de paralelepípedos.",
+        "Descemos uma viela de paralelepípedos até o rio."
+      ]
+    },
+    {
+      "word": "bollard",
+      "translations": [
+        "poste de bloqueio",
+        "pilarete"
+      ],
+      "senses": [
+        "Poste baixo usado para impedir a entrada de veículos em uma área."
+      ],
+      "examples": [
+        "A prefeitura instalou postes de bloqueio na entrada da praça.",
+        "O entregador derrubou um poste de bloqueio de plástico."
+      ]
+    },
+    {
+      "word": "footpath",
+      "translations": [
+        "caminho para pedestres",
+        "trilha"
+      ],
+      "senses": [
+        "Caminho feito para quem está andando a pé."
+      ],
+      "examples": [
+        "Há um caminho para pedestres atrás dos prédios de apartamentos.",
+        "Por este caminho, você passa por baixo da linha do trem."
+      ]
+    },
+    {
+      "word": "crossroads",
+      "translations": [
+        "cruzamento",
+        "encruzilhada"
+      ],
+      "senses": [
+        "Lugar onde duas vias se cruzam."
+      ],
+      "examples": [
+        "Siga em frente no cruzamento perto da igreja.",
+        "O ônibus para logo antes do cruzamento."
+      ]
+    },
+    {
+      "word": "street market",
+      "translations": [
+        "feira de rua",
+        "feira livre"
+      ],
+      "senses": [
+        "Mercado ao ar livre em que os vendedores montam bancas ou barracas na rua."
+      ],
+      "examples": [
+        "Na feira de rua vendem pão de uma padaria da região.",
+        "A feira ocupa a rua inteira aos domingos."
+      ]
+    }
+  ]
+}

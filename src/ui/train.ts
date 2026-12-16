@@ -11,6 +11,7 @@ import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
 import { button, h, icon, inline, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View, wordExplanation } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
+import { grammarKeyPoints } from "./grammar-key-points.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
 
@@ -49,13 +50,19 @@ interface GrammarItem {
   card: ExerciseCard | null;
 }
 
-type QueueItem = Item | GrammarItem;
+interface RecallItem {
+  kind: "recall";
+  topic: GrammarTopic;
+}
+
+type QueueItem = Item | GrammarItem | RecallItem;
 
 interface TopicTally {
   correct: number;
   total: number;
   expected: number;
   shown: number[];
+  ruleRevealed: boolean;
 }
 
 interface Session {
@@ -250,11 +257,16 @@ export class TrainView extends View {
       for (const topic of this.grammarDue()) {
         const shown = pickReview(topic, this.ctx.data.grammar[topic.id]?.recent);
         if (!shown.length) continue;
-        grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown });
+        grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown, ruleRevealed: false });
         exercises.push(shown.map((index) => ({ kind: "grammar", topic, index, card: null })));
       }
     }
-    const queue = interleave(words, roundRobin(exercises));
+    const introduced = new Set<string>();
+    const queue = interleave(words, roundRobin(exercises)).flatMap<QueueItem>((item) => {
+      if (item.kind !== "grammar" || !item.topic.keyPoints.length || introduced.has(item.topic.id)) return [item];
+      introduced.add(item.topic.id);
+      return [{ kind: "recall", topic: item.topic }, item];
+    });
     this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily, picked: false };
     this.renderItem();
   }
@@ -407,6 +419,35 @@ export class TrainView extends View {
     this.renderItem();
   }
 
+  private advanceRecall(tally: TopicTally): void {
+    if (tally.ruleRevealed) this.next();
+    else {
+      tally.ruleRevealed = true;
+      this.renderItem();
+    }
+  }
+
+  private renderRecallItem(s: Session, it: RecallItem): void {
+    const { i18n } = this.ctx;
+    const tally = s.grammar.get(it.topic.id)!;
+    const revealed = tally.ruleRevealed;
+    const advance = () => this.advanceRecall(tally);
+    this.setContent(
+      this.topBar(s, revealed),
+      h("section", { cls: "ew-card ew-word-card ew-gr-key" }, [
+        h("div", { cls: "ew-card-title" }, [icon("book-open"), h("span", { text: i18n.t("recallRule") })]),
+        h("h2", { cls: "ew-title", text: it.topic.title }),
+        revealed ? grammarKeyPoints(it.topic, i18n.language) : h("p", { cls: "ew-muted", text: i18n.t("recallRulePrompt") }),
+      ]),
+      h("footer", { cls: "ew-actions" }, [
+        h("span", { cls: "ew-spacer" }),
+        button(i18n.t(revealed ? "next" : "showRule"), advance, { cls: "ew-btn-primary ew-next", iconAfter: "arrow-right" }),
+      ]),
+      keyHint(i18n, [revealed ? "keyNext" : "keyCheck"]),
+    );
+    this.focus();
+  }
+
   private renderGrammarItem(s: Session, it: GrammarItem): void {
     it.card ??= new ExerciseCard(this.ctx.i18n, it.topic.exercises[it.index], (right) => this.grammarAnswered(it, right), () => this.focus());
     const ex = it.topic.exercises[it.index];
@@ -414,6 +455,7 @@ export class TrainView extends View {
     const p = this.ctx.data.grammar[it.topic.id];
     const tally = s.grammar.get(it.topic.id);
     const finished = done && tally && tally.total === tally.expected;
+    const wrong = it.card.result === false;
     this.setContent(
       this.topBar(s, done),
       h("section", { cls: "ew-card ew-word-card ew-ex-card" }, [
@@ -424,11 +466,17 @@ export class TrainView extends View {
         ]),
         h("div", { cls: "ew-gr-topic-line ew-muted ew-small", text: it.topic.title }),
         it.card.el,
+        wrong && it.topic.keyPoints.length ? h("details", { cls: "ew-gr-key ew-gr-rule", attr: tally?.ruleRevealed ? {} : { open: "" } }, [
+          h("summary", { cls: "ew-more-summary" }, [
+            icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") }), icon("chevron-down", "ew-icon ew-more-chevron"),
+          ]),
+          grammarKeyPoints(it.topic, this.ctx.i18n.language),
+        ]) : null,
       ]),
       finished && p?.card ? h("div", { cls: "ew-hint", text: this.ctx.i18n.t("grammarReviewResult", { topic: it.topic.title, correct: tally.correct, total: tally.total, when: dueLabel(p.card, undefined, this.ctx.i18n) }) }) : null,
       done
         ? h("footer", { cls: "ew-actions" }, [
-            done && !it.card.result ? button(this.ctx.i18n.t("article"), () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open", title: this.ctx.i18n.t("openGrammarTopic") }) : null,
+            wrong ? button(this.ctx.i18n.t("openGrammarTopic"), () => this.ctx.open("grammar", { topic: it.topic.id, fromTraining: true }), { cls: "ew-btn-ghost ew-gr-open-topic", icon: "book-open" }) : null,
             h("span", { cls: "ew-spacer" }),
             nextButton(this.ctx.i18n.t("next"), () => this.next()),
           ])
@@ -505,6 +553,10 @@ export class TrainView extends View {
   private renderItem(): void {
     const s = this.session;
     const cur = this.current;
+    if (s && cur?.kind === "recall") {
+      this.renderRecallItem(s, cur);
+      return;
+    }
     if (s && cur?.kind === "grammar") {
       this.renderGrammarItem(s, cur);
       return;
@@ -656,7 +708,7 @@ export class TrainView extends View {
 
   private stop(): void {
     const s = this.session;
-    if (s && s.pos > 0) this.renderSummary();
+    if (s && (s.correct || s.wrong)) this.renderSummary();
     else if (s?.picked) {
       // Nothing answered yet: back to the word table the words came from.
       this.session = null;
@@ -719,17 +771,29 @@ export class TrainView extends View {
 
   protected onKey(e: KeyboardEvent): void {
     const cur = this.current;
-    if (this.session && cur?.kind === "grammar" && cur.card && !e.metaKey && !e.ctrlKey && !e.altKey) {
+    const s = this.session;
+    if (!s || e.metaKey || e.ctrlKey || e.altKey) return;
+    const activate = e.key === "Enter" || e.key === " ";
+    if (cur?.kind === "recall") {
+      if (activate) {
+        if (e.target instanceof Element && e.target.closest("button, summary, a")) return;
+        e.preventDefault();
+        if (!e.repeat) this.advanceRecall(s.grammar.get(cur.topic.id)!);
+      }
+      return;
+    }
+    if (cur?.kind === "grammar" && cur.card) {
       if (cur.card.handleKey(e)) {
         e.preventDefault();
-      } else if (cur.card.done && (e.key === "Enter" || e.key === " " || e.key === "ArrowRight")) {
+      } else if (cur.card.done && (activate || e.key === "ArrowRight")) {
+        if (activate && e.target instanceof Element && e.target.closest("button, summary, a")) return;
         e.preventDefault();
-        this.next();
+        if (!e.repeat) this.next();
       }
       return;
     }
     const it = this.item;
-    if (!this.session || !it || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!it) return;
     if (e.target instanceof HTMLInputElement) return;
     if (/^[1-4]$/.test(e.key) && !it.result && !TYPED.includes(it.mode)) {
       e.preventDefault();

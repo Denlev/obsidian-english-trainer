@@ -23,7 +23,7 @@ English Trainer works on desktop and mobile and follows Obsidian’s light or da
 
 ## Languages
 
-The interface, vocabulary translations, and explanations are available in **Russian**, **Spanish**, **French**, and **German**. Russian is built in and selected by default.
+The interface, vocabulary translations, and explanations are available in **Russian**, **Spanish**, **French**, and **German**. The interface also supports **Portuguese (Brazil)**, with a language pack planned at about 4.5 MB. Russian is built in and selected by default.
 
 Choose a language using the globe on Home or in the plugin settings. The first time you select Spanish (4.25 MB), French (4.59 MB), or German (4.48 MB), the plugin downloads its pack from the GitHub release for your installed version. It checks the file size and SHA-256 before caching the pack for offline use. Your progress carries over when you switch languages.
 

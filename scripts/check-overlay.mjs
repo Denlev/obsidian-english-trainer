@@ -4,19 +4,21 @@
 import { existsSync, readdirSync } from "node:fs";
 import { basename, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { isLanguage } from "../src/i18n/language.ts";
+import { isLanguage, LANGUAGES } from "../src/i18n/language.ts";
 import { courseOverlayKey, FREE_COURSE_IDS } from "../src/i18n/course-overlay.ts";
 import { PACKS } from "../src/packs/index.ts";
 import { checkCourseOverlay, checkGrammarOverlay, checkOverlay, readCourseSources, readGrammarTopics } from "./build-content.ts";
 
 const [lang, ...only] = process.argv.slice(2);
 if (!lang) throw new Error("usage: check-overlay.mjs <lang> [pack-id ...] | <lang> grammar [topic-id ...] | <lang> courses [course-id[/unit-id] ...]");
-if (only[0] === "grammar") {
-  if (!isLanguage(lang) || lang === "ru") throw new Error("grammar overlay language must be es, fr or de");
-  process.exitCode = checkGrammar(only.slice(1));
-} else if (only[0] === "courses") {
-  if (!isLanguage(lang) || lang === "ru") throw new Error("course overlay language must be es, fr or de");
-  process.exitCode = checkCourses(only.slice(1));
+const mode = only[0];
+if (mode === "grammar" || mode === "courses") {
+  if (!isLanguage(lang) || lang === "ru") {
+    const supported = Object.keys(LANGUAGES).filter((language) => language !== "ru");
+    throw new Error(`${mode} overlay language must be one of: ${supported.join(", ")}`);
+  }
+  const check = mode === "grammar" ? checkGrammar : checkCourses;
+  process.exitCode = check(only.slice(1));
 } else {
   process.exitCode = checkWords(only);
 }

@@ -1,0 +1,1375 @@
+{
+  "pack": "topic-shopping",
+  "lang": "pt",
+  "title": "Compras e dinheiro",
+  "description": "Lojas, preços, bancos, pagamentos e descontos",
+  "words": [
+    {
+      "word": "receipt",
+      "translations": [
+        "comprovante de compra",
+        "recibo"
+      ],
+      "senses": [
+        "Documento que mostra o que você comprou e quanto pagou."
+      ],
+      "examples": [
+        "Você quer que eu coloque o comprovante na sacola?",
+        "Guardei o comprovante caso a chaleira quebrasse."
+      ]
+    },
+    {
+      "word": "refund",
+      "translations": [
+        "reembolso",
+        "devolução do dinheiro"
+      ],
+      "senses": [
+        "Dinheiro que você recebe de volta por algo que pagou."
+      ],
+      "examples": [
+        "Quanto tempo o reembolso leva pra cair na minha conta?",
+        "Eles me ofereceram o reembolso integral pela luminária quebrada."
+      ]
+    },
+    {
+      "word": "discount",
+      "translations": [
+        "desconto"
+      ],
+      "senses": [
+        "Valor que se tira do preço normal."
+      ],
+      "examples": [
+        "Tem desconto se eu levar dois?",
+        "Estudantes têm dez por cento de desconto em notebooks."
+      ]
+    },
+    {
+      "word": "checkout",
+      "translations": [
+        "caixa",
+        "finalização da compra"
+      ],
+      "senses": [
+        "Lugar da loja onde você paga.",
+        "Etapa da compra online em que você conclui o pedido."
+      ],
+      "examples": [
+        "Vou esperar você perto do caixa.",
+        "Digite o código do seu vale na hora de finalizar a compra."
+      ]
+    },
+    {
+      "word": "cashier",
+      "translations": [
+        "caixa",
+        "operador de caixa"
+      ],
+      "senses": [
+        "Pessoa que recebe pagamentos numa loja ou num banco."
+      ],
+      "examples": [
+        "A caixa perguntou se eu precisava de uma sacola.",
+        "Avise ao caixa que o preço da prateleira era outro."
+      ]
+    },
+    {
+      "word": "change",
+      "translations": [
+        "troco",
+        "moedas"
+      ],
+      "senses": [
+        "Dinheiro que você recebe de volta quando entrega um valor maior que o preço.",
+        "Dinheiro em moedas que você pode usar pra pagar valores pequenos."
+      ],
+      "examples": [
+        "Aqui estão seu troco e seu comprovante.",
+        "Você tem moedas pra máquina de venda automática?"
+      ]
+    },
+    {
+      "word": "cash",
+      "translations": [
+        "dinheiro em espécie",
+        "dinheiro vivo"
+      ],
+      "senses": [
+        "Dinheiro em forma de notas e moedas."
+      ],
+      "examples": [
+        "Esta barraca só aceita dinheiro.",
+        "Sempre levo um pouco de dinheiro pra compras pequenas."
+      ]
+    },
+    {
+      "word": "pay by card",
+      "translations": [
+        "pagar com cartão",
+        "pagar no cartão"
+      ],
+      "senses": [
+        "Usar um cartão bancário pra pagar por algo."
+      ],
+      "examples": [
+        "Posso pagar com cartão mesmo levando só uma maçã?",
+        "Você pode pagar com cartão em qualquer uma destas máquinas."
+      ]
+    },
+    {
+      "word": "pay in cash",
+      "translations": [
+        "pagar em dinheiro",
+        "pagar em espécie"
+      ],
+      "senses": [
+        "Usar notas ou moedas pra pagar algo."
+      ],
+      "examples": [
+        "Prefiro pagar em dinheiro na feira.",
+        "Você pode pagar em dinheiro quando o sofá chegar."
+      ]
+    },
+    {
+      "word": "try on",
+      "translations": [
+        "experimentar",
+        "provar"
+      ],
+      "senses": [
+        "Vestir roupa ou calçar sapato pra ver se serve."
+      ],
+      "examples": [
+        "Tem onde eu possa experimentar esta calça?",
+        "Vou experimentar um par menor antes de decidir."
+      ]
+    },
+    {
+      "word": "fit",
+      "translations": [
+        "servir",
+        "caber"
+      ],
+      "senses": [
+        "Ter o tamanho ou o formato certo pra alguém ou alguma coisa."
+      ],
+      "examples": [
+        "Estas botas ficam perfeitas com meias grossas.",
+        "Esta capinha serve no meu celular?"
+      ]
+    },
+    {
+      "word": "fitting room",
+      "translations": [
+        "provador"
+      ],
+      "senses": [
+        "Espaço pequeno numa loja onde você pode experimentar roupas."
+      ],
+      "examples": [
+        "O provador está livre agora?",
+        "Por favor, deixe do lado de fora do provador as roupas que não vai levar."
+      ]
+    },
+    {
+      "word": "out of stock",
+      "translations": [
+        "fora de estoque",
+        "sem estoque"
+      ],
+      "senses": [
+        "Indisponível porque a loja ficou sem unidades pra vender."
+      ],
+      "examples": [
+        "O modelo mais barato está fora de estoque no site.",
+        "O azul está sem estoque em todo lugar?"
+      ]
+    },
+    {
+      "word": "in stock",
+      "translations": [
+        "em estoque",
+        "disponível"
+      ],
+      "senses": [
+        "Disponível pra comprar na loja agora."
+      ],
+      "examples": [
+        "Vocês têm este tênis em estoque?",
+        "As lâmpadas devem voltar ao estoque amanhã."
+      ]
+    },
+    {
+      "word": "sold out",
+      "translations": [
+        "esgotado"
+      ],
+      "senses": [
+        "Que não está mais disponível porque tudo foi vendido."
+      ],
+      "examples": [
+        "As botas vermelhas esgotaram no meu número.",
+        "Os calendários já tinham esgotado na hora do almoço."
+      ]
+    },
+    {
+      "word": "exchange",
+      "translations": [
+        "trocar"
+      ],
+      "senses": [
+        "Devolver algo à loja e pegar outro produto no lugar."
+      ],
+      "examples": [
+        "Posso trocar esta camisa por uma maior?",
+        "Só trocamos sapatos que não foram usados na rua."
+      ]
+    },
+    {
+      "word": "return",
+      "translations": [
+        "devolver"
+      ],
+      "senses": [
+        "Levar ou mandar um produto de volta pra quem vendeu."
+      ],
+      "examples": [
+        "Gostaria de devolver este liquidificador, por favor.",
+        "Você tem trinta dias pra devolver presentes que não quer."
+      ]
+    },
+    {
+      "word": "bargain",
+      "translations": [
+        "achado",
+        "pechincha"
+      ],
+      "senses": [
+        "Algo que você compra por muito menos do que esperava pagar."
+      ],
+      "examples": [
+        "Aquele casaco de inverno foi uma pechincha por trinta libras.",
+        "Talvez você encontre um bom achado na feira de domingo."
+      ]
+    },
+    {
+      "word": "price tag",
+      "translations": [
+        "etiqueta de preço"
+      ],
+      "senses": [
+        "Etiqueta pequena que mostra quanto algo custa."
+      ],
+      "examples": [
+        "Esta jaqueta está sem etiqueta de preço.",
+        "A etiqueta de preço estava escondida dentro da manga."
+      ]
+    },
+    {
+      "word": "till",
+      "translations": [
+        "caixa",
+        "caixa registradora"
+      ],
+      "senses": [
+        "Máquina que registra os pagamentos e guarda o dinheiro numa loja."
+      ],
+      "examples": [
+        "O vendedor abriu a caixa registradora pra contar as notas.",
+        "Tem outro caixa aberto lá no fundo."
+      ]
+    },
+    {
+      "word": "credit card",
+      "translations": [
+        "cartão de crédito"
+      ],
+      "senses": [
+        "Cartão que permite pagar compras a crédito e acertar o valor depois."
+      ],
+      "examples": [
+        "Comprei os ingressos com meu cartão de crédito.",
+        "A fatura do meu cartão de crédito veio mais alta que de costume neste mês."
+      ]
+    },
+    {
+      "word": "debit card",
+      "translations": [
+        "cartão de débito"
+      ],
+      "senses": [
+        "Cartão que paga compras usando dinheiro direto da sua conta bancária."
+      ],
+      "examples": [
+        "Meu cartão de débito vence em maio.",
+        "O caixa eletrônico reteve meu cartão de débito depois de três tentativas com a senha errada."
+      ]
+    },
+    {
+      "word": "budget",
+      "translations": [
+        "orçamento"
+      ],
+      "senses": [
+        "Quantidade de dinheiro que você pode ou pretende gastar."
+      ],
+      "examples": [
+        "Nosso orçamento pra geladeira nova é de quatrocentas libras.",
+        "Aquele sofá passa um pouco do meu orçamento."
+      ]
+    },
+    {
+      "word": "counter",
+      "translations": [
+        "balcão"
+      ],
+      "senses": [
+        "Superfície comprida onde os funcionários da loja atendem os clientes."
+      ],
+      "examples": [
+        "Peça um pão fresco no balcão.",
+        "Deixei minha carteira no balcão."
+      ]
+    },
+    {
+      "word": "aisle",
+      "translations": [
+        "corredor"
+      ],
+      "senses": [
+        "Passagem entre fileiras de prateleiras numa loja."
+      ],
+      "examples": [
+        "O macarrão está no próximo corredor.",
+        "Por favor, não deixe o carrinho atravessado no corredor."
+      ]
+    },
+    {
+      "word": "size chart",
+      "translations": [
+        "tabela de tamanhos",
+        "tabela de medidas"
+      ],
+      "senses": [
+        "Tabela de medidas que ajuda você a escolher o tamanho certo."
+      ],
+      "examples": [
+        "Confira a tabela de tamanhos antes de pedir jeans online.",
+        "A tabela de tamanhos traz as medidas em centímetros."
+      ]
+    },
+    {
+      "word": "label",
+      "translations": [
+        "etiqueta",
+        "rótulo"
+      ],
+      "senses": [
+        "Pedaço de papel ou tecido que dá informações sobre um produto."
+      ],
+      "examples": [
+        "A etiqueta diz que este suéter é de lã pura.",
+        "Leia o rótulo se você estiver evitando açúcar adicionado."
+      ]
+    },
+    {
+      "word": "brand",
+      "translations": [
+        "marca"
+      ],
+      "senses": [
+        "Nome que uma empresa usa pra vender um produto."
+      ],
+      "examples": [
+        "A marca própria da loja custa menos.",
+        "Qual marca de sabão em pó você costuma comprar?"
+      ]
+    },
+    {
+      "word": "basket",
+      "translations": [
+        "cesta de compras",
+        "cestinha"
+      ],
+      "senses": [
+        "Recipiente com alça pra carregar produtos pela loja."
+      ],
+      "examples": [
+        "Pegue uma cestinha na entrada.",
+        "Minha cesta estava pesada demais pra carregar com uma mão."
+      ]
+    },
+    {
+      "word": "trolley",
+      "translations": [
+        "carrinho de compras"
+      ],
+      "senses": [
+        "Cesta grande com rodas que você empurra pela loja."
+      ],
+      "examples": [
+        "Preciso de uma moeda de uma libra pra pegar o carrinho.",
+        "Enchemos o carrinho com as compras pra festa."
+      ]
+    },
+    {
+      "word": "customer",
+      "translations": [
+        "cliente",
+        "comprador"
+      ],
+      "senses": [
+        "Pessoa que compra produtos ou paga por um serviço."
+      ],
+      "examples": [
+        "O último cliente saiu pouco antes de a loja fechar.",
+        "Clientes novos ganham entrega grátis no primeiro pedido."
+      ]
+    },
+    {
+      "word": "shop assistant",
+      "translations": [
+        "vendedor",
+        "atendente de loja"
+      ],
+      "senses": [
+        "Pessoa que ajuda os clientes a escolher e comprar produtos numa loja."
+      ],
+      "examples": [
+        "A vendedora encontrou um cachecol que combinava.",
+        "Um vendedor trouxe outro par de sapatos."
+      ]
+    },
+    {
+      "word": "shopper",
+      "translations": [
+        "comprador",
+        "pessoa fazendo compras"
+      ],
+      "senses": [
+        "Pessoa que está visitando lojas ou procurando algo pra comprar."
+      ],
+      "examples": [
+        "Os compradores já estavam na fila antes de abrirem as portas.",
+        "A feira atrai compradores dos vilarejos vizinhos."
+      ]
+    },
+    {
+      "word": "purchase",
+      "translations": [
+        "compra"
+      ],
+      "senses": [
+        "Algo que você comprou ou o ato de comprar."
+      ],
+      "examples": [
+        "Você ganha pontos a cada compra.",
+        "Ela embrulhou as compras antes de colocá-las na bolsa."
+      ]
+    },
+    {
+      "word": "order",
+      "translations": [
+        "pedido"
+      ],
+      "senses": [
+        "Solicitação a uma loja pra preparar ou enviar produtos."
+      ],
+      "examples": [
+        "Seu pedido já está pronto pra retirada.",
+        "Posso acrescentar uma bateria reserva ao meu pedido?"
+      ]
+    },
+    {
+      "word": "cancel",
+      "translations": [
+        "cancelar"
+      ],
+      "senses": [
+        "Avisar ao vendedor que você desistiu de um pedido ou serviço."
+      ],
+      "examples": [
+        "Posso cancelar o pedido antes de ele ser enviado?",
+        "Cancelei minha assinatura antes de o preço subir."
+      ]
+    },
+    {
+      "word": "faulty",
+      "translations": [
+        "com defeito",
+        "defeituoso"
+      ],
+      "senses": [
+        "Que não funciona direito porque tem algum problema."
+      ],
+      "examples": [
+        "Minha torradeira nova já veio com defeito.",
+        "A loja vai trocar o carregador com defeito de graça."
+      ]
+    },
+    {
+      "word": "damaged",
+      "translations": [
+        "danificado",
+        "avariado"
+      ],
+      "senses": [
+        "Que ficou quebrado ou marcado e já não está em perfeito estado."
+      ],
+      "examples": [
+        "Dois pratos foram danificados durante a entrega.",
+        "A loja vende caixas de biscoitos amassadas pela metade do preço."
+      ]
+    },
+    {
+      "word": "replacement",
+      "translations": [
+        "produto de substituição",
+        "substituto"
+      ],
+      "senses": [
+        "Produto que você recebe no lugar de outro que não pode usar."
+      ],
+      "examples": [
+        "Vocês podem enviar outra tampa pra substituir a que rachou?",
+        "O produto de substituição chegou com uma etiqueta de devolução pré-paga."
+      ]
+    },
+    {
+      "word": "warranty",
+      "translations": [
+        "garantia"
+      ],
+      "senses": [
+        "Compromisso por escrito de consertar ou trocar um produto por um prazo definido."
+      ],
+      "examples": [
+        "A máquina de lavar ainda está na garantia.",
+        "A garantia cobre a bateria também?"
+      ]
+    },
+    {
+      "word": "guarantee",
+      "translations": [
+        "garantia"
+      ],
+      "senses": [
+        "Compromisso de que o produto vai funcionar ou de que o vendedor vai prestar ajuda."
+      ],
+      "examples": [
+        "O colchão vem com dez anos de garantia.",
+        "Guarde o certificado de garantia num lugar fácil de achar."
+      ]
+    },
+    {
+      "word": "voucher",
+      "translations": [
+        "vale",
+        "vale-presente",
+        "cupom"
+      ],
+      "senses": [
+        "Papel ou código que vale certa quantia na hora de comprar algo."
+      ],
+      "examples": [
+        "Ganhei um vale-livros de aniversário.",
+        "Este vale vence no fim de junho."
+      ]
+    },
+    {
+      "word": "coupon",
+      "translations": [
+        "cupom de desconto",
+        "cupom"
+      ],
+      "senses": [
+        "Papel ou código digital que permite pagar um preço menor."
+      ],
+      "examples": [
+        "Escaneie este cupom pra ganhar uma libra de desconto.",
+        "Recortei o cupom da revista."
+      ]
+    },
+    {
+      "word": "loyalty card",
+      "translations": [
+        "cartão fidelidade"
+      ],
+      "senses": [
+        "Cartão usado pra ganhar vantagens por comprar com frequência no mesmo lugar."
+      ],
+      "examples": [
+        "Esqueci de passar meu cartão fidelidade.",
+        "Você pode guardar o cartão fidelidade no celular."
+      ]
+    },
+    {
+      "word": "reduced",
+      "translations": [
+        "com preço reduzido",
+        "em promoção"
+      ],
+      "senses": [
+        "À venda por um preço menor do que antes."
+      ],
+      "examples": [
+        "Compramos pão com desconto pouco antes de fechar.",
+        "Os sanduíches com desconto estão ao lado das saladas."
+      ]
+    },
+    {
+      "word": "overpriced",
+      "translations": [
+        "caro demais",
+        "com preço exagerado"
+      ],
+      "senses": [
+        "Que custa mais do que vale."
+      ],
+      "examples": [
+        "Aqueles óculos de sol são bonitos, mas estão caros demais.",
+        "Até as canecas mais simples eram caras demais naquela loja."
+      ]
+    },
+    {
+      "word": "affordable",
+      "translations": [
+        "em conta",
+        "acessível"
+      ],
+      "senses": [
+        "Que custa pouco o suficiente pra alguém conseguir comprar."
+      ],
+      "examples": [
+        "Finalmente achamos uma escrivaninha em conta pro quarto extra.",
+        "Você conhece alguma loja que venda sapato escolar em conta?"
+      ]
+    },
+    {
+      "word": "second-hand",
+      "translations": [
+        "usado",
+        "de segunda mão"
+      ],
+      "senses": [
+        "Que já pertenceu a outra pessoa ou foi usado por ela."
+      ],
+      "examples": [
+        "Encontrei uma bicicleta usada em ótimo estado.",
+        "Aquela loja é especializada em livros usados."
+      ]
+    },
+    {
+      "word": "retailer",
+      "translations": [
+        "varejista",
+        "loja de varejo"
+      ],
+      "senses": [
+        "Empresa que vende produtos diretamente a quem vai usar."
+      ],
+      "examples": [
+        "Comprei os fones numa loja online.",
+        "Vários varejistas baixaram os preços depois do Natal."
+      ]
+    },
+    {
+      "word": "retail",
+      "translations": [
+        "varejo",
+        "venda no varejo"
+      ],
+      "senses": [
+        "Venda de produtos diretamente a consumidores pra uso próprio."
+      ],
+      "examples": [
+        "O preço de varejo inclui impostos.",
+        "A marca, que vendia pela internet, passou a vender também em lojas de varejo."
+      ]
+    },
+    {
+      "word": "wholesale",
+      "translations": [
+        "atacado",
+        "venda por atacado"
+      ],
+      "senses": [
+        "Venda de produtos em grandes quantidades, geralmente pra lojas."
+      ],
+      "examples": [
+        "Nosso clube compra água a preço de atacado.",
+        "O atacado responde pela maior parte das vendas da padaria."
+      ]
+    },
+    {
+      "word": "stall",
+      "translations": [
+        "barraca de feira",
+        "banca"
+      ],
+      "senses": [
+        "Mesa ou estrutura pequena onde as pessoas vendem coisas numa feira."
+      ],
+      "examples": [
+        "A barraca de flores fica em frente à padaria.",
+        "Comprei azeitonas numa barraca perto da entrada."
+      ]
+    },
+    {
+      "word": "convenience store",
+      "translations": [
+        "mercadinho de bairro",
+        "loja de conveniência"
+      ],
+      "senses": [
+        "Loja pequena que vende alimentos e produtos do dia a dia e muitas vezes fica aberta até tarde."
+      ],
+      "examples": [
+        "Tem um mercadinho na esquina.",
+        "Passei no mercadinho pra comprar leite."
+      ]
+    },
+    {
+      "word": "spend",
+      "translations": [
+        "gastar"
+      ],
+      "senses": [
+        "Usar dinheiro pra comprar ou pagar por algo."
+      ],
+      "examples": [
+        "Quanto você gasta no mercado por semana?",
+        "Não gaste tudo na primeira loja."
+      ]
+    },
+    {
+      "word": "save",
+      "translations": [
+        "guardar dinheiro",
+        "economizar"
+      ],
+      "senses": [
+        "Reservar dinheiro pra poder usar depois.",
+        "Pagar menos do que você normalmente pagaria."
+      ],
+      "examples": [
+        "Estou tentando juntar dinheiro pra um notebook melhor.",
+        "Você pode economizar cinco libras se pedir pela internet."
+      ]
+    },
+    {
+      "word": "owe",
+      "translations": [
+        "dever",
+        "estar devendo"
+      ],
+      "senses": [
+        "Ter que pagar alguém por algo ou devolver dinheiro emprestado."
+      ],
+      "examples": [
+        "Quanto eu te devo pelos ingressos do cinema?",
+        "Ainda devemos duas mil libras ao banco."
+      ]
+    },
+    {
+      "word": "debt",
+      "translations": [
+        "dívida"
+      ],
+      "senses": [
+        "Dinheiro que uma pessoa ou empresa tem que devolver."
+      ],
+      "examples": [
+        "Ela quitou a dívida do cartão de crédito no ano passado.",
+        "Arrumei um segundo emprego pra sair das dívidas."
+      ]
+    },
+    {
+      "word": "loan",
+      "translations": [
+        "empréstimo",
+        "crédito"
+      ],
+      "senses": [
+        "Dinheiro que você pega emprestado e se compromete a devolver."
+      ],
+      "examples": [
+        "Pegamos um empréstimo pra comprar um carro usado.",
+        "O banco negou meu pedido de empréstimo."
+      ]
+    },
+    {
+      "word": "borrow",
+      "translations": [
+        "pegar emprestado"
+      ],
+      "senses": [
+        "Pegar dinheiro de alguém com o compromisso de devolver."
+      ],
+      "examples": [
+        "Posso pegar dez libras emprestadas com você até sexta?",
+        "Eles tiveram que pegar dinheiro emprestado pra dar a entrada."
+      ]
+    },
+    {
+      "word": "lend",
+      "translations": [
+        "emprestar"
+      ],
+      "senses": [
+        "Dar dinheiro a alguém que vai devolver depois."
+      ],
+      "examples": [
+        "Você pode me emprestar o dinheiro da passagem de trem?",
+        "O banco não vai emprestar tudo isso pra gente."
+      ]
+    },
+    {
+      "word": "interest",
+      "translations": [
+        "juros"
+      ],
+      "senses": [
+        "Dinheiro extra que você paga num empréstimo ou ganha sobre o dinheiro que guardou."
+      ],
+      "examples": [
+        "Quanto vou pagar de juros em dois anos?",
+        "Esta conta rende juros desde o primeiro dia."
+      ]
+    },
+    {
+      "word": "balance",
+      "translations": [
+        "saldo"
+      ],
+      "senses": [
+        "Quantidade de dinheiro numa conta em determinado momento."
+      ],
+      "examples": [
+        "Conferi meu saldo antes de pagar os ingressos.",
+        "Meu saldo ficou negativo depois que paguei o aluguel."
+      ]
+    },
+    {
+      "word": "deposit",
+      "translations": [
+        "entrada",
+        "sinal",
+        "depósito"
+      ],
+      "senses": [
+        "Dinheiro pago com antecedência pra reservar algo ou iniciar uma compra.",
+        "Dinheiro colocado numa conta bancária."
+      ],
+      "examples": [
+        "Dei um pequeno sinal pela mesa de jantar.",
+        "O banco exige um depósito inicial de cinquenta libras."
+      ]
+    },
+    {
+      "word": "withdraw",
+      "translations": [
+        "sacar dinheiro"
+      ],
+      "senses": [
+        "Tirar dinheiro de uma conta bancária."
+      ],
+      "examples": [
+        "Posso sacar dinheiro no exterior com este cartão?",
+        "Vou sacar vinte libras no caminho pra feira."
+      ]
+    },
+    {
+      "word": "withdrawal",
+      "translations": [
+        "saque",
+        "retirada de dinheiro"
+      ],
+      "senses": [
+        "Ato de tirar dinheiro de uma conta bancária."
+      ],
+      "examples": [
+        "Não reconheço este saque no meu extrato.",
+        "O limite diário de saque é de trezentas libras."
+      ]
+    },
+    {
+      "word": "overdraft",
+      "translations": [
+        "cheque especial",
+        "limite da conta"
+      ],
+      "senses": [
+        "Acordo que permite gastar mais do que você tem na conta."
+      ],
+      "examples": [
+        "Usei o cheque especial pra pagar a conta de luz.",
+        "Minha conta universitária veio com cheque especial sem juros."
+      ]
+    },
+    {
+      "word": "bank account",
+      "translations": [
+        "conta bancária"
+      ],
+      "senses": [
+        "Acordo com um banco pra guardar e movimentar seu dinheiro."
+      ],
+      "examples": [
+        "Queria abrir uma conta bancária pra minha filha.",
+        "Meu salário cai direto na minha conta."
+      ]
+    },
+    {
+      "word": "banknote",
+      "translations": [
+        "nota de dinheiro",
+        "cédula"
+      ],
+      "senses": [
+        "Pedaço plano de dinheiro impresso emitido por um banco."
+      ],
+      "examples": [
+        "A máquina não aceita nota rasgada.",
+        "Você pode trocar esta nota por moedas?"
+      ]
+    },
+    {
+      "word": "coin",
+      "translations": [
+        "moeda"
+      ],
+      "senses": [
+        "Peça pequena de metal, geralmente redonda, usada como dinheiro."
+      ],
+      "examples": [
+        "Encontrei uma moeda no fundo da bolsa.",
+        "Esta máquina aceita moedas ou cartão."
+      ]
+    },
+    {
+      "word": "contactless",
+      "translations": [
+        "por aproximação",
+        "sem contato"
+      ],
+      "senses": [
+        "Que permite pagar aproximando um cartão ou celular de uma máquina."
+      ],
+      "examples": [
+        "Dá pra pagar por aproximação aqui?",
+        "A barraca tem uma maquininha nova que aceita pagamento por aproximação."
+      ]
+    },
+    {
+      "word": "payment",
+      "translations": [
+        "pagamento"
+      ],
+      "senses": [
+        "Dinheiro pago por algo ou o ato de pagar."
+      ],
+      "examples": [
+        "O primeiro pagamento vence na segunda.",
+        "Você vai receber um e-mail assim que o pagamento for aprovado."
+      ]
+    },
+    {
+      "word": "instalment",
+      "translations": [
+        "parcela",
+        "prestação"
+      ],
+      "senses": [
+        "Cada um dos pagamentos feitos ao longo do tempo até completar o valor total."
+      ],
+      "examples": [
+        "Posso pagar o sofá em três parcelas?",
+        "Pagamos a última prestação do carro ontem."
+      ]
+    },
+    {
+      "word": "transaction",
+      "translations": [
+        "transação",
+        "operação"
+      ],
+      "senses": [
+        "Operação que movimenta dinheiro, como um pagamento com cartão."
+      ],
+      "examples": [
+        "Meu banco bloqueou a transação até eu confirmar.",
+        "Há uma pequena tarifa por transação feita no exterior."
+      ]
+    },
+    {
+      "word": "fee",
+      "translations": [
+        "taxa",
+        "tarifa"
+      ],
+      "senses": [
+        "Valor que você paga por um serviço ou por uma operação específica."
+      ],
+      "examples": [
+        "Este cartão tem anuidade?",
+        "O banco me cobrou uma tarifa pela transferência."
+      ]
+    },
+    {
+      "word": "charge",
+      "translations": [
+        "cobrar"
+      ],
+      "senses": [
+        "Pedir que alguém pague certo valor por algo."
+      ],
+      "examples": [
+        "Eles cobram mais pela entrega aos sábados?",
+        "A oficina me cobrou quarenta libras por um pneu novo."
+      ]
+    },
+    {
+      "word": "direct debit",
+      "translations": [
+        "débito automático"
+      ],
+      "senses": [
+        "Autorização pra uma empresa cobrar pagamentos diretamente da sua conta bancária."
+      ],
+      "examples": [
+        "Pago a conta de luz por débito automático.",
+        "Cancelei o débito automático depois que saí da academia."
+      ]
+    },
+    {
+      "word": "standing order",
+      "translations": [
+        "transferência agendada recorrente"
+      ],
+      "senses": [
+        "Instrução pro banco transferir o mesmo valor com regularidade."
+      ],
+      "examples": [
+        "Agendei uma transferência recorrente pro aluguel.",
+        "Posso passar minha transferência agendada pro dia dez?"
+      ]
+    },
+    {
+      "word": "bank transfer",
+      "translations": [
+        "transferência bancária"
+      ],
+      "senses": [
+        "Pagamento enviado de uma conta bancária pra outra."
+      ],
+      "examples": [
+        "Posso pagar o pedreiro por transferência bancária?",
+        "A transferência caiu na manhã seguinte."
+      ]
+    },
+    {
+      "word": "bank statement",
+      "translations": [
+        "extrato bancário",
+        "extrato da conta"
+      ],
+      "senses": [
+        "Registro do dinheiro que entrou e saiu de uma conta bancária."
+      ],
+      "examples": [
+        "Vi um pagamento estranho no meu extrato bancário.",
+        "Você pode imprimir meu extrato mais recente?"
+      ]
+    },
+    {
+      "word": "savings",
+      "translations": [
+        "economias",
+        "dinheiro guardado"
+      ],
+      "senses": [
+        "Dinheiro que você guardou pra usar no futuro."
+      ],
+      "examples": [
+        "Usei parte das minhas economias pra trocar o aquecedor.",
+        "Guardamos nossas economias numa conta separada."
+      ]
+    },
+    {
+      "word": "interest rate",
+      "translations": [
+        "taxa de juros"
+      ],
+      "senses": [
+        "Percentual que você paga sobre dinheiro emprestado ou recebe sobre o dinheiro aplicado."
+      ],
+      "examples": [
+        "Nosso banco reduziu a taxa de juros da poupança.",
+        "Este empréstimo tem taxa de juros fixa."
+      ]
+    },
+    {
+      "word": "mortgage",
+      "translations": [
+        "financiamento imobiliário",
+        "empréstimo hipotecário"
+      ],
+      "senses": [
+        "Empréstimo geralmente feito por um banco pra comprar uma casa ou outro imóvel."
+      ],
+      "examples": [
+        "Estamos juntando dinheiro pra entrada antes de pedir o financiamento.",
+        "Eles finalmente quitaram o financiamento da casa no verão passado."
+      ]
+    },
+    {
+      "word": "repay",
+      "translations": [
+        "pagar de volta",
+        "devolver o dinheiro"
+      ],
+      "senses": [
+        "Devolver o dinheiro que pegou emprestado."
+      ],
+      "examples": [
+        "Posso pagar o que devo quando receber meu salário.",
+        "Ela decidiu antecipar o pagamento do empréstimo."
+      ]
+    },
+    {
+      "word": "pay off",
+      "translations": [
+        "quitar",
+        "pagar por inteiro"
+      ],
+      "senses": [
+        "Devolver todo o dinheiro que você deve."
+      ],
+      "examples": [
+        "Levei dois anos pra quitar o empréstimo.",
+        "Vou usar meu bônus pra quitar a dívida do cartão de crédito."
+      ]
+    },
+    {
+      "word": "overcharge",
+      "translations": [
+        "cobrar a mais",
+        "cobrar demais"
+      ],
+      "senses": [
+        "Fazer alguém pagar mais que o preço correto ou justo."
+      ],
+      "examples": [
+        "Aquela máquina costuma cobrar a mais pelo café grande.",
+        "Me cobraram duas libras a mais pelas maçãs."
+      ]
+    },
+    {
+      "word": "splurge",
+      "translations": [
+        "gastar mais pra se dar um luxo",
+        "desembolsar"
+      ],
+      "senses": [
+        "Gastar bastante num mimo ou em algo que você tem vontade de comprar."
+      ],
+      "examples": [
+        "Talvez eu gaste um pouco mais num bom casaco de inverno este ano.",
+        "Raramente gastamos muito com roupas de grife."
+      ]
+    },
+    {
+      "word": "haggle",
+      "translations": [
+        "pechinchar",
+        "negociar o preço"
+      ],
+      "senses": [
+        "Conversar com quem vende pra tentar baixar o preço."
+      ],
+      "examples": [
+        "É normal pechinchar nesta feira?",
+        "A gente negociou o preço do tapete."
+      ]
+    },
+    {
+      "word": "resell",
+      "translations": [
+        "revender"
+      ],
+      "senses": [
+        "Vender algo que você comprou de outra pessoa."
+      ],
+      "examples": [
+        "Vou revender a bicicleta quando ela ficar pequena pro meu filho.",
+        "Tem gente que compra bolsas de grife só pra revender."
+      ]
+    },
+    {
+      "word": "refund policy",
+      "translations": [
+        "política de reembolso",
+        "regras de devolução"
+      ],
+      "senses": [
+        "Regras do vendedor sobre quando você pode receber seu dinheiro de volta."
+      ],
+      "examples": [
+        "Qual é a política de reembolso de vocês pra produtos em promoção?",
+        "Não achei a política de reembolso no site deles."
+      ]
+    },
+    {
+      "word": "clearance",
+      "translations": [
+        "liquidação",
+        "queima de estoque"
+      ],
+      "senses": [
+        "Venda de produtos a preços baixos pra abrir espaço pra mercadoria nova."
+      ],
+      "examples": [
+        "Encontrei estas botas na seção de liquidação.",
+        "A loja de móveis faz uma liquidação toda primavera."
+      ]
+    },
+    {
+      "word": "shop around",
+      "translations": [
+        "pesquisar preços",
+        "comparar ofertas"
+      ],
+      "senses": [
+        "Comparar o que vendedores diferentes oferecem antes de decidir o que comprar."
+      ],
+      "examples": [
+        "Vamos pesquisar preços antes de escolher a geladeira nova.",
+        "Você pode achar um seguro mais barato se comparar as ofertas."
+      ]
+    },
+    {
+      "word": "stockroom",
+      "translations": [
+        "estoque da loja",
+        "depósito"
+      ],
+      "senses": [
+        "Cômodo onde a loja guarda os produtos antes de expor pra venda."
+      ],
+      "examples": [
+        "Vou ver se tem tamanho M no estoque.",
+        "As canecas novas ainda estão nas caixas no estoque."
+      ]
+    },
+    {
+      "word": "restock",
+      "translations": [
+        "repor o estoque",
+        "reabastecer"
+      ],
+      "senses": [
+        "Trazer mais produtos depois que parte deles foi vendida ou usada."
+      ],
+      "examples": [
+        "Quando vocês vão repor os suéteres azul-marinho do uniforme?",
+        "Os funcionários abastecem as prateleiras antes de a loja abrir."
+      ]
+    },
+    {
+      "word": "supplier",
+      "translations": [
+        "fornecedor"
+      ],
+      "senses": [
+        "Pessoa ou empresa que fornece mercadorias pra uma loja vender."
+      ],
+      "examples": [
+        "O mercadinho da esquina passou a comprar leite de um fornecedor local.",
+        "Nosso fornecedor aumentou o preço do café em grãos."
+      ]
+    },
+    {
+      "word": "item",
+      "translations": [
+        "item",
+        "produto"
+      ],
+      "senses": [
+        "Cada coisa que você pode comprar ou que aparece num comprovante."
+      ],
+      "examples": [
+        "Um produto do meu pedido nunca chegou.",
+        "Qual item foi escaneado duas vezes?"
+      ]
+    },
+    {
+      "word": "merchandise",
+      "translations": [
+        "mercadoria",
+        "produtos oficiais"
+      ],
+      "senses": [
+        "Produtos à venda, principalmente numa loja ou num evento."
+      ],
+      "examples": [
+        "A loja expõe produtos sazonais perto da entrada.",
+        "Compramos alguns produtos oficiais no show."
+      ]
+    },
+    {
+      "word": "packaging",
+      "translations": [
+        "embalagem"
+      ],
+      "senses": [
+        "Materiais que envolvem os produtos pra protegê-los ou facilitar a venda."
+      ],
+      "examples": [
+        "Guarde a embalagem original se quiser devolver o produto.",
+        "Só as embalagens daquela entrega encheram uma lixeira inteira."
+      ]
+    },
+    {
+      "word": "barcode",
+      "translations": [
+        "código de barras"
+      ],
+      "senses": [
+        "Conjunto de linhas impressas num produto que uma máquina lê pra identificá-lo."
+      ],
+      "examples": [
+        "O leitor não consegue ler este código de barras riscado.",
+        "Você encontra o código de barras no fundo da caixa."
+      ]
+    },
+    {
+      "word": "lump sum",
+      "translations": [
+        "pagamento único",
+        "valor pago de uma vez"
+      ],
+      "senses": [
+        "Quantia de dinheiro paga toda de uma vez."
+      ],
+      "examples": [
+        "Decidimos pagar o saldo de uma vez só.",
+        "Ela usou um pagamento único da aposentadoria pra quitar dívidas."
+      ]
+    },
+    {
+      "word": "cashpoint",
+      "translations": [
+        "caixa eletrônico"
+      ],
+      "senses": [
+        "Máquina de onde você pode sacar dinheiro da sua conta."
+      ],
+      "examples": [
+        "Tem algum caixa eletrônico perto do ponto de ônibus?",
+        "Só restavam notas de vinte libras no caixa eletrônico."
+      ]
+    }
+  ]
+}

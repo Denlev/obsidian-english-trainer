@@ -251,7 +251,22 @@ export function recordGrammar(
   now = new Date(),
 ): GrammarProgress {
   const p = (data.grammar[topic.id] ??= { review: true });
-  p.card = srs.review(p.card, gradeFrom(result.correct, result.total), now);
+  const previous = p.card;
+  const card = srs.review(previous, gradeFrom(result.correct, result.total), now);
+  const reps = previous?.reps ?? 0;
+  const earlyInterval = [1, 3, 7][reps];
+  if (earlyInterval !== undefined) {
+    // Bring a new rule back tomorrow, then keep early reviews close while FSRS can
+    // still bring weaker rules back sooner. Only update the date on a new answer.
+    const reviewedAt = new Date(card.lastReviewAt ?? now);
+    const due = new Date(reviewedAt);
+    due.setDate(due.getDate() + earlyInterval);
+    if (reps === 0 || due.getTime() < Date.parse(card.dueAt)) {
+      card.dueAt = due.toISOString();
+      card.scheduledDays = (due.getTime() - reviewedAt.getTime()) / 86_400_000;
+    }
+  }
+  p.card = card;
   rememberShown(p, result.shown, topic.exercises.length);
   if (result.practice) {
     if (!p.practicedAt) today(data, now).grammarNew = topic.id;

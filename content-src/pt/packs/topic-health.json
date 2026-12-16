@@ -1,0 +1,1350 @@
+{
+  "pack": "topic-health",
+  "lang": "pt",
+  "title": "Saúde e corpo",
+  "description": "Corpo, bem-estar, consultas, farmácia e hábitos",
+  "words": [
+    {
+      "word": "symptom",
+      "translations": [
+        "sintoma"
+      ],
+      "senses": [
+        "Mudança em como você se sente que pode indicar uma doença."
+      ],
+      "examples": [
+        "Quando você notou estes sintomas pela primeira vez?",
+        "Uma tosse seca era o único sintoma dela."
+      ]
+    },
+    {
+      "word": "ache",
+      "translations": [
+        "doer"
+      ],
+      "senses": [
+        "Sentir uma dor contínua que dura algum tempo."
+      ],
+      "examples": [
+        "Minhas pernas estão doendo depois da caminhada longa de ontem.",
+        "Os ombros dela estavam doendo no fim do dia."
+      ]
+    },
+    {
+      "word": "sore",
+      "translations": [
+        "dolorido",
+        "inflamado"
+      ],
+      "senses": [
+        "Que dói ou incomoda, sobretudo ao tocar ou mexer."
+      ],
+      "examples": [
+        "Acordei com dor de garganta.",
+        "Meus pés estão doloridos de ficar em pé o dia todo."
+      ]
+    },
+    {
+      "word": "fever",
+      "translations": [
+        "febre"
+      ],
+      "senses": [
+        "Temperatura do corpo acima do normal, muitas vezes causada por uma doença."
+      ],
+      "examples": [
+        "A febre dele baixou durante a noite.",
+        "Eu estava com febre e não conseguia me ajeitar de jeito nenhum."
+      ]
+    },
+    {
+      "word": "cough",
+      "translations": [
+        "tosse"
+      ],
+      "senses": [
+        "Saída repentina de ar pela garganta, geralmente com um som áspero."
+      ],
+      "examples": [
+        "Essa tosse não me deixa dormir.",
+        "Ainda estou com tosse depois daquele resfriado."
+      ]
+    },
+    {
+      "word": "headache",
+      "translations": [
+        "dor de cabeça"
+      ],
+      "senses": [
+        "Dor que você sente na cabeça."
+      ],
+      "examples": [
+        "Estou com dor de cabeça desde a hora do almoço.",
+        "Telas muito claras parecem piorar minha dor de cabeça."
+      ]
+    },
+    {
+      "word": "dizzy",
+      "translations": [
+        "tonto",
+        "com tontura"
+      ],
+      "senses": [
+        "Com a sensação de estar girando ou de que tudo ao redor está girando."
+      ],
+      "examples": [
+        "Fiquei tonto quando me levantei rápido demais.",
+        "Sente-se se ainda estiver tonto."
+      ]
+    },
+    {
+      "word": "nauseous",
+      "translations": [
+        "enjoado",
+        "com náusea"
+      ],
+      "senses": [
+        "Com a sensação de que você pode vomitar."
+      ],
+      "examples": [
+        "O cheiro do café da manhã me deu enjoo.",
+        "Ela ficou enjoada durante toda a viagem de ônibus."
+      ]
+    },
+    {
+      "word": "swollen",
+      "translations": [
+        "inchado"
+      ],
+      "senses": [
+        "Maior que o normal por causa de uma lesão ou doença."
+      ],
+      "examples": [
+        "Meu tornozelo ainda está inchado por causa do tombo de ontem.",
+        "O anel não saía do dedo inchado dela."
+      ]
+    },
+    {
+      "word": "rash",
+      "translations": [
+        "irritação na pele",
+        "erupção cutânea"
+      ],
+      "senses": [
+        "Área da pele irritada com marcas vermelhas ou bolinhas."
+      ],
+      "examples": [
+        "Fiquei com uma irritação na pele depois de usar aquele sabonete.",
+        "As manchas já se espalharam pra além do pulso?"
+      ]
+    },
+    {
+      "word": "bruise",
+      "translations": [
+        "mancha roxa",
+        "hematoma"
+      ],
+      "senses": [
+        "Marca escura que aparece depois de uma pancada que não abriu a pele."
+      ],
+      "examples": [
+        "Uma mancha roxa apareceu no meu quadril na manhã seguinte.",
+        "O hematoma foi ficando amarelo à medida que melhorava."
+      ]
+    },
+    {
+      "word": "sprain",
+      "translations": [
+        "torcer",
+        "sofrer uma entorse"
+      ],
+      "senses": [
+        "Machucar uma articulação ao esticar demais o tecido que a mantém no lugar."
+      ],
+      "examples": [
+        "Consegui torcer o pulso caindo da bicicleta.",
+        "Ele torceu o tornozelo na escada."
+      ]
+    },
+    {
+      "word": "infection",
+      "translations": [
+        "infecção"
+      ],
+      "senses": [
+        "Doença causada por microrganismos que se multiplicam no corpo."
+      ],
+      "examples": [
+        "O médico acha que estou com uma infecção no ouvido.",
+        "O corte cicatrizou sem sinais de infecção."
+      ]
+    },
+    {
+      "word": "allergy",
+      "translations": [
+        "alergia"
+      ],
+      "senses": [
+        "Reação do corpo a algo que normalmente é inofensivo."
+      ],
+      "examples": [
+        "Tenho alergia grave a amendoim.",
+        "A enfermeira anotou minha alergia a látex antes da injeção."
+      ]
+    },
+    {
+      "word": "recover",
+      "translations": [
+        "se recuperar",
+        "sarar"
+      ],
+      "senses": [
+        "Voltar a ter saúde ou força depois de uma doença ou lesão."
+      ],
+      "examples": [
+        "Levei uma semana pra me recuperar da gripe.",
+        "Ela está se recuperando bem da cirurgia no joelho."
+      ]
+    },
+    {
+      "word": "check-up",
+      "translations": [
+        "consulta de rotina",
+        "check-up"
+      ],
+      "senses": [
+        "Visita ao médico ou dentista pra conferir como vai sua saúde de modo geral."
+      ],
+      "examples": [
+        "Faço uma consulta de rotina com o dentista duas vezes por ano.",
+        "Me pesaram no último check-up."
+      ]
+    },
+    {
+      "word": "make an appointment",
+      "translations": [
+        "marcar uma consulta"
+      ],
+      "senses": [
+        "Combinar um horário pra ver um médico ou outro profissional."
+      ],
+      "examples": [
+        "Queria marcar uma consulta com o dentista.",
+        "Posso marcar uma consulta pra terça que vem?"
+      ]
+    },
+    {
+      "word": "prescription",
+      "translations": [
+        "receita médica"
+      ],
+      "senses": [
+        "Documento do médico que permite obter um remédio específico."
+      ],
+      "examples": [
+        "Posso buscar os remédios da minha receita hoje à tarde?",
+        "Esse creme só é vendido com receita."
+      ]
+    },
+    {
+      "word": "dose",
+      "translations": [
+        "dose"
+      ],
+      "senses": [
+        "Quantidade de um remédio que se toma de uma vez."
+      ],
+      "examples": [
+        "Anotei a hora em que tomei a última dose.",
+        "O rótulo indica a dose pra cada faixa etária."
+      ]
+    },
+    {
+      "word": "pharmacy",
+      "translations": [
+        "farmácia"
+      ],
+      "senses": [
+        "Lugar que prepara ou vende remédios."
+      ],
+      "examples": [
+        "Tem alguma farmácia aberta aos domingos?",
+        "Vou passar na farmácia pra comprar um remédio pra tosse."
+      ]
+    },
+    {
+      "word": "painkiller",
+      "translations": [
+        "remédio pra dor",
+        "analgésico"
+      ],
+      "senses": [
+        "Remédio que reduz a dor."
+      ],
+      "examples": [
+        "O analgésico me ajudou a dormir um pouco.",
+        "Contei ao dentista quais analgésicos eu já tinha tomado."
+      ]
+    },
+    {
+      "word": "side effect",
+      "translations": [
+        "efeito colateral"
+      ],
+      "senses": [
+        "Efeito indesejado causado por um remédio ou tratamento."
+      ],
+      "examples": [
+        "Sonolência é um possível efeito colateral deste remédio.",
+        "Perguntei se dor de cabeça era um efeito colateral comum."
+      ]
+    },
+    {
+      "word": "blood test",
+      "translations": [
+        "exame de sangue"
+      ],
+      "senses": [
+        "Exame feito com uma pequena quantidade de sangue."
+      ],
+      "examples": [
+        "O resultado do meu exame de sangue saiu na terça.",
+        "Amanhã tenho exame de sangue antes do trabalho."
+      ]
+    },
+    {
+      "word": "blood pressure",
+      "translations": [
+        "pressão arterial"
+      ],
+      "senses": [
+        "Força que o sangue exerce sobre as paredes dos vasos sanguíneos."
+      ],
+      "examples": [
+        "A enfermeira mediu minha pressão antes da consulta.",
+        "Meu pai mede a pressão em casa."
+      ]
+    },
+    {
+      "word": "dentist",
+      "translations": [
+        "dentista"
+      ],
+      "senses": [
+        "Profissional que cuida dos dentes e trata problemas dentários."
+      ],
+      "examples": [
+        "O dentista achou uma rachadura num dente do fundo.",
+        "Quando foi a última vez que você foi ao dentista?"
+      ]
+    },
+    {
+      "word": "sneeze",
+      "translations": [
+        "espirrar"
+      ],
+      "senses": [
+        "Expulsar de repente ar pelo nariz e pela boca sem querer."
+      ],
+      "examples": [
+        "Espirro toda vez que tiro o pó do quarto.",
+        "Ela espirrou num lenço de papel."
+      ]
+    },
+    {
+      "word": "exhausted",
+      "translations": [
+        "exausto",
+        "esgotado"
+      ],
+      "senses": [
+        "Tão cansado que quase não tem energia."
+      ],
+      "examples": [
+        "Fiquei exausto depois de três noites de sono interrompido.",
+        "Depois da gripe, até uma caminhada curta deixava ela exausta."
+      ]
+    },
+    {
+      "word": "tenderness",
+      "translations": [
+        "sensibilidade ao toque",
+        "dor ao toque"
+      ],
+      "senses": [
+        "Dor ou desconforto quando se toca em uma parte do corpo."
+      ],
+      "examples": [
+        "O médico verificou se havia dor ao tocar na região das costelas.",
+        "Ainda sinto um pouco de dor quando toco no lugar onde bati o joelho."
+      ]
+    },
+    {
+      "word": "itchy",
+      "translations": [
+        "com coceira",
+        "que dá coceira"
+      ],
+      "senses": [
+        "Que dá vontade de coçar."
+      ],
+      "examples": [
+        "Meus olhos ficam coçando quando tem muito pólen no ar.",
+        "Essa picada de mosquito está coçando muito."
+      ]
+    },
+    {
+      "word": "strain",
+      "translations": [
+        "distender",
+        "forçar demais"
+      ],
+      "senses": [
+        "Machucar um músculo ao esticar demais ou fazer esforço demais."
+      ],
+      "examples": [
+        "Distendi um músculo das costas levantando uma caixa pesada.",
+        "É fácil distender um músculo da panturrilha em subidas íngremes."
+      ]
+    },
+    {
+      "word": "allergic",
+      "translations": [
+        "alérgico"
+      ],
+      "senses": [
+        "Que tem ou é causado por uma reação do corpo a certa substância."
+      ],
+      "examples": [
+        "Você tem alergia a algum remédio?",
+        "Ele teve uma reação alérgica ao creme novo."
+      ]
+    },
+    {
+      "word": "recovery",
+      "translations": [
+        "recuperação"
+      ],
+      "senses": [
+        "Processo de voltar a ficar bem depois de uma doença ou lesão."
+      ],
+      "examples": [
+        "Minha recuperação foi mais lenta do que eu esperava.",
+        "Foi ficando mais fácil andar conforme eu me recuperava."
+      ]
+    },
+    {
+      "word": "ankle",
+      "translations": [
+        "tornozelo"
+      ],
+      "senses": [
+        "Articulação que liga o pé à perna."
+      ],
+      "examples": [
+        "Torci o tornozelo ao descer do meio-fio.",
+        "O médico apalpou a região do tornozelo pra ver se estava inchada."
+      ]
+    },
+    {
+      "word": "wrist",
+      "translations": [
+        "pulso"
+      ],
+      "senses": [
+        "Articulação entre a mão e o braço."
+      ],
+      "examples": [
+        "Meu pulso dói depois de um dia inteiro no teclado.",
+        "A enfermeira colocou uma pulseira no meu pulso."
+      ]
+    },
+    {
+      "word": "elbow",
+      "translations": [
+        "cotovelo"
+      ],
+      "senses": [
+        "Articulação no meio do braço que permite dobrá-lo."
+      ],
+      "examples": [
+        "Bati o cotovelo no batente da porta.",
+        "Você consegue dobrar o cotovelo mais um pouco?"
+      ]
+    },
+    {
+      "word": "shin",
+      "translations": [
+        "canela"
+      ],
+      "senses": [
+        "Parte da frente da perna abaixo do joelho."
+      ],
+      "examples": [
+        "Bati a canela na quina do banco.",
+        "Minhas canelas doem depois de correr na calçada."
+      ]
+    },
+    {
+      "word": "calf",
+      "translations": [
+        "panturrilha",
+        "batata da perna"
+      ],
+      "senses": [
+        "Parte musculosa de trás da perna abaixo do joelho."
+      ],
+      "examples": [
+        "Minha panturrilha esquerda ficou tensa no meio da corrida.",
+        "Ela sentiu uma dor repentina na panturrilha."
+      ]
+    },
+    {
+      "word": "thigh",
+      "translations": [
+        "coxa"
+      ],
+      "senses": [
+        "Parte de cima da perna, entre o quadril e o joelho."
+      ],
+      "examples": [
+        "Estou com uma mancha roxa na parte da frente da coxa.",
+        "Minhas coxas ficaram rígidas depois da aula de bicicleta."
+      ]
+    },
+    {
+      "word": "hip",
+      "translations": [
+        "quadril"
+      ],
+      "senses": [
+        "Região na lateral do corpo onde a perna se liga ao tronco."
+      ],
+      "examples": [
+        "O quadril da vovó dói quando ela sobe escadas.",
+        "Escorreguei e caí de lado, em cima do quadril."
+      ]
+    },
+    {
+      "word": "rib",
+      "translations": [
+        "costela"
+      ],
+      "senses": [
+        "Um dos ossos curvos que ficam em volta do peito."
+      ],
+      "examples": [
+        "Machuquei uma costela quando caí da escada.",
+        "Ela sentiu uma pontada embaixo das costelas."
+      ]
+    },
+    {
+      "word": "spine",
+      "translations": [
+        "coluna vertebral",
+        "coluna"
+      ],
+      "senses": [
+        "Fileira de ossos que vai pelo meio das costas."
+      ],
+      "examples": [
+        "O exame mostrou uma pequena curva na minha coluna.",
+        "Senti a cadeira pressionando minha coluna."
+      ]
+    },
+    {
+      "word": "heel",
+      "translations": [
+        "calcanhar"
+      ],
+      "senses": [
+        "Parte de trás do pé, abaixo do tornozelo."
+      ],
+      "examples": [
+        "Meu tênis novo ficou raspando no calcanhar.",
+        "Estou com uma bolha em um dos calcanhares."
+      ]
+    },
+    {
+      "word": "waist",
+      "translations": [
+        "cintura"
+      ],
+      "senses": [
+        "Parte do corpo entre as costelas e o quadril."
+      ],
+      "examples": [
+        "Sinto uma dor leve e contínua logo acima da cintura.",
+        "A enfermeira mediu minha cintura no check-up."
+      ]
+    },
+    {
+      "word": "jaw",
+      "translations": [
+        "mandíbula",
+        "maxilar"
+      ],
+      "senses": [
+        "Parte superior ou inferior da boca que sustenta os dentes."
+      ],
+      "examples": [
+        "Meu maxilar estala quando abro bem a boca.",
+        "Acordei com a mandíbula travada."
+      ]
+    },
+    {
+      "word": "gums",
+      "translations": [
+        "gengivas"
+      ],
+      "senses": [
+        "Tecido macio e rosado que fica em volta da base dos dentes."
+      ],
+      "examples": [
+        "Minhas gengivas sangram quando escovo os dentes.",
+        "O dentista disse que minhas gengivas pareciam saudáveis."
+      ]
+    },
+    {
+      "word": "tongue",
+      "translations": [
+        "língua"
+      ],
+      "senses": [
+        "Parte macia da boca que ajuda a sentir sabores e a falar."
+      ],
+      "examples": [
+        "Queimei a língua com chá quente.",
+        "O dentista percebeu uma feridinha na minha língua."
+      ]
+    },
+    {
+      "word": "eyelid",
+      "translations": [
+        "pálpebra"
+      ],
+      "senses": [
+        "Pele que cobre o olho quando você fecha os olhos."
+      ],
+      "examples": [
+        "Minha pálpebra de cima estava inchada quando acordei.",
+        "Uma das minhas pálpebras começou a tremer depois de uma noite sem dormir."
+      ]
+    },
+    {
+      "word": "nostril",
+      "translations": [
+        "narina"
+      ],
+      "senses": [
+        "Uma das duas aberturas na parte de baixo do nariz."
+      ],
+      "examples": [
+        "Minha narina esquerda está completamente entupida.",
+        "A enfermeira colocou a pontinha logo na entrada de uma narina."
+      ]
+    },
+    {
+      "word": "scalp",
+      "translations": [
+        "couro cabeludo"
+      ],
+      "senses": [
+        "Pele da cabeça onde nasce o cabelo."
+      ],
+      "examples": [
+        "Esse xampu me dá coceira no couro cabeludo.",
+        "O médico examinou as áreas ressecadas do meu couro cabeludo."
+      ]
+    },
+    {
+      "word": "joint",
+      "translations": [
+        "articulação",
+        "junta"
+      ],
+      "senses": [
+        "Lugar onde dois ossos se encontram e que geralmente permite movimento."
+      ],
+      "examples": [
+        "As articulações dos meus dedos ficam rígidas de manhã.",
+        "Qual articulação dói mais quando você dobra a perna?"
+      ]
+    },
+    {
+      "word": "muscle",
+      "translations": [
+        "músculo"
+      ],
+      "senses": [
+        "Parte do corpo que se contrai e relaxa pra produzir movimento."
+      ],
+      "examples": [
+        "Distendi um músculo tentando alcançar a prateleira de cima.",
+        "A massagem ajudou a relaxar os músculos dos meus ombros."
+      ]
+    },
+    {
+      "word": "lung",
+      "translations": [
+        "pulmão"
+      ],
+      "senses": [
+        "Um dos dois órgãos do peito que você usa pra respirar."
+      ],
+      "examples": [
+        "O médico escutou meus pulmões enquanto eu respirava fundo.",
+        "O exame mostrou líquido em volta de um dos pulmões."
+      ]
+    },
+    {
+      "word": "bladder",
+      "translations": [
+        "bexiga"
+      ],
+      "senses": [
+        "Órgão que guarda a urina antes de ela sair do corpo."
+      ],
+      "examples": [
+        "O exame precisa ser feito com a bexiga cheia.",
+        "Meu médico perguntou se eu já tinha tido alguma infecção na bexiga."
+      ]
+    },
+    {
+      "word": "pulse",
+      "translations": [
+        "pulso",
+        "pulsação"
+      ],
+      "senses": [
+        "Batida que dá pra sentir quando o sangue passa pelos vasos do corpo."
+      ],
+      "examples": [
+        "A enfermeira sentiu meu pulso no punho.",
+        "Minha pulsação ainda estava acelerada depois da corrida."
+      ]
+    },
+    {
+      "word": "heartbeat",
+      "translations": [
+        "batimento cardíaco",
+        "batida do coração"
+      ],
+      "senses": [
+        "Uma batida do coração ou o ritmo dessas batidas."
+      ],
+      "examples": [
+        "No quarto silencioso, eu conseguia ouvir meu coração bater.",
+        "O médico verificou se meus batimentos estavam regulares."
+      ]
+    },
+    {
+      "word": "breathless",
+      "translations": [
+        "sem fôlego",
+        "ofegante"
+      ],
+      "senses": [
+        "Com dificuldade pra puxar ar suficiente ou respirar normalmente."
+      ],
+      "examples": [
+        "Fico sem fôlego só de subir aquela ladeira a pé.",
+        "Ela ficou ofegante depois de subir as escadas com as compras."
+      ]
+    },
+    {
+      "word": "pharmacist",
+      "translations": [
+        "farmacêutico"
+      ],
+      "senses": [
+        "Profissional que fornece remédios e orienta sobre como usar."
+      ],
+      "examples": [
+        "Perguntei ao farmacêutico quais cremes estavam disponíveis.",
+        "O farmacêutico explicou como usar a bombinha."
+      ]
+    },
+    {
+      "word": "pill",
+      "translations": [
+        "comprimido",
+        "pílula"
+      ],
+      "senses": [
+        "Pedacinho sólido de remédio feito pra engolir."
+      ],
+      "examples": [
+        "Tenho dificuldade pra engolir comprimidos grandes.",
+        "Ela guarda os comprimidos num organizador semanal."
+      ]
+    },
+    {
+      "word": "capsule",
+      "translations": [
+        "cápsula"
+      ],
+      "senses": [
+        "Invólucro pequeno com remédio dentro, feito pra ser engolido inteiro."
+      ],
+      "examples": [
+        "O remédio vem em cápsulas ou em forma líquida.",
+        "Uma cápsula caiu da embalagem."
+      ]
+    },
+    {
+      "word": "ointment",
+      "translations": [
+        "pomada"
+      ],
+      "senses": [
+        "Remédio espesso que se passa na pele."
+      ],
+      "examples": [
+        "A pomada deixou uma mancha de gordura na minha manga.",
+        "Fui buscar a pomada pra minha pele ressecada."
+      ]
+    },
+    {
+      "word": "bandage",
+      "translations": [
+        "faixa",
+        "atadura"
+      ],
+      "senses": [
+        "Tira de tecido usada pra cobrir ou dar apoio a uma parte machucada."
+      ],
+      "examples": [
+        "A faixa se soltou durante a noite.",
+        "A enfermeira enrolou uma atadura no meu pulso."
+      ]
+    },
+    {
+      "word": "plaster",
+      "translations": [
+        "curativo adesivo"
+      ],
+      "senses": [
+        "Tira adesiva pequena com uma almofadinha pra cobrir um corte."
+      ],
+      "examples": [
+        "Você tem um curativo pra este corte?",
+        "O curativo caiu enquanto eu lavava as mãos."
+      ]
+    },
+    {
+      "word": "thermometer",
+      "translations": [
+        "termômetro"
+      ],
+      "senses": [
+        "Instrumento usado pra medir a temperatura."
+      ],
+      "examples": [
+        "O termômetro apitou antes que eu conseguisse ver a temperatura.",
+        "A gente guarda o termômetro no armário do banheiro."
+      ]
+    },
+    {
+      "word": "antibiotic",
+      "translations": [
+        "antibiótico"
+      ],
+      "senses": [
+        "Remédio usado pra tratar infecções causadas por bactérias."
+      ],
+      "examples": [
+        "O dentista receitou um antibiótico pra infecção.",
+        "Você já tomou este antibiótico antes?"
+      ]
+    },
+    {
+      "word": "over-the-counter",
+      "translations": [
+        "sem receita",
+        "de venda livre"
+      ],
+      "senses": [
+        "Que pode ser comprado na farmácia sem receita médica."
+      ],
+      "examples": [
+        "Comprei um creme sem receita pra irritação na pele.",
+        "Conte ao seu médico se você toma algum remédio sem receita."
+      ]
+    },
+    {
+      "word": "referral",
+      "translations": [
+        "encaminhamento"
+      ],
+      "senses": [
+        "Pedido do médico pra você passar por outro profissional ou serviço."
+      ],
+      "examples": [
+        "Preciso de encaminhamento pra consultar um especialista?",
+        "A clínica recebeu meu encaminhamento na semana passada."
+      ]
+    },
+    {
+      "word": "diagnosis",
+      "translations": [
+        "diagnóstico"
+      ],
+      "senses": [
+        "Identificação médica da causa dos sintomas de alguém."
+      ],
+      "examples": [
+        "Esperamos duas semanas por um diagnóstico.",
+        "O médico pediu mais um exame pra confirmar o diagnóstico."
+      ]
+    },
+    {
+      "word": "diagnose",
+      "translations": [
+        "diagnosticar",
+        "dar um diagnóstico"
+      ],
+      "senses": [
+        "Identificar uma doença com base nos sintomas ou nos resultados de exames."
+      ],
+      "examples": [
+        "Foram necessárias várias consultas pra diagnosticar o problema.",
+        "Ela recebeu o diagnóstico de asma aos doze anos."
+      ]
+    },
+    {
+      "word": "examine",
+      "translations": [
+        "examinar"
+      ],
+      "senses": [
+        "Olhar ou apalpar o corpo em busca de algum problema."
+      ],
+      "examples": [
+        "A médica perguntou se podia examinar meu ombro.",
+        "O dentista examinou o fundo da minha boca."
+      ]
+    },
+    {
+      "word": "swab",
+      "translations": [
+        "cotonete de coleta",
+        "amostra coletada com cotonete"
+      ],
+      "senses": [
+        "Haste com ponta macia ou amostra coletada usando essa haste."
+      ],
+      "examples": [
+        "A enfermeira coletou uma amostra da minha garganta com um cotonete.",
+        "O médico usou um cotonete estéril pra limpar o corte."
+      ]
+    },
+    {
+      "word": "x-ray",
+      "translations": [
+        "raio X",
+        "radiografia"
+      ],
+      "senses": [
+        "Imagem feita com raios especiais pra ver dentro do corpo."
+      ],
+      "examples": [
+        "O raio X mostrou que meu pulso não estava quebrado.",
+        "Me mandaram tirar um raio X do tornozelo."
+      ]
+    },
+    {
+      "word": "scan",
+      "translations": [
+        "exame de imagem"
+      ],
+      "senses": [
+        "Exame médico que usa um aparelho pra fazer imagens de dentro do corpo."
+      ],
+      "examples": [
+        "O exame de imagem levou uns vinte minutos.",
+        "Consegui ver o bebê no ultrassom."
+      ]
+    },
+    {
+      "word": "injection",
+      "translations": [
+        "injeção"
+      ],
+      "senses": [
+        "Aplicação de um remédio líquido no corpo com uma agulha."
+      ],
+      "examples": [
+        "Meu braço ficou dolorido depois da injeção.",
+        "O dentista me deu uma injeção pra anestesiar a gengiva."
+      ]
+    },
+    {
+      "word": "stitches",
+      "translations": [
+        "pontos de sutura",
+        "pontos"
+      ],
+      "senses": [
+        "Laços de linha que mantêm uma ferida fechada enquanto ela cicatriza."
+      ],
+      "examples": [
+        "O corte acima do olho dele precisou de três pontos.",
+        "Voltei pra tirar os pontos."
+      ]
+    },
+    {
+      "word": "toothache",
+      "translations": [
+        "dor de dente"
+      ],
+      "senses": [
+        "Dor em um dente ou na região em volta dele."
+      ],
+      "examples": [
+        "Minha dor de dente piora quando bebo algo gelado.",
+        "Não consegui dormir por causa da dor de dente."
+      ]
+    },
+    {
+      "word": "waiting room",
+      "translations": [
+        "sala de espera"
+      ],
+      "senses": [
+        "Sala onde as pessoas ficam sentadas até a hora da consulta."
+      ],
+      "examples": [
+        "Pode se sentar na sala de espera, por favor.",
+        "A sala de espera estava cheia quando cheguei."
+      ]
+    },
+    {
+      "word": "migraine",
+      "translations": [
+        "enxaqueca"
+      ],
+      "senses": [
+        "Condição que costuma provocar dor de cabeça forte e sensibilidade à luz."
+      ],
+      "examples": [
+        "Ela ficou deitada num quarto escuro até a enxaqueca passar.",
+        "Tenho enxaqueca quando minha rotina de sono muda."
+      ]
+    },
+    {
+      "word": "indigestion",
+      "translations": [
+        "má digestão",
+        "indigestão"
+      ],
+      "senses": [
+        "Desconforto na parte de cima da barriga, muitas vezes depois de comer."
+      ],
+      "examples": [
+        "Costumo ficar com má digestão depois de uma refeição pesada.",
+        "O farmacêutico perguntou há quanto tempo eu estava com má digestão."
+      ]
+    },
+    {
+      "word": "heartburn",
+      "translations": [
+        "azia"
+      ],
+      "senses": [
+        "Sensação de queimação no peito causada pela subida do ácido do estômago."
+      ],
+      "examples": [
+        "Comer tarde da noite me dá azia.",
+        "Ela disse que a dor parecia um pouco com azia."
+      ]
+    },
+    {
+      "word": "diarrhoea",
+      "translations": [
+        "diarreia"
+      ],
+      "senses": [
+        "Problema que faz a pessoa evacuar com frequência e com fezes muito moles ou líquidas."
+      ],
+      "examples": [
+        "Estou com diarreia desde ontem de manhã.",
+        "Além das cólicas, você também teve diarreia?"
+      ]
+    },
+    {
+      "word": "constipation",
+      "translations": [
+        "prisão de ventre",
+        "constipação"
+      ],
+      "senses": [
+        "Dificuldade de ir ao banheiro pra evacuar."
+      ],
+      "examples": [
+        "Perguntei ao farmacêutico o que poderia ajudar com a prisão de ventre.",
+        "Ela sofreu com prisão de ventre depois da cirurgia."
+      ]
+    },
+    {
+      "word": "cramp",
+      "translations": [
+        "cãibra",
+        "cólica",
+        "espasmo"
+      ],
+      "senses": [
+        "Dor repentina causada por um músculo que se contrai sozinho."
+      ],
+      "examples": [
+        "Uma cãibra na panturrilha me acordou.",
+        "As cólicas na barriga começaram depois do almoço."
+      ]
+    },
+    {
+      "word": "blister",
+      "translations": [
+        "bolha"
+      ],
+      "senses": [
+        "Bolsinha de líquido sob a pele, muitas vezes causada por atrito."
+      ],
+      "examples": [
+        "Minhas botas novas me deram uma bolha.",
+        "Formou uma bolha no meu dedo depois da queimadura."
+      ]
+    },
+    {
+      "word": "wheeze",
+      "translations": [
+        "respirar com chiado"
+      ],
+      "senses": [
+        "Fazer um som agudo, como um assobio, ao respirar."
+      ],
+      "examples": [
+        "Começo a respirar com chiado quando corro no frio.",
+        "Ele estava respirando com chiado quando a enfermeira escutou o peito dele."
+      ]
+    },
+    {
+      "word": "faint",
+      "translations": [
+        "desmaiar",
+        "perder a consciência"
+      ],
+      "senses": [
+        "Perder a consciência de repente por um tempo curto."
+      ],
+      "examples": [
+        "Quase desmaiei quando vi a agulha.",
+        "Ela às vezes desmaia em lugares muito quentes."
+      ]
+    },
+    {
+      "word": "shiver",
+      "translations": [
+        "tremer"
+      ],
+      "senses": [
+        "Tremer um pouco sem querer, muitas vezes por frio ou doença."
+      ],
+      "examples": [
+        "Comecei a tremer mesmo com dois cobertores.",
+        "Ele estava tremendo quando medi a temperatura."
+      ]
+    },
+    {
+      "word": "vomit",
+      "translations": [
+        "vomitar"
+      ],
+      "senses": [
+        "Expelir pela boca a comida ou o líquido que estava no estômago."
+      ],
+      "examples": [
+        "A enfermeira perguntou se eu tinha vomitado desde a queda.",
+        "Alguns passageiros vomitaram durante a travessia agitada."
+      ]
+    },
+    {
+      "word": "dehydrated",
+      "translations": [
+        "desidratado"
+      ],
+      "senses": [
+        "Com pouca água no corpo."
+      ],
+      "examples": [
+        "Me senti desidratado depois de andar a tarde toda no calor.",
+        "A enfermeira verificou se eu estava desidratado."
+      ]
+    },
+    {
+      "word": "stiff",
+      "translations": [
+        "travado",
+        "rígido"
+      ],
+      "senses": [
+        "Difícil de mexer, muitas vezes por dor num músculo ou numa articulação."
+      ],
+      "examples": [
+        "Fiquei com o pescoço duro depois de dormir no sofá.",
+        "Os dedos dela ficam rígidos no frio."
+      ]
+    },
+    {
+      "word": "numb",
+      "translations": [
+        "dormente",
+        "sem sensibilidade"
+      ],
+      "senses": [
+        "Sem conseguir sentir toque ou dor em uma parte do corpo."
+      ],
+      "examples": [
+        "Meus lábios ainda estavam dormentes depois da consulta no dentista.",
+        "Dois dedos ficaram dormentes enquanto eu andava de bicicleta."
+      ]
+    },
+    {
+      "word": "drowsy",
+      "translations": [
+        "sonolento",
+        "com sono"
+      ],
+      "senses": [
+        "Com sono e dificuldade pra se manter alerta."
+      ],
+      "examples": [
+        "Aquele remédio pra tosse me dá sono.",
+        "Fiquei sonolento depois de esperar tanto na clínica."
+      ]
+    },
+    {
+      "word": "cut down on",
+      "translations": [
+        "reduzir",
+        "diminuir o consumo de"
+      ],
+      "senses": [
+        "Usar, comer ou beber menos de alguma coisa do que antes."
+      ],
+      "examples": [
+        "Estou tentando tomar menos bebidas açucaradas.",
+        "Passei a tomar menos café e comecei a dormir melhor."
+      ]
+    },
+    {
+      "word": "balanced diet",
+      "translations": [
+        "alimentação equilibrada",
+        "dieta balanceada"
+      ],
+      "senses": [
+        "Forma de se alimentar que inclui alimentos variados em quantidades adequadas."
+      ],
+      "examples": [
+        "Conversamos sobre como seria uma alimentação equilibrada pra mim.",
+        "Comer em horários regulares me ajuda a manter uma alimentação equilibrada."
+      ]
+    },
+    {
+      "word": "get some rest",
+      "translations": [
+        "descansar um pouco"
+      ],
+      "senses": [
+        "Relaxar ou dormir um pouco pra se sentir melhor."
+      ],
+      "examples": [
+        "Fui embora mais cedo pra descansar um pouco em casa.",
+        "Por que você não descansa um pouco antes da consulta?"
+      ]
+    },
+    {
+      "word": "come down with",
+      "translations": [
+        "pegar",
+        "ficar doente com"
+      ],
+      "senses": [
+        "Começar a ficar doente com uma doença específica."
+      ],
+      "examples": [
+        "Acho que peguei gripe.",
+        "Você pode pegar um resfriado a qualquer hora."
+      ]
+    },
+    {
+      "word": "pass out",
+      "translations": [
+        "desmaiar",
+        "apagar"
+      ],
+      "senses": [
+        "Perder a consciência de repente, geralmente por pouco tempo."
+      ],
+      "examples": [
+        "Achei que ia desmaiar de calor.",
+        "Ele costuma desmaiar quando vê sangue?"
+      ]
+    },
+    {
+      "word": "throw up",
+      "translations": [
+        "vomitar"
+      ],
+      "senses": [
+        "Passar mal e pôr pra fora o que estava no estômago."
+      ],
+      "examples": [
+        "Achei que fosse vomitar no ônibus.",
+        "Você vomitou de novo depois do café da manhã?"
+      ]
+    },
+    {
+      "word": "feel under the weather",
+      "translations": [
+        "se sentir meio mal",
+        "estar indisposto"
+      ],
+      "senses": [
+        "Se sentir um pouco doente ou pior que de costume."
+      ],
+      "examples": [
+        "Às vezes me sinto meio mal depois de uma noite sem dormir.",
+        "Ligue pra clínica se ainda estiver se sentindo mal amanhã."
+      ]
+    },
+    {
+      "word": "catch a cold",
+      "translations": [
+        "pegar um resfriado",
+        "se resfriar"
+      ],
+      "senses": [
+        "Pegar uma infecção comum que afeta o nariz e a garganta."
+      ],
+      "examples": [
+        "Parece que sempre pego um resfriado depois de visitar a família.",
+        "Você pegou o resfriado das crianças?"
+      ]
+    },
+    {
+      "word": "take a deep breath",
+      "translations": [
+        "respirar fundo",
+        "inspirar profundamente"
+      ],
+      "senses": [
+        "Puxar bastante ar devagar."
+      ],
+      "examples": [
+        "Respire fundo enquanto eu escuto seu peito.",
+        "Dói quando respiro fundo."
+      ]
+    }
+  ]
+}

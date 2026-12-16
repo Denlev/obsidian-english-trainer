@@ -1,0 +1,1392 @@
+{
+  "pack": "topic-documents",
+  "lang": "pt",
+  "title": "Documentos e serviços públicos",
+  "description": "Passaporte, visto, formulários, certidões, aluguel, seguro e filas",
+  "words": [
+    {
+      "word": "passport",
+      "translations": [
+        "passaporte"
+      ],
+      "senses": [
+        "Documento oficial que comprova sua identidade quando você viaja para outro país."
+      ],
+      "examples": [
+        "Meu passaporte vence em setembro.",
+        "Confira se o número do seu passaporte é o mesmo que está no formulário."
+      ]
+    },
+    {
+      "word": "visa",
+      "translations": [
+        "visto"
+      ],
+      "senses": [
+        "Permissão oficial para entrar ou permanecer em outro país."
+      ],
+      "examples": [
+        "Posso pedir o visto pela internet?",
+        "O visto dela permite que ela estude por seis meses."
+      ]
+    },
+    {
+      "word": "identity card",
+      "translations": [
+        "carteira de identidade",
+        "documento de identidade"
+      ],
+      "senses": [
+        "Cartão oficial com o seu nome e, geralmente, a sua foto."
+      ],
+      "examples": [
+        "Leve sua carteira de identidade quando for retirar a certidão.",
+        "Meu endereço antigo ainda consta na minha carteira de identidade."
+      ]
+    },
+    {
+      "word": "passport photo",
+      "translations": [
+        "foto para passaporte",
+        "foto de documento"
+      ],
+      "senses": [
+        "Foto pequena que segue as regras para passaportes ou documentos semelhantes."
+      ],
+      "examples": [
+        "O formulário pede uma foto recente no padrão de passaporte.",
+        "Minha foto para o passaporte foi recusada porque o fundo era escuro demais."
+      ]
+    },
+    {
+      "word": "consulate",
+      "translations": [
+        "consulado"
+      ],
+      "senses": [
+        "Escritório no exterior que atende cidadãos do país que representa e trata de assuntos como vistos."
+      ],
+      "examples": [
+        "O consulado devolveu meu passaporte pelo correio.",
+        "Ligamos para o consulado para perguntar sobre vistos de estudante."
+      ]
+    },
+    {
+      "word": "embassy",
+      "translations": [
+        "embaixada"
+      ],
+      "senses": [
+        "Principal representação oficial de um país em outro."
+      ],
+      "examples": [
+        "A embaixada informa o horário de atendimento no site.",
+        "Ela entrou em contato com a embaixada depois de perder o passaporte no exterior."
+      ]
+    },
+    {
+      "word": "nationality",
+      "translations": [
+        "nacionalidade",
+        "cidadania"
+      ],
+      "senses": [
+        "País ao qual você pertence oficialmente como cidadão."
+      ],
+      "examples": [
+        "Informe sua nacionalidade como aparece no passaporte.",
+        "Esse formulário pede sua nacionalidade?"
+      ]
+    },
+    {
+      "word": "residence permit",
+      "translations": [
+        "autorização de residência",
+        "permissão de residência"
+      ],
+      "senses": [
+        "Documento oficial que permite morar em um país."
+      ],
+      "examples": [
+        "Minha autorização de residência vale por três anos.",
+        "Levei minha autorização de residência para comprovar minha situação."
+      ]
+    },
+    {
+      "word": "work permit",
+      "translations": [
+        "autorização de trabalho",
+        "permissão de trabalho"
+      ],
+      "senses": [
+        "Documento oficial que autoriza alguém a trabalhar em um país."
+      ],
+      "examples": [
+        "A empresa pediu uma cópia da minha autorização de trabalho.",
+        "A autorização de trabalho dele chegou uma semana antes de ele começar."
+      ]
+    },
+    {
+      "word": "immigration",
+      "translations": [
+        "imigração",
+        "serviço de imigração"
+      ],
+      "senses": [
+        "Processo de se mudar para outro país para morar lá.",
+        "Órgão que verifica quem pode entrar ou permanecer em um país."
+      ],
+      "examples": [
+        "O centro ajuda quem acabou de chegar a preparar os documentos de imigração.",
+        "O serviço de imigração pediu prova de que eu podia me sustentar."
+      ]
+    },
+    {
+      "word": "application form",
+      "translations": [
+        "formulário de solicitação",
+        "formulário de inscrição"
+      ],
+      "senses": [
+        "Formulário que você preenche para fazer um pedido oficial."
+      ],
+      "examples": [
+        "Tem um formulário de solicitação para cada criança.",
+        "Baixei o formulário de solicitação no site da prefeitura."
+      ]
+    },
+    {
+      "word": "submit",
+      "translations": [
+        "enviar",
+        "entregar",
+        "protocolar"
+      ],
+      "senses": [
+        "Enviar ou entregar algo para análise ou decisão oficial."
+      ],
+      "examples": [
+        "Você pode enviar o formulário sem ir ao escritório.",
+        "Enviei meu pedido de renovação na sexta-feira passada."
+      ]
+    },
+    {
+      "word": "signature",
+      "translations": [
+        "assinatura"
+      ],
+      "senses": [
+        "Seu nome escrito do jeito que você costuma usar para aprovar um documento."
+      ],
+      "examples": [
+        "Sua assinatura vai no fim da segunda página.",
+        "O atendente percebeu que faltava uma assinatura."
+      ]
+    },
+    {
+      "word": "mandatory",
+      "translations": [
+        "obrigatório"
+      ],
+      "senses": [
+        "Exigido por uma lei ou regra."
+      ],
+      "examples": [
+        "A foto é obrigatória para esse tipo de cartão.",
+        "O site marca em vermelho os campos obrigatórios."
+      ]
+    },
+    {
+      "word": "incomplete",
+      "translations": [
+        "incompleto",
+        "com dados faltando"
+      ],
+      "senses": [
+        "Com alguma parte ou informação necessária faltando."
+      ],
+      "examples": [
+        "O órgão devolveu meu pedido porque estava incompleto.",
+        "Sua documentação está incompleta sem o contrato de aluguel."
+      ]
+    },
+    {
+      "word": "legible",
+      "translations": [
+        "legível"
+      ],
+      "senses": [
+        "Claro o suficiente para ler."
+      ],
+      "examples": [
+        "Mal dá para ler a data deste carimbo.",
+        "Por favor, escreva com letra legível."
+      ]
+    },
+    {
+      "word": "attach",
+      "translations": [
+        "anexar"
+      ],
+      "senses": [
+        "Acrescentar um documento ou arquivo a um formulário ou mensagem."
+      ],
+      "examples": [
+        "Anexe uma cópia digitalizada dos dois lados do cartão.",
+        "Anexei o arquivo errado ao meu pedido."
+      ]
+    },
+    {
+      "word": "photocopy",
+      "translations": [
+        "fotocópia",
+        "xerox",
+        "cópia em papel"
+      ],
+      "senses": [
+        "Cópia em papel de um documento feita em uma copiadora."
+      ],
+      "examples": [
+        "Uma fotocópia da certidão é suficiente?",
+        "Guarde uma cópia de tudo que você enviar."
+      ]
+    },
+    {
+      "word": "certified copy",
+      "translations": [
+        "cópia autenticada"
+      ],
+      "senses": [
+        "Cópia que uma pessoa autorizada confirma ser igual ao original."
+      ],
+      "examples": [
+        "Pediram uma cópia autenticada da minha certidão de nascimento.",
+        "Guardei o original e enviei uma cópia autenticada pelo correio."
+      ]
+    },
+    {
+      "word": "reference number",
+      "translations": [
+        "número de referência",
+        "número de protocolo"
+      ],
+      "senses": [
+        "Número usado para localizar uma solicitação, um processo ou um documento."
+      ],
+      "examples": [
+        "Informe seu número de protocolo quando ligar para o atendimento.",
+        "O e-mail traz o número de referência do seu pedido."
+      ]
+    },
+    {
+      "word": "expiry date",
+      "translations": [
+        "data de validade",
+        "data de vencimento"
+      ],
+      "senses": [
+        "Data a partir da qual um documento deixa de valer."
+      ],
+      "examples": [
+        "A data de validade está impressa abaixo da sua foto.",
+        "Li errado a data de validade da minha autorização de residência."
+      ]
+    },
+    {
+      "word": "renew",
+      "translations": [
+        "renovar",
+        "prorrogar"
+      ],
+      "senses": [
+        "Fazer um documento ou acordo valer por mais tempo."
+      ],
+      "examples": [
+        "Você pode renovar a autorização antes que ela vença.",
+        "Renovamos o seguro com a mesma empresa."
+      ]
+    },
+    {
+      "word": "fill in a form",
+      "translations": [
+        "preencher um formulário"
+      ],
+      "senses": [
+        "Colocar as informações pedidas nos espaços de um documento."
+      ],
+      "examples": [
+        "Você vai precisar preencher um formulário para mudar seu endereço.",
+        "Posso preencher o formulário lá no escritório?"
+      ]
+    },
+    {
+      "word": "sign here",
+      "translations": [
+        "assine aqui"
+      ],
+      "senses": [
+        "Instrução que mostra onde a pessoa deve colocar a assinatura."
+      ],
+      "examples": [
+        "Assine aqui para confirmar que você retirou o cartão, por favor.",
+        "Assino aqui ou no verso?"
+      ]
+    },
+    {
+      "word": "book an appointment",
+      "translations": [
+        "marcar um horário",
+        "agendar um atendimento"
+      ],
+      "senses": [
+        "Combinar um horário para encontrar alguém ou usar um serviço."
+      ],
+      "examples": [
+        "Preciso agendar um atendimento no consulado.",
+        "Você pode marcar um horário para a próxima quarta-feira?"
+      ]
+    },
+    {
+      "word": "expire",
+      "translations": [
+        "vencer",
+        "perder a validade"
+      ],
+      "senses": [
+        "Deixar de valer depois da data estipulada."
+      ],
+      "examples": [
+        "Seu visto vence antes de o curso terminar?",
+        "Minha carteira de identidade venceu enquanto eu estava no exterior."
+      ]
+    },
+    {
+      "word": "valid",
+      "translations": [
+        "válido",
+        "em vigor"
+      ],
+      "senses": [
+        "Aceito oficialmente e ainda em condições de ser usado."
+      ],
+      "examples": [
+        "Um passaporte do modelo antigo ainda vale?",
+        "O link para agendamento vale até a meia-noite."
+      ]
+    },
+    {
+      "word": "invalid",
+      "translations": [
+        "inválido",
+        "sem validade"
+      ],
+      "senses": [
+        "Que não pode ser aceito porque não atende às regras."
+      ],
+      "examples": [
+        "A falta de uma assinatura invalidou o formulário.",
+        "O cartão antigo perde a validade quando o novo é emitido."
+      ]
+    },
+    {
+      "word": "confirm",
+      "translations": [
+        "confirmar"
+      ],
+      "senses": [
+        "Dizer ou mostrar que uma informação ou um compromisso está correto."
+      ],
+      "examples": [
+        "Você pode confirmar se meu atendimento é na quinta-feira?",
+        "O órgão confirmou que meus documentos tinham chegado."
+      ]
+    },
+    {
+      "word": "verification",
+      "translations": [
+        "verificação",
+        "conferência"
+      ],
+      "senses": [
+        "Processo de conferir se uma informação é verdadeira ou está correta."
+      ],
+      "examples": [
+        "A verificação de identidade levou menos de cinco minutos.",
+        "Eles ficaram com a certidão original para conferência."
+      ]
+    },
+    {
+      "word": "stamp",
+      "translations": [
+        "carimbo",
+        "selo"
+      ],
+      "senses": [
+        "Marca colocada num documento para registrar um uso ou uma aprovação oficial."
+      ],
+      "examples": [
+        "Tem um carimbo de entrada na página seis do meu passaporte.",
+        "A certidão precisa do carimbo oficial da escola."
+      ]
+    },
+    {
+      "word": "notarise",
+      "translations": [
+        "autenticar em cartório",
+        "reconhecer firma"
+      ],
+      "senses": [
+        "Pedir a um tabelião ou outro profissional autorizado que verifique e certifique um documento."
+      ],
+      "examples": [
+        "Também preciso autenticar a tradução em cartório?",
+        "Ela pagou para reconhecer firma nas duas assinaturas."
+      ]
+    },
+    {
+      "word": "translation",
+      "translations": [
+        "tradução"
+      ],
+      "senses": [
+        "Versão escrita ou falada de algo em outro idioma."
+      ],
+      "examples": [
+        "O consulado precisa de uma tradução da minha certidão de nascimento.",
+        "Digitalize a tradução e o original em um único arquivo."
+      ]
+    },
+    {
+      "word": "certified translation",
+      "translations": [
+        "tradução certificada",
+        "tradução juramentada"
+      ],
+      "senses": [
+        "Tradução acompanhada de uma declaração formal de que ela é fiel ao original."
+      ],
+      "examples": [
+        "Vocês aceitam tradução certificada enviada por e-mail?",
+        "A tradução certificada veio com a assinatura do tradutor."
+      ]
+    },
+    {
+      "word": "birth certificate",
+      "translations": [
+        "certidão de nascimento"
+      ],
+      "senses": [
+        "Documento oficial que registra o nascimento de alguém."
+      ],
+      "examples": [
+        "Corrigiram a grafia na certidão de nascimento do nosso filho.",
+        "Posso pedir uma nova certidão de nascimento pelo correio?"
+      ]
+    },
+    {
+      "word": "marriage certificate",
+      "translations": [
+        "certidão de casamento"
+      ],
+      "senses": [
+        "Documento oficial que comprova que duas pessoas são casadas."
+      ],
+      "examples": [
+        "Mandamos traduzir nossa certidão de casamento para o francês.",
+        "Leve a certidão de casamento se você mudou de sobrenome."
+      ]
+    },
+    {
+      "word": "proof of address",
+      "translations": [
+        "comprovante de endereço",
+        "comprovante de residência"
+      ],
+      "senses": [
+        "Documento que mostra onde você mora."
+      ],
+      "examples": [
+        "Extrato bancário vale como comprovante de endereço?",
+        "Não consegui fazer o cadastro sem comprovante de endereço."
+      ]
+    },
+    {
+      "word": "proof of income",
+      "translations": [
+        "comprovante de renda",
+        "comprovação de renda"
+      ],
+      "senses": [
+        "Documento ou conjunto de documentos que mostra quanto você ganha."
+      ],
+      "examples": [
+        "A imobiliária quer um comprovante de renda antes de sexta.",
+        "Posso usar meus contracheques como comprovante de renda?"
+      ]
+    },
+    {
+      "word": "utility bill",
+      "translations": [
+        "conta de consumo",
+        "conta de água, luz ou gás"
+      ],
+      "senses": [
+        "Conta de um serviço como água, luz ou gás."
+      ],
+      "examples": [
+        "Leve uma conta recente de água, luz ou gás no seu nome.",
+        "A conta ainda está no nome do inquilino anterior."
+      ]
+    },
+    {
+      "word": "personal details",
+      "translations": [
+        "dados pessoais",
+        "informações pessoais"
+      ],
+      "senses": [
+        "Informações sobre alguém, como nome, endereço ou data de nascimento."
+      ],
+      "examples": [
+        "Confira seus dados pessoais antes de clicar em “enviar”.",
+        "Copiaram meus dados pessoais do formulário antigo."
+      ]
+    },
+    {
+      "word": "date of birth",
+      "translations": [
+        "data de nascimento"
+      ],
+      "senses": [
+        "Dia, mês e ano em que uma pessoa nasceu."
+      ],
+      "examples": [
+        "O atendente conferiu meu nome e minha data de nascimento.",
+        "Escreva sua data de nascimento nos campos indicados."
+      ]
+    },
+    {
+      "word": "place of birth",
+      "translations": [
+        "local de nascimento",
+        "naturalidade"
+      ],
+      "senses": [
+        "Cidade, região ou país onde alguém nasceu."
+      ],
+      "examples": [
+        "O nome do meu local de nascimento está escrito de formas diferentes nestes documentos.",
+        "Em “local de nascimento”, devo colocar a cidade ou o país?"
+      ]
+    },
+    {
+      "word": "given name",
+      "translations": [
+        "nome",
+        "prenome"
+      ],
+      "senses": [
+        "Nome pessoal, sem o sobrenome da família."
+      ],
+      "examples": [
+        "Meu nome não aparece no e-mail de confirmação.",
+        "Digite seu prenome exatamente como aparece no passaporte."
+      ]
+    },
+    {
+      "word": "maiden name",
+      "translations": [
+        "nome de solteira",
+        "sobrenome de solteira"
+      ],
+      "senses": [
+        "Sobrenome que uma mulher usava antes de mudá-lo ao se casar."
+      ],
+      "examples": [
+        "Meu diploma ainda está no meu nome de solteira.",
+        "Também preciso informar meu sobrenome de solteira?"
+      ]
+    },
+    {
+      "word": "marital status",
+      "translations": [
+        "estado civil"
+      ],
+      "senses": [
+        "Situação de uma pessoa quanto a ser solteira, casada, divorciada ou viúva."
+      ],
+      "examples": [
+        "O formulário tem um campo para o estado civil.",
+        "Como atualizo meu estado civil no cadastro?"
+      ]
+    },
+    {
+      "word": "postcode",
+      "translations": [
+        "código postal",
+        "CEP"
+      ],
+      "senses": [
+        "Código com letras ou números que ajuda a separar e entregar correspondência."
+      ],
+      "examples": [
+        "O sistema não conseguiu localizar meu endereço pelo código postal.",
+        "Deixei um espaço no meio do código postal."
+      ]
+    },
+    {
+      "word": "permanent address",
+      "translations": [
+        "endereço fixo",
+        "endereço permanente"
+      ],
+      "senses": [
+        "Endereço da sua residência habitual, mesmo que você esteja temporariamente em outro lugar."
+      ],
+      "examples": [
+        "Usei a casa dos meus pais como meu endereço fixo.",
+        "Os estudantes precisam informar um endereço fixo neste formulário?"
+      ]
+    },
+    {
+      "word": "register office",
+      "translations": [
+        "cartório de registro civil",
+        "serviço de registro civil"
+      ],
+      "senses": [
+        "Órgão local que registra oficialmente nascimentos, casamentos e mortes."
+      ],
+      "examples": [
+        "Marcamos a cerimônia no cartório de registro civil.",
+        "O cartório nos enviou uma cópia da certidão."
+      ]
+    },
+    {
+      "word": "take a number",
+      "translations": [
+        "pegar uma senha",
+        "retirar uma senha"
+      ],
+      "senses": [
+        "Pegar um papel numerado e esperar chamarem sua vez."
+      ],
+      "examples": [
+        "Pegue uma senha e espere perto da tela.",
+        "Preciso pegar uma senha para retirar os documentos?"
+      ]
+    },
+    {
+      "word": "in person",
+      "translations": [
+        "pessoalmente",
+        "presencialmente"
+      ],
+      "senses": [
+        "Indo você mesmo ao local, sem usar correio, telefone ou internet."
+      ],
+      "examples": [
+        "Você precisa retirar o passaporte pessoalmente.",
+        "Posso apresentar os documentos pessoalmente?"
+      ]
+    },
+    {
+      "word": "lease",
+      "translations": [
+        "contrato de aluguel",
+        "contrato de locação"
+      ],
+      "senses": [
+        "Acordo legal para usar um lugar ou bem mediante pagamentos regulares."
+      ],
+      "examples": [
+        "Nosso contrato de aluguel vai até o fim de agosto.",
+        "O contrato não permite animais de estimação no apartamento."
+      ]
+    },
+    {
+      "word": "tenancy",
+      "translations": [
+        "aluguel de imóvel",
+        "locação residencial"
+      ],
+      "senses": [
+        "Direito de morar em um imóvel alugado."
+      ],
+      "examples": [
+        "Meu aluguel começa no dia primeiro de junho.",
+        "Falamos com a imobiliária sobre encerrar a locação."
+      ]
+    },
+    {
+      "word": "tenancy agreement",
+      "translations": [
+        "contrato de aluguel residencial",
+        "contrato de locação"
+      ],
+      "senses": [
+        "Acordo que define as regras para alugar uma moradia."
+      ],
+      "examples": [
+        "A vaga de garagem consta no contrato de aluguel?",
+        "O contrato de aluguel está no nome de nós dois."
+      ]
+    },
+    {
+      "word": "rental",
+      "translations": [
+        "imóvel para alugar",
+        "imóvel alugado"
+      ],
+      "senses": [
+        "Lugar que você pode usar ou onde pode morar pagando regularmente."
+      ],
+      "examples": [
+        "Achei um imóvel para alugar por pouco tempo perto da estação.",
+        "Visitamos três imóveis para alugar antes de escolher este apartamento."
+      ]
+    },
+    {
+      "word": "sublet",
+      "translations": [
+        "sublocar",
+        "alugar para outra pessoa"
+      ],
+      "senses": [
+        "Alugar para outra pessoa parte ou todo o imóvel que você aluga."
+      ],
+      "examples": [
+        "Podemos sublocar o quarto que está sobrando?",
+        "Ela sublocou o apartamento enquanto estudava no exterior."
+      ]
+    },
+    {
+      "word": "evict",
+      "translations": [
+        "despejar"
+      ],
+      "senses": [
+        "Obrigar alguém a sair do lugar onde mora, geralmente por via judicial."
+      ],
+      "examples": [
+        "O proprietário tentou despejá-los antes do fim do contrato.",
+        "Eles receberam uma carta dizendo que o dono do imóvel poderia despejá-los."
+      ]
+    },
+    {
+      "word": "guarantor",
+      "translations": [
+        "fiador",
+        "garantidor"
+      ],
+      "senses": [
+        "Pessoa que se compromete a pagar se outra deixar de pagar."
+      ],
+      "examples": [
+        "A imobiliária pediu que eu apresentasse um fiador.",
+        "Minha tia concordou em ser minha fiadora no aluguel do apartamento."
+      ]
+    },
+    {
+      "word": "security deposit",
+      "translations": [
+        "depósito caução",
+        "caução"
+      ],
+      "senses": [
+        "Dinheiro guardado para cobrir possíveis danos ou aluguéis não pagos."
+      ],
+      "examples": [
+        "Pagamos o depósito caução antes de pegar as chaves.",
+        "Quando você vai devolver minha caução?"
+      ]
+    },
+    {
+      "word": "give notice",
+      "translations": [
+        "avisar com antecedência",
+        "comunicar o encerramento do contrato"
+      ],
+      "senses": [
+        "Avisar formalmente e com antecedência que um acordo vai terminar."
+      ],
+      "examples": [
+        "Precisamos avisar com antecedência antes de desocupar o imóvel.",
+        "Devo avisar por e-mail ou por carta?"
+      ]
+    },
+    {
+      "word": "sign a lease",
+      "translations": [
+        "assinar um contrato de aluguel"
+      ],
+      "senses": [
+        "Formalizar um acordo de aluguel colocando sua assinatura no contrato."
+      ],
+      "examples": [
+        "Vamos assinar um contrato de aluguel para um apartamento menor.",
+        "Leia sempre as condições de aluguel e reparos antes de assinar o contrato."
+      ]
+    },
+    {
+      "word": "insurer",
+      "translations": [
+        "seguradora"
+      ],
+      "senses": [
+        "Empresa que se compromete a cobrir determinados prejuízos conforme um contrato de seguro."
+      ],
+      "examples": [
+        "A seguradora pediu fotos da porta danificada.",
+        "Liguei para a seguradora para atualizar meu endereço."
+      ]
+    },
+    {
+      "word": "insurance policy",
+      "translations": [
+        "apólice de seguro",
+        "contrato de seguro"
+      ],
+      "senses": [
+        "Acordo que diz quais prejuízos a seguradora vai cobrir."
+      ],
+      "examples": [
+        "Leia a apólice antes de acionar o seguro.",
+        "Esta apólice cobre meu apartamento e tudo que tem dentro dele."
+      ]
+    },
+    {
+      "word": "policyholder",
+      "translations": [
+        "titular da apólice",
+        "contratante do seguro"
+      ],
+      "senses": [
+        "Pessoa ou organização indicada como titular de uma apólice de seguro."
+      ],
+      "examples": [
+        "Minha irmã é a titular do seguro residencial.",
+        "O titular da apólice precisa assinar o formulário de pedido de indenização."
+      ]
+    },
+    {
+      "word": "premium",
+      "translations": [
+        "prêmio do seguro",
+        "valor do seguro"
+      ],
+      "senses": [
+        "Valor que você paga para ter uma apólice de seguro."
+      ],
+      "examples": [
+        "O valor do seguro do meu carro subiu este ano.",
+        "Você pode pagar o prêmio do seguro em parcelas mensais."
+      ]
+    },
+    {
+      "word": "excess",
+      "translations": [
+        "franquia do seguro",
+        "franquia"
+      ],
+      "senses": [
+        "Parte de um prejuízo coberto pelo seguro que você paga do próprio bolso."
+      ],
+      "examples": [
+        "Nossa apólice tem franquia de duzentas libras.",
+        "Uma franquia mais alta geralmente deixa o seguro mais barato."
+      ]
+    },
+    {
+      "word": "insured",
+      "translations": [
+        "segurado",
+        "coberto pelo seguro"
+      ],
+      "senses": [
+        "Protegido por uma apólice contra determinados prejuízos."
+      ],
+      "examples": [
+        "Meu notebook está coberto pelo seguro quando o levo para fora de casa?",
+        "Nesta página só consta o nome do motorista segurado."
+      ]
+    },
+    {
+      "word": "insure",
+      "translations": [
+        "fazer um seguro",
+        "segurar"
+      ],
+      "senses": [
+        "Contratar proteção financeira contra determinados prejuízos ou danos."
+      ],
+      "examples": [
+        "Posso fazer um seguro para a bicicleta sem o comprovante original da compra?",
+        "Fizemos um seguro para o apartamento assim que nos mudamos."
+      ]
+    },
+    {
+      "word": "make a claim",
+      "translations": [
+        "acionar o seguro",
+        "pedir indenização à seguradora"
+      ],
+      "senses": [
+        "Pedir formalmente que a seguradora pague por um prejuízo."
+      ],
+      "examples": [
+        "Posso acionar o seguro por causa da janela quebrada?",
+        "Guarde a nota fiscal do conserto se pretende acionar o seguro."
+      ]
+    },
+    {
+      "word": "claim form",
+      "translations": [
+        "formulário de pedido de indenização",
+        "formulário de aviso de sinistro"
+      ],
+      "senses": [
+        "Documento que você preenche para pedir um pagamento à seguradora."
+      ],
+      "examples": [
+        "Coloque a data do acidente no formulário de pedido de indenização.",
+        "A seguradora me mandou o formulário de pedido de indenização por e-mail na manhã seguinte."
+      ]
+    },
+    {
+      "word": "accidental damage",
+      "translations": [
+        "dano acidental"
+      ],
+      "senses": [
+        "Dano causado por algo inesperado e sem intenção."
+      ],
+      "examples": [
+        "Esta apólice cobre danos acidentais ao meu celular?",
+        "Pagamos a mais pela cobertura de danos acidentais."
+      ]
+    },
+    {
+      "word": "contents insurance",
+      "translations": [
+        "seguro de bens da residência",
+        "seguro dos bens da casa"
+      ],
+      "senses": [
+        "Seguro que protege as coisas que você tem dentro de casa."
+      ],
+      "examples": [
+        "Fizemos um seguro para os bens da casa depois de comprar móveis novos.",
+        "O seguro dos bens da casa cobre um notebook num apartamento alugado?"
+      ]
+    },
+    {
+      "word": "third-party cover",
+      "translations": [
+        "cobertura contra danos a terceiros",
+        "seguro de responsabilidade civil"
+      ],
+      "senses": [
+        "Seguro que cobre danos que você causa a outras pessoas ou aos bens delas."
+      ],
+      "examples": [
+        "O seguro do meu carro só cobre danos a terceiros.",
+        "O aluguel inclui cobertura básica contra danos a terceiros."
+      ]
+    },
+    {
+      "word": "terminate",
+      "translations": [
+        "encerrar",
+        "rescindir"
+      ],
+      "senses": [
+        "Pôr fim oficialmente a um acordo ou contrato."
+      ],
+      "examples": [
+        "Com quanto tempo de antecedência preciso avisar para encerrar o contrato de aluguel?",
+        "Ela cancelou a apólice quando vendeu o carro."
+      ]
+    },
+    {
+      "word": "renewal",
+      "translations": [
+        "renovação",
+        "prorrogação"
+      ],
+      "senses": [
+        "Processo de fazer um documento ou acordo valer por mais tempo."
+      ],
+      "examples": [
+        "Meu seguro viagem precisa ser renovado no mês que vem.",
+        "Recebi um lembrete sobre a renovação da minha autorização."
+      ]
+    },
+    {
+      "word": "wear and tear",
+      "translations": [
+        "desgaste natural",
+        "desgaste pelo uso"
+      ],
+      "senses": [
+        "Danos ou mudanças que aparecem com o uso normal ao longo do tempo."
+      ],
+      "examples": [
+        "Isso é desgaste natural de anos de uso.",
+        "O proprietário aceitou que o desbotamento das cortinas era desgaste natural."
+      ]
+    },
+    {
+      "word": "queue",
+      "translations": [
+        "fila"
+      ],
+      "senses": [
+        "Linha de pessoas esperando a vez."
+      ],
+      "examples": [
+        "Tem uma fila separada para retirar passaportes.",
+        "A fila chegava ao lado de fora do prédio."
+      ]
+    },
+    {
+      "word": "waiting list",
+      "translations": [
+        "lista de espera"
+      ],
+      "senses": [
+        "Lista de pessoas que esperam por um serviço ou por uma vaga."
+      ],
+      "examples": [
+        "Ainda estamos na lista de espera por moradia da prefeitura.",
+        "Colocaram meu nome numa lista de espera para tentar um horário mais cedo."
+      ]
+    },
+    {
+      "word": "walk-in",
+      "translations": [
+        "sem agendamento",
+        "sem hora marcada"
+      ],
+      "senses": [
+        "Disponível para quem chega sem marcar um horário."
+      ],
+      "examples": [
+        "O escritório atende sem agendamento aos sábados de manhã.",
+        "Fomos a um centro que atende sem hora marcada para pedir orientação sobre moradia."
+      ]
+    },
+    {
+      "word": "appointment slot",
+      "translations": [
+        "horário de atendimento",
+        "vaga na agenda"
+      ],
+      "senses": [
+        "Horário reservado para um atendimento."
+      ],
+      "examples": [
+        "O primeiro horário disponível é na segunda-feira à tarde.",
+        "Alguém cancelou o horário e eu fiquei com a vaga."
+      ]
+    },
+    {
+      "word": "service desk",
+      "translations": [
+        "balcão de atendimento",
+        "guichê de atendimento"
+      ],
+      "senses": [
+        "Local onde funcionários tiram dúvidas ou ajudam as pessoas a usar um serviço."
+      ],
+      "examples": [
+        "Entregue o formulário no balcão de atendimento lá embaixo.",
+        "Pergunte no balcão de atendimento quais documentos você precisa levar."
+      ]
+    },
+    {
+      "word": "processing time",
+      "translations": [
+        "prazo de análise",
+        "tempo de processamento"
+      ],
+      "senses": [
+        "Tempo que um órgão precisa para analisar uma solicitação."
+      ],
+      "examples": [
+        "O prazo normal de análise é de dez dias úteis.",
+        "Confira o prazo de análise antes de reservar seu voo."
+      ]
+    },
+    {
+      "word": "pending",
+      "translations": [
+        "pendente",
+        "em análise"
+      ],
+      "senses": [
+        "Que ainda está aguardando decisão ou resultado."
+      ],
+      "examples": [
+        "Depois de seis semanas, meu pedido ainda está em análise.",
+        "O portal mostra dois pedidos pendentes no meu nome."
+      ]
+    },
+    {
+      "word": "approval",
+      "translations": [
+        "aprovação",
+        "autorização"
+      ],
+      "senses": [
+        "Permissão oficial para que uma solicitação possa seguir adiante."
+      ],
+      "examples": [
+        "Recebemos autorização para prorrogar nossas permissões de residência.",
+        "O pedido está aguardando aprovação do escritório local."
+      ]
+    },
+    {
+      "word": "reject",
+      "translations": [
+        "rejeitar",
+        "recusar",
+        "indeferir"
+      ],
+      "senses": [
+        "Não aceitar um pedido, uma solicitação ou um documento."
+      ],
+      "examples": [
+        "Recusaram o formulário porque esqueci de assinar.",
+        "O órgão vai recusar uma digitalização um pouco borrada?"
+      ]
+    },
+    {
+      "word": "eligible",
+      "translations": [
+        "ter direito",
+        "preencher os requisitos",
+        "elegível"
+      ],
+      "senses": [
+        "Que atende aos critérios para receber algo ou participar."
+      ],
+      "examples": [
+        "Estudantes podem participar deste programa habitacional?",
+        "Nenhum de nós tinha direito à taxa reduzida."
+      ]
+    },
+    {
+      "word": "entitlement",
+      "translations": [
+        "direito a receber",
+        "direito a um benefício"
+      ],
+      "senses": [
+        "Direito de receber algo conforme a lei ou um conjunto de regras."
+      ],
+      "examples": [
+        "A carta confirma seu direito à merenda escolar gratuita.",
+        "A prefeitura verifica se você tem direito ao benefício antes de pagar."
+      ]
+    },
+    {
+      "word": "authorise",
+      "translations": [
+        "autorizar",
+        "dar autorização"
+      ],
+      "senses": [
+        "Dar permissão oficial para alguém fazer algo."
+      ],
+      "examples": [
+        "Posso autorizar minha irmã a retirar os documentos?",
+        "Com esta carta, ele tem autorização para assinar em meu nome."
+      ]
+    },
+    {
+      "word": "consent",
+      "translations": [
+        "consentimento",
+        "autorização"
+      ],
+      "senses": [
+        "Permissão que uma pessoa dá para que algo seja feito."
+      ],
+      "examples": [
+        "Eles precisam do seu consentimento por escrito para compartilhar os registros.",
+        "Os dois pais deram autorização para o pedido de passaporte."
+      ]
+    },
+    {
+      "word": "register",
+      "translations": [
+        "cadastrar",
+        "registrar",
+        "se inscrever"
+      ],
+      "senses": [
+        "Colocar seu nome ou outros dados numa lista oficial."
+      ],
+      "examples": [
+        "Como faço para me cadastrar para votar no meu novo endereço?",
+        "Registramos o nascimento no cartório local."
+      ]
+    },
+    {
+      "word": "registration",
+      "translations": [
+        "cadastro",
+        "registro",
+        "inscrição"
+      ],
+      "senses": [
+        "Ato de incluir alguém ou algo numa lista oficial."
+      ],
+      "examples": [
+        "O cadastro online para o serviço leva alguns minutos.",
+        "Recebi um e-mail de confirmação logo depois de fazer o cadastro."
+      ]
+    },
+    {
+      "word": "registration number",
+      "translations": [
+        "número de registro",
+        "número de inscrição"
+      ],
+      "senses": [
+        "Número atribuído a alguém ou a algo no momento do registro oficial."
+      ],
+      "examples": [
+        "Informe o número da placa do veículo no formulário de estacionamento.",
+        "Seu número de registro aparece no canto superior da certidão."
+      ]
+    },
+    {
+      "word": "local authority",
+      "translations": [
+        "administração municipal",
+        "prefeitura"
+      ],
+      "senses": [
+        "Órgão que administra os serviços públicos de uma região."
+      ],
+      "examples": [
+        "Pergunte na prefeitura sobre a autorização para moradores estacionarem.",
+        "A administração municipal analisa os pedidos de vagas nas escolas."
+      ]
+    },
+    {
+      "word": "paperwork",
+      "translations": [
+        "documentação",
+        "papelada"
+      ],
+      "senses": [
+        "Formulários e documentos necessários para concluir um procedimento oficial."
+      ],
+      "examples": [
+        "Terminamos de preparar a documentação antes de mudar para o apartamento.",
+        "Perdi parte da papelada do meu visto."
+      ]
+    },
+    {
+      "word": "red tape",
+      "translations": [
+        "burocracia",
+        "excesso de formalidades"
+      ],
+      "senses": [
+        "Excesso de regras ou procedimentos oficiais que atrasam as coisas."
+      ],
+      "examples": [
+        "Era tanta burocracia que quase desistimos.",
+        "O novo formulário online reduz um pouco a burocracia."
+      ]
+    },
+    {
+      "word": "enclose",
+      "translations": [
+        "enviar junto",
+        "incluir no envelope"
+      ],
+      "senses": [
+        "Colocar um documento ou outro objeto dentro de uma carta ou encomenda."
+      ],
+      "examples": [
+        "Por favor, envie junto uma cópia do contrato de aluguel.",
+        "Coloquei junto um envelope selado para a resposta."
+      ]
+    },
+    {
+      "word": "collect",
+      "translations": [
+        "retirar",
+        "buscar"
+      ],
+      "senses": [
+        "Ir a um lugar pegar algo que já está pronto para você."
+      ],
+      "examples": [
+        "Vim retirar minha nova carteira de identidade.",
+        "Meu companheiro pode retirar a certidão em meu nome?"
+      ]
+    },
+    {
+      "word": "reissue",
+      "translations": [
+        "emitir novamente",
+        "emitir segunda via"
+      ],
+      "senses": [
+        "Produzir e entregar de novo um documento, muitas vezes com uma correção."
+      ],
+      "examples": [
+        "Vocês podem emitir a certidão de novo com a grafia correta?",
+        "Eles emitiram outra via da minha autorização depois que avisei que a tinha perdido."
+      ]
+    },
+    {
+      "word": "registered post",
+      "translations": [
+        "correspondência registrada",
+        "carta registrada"
+      ],
+      "senses": [
+        "Serviço postal que registra o envio e a entrega de uma correspondência."
+      ],
+      "examples": [
+        "Enviei a certidão original por carta registrada.",
+        "O envelope chegou por correspondência registrada hoje de manhã."
+      ]
+    },
+    {
+      "word": "join the queue",
+      "translations": [
+        "entrar na fila",
+        "pegar a fila"
+      ],
+      "senses": [
+        "Ir para o fim de uma fila de pessoas que estão esperando."
+      ],
+      "examples": [
+        "Por favor, entre na fila atrás da linha azul.",
+        "Preciso entrar na fila se já marquei um horário?"
+      ]
+    },
+    {
+      "word": "keep a copy",
+      "translations": [
+        "guardar uma cópia",
+        "ficar com uma cópia"
+      ],
+      "senses": [
+        "Guardar uma segunda versão de um documento para usar no futuro."
+      ],
+      "examples": [
+        "Guarde uma cópia do formulário antes de mandar pelo correio.",
+        "Sempre guardamos uma cópia do nosso contrato de aluguel assinado."
+      ]
+    }
+  ]
+}

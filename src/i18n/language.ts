@@ -3,6 +3,7 @@ export const LANGUAGES = {
   es: "Español",
   fr: "Français",
   de: "Deutsch",
+  pt: "Português (Brasil)",
 } as const;
 
 export type Language = keyof typeof LANGUAGES;

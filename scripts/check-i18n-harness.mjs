@@ -10,6 +10,7 @@ import { ru } from "../src/i18n/ru.ts";
 import { es } from "../src/i18n/es.ts";
 import { fr } from "../src/i18n/fr.ts";
 import { de } from "../src/i18n/de.ts";
+import { pt } from "../src/i18n/pt.ts";
 
 const chrome = process.env.EW_CHROMIUM || (process.platform === "darwin"
   ? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -129,6 +130,7 @@ const pages = {
   home: "appName", learn: "newWords", train: "training", grammar: "grammar",
   history: "history", words: "wordTable", materials: "materials",
 };
+const catalogs = { ru, es, fr, de, pt };
 
 try {
   if (screenshots) await mkdir(screenshots, { recursive: true });
@@ -141,7 +143,7 @@ try {
   for (const width of [1280, 375]) {
     const mobile = width === 375;
     await send("Emulation.setDeviceMetricsOverride", { width, height: mobile ? 812 : 900, deviceScaleFactor: 1, mobile });
-    for (const [language, catalog] of Object.entries({ ru, es, fr, de })) {
+    for (const [language, catalog] of Object.entries(catalogs)) {
       await send("Page.navigate", { url: `${base}/?bundled&lang=${language}${mobile ? "&mobile" : ""}` });
       await waitFor(`document.documentElement.lang === "${language}" && !!document.querySelector(".ew-language-button")`);
       for (const [page, key] of Object.entries(pages)) {
@@ -162,13 +164,13 @@ try {
   await waitFor('!!document.querySelector(".ew-language-button")');
   await evaluate('document.querySelector(".ew-language-button").focus(); document.querySelector(".ew-language-button").click()');
   assert.deepEqual(await evaluate('Array.from(document.querySelectorAll(".ew-language-options button")).map(b => [b.lang, b.textContent])'),
-    [["ru", "Русский"], ["es", "Español"], ["fr", "Français"], ["de", "Deutsch"]]);
-  assert.equal(await evaluate('document.querySelector(".ew-language-options [aria-pressed=true]").lang'), "de");
+    [["ru", "Русский"], ["es", "Español"], ["fr", "Français"], ["de", "Deutsch"], ["pt", "Português (Brasil)"]]);
+  assert.equal(await evaluate('document.querySelector(".ew-language-options [aria-pressed=true]").lang'), "pt");
   assert.ok(await evaluate('document.querySelector(".ew-language-button").getBoundingClientRect().height >= 44'));
   if (screenshots) {
     await delay(200);
     const { data } = await send("Page.captureScreenshot", { format: "png" });
-    await writeFile(join(screenshots, "de-375-switch.png"), Buffer.from(data, "base64"));
+    await writeFile(join(screenshots, "pt-375-switch.png"), Buffer.from(data, "base64"));
   }
   await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
   assert.ok(await evaluate('document.activeElement.classList.contains("ew-language-button") && !document.querySelector(".ew-language-options")'));
@@ -181,7 +183,7 @@ try {
   await waitFor('document.documentElement.lang === "fr" && !!document.querySelector(".ew-language-button")');
   await inspect(en.appName, ".ew-page", "fr", 375, "empty-home");
   assert.deepEqual(errors, []);
-  console.log("64 screen checks passed, plus the language switch, Settings, reload and empty-state checks.");
+  console.log(`${2 * Object.keys(catalogs).length * (Object.keys(pages).length + 1)} screen checks passed, plus the language switch, Settings, reload and empty-state checks.`);
 } finally {
   browser.kill();
   await new Promise((resolve) => {

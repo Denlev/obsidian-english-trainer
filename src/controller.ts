@@ -15,6 +15,8 @@ export interface PageIntent {
   daily?: boolean;
   /** Grammar: open this topic. */
   topic?: string;
+  /** Grammar: keep the training session available when opening a topic from feedback. */
+  fromTraining?: boolean;
   /** Grammar: start the topic's practice immediately. */
   practice?: boolean;
   /** Learn New Words (daily lesson): start with this dictionary. */

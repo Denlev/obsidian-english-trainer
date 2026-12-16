@@ -26,13 +26,14 @@ test("positions point at the word", () => {
   assert.equal(s.slice(m.start, m.end), "предлога");
 });
 
-test("finds all eight parts of speech in Spanish, French and German with inflections", () => {
+test("finds all eight parts of speech in the downloaded learner languages with inflections", () => {
   const examples = {
     es: "Sustantivos, adjetivas, adverbios, pronombres, preposiciones, los artículos, verbos y numerales.",
     fr: "Noms, adjectives, l’adverbe, pronoms, prépositions, l'article, verbes et numéraux.",
     de: "Nomina, Adjektiven, Adverbien, Pronomens, Präpositionen, Artikeln, Verben und Zahlwörtern.",
+    pt: "Substantivos, adjetivas, advérbios, pronomes, preposições, artigos, verbos e numerais.",
   };
-  for (const language of ["es", "fr", "de"] as const) {
+  for (const language of ["es", "fr", "de", "pt"] as const) {
     const matches = findTerms(examples[language], language);
     assert.deepEqual(matches.map(({ term }) => term.id), GLOSSARY.map(({ id }) => id));
     for (const { term } of matches) {
@@ -47,5 +48,6 @@ test("localized terms respect Unicode letter and combining-mark boundaries", () 
   assert.deepEqual(findTerms("éverbo verbografía superartículo verbo\u0301 artículo", "es").map(({ term }) => term.id), ["article"]);
   assert.deepEqual(findTerms("pronominal phénoms nomade nom", "fr").map(({ term }) => term.id), ["noun"]);
   assert.deepEqual(findTerms("Modalverb Artikelwort Adverb-genitiv («Pronomen»)", "de").map(({ term }) => term.id), ["pronoun"]);
+  assert.deepEqual(findTerms("préverbo superadjetivo verbo\u0301 artigo-definido «PREPOSIÇÕES»", "pt").map(({ term }) => term.id), ["preposition"]);
   assert.deepEqual(findTerms("предлогов, существительными", "ru"), findTerms("предлогов, существительными"));
 });
