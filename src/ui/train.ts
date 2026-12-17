@@ -520,6 +520,7 @@ export class TrainView extends View {
       h("section", { cls: "ew-card ew-word-card ew-gr-key" }, [
         h("div", { cls: "ew-card-title" }, [icon("book-open"), h("span", { text: i18n.t("recallRule") })]),
         h("h2", { cls: "ew-title", text: it.topic.title }),
+        it.topic.titleEn && it.topic.titleEn !== it.topic.title ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: it.topic.titleEn, attr: { lang: "en" } }) : null,
         revealed ? grammarKeyPoints(it.topic, i18n.language) : h("p", { cls: "ew-muted", text: i18n.t("recallRulePrompt") }),
       ]),
       h("footer", { cls: "ew-actions" }, [
