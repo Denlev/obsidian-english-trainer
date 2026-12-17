@@ -1,0 +1,32 @@
+{
+  "topic":"reported-questions",
+  "lang":"pt",
+  "title":"Como contar o que alguém perguntou",
+  "summary":"Use asked para relatar uma pergunta, com if, whether ou a mesma palavra que abriu a pergunta original.",
+  "article":"### Ela perguntou onde…\n\nUse **asked** para contar o que alguém perguntou. Depois dele, use **a ordem de uma afirmação**, como em português: “Ela perguntou onde eu morava.”\n\n- “Where do you live?” → She asked **where I lived**. — Ela perguntou onde eu morava.\n- “Are you ready?” → He asked **if we were ready**. — Ele perguntou se a gente estava pronto.\n\n### Dois tipos de pergunta\n\n| Pergunta | Comece o relato com | Exemplo |\n| --- | --- | --- |\n| com where, when, why, how… | a mesma palavra | asked **where** I lived |\n| de “sim” ou “não” | **if** ou **whether** (“se”) | asked **if** we were ready |\n\n### A ordem é a de uma afirmação\n\n| Pergunta | Relato |\n| --- | --- |\n| Where **is the bank**? | asked where **the bank was** |\n| Did **the parcel arrive**? | asked whether **the parcel had arrived** |\n| How much **does it cost**? | asked how much **it cost** |\n\n- **Quem ou o que está em questão** vem antes do verbo, como numa afirmação.\n- **Do, does, did** — tire essas palavras quando elas só servem para montar a pergunta original.\n- Depois de asked, é comum passar o verbo para um tempo anterior, como nos exemplos. Se a informação ainda vale, às vezes o tempo original também cabe.\n\nSe a pergunta era sobre **quem fez algo** (Who called?), o verbo já vem logo depois de who: She asked **who had called**.\n\n### No fim, coloque um ponto\n\nShe asked where I lived**.** — A frase toda conta o que alguém perguntou, então termina com ponto final.\n\n### Como lembrar\n\n- **Asked + where ou if + ordem de afirmação + ponto final.**\n- **Use a ordem de uma afirmação** e tire o do usado para formar a pergunta.\n\n### Erros comuns\n\n- ❌ She asked where was the station. → ✅ She asked **where the station was**. — Coloque the station antes de was.\n- ❌ They asked did I have a ticket. → ✅ They asked **if I had** a ticket. — Para relatar uma pergunta de “sim” ou “não”, use if e tire did.\n- ❌ He asked if where I worked. → ✅ He asked **where I worked**. — Where já abre o relato da pergunta.",
+  "keyPoints":[
+    "Mantenha where, when ou how ao relatar a pergunta. Se a pergunta era de “sim” ou “não”, use if ou whether.",
+    "Use a ordem de uma afirmação: asked where the bank was.",
+    "Tire do, does ou did quando eles só servem para montar a pergunta original: asked how much it cost."
+  ],
+  "exercises":[
+    {"explain":"Mantenha where e use a ordem de uma afirmação: the lift antes de was.","translation":"Ela perguntou onde ficava o elevador."},
+    {"explain":"Dá para responder “sim” ou “não” à pergunta sobre o frio, então use if.","translation":"O Max perguntou se eu estava com frio."},
+    {"explain":"Tire does e use a ordem de uma afirmação depois de how much: it cost.","translation":"Perguntei quanto custava."},
+    {"explain":"Depois de whether, coloque she antes de could para contar o que você perguntou à Sue.","translation":"Perguntei à Sue se ela sabia nadar."},
+    {"explain":"Mantenha when para relatar a pergunta sobre a hora em que a loja fechou.","translation":"Ele perguntou quando a loja tinha fechado."},
+    {"explain":"Who representa quem mandou o cartão, então use had sent logo depois.","translation":"Ela perguntou quem tinha mandado o cartão."},
+    {"explain":"Coloque I had depois de if para relatar a pergunta da Amy.","translation":"A Amy perguntou se eu tinha uma caneta."},
+    {"explain":"Mantenha why para relatar a pergunta sobre o motivo do atraso. Depois, use I was.","translation":"Meu pai perguntou por que eu tinha me atrasado."},
+    {"explain":"If e whether funcionam para relatar a pergunta sobre o ônibus estar lotado.","translation":"Ela perguntou se o ônibus estava lotado.","hint":"palavra para introduzir uma pergunta de “sim” ou “não”"},
+    {"explain":"Coloque his shoes antes de were no relato da pergunta do Lee.","translation":"O Lee perguntou onde estavam os sapatos dele."},
+    {"explain":"Mantenha when porque a pergunta era sobre a hora em que o filme começaria.","translation":"Ele perguntou quando o filme ia começar.","hint":"palavra usada para perguntar"},
+    {"explain":"Use if ou whether para relatar a pergunta sobre vocês estarem perdidos.","translation":"A Kim perguntou se a gente estava perdido.","hint":"palavra para introduzir uma pergunta de “sim” ou “não”"},
+    {"explain":"Depois de where, coloque my keys antes de were.","translation":"Ela perguntou onde estavam minhas chaves."},
+    {"explain":"Use if para introduzir o relato da pergunta sobre o funcionamento. Em seguida, escreva it worked.","translation":"Ele perguntou se aquilo funcionava."},
+    {"explain":"Depois de whether, coloque it antes de hurt para relatar a pergunta sobre a dor.","translation":"Perguntei se doía."},
+    {"explain":"A pergunta era se as luzes estavam acesas, então use whether ou if.","translation":"Ele me perguntou se as luzes estavam acesas."},
+    {"explain":"Tire did e escreva where I put her bag para relatar a pergunta sobre a bolsa.","translation":"Minha mãe perguntou onde eu tinha colocado a bolsa dela."},
+    {"explain":"Why já introduz o motivo que o Ben queria saber. Tire that.","translation":"O Ben perguntou por que a porta estava trancada."}
+  ]
+}
