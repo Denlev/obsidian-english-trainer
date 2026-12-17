@@ -172,3 +172,81 @@ test("training recalls each rule before exercises and resumes wrong-answer feedb
   assert.deepEqual(records, [["B", 1, 1], ["A", 1, 2]]);
   shell.destroy();
 });
+
+test("training can focus on words or grammar, and grammar practice keeps the schedule", async (t) => {
+  const body = new ElementStub("body");
+  const globals = {
+    document: { body, activeElement: body, createElement: (tag: string) => new ElementStub(tag), createTreeWalker: () => ({ nextNode: () => false }) },
+    Element: ElementStub,
+    HTMLInputElement: class extends ElementStub {},
+    NodeFilter: { SHOW_TEXT: 4 },
+  };
+  for (const [key, value] of Object.entries(globals)) Object.defineProperty(globalThis, key, { value, configurable: true });
+  t.after(() => {
+    for (const key of Object.keys(globals)) Reflect.deleteProperty(globalThis, key);
+  });
+
+  const i18n = await loadI18n("ru");
+  const data = defaultData();
+  data.settings.tts = false;
+  const srs = await Srs.create();
+  const topic: GrammarTopic = {
+    id: "A", title: "Тема A", titleEn: "A", level: "A1", category: "verbs", summary: "", sources: [],
+    article: "Статья A", keyPoints: ["**Правило A**"],
+    exercises: [{ type: "choice", q: "___ A.", options: ["Wrong", "Right"], answer: 1, explain: "Пояснение A" }],
+  };
+  recordGrammar(data, srs, topic, { correct: 1, total: 1, shown: [], practice: true }, new Date(2020, 0, 1));
+  const row = { word: "cat", translations: ["кошка"], explanation: [], examples: [], n: null };
+  const records: string[] = [];
+  const ctx: Partial<Ctx> = {
+    data, i18n, grammar: [topic], packs: [],
+    readTrainRows: async () => [row], readStudyRows: async () => [row], readOwnPacks: async () => [],
+    onChange: () => () => {},
+    setTrainFocus: (focus) => { data.settings.trainFocus = focus; },
+    recordGrammar: (id, result) => {
+      records.push(id);
+      return recordGrammar(data, srs, topic, result);
+    },
+  };
+  const shell: InstanceType<typeof Shell> = new Shell(ctx as Ctx);
+  const root = shell.root as unknown as ElementStub;
+  const settle = () => new Promise<void>((resolve) => setImmediate(resolve));
+  shell.navigate("train", true);
+  await settle();
+  // All: one new word and one due topic.
+  assert.ok(root.find((el) => el.classList.contains("ew-train-focus")));
+  assert.match(root.textContent, /Тема A/);
+
+  // Grammar only: the session starts with recalling the rule, without the word.
+  click(root, `${i18n.t("grammar")}1`);
+  await settle();
+  assert.equal(data.settings.trainFocus, "grammar");
+  click(root, i18n.t("startTraining"));
+  assert.match(root.textContent, /Тема A/);
+  click(root, i18n.t("showRule"));
+  click(root, i18n.t("next"));
+  press(root, "2");
+  assert.deepEqual(records, ["A"]);
+  press(root, "Enter");
+  shell.navigate("train", true);
+  await settle();
+
+  // Nothing due in grammar: practise studied topics; the schedule stays as it is.
+  const before = structuredClone(data.grammar);
+  click(root, i18n.t("practiceStudiedTopics"));
+  click(root, i18n.t("showRule"));
+  click(root, i18n.t("next"));
+  press(root, "1");
+  assert.deepEqual(records, ["A"]);
+  assert.deepEqual(data.grammar, before);
+
+  // Words only: the word card, no grammar.
+  shell.navigate("train", true);
+  await settle();
+  click(root, `${i18n.t("trainFocusWords")}1`);
+  await settle();
+  click(root, i18n.t("startTraining"));
+  assert.doesNotMatch(root.textContent, /Тема A/);
+  assert.match(root.textContent, /cat|кошка/);
+  shell.destroy();
+});

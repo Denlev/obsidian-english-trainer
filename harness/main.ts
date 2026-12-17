@@ -245,6 +245,9 @@ async function boot() {
     setOwnOrder: (order) => {
       data.settings.ownOrder = order;
     },
+    setTrainFocus: (focus) => {
+      data.settings.trainFocus = focus;
+    },
     setLevels: (levels) => {
       data.settings.levels = levels;
     },

@@ -1,7 +1,7 @@
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import type { I18n, Language } from "./i18n/index.ts";
 import type { LanguageProgressCallback, LanguageResult } from "./i18n/release-content.ts";
-import type { PluginData } from "./data.ts";
+import type { PluginData, TrainFocus } from "./data.ts";
 import type { GrammarProgress, GrammarTopic } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
@@ -72,6 +72,8 @@ export interface Ctx {
   setLevels(levels: Level[]): void;
   /** Word order for the user's own tables in Learn New Words. */
   setOwnOrder(order: "sequential" | "random"): void;
+  /** What the Training page trains. */
+  setTrainFocus(focus: TrainFocus): void;
   /** Pronounces English text; slow for dictation replays. */
   speak(text: string, slow?: boolean): void;
   open(page: Page, intent?: PageIntent): void;

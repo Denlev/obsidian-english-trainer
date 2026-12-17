@@ -6,7 +6,7 @@ import { checkCancelled, ContentDownloadError, ReleaseContentStore, type Content
 import { FREE_COURSE_IDS } from "./i18n/course-overlay.ts";
 import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
-import { dayKey, defaultData, mergeData, today, type PluginData } from "./data.ts";
+import { dayKey, defaultData, mergeData, today, type PluginData, type TrainFocus } from "./data.ts";
 import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
 import { GRAMMAR } from "./grammar-data.ts";
 import { trainingDueCounts } from "./history.ts";
@@ -555,6 +555,11 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
 
   setOwnOrder(order: "sequential" | "random"): void {
     this.data.settings.ownOrder = order;
+    this.save();
+  }
+
+  setTrainFocus(focus: TrainFocus): void {
+    this.data.settings.trainFocus = focus;
     this.save();
   }
 

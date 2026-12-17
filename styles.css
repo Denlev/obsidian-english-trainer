@@ -4105,3 +4105,17 @@ button.ew-term:focus-visible {
     margin-inline-start: 0;
   }
 }
+
+/* Training: "All / Words / Grammar" switch above the start button. */
+.ew-train-focus {
+  margin: 0 auto 12px;
+  width: fit-content;
+  max-width: 100%;
+}
+.ew-train-focus .ew-seg-btn { min-height: 36px; }
+.ew-seg-count {
+  margin-inline-start: 6px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.is-mobile .ew-train-focus .ew-seg-btn { min-height: 44px; }

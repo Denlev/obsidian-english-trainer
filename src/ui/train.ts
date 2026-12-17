@@ -2,7 +2,7 @@ import type { LabelKey } from "../i18n/index.ts";
 import type { Ctx, PageIntent } from "../controller.ts";
 import { loadDailyPlan, nextStep, stepCount } from "../daily.ts";
 import { openStep } from "./daily-choice.ts";
-import { today } from "../data.ts";
+import { today, type TrainFocus } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
 import { buildChoice, canTrainRow, checkTyped, entryExclude, findWordParts, plainTranslation, rowKey, shuffle, translationOption, type TypedResult } from "../quiz.ts";
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
@@ -90,6 +90,16 @@ const MODE_LABEL: Record<Mode, LabelKey> = {
 };
 
 const PRACTICE_SIZE = 10;
+
+/** Puts a "recall the rule" card before the first exercise of each topic that has key points. */
+function withRecall(items: QueueItem[]): QueueItem[] {
+  const introduced = new Set<string>();
+  return items.flatMap<QueueItem>((item) => {
+    if (item.kind !== "grammar" || !item.topic.keyPoints.length || introduced.has(item.topic.id)) return [item];
+    introduced.add(item.topic.id);
+    return [{ kind: "recall", topic: item.topic }, item];
+  });
+}
 
 export class TrainView extends View {
   private ctx: Ctx;
@@ -188,13 +198,41 @@ export class TrainView extends View {
       return;
     }
 
-    const total = due.length + fresh.length + topics.length;
+    const focus = this.focusShown(topics.length, inReview) ? this.ctx.data.settings.trainFocus ?? "all" : "all";
+    const wordCount = focus === "grammar" ? 0 : due.length + fresh.length;
+    const topicCount = focus === "words" ? 0 : topics.length;
+    const total = wordCount + topicCount;
+    const toggle = this.focusShown(topics.length, inReview) ? this.focusToggle(focus, due.length + fresh.length, topics.length) : null;
     const stats = h("div", { cls: "ew-tiles" }, [
       this.tile(this.ctx.i18n.number(due.length), this.ctx.i18n.t("dueLower"), "rotate-ccw"),
       this.tile(this.ctx.i18n.number(fresh.length), this.ctx.i18n.t("newToday"), "sparkles"),
       inReview ? this.tile(this.ctx.i18n.number(topics.length), this.ctx.i18n.plural("grammarUnit", topics.length), "book-open") : null,
       this.tile(this.ctx.i18n.number(this.rows.length), this.ctx.i18n.t("totalInList"), "list"),
     ]);
+
+    if (total === 0 && focus === "grammar") {
+      const studied = this.studiedTopics();
+      const next = Object.values(this.ctx.data.grammar)
+        .filter((p) => p.review && p.card)
+        .map((p) => p.card!)
+        .sort((a, b) => new Date(a.dueAt).getTime() - new Date(b.dueAt).getTime())[0];
+      this.setContent(
+        header,
+        stats,
+        h("section", { cls: "ew-card ew-empty" }, [
+          toggle,
+          h("div", { cls: "ew-done-emoji", text: "✅" }),
+          h("p", { cls: "ew-strong", text: this.ctx.i18n.t("grammarReviewsDone") }),
+          next ? h("p", { cls: "ew-muted", text: this.ctx.i18n.t("nextReview", { when: dueLabel(next, undefined, this.ctx.i18n) }) }) : null,
+          h("div", { cls: "ew-actions ew-actions-center" }, [
+            studied.length ? button(this.ctx.i18n.t("practiceStudiedTopics"), () => this.startGrammarPractice(), { cls: "ew-btn-secondary", icon: "dumbbell" }) : null,
+            button(this.ctx.i18n.t("grammar"), () => this.ctx.open("grammar"), { cls: "ew-btn-ghost", icon: "book-open" }),
+          ]),
+          studied.length ? h("p", { cls: "ew-hint", text: this.ctx.i18n.t("extraPracticeDescription") }) : null,
+        ]),
+      );
+      return;
+    }
 
     if (total === 0) {
       const next = this.rows
@@ -205,6 +243,7 @@ export class TrainView extends View {
         header,
         stats,
         h("section", { cls: "ew-card ew-empty" }, [
+          toggle,
           h("div", { cls: "ew-done-emoji", text: "✅" }),
           h("p", { cls: "ew-strong", text: this.ctx.i18n.t("reviewsDoneToday") }),
           next ? h("p", { cls: "ew-muted", text: this.ctx.i18n.t("nextReview", { when: dueLabel(next, undefined, this.ctx.i18n) }) }) : null,
@@ -222,10 +261,11 @@ export class TrainView extends View {
       header,
       stats,
       h("section", { cls: "ew-card ew-start" }, [
-        h("p", { cls: "ew-strong", text: this.todayText(due.length + fresh.length, topics.length) }),
-        topics.length ? h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("trainingGrammarTopics", { topics: topics.map((t) => t.title).join(", ") }) }) : null,
-        h("p", { cls: "ew-muted", text: this.ctx.i18n.t("trainingTime", { minutes: Math.max(1, Math.round((due.length + fresh.length) * 0.2 + topics.length * 1.5)) }) }),
-        button(this.ctx.i18n.t("startTraining"), () => this.start(false), { cls: "ew-btn-primary ew-btn-lg", icon: "play" }),
+        toggle,
+        h("p", { cls: "ew-strong", text: this.todayText(wordCount, topicCount) }),
+        topicCount ? h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("trainingGrammarTopics", { topics: topics.map((t) => t.title).join(", ") }) }) : null,
+        h("p", { cls: "ew-muted", text: this.ctx.i18n.t("trainingTime", { minutes: Math.max(1, Math.round(wordCount * 0.2 + topicCount * 1.5)) }) }),
+        button(this.ctx.i18n.t("startTraining"), () => this.start(false, false, focus), { cls: "ew-btn-primary ew-btn-lg", icon: "play" }),
       ]),
     );
     this.focus();
@@ -238,14 +278,62 @@ export class TrainView extends View {
     return this.ctx.i18n.t("trainingToday", { items: this.ctx.i18n.list(parts) });
   }
 
+  /** The Words / Grammar switch matters only when the user trains both. */
+  private focusShown(topicsDue: number, inReview: number): boolean {
+    return this.rows.length > 0 && (topicsDue > 0 || inReview > 0);
+  }
+
+  /** "Всё / Слова / Грамматика" with what is due in each; the choice is remembered. */
+  private focusToggle(current: TrainFocus, words: number, topics: number): HTMLElement {
+    const option = (value: TrainFocus, label: string, count: number) => {
+      const on = current === value;
+      const b = h("button", { cls: `ew-seg-btn ${on ? "is-on" : ""}`, attr: { type: "button", "aria-pressed": String(on) } }, [
+        h("span", { text: label }),
+        h("span", { cls: "ew-seg-count", text: this.ctx.i18n.number(count) }),
+      ]);
+      b.addEventListener("click", () => {
+        if (on) return;
+        this.ctx.setTrainFocus(value);
+        void this.renderStart();
+      });
+      return b;
+    };
+    return h("div", { cls: "ew-seg-ctl ew-train-focus", attr: { role: "group", "aria-label": this.ctx.i18n.t("trainFocusLabel") } }, [
+      option("all", this.ctx.i18n.t("trainFocusAll"), words + topics),
+      option("words", this.ctx.i18n.t("trainFocusWords"), words),
+      option("grammar", this.ctx.i18n.t("grammar"), topics),
+    ]);
+  }
+
+  /** Topics the user has practised, with exercises that can be shown. */
+  private studiedTopics(): GrammarTopic[] {
+    return this.ctx.grammar.filter((t) => this.ctx.data.grammar[t.id]?.practicedAt && t.exercises.some((ex) => !ex.unavailable));
+  }
+
+  /** Extra grammar practice: a few studied topics, recall first; the review schedule stays as it is. */
+  private startGrammarPractice(): void {
+    const grammar = new Map<string, TopicTally>();
+    const exercises: GrammarItem[][] = [];
+    for (const topic of shuffle(this.studiedTopics()).slice(0, REVIEW_TOPICS_PER_SESSION)) {
+      const shown = pickReview(topic, this.ctx.data.grammar[topic.id]?.recent);
+      if (!shown.length) continue;
+      grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown, ruleRevealed: false });
+      exercises.push(shown.map((index) => ({ kind: "grammar", topic, index, card: null })));
+    }
+    this.session = { queue: withRecall(roundRobin(exercises)), pos: 0, practice: true, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily: false, picked: false };
+    this.renderItem();
+  }
+
   private tile(value: string, label: string, iconName: string): HTMLElement {
     return h("div", { cls: "ew-tile" }, [icon(iconName), h("div", { cls: "ew-tile-value", text: value }), h("div", { cls: "ew-tile-label", text: label })]);
   }
 
-  private start(practice: boolean, daily = false): void {
+  private start(practice: boolean, daily = false, focus: TrainFocus = "all"): void {
     let rows: StudyRow[];
     if (practice) {
       rows = shuffle(this.rows).slice(0, PRACTICE_SIZE);
+    } else if (focus === "grammar") {
+      rows = [];
     } else {
       const { due, fresh } = this.plan();
       rows = [...due, ...shuffle(fresh)];
@@ -253,7 +341,7 @@ export class TrainView extends View {
     const words: QueueItem[] = rows.map((r) => this.makeItem(r, !practice));
     const grammar = new Map<string, TopicTally>();
     const exercises: GrammarItem[][] = [];
-    if (!practice) {
+    if (!practice && focus !== "words") {
       for (const topic of this.grammarDue()) {
         const shown = pickReview(topic, this.ctx.data.grammar[topic.id]?.recent);
         if (!shown.length) continue;
@@ -261,12 +349,7 @@ export class TrainView extends View {
         exercises.push(shown.map((index) => ({ kind: "grammar", topic, index, card: null })));
       }
     }
-    const introduced = new Set<string>();
-    const queue = interleave(words, roundRobin(exercises)).flatMap<QueueItem>((item) => {
-      if (item.kind !== "grammar" || !item.topic.keyPoints.length || introduced.has(item.topic.id)) return [item];
-      introduced.add(item.topic.id);
-      return [{ kind: "recall", topic: item.topic }, item];
-    });
+    const queue = withRecall(interleave(words, roundRobin(exercises)));
     this.session = { queue, pos: 0, practice, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily, picked: false };
     this.renderItem();
   }
@@ -412,7 +495,7 @@ export class TrainView extends View {
       tally.total++;
       if (right) tally.correct++;
       if (tally.total === tally.expected) {
-        this.ctx.recordGrammar(it.topic.id, { correct: tally.correct, total: tally.total, shown: tally.shown, practice: false });
+        if (!s.practice) this.ctx.recordGrammar(it.topic.id, { correct: tally.correct, total: tally.total, shown: tally.shown, practice: false });
         s.topicsDone++;
       }
     }

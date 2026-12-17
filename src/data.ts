@@ -19,6 +19,8 @@ export interface Settings {
   tables: string[];
   /** Order of words when testing the user's own tables. */
   ownOrder: "sequential" | "random";
+  /** What the Training page trains: words and grammar together, or one of them. */
+  trainFocus: TrainFocus;
   /** Word levels shown in Learn New Words. */
   levels: Level[];
   /** Grammar topic levels shown in the grammar list. */
@@ -87,6 +89,7 @@ export function defaultData(): PluginData {
       studyFile: DEFAULT_STUDY_FILE,
       tables: [],
       ownOrder: "sequential",
+      trainFocus: "all",
       dailyNewLimit: 20,
       trainingReminder: true,
       autoAdvanceMs: 900,
@@ -114,6 +117,12 @@ export function defaultData(): PluginData {
   };
 }
 
+export type TrainFocus = "all" | "words" | "grammar";
+
+export function isTrainFocus(value: unknown): value is TrainFocus {
+  return value === "all" || value === "words" || value === "grammar";
+}
+
 export function mergeData(raw: unknown): PluginData {
   const base = defaultData();
   if (!raw || typeof raw !== "object") return base;
@@ -122,7 +131,7 @@ export function mergeData(raw: unknown): PluginData {
     ...base,
     ...r,
     version: 1,
-    settings: { ...base.settings, ...r.settings, language: isLanguage(r.settings?.language) ? r.settings.language : base.settings.language },
+    settings: { ...base.settings, ...r.settings, language: isLanguage(r.settings?.language) ? r.settings.language : base.settings.language, trainFocus: isTrainFocus(r.settings?.trainFocus) ? r.settings.trainFocus : base.settings.trainFocus },
     cards: r.cards ?? {},
     added: r.added ?? {},
     lastTrainingReminder: r.lastTrainingReminder ?? null,
