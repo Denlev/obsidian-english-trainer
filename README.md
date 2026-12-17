@@ -23,9 +23,9 @@ English Trainer works on desktop and mobile and follows Obsidian’s light or da
 
 ## Languages
 
-The interface, vocabulary translations, and explanations are available in **Russian**, **Spanish**, **French**, and **German**. The interface also supports **Portuguese (Brazil)**, with a language pack planned at about 4.5 MB. Russian is built in and selected by default.
+The interface, vocabulary translations, and explanations are available in **Russian**, **Spanish**, **French**, **German**, and **Portuguese (Brazil)**. Russian is built in and selected by default.
 
-Choose a language using the globe on Home or in the plugin settings. The first time you select Spanish (4.25 MB), French (4.59 MB), or German (4.48 MB), the plugin downloads its pack from the GitHub release for your installed version. It checks the file size and SHA-256 before caching the pack for offline use. Your progress carries over when you switch languages.
+Choose a language using the globe on Home or in the plugin settings. The first time you select Spanish (4.25 MB), French (4.59 MB), German (4.48 MB), or Portuguese (4.21 MB), the plugin downloads its pack from the GitHub release for your installed version. It checks the file size and SHA-256 before caching the pack for offline use. Your progress carries over when you switch languages.
 
 ## Screenshots
 
@@ -51,7 +51,7 @@ Requires Obsidian **1.5.0 or newer**.
 
 ## Network use and privacy
 
-Select **Download free courses** in **Materials** to download `free-courses.json` (0.6 MB). Selecting or refreshing Spanish, French, or German downloads the corresponding `content-es.json`, `content-fr.json`, or `content-de.json` if it’s missing or outdated. This also downloads the free courses if they aren’t already cached. Downloads start only when you take one of these actions or tap **Retry**. Both the verified language packs and the shared courses work offline.
+Select **Download free courses** in **Materials** to download `free-courses.json` (0.6 MB). Selecting or refreshing Spanish, French, German, or Portuguese downloads the corresponding `content-es.json`, `content-fr.json`, `content-de.json`, or `content-pt.json` if it’s missing or outdated. This also downloads the free courses if they aren’t already cached. Downloads start only when you take one of these actions or tap **Retry**. Both the verified language packs and the shared courses work offline.
 
 The plugin’s network requests only fetch those release files. It sends no vault data or study activity and has no telemetry or account. Progress and settings stay in the plugin’s `data.json` inside your vault. Original audio links in course units open external sites. For offline speech, use a local English voice on your device.
 
