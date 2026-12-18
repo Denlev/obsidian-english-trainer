@@ -5,7 +5,8 @@ import { canTrainRow, rowKey } from "../quiz.ts";
 import { wordMatcher } from "../search.ts";
 import { dueLabel, isDue, wordStatus, type StoredCard, type WordStatus } from "../srs.ts";
 import type { StudyRow } from "../types.ts";
-import { button, h, icon, inline, levelChip, speakButton, View, wordExplanation } from "./dom.ts";
+import { button, h, icon, levelChip, speakButton, View } from "./dom.ts";
+import { rowDetails } from "./word-details.ts";
 
 type Filter = "all" | WordStatus | "due";
 type Sort = "added" | "abc" | "review";
@@ -215,10 +216,7 @@ export class WordsView extends View {
     if (!expanded) return [tr];
     const details = h("tr", { cls: "ew-words-details" }, [
       h("td", { attr: { colspan: "3" } }, [
-        ...wordExplanation(it.row, "ew-words-expl", "p"),
-        ...it.row.examples.map((ex) =>
-          h("div", { cls: "ew-words-ex" }, [inline(ex.en, "ew-words-ex-en", "div"), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: it.row.glossLanguage ?? "ru" } }) : null]),
-        ),
+        ...rowDetails(it.row, "ew-words-expl", "p", "ew-words-ex"),
         it.card && it.card.reps > 0
           ? h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("wordReviewDetails", { reviews: it.card.reps, lapses: it.card.lapses }) })
           : null,

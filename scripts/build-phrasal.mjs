@@ -1,6 +1,7 @@
 // Turns data/phrasal/phrasal-N.txt (one phrasal verb per line, fields separated by " | ")
 // into dictionary packs data/packs/phrasal-N.json.
 //   word | ipa | level | translations (;) | senses "en = ru" (;) | examples "en = ru" (;)
+// Append " [sense=N]" after an example's Russian text to set its zero-based sense index.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const META = {
@@ -25,14 +26,21 @@ for (const [id, meta] of Object.entries(META)) {
     if (f.length !== 6) throw new Error(`${where}: expected 6 fields, got ${f.length}`);
     const [word, ipa, level, tr, senses, examples] = f.map((s) => s.trim());
     if (!LEVELS.has(level)) throw new Error(`${where}: bad level ${level}`);
+    const definitions = pairs(senses, where);
     return {
       word,
       ipa,
       pos: "verb",
       level,
       translations: tr.split(/;\s*/).map((s) => s.trim()).filter(Boolean),
-      senses: pairs(senses, where),
-      examples: pairs(examples, where),
+      senses: definitions,
+      examples: pairs(examples, where).map((example, i) => {
+        const marker = / \[sense=(\d+)\]$/.exec(example.ru);
+        if (!marker && i < 2) return example;
+        const sense = Number(marker?.[1]);
+        if (!marker || sense >= definitions.length) throw new Error(`${where}: example ${i + 1} needs a valid sense index`);
+        return { ...example, ru: example.ru.slice(0, marker.index), sense };
+      }),
     };
   });
   writeFileSync(`data/packs/${id}.json`, JSON.stringify({ id, ...meta, words }, null, 1) + "\n");

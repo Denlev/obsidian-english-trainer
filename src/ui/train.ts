@@ -9,9 +9,10 @@ import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
-import { button, h, icon, inline, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View, wordExplanation } from "./dom.ts";
+import { button, h, icon, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
 import { grammarKeyPoints } from "./grammar-key-points.ts";
+import { rowDetails } from "./word-details.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
 
@@ -719,7 +720,6 @@ export class TrainView extends View {
     // Reveal: the English word with its definition from the table.
     let reveal: HTMLElement | null = null;
     if (done) {
-      const ex = it.row.examples[0];
       const verdict = it.result === "correct" ? this.ctx.i18n.t("correct") : it.result === "typo" ? this.ctx.i18n.t("typo") : this.ctx.i18n.t("incorrect");
       reveal = h("section", { cls: `ew-card ew-reveal is-${it.result}`, attr: { role: "status" } }, [
         h("div", { cls: "ew-reveal-head" }, [
@@ -732,8 +732,7 @@ export class TrainView extends View {
           speakButton(this.ctx, it.row.word),
         ]),
         h("div", { cls: "ew-reveal-tr", text: it.row.translations.join(" · "), attr: { lang: glossLanguage } }),
-        it.row.explanation.length && glossLanguage !== "en" ? h("div", { cls: "ew-def" }, wordExplanation(it.row, "ew-def-line", "div")) : null,
-        ex ? h("div", { cls: "ew-example" }, [inline(ex.en, "", "div"), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: glossLanguage } }) : null]) : null,
+        h("div", { cls: "ew-def" }, rowDetails(it.row, "", "div")),
       ]);
     }
 

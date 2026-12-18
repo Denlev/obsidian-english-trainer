@@ -97,8 +97,11 @@ for (const file of files) {
       if (/[|]/.test(`${s?.en}${s?.ru}`)) err("sense contains |");
     }
 
-    if (!Array.isArray(w.examples) || w.examples.length !== 2) err("examples: exactly 2");
-    for (const e of w.examples ?? []) {
+    if (!Array.isArray(w.examples) || w.examples.length < 2) err("examples: at least 2");
+    for (const [j, e] of (w.examples ?? []).entries()) {
+      if ((j >= 2 || e?.sense !== undefined) && (!Number.isInteger(e?.sense) || e.sense < 0 || e.sense >= (w.senses?.length ?? 0))) {
+        err(`example ${j + 1}: expected a zero-based sense index`);
+      }
       if (typeof e?.en !== "string" || !LAT.test(e.en) || CYR.test(e.en) || e.en.length > 140) err(`bad example.en "${e?.en}"`);
       if (typeof e?.ru !== "string" || !CYR.test(e.ru) || e.ru.length > 180) err(`bad example.ru "${e?.ru}"`);
       if (/[|*<>]/.test(`${e?.en}${e?.ru}`)) err("example contains | * < or >");

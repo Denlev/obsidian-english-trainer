@@ -8,12 +8,13 @@ import { buildWordContent, checkOverlay } from "../scripts/build-content.ts";
 import { learnerPacks, learnerRows, readLearnerPacks } from "../src/i18n/content.ts";
 import { I18n, russian } from "../src/i18n/index.ts";
 import { lookupWord } from "../src/lookup.ts";
-import { rowsToPack } from "../src/own.ts";
+import { parseSenseLines, rowsToPack } from "../src/own.ts";
 import { PACKS } from "../src/packs/index.ts";
 import { buildChoice, entryExclude, entryLabel, entryPools, plainTranslation } from "../src/quiz.ts";
 import { searchWords } from "../src/search.ts";
 import { appendEntry, formatRow, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
 import { sampleVocabQuestions, vocabBands } from "../src/vocab-test.ts";
+import { groupExamples } from "../src/word-examples.ts";
 
 const source = fileURLToPath(new URL("../content-src/", import.meta.url));
 const spanishSource = join(source, "es", "packs");
@@ -21,6 +22,54 @@ const spanish = new I18n("es");
 const food = PACKS.find((pack) => pack.id === "topic-food")!;
 const foodFile = join(spanishSource, "topic-food.json");
 const foodOverlay = checkOverlay(foodFile, food, "es");
+
+test("card groups keep positional examples, explicit links and unmatched examples in order", () => {
+  const entry = PACKS.find(({ id }) => id === "core-8")!.words.find(({ word }) => word === "discretion")!;
+  const [first, second] = entry.examples;
+  const appended = { ...food.words[0].examples[0], sense: 0 };
+  const invalid = { ...appended, sense: 2 };
+  assert.deepEqual(groupExamples(2, [first, second, appended]), { bySense: [[first, appended], [second]], unlinked: [] });
+  assert.deepEqual(groupExamples(2, [first, appended, invalid]), { bySense: [[appended], []], unlinked: [first, invalid] });
+  assert.deepEqual(groupExamples(1, [first, second]), { bySense: [[first, second]], unlinked: [] });
+
+  const tagged = { ...second, sense: 1 };
+  const note = appendEntry("", { ...entry, examples: [first, tagged] })!;
+  const [row] = parseStudyTable(note);
+  assert.deepEqual(row.examples, [first, tagged]);
+  assert.deepEqual(parseSenseLines(row.explanation), { senses: entry.senses, byLine: [0, 0, 1, 1] });
+  const [own] = rowsToPack("Words.md", [row]).words;
+  assert.deepEqual(groupExamples(own.senses.length, own.examples), { bySense: [[], [tagged]], unlinked: [first] });
+});
+
+test("appended examples keep the pack overlay and fall back to English at untranslated indexes", (t) => {
+  const root = mkdtempSync(join(tmpdir(), "english-trainer-test-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const folder = join(root, "es", "packs");
+  mkdirSync(folder, { recursive: true });
+  const file = join(folder, "topic-food.json");
+  writeFileSync(file, readFileSync(foodFile));
+  const [first, second, third] = food.words;
+  const appended = { ...third.examples[0], sense: 0 };
+  const pack = { ...food, words: food.words.map((word, i) => i < 2 ? { ...word, examples: [...word.examples, appended] } : word) };
+  const message = `missing example translations (translated/source): ${first.word} (2/3), ${second.word} (2/3)`;
+  assert.throws(() => checkOverlay(file, pack, "es"), { message });
+
+  const warnings: string[] = [];
+  const output = join(root, "content");
+  buildWordContent([pack], root, output, (warning) => warnings.push(warning));
+  assert.ok(warnings.includes(`es/${pack.id}: ${message}; using English for missing examples`));
+  const overlays = JSON.parse(readFileSync(join(output, "es", "words.json"), "utf8"));
+  assert.deepEqual(overlays, { [pack.id]: foodOverlay });
+  const [localized] = learnerPacks([pack], spanish, overlays);
+  const [original] = learnerPacks([food], spanish, overlays);
+  assert.equal(localized.title, original.title);
+  assert.deepEqual(localized.words[0], { ...original.words[0], examples: [...original.words[0].examples, { ...appended, ru: "" }] });
+  assert.deepEqual(localized.words[2], original.words[2]);
+  assert.deepEqual(learnerPacks([pack], russian, overlays), [pack]);
+
+  const moved = { ...pack, words: [{ ...first, examples: [appended, ...first.examples] }, ...pack.words.slice(1)] };
+  assert.equal(learnerPacks([moved], spanish, overlays)[0].words[0].glossLanguage, "en");
+});
 
 test("the asset build strips English fields and omits stale, invalid and missing source packs", (t) => {
   const root = mkdtempSync(join(tmpdir(), "english-trainer-test-"));

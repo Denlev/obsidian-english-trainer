@@ -1388,6 +1388,21 @@
     {
      "en": "Her parents run a small bakery.",
      "ru": "Её родители держат небольшую пекарню."
+    },
+    {
+     "en": "I run in the park before breakfast.",
+     "ru": "Я бегаю в парке перед завтраком.",
+     "sense": 0
+    },
+    {
+     "en": "My aunt runs a small bookshop.",
+     "ru": "Моя тётя держит небольшой книжный магазин.",
+     "sense": 1
+    },
+    {
+     "en": "The washing machine is still running.",
+     "ru": "Стиральная машина всё ещё работает.",
+     "sense": 2
     }
    ]
   },
@@ -1663,6 +1678,21 @@
     {
      "en": "We might lose if we keep making mistakes.",
      "ru": "Мы можем проиграть, если продолжим ошибаться."
+    },
+    {
+     "en": "I often lose my keys at home.",
+     "ru": "Я часто теряю дома ключи.",
+     "sense": 0
+    },
+    {
+     "en": "We lost the match by one point.",
+     "ru": "Мы проиграли матч с разницей в одно очко.",
+     "sense": 1
+    },
+    {
+     "en": "He lost weight after he started walking daily.",
+     "ru": "Он похудел, когда начал ходить пешком каждый день.",
+     "sense": 2
     }
    ]
   },
@@ -1726,6 +1756,21 @@
     {
      "en": "She went into labor two weeks early.",
      "ru": "Роды начались на две недели раньше срока."
+    },
+    {
+     "en": "Digging the garden took hours of hard labor.",
+     "ru": "На перекопку огорода ушло несколько часов тяжёлого труда.",
+     "sense": 0
+    },
+    {
+     "en": "The farms need more labor at harvest time.",
+     "ru": "На время сбора урожая фермам нужно больше рабочих.",
+     "sense": 1
+    },
+    {
+     "en": "She went into labor just before dawn.",
+     "ru": "У неё начались схватки перед самым рассветом.",
+     "sense": 2
     }
    ]
   },
@@ -1818,6 +1863,21 @@
     {
      "en": "The study found an association between noise and poor sleep.",
      "ru": "Исследование выявило связь между шумом и плохим сном."
+    },
+    {
+     "en": "Our neighbourhood association organises a yearly picnic.",
+     "ru": "Наше объединение жильцов каждый год устраивает пикник.",
+     "sense": 0
+    },
+    {
+     "en": "Researchers found an association between exercise and better sleep.",
+     "ru": "Исследователи обнаружили связь между физической активностью и хорошим сном.",
+     "sense": 1
+    },
+    {
+     "en": "That song has happy associations for me.",
+     "ru": "Эта песня вызывает у меня приятные воспоминания.",
+     "sense": 2
     }
    ]
   },
@@ -1881,6 +1941,21 @@
     {
      "en": "The board voted to keep the library open.",
      "ru": "Совет проголосовал за то, чтобы библиотека продолжала работать."
+    },
+    {
+     "en": "We used a wooden board as a shelf.",
+     "ru": "Вместо полки мы использовали деревянную доску.",
+     "sense": 0
+    },
+    {
+     "en": "The board approved the new budget yesterday.",
+     "ru": "Вчера совет утвердил новый бюджет.",
+     "sense": 1
+    },
+    {
+     "en": "We boarded the train just before noon.",
+     "ru": "Мы сели в поезд незадолго до полудня.",
+     "sense": 2
     }
    ]
   },
@@ -1915,6 +1990,21 @@
     {
      "en": "My favourite character in the story is the fox.",
      "ru": "Мой любимый персонаж в этой истории — лиса."
+    },
+    {
+     "en": "The old buildings give the town its character.",
+     "ru": "Старые здания придают городу особый характер.",
+     "sense": 0
+    },
+    {
+     "en": "My favourite character is the talking dog.",
+     "ru": "Мой любимый персонаж — говорящий пёс.",
+     "sense": 1
+    },
+    {
+     "en": "Your password needs at least eight characters.",
+     "ru": "В пароле должно быть не меньше восьми символов.",
+     "sense": 2
     }
    ]
   },
@@ -2142,6 +2232,21 @@
     {
      "en": "Her designs are colourful and very original.",
      "ru": "Её работы яркие и очень самобытные."
+    },
+    {
+     "en": "The original plan had only one bathroom.",
+     "ru": "В первоначальном плане была только одна ванная.",
+     "sense": 0
+    },
+    {
+     "en": "She came up with an original idea for the play.",
+     "ru": "Она придумала необычную идею для спектакля.",
+     "sense": 1
+    },
+    {
+     "en": "Keep the original and send me a copy.",
+     "ru": "Оставь оригинал у себя, а мне пришли копию.",
+     "sense": 2
     }
    ]
   },
@@ -2509,6 +2614,21 @@
     {
      "en": "Ask security to open the side gate.",
      "ru": "Попроси охрану открыть боковые ворота."
+    },
+    {
+     "en": "The new lock gives us better security.",
+     "ru": "С новым замком у нас дома безопаснее.",
+     "sense": 0
+    },
+    {
+     "en": "Security checked our bags at the entrance.",
+     "ru": "На входе охрана проверила наши сумки.",
+     "sense": 1
+    },
+    {
+     "en": "A steady job gives her financial security.",
+     "ru": "Постоянная работа даёт ей финансовую уверенность.",
+     "sense": 2
     }
    ]
   },
@@ -2572,6 +2692,21 @@
     {
      "en": "I follow local news on my phone.",
      "ru": "Я слежу за местными новостями с телефона."
+    },
+    {
+     "en": "Follow me down the stairs, please.",
+     "ru": "Пожалуйста, иди за мной вниз по лестнице.",
+     "sense": 0
+    },
+    {
+     "en": "I followed the recipe exactly this time.",
+     "ru": "На этот раз я точно следовал рецепту.",
+     "sense": 1
+    },
+    {
+     "en": "I follow the local team's results online.",
+     "ru": "Я слежу за результатами местной команды в интернете.",
+     "sense": 2
     }
    ]
   },
@@ -2630,6 +2765,21 @@
     {
      "en": "Did you hear that Ella got the job?",
      "ru": "Ты слышал, что Эллу взяли на работу?"
+    },
+    {
+     "en": "I can hear rain on the roof.",
+     "ru": "Я слышу, как дождь стучит по крыше.",
+     "sense": 0
+    },
+    {
+     "en": "I heard about your new job from Mum.",
+     "ru": "Я узнал о твоей новой работе от мамы.",
+     "sense": 1
+    },
+    {
+     "en": "The court will hear the case next Tuesday.",
+     "ru": "Суд рассмотрит дело в следующий вторник.",
+     "sense": 2
     }
    ]
   },
@@ -2746,6 +2896,21 @@
     {
      "en": "The local authority repaired the playground.",
      "ru": "Местные власти отремонтировали детскую площадку."
+    },
+    {
+     "en": "She has the authority to sign the contract.",
+     "ru": "Она имеет право подписать договор.",
+     "sense": 0
+    },
+    {
+     "en": "The local authority repairs roads and collects rubbish.",
+     "ru": "Местные власти ремонтируют дороги и вывозят мусор.",
+     "sense": 1
+    },
+    {
+     "en": "She's an authority on the history of our town.",
+     "ru": "Она признанный специалист по истории нашего города.",
+     "sense": 2
     }
    ]
   },
@@ -2804,6 +2969,21 @@
     {
      "en": "Why didn't you answer the phone?",
      "ru": "Почему ты не ответил на звонок?"
+    },
+    {
+     "en": "I know the answer to that question.",
+     "ru": "Я знаю ответ на этот вопрос.",
+     "sense": 0
+    },
+    {
+     "en": "A second bus might be the answer to overcrowding.",
+     "ru": "Второй автобус, возможно, решит проблему давки.",
+     "sense": 1
+    },
+    {
+     "en": "Can you answer the door, please?",
+     "ru": "Откроешь дверь, пожалуйста?",
+     "sense": 2
     }
    ]
   },
@@ -2838,6 +3018,21 @@
     {
      "en": "She has a degree in engineering.",
      "ru": "У неё диплом инженера."
+    },
+    {
+     "en": "The job requires a high degree of patience.",
+     "ru": "Для этой работы нужно много терпения.",
+     "sense": 0
+    },
+    {
+     "en": "It was ten degrees outside this morning.",
+     "ru": "Сегодня утром на улице было десять градусов.",
+     "sense": 1
+    },
+    {
+     "en": "She has a degree in history.",
+     "ru": "У неё университетский диплом по истории.",
+     "sense": 2
     }
    ]
   },
@@ -2872,6 +3067,21 @@
     {
      "en": "The final will be played on Sunday.",
      "ru": "Финал состоится в воскресенье."
+    },
+    {
+     "en": "I missed the final episode of the show.",
+     "ru": "Я пропустил последнюю серию сериала.",
+     "sense": 0
+    },
+    {
+     "en": "The judge's decision is final in this contest.",
+     "ru": "Решение судьи на этом конкурсе окончательное.",
+     "sense": 1
+    },
+    {
+     "en": "We watched the cup final at home.",
+     "ru": "Мы смотрели финал кубка дома.",
+     "sense": 2
     }
    ]
   },
@@ -3099,6 +3309,21 @@
     {
      "en": "This application helps me track my spending.",
      "ru": "Это приложение помогает мне следить за расходами."
+    },
+    {
+     "en": "I sent my application for the job yesterday.",
+     "ru": "Я вчера отправил заявку на эту работу.",
+     "sense": 0
+    },
+    {
+     "en": "I use an application to track my spending.",
+     "ru": "Я пользуюсь приложением, чтобы следить за расходами.",
+     "sense": 1
+    },
+    {
+     "en": "One application of paint wasn't enough.",
+     "ru": "Одного слоя краски оказалось мало.",
+     "sense": 2
     }
    ]
   },
@@ -3133,6 +3358,21 @@
     {
      "en": "Put the rest of the soup in the fridge.",
      "ru": "Поставь остаток супа в холодильник."
+    },
+    {
+     "en": "I need a rest after that walk.",
+     "ru": "Мне нужно отдохнуть после прогулки.",
+     "sense": 0
+    },
+    {
+     "en": "Put the rest of the bread in the bag.",
+     "ru": "Положи оставшийся хлеб в пакет.",
+     "sense": 1
+    },
+    {
+     "en": "Let's rest for a minute here.",
+     "ru": "Давай отдохнём здесь минутку.",
+     "sense": 2
     }
    ]
   },
@@ -3167,6 +3407,21 @@
     {
      "en": "The shop appears to be closed.",
      "ru": "Похоже, магазин закрыт."
+    },
+    {
+     "en": "A rainbow appeared above the trees.",
+     "ru": "Над деревьями появилась радуга.",
+     "sense": 0
+    },
+    {
+     "en": "He appears tired after the journey.",
+     "ru": "После поездки он выглядит уставшим.",
+     "sense": 1
+    },
+    {
+     "en": "She appeared in a play at school.",
+     "ru": "Она выступила в школьном спектакле.",
+     "sense": 2
     }
    ]
   },
@@ -3201,6 +3456,21 @@
     {
      "en": "Please produce your ticket when asked.",
      "ru": "Пожалуйста, предъявите билет по требованию."
+    },
+    {
+     "en": "Our garden produces plenty of tomatoes.",
+     "ru": "У нас в огороде вырастает много помидоров.",
+     "sense": 0
+    },
+    {
+     "en": "The fan produces a loud buzz.",
+     "ru": "Вентилятор громко гудит.",
+     "sense": 1
+    },
+    {
+     "en": "He produced his ticket for the inspector.",
+     "ru": "Он предъявил билет контролёру.",
+     "sense": 2
     }
    ]
   },
@@ -3322,6 +3592,21 @@
     {
      "en": "Our neighbours will move to Glasgow next month.",
      "ru": "Наши соседи в следующем месяце переезжают в Глазго."
+    },
+    {
+     "en": "Please move the chair closer to me.",
+     "ru": "Подвинь, пожалуйста, стул поближе ко мне.",
+     "sense": 0
+    },
+    {
+     "en": "We moved to a bigger flat last summer.",
+     "ru": "Прошлым летом мы переехали в квартиру побольше.",
+     "sense": 1
+    },
+    {
+     "en": "Her speech moved me to tears.",
+     "ru": "Её речь тронула меня до слёз.",
+     "sense": 2
     }
    ]
   },
@@ -3438,6 +3723,21 @@
     {
      "en": "The shelf is one foot wide.",
      "ru": "Ширина полки — один фут."
+    },
+    {
+     "en": "My foot is too sore for these shoes.",
+     "ru": "У меня так болит ступня, что эту обувь не надеть.",
+     "sense": 0
+    },
+    {
+     "en": "The desk is four feet wide.",
+     "ru": "Ширина стола — четыре фута.",
+     "sense": 1
+    },
+    {
+     "en": "We waited at the foot of the hill.",
+     "ru": "Мы ждали у подножия холма.",
+     "sense": 2
     }
    ]
   },
@@ -3472,6 +3772,21 @@
     {
      "en": "You can leave your coat by the door.",
      "ru": "Можешь оставить пальто у двери."
+    },
+    {
+     "en": "We left the party after dinner.",
+     "ru": "Мы ушли с вечеринки после ужина.",
+     "sense": 0
+    },
+    {
+     "en": "Leave your wet shoes by the door.",
+     "ru": "Оставь мокрые ботинки у двери.",
+     "sense": 1
+    },
+    {
+     "en": "She's on annual leave this week.",
+     "ru": "Она на этой неделе в отпуске.",
+     "sense": 2
     }
    ]
   },
@@ -3506,6 +3821,21 @@
     {
      "en": "The soldiers marched past the town hall.",
      "ru": "Солдаты промаршировали мимо ратуши."
+    },
+    {
+     "en": "Our school trip is in March.",
+     "ru": "Поездка с классом у нас в марте.",
+     "sense": 0
+    },
+    {
+     "en": "We joined a march for safer streets.",
+     "ru": "Мы присоединились к шествию за безопасность на улицах.",
+     "sense": 1
+    },
+    {
+     "en": "The band marched down the main street.",
+     "ru": "Оркестр прошёл строем по главной улице.",
+     "sense": 2
     }
    ]
   },
@@ -3569,6 +3899,21 @@
     {
      "en": "The hours are long, but the pay is good.",
      "ru": "Рабочий день длинный, зато зарплата хорошая."
+    },
+    {
+     "en": "I'll pay for lunch this time.",
+     "ru": "В этот раз я заплачу за обед.",
+     "sense": 0
+    },
+    {
+     "en": "It pays to check prices before you order.",
+     "ru": "Перед заказом стоит сравнить цены.",
+     "sense": 1
+    },
+    {
+     "en": "The new job comes with better pay.",
+     "ru": "На новой работе платят больше.",
+     "sense": 2
     }
    ]
   },
@@ -3603,6 +3948,21 @@
     {
      "en": "A small mistake can lead to a long delay.",
      "ru": "Маленькая ошибка может привести к долгой задержке."
+    },
+    {
+     "en": "Our guide led us through the forest.",
+     "ru": "Наш проводник провёл нас через лес.",
+     "sense": 0
+    },
+    {
+     "en": "She leads a team of six people.",
+     "ru": "Она руководит командой из шести человек.",
+     "sense": 1
+    },
+    {
+     "en": "Heavy rain led to delays on the roads.",
+     "ru": "Из-за сильного дождя на дорогах возникли задержки.",
+     "sense": 2
     }
    ]
   },
@@ -3690,6 +4050,21 @@
     {
      "en": "Could you turn the volume down a little?",
      "ru": "Можешь немного убавить громкость?"
+    },
+    {
+     "en": "Cooking reduces the volume of the spinach.",
+     "ru": "При готовке шпинат уменьшается в объёме.",
+     "sense": 0
+    },
+    {
+     "en": "Can you turn down the volume a little?",
+     "ru": "Можешь немного убавить громкость?",
+     "sense": 1
+    },
+    {
+     "en": "I bought the second volume of the series.",
+     "ru": "Я купил второй том серии.",
+     "sense": 2
     }
    ]
   },
@@ -3753,6 +4128,21 @@
     {
      "en": "Iron is an element found in many rocks.",
      "ru": "Железо — элемент, который встречается во многих горных породах."
+    },
+    {
+     "en": "Trust is an important element of teamwork.",
+     "ru": "Доверие — важная часть командной работы.",
+     "sense": 0
+    },
+    {
+     "en": "Gold is an element found in nature.",
+     "ru": "Золото — элемент, который встречается в природе.",
+     "sense": 1
+    },
+    {
+     "en": "There was an element of doubt in her voice.",
+     "ru": "В её голосе чувствовалось лёгкое сомнение.",
+     "sense": 2
     }
    ]
   },
@@ -4013,6 +4403,21 @@
     {
      "en": "The front step gets slippery in winter.",
      "ru": "Зимой ступенька у входа становится скользкой."
+    },
+    {
+     "en": "Take one step back from the edge.",
+     "ru": "Отойди на шаг от края.",
+     "sense": 0
+    },
+    {
+     "en": "Watch out for the broken step.",
+     "ru": "Осторожно, там сломанная ступенька.",
+     "sense": 1
+    },
+    {
+     "en": "The first step is to wash the rice.",
+     "ru": "Сначала нужно промыть рис.",
+     "sense": 2
     }
    ]
   },
@@ -4076,6 +4481,21 @@
     {
      "en": "We went to the cinema on our first date.",
      "ru": "На первом свидании мы пошли в кино."
+    },
+    {
+     "en": "What's the date of your birthday?",
+     "ru": "Какого числа у тебя день рождения?",
+     "sense": 0
+    },
+    {
+     "en": "I went on a date last Friday.",
+     "ru": "В прошлую пятницу я ходил на свидание.",
+     "sense": 1
+    },
+    {
+     "en": "I chopped a few dates into my porridge.",
+     "ru": "Я нарезал в кашу несколько фиников.",
+     "sense": 2
     }
    ]
   },
@@ -4168,6 +4588,21 @@
     {
      "en": "Which key do I press to start a new line?",
      "ru": "Какую клавишу нажать, чтобы начать новую строку?"
+    },
+    {
+     "en": "I left my house key at work.",
+     "ru": "Я оставил ключ от дома на работе.",
+     "sense": 0
+    },
+    {
+     "en": "Press the space key to pause.",
+     "ru": "Нажми пробел, чтобы поставить на паузу.",
+     "sense": 1
+    },
+    {
+     "en": "Good communication is key to working together.",
+     "ru": "Для совместной работы очень важно общаться.",
+     "sense": 2
     }
    ]
   },
@@ -4202,6 +4637,21 @@
     {
      "en": "You can check the status of your order online.",
      "ru": "Статус заказа можно проверить на сайте."
+    },
+    {
+     "en": "Her student status gets her cheaper bus tickets.",
+     "ru": "Как студентка она платит за проезд в автобусе меньше.",
+     "sense": 0
+    },
+    {
+     "en": "I checked the status of my order online.",
+     "ru": "Я проверил состояние заказа в интернете.",
+     "sense": 1
+    },
+    {
+     "en": "Owning a car once gave people higher social status.",
+     "ru": "Когда-то наличие машины повышало статус человека в обществе.",
+     "sense": 2
     }
    ]
   },
@@ -4419,6 +4869,21 @@
     {
      "en": "The shop fired him for stealing.",
      "ru": "Его уволили из магазина за кражу."
+    },
+    {
+     "en": "We lit a fire to keep warm.",
+     "ru": "Мы развели костёр, чтобы согреться.",
+     "sense": 0
+    },
+    {
+     "en": "The starter fired a pistol to begin the race.",
+     "ru": "Судья дал старт забегу выстрелом из пистолета.",
+     "sense": 1
+    },
+    {
+     "en": "They fired him for repeatedly arriving late.",
+     "ru": "Его уволили за постоянные опоздания.",
+     "sense": 2
     }
    ]
   },
@@ -4482,6 +4947,21 @@
     {
      "en": "My sister works in a children's hospital unit.",
      "ru": "Моя сестра работает в детском отделении больницы."
+    },
+    {
+     "en": "A metre is a unit of length.",
+     "ru": "Метр — единица измерения длины.",
+     "sense": 0
+    },
+    {
+     "en": "She works in the hospital's children's unit.",
+     "ru": "Она работает в детском отделении больницы.",
+     "sense": 1
+    },
+    {
+     "en": "The next unit covers food and drink.",
+     "ru": "Следующий раздел посвящён еде и напиткам.",
+     "sense": 2
     }
    ]
   },
@@ -4545,6 +5025,21 @@
     {
      "en": "A mass of people filled the square.",
      "ru": "Толпа людей заполнила площадь."
+    },
+    {
+     "en": "A kitchen scale measures the mass of ingredients.",
+     "ru": "На кухонных весах измеряют массу продуктов.",
+     "sense": 0
+    },
+    {
+     "en": "A mass of fans waited outside the stadium.",
+     "ru": "У стадиона ждала толпа болельщиков.",
+     "sense": 1
+    },
+    {
+     "en": "The shop advertised its sale through mass emails.",
+     "ru": "Магазин разослал письма о распродаже большому числу людей.",
+     "sense": 2
     }
    ]
   },
@@ -4637,6 +5132,21 @@
     {
      "en": "The company wants to improve its public image.",
      "ru": "Компания хочет улучшить свой имидж в глазах общественности."
+    },
+    {
+     "en": "The image on my screen is blurry.",
+     "ru": "Изображение на экране размытое.",
+     "sense": 0
+    },
+    {
+     "en": "His words brought up an image of our old kitchen.",
+     "ru": "Его слова напомнили мне, как выглядела наша старая кухня.",
+     "sense": 1
+    },
+    {
+     "en": "The café has an image of being expensive.",
+     "ru": "У кафе репутация дорогого заведения.",
+     "sense": 2
     }
    ]
   },
@@ -4729,6 +5239,21 @@
     {
      "en": "That sounds like a good idea.",
      "ru": "Похоже, это хорошая идея."
+    },
+    {
+     "en": "I heard the sound of a door closing.",
+     "ru": "Я услышал, как закрылась дверь.",
+     "sense": 0
+    },
+    {
+     "en": "That sounds like a good plan.",
+     "ru": "Звучит как хороший план.",
+     "sense": 1
+    },
+    {
+     "en": "She gave me some sound advice.",
+     "ru": "Она дала мне дельный совет.",
+     "sense": 2
     }
    ]
   },
@@ -4792,6 +5317,21 @@
     {
      "en": "We need to cut the cost of the trip.",
      "ru": "Нам нужно сократить расходы на поездку."
+    },
+    {
+     "en": "Can you cut the bread in half?",
+     "ru": "Можешь разрезать хлеб пополам?",
+     "sense": 0
+    },
+    {
+     "en": "The shop cut its prices last week.",
+     "ru": "На прошлой неделе магазин снизил цены.",
+     "sense": 1
+    },
+    {
+     "en": "I've got a small cut on my finger.",
+     "ru": "У меня на пальце небольшой порез.",
+     "sense": 2
     }
    ]
   },
@@ -4879,6 +5419,21 @@
     {
      "en": "The team showed great spirit after their early setback.",
      "ru": "Команда не пала духом после первой неудачи."
+    },
+    {
+     "en": "They say a spirit lives in that old house.",
+     "ru": "Говорят, в том старом доме живёт дух.",
+     "sense": 0
+    },
+    {
+     "en": "The kids showed great team spirit today.",
+     "ru": "Сегодня ребята показали настоящий командный дух.",
+     "sense": 1
+    },
+    {
+     "en": "The shop sells beer, wine and spirits.",
+     "ru": "В магазине продают пиво, вино и крепкие напитки.",
+     "sense": 2
     }
    ]
   },
@@ -4961,6 +5516,21 @@
     {
      "en": "Rate the service on a scale from one to five.",
      "ru": "Оцените обслуживание по шкале от одного до пяти."
+    },
+    {
+     "en": "We hadn't realised the scale of the repairs.",
+     "ru": "Мы не представляли, насколько большой ремонт предстоит.",
+     "sense": 0
+    },
+    {
+     "en": "Rate your mood on a scale of one to ten.",
+     "ru": "Оцени своё настроение по шкале от одного до десяти.",
+     "sense": 1
+    },
+    {
+     "en": "The fish had shiny silver scales.",
+     "ru": "У рыбы была блестящая серебристая чешуя.",
+     "sense": 2
     }
    ]
   },
@@ -5019,6 +5589,21 @@
     {
      "en": "The bus stop is directly opposite the shop.",
      "ru": "Остановка находится прямо напротив магазина."
+    },
+    {
+     "en": "I bought the eggs directly from the farmer.",
+     "ru": "Я купил яйца прямо у фермера.",
+     "sense": 0
+    },
+    {
+     "en": "The light hangs directly above the table.",
+     "ru": "Светильник висит прямо над столом.",
+     "sense": 1
+    },
+    {
+     "en": "I'll go home directly after the meeting.",
+     "ru": "Я пойду домой сразу после встречи.",
+     "sense": 2
     }
    ]
   },
@@ -5053,6 +5638,21 @@
     {
      "en": "The length of the film surprised me.",
      "ru": "Меня удивила продолжительность фильма."
+    },
+    {
+     "en": "Measure the length of the table first.",
+     "ru": "Сначала измерь длину стола.",
+     "sense": 0
+    },
+    {
+     "en": "We agreed on the length of the meeting beforehand.",
+     "ru": "Мы заранее договорились, сколько продлится встреча.",
+     "sense": 1
+    },
+    {
+     "en": "I cut a length of wire for the fence.",
+     "ru": "Я отрезал кусок проволоки для забора.",
+     "sense": 2
     }
    ]
   },
@@ -5087,6 +5687,21 @@
     {
      "en": "He stayed positive even after losing his job.",
      "ru": "Он не терял оптимизма даже после увольнения."
+    },
+    {
+     "en": "The test was positive for flu.",
+     "ru": "Тест подтвердил, что это грипп.",
+     "sense": 0
+    },
+    {
+     "en": "She tries to stay positive on difficult days.",
+     "ru": "В трудные дни она старается не унывать.",
+     "sense": 1
+    },
+    {
+     "en": "I'm positive I turned off the oven.",
+     "ru": "Я точно помню, что выключил духовку.",
+     "sense": 2
     }
    ]
   },
@@ -5121,6 +5736,21 @@
     {
      "en": "Apply the cream to dry skin.",
      "ru": "Нанеси крем на сухую кожу."
+    },
+    {
+     "en": "I'm going to apply for that job.",
+     "ru": "Я собираюсь откликнуться на эту вакансию.",
+     "sense": 0
+    },
+    {
+     "en": "We applied the same rule to both teams.",
+     "ru": "Мы применили одно и то же правило к обеим командам.",
+     "sense": 1
+    },
+    {
+     "en": "Apply the cream to clean skin.",
+     "ru": "Нанеси крем на чистую кожу.",
+     "sense": 2
     }
    ]
   },
@@ -5179,6 +5809,21 @@
     {
      "en": "The school administration decided to close the pool.",
      "ru": "Администрация школы решила закрыть бассейн."
+    },
+    {
+     "en": "She handles the administration of the sports club.",
+     "ru": "Она занимается административной работой спортивного клуба.",
+     "sense": 0
+    },
+    {
+     "en": "The new administration changed the city's parking rules.",
+     "ru": "Новая администрация изменила правила парковки в городе.",
+     "sense": 1
+    },
+    {
+     "en": "The nurse recorded the administration of each dose.",
+     "ru": "Медсестра записывала, когда вводили каждую дозу.",
+     "sense": 2
     }
    ]
   },
@@ -5213,6 +5858,21 @@
     {
      "en": "The driver stopped to ask for directions.",
      "ru": "Водитель остановился, чтобы спросить дорогу."
+    },
+    {
+     "en": "We walked in the wrong direction.",
+     "ru": "Мы пошли не в ту сторону.",
+     "sense": 0
+    },
+    {
+     "en": "Could you give me directions to the station?",
+     "ru": "Подскажешь, как пройти к вокзалу?",
+     "sense": 1
+    },
+    {
+     "en": "The garden improved under her direction.",
+     "ru": "Под её руководством сад стал лучше.",
+     "sense": 2
     }
    ]
   },
@@ -5247,6 +5907,21 @@
     {
      "en": "This ferry can carry twenty cars.",
      "ru": "На этом пароме можно перевезти двадцать машин."
+    },
+    {
+     "en": "I helped her carry the shopping home.",
+     "ru": "Я помог ей донести покупки домой.",
+     "sense": 0
+    },
+    {
+     "en": "This bus carries forty passengers at most.",
+     "ru": "В этом автобусе помещается не больше сорока пассажиров.",
+     "sense": 1
+    },
+    {
+     "en": "The corner shop carries fresh bread every morning.",
+     "ru": "В магазине на углу каждое утро продаётся свежий хлеб.",
+     "sense": 2
     }
    ]
   },
@@ -5310,6 +5985,21 @@
     {
      "en": "Would you like to try some of this pie?",
      "ru": "Хочешь попробовать этот пирог?"
+    },
+    {
+     "en": "I'll try to finish it tonight.",
+     "ru": "Я постараюсь закончить сегодня вечером.",
+     "sense": 0
+    },
+    {
+     "en": "Try this soup and tell me what you think.",
+     "ru": "Попробуй суп и скажи, как тебе.",
+     "sense": 1
+    },
+    {
+     "en": "They tried him for stealing the bike.",
+     "ru": "Его судили за кражу велосипеда.",
+     "sense": 2
     }
    ]
   },
@@ -5344,6 +6034,21 @@
     {
      "en": "Can you deal with the leak before Tuesday?",
      "ru": "Можешь устранить протечку до вторника?"
+    },
+    {
+     "en": "We made a deal to share the costs.",
+     "ru": "Мы договорились разделить расходы.",
+     "sense": 0
+    },
+    {
+     "en": "I'll deal with the broken tap tomorrow.",
+     "ru": "Завтра я займусь сломанным краном.",
+     "sense": 1
+    },
+    {
+     "en": "Can you deal the cards this time?",
+     "ru": "Раздашь карты в этот раз?",
+     "sense": 2
     }
    ]
   },
@@ -5378,6 +6083,21 @@
     {
      "en": "The payment hasn't appeared on my bank statement.",
      "ru": "В моей банковской выписке платёж ещё не появился."
+    },
+    {
+     "en": "The council released a statement about the roadworks.",
+     "ru": "Муниципалитет выпустил заявление о дорожных работах.",
+     "sense": 0
+    },
+    {
+     "en": "I found the payment on my bank statement.",
+     "ru": "Я нашёл платёж в выписке по счёту.",
+     "sense": 1
+    },
+    {
+     "en": "The last sentence is a statement of fact.",
+     "ru": "Последнее предложение сообщает факт.",
+     "sense": 2
     }
    ]
   },
@@ -5412,6 +6132,21 @@
     {
      "en": "Mum was cross when I lost her umbrella.",
      "ru": "Мама рассердилась, когда я потерял её зонтик."
+    },
+    {
+     "en": "We crossed the road at the lights.",
+     "ru": "Мы перешли дорогу у светофора.",
+     "sense": 0
+    },
+    {
+     "en": "Mark your answer with a cross.",
+     "ru": "Отметь свой ответ крестиком.",
+     "sense": 1
+    },
+    {
+     "en": "Dad was cross about the muddy shoes.",
+     "ru": "Папа рассердился из-за грязной обуви.",
+     "sense": 2
     }
    ]
   },
@@ -5446,6 +6181,21 @@
     {
      "en": "The lift is back in operation after repairs.",
      "ru": "После ремонта лифт снова работает."
+    },
+    {
+     "en": "The rescue operation went on all night.",
+     "ru": "Спасательная операция продолжалась всю ночь.",
+     "sense": 0
+    },
+    {
+     "en": "My uncle had an operation on his knee.",
+     "ru": "Дяде сделали операцию на колене.",
+     "sense": 1
+    },
+    {
+     "en": "Keep your hands clear during operation of the machine.",
+     "ru": "Держи руки подальше от работающего станка.",
+     "sense": 2
     }
    ]
   },
@@ -5504,6 +6254,21 @@
     {
      "en": "Drivers must observe the speed limit near the playground.",
      "ru": "Рядом с площадкой водители обязаны соблюдать ограничение скорости."
+    },
+    {
+     "en": "We observed the birds from a quiet spot.",
+     "ru": "Мы наблюдали за птицами из тихого укромного места.",
+     "sense": 0
+    },
+    {
+     "en": "I observed a slight change in her voice.",
+     "ru": "Я заметил, как чуть изменился её голос.",
+     "sense": 1
+    },
+    {
+     "en": "All visitors must observe the quiet hours.",
+     "ru": "Все гости должны соблюдать тишину в установленные часы.",
+     "sense": 2
     }
    ]
   },
@@ -5567,6 +6332,21 @@
     {
      "en": "The museum site has a map you can download.",
      "ru": "С сайта музея можно скачать карту."
+    },
+    {
+     "en": "This is the site of the old station.",
+     "ru": "На этом месте раньше был вокзал.",
+     "sense": 0
+    },
+    {
+     "en": "We found a good site for our tent.",
+     "ru": "Мы нашли хорошее место для палатки.",
+     "sense": 1
+    },
+    {
+     "en": "I found the opening hours on their site.",
+     "ru": "Я нашёл часы работы у них на сайте.",
+     "sense": 2
     }
    ]
   },
@@ -5659,6 +6439,21 @@
     {
      "en": "Please don't post that photo without asking me.",
      "ru": "Пожалуйста, не выкладывай эту фотографию без моего разрешения."
+    },
+    {
+     "en": "The tickets arrived by post today.",
+     "ru": "Билеты сегодня пришли по почте.",
+     "sense": 0
+    },
+    {
+     "en": "She took a post at the local hospital.",
+     "ru": "Она устроилась на работу в местную больницу.",
+     "sense": 1
+    },
+    {
+     "en": "I'll post the photos after lunch.",
+     "ru": "Я выложу фотографии после обеда.",
+     "sense": 2
     }
    ]
   },
@@ -5693,6 +6488,21 @@
     {
      "en": "The car won't start in this cold.",
      "ru": "На таком холоде машина не заводится."
+    },
+    {
+     "en": "I started reading after lunch today.",
+     "ru": "Сегодня я начал читать после обеда.",
+     "sense": 0
+    },
+    {
+     "en": "Can you start the car for me?",
+     "ru": "Можешь завести машину?",
+     "sense": 1
+    },
+    {
+     "en": "I missed the start of the film.",
+     "ru": "Я пропустил начало фильма.",
+     "sense": 2
     }
    ]
   },
@@ -5727,6 +6537,21 @@
     {
      "en": "Could my former manager write me a reference?",
      "ru": "Может ли мой бывший руководитель написать мне рекомендацию?"
+    },
+    {
+     "en": "Add a reference for the figure in your report.",
+     "ru": "Укажи в отчёте источник этой цифры.",
+     "sense": 0
+    },
+    {
+     "en": "She made a brief reference to her childhood.",
+     "ru": "Она вскользь упомянула своё детство.",
+     "sense": 1
+    },
+    {
+     "en": "My old boss gave me a good reference.",
+     "ru": "Мой бывший начальник дал мне хорошую рекомендацию.",
+     "sense": 2
     }
    ]
   },
@@ -5819,6 +6644,21 @@
     {
      "en": "Temperatures often fall below zero at night.",
      "ru": "Ночью температура часто опускается ниже нуля."
+    },
+    {
+     "en": "A cup fell off the shelf.",
+     "ru": "С полки упала чашка.",
+     "sense": 0
+    },
+    {
+     "en": "Gas prices fell again last week.",
+     "ru": "На прошлой неделе цены на бензин снова снизились.",
+     "sense": 1
+    },
+    {
+     "en": "The leaves turn red in the fall.",
+     "ru": "Осенью листья краснеют.",
+     "sense": 2
     }
    ]
   },
@@ -5853,6 +6693,21 @@
     {
      "en": "We flew economy to save money.",
      "ru": "Мы полетели экономклассом, чтобы сэкономить."
+    },
+    {
+     "en": "Tourism is important to the local economy.",
+     "ru": "Туризм важен для местной экономики.",
+     "sense": 0
+    },
+    {
+     "en": "For economy, we packed our own lunches.",
+     "ru": "Чтобы сэкономить, мы взяли обед с собой.",
+     "sense": 1
+    },
+    {
+     "en": "There were no seats left in economy.",
+     "ru": "В экономклассе не осталось мест.",
+     "sense": 2
     }
    ]
   },
@@ -6027,6 +6882,21 @@
     {
      "en": "My grandmother often used that expression.",
      "ru": "Моя бабушка часто употребляла этот оборот."
+    },
+    {
+     "en": "Music gives her a means of personal expression.",
+     "ru": "Музыка помогает ей выражать себя.",
+     "sense": 0
+    },
+    {
+     "en": "I could see a worried expression on his face.",
+     "ru": "По его лицу было видно, что он обеспокоен.",
+     "sense": 1
+    },
+    {
+     "en": "My dad uses that expression all the time.",
+     "ru": "Папа постоянно употребляет это выражение.",
+     "sense": 2
     }
    ]
   },
@@ -6143,6 +7013,21 @@
     {
      "en": "She gave a short talk about bees.",
      "ru": "Она выступила с коротким докладом о пчёлах."
+    },
+    {
+     "en": "I talked to Mum after dinner.",
+     "ru": "После ужина я поговорил с мамой.",
+     "sense": 0
+    },
+    {
+     "en": "She gave a talk about garden birds.",
+     "ru": "Она выступила с рассказом о садовых птицах.",
+     "sense": 1
+    },
+    {
+     "en": "The two sides began talks about pay.",
+     "ru": "Стороны начали переговоры об оплате.",
+     "sense": 2
     }
    ]
   },
@@ -6235,6 +7120,21 @@
     {
      "en": "He has a deep voice that's easy to recognise.",
      "ru": "У него низкий голос, который легко узнать."
+    },
+    {
+     "en": "The water is quite deep here.",
+     "ru": "Здесь довольно глубоко.",
+     "sense": 0
+    },
+    {
+     "en": "She felt deep sadness when her friend moved away.",
+     "ru": "Ей было очень грустно, когда её подруга переехала.",
+     "sense": 1
+    },
+    {
+     "en": "He has a deep singing voice.",
+     "ru": "У него низкий певческий голос.",
+     "sense": 2
     }
    ]
   },
@@ -6269,6 +7169,21 @@
     {
      "en": "She broke the school record for the long jump.",
      "ru": "Она побила школьный рекорд по прыжкам в длину."
+    },
+    {
+     "en": "I keep a record of every payment.",
+     "ru": "Я записываю каждый платёж.",
+     "sense": 0
+    },
+    {
+     "en": "Our team set a school swimming record.",
+     "ru": "Наша команда установила школьный рекорд по плаванию.",
+     "sense": 1
+    },
+    {
+     "en": "Dad played an old record after dinner.",
+     "ru": "После ужина папа поставил старую пластинку.",
+     "sense": 2
     }
    ]
   },
@@ -6332,6 +7247,21 @@
     {
      "en": "The coach was critical of the team's performance.",
      "ru": "Тренер резко отозвался об игре команды."
+    },
+    {
+     "en": "The patient was in critical condition overnight.",
+     "ru": "Ночью пациент оставался в критическом состоянии.",
+     "sense": 0
+    },
+    {
+     "en": "The next few minutes are critical to our plan.",
+     "ru": "Для нашего плана решающими будут ближайшие минуты.",
+     "sense": 1
+    },
+    {
+     "en": "She was critical of the restaurant's slow service.",
+     "ru": "Она раскритиковала медленное обслуживание в ресторане.",
+     "sense": 2
     }
    ]
   },
@@ -6424,6 +7354,21 @@
     {
      "en": "The new rule only concerns drivers under eighteen.",
      "ru": "Новое правило касается только водителей младше восемнадцати лет."
+    },
+    {
+     "en": "My main concern is the noise at night.",
+     "ru": "Больше всего меня тревожит шум по ночам.",
+     "sense": 0
+    },
+    {
+     "en": "This message concerns everyone in the building.",
+     "ru": "Это сообщение касается всех, кто находится в здании.",
+     "sense": 1
+    },
+    {
+     "en": "The change in his mood concerns me.",
+     "ru": "Меня беспокоит, что его настроение изменилось.",
+     "sense": 2
     }
    ]
   },
@@ -6487,6 +7432,21 @@
     {
      "en": "She emptied the contents of her bag onto the table.",
      "ru": "Она выложила содержимое сумки на стол."
+    },
+    {
+     "en": "The content of the video was easy to understand.",
+     "ru": "Всё, о чём говорили в видео, было понятно.",
+     "sense": 0
+    },
+    {
+     "en": "The contents of the box spilled onto the floor.",
+     "ru": "Содержимое коробки высыпалось на пол.",
+     "sense": 1
+    },
+    {
+     "en": "Check the sugar content on the label.",
+     "ru": "Посмотри на этикетке, сколько там сахара.",
+     "sense": 2
     }
    ]
   },
@@ -6550,6 +7510,21 @@
     {
      "en": "Doctors noticed a pattern in her headaches.",
      "ru": "Врачи заметили закономерность в том, когда у неё болит голова."
+    },
+    {
+     "en": "The curtains have a pattern of yellow flowers.",
+     "ru": "На шторах узор из жёлтых цветов.",
+     "sense": 0
+    },
+    {
+     "en": "I noticed a pattern in our monthly spending.",
+     "ru": "Я заметил закономерность в наших ежемесячных расходах.",
+     "sense": 1
+    },
+    {
+     "en": "She used a pattern to make the skirt.",
+     "ru": "Она сшила юбку по выкройке.",
+     "sense": 2
     }
    ]
   },
@@ -6613,6 +7588,21 @@
     {
      "en": "I always forget which article goes before this noun.",
      "ru": "Я всегда забываю, какой артикль ставится перед этим существительным."
+    },
+    {
+     "en": "I read an article about growing herbs.",
+     "ru": "Я прочитал статью о том, как выращивать зелень.",
+     "sense": 0
+    },
+    {
+     "en": "Each article of clothing had a price tag.",
+     "ru": "На каждой вещи был ценник.",
+     "sense": 1
+    },
+    {
+     "en": "Use the article before the noun here.",
+     "ru": "Здесь перед существительным поставь артикль.",
+     "sense": 2
     }
    ]
   },
@@ -6705,6 +7695,21 @@
     {
      "en": "The passengers demanded a full refund.",
      "ru": "Пассажиры потребовали полностью вернуть деньги."
+    },
+    {
+     "en": "There's strong demand for flats near the station.",
+     "ru": "Квартиры у вокзала пользуются большим спросом.",
+     "sense": 0
+    },
+    {
+     "en": "The workers repeated their demand for higher wages.",
+     "ru": "Рабочие снова потребовали повысить зарплату.",
+     "sense": 1
+    },
+    {
+     "en": "He demanded a full refund for the broken toy.",
+     "ru": "Он потребовал вернуть все деньги за сломанную игрушку.",
+     "sense": 2
     }
    ]
   },
@@ -6739,6 +7744,21 @@
     {
      "en": "She earns a commission on every house she sells.",
      "ru": "С каждого проданного дома она получает комиссионные."
+    },
+    {
+     "en": "A commission will investigate how the bridge collapsed.",
+     "ru": "Комиссия выяснит, почему обрушился мост.",
+     "sense": 0
+    },
+    {
+     "en": "She earns a commission on each house she sells.",
+     "ru": "Она получает комиссию за каждый проданный дом.",
+     "sense": 1
+    },
+    {
+     "en": "We commissioned a local artist to paint our dog.",
+     "ru": "Мы заказали портрет нашей собаки местному художнику.",
+     "sense": 2
     }
    ]
   },
@@ -6855,6 +7875,21 @@
     {
      "en": "Use this link to access your course materials.",
      "ru": "Перейди по этой ссылке, чтобы открыть материалы курса."
+    },
+    {
+     "en": "Students have free access to the library.",
+     "ru": "Студенты могут бесплатно пользоваться библиотекой.",
+     "sense": 0
+    },
+    {
+     "en": "The only access to the garden is through this gate.",
+     "ru": "В сад можно попасть только через эту калитку.",
+     "sense": 1
+    },
+    {
+     "en": "You can access your files from home.",
+     "ru": "Ты можешь открыть свои файлы из дома.",
+     "sense": 2
     }
    ]
   },
@@ -6918,6 +7953,21 @@
     {
      "en": "My brother and I share a bedroom.",
      "ru": "У нас с братом общая спальня."
+    },
+    {
+     "en": "I'll share my sandwich with you.",
+     "ru": "Я поделюсь с тобой бутербродом.",
+     "sense": 0
+    },
+    {
+     "en": "The children share a bedroom upstairs.",
+     "ru": "Дети живут в одной спальне наверху.",
+     "sense": 1
+    },
+    {
+     "en": "She owns a small share of the company.",
+     "ru": "Ей принадлежит небольшая доля в компании.",
+     "sense": 2
     }
    ]
   },
@@ -7029,6 +8079,21 @@
     {
      "en": "The flat doesn't meet our needs anymore.",
      "ru": "Эта квартира больше нам не подходит."
+    },
+    {
+     "en": "Let's meet outside the station at six.",
+     "ru": "Давай встретимся у вокзала в шесть.",
+     "sense": 0
+    },
+    {
+     "en": "I met her parents for the first time yesterday.",
+     "ru": "Вчера я впервые познакомился с её родителями.",
+     "sense": 1
+    },
+    {
+     "en": "This flat meets all our needs.",
+     "ru": "Эта квартира подходит нам по всем параметрам.",
+     "sense": 2
     }
    ]
   },
@@ -7063,6 +8128,21 @@
     {
      "en": "Short rides helped me build confidence on my bike.",
      "ru": "Короткие поездки помогли мне увереннее чувствовать себя на велосипеде."
+    },
+    {
+     "en": "They built a small shed in the garden.",
+     "ru": "Они построили в саду маленький сарай.",
+     "sense": 0
+    },
+    {
+     "en": "It takes time to build trust.",
+     "ru": "Чтобы завоевать доверие, нужно время.",
+     "sense": 1
+    },
+    {
+     "en": "He has a slim build and long legs.",
+     "ru": "Он худощавый и длинноногий.",
+     "sense": 2
     }
    ]
   },
@@ -7097,6 +8177,21 @@
     {
      "en": "We planted beans along the fence.",
      "ru": "Мы посадили фасоль вдоль забора."
+    },
+    {
+     "en": "This plant needs a sunny window.",
+     "ru": "Это растение нужно поставить на солнечное окно.",
+     "sense": 0
+    },
+    {
+     "en": "She works at a plant that makes batteries.",
+     "ru": "Она работает на заводе, где делают батарейки.",
+     "sense": 1
+    },
+    {
+     "en": "I planted onions beside the carrots.",
+     "ru": "Я посадил лук рядом с морковью.",
+     "sense": 2
     }
    ]
   },
@@ -7208,6 +8303,21 @@
     {
      "en": "Local farms supply milk to all the schools.",
      "ru": "Местные фермы поставляют молоко во все школы."
+    },
+    {
+     "en": "Keep a small supply of batteries at home.",
+     "ru": "Держи дома небольшой запас батареек.",
+     "sense": 0
+    },
+    {
+     "en": "The council manages the supply of drinking water.",
+     "ru": "Муниципалитет отвечает за подачу питьевой воды.",
+     "sense": 1
+    },
+    {
+     "en": "The school supplies books to all pupils.",
+     "ru": "Школа обеспечивает всех учеников книгами.",
+     "sense": 2
     }
    ]
   },
@@ -7242,6 +8352,21 @@
     {
      "en": "The fire chief spoke to reporters outside the building.",
      "ru": "Начальник пожарной службы поговорил с журналистами у здания."
+    },
+    {
+     "en": "The chief reason I left was the long commute.",
+     "ru": "Я ушёл главным образом потому, что долго добирался до работы.",
+     "sense": 0
+    },
+    {
+     "en": "The fire chief spoke to the local reporters.",
+     "ru": "Начальник пожарной службы поговорил с местными журналистами.",
+     "sense": 1
+    },
+    {
+     "en": "The village chief welcomed us to the ceremony.",
+     "ru": "Вождь деревни поприветствовал нас на церемонии.",
+     "sense": 2
     }
    ]
   },
@@ -7305,6 +8430,21 @@
     {
      "en": "It's bad manners to interrupt someone while they're speaking.",
      "ru": "Перебивать собеседника невежливо."
+    },
+    {
+     "en": "Please stack the chairs in an orderly manner.",
+     "ru": "Пожалуйста, аккуратно сложи стулья стопкой.",
+     "sense": 0
+    },
+    {
+     "en": "Her calm manner helped me relax.",
+     "ru": "Её спокойная манера общения помогла мне расслабиться.",
+     "sense": 1
+    },
+    {
+     "en": "Saying thank you is good manners.",
+     "ru": "Говорить «спасибо» — признак хороших манер.",
+     "sense": 2
     }
    ]
   },
@@ -7368,6 +8508,21 @@
     {
      "en": "I'm too short to reach the top shelf.",
      "ru": "Я слишком низкого роста, чтобы дотянуться до верхней полки."
+    },
+    {
+     "en": "We reached the village before dark.",
+     "ru": "Мы добрались до деревни до темноты.",
+     "sense": 0
+    },
+    {
+     "en": "I can't reach the top shelf.",
+     "ru": "Я не могу дотянуться до верхней полки.",
+     "sense": 1
+    },
+    {
+     "en": "I tried to reach her by phone.",
+     "ru": "Я пытался дозвониться до неё.",
+     "sense": 2
     }
    ]
   },
@@ -7431,6 +8586,21 @@
     {
      "en": "It didn't occur to me to ask for directions.",
      "ru": "Мне не пришло в голову спросить дорогу."
+    },
+    {
+     "en": "The accident occurred just after midnight.",
+     "ru": "Авария произошла сразу после полуночи.",
+     "sense": 0
+    },
+    {
+     "en": "This plant occurs naturally in dry areas.",
+     "ru": "Это растение встречается в природе в засушливых районах.",
+     "sense": 1
+    },
+    {
+     "en": "It occurred to me that we could walk home.",
+     "ru": "Мне пришло в голову, что мы можем пойти домой пешком.",
+     "sense": 2
     }
    ]
   },
@@ -7552,6 +8722,21 @@
     {
      "en": "She lifts weights twice a week.",
      "ru": "Она дважды в неделю занимается с отягощениями."
+    },
+    {
+     "en": "What's the weight of this bag?",
+     "ru": "Сколько весит эта сумка?",
+     "sense": 0
+    },
+    {
+     "en": "I put a weight on the papers.",
+     "ru": "Я прижал бумаги грузом.",
+     "sense": 1
+    },
+    {
+     "en": "Her opinion carries weight in our team.",
+     "ru": "К её мнению в нашей команде прислушиваются.",
+     "sense": 2
     }
    ]
   },
@@ -7586,6 +8771,21 @@
     {
      "en": "Can I exchange these shoes for a larger pair?",
      "ru": "Можно поменять эти туфли на пару большего размера?"
+    },
+    {
+     "en": "The conference encouraged an exchange of ideas.",
+     "ru": "Конференция помогла участникам обменяться идеями.",
+     "sense": 0
+    },
+    {
+     "en": "We exchanged phone numbers after class.",
+     "ru": "После урока мы обменялись номерами телефонов.",
+     "sense": 1
+    },
+    {
+     "en": "I exchanged the shirt for a smaller one.",
+     "ru": "Я обменял рубашку на размер поменьше.",
+     "sense": 2
     }
    ]
   },
@@ -7794,6 +8994,21 @@
     {
      "en": "Did you pass your driving test?",
      "ru": "Ты сдал экзамен по вождению?"
+    },
+    {
+     "en": "We passed the bakery on our way home.",
+     "ru": "По дороге домой мы прошли мимо пекарни.",
+     "sense": 0
+    },
+    {
+     "en": "Please pass me the salt and pepper.",
+     "ru": "Передай, пожалуйста, соль и перец.",
+     "sense": 1
+    },
+    {
+     "en": "My brother passed his driving test yesterday.",
+     "ru": "Мой брат вчера сдал экзамен по вождению.",
+     "sense": 2
     }
    ]
   },
@@ -7828,6 +9043,21 @@
     {
      "en": "Write your postcode in the first box.",
      "ru": "Впиши почтовый индекс в первое поле."
+    },
+    {
+     "en": "I keep old photos in this box.",
+     "ru": "В этой коробке я храню старые фотографии.",
+     "sense": 0
+    },
+    {
+     "en": "Tick the box next to your name.",
+     "ru": "Поставь галочку в поле рядом со своим именем.",
+     "sense": 1
+    },
+    {
+     "en": "She boxes at a local sports club.",
+     "ru": "Она занимается боксом в местном спортивном клубе.",
+     "sense": 2
     }
    ]
   },
@@ -7891,6 +9121,21 @@
     {
      "en": "These trousers come in two different styles.",
      "ru": "Эти брюки выпускаются в двух разных фасонах."
+    },
+    {
+     "en": "I like her simple writing style.",
+     "ru": "Мне нравится, как просто она пишет.",
+     "sense": 0
+    },
+    {
+     "en": "This style of coat is popular again.",
+     "ru": "Пальто такого фасона снова в моде.",
+     "sense": 1
+    },
+    {
+     "en": "She styled my hair for the wedding.",
+     "ru": "Она сделала мне причёску к свадьбе.",
+     "sense": 2
     }
    ]
   },
@@ -7925,6 +9170,21 @@
     {
      "en": "The milk went bad in the heat.",
      "ru": "Молоко испортилось на жаре."
+    },
+    {
+     "en": "We had bad weather all week.",
+     "ru": "Всю неделю стояла плохая погода.",
+     "sense": 0
+    },
+    {
+     "en": "He had a bad fall on the ice.",
+     "ru": "Он сильно ушибся, упав на льду.",
+     "sense": 1
+    },
+    {
+     "en": "The fish went bad overnight in the warm kitchen.",
+     "ru": "За ночь в тёплой кухне рыба испортилась.",
+     "sense": 2
     }
    ]
   },
@@ -7988,6 +9248,21 @@
     {
      "en": "The storm cut off communication with the island.",
      "ru": "Из-за бури связь с островом оборвалась."
+    },
+    {
+     "en": "Good communication makes working together easier.",
+     "ru": "Когда люди хорошо общаются, им проще работать вместе.",
+     "sense": 0
+    },
+    {
+     "en": "Radio communication failed during the storm.",
+     "ru": "Во время бури пропала радиосвязь.",
+     "sense": 1
+    },
+    {
+     "en": "We received a written communication from the council.",
+     "ru": "Нам пришло письмо из муниципалитета.",
+     "sense": 2
     }
    ]
   },
@@ -8075,6 +9350,21 @@
     {
      "en": "Does your office have a dress code?",
      "ru": "У вас на работе есть требования к одежде?"
+    },
+    {
+     "en": "Enter the code from your text message.",
+     "ru": "Введи код из сообщения.",
+     "sense": 0
+    },
+    {
+     "en": "The club has a strict code of conduct.",
+     "ru": "В клубе есть строгие правила поведения.",
+     "sense": 1
+    },
+    {
+     "en": "My daughter learned to code at school.",
+     "ru": "Моя дочь научилась программировать в школе.",
+     "sense": 2
     }
    ]
   },
@@ -8109,6 +9399,21 @@
     {
      "en": "We finished the repairs inside a week.",
      "ru": "Мы закончили ремонт меньше чем за неделю."
+    },
+    {
+     "en": "We went inside when it started raining.",
+     "ru": "Когда пошёл дождь, мы зашли внутрь.",
+     "sense": 0
+    },
+    {
+     "en": "She finished the race inside an hour.",
+     "ru": "Она пробежала дистанцию меньше чем за час.",
+     "sense": 1
+    },
+    {
+     "en": "The inside of the jar was wet.",
+     "ru": "Внутри банка была мокрой.",
+     "sense": 2
     }
    ]
   },
@@ -8143,6 +9448,21 @@
     {
      "en": "The car park used to be an empty lot.",
      "ru": "На месте парковки раньше был пустырь."
+    },
+    {
+     "en": "We had a lot of fun today.",
+     "ru": "Мы сегодня отлично повеселились.",
+     "sense": 0
+    },
+    {
+     "en": "We parked in the empty lot behind the shop.",
+     "ru": "Мы припарковались на пустой площадке за магазином.",
+     "sense": 1
+    },
+    {
+     "en": "The auction sold six chairs as a single lot.",
+     "ru": "На аукционе шесть стульев продали одним лотом.",
+     "sense": 2
     }
    ]
   },
@@ -8235,6 +9555,21 @@
     {
      "en": "Could I borrow your phone since mine is dead?",
      "ru": "Можно взять твой телефон, раз мой разрядился?"
+    },
+    {
+     "en": "We found a dead plant by the window.",
+     "ru": "У окна мы нашли засохшее растение.",
+     "sense": 0
+    },
+    {
+     "en": "My phone is dead, so I can't call.",
+     "ru": "Телефон сел, так что я не могу позвонить.",
+     "sense": 1
+    },
+    {
+     "en": "The town centre is dead after six.",
+     "ru": "После шести в центре города пусто.",
+     "sense": 2
     }
    ]
   },
@@ -8298,6 +9633,21 @@
     {
      "en": "The town is investing in green transport.",
      "ru": "Город вкладывает деньги в экологичный транспорт."
+    },
+    {
+     "en": "He wore his green coat to school.",
+     "ru": "Он пошёл в школу в зелёном пальто.",
+     "sense": 0
+    },
+    {
+     "en": "They switched to greener ways of heating the building.",
+     "ru": "Они перешли на более экологичное отопление здания.",
+     "sense": 1
+    },
+    {
+     "en": "These bananas are still too green to eat.",
+     "ru": "Эти бананы ещё не созрели.",
+     "sense": 2
     }
    ]
   },
@@ -8332,6 +9682,21 @@
     {
      "en": "I have a feeling we're on the wrong bus.",
      "ru": "Мне кажется, мы сели не в тот автобус."
+    },
+    {
+     "en": "A feeling of relief came over me.",
+     "ru": "Меня охватило чувство облегчения.",
+     "sense": 0
+    },
+    {
+     "en": "I had a burning feeling in my throat.",
+     "ru": "У меня жгло в горле.",
+     "sense": 1
+    },
+    {
+     "en": "I have a feeling we're going to be late.",
+     "ru": "Мне кажется, мы опоздаем.",
+     "sense": 2
     }
    ]
   },
@@ -8366,6 +9731,21 @@
     {
      "en": "The introduction of night buses helped shift workers.",
      "ru": "Запуск ночных автобусов помог тем, кто работает посменно."
+    },
+    {
+     "en": "Read the introduction before the first chapter.",
+     "ru": "Прочитай введение перед первой главой.",
+     "sense": 0
+    },
+    {
+     "en": "We made our introductions before sitting down to eat.",
+     "ru": "Перед тем как сесть за стол, мы познакомились.",
+     "sense": 1
+    },
+    {
+     "en": "The introduction of online booking cut waiting times.",
+     "ru": "После введения онлайн-записи ждать стало меньше.",
+     "sense": 2
     }
    ]
   },
@@ -8400,6 +9780,21 @@
     {
      "en": "Patience is one of her greatest strengths.",
      "ru": "Терпение — одна из её главных сильных сторон."
+    },
+    {
+     "en": "I don't have the strength to lift that box.",
+     "ru": "У меня не хватит сил поднять эту коробку.",
+     "sense": 0
+    },
+    {
+     "en": "Working well with others is one of his strengths.",
+     "ru": "Одна из его сильных сторон — умение работать с другими.",
+     "sense": 1
+    },
+    {
+     "en": "You can choose the strength of your coffee.",
+     "ru": "Можно выбрать крепость кофе.",
+     "sense": 2
     }
    ]
   },
@@ -8603,6 +9998,21 @@
     {
      "en": "Engine failure forced the pilot to land early.",
      "ru": "Из-за отказа двигателя пилоту пришлось приземлиться раньше."
+    },
+    {
+     "en": "Our first attempt at making jam was a failure.",
+     "ru": "Первая попытка сварить варенье закончилась неудачей.",
+     "sense": 0
+    },
+    {
+     "en": "His failure to reply delayed the booking.",
+     "ru": "Из-за того, что он не ответил, бронирование затянулось.",
+     "sense": 1
+    },
+    {
+     "en": "A power failure left the shop in darkness.",
+     "ru": "Из-за отключения света в магазине стало темно.",
+     "sense": 2
     }
    ]
   },
@@ -8637,6 +10047,21 @@
     {
      "en": "Remember to turn the oven off.",
      "ru": "Не забудь выключить духовку."
+    },
+    {
+     "en": "I still remember my first day at school.",
+     "ru": "Я до сих пор помню свой первый день в школе.",
+     "sense": 0
+    },
+    {
+     "en": "I suddenly remembered where I'd put the keys.",
+     "ru": "Я вдруг вспомнил, куда положил ключи.",
+     "sense": 1
+    },
+    {
+     "en": "Please remember to lock the back door.",
+     "ru": "Пожалуйста, не забудь запереть заднюю дверь.",
+     "sense": 2
     }
    ]
   },
@@ -8782,6 +10207,21 @@
     {
      "en": "The constant noise made it hard to sleep.",
      "ru": "Из-за непрерывного шума было трудно уснуть."
+    },
+    {
+     "en": "Keep the oven at a constant temperature.",
+     "ru": "Поддерживай в духовке постоянную температуру.",
+     "sense": 0
+    },
+    {
+     "en": "The constant noise outside kept me awake.",
+     "ru": "Из-за непрерывного шума на улице я не мог уснуть.",
+     "sense": 1
+    },
+    {
+     "en": "In this formula, the last number is a constant.",
+     "ru": "В этой формуле последнее число — константа.",
+     "sense": 2
     }
    ]
   },
@@ -8845,6 +10285,21 @@
     {
      "en": "She paid a fine for parking on the pavement.",
      "ru": "Она заплатила штраф за парковку на тротуаре."
+    },
+    {
+     "en": "Is Friday morning fine for you?",
+     "ru": "Тебе удобно в пятницу утром?",
+     "sense": 0
+    },
+    {
+     "en": "A fine layer of dust covered the shelf.",
+     "ru": "Полку покрыл тонкий слой пыли.",
+     "sense": 1
+    },
+    {
+     "en": "He got a fine for parking there.",
+     "ru": "Его оштрафовали за парковку в этом месте.",
+     "sense": 2
     }
    ]
   },
@@ -8879,6 +10334,21 @@
     {
      "en": "I can picture you living by the sea.",
      "ru": "Я могу представить, как ты живёшь у моря."
+    },
+    {
+     "en": "She drew a picture of our garden.",
+     "ru": "Она нарисовала наш сад.",
+     "sense": 0
+    },
+    {
+     "en": "The receipts give us a clearer picture of our spending.",
+     "ru": "По чекам понятнее, на что мы тратим деньги.",
+     "sense": 1
+    },
+    {
+     "en": "I pictured us sitting by the sea.",
+     "ru": "Я представил, как мы сидим у моря.",
+     "sense": 2
     }
    ]
   },
@@ -8937,6 +10407,21 @@
     {
      "en": "You can sample the cheese before you buy it.",
      "ru": "Перед покупкой можно попробовать сыр."
+    },
+    {
+     "en": "They gave me a free sample of the cheese.",
+     "ru": "Мне дали бесплатно попробовать сыр.",
+     "sense": 0
+    },
+    {
+     "en": "We asked a random sample of parents about school meals.",
+     "ru": "Мы спросили случайно выбранных родителей о школьном питании.",
+     "sense": 1
+    },
+    {
+     "en": "We sampled the soup before ordering it.",
+     "ru": "Мы попробовали суп, прежде чем заказать его.",
+     "sense": 2
     }
    ]
   },
@@ -8971,6 +10456,21 @@
     {
      "en": "The film features three young actors from Wales.",
      "ru": "В фильме снимаются три молодых актёра из Уэльса."
+    },
+    {
+     "en": "The bay window is my favourite feature of the flat.",
+     "ru": "Больше всего в квартире мне нравится эркер.",
+     "sense": 0
+    },
+    {
+     "en": "The paper ran a feature on local cafés.",
+     "ru": "В газете вышла большая статья о местных кафе.",
+     "sense": 1
+    },
+    {
+     "en": "The concert features three local bands.",
+     "ru": "На концерте выступят три местные группы.",
+     "sense": 2
     }
    ]
   },
@@ -9034,6 +10534,21 @@
     {
      "en": "Finding parking here is always a pain.",
      "ru": "Искать здесь парковку — вечная морока."
+    },
+    {
+     "en": "I had a dull pain in my shoulder.",
+     "ru": "У меня ныло плечо.",
+     "sense": 0
+    },
+    {
+     "en": "Losing her best friend caused her a lot of pain.",
+     "ru": "Потеря лучшей подруги принесла ей много боли.",
+     "sense": 1
+    },
+    {
+     "en": "This broken zip is a real pain.",
+     "ru": "С этой сломанной молнией одна морока.",
+     "sense": 2
     }
    ]
   },
@@ -9097,6 +10612,21 @@
     {
      "en": "Keep the tape in contact with the skin.",
      "ru": "Лента должна прилегать к коже."
+    },
+    {
+     "en": "We stayed in contact after she moved.",
+     "ru": "Мы продолжали общаться после её переезда.",
+     "sense": 0
+    },
+    {
+     "en": "Avoid contact with the wet paint.",
+     "ru": "Не прикасайся к свежей краске.",
+     "sense": 1
+    },
+    {
+     "en": "Please contact the shop if your order is late.",
+     "ru": "Пожалуйста, свяжись с магазином, если заказ задерживается.",
+     "sense": 2
     }
    ]
   },
@@ -9208,6 +10738,21 @@
     {
      "en": "She decided to file a written complaint.",
      "ru": "Она решила подать письменную жалобу."
+    },
+    {
+     "en": "I saved the photo in a new file.",
+     "ru": "Я сохранил фотографию в новом файле.",
+     "sense": 0
+    },
+    {
+     "en": "I keep the receipts in a blue file.",
+     "ru": "Я храню чеки в синей папке.",
+     "sense": 1
+    },
+    {
+     "en": "She filed a complaint with the council.",
+     "ru": "Она подала жалобу в муниципалитет.",
+     "sense": 2
     }
    ]
   },
@@ -9242,6 +10787,21 @@
     {
      "en": "The town took measures to reduce traffic near schools.",
      "ru": "Город принял меры, чтобы уменьшить поток машин возле школ."
+    },
+    {
+     "en": "Can you measure the window for me?",
+     "ru": "Можешь измерить окно?",
+     "sense": 0
+    },
+    {
+     "en": "The school took extra measures to prevent bullying.",
+     "ru": "Школа приняла дополнительные меры против травли.",
+     "sense": 1
+    },
+    {
+     "en": "Customer reviews are one measure of success.",
+     "ru": "Отзывы клиентов — один из показателей успеха.",
+     "sense": 2
     }
    ]
   },
@@ -9305,6 +10865,21 @@
     {
      "en": "We got back just before dark.",
      "ru": "Мы вернулись прямо перед наступлением темноты."
+    },
+    {
+     "en": "It gets dark early in winter.",
+     "ru": "Зимой темнеет рано.",
+     "sense": 0
+    },
+    {
+     "en": "The film had some surprisingly dark scenes.",
+     "ru": "В фильме было несколько неожиданно мрачных сцен.",
+     "sense": 1
+    },
+    {
+     "en": "I don't like walking home in the dark.",
+     "ru": "Я не люблю идти домой в темноте.",
+     "sense": 2
     }
    ]
   },
@@ -9339,6 +10914,21 @@
     {
      "en": "The smell brought back a happy childhood memory.",
      "ru": "Этот запах навеял приятное воспоминание о детстве."
+    },
+    {
+     "en": "She has a good memory for faces.",
+     "ru": "У неё хорошая память на лица.",
+     "sense": 0
+    },
+    {
+     "en": "I have happy memories of those summers.",
+     "ru": "У меня остались приятные воспоминания о тех летних каникулах.",
+     "sense": 1
+    },
+    {
+     "en": "This laptop needs more memory to run the game.",
+     "ru": "Чтобы запустить игру, ноутбуку нужно больше оперативной памяти.",
+     "sense": 2
     }
    ]
   },
@@ -9402,6 +10992,21 @@
     {
      "en": "Try not to be so negative about the move.",
      "ru": "Постарайся смотреть на переезд с меньшим пессимизмом."
+    },
+    {
+     "en": "The pregnancy test came back negative.",
+     "ru": "Тест на беременность оказался отрицательным.",
+     "sense": 0
+    },
+    {
+     "en": "He's always negative about new ideas.",
+     "ru": "Он всегда встречает новые идеи в штыки.",
+     "sense": 1
+    },
+    {
+     "en": "We found old film negatives in the drawer.",
+     "ru": "Мы нашли в ящике старые фотонегативы.",
+     "sense": 2
     }
    ]
   },
@@ -9460,6 +11065,21 @@
     {
      "en": "Add some chicken stock and stir the rice.",
      "ru": "Добавь немного куриного бульона и перемешай рис."
+    },
+    {
+     "en": "The shop has plenty of bread in stock.",
+     "ru": "В магазине много хлеба в наличии.",
+     "sense": 0
+    },
+    {
+     "en": "She owns stock in a small company.",
+     "ru": "У неё есть акции небольшой компании.",
+     "sense": 1
+    },
+    {
+     "en": "Add vegetable stock to the soup.",
+     "ru": "Добавь в суп овощной бульон.",
+     "sense": 2
     }
    ]
   },
@@ -9494,6 +11114,21 @@
     {
      "en": "Allow two hours to get to the airport.",
      "ru": "Отведи два часа на дорогу до аэропорта."
+    },
+    {
+     "en": "They don't allow dogs in this shop.",
+     "ru": "В этот магазин нельзя с собаками.",
+     "sense": 0
+    },
+    {
+     "en": "The extra shelf allows us to store more books.",
+     "ru": "С дополнительной полкой мы можем хранить больше книг.",
+     "sense": 1
+    },
+    {
+     "en": "Allow an hour for the bus journey.",
+     "ru": "Заложи час на поездку на автобусе.",
+     "sense": 2
     }
    ]
   },
@@ -9528,6 +11163,21 @@
     {
      "en": "Luckily, nobody suffered serious injuries.",
      "ru": "К счастью, никто не получил серьёзных травм."
+    },
+    {
+     "en": "I'm serious about moving back home.",
+     "ru": "Я всерьёз думаю вернуться домой.",
+     "sense": 0
+    },
+    {
+     "en": "He was a quiet, serious child.",
+     "ru": "Он был тихим, серьёзным ребёнком.",
+     "sense": 1
+    },
+    {
+     "en": "She had a serious injury after the fall.",
+     "ru": "При падении она получила серьёзную травму.",
+     "sense": 2
     }
    ]
   },
@@ -9750,6 +11400,21 @@
     {
      "en": "Rents usually rise when more people move into town.",
      "ru": "Когда в город приезжает больше людей, плата за жильё обычно растёт."
+    },
+    {
+     "en": "She rose from her chair to greet me.",
+     "ru": "Она встала со стула, чтобы поздороваться со мной.",
+     "sense": 0
+    },
+    {
+     "en": "House prices have risen again this year.",
+     "ru": "Цены на жильё в этом году снова выросли.",
+     "sense": 1
+    },
+    {
+     "en": "We noticed a rise in our electricity bill.",
+     "ru": "Мы заметили, что счёт за электричество вырос.",
+     "sense": 2
     }
    ]
   },
@@ -9837,6 +11502,21 @@
     {
      "en": "I have faith in our ability to fix this.",
      "ru": "Я верю, что мы сможем это исправить."
+    },
+    {
+     "en": "Her faith in God helped her through hard times.",
+     "ru": "Вера в Бога помогла ей пережить трудные времена.",
+     "sense": 0
+    },
+    {
+     "en": "I have faith in your ability to fix this.",
+     "ru": "Я верю, что ты сможешь это исправить.",
+     "sense": 1
+    },
+    {
+     "en": "People of many faiths live in our town.",
+     "ru": "В нашем городе живут люди разных вероисповеданий.",
+     "sense": 2
     }
    ]
   },
@@ -9871,6 +11551,21 @@
     {
      "en": "You can save the program's output in a file.",
      "ru": "Результаты работы программы можно сохранить в файл."
+    },
+    {
+     "en": "The bakery doubled its output before the holidays.",
+     "ru": "Перед праздниками пекарня стала выпекать вдвое больше.",
+     "sense": 0
+    },
+    {
+     "en": "The app saves its output as a text file.",
+     "ru": "Приложение сохраняет результаты в текстовый файл.",
+     "sense": 1
+    },
+    {
+     "en": "The solar panel's output drops on cloudy days.",
+     "ru": "В пасмурные дни солнечная панель вырабатывает меньше энергии.",
+     "sense": 2
     }
    ]
   },
@@ -9905,6 +11600,21 @@
     {
      "en": "Ask a professional to check the wiring.",
      "ru": "Попроси специалиста проверить проводку."
+    },
+    {
+     "en": "She needs professional training for the new job.",
+     "ru": "Для новой работы ей нужна профессиональная подготовка.",
+     "sense": 0
+    },
+    {
+     "en": "He stayed professional even when customers were rude.",
+     "ru": "Он вёл себя профессионально, даже когда клиенты грубили.",
+     "sense": 1
+    },
+    {
+     "en": "We hired a professional to fix the roof.",
+     "ru": "Мы наняли специалиста, чтобы починить крышу.",
+     "sense": 2
     }
    ]
   },
@@ -9968,6 +11678,21 @@
     {
      "en": "Only upper management can approve that budget.",
      "ru": "Утвердить этот бюджет может только высшее руководство."
+    },
+    {
+     "en": "The plates are on the upper shelf.",
+     "ru": "Тарелки на верхней полке.",
+     "sense": 0
+    },
+    {
+     "en": "She moved into upper management last year.",
+     "ru": "В прошлом году она вошла в высшее руководство.",
+     "sense": 1
+    },
+    {
+     "en": "The shoe has a soft leather upper.",
+     "ru": "Верх обуви сделан из мягкой кожи.",
+     "sense": 2
     }
    ]
   },
@@ -10002,6 +11727,21 @@
     {
      "en": "Heat the soup gently for five minutes.",
      "ru": "Подогревай суп на слабом огне пять минут."
+    },
+    {
+     "en": "I felt the heat from the oven.",
+     "ru": "Я почувствовал жар от духовки.",
+     "sense": 0
+    },
+    {
+     "en": "We stayed indoors during the afternoon heat.",
+     "ru": "В дневную жару мы не выходили на улицу.",
+     "sense": 1
+    },
+    {
+     "en": "Can you heat the soup for me?",
+     "ru": "Можешь разогреть мне суп?",
+     "sense": 2
     }
    ]
   },
@@ -10094,6 +11834,21 @@
     {
      "en": "Can I film the match from here?",
      "ru": "Можно мне снимать матч отсюда?"
+    },
+    {
+     "en": "We watched a funny film last night.",
+     "ru": "Вчера вечером мы посмотрели смешной фильм.",
+     "sense": 0
+    },
+    {
+     "en": "A thin film of oil floated on the water.",
+     "ru": "На воде плавала тонкая масляная плёнка.",
+     "sense": 1
+    },
+    {
+     "en": "Can I film the concert on my phone?",
+     "ru": "Можно снять концерт на телефон?",
+     "sense": 2
     }
    ]
   },
@@ -10292,6 +12047,21 @@
     {
      "en": "I caught a cold on our trip.",
      "ru": "Я простудился в поездке."
+    },
+    {
+     "en": "The water was too cold for swimming.",
+     "ru": "Вода была слишком холодной для купания.",
+     "sense": 0
+    },
+    {
+     "en": "She gave me a cold look and walked away.",
+     "ru": "Она холодно посмотрела на меня и ушла.",
+     "sense": 1
+    },
+    {
+     "en": "I caught a cold last weekend.",
+     "ru": "Я простудился в прошлые выходные.",
+     "sense": 2
     }
    ]
   },
@@ -10326,6 +12096,21 @@
     {
      "en": "She built a network of local business contacts.",
      "ru": "Она наладила связи с местными предпринимателями."
+    },
+    {
+     "en": "The city has a good bus network.",
+     "ru": "В городе хорошая автобусная сеть.",
+     "sense": 0
+    },
+    {
+     "en": "She built a network of friends who could help.",
+     "ru": "Она завела друзей, на которых могла положиться.",
+     "sense": 1
+    },
+    {
+     "en": "I went to the event to network with other designers.",
+     "ru": "Я пошёл на встречу, чтобы познакомиться с другими дизайнерами.",
+     "sense": 2
     }
    ]
   },
@@ -10408,6 +12193,21 @@
     {
      "en": "My aunt works in the company's sales division.",
      "ru": "Моя тётя работает в отделе продаж компании."
+    },
+    {
+     "en": "The division of the class into groups took five minutes.",
+     "ru": "На деление класса на группы ушло пять минут.",
+     "sense": 0
+    },
+    {
+     "en": "He works in the company's sales division.",
+     "ru": "Он работает в отделе продаж компании.",
+     "sense": 1
+    },
+    {
+     "en": "We learned division in maths today.",
+     "ru": "Сегодня на математике мы изучали деление.",
+     "sense": 2
     }
    ]
   },
@@ -10553,6 +12353,21 @@
     {
      "en": "I only packed the essentials for the trip.",
      "ru": "Я взял в поездку только самое необходимое."
+    },
+    {
+     "en": "Water is essential for these plants.",
+     "ru": "Без воды эти растения не выживут.",
+     "sense": 0
+    },
+    {
+     "en": "The essential point is that everyone gets a turn.",
+     "ru": "Главное, что очередь дойдёт до каждого.",
+     "sense": 1
+    },
+    {
+     "en": "I packed only the essentials for the trip.",
+     "ru": "Я взял в поездку только самое необходимое.",
+     "sense": 2
     }
    ]
   },
@@ -10848,6 +12663,21 @@
     {
      "en": "Could you forward that email to me?",
      "ru": "Можешь переслать мне это письмо?"
+    },
+    {
+     "en": "Take two steps forward for the photo.",
+     "ru": "Сделай два шага вперёд для фотографии.",
+     "sense": 0
+    },
+    {
+     "en": "Please forward the email to your brother.",
+     "ru": "Пожалуйста, перешли письмо брату.",
+     "sense": 1
+    },
+    {
+     "en": "Their new forward scored twice on Saturday.",
+     "ru": "В субботу их новый нападающий забил дважды.",
+     "sense": 2
     }
    ]
   },
@@ -10882,6 +12712,21 @@
     {
      "en": "She came to the meeting in her capacity as chair.",
      "ru": "Она пришла на встречу в качестве председателя."
+    },
+    {
+     "en": "The hall has a capacity of eighty people.",
+     "ru": "Зал вмещает восемьдесят человек.",
+     "sense": 0
+    },
+    {
+     "en": "She has an amazing capacity to remember names.",
+     "ru": "У неё удивительная способность запоминать имена.",
+     "sense": 1
+    },
+    {
+     "en": "He attended in his capacity as team captain.",
+     "ru": "Он присутствовал как капитан команды.",
+     "sense": 2
     }
    ]
   },
@@ -11032,6 +12877,21 @@
     {
      "en": "My grandparents speak Polish at home.",
      "ru": "Дома мои бабушка и дедушка говорят по-польски."
+    },
+    {
+     "en": "Can I speak to your sister?",
+     "ru": "Могу я поговорить с твоей сестрой?",
+     "sense": 0
+    },
+    {
+     "en": "Does anyone here speak Spanish fluently?",
+     "ru": "Кто-нибудь здесь свободно говорит по-испански?",
+     "sense": 1
+    },
+    {
+     "en": "She spoke at the school assembly yesterday.",
+     "ru": "Вчера она выступила на общешкольном собрании.",
+     "sense": 2
     }
    ]
   },
@@ -11206,6 +13066,21 @@
     {
      "en": "She writes about sport for a national daily.",
      "ru": "Она пишет о спорте для общенациональной ежедневной газеты."
+    },
+    {
+     "en": "I take a daily walk before lunch.",
+     "ru": "Я каждый день гуляю перед обедом.",
+     "sense": 0
+    },
+    {
+     "en": "We feed the fish twice daily.",
+     "ru": "Мы кормим рыбок дважды в день.",
+     "sense": 1
+    },
+    {
+     "en": "He writes for a local daily.",
+     "ru": "Он пишет для местной ежедневной газеты.",
+     "sense": 2
     }
    ]
   },
@@ -11240,6 +13115,21 @@
     {
      "en": "I can't stand the noise from that fan.",
      "ru": "Терпеть не могу шум этого вентилятора."
+    },
+    {
+     "en": "Please stand next to the door.",
+     "ru": "Встань, пожалуйста, рядом с дверью.",
+     "sense": 0
+    },
+    {
+     "en": "I can't stand that noise any longer.",
+     "ru": "Я больше не могу терпеть этот шум.",
+     "sense": 1
+    },
+    {
+     "en": "We put the lamp on a metal stand.",
+     "ru": "Мы поставили лампу на металлическую подставку.",
+     "sense": 2
     }
    ]
   },
@@ -11409,6 +13299,21 @@
     {
      "en": "The new timetable should address the long waits.",
      "ru": "Новое расписание должно решить проблему долгого ожидания."
+    },
+    {
+     "en": "Can you send me your new address?",
+     "ru": "Можешь прислать мне свой новый адрес?",
+     "sense": 0
+    },
+    {
+     "en": "The head teacher addressed the parents after lunch.",
+     "ru": "После обеда директор выступил перед родителями.",
+     "sense": 1
+    },
+    {
+     "en": "The council needs to address the parking problem.",
+     "ru": "Муниципалитету нужно решить проблему с парковкой.",
+     "sense": 2
     }
    ]
   },
@@ -11443,6 +13348,21 @@
     {
      "en": "My aunt grows peppers on her balcony.",
      "ru": "Моя тётя выращивает перец на балконе."
+    },
+    {
+     "en": "The puppy grew a lot this summer.",
+     "ru": "Щенок сильно вырос за лето.",
+     "sense": 0
+    },
+    {
+     "en": "We grow tomatoes on our balcony.",
+     "ru": "Мы выращиваем помидоры на балконе.",
+     "sense": 1
+    },
+    {
+     "en": "I grew fond of the little town.",
+     "ru": "Со временем я полюбил этот маленький город.",
+     "sense": 2
     }
    ]
   },
@@ -11506,6 +13426,21 @@
     {
      "en": "We planted carrots in the raised bed.",
      "ru": "Мы посадили морковь на высокой грядке."
+    },
+    {
+     "en": "The cat is asleep on my bed.",
+     "ru": "Кошка спит у меня на кровати.",
+     "sense": 0
+    },
+    {
+     "en": "We could see stones on the river bed.",
+     "ru": "Мы видели камни на дне реки.",
+     "sense": 1
+    },
+    {
+     "en": "We planted roses in the front flower bed.",
+     "ru": "Мы посадили розы на клумбе перед домом.",
+     "sense": 2
     }
    ]
   },
@@ -11675,6 +13610,21 @@
     {
      "en": "We made an offer on the flat yesterday.",
      "ru": "Вчера мы предложили свою цену за квартиру."
+    },
+    {
+     "en": "She offered me a ride home.",
+     "ru": "Она предложила подвезти меня домой.",
+     "sense": 0
+    },
+    {
+     "en": "The library offers free classes for adults.",
+     "ru": "В библиотеке есть бесплатные занятия для взрослых.",
+     "sense": 1
+    },
+    {
+     "en": "We made an offer on the house.",
+     "ru": "Мы предложили свою цену за дом.",
+     "sense": 2
     }
    ]
   },
@@ -11873,6 +13823,21 @@
     {
      "en": "Our team lost in the first round.",
      "ru": "Наша команда проиграла в первом раунде."
+    },
+    {
+     "en": "We ate at a small round table.",
+     "ru": "Мы ели за маленьким круглым столом.",
+     "sense": 0
+    },
+    {
+     "en": "The children ran round the old tree.",
+     "ru": "Дети бегали вокруг старого дерева.",
+     "sense": 1
+    },
+    {
+     "en": "We won the first round of the quiz.",
+     "ru": "Мы выиграли первый раунд викторины.",
+     "sense": 2
     }
    ]
   },
@@ -11907,6 +13872,21 @@
     {
      "en": "I need to charge my phone before we go.",
      "ru": "Мне нужно зарядить телефон перед выходом."
+    },
+    {
+     "en": "They charge five euros for delivery.",
+     "ru": "Они берут пять евро за доставку.",
+     "sense": 0
+    },
+    {
+     "en": "I need to charge my phone tonight.",
+     "ru": "Мне нужно вечером зарядить телефон.",
+     "sense": 1
+    },
+    {
+     "en": "He faced a charge of bicycle theft.",
+     "ru": "Его обвинили в краже велосипеда.",
+     "sense": 2
     }
    ]
   },
@@ -11941,6 +13921,21 @@
     {
      "en": "The cat sleeps on the arm of the sofa.",
      "ru": "Кошка спит на подлокотнике дивана."
+    },
+    {
+     "en": "She broke her arm last winter.",
+     "ru": "Прошлой зимой она сломала руку.",
+     "sense": 0
+    },
+    {
+     "en": "He balanced his cup on the chair arm.",
+     "ru": "Он пристроил чашку на подлокотнике стула.",
+     "sense": 1
+    },
+    {
+     "en": "In the novel, the king arms his guards.",
+     "ru": "В романе король вооружает своих стражников.",
+     "sense": 2
     }
    ]
   },
@@ -11975,6 +13970,21 @@
     {
      "en": "I checked my bank balance before buying the tickets.",
      "ru": "Перед покупкой билетов я проверил остаток на счёте."
+    },
+    {
+     "en": "I lost my balance on the wet floor.",
+     "ru": "Я потерял равновесие на мокром полу.",
+     "sense": 0
+    },
+    {
+     "en": "I'm trying to find a balance between work and family.",
+     "ru": "Я стараюсь найти баланс между работой и семьёй.",
+     "sense": 1
+    },
+    {
+     "en": "I checked my bank balance before paying.",
+     "ru": "Я проверил остаток на счёте перед оплатой.",
+     "sense": 2
     }
    ]
   },
@@ -12125,6 +14135,21 @@
     {
      "en": "You can claim your travel costs after the course.",
      "ru": "После курса можно подать заявление на возмещение расходов на проезд."
+    },
+    {
+     "en": "She claims she saw a fox outside.",
+     "ru": "Она утверждает, что видела на улице лису.",
+     "sense": 0
+    },
+    {
+     "en": "You can claim a refund for the cancelled trip.",
+     "ru": "За отменённую поездку можно потребовать возврат денег.",
+     "sense": 1
+    },
+    {
+     "en": "His claim that the shop was closed turned out to be false.",
+     "ru": "Оказалось, он ошибался, когда говорил, что магазин закрыт.",
+     "sense": 2
     }
    ]
   },
@@ -12188,6 +14213,21 @@
     {
      "en": "The last exercise asks you to correct five sentences.",
      "ru": "В последнем упражнении нужно исправить пять предложений."
+    },
+    {
+     "en": "Walking to work is my daily exercise.",
+     "ru": "По дороге на работу я каждый день гуляю пешком.",
+     "sense": 0
+    },
+    {
+     "en": "Do the first exercise on page ten.",
+     "ru": "Сделай первое упражнение на десятой странице.",
+     "sense": 1
+    },
+    {
+     "en": "She exercised her right to vote.",
+     "ru": "Она воспользовалась своим правом голоса.",
+     "sense": 2
     }
    ]
   },
@@ -12275,6 +14315,21 @@
     {
      "en": "Thousands of families left the region during the conflict.",
      "ru": "Во время вооружённого конфликта регион покинули тысячи семей."
+    },
+    {
+     "en": "A parking dispute caused conflict between the neighbours.",
+     "ru": "Из-за спора о парковке соседи поссорились.",
+     "sense": 0
+    },
+    {
+     "en": "Many families left the area during the armed conflict.",
+     "ru": "Во время вооружённого конфликта многие семьи уехали из этого района.",
+     "sense": 1
+    },
+    {
+     "en": "There's a conflict between my exam and my work shift.",
+     "ru": "Мой экзамен совпадает с рабочей сменой.",
+     "sense": 2
     }
    ]
   },
@@ -12309,6 +14364,21 @@
     {
      "en": "What's the nearest bus stop to your house?",
      "ru": "Какая автобусная остановка ближе всего к твоему дому?"
+    },
+    {
+     "en": "The car stopped at the red light.",
+     "ru": "Машина остановилась на красный свет.",
+     "sense": 0
+    },
+    {
+     "en": "He stopped drinking coffee last week.",
+     "ru": "На прошлой неделе он перестал пить кофе.",
+     "sense": 1
+    },
+    {
+     "en": "The bus stop is outside the bakery.",
+     "ru": "Автобусная остановка возле пекарни.",
+     "sense": 2
     }
    ]
   },
@@ -12343,6 +14413,21 @@
     {
      "en": "Rubbish collection is on Tuesday this week.",
      "ru": "На этой неделе мусор будут вывозить во вторник."
+    },
+    {
+     "en": "She has a collection of old postcards.",
+     "ru": "У неё коллекция старых открыток.",
+     "sense": 0
+    },
+    {
+     "en": "Rubbish collection takes place on Mondays.",
+     "ru": "Мусор вывозят по понедельникам.",
+     "sense": 1
+    },
+    {
+     "en": "The shop just launched its autumn collection.",
+     "ru": "Магазин только что выпустил осеннюю коллекцию.",
+     "sense": 2
     }
    ]
   },
@@ -12435,6 +14520,21 @@
     {
      "en": "Bake the cake until the centre feels firm.",
      "ru": "Пеки кекс, пока его середина не станет плотной на ощупь."
+    },
+    {
+     "en": "She works for an accounting firm.",
+     "ru": "Она работает в бухгалтерской фирме.",
+     "sense": 0
+    },
+    {
+     "en": "Use a firm pillow to support your back.",
+     "ru": "Подложи под спину упругую подушку.",
+     "sense": 1
+    },
+    {
+     "en": "Mum was firm about the bedtime rule.",
+     "ru": "Мама твёрдо стояла на своём насчёт времени отбоя.",
+     "sense": 2
     }
    ]
   },
@@ -12609,6 +14709,21 @@
     {
      "en": "The manual uses too many technical terms.",
      "ru": "В инструкции слишком много специальных терминов."
+    },
+    {
+     "en": "She solved a technical problem with our printer.",
+     "ru": "Она устранила техническую неполадку в нашем принтере.",
+     "sense": 0
+    },
+    {
+     "en": "The instructions use too many technical terms.",
+     "ru": "В инструкции слишком много специальных терминов.",
+     "sense": 1
+    },
+    {
+     "en": "There's a technical difference between these two legal terms.",
+     "ru": "У этих двух юридических терминов разные точные значения.",
+     "sense": 2
     }
    ]
   },
@@ -12643,6 +14758,21 @@
     {
      "en": "We sorted the clothes by size.",
      "ru": "Мы рассортировали одежду по размеру."
+    },
+    {
+     "en": "What sort of tea do you like?",
+     "ru": "Какой чай ты любишь?",
+     "sense": 0
+    },
+    {
+     "en": "Sort the socks by colour, please.",
+     "ru": "Рассортируй носки по цвету, пожалуйста.",
+     "sense": 1
+    },
+    {
+     "en": "I'll sort out the problem with our booking.",
+     "ru": "Я разберусь с проблемой при бронировании.",
+     "sense": 2
     }
    ]
   },
@@ -12677,6 +14807,21 @@
     {
      "en": "I can't focus with the radio on.",
      "ru": "Я не могу сосредоточиться, когда играет радио."
+    },
+    {
+     "en": "The main focus of the meeting was safety.",
+     "ru": "На встрече обсуждали в основном безопасность.",
+     "sense": 0
+    },
+    {
+     "en": "Try to focus on one task at a time.",
+     "ru": "Старайся сосредоточиться на одном деле за раз.",
+     "sense": 1
+    },
+    {
+     "en": "Focus the camera on the bird.",
+     "ru": "Наведи резкость на птицу.",
+     "sense": 2
     }
    ]
   },
@@ -12735,6 +14880,21 @@
     {
      "en": "The birds flew in a V formation.",
      "ru": "Птицы летели клином."
+    },
+    {
+     "en": "We watched the formation of ice on the pond.",
+     "ru": "Мы наблюдали, как на пруду образуется лёд.",
+     "sense": 0
+    },
+    {
+     "en": "The geese flew south in a V formation.",
+     "ru": "Гуси летели на юг клином.",
+     "sense": 1
+    },
+    {
+     "en": "We stopped to photograph an unusual rock formation.",
+     "ru": "Мы остановились сфотографировать необычную скалу.",
+     "sense": 2
     }
    ]
   },
@@ -12827,6 +14987,21 @@
     {
      "en": "The annual fee includes use of the swimming pool.",
      "ru": "В годовой взнос входит посещение бассейна."
+    },
+    {
+     "en": "Our annual picnic takes place in June.",
+     "ru": "Наш ежегодный пикник проходит в июне.",
+     "sense": 0
+    },
+    {
+     "en": "The annual fee is sixty euros.",
+     "ru": "Плата за год составляет шестьдесят евро.",
+     "sense": 1
+    },
+    {
+     "en": "We planted colourful annuals along the path.",
+     "ru": "Мы посадили вдоль дорожки разноцветные однолетники.",
+     "sense": 2
     }
    ]
   },
@@ -12890,6 +15065,21 @@
     {
      "en": "Something's wrong with the washing machine.",
      "ru": "Со стиральной машиной что-то не так."
+    },
+    {
+     "en": "I got on the wrong bus.",
+     "ru": "Я сел не на тот автобус.",
+     "sense": 0
+    },
+    {
+     "en": "It's wrong to laugh at someone's mistakes.",
+     "ru": "Смеяться над чужими ошибками нехорошо.",
+     "sense": 1
+    },
+    {
+     "en": "Something is wrong with the washing machine.",
+     "ru": "Со стиральной машиной что-то не так.",
+     "sense": 2
     }
    ]
   },
@@ -12953,6 +15143,21 @@
     {
      "en": "Members will vote on the bill next week.",
      "ru": "На следующей неделе депутаты проголосуют по законопроекту."
+    },
+    {
+     "en": "Could we have the bill, please?",
+     "ru": "Можно нам счёт, пожалуйста?",
+     "sense": 0
+    },
+    {
+     "en": "Lawmakers will discuss the bill next week.",
+     "ru": "Депутаты обсудят законопроект на следующей неделе.",
+     "sense": 1
+    },
+    {
+     "en": "The duck held a leaf in its bill.",
+     "ru": "Утка держала в клюве лист.",
+     "sense": 2
     }
    ]
   },
@@ -12987,6 +15192,21 @@
     {
      "en": "Put the stress on the second part of the word.",
      "ru": "Поставь ударение на второй слог."
+    },
+    {
+     "en": "She's under stress because of the move.",
+     "ru": "Она переживает из-за переезда.",
+     "sense": 0
+    },
+    {
+     "en": "Put the stress on the first syllable.",
+     "ru": "Поставь ударение на первый слог.",
+     "sense": 1
+    },
+    {
+     "en": "The teacher stressed the importance of arriving on time.",
+     "ru": "Учитель подчеркнул, как важно приходить вовремя.",
+     "sense": 2
     }
    ]
   },
@@ -13021,6 +15241,21 @@
     {
      "en": "She has a strong command of spoken French.",
      "ru": "Она хорошо владеет разговорным французским."
+    },
+    {
+     "en": "The dog sat when he heard the command.",
+     "ru": "Пёс сел, услышав команду.",
+     "sense": 0
+    },
+    {
+     "en": "She took command of the fleet in June.",
+     "ru": "В июне она приняла командование флотом.",
+     "sense": 1
+    },
+    {
+     "en": "He has a good command of French.",
+     "ru": "Он хорошо владеет французским.",
+     "sense": 2
     }
    ]
   },
@@ -13108,6 +15343,21 @@
     {
      "en": "The wheel makes one revolution each second.",
      "ru": "Колесо делает один оборот в секунду."
+    },
+    {
+     "en": "The revolution ended the rule of the king.",
+     "ru": "Революция положила конец правлению короля.",
+     "sense": 0
+    },
+    {
+     "en": "Cheap smartphones brought a revolution in how we shop.",
+     "ru": "Недорогие смартфоны полностью изменили наши привычки в покупках.",
+     "sense": 1
+    },
+    {
+     "en": "The wheel makes one revolution every second.",
+     "ru": "Колесо делает один оборот в секунду.",
+     "sense": 2
     }
    ]
   },
@@ -13166,6 +15416,21 @@
     {
      "en": "The room was small but otherwise perfect.",
      "ru": "Комната была маленькой, но в остальном идеальной."
+    },
+    {
+     "en": "Hurry up, otherwise we'll miss the train.",
+     "ru": "Поторопись, а то опоздаем на поезд.",
+     "sense": 0
+    },
+    {
+     "en": "The chair is scratched but otherwise in good condition.",
+     "ru": "Стул поцарапан, а в остальном в хорошем состоянии.",
+     "sense": 1
+    },
+    {
+     "en": "Everyone thought it was a good idea, but I felt otherwise.",
+     "ru": "Все решили, что это хорошая идея, а я думал иначе.",
+     "sense": 2
     }
    ]
   },
@@ -13200,6 +15465,21 @@
     {
      "en": "We paid extra for express delivery.",
      "ru": "Мы доплатили за срочную доставку."
+    },
+    {
+     "en": "I find it hard to express my feelings.",
+     "ru": "Мне трудно выражать свои чувства.",
+     "sense": 0
+    },
+    {
+     "en": "I sent the parcel by express post.",
+     "ru": "Я отправил посылку срочной почтой.",
+     "sense": 1
+    },
+    {
+     "en": "We took the express into town.",
+     "ru": "Мы поехали в город на экспрессе.",
+     "sense": 2
     }
    ]
   },
@@ -13234,6 +15514,21 @@
     {
      "en": "Add more pepper if you desire a stronger flavour.",
      "ru": "Если хотите получить более насыщенный вкус, добавьте ещё перца."
+    },
+    {
+     "en": "She has a strong desire to travel.",
+     "ru": "Ей очень хочется путешествовать.",
+     "sense": 0
+    },
+    {
+     "en": "They felt a strong desire for each other.",
+     "ru": "Они чувствовали сильное влечение друг к другу.",
+     "sense": 1
+    },
+    {
+     "en": "Please let us know if you desire more information.",
+     "ru": "Сообщите, пожалуйста, если хотите узнать больше.",
+     "sense": 2
     }
    ]
   },
@@ -13268,6 +15563,21 @@
     {
      "en": "Could you prepare the vegetables while I cook the rice?",
      "ru": "Можешь подготовить овощи, пока я варю рис?"
+    },
+    {
+     "en": "We prepared for the trip all week.",
+     "ru": "Мы готовились к поездке всю неделю.",
+     "sense": 0
+    },
+    {
+     "en": "I'll prepare a light lunch for us.",
+     "ru": "Я приготовлю нам лёгкий обед.",
+     "sense": 1
+    },
+    {
+     "en": "She prepared the room for the meeting.",
+     "ru": "Она подготовила комнату к встрече.",
+     "sense": 2
     }
    ]
   },
@@ -13302,6 +15612,21 @@
     {
      "en": "I haven't had a proper meal all day.",
      "ru": "Я за весь день ни разу нормально не поел."
+    },
+    {
+     "en": "Wear proper shoes for the long walk.",
+     "ru": "Для долгой прогулки надень подходящую обувь.",
+     "sense": 0
+    },
+    {
+     "en": "We finally had a proper meal after days of sandwiches.",
+     "ru": "После нескольких дней на бутербродах мы наконец нормально поели.",
+     "sense": 1
+    },
+    {
+     "en": "They live outside London proper, near the airport.",
+     "ru": "Они живут за пределами самого Лондона, рядом с аэропортом.",
+     "sense": 2
     }
    ]
   },
@@ -13519,6 +15844,21 @@
     {
      "en": "Heavy rain flooded the road overnight.",
      "ru": "За ночь сильный дождь затопил дорогу."
+    },
+    {
+     "en": "This box is too heavy for me.",
+     "ru": "Эта коробка для меня слишком тяжёлая.",
+     "sense": 0
+    },
+    {
+     "en": "Heavy rain kept us indoors all day.",
+     "ru": "Из-за ливня мы весь день просидели дома.",
+     "sense": 1
+    },
+    {
+     "en": "I felt sleepy after a heavy lunch.",
+     "ru": "После сытного обеда меня клонило в сон.",
+     "sense": 2
     }
    ]
   },
@@ -13693,6 +16033,21 @@
     {
      "en": "Our room is on the third floor.",
      "ru": "Наш номер на третьем этаже."
+    },
+    {
+     "en": "The cat slept on the kitchen floor.",
+     "ru": "Кошка спала на полу кухни.",
+     "sense": 0
+    },
+    {
+     "en": "The whole second floor is used for offices.",
+     "ru": "Весь второй этаж занимают офисы.",
+     "sense": 1
+    },
+    {
+     "en": "The agreement sets a floor for hourly wages.",
+     "ru": "Договор устанавливает нижнюю границу почасовой оплаты.",
+     "sense": 2
     }
    ]
   },
@@ -13727,6 +16082,21 @@
     {
      "en": "She won the national title at sixteen.",
      "ru": "В шестнадцать лет она стала чемпионкой страны."
+    },
+    {
+     "en": "I can't remember the title of the film.",
+     "ru": "Не могу вспомнить название фильма.",
+     "sense": 0
+    },
+    {
+     "en": "The title Professor appears before her name.",
+     "ru": "Перед её именем стоит звание «профессор».",
+     "sense": 1
+    },
+    {
+     "en": "She won the national swimming title last year.",
+     "ru": "В прошлом году она стала чемпионкой страны по плаванию.",
+     "sense": 2
     }
    ]
   },
@@ -13761,6 +16131,21 @@
     {
      "en": "It took me months to master that guitar part.",
      "ru": "Я несколько месяцев осваивал эту гитарную партию."
+    },
+    {
+     "en": "He's a master of making bread by hand.",
+     "ru": "Он мастер печь хлеб вручную.",
+     "sense": 0
+    },
+    {
+     "en": "The dog waited outside for its master.",
+     "ru": "Собака ждала хозяина у входа.",
+     "sense": 1
+    },
+    {
+     "en": "It took me weeks to master that song.",
+     "ru": "У меня ушло несколько недель, чтобы хорошо разучить эту песню.",
+     "sense": 2
     }
    ]
   },
@@ -13795,6 +16180,21 @@
     {
      "en": "She served on the town council for ten years.",
      "ru": "Она десять лет проработала в городском совете."
+    },
+    {
+     "en": "She served dinner a little after seven.",
+     "ru": "Она подала ужин в семь.",
+     "sense": 0
+    },
+    {
+     "en": "The clerk served three customers before me.",
+     "ru": "Продавец обслужил троих покупателей передо мной.",
+     "sense": 1
+    },
+    {
+     "en": "She served on the town council for years.",
+     "ru": "Она много лет работала в городском совете.",
+     "sense": 2
     }
    ]
   },
@@ -13829,6 +16229,21 @@
     {
      "en": "Please give your parents my regards.",
      "ru": "Пожалуйста, передай родителям от меня привет."
+    },
+    {
+     "en": "I regard her as a close friend.",
+     "ru": "Я считаю её близкой подругой.",
+     "sense": 0
+    },
+    {
+     "en": "I'm writing with regard to your recent order.",
+     "ru": "Я пишу по поводу твоего недавнего заказа.",
+     "sense": 1
+    },
+    {
+     "en": "Give my regards to your parents.",
+     "ru": "Передавай привет своим родителям.",
+     "sense": 2
     }
    ]
   },
@@ -13892,6 +16307,21 @@
     {
      "en": "The officer asked if she could search my bag.",
      "ru": "Сотрудница полиции спросила, можно ли обыскать мою сумку."
+    },
+    {
+     "en": "I searched online for a cheap flight.",
+     "ru": "Я искал в интернете недорогой рейс.",
+     "sense": 0
+    },
+    {
+     "en": "They searched his bag for the missing watch.",
+     "ru": "Они обыскали его сумку в поисках пропавших часов.",
+     "sense": 1
+    },
+    {
+     "en": "The search for the dog lasted all night.",
+     "ru": "Поиски собаки длились всю ночь.",
+     "sense": 2
     }
    ]
   },
@@ -14153,6 +16583,21 @@
     {
      "en": "Who was responsible for leaving the door unlocked?",
      "ru": "Кто оставил дверь незапертой?"
+    },
+    {
+     "en": "I'm responsible for locking up tonight.",
+     "ru": "Сегодня я отвечаю за то, чтобы всё запереть.",
+     "sense": 0
+    },
+    {
+     "en": "The storm was responsible for the power cut.",
+     "ru": "Электричество отключилось из-за бури.",
+     "sense": 1
+    },
+    {
+     "en": "She's responsible enough to look after the kids.",
+     "ru": "Она достаточно ответственная, чтобы присмотреть за детьми.",
+     "sense": 2
     }
    ]
   },
@@ -14187,6 +16632,21 @@
     {
      "en": "I'll transfer the money to your account tonight.",
      "ru": "Сегодня вечером я переведу деньги тебе на счёт."
+    },
+    {
+     "en": "I transferred the photos to my laptop.",
+     "ru": "Я перенёс фотографии на ноутбук.",
+     "sense": 0
+    },
+    {
+     "en": "Can you transfer the money to my account?",
+     "ru": "Можешь перевести деньги на мой счёт?",
+     "sense": 1
+    },
+    {
+     "en": "We transferred to a bus at the station.",
+     "ru": "На вокзале мы пересели на автобус.",
+     "sense": 2
     }
    ]
   },
@@ -14419,6 +16879,21 @@
     {
      "en": "These plants are known for their resistance to cold.",
      "ru": "Эти растения известны своей устойчивостью к холоду."
+    },
+    {
+     "en": "The parking changes met resistance from local people.",
+     "ru": "Местные жители выступили против изменений в правилах парковки.",
+     "sense": 0
+    },
+    {
+     "en": "The jacket offers good resistance to rain.",
+     "ru": "Куртка хорошо защищает от дождя.",
+     "sense": 1
+    },
+    {
+     "en": "A longer wire usually has more electrical resistance.",
+     "ru": "У более длинного провода обычно выше электрическое сопротивление.",
+     "sense": 2
     }
    ]
   },
@@ -14453,6 +16928,21 @@
     {
      "en": "Fix the shelf to the wall with two screws.",
      "ru": "Прикрепи полку к стене двумя шурупами."
+    },
+    {
+     "en": "Can you fix my broken lamp?",
+     "ru": "Можешь починить мою сломанную лампу?",
+     "sense": 0
+    },
+    {
+     "en": "He fixed the shelf to the wall.",
+     "ru": "Он прикрепил полку к стене.",
+     "sense": 1
+    },
+    {
+     "en": "We fixed a date for the wedding.",
+     "ru": "Мы назначили дату свадьбы.",
+     "sense": 2
     }
    ]
   },
@@ -14487,6 +16977,21 @@
     {
      "en": "You can leave your muddy shoes in the hall.",
      "ru": "Грязную обувь можно оставить в прихожей."
+    },
+    {
+     "en": "The concert took place in the school hall.",
+     "ru": "Концерт прошёл в школьном зале.",
+     "sense": 0
+    },
+    {
+     "en": "Leave your shoes in the hall.",
+     "ru": "Оставь обувь в прихожей.",
+     "sense": 1
+    },
+    {
+     "en": "She lived in a student hall near campus.",
+     "ru": "Она жила в студенческом общежитии рядом с кампусом.",
+     "sense": 2
     }
    ]
   },
@@ -14521,6 +17026,21 @@
     {
      "en": "The food price index rose again last month.",
      "ru": "В прошлом месяце индекс цен на продукты снова вырос."
+    },
+    {
+     "en": "Look up the word in the index.",
+     "ru": "Найди это слово в указателе.",
+     "sense": 0
+    },
+    {
+     "en": "The house price index rose last month.",
+     "ru": "Индекс цен на жильё в прошлом месяце вырос.",
+     "sense": 1
+    },
+    {
+     "en": "We indexed the photos by date and place.",
+     "ru": "Мы составили указатель фотографий по дате и месту.",
+     "sense": 2
     }
    ]
   },
@@ -14584,6 +17104,21 @@
     {
      "en": "Use the lowest setting to dry wool.",
      "ru": "Суши шерсть на самом щадящем режиме."
+    },
+    {
+     "en": "The setting of the novel is a seaside town.",
+     "ru": "Действие романа происходит в приморском городке.",
+     "sense": 0
+    },
+    {
+     "en": "The garden provided a quiet setting for the wedding.",
+     "ru": "Свадьбу устроили в тихом саду.",
+     "sense": 1
+    },
+    {
+     "en": "Try the lowest setting on the fan.",
+     "ru": "Попробуй включить вентилятор на самую низкую скорость.",
+     "sense": 2
     }
    ]
   },
@@ -14647,6 +17182,21 @@
     {
      "en": "My grandfather wears a hearing aid.",
      "ru": "Мой дедушка носит слуховой аппарат."
+    },
+    {
+     "en": "The town received emergency aid after the flood.",
+     "ru": "После наводнения городу оказали срочную помощь.",
+     "sense": 0
+    },
+    {
+     "en": "My grandad uses a hearing aid.",
+     "ru": "Мой дедушка пользуется слуховым аппаратом.",
+     "sense": 1
+    },
+    {
+     "en": "Clear signs aid visitors in finding their way.",
+     "ru": "Понятные указатели помогают посетителям ориентироваться.",
+     "sense": 2
     }
    ]
   },
@@ -14710,6 +17260,21 @@
     {
      "en": "These boots are practical for long walks in the rain.",
      "ru": "В этих ботинках удобно долго ходить под дождём."
+    },
+    {
+     "en": "The course includes practical training in cooking.",
+     "ru": "В курс входят занятия, на которых учатся готовить.",
+     "sense": 0
+    },
+    {
+     "en": "Flat shoes are more practical for the walk.",
+     "ru": "На прогулку удобнее взять обувь без каблуков.",
+     "sense": 1
+    },
+    {
+     "en": "We have a chemistry practical this afternoon.",
+     "ru": "Сегодня после обеда у нас практическое занятие по химии.",
+     "sense": 2
     }
    ]
   },
@@ -14802,6 +17367,21 @@
     {
      "en": "The course covers the basics of bike repair.",
      "ru": "На курсе изучают основы ремонта велосипедов."
+    },
+    {
+     "en": "Cover the bowl with a clean towel.",
+     "ru": "Накрой миску чистым полотенцем.",
+     "sense": 0
+    },
+    {
+     "en": "The course covers basic cooking skills.",
+     "ru": "На курсе учат основам готовки.",
+     "sense": 1
+    },
+    {
+     "en": "The book has a thick blue cover.",
+     "ru": "У книги плотная синяя обложка.",
+     "sense": 2
     }
    ]
   },
@@ -14836,6 +17416,21 @@
     {
      "en": "I missed the first game of the season.",
      "ru": "Я пропустил первый матч сезона."
+    },
+    {
+     "en": "We played a board game after dinner.",
+     "ru": "После ужина мы сыграли в настольную игру.",
+     "sense": 0
+    },
+    {
+     "en": "Our team won the game on Saturday.",
+     "ru": "Наша команда выиграла субботний матч.",
+     "sense": 1
+    },
+    {
+     "en": "The restaurant serves local game in winter.",
+     "ru": "Зимой в ресторане подают местную дичь.",
+     "sense": 2
     }
    ]
   },
@@ -14899,6 +17494,21 @@
     {
      "en": "It took time to earn his trust.",
      "ru": "Чтобы завоевать его доверие, понадобилось время."
+    },
+    {
+     "en": "I trust her to keep my keys safe.",
+     "ru": "Я доверяю ей свои ключи.",
+     "sense": 0
+    },
+    {
+     "en": "It took months to earn his trust.",
+     "ru": "Чтобы заслужить его доверие, ушло несколько месяцев.",
+     "sense": 1
+    },
+    {
+     "en": "A local trust pays for repairs to the park.",
+     "ru": "Местный фонд оплачивает работы по благоустройству парка.",
+     "sense": 2
     }
    ]
   },
@@ -14933,6 +17543,21 @@
     {
      "en": "She took gold in the final swimming race.",
      "ru": "Она завоевала золото в финальном заплыве."
+    },
+    {
+     "en": "She wore a thin gold ring.",
+     "ru": "На ней было тонкое золотое кольцо.",
+     "sense": 0
+    },
+    {
+     "en": "We painted the frame a warm gold.",
+     "ru": "Мы покрасили раму в тёплый золотистый цвет.",
+     "sense": 1
+    },
+    {
+     "en": "She won gold in the swimming race.",
+     "ru": "Она взяла золото в заплыве.",
+     "sense": 2
     }
    ]
   },

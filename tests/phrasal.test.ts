@@ -38,8 +38,11 @@ test("every phrasal verb entry is complete and its examples can be used as gap-f
       assert.ok(w.translations.length >= 1 && w.translations.length <= 3 && w.translations.every((t) => CYR.test(t)), `${at}: translations`);
       assert.ok(w.senses.length >= 1 && w.senses.length <= 3, `${at}: senses`);
       for (const s of w.senses) assert.ok(s.en && !CYR.test(s.en) && CYR.test(s.ru), `${at}: sense ${s.en}`);
-      assert.equal(w.examples.length, 2, `${at}: examples`);
-      for (const e of w.examples) {
+      assert.ok(w.examples.length >= 2, `${at}: examples`);
+      for (const [i, e] of w.examples.entries()) {
+        if (i >= 2 || e.sense !== undefined) {
+          assert.ok(e.sense !== undefined && Number.isInteger(e.sense) && e.sense >= 0 && e.sense < w.senses.length, `${at}: example ${i + 1} sense index`);
+        }
         assert.ok(CYR.test(e.ru) && !CYR.test(e.en), `${at}: example ${e.en}`);
         assert.ok(findWordParts(e.en, w.word), `${at}: "${e.en}" does not contain the phrasal verb`);
       }

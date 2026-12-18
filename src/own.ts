@@ -7,22 +7,27 @@ const CYR = /[а-яё]/i;
 
 /** Explanation lines "English.<br>(Русский.)" -> senses; a lone line becomes a sense on its own. */
 export function sensesFrom(lines: string[], language: StudyRow["glossLanguage"] = "ru"): Sense[] {
-  const out: Sense[] = [];
-  for (const raw of lines) {
+  return parseSenseLines(lines, language).senses;
+}
+
+export function parseSenseLines(lines: string[], language: StudyRow["glossLanguage"] = "ru") {
+  const senses: Sense[] = [];
+  const byLine = lines.map((raw) => {
     const line = raw.replace(/\*\*/g, "").replace(/<[^>]+>/g, "").replace(/^\s*\d+[).]\s*/, "").trim();
-    if (!line) continue;
-    const last = out.at(-1);
+    if (!line) return undefined;
+    const last = senses.at(-1);
     const tagged = taggedGloss(line, language);
     if (tagged) {
       if (last && !last.ru) last.ru = tagged;
-      continue;
+      return last ? senses.length - 1 : undefined;
     }
     const ru = line.match(/^\(([\s\S]*)\)$/);
-    if (ru && CYR.test(line) && out.length > 0 && !out[out.length - 1].ru) out[out.length - 1].ru = ru[1].trim();
-    else if (CYR.test(line) && !/[a-z]{3,}/i.test(line)) out.push({ en: "", ru: line });
-    else out.push({ en: line, ru: "" });
-  }
-  return out;
+    if (ru && CYR.test(line) && last && !last.ru) last.ru = ru[1].trim();
+    else if (CYR.test(line) && !/[a-z]{3,}/i.test(line)) senses.push({ en: "", ru: line });
+    else senses.push({ en: line, ru: "" });
+    return senses.length - 1;
+  });
+  return { senses, byLine };
 }
 
 export function tableTitle(path: string): string {

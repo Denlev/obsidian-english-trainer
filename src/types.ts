@@ -14,6 +14,8 @@ export interface Sense {
 export interface Example {
   en: string;
   ru: string;
+  /** Zero-based index into the entry's senses. Required for appended examples. */
+  sense?: number;
 }
 
 /** A word from a topic dictionary (pack). */

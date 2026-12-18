@@ -74,7 +74,7 @@ export function learnerPacks(packs: Pack[], i18n: I18n, overlays?: unknown): Pac
             glossLanguage: language,
             translations,
             senses: entry.senses.map(({ en }, j) => ({ en, ru: senses[j] })),
-            examples: entry.examples.map(({ en }, j) => ({ en, ru: examples[j] })),
+            examples: entry.examples.map((example, j) => ({ ...example, ru: examples[j] ?? "" })),
           };
         }),
       };
@@ -88,7 +88,7 @@ export function learnerPacks(packs: Pack[], i18n: I18n, overlays?: unknown): Pac
         glossLanguage: "en",
         translations: englishSenses(entry),
         senses: entry.senses.map(({ en }) => ({ en, ru: "" })),
-        examples: entry.examples.map(({ en }) => ({ en, ru: "" })),
+        examples: entry.examples.map((example) => ({ ...example, ru: "" })),
       })),
     };
   });
@@ -146,7 +146,7 @@ export function learnerRows(rows: StudyRow[], packs: Pack[], language: Language)
     if (language === "ru" || row.glossLanguage === "en") return row;
     const entry = unambiguous(matches.filter((entry) => entry.glossLanguage === "en"));
     const definitions = ownDefinitions.length ? ownDefinitions : entry?.translations ?? [];
-    const examples = row.examples.length ? row.examples.map(({ en }) => ({ en, ru: "" })) : entry?.examples ?? [];
+    const examples = row.examples.length ? row.examples.map((example) => ({ ...example, ru: "" })) : entry?.examples ?? [];
     return { ...row, glossLanguage: "en", translations: definitions, explanation: definitions, examples };
   });
 }

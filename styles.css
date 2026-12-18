@@ -991,6 +991,17 @@
   color: var(--text-normal);
 }
 
+.ew-word-details:not([hidden]),
+.ew-word-sense {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ew-word-sense {
+  gap: 3px;
+}
+
 .ew-example {
   display: flex;
   flex-direction: column;
@@ -1160,10 +1171,6 @@
   gap: 2px;
   color: var(--text-normal);
   font-size: var(--font-ui-small, 13px);
-}
-
-.ew-def-line:nth-child(even) {
-  color: var(--text-muted);
 }
 
 /* ---------- motion ---------- */

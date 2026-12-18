@@ -10,10 +10,12 @@ export interface WordOverlay {
   words: WordGlosses[];
 }
 
-// FNV-1a over the ordered English fields that the overlay aligns to.
-export function packFingerprint(pack: Pack): string {
-  const source = JSON.stringify(pack.words.map(({ word, senses, examples }) =>
-    [word, senses.map(({ en }) => en), examples.map(({ en }) => en)]));
+// Hash the fields the overlay translates, including only each translated example prefix.
+export function packFingerprint(pack: Pack, glosses?: readonly WordGlosses[]): string {
+  const source = JSON.stringify(pack.words.map(({ word, senses, examples }, i) => {
+    const prefix = glosses ? examples.slice(0, glosses[i][2].length) : examples;
+    return [word, senses.map(({ en }) => en), prefix.map(({ en }) => en)];
+  }));
   return contentFingerprint(source);
 }
 
@@ -35,9 +37,10 @@ export function isWordOverlay(value: unknown, pack: Pack, language: string): val
   if (!value || typeof value !== "object") return false;
   const { lang, fingerprint, title, description, words } = value as Partial<WordOverlay>;
   return lang === language && isGloss(title) && isGloss(description)
-    && Array.isArray(words) && words.length === pack.words.length && fingerprint === packFingerprint(pack)
+    && Array.isArray(words) && words.length === pack.words.length
     && words.every((glosses, i) => Array.isArray(glosses) && glosses.length === 3
       && isGlossList(glosses[0], 1, 4)
       && isGlossList(glosses[1], pack.words[i].senses.length)
-      && isGlossList(glosses[2], pack.words[i].examples.length));
+      && isGlossList(glosses[2], 0, pack.words[i].examples.length))
+    && fingerprint === packFingerprint(pack, words);
 }

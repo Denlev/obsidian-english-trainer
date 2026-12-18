@@ -10,7 +10,7 @@ import { LANGUAGES } from "../src/i18n/language.ts";
 import { PACKS } from "../src/packs/index.ts";
 import type { Pack } from "../src/types.ts";
 
-export function checkOverlay(file: string, pack: Pack, lang: string): WordOverlay {
+export function checkOverlay(file: string, pack: Pack, lang: string, onMissingExamples?: (message: string) => void): WordOverlay {
   let value;
   try {
     value = JSON.parse(readFileSync(file, "utf8"));
@@ -25,6 +25,7 @@ export function checkOverlay(file: string, pack: Pack, lang: string): WordOverla
     throw new Error(`${words?.length} words, expected ${pack.words.length}`);
   }
   const norm = (word: string) => word.trim().toLowerCase();
+  const missingExamples: string[] = [];
   const glosses = pack.words.map((word, i): WordGlosses => {
     const entry = words[i];
     if (typeof entry?.word !== "string" || norm(entry.word) !== norm(word.word)) {
@@ -33,10 +34,16 @@ export function checkOverlay(file: string, pack: Pack, lang: string): WordOverla
     const { translations, senses, examples } = entry;
     if (!isGlossList(translations, 1, 4)) throw new Error(`${word.word}: translations`);
     if (!isGlossList(senses, word.senses.length)) throw new Error(`${word.word}: senses ${senses?.length}/${word.senses.length}`);
-    if (!isGlossList(examples, word.examples.length)) throw new Error(`${word.word}: examples ${examples?.length}/${word.examples.length}`);
+    if (!isGlossList(examples, 0, word.examples.length)) throw new Error(`${word.word}: examples ${examples?.length}/${word.examples.length}`);
+    if (examples.length < word.examples.length) missingExamples.push(`${word.word} (${examples.length}/${word.examples.length})`);
     return [translations, senses, examples];
   });
-  return { lang, fingerprint: packFingerprint(pack), title, description, words: glosses };
+  if (missingExamples.length) {
+    const message = `missing example translations (translated/source): ${missingExamples.join(", ")}`;
+    if (!onMissingExamples) throw new Error(message);
+    onMissingExamples(message);
+  }
+  return { lang, fingerprint: packFingerprint(pack, glosses), title, description, words: glosses };
 }
 
 export function buildWordContent(packs: Pack[], source: string, output: string, warn = console.warn): void {
@@ -45,7 +52,8 @@ export function buildWordContent(packs: Pack[], source: string, output: string, 
     const missing: string[] = [];
     for (const pack of packs) {
       try {
-        overlays[pack.id] = checkOverlay(join(source, lang, "packs", `${pack.id}.json`), pack, lang);
+        overlays[pack.id] = checkOverlay(join(source, lang, "packs", `${pack.id}.json`), pack, lang,
+          (message) => warn(`${lang}/${pack.id}: ${message}; using English for missing examples`));
       } catch (error) {
         const { message } = error as Error;
         if (message === "missing") missing.push(pack.id);

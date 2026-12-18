@@ -9,6 +9,7 @@ import { searchWords, wordMatcher, type Found } from "../search.ts";
 import type { Level, Pack, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, levelPicker, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { addFoundToStudy, foundCard, isInStudy, wordStateChip } from "./word-card.ts";
+import { entryDetails } from "./word-details.ts";
 
 interface Item {
   entry: WordEntry;
@@ -538,7 +539,6 @@ export class LearnView extends View {
 
     let feedback: HTMLElement | null = null;
     if (done) {
-      const ex = it.entry.examples[0];
       const title = it.revealed && it.chosen === null
         ? h("div", { cls: "ew-feedback-title" }, [icon("bookmark-plus"), h("span", { text: this.ctx.i18n.t("addedToStudy") })])
         : right
@@ -546,8 +546,7 @@ export class LearnView extends View {
           : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? this.ctx.i18n.t("wrongAddedTraining") : this.ctx.i18n.t("wrongAddedTable") })]);
       feedback = h("div", { cls: `ew-feedback ${right ? "is-correct" : it.chosen === null ? "is-info" : "is-wrong"}`, attr: { role: "status" } }, [
         title,
-        h("div", { cls: "ew-feedback-def", text: it.entry.senses.map((x) => x.ru || x.en).filter(Boolean).join(" · "), attr: { lang: it.entry.glossLanguage ?? "ru" } }),
-        ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en, attr: { lang: "en" } }), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: it.entry.glossLanguage ?? "ru" } }) : null]) : null,
+        ...entryDetails(it.entry, "ew-feedback-def"),
       ]);
     }
 

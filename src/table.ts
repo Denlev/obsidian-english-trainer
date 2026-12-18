@@ -63,6 +63,7 @@ function headerLanguage(cells: string[]): Language | null {
 
 // An invisible Markdown comment keeps the row's language when it differs from the header.
 const ROW_LANGUAGE = /<!-- ew-lang:(\w+) -->/;
+const EXAMPLE_SENSE = /<!-- ew-sense:(\d+) -->\s*$/;
 const GLOSS_LANGUAGE = /^\[(ru|es|fr|de|pt)\]\s+(.+)$/;
 
 export function taggedGloss(text: string, language: StudyRow["glossLanguage"]): string | undefined {
@@ -129,7 +130,9 @@ export function parseExamples(cell: string, language: StudyRow["glossLanguage"] 
       if (previous && !previous.ru) previous.ru = tagged;
       continue;
     }
-    for (const seg of splitNumbered(stripMd(raw))) {
+    const segments = splitNumbered(stripMd(raw));
+    const sense = EXAMPLE_SENSE.exec(raw)?.[1];
+    for (const [i, seg] of segments.entries()) {
       if (seg.startsWith("(") && CYR.test(seg)) {
         // A translation line for the previous sentence; anything after its ")" is a stray note.
         const ru = seg.match(/^\(([\s\S]*?)\)/)?.[1] ?? seg.slice(1);
@@ -139,7 +142,7 @@ export function parseExamples(cell: string, language: StudyRow["glossLanguage"] 
       const parts = splitRussianGroups(seg);
       const en = parts.en.replace(/\s+/g, " ").replace(/\s+([.,!?;:])/g, "$1").trim();
       if (!en || CYR.test(en)) continue;
-      out.push({ en, ru: parts.ru.join(" ") });
+      out.push({ en, ru: parts.ru.join(" "), ...(sense !== undefined && i === segments.length - 1 ? { sense: Number(sense) } : {}) });
     }
   }
   return out;
@@ -233,7 +236,10 @@ export function formatRow(entry: WordEntry, n: number, tableLanguage: Language =
   const marker = language === tableLanguage ? "" : ` <!-- ew-lang:${language} -->`;
   const translations = entry.translations.map((t, i) => `${i + 1}) ${t}`).join("<br>");
   const explanation = formatSenses(entry.senses, language);
-  const examples = entry.examples.map((e, i) => `${i + 1}) ${glossPair(e.en, e.ru, language)}`).join("<br>");
+  const examples = entry.examples.map((e, i) => {
+    const marker = e.sense === undefined ? "" : ` <!-- ew-sense:${e.sense} -->`;
+    return `${i + 1}) ${glossPair(e.en + marker, e.ru, language)}`;
+  }).join("<br>");
   return `| ${esc(`**${entry.word}**`)} | ${esc(translations)}${marker} | ${esc(explanation)} | ${esc(examples)} | ${n} |`;
 }
 

@@ -2,6 +2,7 @@ import type { Ctx } from "../controller.ts";
 import type { Found } from "../search.ts";
 import { normalizeWord } from "../table.ts";
 import { h, icon, levelChip, posLabel, speakButton } from "./dom.ts";
+import { entryDetails } from "./word-details.ts";
 
 export function isInStudy(ctx: Ctx, { entry, pack }: Found, studyKeys: ReadonlySet<string>): boolean {
   const key = normalizeWord(entry.word);
@@ -25,14 +26,11 @@ export function foundCard(
   foot: HTMLElement,
   { compact = false }: { compact?: boolean } = {},
 ) {
-  const ex = entry.examples[0];
-  const meaning = entry.senses.map((sense) => sense.ru || sense.en).filter(Boolean).join(" · ");
   const level = levelChip(ctx.i18n, entry.level);
   const pos = posLabel(ctx.i18n, entry.pos);
   const posChip = pos ? h("span", { cls: "ew-chip", text: pos }) : null;
   const language = entry.glossLanguage ?? "ru";
-  const definition = meaning && language !== "en" ? h("div", { cls: "ew-muted ew-small", text: meaning, attr: { lang: language } }) : null;
-  const example = ex ? h("div", { cls: "ew-example" }, [h("div", { text: ex.en, attr: { lang: "en" } }), ex.ru ? h("div", { cls: "ew-muted", text: ex.ru, attr: { lang: language } }) : null]) : null;
+  const details = h("div", { cls: "ew-word-details" }, entryDetails(entry, "ew-muted ew-small"));
   const el = h("section", { cls: compact ? "ew-find-card" : "ew-card ew-find-card" }, [
     h("div", { cls: "ew-find-head" }, [
       h("span", { cls: "ew-find-word", text: entry.word, attr: { lang: "en" } }),
@@ -43,12 +41,11 @@ export function foundCard(
       posChip,
     ]),
     h("div", { cls: "ew-find-tr", text: entry.translations.join(", "), attr: { lang: language } }),
-    definition,
-    example,
+    details,
     foot,
   ]);
   const showDetails = (show: boolean) => {
-    for (const detail of [level, posChip, definition, example]) {
+    for (const detail of [level, posChip, details]) {
       if (detail) detail.hidden = !show;
     }
   };
