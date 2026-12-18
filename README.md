@@ -13,7 +13,7 @@ Learn English in Obsidian with vocabulary quizzes, grammar exercises, reading co
 ## What you can do
 
 - **Learn new words.** Filter by CEFR level (A1–C1+) and quiz yourself on 5,000 common words grouped by frequency, phrasal verbs, or themed vocabulary.
-- **Practise grammar.** Read short explanations and get feedback on exercises such as filling gaps, putting words in order, and correcting mistakes.
+- **Practise grammar.** Read short explanations, see prepositions as drawings and tenses as time lines, and get feedback on exercises such as filling gaps, putting words in order, and correcting mistakes.
 - **Review with spaced repetition.** FSRS schedules word and grammar reviews. Word practice includes recall, typing, and dictation.
 - **Work through free courses.** Find everyday phrases, short stories, classics, and VOA Learning English articles in **Materials**. Read, listen, and do exercises, including dictation in the phrases course.
 - **Build a daily routine.** Start with reviews, find new words, and practise grammar when it’s scheduled. Take a vocabulary-size test on Home and see your past activity in History.
@@ -25,7 +25,7 @@ English Trainer works on desktop and mobile and follows Obsidian’s light or da
 
 The interface, vocabulary translations, and explanations are available in **Russian**, **Spanish**, **French**, **German**, and **Portuguese (Brazil)**. Russian is built in and selected by default.
 
-Choose a language using the globe on Home or in the plugin settings. The first time you select Spanish (4.25 MB), French (4.59 MB), German (4.48 MB), or Portuguese (4.21 MB), the plugin downloads its pack from the GitHub release for your installed version. It checks the file size and SHA-256 before caching the pack for offline use. Your progress carries over when you switch languages.
+Choose a language using the globe on Home or in the plugin settings. The first time you select Spanish (4.27 MB), French (4.60 MB), German (4.49 MB), or Portuguese (4.22 MB), the plugin downloads its pack from the GitHub release for your installed version. It checks the file size and SHA-256 before caching the pack for offline use. Your progress carries over when you switch languages.
 
 ## Screenshots
 
