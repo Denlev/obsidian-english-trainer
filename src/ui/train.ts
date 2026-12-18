@@ -65,6 +65,7 @@ interface TopicTally {
   total: number;
   expected: number;
   shown: number[];
+  missed: number[];
   ruleRevealed: boolean;
 }
 
@@ -318,9 +319,9 @@ export class TrainView extends View {
     const grammar = new Map<string, TopicTally>();
     const exercises: GrammarItem[][] = [];
     for (const topic of shuffle(this.studiedTopics()).slice(0, REVIEW_TOPICS_PER_SESSION)) {
-      const shown = pickReview(topic, this.ctx.data.grammar[topic.id]?.recent);
+      const shown = pickReview(topic, this.ctx.data.grammar[topic.id]);
       if (!shown.length) continue;
-      grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown, ruleRevealed: false });
+      grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown, missed: [], ruleRevealed: false });
       exercises.push(shown.map((index) => ({ kind: "grammar", topic, index, card: null })));
     }
     this.session = { queue: withRecall(roundRobin(exercises)), pos: 0, practice: true, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily: false, picked: false };
@@ -346,9 +347,9 @@ export class TrainView extends View {
     const exercises: GrammarItem[][] = [];
     if (!practice && focus !== "words") {
       for (const topic of this.grammarDue()) {
-        const shown = pickReview(topic, this.ctx.data.grammar[topic.id]?.recent);
+        const shown = pickReview(topic, this.ctx.data.grammar[topic.id]);
         if (!shown.length) continue;
-        grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown, ruleRevealed: false });
+        grammar.set(topic.id, { correct: 0, total: 0, expected: shown.length, shown, missed: [], ruleRevealed: false });
         exercises.push(shown.map((index) => ({ kind: "grammar", topic, index, card: null })));
       }
     }
@@ -497,8 +498,9 @@ export class TrainView extends View {
     if (tally) {
       tally.total++;
       if (right) tally.correct++;
+      else tally.missed.push(it.index);
       if (tally.total === tally.expected) {
-        if (!s.practice) this.ctx.recordGrammar(it.topic.id, { correct: tally.correct, total: tally.total, shown: tally.shown, practice: false });
+        if (!s.practice) this.ctx.recordGrammar(it.topic.id, { correct: tally.correct, total: tally.total, shown: tally.shown, missed: tally.missed, practice: false });
         s.topicsDone++;
       }
     }

@@ -34,6 +34,7 @@ interface Practice {
   correct: number;
   total: number;
   shown: number[];
+  missed: number[];
 }
 
 type Screen = { kind: "list" } | { kind: "topic"; topic: GrammarTopic } | { kind: "practice"; practice: Practice } | { kind: "result"; topic: GrammarTopic; score: number; progress: GrammarProgress };
@@ -309,9 +310,9 @@ export class GrammarView extends View {
   }
 
   private practiceScreen(topic: GrammarTopic): Screen {
-    const queue = pickPractice(topic).map((index) => ({ index, retry: false, card: null }));
+    const queue = pickPractice(topic, this.progress(topic.id)?.missed).map((index) => ({ index, retry: false, card: null }));
     if (!queue.length) return { kind: "topic", topic };
-    return { kind: "practice", practice: { topic, queue, pos: 0, correct: 0, total: 0, shown: queue.map((q) => q.index) } };
+    return { kind: "practice", practice: { topic, queue, pos: 0, correct: 0, total: 0, shown: queue.map((q) => q.index), missed: [] } };
   }
 
   private get practice(): Practice | null {
@@ -329,6 +330,7 @@ export class GrammarView extends View {
         if (!it.retry) {
           pr.total++;
           if (right) pr.correct++;
+          else pr.missed.push(it.index);
         }
         if (!right && !it.retry) pr.queue.push({ index: it.index, retry: true, card: null });
         this.renderPractice();
@@ -380,7 +382,7 @@ export class GrammarView extends View {
       this.renderPractice();
       return;
     }
-    const progress = this.ctx.recordGrammar(pr.topic.id, { correct: pr.correct, total: pr.total, shown: pr.shown, practice: true });
+    const progress = this.ctx.recordGrammar(pr.topic.id, { correct: pr.correct, total: pr.total, shown: pr.shown, missed: pr.missed, practice: true });
     this.go({ kind: "result", topic: pr.topic, score: pr.total ? Math.round((pr.correct / pr.total) * 100) : 0, progress });
   }
 

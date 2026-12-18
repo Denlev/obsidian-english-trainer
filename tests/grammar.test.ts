@@ -75,7 +75,7 @@ test("practice: 10 exercises, every type, easy types first", () => {
 test("review: fresh sentences, at most one multiple choice", () => {
   const recent = [0, 1, 2, 6, 7, 10];
   for (let k = 0; k < 20; k++) {
-    const picked = pickReview(TOPIC, recent);
+    const picked = pickReview(TOPIC, { recent });
     assert.equal(picked.length, 3);
     assert.ok(picked.every((i) => !recent.includes(i)));
     assert.ok(picked.filter((i) => TOPIC.exercises[i].type === "choice").length <= 1);
@@ -83,6 +83,28 @@ test("review: fresh sentences, at most one multiple choice", () => {
   const p = { review: true, recent: [1, 2] };
   rememberShown(p, [2, 5, 9], TOPIC.exercises.length);
   assert.deepEqual(p.recent, [1, 2, 5, 9]);
+});
+
+test("mistakes come back first and leave after a right answer", async () => {
+  const srs = await Srs.create();
+  const data = defaultData();
+  const at = new Date("2026-12-01T10:00:00");
+  const shown = [0, 1, 6, 10, 11];
+  const p = recordGrammar(data, srs, TOPIC, { correct: 2, total: 5, shown, missed: [0, 6, 10], practice: true }, at);
+  assert.deepEqual(p.missed, [0, 6, 10]);
+  for (let k = 0; k < 20; k++) {
+    const picked = pickReview(TOPIC, p);
+    assert.deepEqual(picked.slice(0, 2), [10, 6]);
+    assert.equal(new Set(picked).size, 3);
+    assert.ok(!shown.includes(picked[2]), "one sentence is new");
+    for (const i of p.missed!) assert.ok(pickPractice(TOPIC, p.missed).includes(i));
+  }
+  recordGrammar(data, srs, TOPIC, { correct: 2, total: 3, shown: [10, 6, 15], missed: [6], practice: false }, at);
+  assert.deepEqual(p.missed, [0, 6]);
+  recordGrammar(data, srs, TOPIC, { correct: 2, total: 2, shown: [0, 6], missed: [], practice: false }, at);
+  assert.equal(p.missed, undefined);
+  // Two missed questions with options: only one of them at a time.
+  for (let k = 0; k < 20; k++) assert.equal(pickReview(TOPIC, { missed: [0, 1] }).filter((i) => TOPIC.exercises[i].type === "choice").length, 1);
 });
 
 test("grades and the review schedule", () => {

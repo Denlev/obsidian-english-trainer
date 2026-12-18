@@ -7,7 +7,7 @@ import { FREE_COURSE_IDS } from "./i18n/course-overlay.ts";
 import { renderSettings } from "./ui/settings.ts";
 import type { CourseInfo, CourseUnit } from "./course.ts";
 import { dayKey, defaultData, mergeData, today, type PluginData, type TrainFocus } from "./data.ts";
-import { recordGrammar, type GrammarProgress, type GrammarTopic } from "./grammar.ts";
+import { recordGrammar, type GrammarProgress, type GrammarResult, type GrammarTopic } from "./grammar.ts";
 import { GRAMMAR } from "./grammar-data.ts";
 import { trainingDueCounts } from "./history.ts";
 import { rowsToPack } from "./own.ts";
@@ -335,7 +335,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
     this.save();
   }
 
-  recordGrammar(id: string, result: { correct: number; total: number; shown: number[]; practice: boolean }): GrammarProgress {
+  recordGrammar(id: string, result: GrammarResult): GrammarProgress {
     const topic = this.grammar.find((t) => t.id === id);
     if (!topic) throw new Error(`unknown grammar topic ${id}`);
     const p = recordGrammar(this.data, this.srs, topic, result);

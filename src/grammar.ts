@@ -129,6 +129,17 @@ export interface GrammarProgress {
   card?: StoredCard;
   /** Exercises shown recently (indexes), so reviews use fresh sentences. */
   recent?: number[];
+  /** Exercises answered wrong the last time they were shown (indexes): they come back first. */
+  missed?: number[];
+}
+
+export interface GrammarResult {
+  correct: number;
+  total: number;
+  shown: number[];
+  /** Shown exercises whose first answer was wrong. */
+  missed?: number[];
+  practice: boolean;
 }
 
 export const GAP = "___";
@@ -206,28 +217,43 @@ const PICTURE_MIX: [Exercise["type"], number][] = [
   ["input", 2],
 ];
 
+const missedFirst = (indexes: number[], missed: number[]): number[] =>
+  [...indexes.filter((i) => missed.includes(i)), ...indexes.filter((i) => !missed.includes(i))];
+
 /** Indexes of exercises for the practice after the article: easy types first, then production. */
-export function pickPractice(topic: GrammarTopic, n = PRACTICE_SIZE): number[] {
-  const byType = (type: Exercise["type"]) => shuffle(topic.exercises.map((e, i) => [e, i] as const).filter(([e]) => e.type === type && !e.unavailable).map(([, i]) => i));
+export function pickPractice(topic: GrammarTopic, missed: number[] = [], n = PRACTICE_SIZE): number[] {
+  const byType = (type: Exercise["type"]) => missedFirst(shuffle(topic.exercises.map((e, i) => [e, i] as const).filter(([e]) => e.type === type && !e.unavailable).map(([, i]) => i)), missed);
   const mix = topic.exercises.some((e) => e.type === "picture") ? PICTURE_MIX : PRACTICE_MIX;
   const picked: number[] = [];
   for (const [type, count] of mix) picked.push(...byType(type).slice(0, count));
-  const rest = shuffle(topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable && !picked.includes(i)));
+  const rest = missedFirst(shuffle(topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable && !picked.includes(i))), missed);
   while (picked.length < n && rest.length) picked.push(rest.shift()!);
   const rank = (i: number) => mix.findIndex(([t]) => t === topic.exercises[i].type);
   return picked.slice(0, n).sort((a, b) => rank(a) - rank(b));
 }
 
-/** Indexes for a review in training: fresh sentences first, mostly production types. */
-export function pickReview(topic: GrammarTopic, recent: number[] = [], n = REVIEW_SIZE): number[] {
+/**
+ * Indexes for a review in training: past mistakes first (the latest ones, with one place left for a
+ * new sentence), then fresh sentences, mostly production types.
+ */
+export function pickReview(topic: GrammarTopic, { recent = [], missed = [] }: Pick<GrammarProgress, "recent" | "missed"> = {}, n = REVIEW_SIZE): number[] {
   const all = topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable);
+  const recognition = (i: number) => topic.exercises[i].type === "choice" || topic.exercises[i].type === "picture";
+  const again: number[] = [];
+  for (const i of [...missed].reverse()) {
+    if (again.length < n - 1 && all.includes(i) && !(recognition(i) && again.some(recognition))) again.push(i);
+  }
+  return [...again, ...pickFresh(all.filter((i) => !again.includes(i)), recent, recognition, n - again.length, again.some(recognition))];
+}
+
+function pickFresh(all: number[], recent: number[], recognition: (i: number) => boolean, n: number, writtenOnly: boolean): number[] {
   const fresh = all.filter((i) => !recent.includes(i));
   const pool = fresh.length >= n ? fresh : all;
-  const recognition = (i: number) => topic.exercises[i].type === "choice" || topic.exercises[i].type === "picture";
   const productive = shuffle(pool.filter((i) => !recognition(i)));
   const choice = shuffle(pool.filter(recognition));
-  const picked = [...productive.slice(0, n - 1), ...choice.slice(0, 1)];
-  for (const i of [...productive.slice(n - 1), ...choice.slice(1)]) if (picked.length < n) picked.push(i);
+  const choices = writtenOnly ? 0 : 1;
+  const picked = [...productive.slice(0, n - choices), ...choice.slice(0, choices)];
+  for (const i of [...productive.slice(n - choices), ...choice.slice(choices)]) if (picked.length < n) picked.push(i);
   return shuffle(picked.slice(0, n));
 }
 
@@ -235,6 +261,13 @@ export function pickReview(topic: GrammarTopic, recent: number[] = [], n = REVIE
 export function rememberShown(progress: GrammarProgress, shown: number[], total: number): void {
   const keep = Math.max(REVIEW_SIZE, Math.floor((total * 2) / 3));
   progress.recent = [...(progress.recent ?? []).filter((i) => !shown.includes(i)), ...shown].slice(-keep);
+}
+
+/** A right answer clears an old mistake; a wrong one adds it. */
+export function rememberMissed(progress: GrammarProgress, shown: number[], missed: number[] = []): void {
+  const left = [...(progress.missed ?? []).filter((i) => !shown.includes(i)), ...missed];
+  if (left.length) progress.missed = left;
+  else delete progress.missed;
 }
 
 export function gradeFrom(correct: number, total: number): Grade {
@@ -276,7 +309,7 @@ export function recordGrammar(
   data: PluginData,
   srs: Srs,
   topic: GrammarTopic,
-  result: { correct: number; total: number; shown: number[]; practice: boolean },
+  result: GrammarResult,
   now = new Date(),
 ): GrammarProgress {
   const p = (data.grammar[topic.id] ??= { review: true });
@@ -297,6 +330,7 @@ export function recordGrammar(
   }
   p.card = card;
   rememberShown(p, result.shown, topic.exercises.length);
+  rememberMissed(p, result.shown, result.missed);
   if (result.practice) {
     if (!p.practicedAt) today(data, now).grammarNew = topic.id;
     const score = result.total ? Math.round((result.correct / result.total) * 100) : 0;

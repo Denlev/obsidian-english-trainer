@@ -2,7 +2,7 @@ import type { CourseInfo, CourseUnit } from "./course.ts";
 import type { I18n, Language } from "./i18n/index.ts";
 import type { LanguageProgressCallback, LanguageResult } from "./i18n/release-content.ts";
 import type { PluginData, TrainFocus } from "./data.ts";
-import type { GrammarProgress, GrammarTopic } from "./grammar.ts";
+import type { GrammarProgress, GrammarResult, GrammarTopic } from "./grammar.ts";
 import type { StoredCard } from "./srs.ts";
 import type { Grade, Level, Pack, StudyRow, WordEntry } from "./types.ts";
 
@@ -44,7 +44,7 @@ export interface Ctx {
   renderMarkdown(markdown: string, el: HTMLElement): Promise<() => void>;
   markGrammarRead(id: string): void;
   /** Records a practice (after the article) or a review in training; schedules the next review. */
-  recordGrammar(id: string, result: { correct: number; total: number; shown: number[]; practice: boolean }): GrammarProgress;
+  recordGrammar(id: string, result: GrammarResult): GrammarProgress;
   /** Turns reviews of a topic in training on or off. */
   setGrammarReview(id: string, on: boolean): void;
   readonly freeCoursesAvailable: boolean;
