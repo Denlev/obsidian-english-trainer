@@ -9,6 +9,10 @@
     "Deixe claro que é uma lembrança, com o contexto ou uma expressão como When I was a child. Use would + verbo sem to.",
     "Pra descrever como as coisas eram, use used to ou o Past Simple: We used to have a boat. We had a boat."
   ],
+  "pictures": {
+    "would": {"text": "acontecia sempre, antigamente", "explain": "A ação se repetia no passado e acabou: would read."},
+    "used to": {"text": "um estado, não uma ação", "explain": "Ter um cachorro é um estado, não uma ação repetida. Would não serve aqui: used to."}
+  },
   "exercises": [
     {
       "explain": "Comprar pão era um hábito de domingo, então use would buy.",

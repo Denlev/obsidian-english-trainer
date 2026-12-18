@@ -1,4 +1,4 @@
-import { DRAWINGS, TIMELINES } from "../grammar-drawings.ts";
+import { DRAWINGS, SCENES, TIMELINES } from "../grammar-drawings.ts";
 import type { GrammarPicture } from "../grammar-pictures.ts";
 import { GAP } from "../grammar.ts";
 import { h } from "./dom.ts";
@@ -15,7 +15,7 @@ export function drawing(word: string, label?: string): SVGSVGElement {
     svg.setAttribute("role", "img");
     svg.setAttribute("aria-label", label);
   } else svg.setAttribute("aria-hidden", "true");
-  for (const [tag, cls, attrs] of timeline ?? DRAWINGS[word] ?? []) {
+  for (const [tag, cls, attrs] of timeline ?? SCENES[word] ?? DRAWINGS[word] ?? []) {
     const el = document.createElementNS(NS, tag);
     el.setAttribute("class", `ew-pic-${cls}`);
     for (const [name, value] of Object.entries(attrs)) {
@@ -28,7 +28,7 @@ export function drawing(word: string, label?: string): SVGSVGElement {
 }
 
 export function pictureGrid(pictures: GrammarPicture[], cls = ""): HTMLElement {
-  const wide = pictures.some((p) => p.form) ? "is-wide" : "";
+  const wide = pictures.some(({ draw = "" }) => TIMELINES[draw]) ? "is-wide" : pictures.some((p) => p.form) ? "is-scene" : "";
   return h("ul", { cls: `ew-pic-grid ${cls} ${wide}`.trim() }, pictures.map(({ word, text, draw, q, form }) =>
     h("li", { cls: "ew-pic-card" }, [
       drawing(draw ?? word),

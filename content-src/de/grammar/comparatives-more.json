@@ -10,6 +10,11 @@
     "Good → better, bad → worse, far → farther oder further.",
     "Beim Vergleichen heißt „als“ auf Englisch than. Then bedeutet „dann“."
   ],
+  "pictures": {
+    "more expensive": {"text": "teurer als A", "explain": "Expensive ist ein langes Wort: more davor, nicht -er am Ende."},
+    "better": {"text": "besser als A", "explain": "Good hat eine besondere Vergleichsform: better."},
+    "worse": {"text": "schlechter als A", "explain": "Bad hat eine besondere Vergleichsform: worse."}
+  },
   "exercises": [
     {
       "explain": "Beim Vergleich mit deiner alten Jacke kommt more vor comfortable. Comfortable bleibt unverändert.",

@@ -7,6 +7,11 @@
     "Пишем: wide → wider, big → bigger, easy → easier.",
     "Good → better, bad → worse. More к -er не добавляем."
   ],
+  "pictures": [
+    {"word": "bigger", "draw": "bigger", "q": "Ball B is ___ than ball A.", "form": "bigger", "wrong": ["big", "biggest", "more big"], "vs": ["smaller", "same", "taller"], "text": "больше, чем A", "explain": "Сравниваем два мяча. Big — короткое слово, поэтому bigger."},
+    {"word": "smaller", "draw": "smaller", "q": "Ball B is ___ than ball A.", "form": "smaller", "wrong": ["small", "smallest", "more small"], "vs": ["bigger", "same", "taller"], "text": "меньше, чем A", "explain": "Сравниваем два мяча. Small — короткое слово, поэтому smaller."},
+    {"word": "taller", "draw": "taller", "q": "Box B is ___ than box A.", "form": "taller", "wrong": ["tall", "tallest", "more tall"], "vs": ["bigger", "smaller", "same"], "text": "выше, чем A", "explain": "Сравниваем две коробки по высоте. Tall — короткое слово, поэтому taller."}
+  ],
   "exercises": [
     {"type":"choice","q":"This rope is ___ than the one in the shed.","options":["more longer","longer","long"],"answer":1,"explain":"Сравнивая длину двух верёвок, добавляем -er к long и ставим форму longer перед than.","ru":"Эта верёвка длиннее той, что в сарае."},
     {"type":"choice","q":"The new sofa is ___ than the old one.","options":["wideer","wide","wider"],"answer":2,"explain":"У wide уже есть конечная e, поэтому в сравнительной форме добавляется только -r.","ru":"Новый диван шире старого."},

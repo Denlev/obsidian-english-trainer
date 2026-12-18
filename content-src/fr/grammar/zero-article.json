@@ -9,6 +9,10 @@
     "Pour parler en général de choses qu’on peut compter, le plus simple est de les mettre au pluriel : Books can be expensive.",
     "Utilise the quand on peut identifier de quoi tu parles : the milk in this jug."
   ],
+  "pictures": {
+    "balls": {"text": "tous en général", "explain": "On parle des ballons en général, pas de ballons précis. Pas d’article."},
+    "the balls": {"text": "ceux-là précisément", "explain": "On sait quels ballons : ceux de cette boîte. On met the."}
+  },
   "exercises": [
     {
       "explain": "La phrase parle des plantes en général. Utilise le pluriel plants sans article.",

@@ -9,6 +9,11 @@
     "Oft steht the davor. Nach my, your und our fällt es weg: my best friend.",
     "Merk dir die besonderen Formen von good und bad: the best und the worst."
   ],
+  "pictures": {
+    "the biggest": {"text": "der größte von dreien", "explain": "Wir wählen einen von drei Bällen. Big ist ein kurzes Wort: the biggest."},
+    "the most expensive": {"text": "das teuerste von dreien", "explain": "Expensive ist ein langes Wort, und wir wählen aus dreien: the most."},
+    "the best": {"text": "der beste von dreien", "explain": "Good hat besondere Formen: better beim Vergleich, the best für den Besten von allen."}
+  },
   "exercises": [
     {
       "explain": "Der Laden ist kleiner als alle anderen Schuhgeschäfte der Stadt. Deshalb steht hier the smallest.",

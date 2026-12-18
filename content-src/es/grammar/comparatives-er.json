@@ -10,6 +10,11 @@
     "Fíjate en lo que cambia en wide → wider, big → bigger y easy → easier.",
     "Good → better y bad → worse. Con -er sobra more."
   ],
+  "pictures": {
+    "bigger": {"text": "más grande que A", "explain": "Comparamos dos pelotas. Big es una palabra corta: bigger."},
+    "smaller": {"text": "más pequeña que A", "explain": "Comparamos dos pelotas. Small es una palabra corta: smaller."},
+    "taller": {"text": "más alta que A", "explain": "Comparamos la altura de dos cajas. Tall es una palabra corta: taller."}
+  },
   "exercises": [
     {
       "explain": "Para comparar la longitud de las cuerdas, añade -er a long y pon longer antes de than.",

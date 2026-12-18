@@ -6,6 +6,10 @@
     "Формула: am, is или are + about to + словарный глагол.",
     "Was или were about to … when … — «уже собирался, как вдруг…»."
   ],
+  "pictures": [
+    {"word": "be about to", "draw": "imminent", "q": "Hurry! The doors ___ close.", "form": "are about to", "wrong": ["about to", "are about", "were about to"], "vs": ["future", "past", "now"], "text": "вот-вот, через секунду", "explain": "До действия остались секунды, поэтому are about to."},
+    {"word": "was about to", "draw": "almost-did", "q": "I ___ leave when the phone rang.", "form": "was about to", "wrong": ["am about to", "was about", "will"], "vs": ["past", "series", "imminent"], "text": "уже собирался, но помешали", "explain": "Он уже собирался уйти, но не ушёл. Это прошлое, поэтому was about to."}
+  ],
   "exercises": [
     {"type":"choice","q":"Wait! Your phone is about to ___.","options":["falling","falls","fall"],"answer":2,"explain":"Телефон вот-вот упадёт, поэтому после about to нужна форма fall.","ru":"Подожди! У тебя сейчас телефон упадёт."},
     {"type":"choice","q":"We ___ just about to lock up when you knocked.","options":["were","was","did"],"answer":0,"explain":"В тот момент мы уже собирались запирать двери, поэтому с we ставим were about to.","ru":"Мы уже собирались запирать двери, когда ты постучал."},

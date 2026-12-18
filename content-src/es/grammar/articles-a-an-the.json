@@ -10,6 +10,11 @@
     "Usa the si se entiende de qué hablas porque ya lo mencionaste, se ve en la situación, lo identificas con un detalle o es el único.",
     "Si el nombre ya lleva my, your, this o that delante, no pongas artículo."
   ],
+  "pictures": {
+    "a": {"text": "uno cualquiera", "explain": "Las pelotas son iguales y sirve cualquiera. Usa a."},
+    "the": {"text": "ese concreto, el único aquí", "explain": "Aquí hay una sola pelota y está claro cuál es. Usa the."},
+    "a, then the": {"text": "primero a, después the", "explain": "Ya hemos hablado de la pelota. La segunda vez es esa misma: the."}
+  },
   "exercises": [
     {
       "explain": "Engineer nombra una profesión y empieza con un sonido de vocal, así que usamos an.",

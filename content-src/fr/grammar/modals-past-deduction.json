@@ -9,6 +9,12 @@
     "Must have exprime une forte conviction, might have une possibilité, can’t have écarte cette possibilité.",
     "Après must, might et can’t, garde have : She must have left."
   ],
+  "pictures": {
+    "must have": {"text": "presque certain que oui", "explain": "Les flaques sont un indice fort de ce qui s’est passé : must have."},
+    "might have": {"text": "peut-être que oui, peut-être que non", "explain": "Les rideaux sont fermés, on ne sait pas : might have."},
+    "can’t have": {"text": "impossible que ce soit arrivé", "explain": "Le sol est sec, on est sûr qu’il n’a pas plu : can’t have."},
+    "is raining": {"text": "un fait : on le voit", "explain": "Il pleut en ce moment et on le voit. C’est un fait, inutile de deviner."}
+  },
   "exercises": [
     {
       "explain": "Il ne reste plus de gâteau. Must have eaten présente les enfants comme l’explication la plus probable.",

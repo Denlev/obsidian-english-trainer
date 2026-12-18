@@ -6,6 +6,10 @@
     "Сначала назовите время: When I was a child… Потом would + глагол без to.",
     "Для состояний («был, имел, знал») — used to или просто прошлое, не would."
   ],
+  "pictures": [
+    {"word": "would", "draw": "ended", "q": "When I was a child, Dad ___ to me every night.", "form": "would read", "wrong": ["reads", "has read", "is reading"], "vs": ["past", "habit", "future"], "text": "бывало, раз за разом", "explain": "Действие повторялось в прошлом и закончилось, поэтому would read."},
+    {"word": "used to", "draw": "state-ended", "q": "When I was a child, we ___ a dog.", "form": "used to have", "wrong": ["would have", "have", "are having"], "vs": ["ended", "now", "past"], "text": "состояние, не действие", "explain": "«Иметь собаку» — состояние, а не повторявшееся действие. Would тут не подходит, нужен used to."}
+  ],
   "exercises": [
     {"type":"choice","q":"When we shared a flat, Nina ___ fresh bread every Sunday.","options":["would bought","will buy","would buy"],"answer":2,"explain":"Покупка хлеба повторялась по воскресеньям в прошлом, поэтому подходит would buy.","ru":"Когда мы снимали квартиру вместе, Нина каждое воскресенье покупала свежий хлеб."},
     {"type":"choice","q":"At summer camp I would ___ a letter home every week.","options":["write","wrote","to write"],"answer":0,"explain":"Письма были еженедельной привычкой в лагере, и после would ставим write.","ru":"В летнем лагере я каждую неделю писала домой."},

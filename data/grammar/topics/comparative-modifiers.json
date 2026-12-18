@@ -6,6 +6,10 @@
     "Чуть-чуть: a bit, a little + сравнение (a bit warmer).",
     "Ставим перед всем сравнением: much more useful. Very cheap, но much cheaper."
   ],
+  "pictures": [
+    {"word": "much bigger", "draw": "much-bigger", "q": "Ball B is ___ bigger than ball A.", "form": "much", "wrong": ["very", "more", "a bit"], "vs": ["a-bit-bigger", "same", "smaller"], "text": "намного больше", "explain": "Разница огромная, поэтому much. Very перед сравнением не ставят."},
+    {"word": "a bit bigger", "draw": "a-bit-bigger", "q": "Ball B is ___ bigger than ball A.", "form": "a bit", "wrong": ["very", "more", "much"], "vs": ["much-bigger", "same", "smaller"], "text": "чуть больше", "explain": "Разница маленькая, поэтому a bit."}
+  ],
   "exercises": [
     {"type":"choice","q":"The train takes an hour less. It’s ___ quicker.","options":["very","much","many"],"answer":1,"explain":"Большую разницу во времени поездки выражаем с much quicker.","ru":"На поезде на час меньше. Это намного быстрее."},
     {"type":"choice","q":"Could you turn the music ___? I can still hear it in my room.","options":["a few lower","very lower","a bit lower"],"answer":2,"explain":"Просьбу немного убавить музыку выражаем сочетанием a bit lower.","ru":"Не мог бы ты сделать музыку чуть тише? Я всё ещё слышу её у себя в комнате."},

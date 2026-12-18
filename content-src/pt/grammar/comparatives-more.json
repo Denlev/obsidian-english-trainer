@@ -10,6 +10,11 @@
     "Good vira better, bad vira worse e far vira farther ou further.",
     "Na comparação, “do que” é than. Then quer dizer “depois”."
   ],
+  "pictures": {
+    "more expensive": {"text": "mais caro que A", "explain": "Expensive é uma palavra longa: more antes dela, e não -er no final."},
+    "better": {"text": "melhor que A", "explain": "Good tem uma forma especial de comparação: better."},
+    "worse": {"text": "pior que A", "explain": "Bad tem uma forma especial de comparação: worse."}
+  },
   "exercises": [
     {
       "explain": "Para comparar o conforto das duas jaquetas, coloque more antes de comfortable.",

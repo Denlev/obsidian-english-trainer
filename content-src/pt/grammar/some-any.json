@@ -9,6 +9,11 @@
     "Use any em negativas e perguntas do tipo “tem?”: We don’t have any. Do we have any?",
     "Em ofertas e pedidos, é comum usar some: Would you like some tea?"
   ],
+  "pictures": {
+    "some": {"text": "há algumas", "explain": "Há bolas na caixa e a frase é afirmativa. Use some."},
+    "not any": {"text": "não há nenhuma", "explain": "A caixa está vazia e a frase tem not. Use any."},
+    "any?": {"text": "há alguma?", "explain": "Não sabemos o que há na caixa e perguntamos. Use any."}
+  },
   "exercises": [
     {
       "explain": "Use some antes de pears para dizer que comprou algumas peras, sem dar o número exato.",

@@ -9,6 +9,12 @@
     "Wenn du be benutzt, passt is zu this und that, are zu these und those.",
     "Neben this, that, these und those steht kein a oder the: that house."
   ],
+  "pictures": {
+    "this": {"text": "einer, ganz nah", "explain": "Es ist ein Ball und er liegt ganz nah. Deshalb this."},
+    "that": {"text": "einer, weit weg", "explain": "Es ist ein Ball und er liegt weit weg. Deshalb that."},
+    "these": {"text": "mehrere, ganz nah", "explain": "Es sind mehrere Bälle und sie liegen ganz nah. Deshalb these."},
+    "those": {"text": "mehrere, weit weg", "explain": "Es sind mehrere Bälle und sie liegen weit weg. Deshalb those."}
+  },
   "exercises": [
     {
       "explain": "Die Socken sind direkt vor dir und es sind mehrere. Deshalb passt these.",

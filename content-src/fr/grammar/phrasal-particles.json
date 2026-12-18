@@ -10,6 +10,15 @@
     "Pense à off pour enlever, éteindre ou annuler, et à on pour mettre, allumer ou continuer.",
     "Away peut évoquer l’éloignement ou ce dont on se sépare (throw away). Back indique souvent un retour (give back)."
   ],
+  "pictures": {
+    "up": {"text": "vers le haut, jusqu’au bout", "explain": "On remplit jusqu’en haut : up, « jusqu’au bout »."},
+    "down": {"text": "vers le bas, moins", "explain": "Le volume descend : down, « moins »."},
+    "out": {"text": "il n’y en a plus", "explain": "Il n’y a plus de lait : run out of, « ne plus avoir de »."},
+    "off": {"text": "éteindre", "explain": "La lampe est éteinte : turn off, « éteindre »."},
+    "on": {"text": "allumer", "explain": "La lampe est allumée : turn on, « allumer »."},
+    "away": {"text": "loin, pour toujours", "explain": "Le ballon part à la poubelle et ne revient pas : away, « pour de bon »."},
+    "back": {"text": "en retour", "explain": "Le ballon retourne à sa propriétaire : back, « en retour »."}
+  },
   "exercises": [
     {
       "explain": "Dans eat up, up indique qu’on a tout mangé, jusqu’à la dernière miette.",

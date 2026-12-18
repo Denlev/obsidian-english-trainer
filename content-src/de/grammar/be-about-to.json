@@ -9,6 +9,10 @@
     "Die Formel lautet am, is oder are + about to + Grundform des Verbs.",
     "Mit was oder were about to sagst du, was damals kurz bevorstand. Mit when kannst du erzählen, was dann passiert ist."
   ],
+  "pictures": {
+    "be about to": {"text": "jeden Moment", "explain": "Bis zur Handlung sind es nur Sekunden: are about to."},
+    "was about to": {"text": "fast getan, aber unterbrochen", "explain": "Der Aufbruch stand kurz bevor, kam aber nicht. Das war früher: was about to."}
+  },
   "exercises": [
     {
       "explain": "Das Handy fällt gleich runter. Nach about to steht die Grundform fall.",

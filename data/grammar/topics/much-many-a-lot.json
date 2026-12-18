@@ -6,6 +6,11 @@
     "В утверждении проще a lot of — с любыми словами. Much и many — в вопросах и «не».",
     "Сколько: How many guests? How much flour?"
   ],
+  "pictures": [
+    {"word": "many", "draw": "count-balls", "q": "How ___ balls are there?", "form": "many", "wrong": ["much", "a lot", "any"], "vs": ["water", "empty-glass", "three-glasses"], "text": "сколько штук", "explain": "Мячи можно посчитать, поэтому many."},
+    {"word": "much", "draw": "water", "q": "How ___ water is there?", "form": "much", "wrong": ["many", "a lot", "few"], "vs": ["box-full", "count-balls", "box-empty"], "text": "сколько, без счёта", "explain": "Воду не считают по штукам, поэтому much."},
+    {"word": "a lot of", "draw": "box-full", "q": "There are ___ balls in the box.", "form": "a lot of", "wrong": ["much", "a lot", "any"], "vs": ["box-empty", "box-one", "balls-outside"], "text": "много, для любых слов", "explain": "Мячей много, и это утверждение, поэтому a lot of. Перед предметом нужно of."}
+  ],
   "exercises": [
     {"type":"choice","q":"How ___ towels should I bring?","options":["much","a lot of","many"],"answer":2,"explain":"Спрашиваем о числе отдельных полотенец, поэтому перед towels ставим how many.","ru":"Сколько полотенец мне взять?"},
     {"type":"choice","q":"There isn't ___ space in the lift.","options":["much","many","a lot"],"answer":0,"explain":"Место не считают, а в «не» — much; a lot потребовало бы of.","ru":"В лифте мало места."},

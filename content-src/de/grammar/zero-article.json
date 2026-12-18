@@ -9,6 +9,10 @@
     "Wenn du zählbare Dinge allgemein ohne Artikel meinst, nimm die Mehrzahl: Books can be expensive.",
     "Wenn klar ist, welche Dinge oder welche Menge du meinst, passt the: the milk in this jug."
   ],
+  "pictures": {
+    "balls": {"text": "alle ganz allgemein", "explain": "Es geht um Bälle im Allgemeinen, nicht um bestimmte. Deshalb kein Artikel."},
+    "the balls": {"text": "genau diese", "explain": "Es ist klar, welche Bälle gemeint sind: die in dieser Kiste. Deshalb the."}
+  },
   "exercises": [
     {
       "explain": "Es geht um Pflanzen im Allgemeinen. Deshalb steht plants in der Mehrzahl und ohne Artikel.",

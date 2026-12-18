@@ -9,6 +9,10 @@
     "Deja claro de qué época hablas (When I was a child…) y usa would + verbo sin to para contar el hábito.",
     "Para decir cómo eran las cosas durante una época («era», «tenía», «sabía»), usa used to o el Past Simple."
   ],
+  "pictures": {
+    "would": {"text": "solía pasar, una y otra vez", "explain": "La acción se repetía en el pasado y terminó: would read."},
+    "used to": {"text": "un estado, no una acción", "explain": "Tener perro es un estado, no una acción repetida. Aquí no vale would, sino used to."}
+  },
   "exercises": [
     {
       "explain": "Nina compraba pan cada domingo en esa época. Usa would buy para contar ese hábito.",

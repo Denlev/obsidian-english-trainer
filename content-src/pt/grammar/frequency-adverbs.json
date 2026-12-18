@@ -9,6 +9,14 @@
     "Na ordem mais comum, a palavra de frequência vem antes de cook e depois de am, is e are: I often cook. I am often tired.",
     "No inglês padrão, never já expressa a negação: I never drive."
   ],
+  "pictures": {
+    "always": {"text": "sempre, todos os dias", "explain": "Os sete dias estão marcados: always."},
+    "usually": {"text": "geralmente, quase todos os dias", "explain": "Quase todos os dias estão marcados, menos um: usually."},
+    "often": {"text": "com frequência", "explain": "Mais da metade dos dias está marcada, mas não todos: often."},
+    "sometimes": {"text": "às vezes sim, às vezes não", "explain": "Em alguns dias sim, em outros não: sometimes."},
+    "rarely": {"text": "raramente", "explain": "Só um dia de sete está marcado: rarely."},
+    "never": {"text": "nunca", "explain": "Nenhum dia está marcado: never."}
+  },
   "exercises": [
     {
       "explain": "Como a pessoa toma chá sem açúcar todas as vezes, use never.",

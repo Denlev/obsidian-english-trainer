@@ -6,6 +6,10 @@
     "The least — «наименее» в группе: the least expensive room.",
     "Слово после less и least не меняется: less safe, а не less safer."
   ],
+  "pictures": [
+    {"word": "less expensive", "draw": "price-less", "q": "Ticket B is ___ than ticket A.", "form": "less expensive", "wrong": ["least expensive", "less expensiver", "more expensive"], "vs": ["price-more", "price-same", "film-worse"], "text": "менее дорогой, чем A", "explain": "Сравниваем два билета, и B стоит меньше, поэтому less. Само слово не меняется."},
+    {"word": "the least expensive", "draw": "price-least", "q": "Ticket C is ___ of the three.", "form": "the least expensive", "wrong": ["less expensive", "the less expensive", "the most expensive"], "vs": ["price-most", "price-middle", "price-three-same"], "text": "наименее дорогой из трёх", "explain": "Выбираем из трёх, и C стоит меньше всех, поэтому the least."}
+  ],
   "exercises": [
     {"type":"choice","q":"This park is ___ crowded than the one by the station.","options":["least","less","the least"],"answer":1,"explain":"Перед than сравниваем два парка и ставим less crowded.","ru":"В этом парке меньше людей, чем в парке у вокзала."},
     {"type":"choice","q":"This is the ___ noisy of all five fans.","options":["less","lessest","least"],"answer":2,"explain":"Из пяти вентиляторов выделяем самый тихий с помощью the least noisy.","ru":"Этот вентилятор самый тихий из всех пяти."},

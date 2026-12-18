@@ -9,6 +9,14 @@
     "Meist vor dem gewöhnlichen Verb: I often cook. Nach am, is und are: I am often tired.",
     "Never heißt schon „nie“. Ein don’t brauchst du dazu nicht."
   ],
+  "pictures": {
+    "always": {"text": "immer, jeden Tag", "explain": "Alle sieben Tage sind markiert: always."},
+    "usually": {"text": "meistens, fast jeden Tag", "explain": "Fast alle Tage sind markiert, nur einer nicht: usually."},
+    "often": {"text": "oft", "explain": "Mehr als die Hälfte der Tage ist markiert, aber nicht alle: often."},
+    "sometimes": {"text": "manchmal ja, manchmal nein", "explain": "An manchen Tagen ja, an anderen nicht: sometimes."},
+    "rarely": {"text": "selten", "explain": "Nur ein Tag von sieben ist markiert: rarely."},
+    "never": {"text": "nie", "explain": "Kein Tag ist markiert: never."}
+  },
   "exercises": [
     {
       "explain": "Der Tee ist jedes Mal ohne Zucker. Deshalb passt never.",

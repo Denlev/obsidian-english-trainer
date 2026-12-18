@@ -9,6 +9,12 @@
     "Para decir qué es algo, usa This is o That is. Para varias cosas, usa These are o Those are.",
     "This, that, these y those van sin a ni the: that house."
   ],
+  "pictures": {
+    "this": {"text": "uno, cerca", "explain": "Hay una sola pelota y está cerca. Usa this."},
+    "that": {"text": "uno, lejos", "explain": "Hay una sola pelota y está lejos. Usa that."},
+    "these": {"text": "varios, cerca", "explain": "Hay varias pelotas y están cerca. Usa these."},
+    "those": {"text": "varios, lejos", "explain": "Hay varias pelotas y están lejos. Usa those."}
+  },
   "exercises": [
     {
       "explain": "Los calcetines están cerca y son varios, así que usamos these.",

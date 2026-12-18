@@ -9,6 +9,11 @@
     "Normalmente usamos the. Com my, your ou our, dispense the: my best friend.",
     "Memorize as formas especiais: good → the best, bad → the worst."
   ],
+  "pictures": {
+    "the biggest": {"text": "a maior das três", "explain": "Escolhemos uma bola entre três. Big é uma palavra curta: the biggest."},
+    "the most expensive": {"text": "o mais caro dos três", "explain": "Expensive é uma palavra longa e escolhemos entre três: the most."},
+    "the best": {"text": "o melhor dos três", "explain": "Good tem formas especiais: better, melhor; the best, o melhor de todos."}
+  },
   "exercises": [
     {
       "explain": "Para destacar a menor sapataria da cidade, use the smallest.",

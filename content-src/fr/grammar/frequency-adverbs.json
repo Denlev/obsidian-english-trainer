@@ -9,6 +9,14 @@
     "La place habituelle est devant le verbe (I often cook) et après am, is ou are (I am often tired).",
     "Dans I never drive, never suffit pour dire « ne… jamais »."
   ],
+  "pictures": {
+    "always": {"text": "toujours, tous les jours", "explain": "Les sept jours sont marqués : always."},
+    "usually": {"text": "d’habitude, presque tous les jours", "explain": "Presque tous les jours sont marqués, sauf un : usually."},
+    "often": {"text": "souvent", "explain": "Plus de la moitié des jours sont marqués, mais pas tous : often."},
+    "sometimes": {"text": "parfois oui, parfois non", "explain": "Certains jours oui, d’autres non : sometimes."},
+    "rarely": {"text": "rarement", "explain": "Un seul jour sur sept est marqué : rarely."},
+    "never": {"text": "jamais", "explain": "Aucun jour n’est marqué : never."}
+  },
   "exercises": [
     {
       "explain": "Le thé est sans sucre à chaque tasse. Never veut dire que tu n’en ajoutes jamais.",

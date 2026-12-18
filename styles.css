@@ -4219,9 +4219,30 @@ button.ew-term:focus-visible {
   font-weight: 600;
   text-anchor: middle;
 }
+.ew-pic .ew-pic-big {
+  fill: var(--text-normal);
+  stroke: none;
+  font-family: var(--font-interface);
+  font-size: 20px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+/* An outline over a filled shape. */
+.ew-pic .ew-pic-edge {
+  fill: none;
+}
+.ew-pic .ew-pic-soft-line {
+  fill: color-mix(in srgb, var(--ew-accent) 22%, var(--background-primary));
+}
 .ew-root ul.ew-pic-grid.is-wide {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
   justify-content: stretch;
+}
+.ew-root ul.ew-pic-grid.is-scene {
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+}
+.ew-pic-grid.is-scene .ew-pic {
+  max-width: 132px;
 }
 .ew-pic-grid.is-wide .ew-pic {
   max-width: 250px;

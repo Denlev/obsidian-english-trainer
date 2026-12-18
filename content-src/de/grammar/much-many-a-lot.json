@@ -9,6 +9,11 @@
     "A lot of passt zu beidem und klingt in Aussagesätzen natürlich. Much und many sind in Fragen und Sätzen mit „nicht“ geläufig.",
     "Für „wie viel?“ oder „wie viele?“: How many guests? How much flour?"
   ],
+  "pictures": {
+    "many": {"text": "wie viele Stück", "explain": "Bälle kann man zählen. Deshalb many."},
+    "much": {"text": "wie viel, nicht zählbar", "explain": "Wasser zählt man nicht in Stück. Deshalb much."},
+    "a lot of": {"text": "viel, passt zu allen Wörtern", "explain": "Es sind viele Bälle, und der Satz ist eine Aussage: a lot of. Vor der Sache steht of."}
+  },
   "exercises": [
     {
       "explain": "Handtücher kannst du einzeln zählen. Deshalb fragst du mit how many.",

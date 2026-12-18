@@ -9,6 +9,11 @@
     "Se a forma usa more, repita só more: more and more interesting.",
     "Essa repetição é comum com get, grow e become. A construção dispensa than."
   ],
+  "pictures": {
+    "bigger and bigger": {"text": "cada vez maior", "explain": "A bola cresce aos poucos. A palavra curta se repete com -er: bigger and bigger."},
+    "smaller and smaller": {"text": "cada vez menor", "explain": "A bola diminui aos poucos. A palavra curta se repete com -er."},
+    "more and more": {"text": "cada vez mais caros", "explain": "O preço sobe passo a passo. Com uma palavra longa repetimos more, e não a palavra."}
+  },
   "exercises": [
     {
       "explain": "Os dias vão ficando mais curtos. Use shorter dos dois lados de and para mostrar a mudança.",

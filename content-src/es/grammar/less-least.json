@@ -9,6 +9,10 @@
     "The least destaca lo que menos tiene de una cualidad en el grupo, como en the least expensive room.",
     "Después de less y least, usa la palabra tal cual, como en less safe."
   ],
+  "pictures": {
+    "less expensive": {"text": "menos cara que A", "explain": "Comparamos dos entradas y B cuesta menos: less. La palabra no cambia."},
+    "the least expensive": {"text": "la menos cara de las tres", "explain": "Elegimos entre tres y C es la que menos cuesta: the least."}
+  },
   "exercises": [
     {
       "explain": "Usa less crowded than para decir que hay menos gente en este parque que en el de la estación.",

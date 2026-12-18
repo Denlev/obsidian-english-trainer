@@ -9,6 +9,12 @@
     "A few und a little betonen, dass etwas da ist: We have a few minutes.",
     "Few und little ohne a betonen die geringe Zahl oder Menge: There were few customers."
   ],
+  "pictures": {
+    "a few": {"text": "ein paar, es reicht", "explain": "Es sind nur ein paar Bälle, aber zum Spielen reicht es. Deshalb a few."},
+    "few": {"text": "zu wenige, es reicht nicht", "explain": "Es sind zu wenige Bälle zum Spielen. Deshalb few ohne a."},
+    "a little": {"text": "ein wenig, es reicht", "explain": "Es ist ein wenig Wasser da, genug für Tee. Wasser zählt man nicht: a little."},
+    "little": {"text": "zu wenig, es reicht nicht", "explain": "Es ist kaum Wasser da, zu wenig für Tee. Deshalb little ohne a."}
+  },
   "exercises": [
     {
       "explain": "Bei Wasser geht es um eine Menge. Für „etwas Wasser“ passt a little water.",

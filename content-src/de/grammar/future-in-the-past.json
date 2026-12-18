@@ -10,6 +10,10 @@
     "Was oder were going to sagt, was jemand vorhatte. Ob daraus etwas wurde, erfährst du aus dem Zusammenhang.",
     "Nach would und nach going to folgt die Grundform. Das to gehört schon zu going to."
   ],
+  "pictures": {
+    "would": {"text": "ein Versprechen von damals", "explain": "Sie sprach damals über etwas, das später kommt. Aus will wird would."},
+    "was going to": {"text": "geplant, aber nicht passiert", "explain": "Der Plan war früher und wurde nichts: was going to."}
+  },
   "exercises": [
     {
       "explain": "Als du auf das Paket gewartet hast, stand die Lieferung noch bevor. Nach would brauchst du arrive.",

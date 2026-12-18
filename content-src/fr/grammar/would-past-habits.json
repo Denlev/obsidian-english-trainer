@@ -9,6 +9,10 @@
     "Situe le souvenir si nécessaire, puis mets would devant le verbe à sa forme de base. When I was a child…",
     "Pour une situation qui durait, comme posséder un bateau ou connaître quelqu’un, choisis used to ou le Past Simple."
   ],
+  "pictures": {
+    "would": {"text": "ça arrivait encore et encore", "explain": "L’action se répétait dans le passé et c’est fini : would read."},
+    "used to": {"text": "un état, pas une action", "explain": "Avoir un chien est un état, pas une action répétée. Would ne convient pas : used to."}
+  },
   "exercises": [
     {
       "explain": "Nina achetait du pain tous les dimanches à cette époque. Would buy exprime cette habitude.",

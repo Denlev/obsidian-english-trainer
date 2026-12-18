@@ -10,6 +10,15 @@
     "Off aparece em combinações para tirar, desligar ou cancelar. On pode indicar vestir, ligar ou continuar.",
     "Away dá a ideia de ir embora ou dar de vez (throw away). Back indica volta (give back)."
   ],
+  "pictures": {
+    "up": {"text": "para cima, até o fim", "explain": "Enchemos até a borda: up, “até o fim”."},
+    "down": {"text": "para baixo, menos", "explain": "O volume desce: down, “menos”."},
+    "out": {"text": "acabou", "explain": "Não há mais leite: run out of, “ficar sem”."},
+    "off": {"text": "desligar", "explain": "A lâmpada está apagada: turn off, “desligar”."},
+    "on": {"text": "ligar", "explain": "A lâmpada está acesa: turn on, “ligar”."},
+    "away": {"text": "fora, para sempre", "explain": "A bola vai para o lixo e não volta: away, “fora, para sempre”."},
+    "back": {"text": "de volta", "explain": "A bola volta para a dona: back, “de volta”."}
+  },
   "exercises": [
     {
       "explain": "Em eaten up, o up dá a ideia de comer tudo até acabar.",

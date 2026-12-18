@@ -10,6 +10,11 @@
     "The passt, wenn klar ist, was gemeint ist, etwa aus der Situation oder weil es nur eins davon gibt.",
     "Bei my, your, this oder that kommt kein Artikel dazu."
   ],
+  "pictures": {
+    "a": {"text": "irgendeiner", "explain": "Die Bälle sind gleich, jeder davon passt. Deshalb a."},
+    "the": {"text": "genau der, der einzige hier", "explain": "Hier gibt es nur einen Ball, und es ist klar, welcher gemeint ist. Deshalb the."},
+    "a, then the": {"text": "zuerst a, dann the", "explain": "Vom Ball war schon die Rede. Beim zweiten Mal ist es genau dieser Ball: the."}
+  },
   "exercises": [
     {
       "explain": "„Engineer“ bezeichnet hier den Beruf und beginnt mit einem Vokallaut. Deshalb passt „an“.",

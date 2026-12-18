@@ -10,6 +10,11 @@
     "Use the quando a outra pessoa consegue identificar de quem ou do que você está falando.",
     "Com my, your, this ou that antes do nome da coisa, dispense o artigo."
   ],
+  "pictures": {
+    "a": {"text": "um qualquer", "explain": "As bolas são iguais e qualquer uma serve. Use a."},
+    "the": {"text": "aquele mesmo, o único aqui", "explain": "Aqui há uma só bola e está claro qual é. Use the."},
+    "a, then the": {"text": "primeiro a, depois the", "explain": "Já falamos da bola. Na segunda vez é aquela mesma bola: the."}
+  },
   "exercises": [
     {
       "explain": "Engineer indica a profissão e começa com som de vogal, então use an.",

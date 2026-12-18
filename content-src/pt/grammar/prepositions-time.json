@@ -9,6 +9,14 @@
     "Use in the morning para a manhã em geral. Para a noite em geral, memorize at night.",
     "Se houver dia da semana, use on: on Monday morning. Expressões com next, last, this e every costumam vir sem preposição."
   ],
+  "pictures": {
+    "at seven": {"text": "um ponto no relógio", "explain": "Sete horas é um ponto no relógio. Use at."},
+    "on Friday": {"text": "um dia ou uma data", "explain": "Sexta-feira é um dia inteiro. Use on."},
+    "in May": {"text": "mês, estação ou ano", "explain": "Maio é um período longo, com muitos dias dentro. Use in."},
+    "in the morning": {"text": "uma parte do dia", "explain": "A manhã dura várias horas, não é um ponto. Use in."},
+    "at night": {"text": "a exceção: a noite", "explain": "A noite é a exceção entre as partes do dia: at night. É só memorizar."},
+    "in, on, at": {"text": "quanto mais exato, menor o círculo"}
+  },
   "exercises": [
     {
       "explain": "Use at antes do horário de partida, 11:45.",

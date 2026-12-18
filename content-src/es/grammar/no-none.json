@@ -9,6 +9,10 @@
     "Usa none en lugar de lo que ya nombraste. How many? — None. None of them significa «ninguno de ellos».",
     "Para expresar la negación, elige una de las dos formas. I have no cash o I don’t have any cash."
   ],
+  "pictures": {
+    "no": {"text": "no + objeto: no hay pelotas", "explain": "Después viene el objeto, balls. Usa no."},
+    "none": {"text": "ninguna de ellas", "explain": "Todas las pelotas están fuera. Delante de of the balls va none, no no."}
+  },
   "exercises": [
     {
       "explain": "Free tables dice qué faltaba. Coloca no justo delante.",

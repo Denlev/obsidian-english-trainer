@@ -10,6 +10,15 @@
     "Off aparece al quitar, apagar o cancelar. On aparece al ponerse algo, encender o seguir.",
     "Away puede indicar que algo se va o se pierde de vista (throw away). Back indica vuelta o devolución (give back)."
   ],
+  "pictures": {
+    "up": {"text": "hacia arriba, del todo", "explain": "Llenamos hasta el borde: up, «del todo»."},
+    "down": {"text": "hacia abajo, menos", "explain": "El volumen baja: down, «menos»."},
+    "out": {"text": "se acabó", "explain": "Ya no queda leche: run out of, «quedarse sin»."},
+    "off": {"text": "apagar", "explain": "La lámpara está apagada: turn off, «apagar»."},
+    "on": {"text": "encender", "explain": "La lámpara está encendida: turn on, «encender»."},
+    "away": {"text": "fuera, para siempre", "explain": "La pelota va a la basura y no vuelve: away, «fuera, para siempre»."},
+    "back": {"text": "de vuelta", "explain": "La pelota vuelve a su dueña: back, «de vuelta»."}
+  },
   "exercises": [
     {
       "explain": "En eat up, up indica que se comieron todo el pan.",

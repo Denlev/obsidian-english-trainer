@@ -9,6 +9,10 @@
     "Not as … as significa «no tan … como»: This bag isn’t as heavy as that one.",
     "Para cantidades, usa as many con cosas que cuentas de una en una (chairs) y as much con las que mides (water)."
   ],
+  "pictures": {
+    "as big as": {"text": "igual de grande que A", "explain": "Las pelotas son iguales: la palabra normal entre dos as."},
+    "not as big as": {"text": "no tan grande como A", "explain": "La pelota B es más pequeña: not as big as."}
+  },
   "exercises": [
     {
       "explain": "As soft as indica que las dos camas son igual de blandas.",

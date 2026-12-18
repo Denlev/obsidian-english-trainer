@@ -9,6 +9,14 @@
     "La mañana dura varias horas, por eso decimos in the morning. Para hablar de la noche en general, usa at night.",
     "Si nombras el día, usa on: on Monday morning. En expresiones como next Friday o every Sunday, no pongas preposición."
   ],
+  "pictures": {
+    "at seven": {"text": "una hora del reloj", "explain": "Las siete es un punto en el reloj. Usa at."},
+    "on Friday": {"text": "un día o una fecha", "explain": "El viernes es un día entero. Usa on."},
+    "in May": {"text": "mes, estación o año", "explain": "Mayo es un período largo con muchos días dentro. Usa in."},
+    "in the morning": {"text": "una parte del día", "explain": "La mañana dura varias horas, no es un punto. Usa in."},
+    "at night": {"text": "la excepción: la noche", "explain": "La noche es la excepción entre las partes del día: at night. Apréndela tal cual."},
+    "in, on, at": {"text": "cuanto más exacto, más pequeño el círculo"}
+  },
   "exercises": [
     {
       "explain": "11:45 es la hora exacta a la que sale el autobús. Usa «at».",

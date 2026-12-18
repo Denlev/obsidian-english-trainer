@@ -9,6 +9,10 @@
     "Mach klar, von welcher Zeit du erzählst. Auf would folgt die Grundform ohne to.",
     "Für etwas, das damals durchgehend galt, nimmst du used to oder die einfache Vergangenheitsform."
   ],
+  "pictures": {
+    "would": {"text": "immer wieder, früher", "explain": "Die Handlung wiederholte sich früher und ist vorbei: would read."},
+    "used to": {"text": "ein Zustand, keine Handlung", "explain": "Einen Hund haben ist ein Zustand, keine wiederholte Handlung. Would passt nicht: used to."}
+  },
   "exercises": [
     {
       "explain": "Nina hat damals jeden Sonntag Brot gekauft. Diese Gewohnheit drückst du mit would buy aus.",

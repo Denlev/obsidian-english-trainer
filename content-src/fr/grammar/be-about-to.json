@@ -9,6 +9,10 @@
     "Au présent, mets am, is ou are devant about to, puis ajoute le verbe sous sa forme de base.",
     "Was ou were about to situe une action imminente dans le passé. Ajoute when pour dire ce qui s’est passé à ce moment-là."
   ],
+  "pictures": {
+    "be about to": {"text": "sur le point d’arriver", "explain": "L’action est à quelques secondes : are about to."},
+    "was about to": {"text": "sur le point de, mais interrompu", "explain": "La personne allait partir, mais ne l’a pas fait. C’est le passé : was about to."}
+  },
   "exercises": [
     {
       "explain": "Le téléphone est sur le point de tomber. Après about to, mets fall sous sa forme de base.",

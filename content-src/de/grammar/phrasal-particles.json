@@ -10,6 +10,15 @@
     "Off steckt in Verben für Ausziehen, Ausschalten und Absagen. On steckt in Verben für Anziehen, Einschalten und Weitermachen.",
     "Away heißt oft „weg“ (throw away). Back heißt oft „zurück“ (give back)."
   ],
+  "pictures": {
+    "up": {"text": "nach oben, ganz voll", "explain": "Wir füllen bis zum Rand: up, „ganz, bis zum Ende“."},
+    "down": {"text": "nach unten, weniger", "explain": "Die Lautstärke geht nach unten: down, „weniger, leiser“."},
+    "out": {"text": "aufgebraucht", "explain": "Es ist keine Milch mehr da: run out of, „nichts mehr haben“."},
+    "off": {"text": "ausschalten", "explain": "Die Lampe ist aus: turn off, „ausschalten“."},
+    "on": {"text": "einschalten", "explain": "Die Lampe brennt: turn on, „einschalten“."},
+    "away": {"text": "weg, für immer", "explain": "Der Ball landet im Müll und kommt nicht zurück: away, „weg, für immer“."},
+    "back": {"text": "zurück", "explain": "Der Ball geht an die Besitzerin zurück: back, „zurück“."}
+  },
   "exercises": [
     {
       "explain": "Mit eat up sagst du, dass ihr das ganze Brot aufgegessen habt. Up steht hier für „bis zum Ende“.",

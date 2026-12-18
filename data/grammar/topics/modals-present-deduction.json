@@ -6,6 +6,12 @@
     "После них — начальная форма без to и без -s: He must be home.",
     "Процесс сейчас: might be driving. «Точно нет» — can’t, а не mustn’t."
   ],
+  "pictures": [
+    {"word": "must", "draw": "home-sure", "q": "The lights are on. They ___ be at home.", "form": "must", "wrong": ["can’t", "might", "shouldn’t"], "vs": ["home-maybe", "home-impossible", "curtains-closed"], "text": "почти наверняка", "explain": "Свет горит, это сильный признак. Мы почти уверены, поэтому must."},
+    {"word": "might", "draw": "home-maybe", "q": "I’m not sure, but they ___ be at home.", "form": "might", "wrong": ["must", "can’t", "shouldn’t"], "vs": ["home-sure", "home-impossible", "home-seen"], "text": "может быть, пятьдесят на пятьдесят", "explain": "Признаков нет, может быть и да, и нет, поэтому might."},
+    {"word": "can’t", "draw": "home-impossible", "q": "The house is dark and empty. They ___ be at home.", "form": "can’t", "wrong": ["must", "might", "mustn’t"], "vs": ["home-sure", "home-maybe", "home-seen"], "text": "не может быть", "explain": "Дом тёмный и пустой. Мы уверены, что их нет, поэтому can’t."},
+    {"word": "are", "draw": "home-seen", "q": "I can see them. They ___ at home.", "form": "are", "wrong": ["must", "might", "can’t"], "vs": ["home-sure", "home-maybe", "home-impossible"], "text": "факт, а не догадка", "explain": "Мы их видим, догадываться не нужно, поэтому просто are."}
+  ],
   "exercises": [
     {"type":"choice","q":"All the lights are on and I can hear Lea inside. She ___ at home.","options":["must to be","must be","must is"],"answer":1,"explain":"По свету и голосу делаем уверенный вывод с must be.","ru":"Горит свет, и я слышу Лею. Она, должно быть, дома."},
     {"type":"choice","q":"I’m not sure who owns this scarf. It ___ to Uma.","options":["might belong","might belongs","might to belong"],"answer":0,"explain":"Неуверенную догадку о владелице шарфа выражаем через might belong.","ru":"Я не знаю, чей это шарф. Возможно, он принадлежит Уме."},

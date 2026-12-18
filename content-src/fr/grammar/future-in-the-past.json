@@ -10,6 +10,10 @@
     "Was ou were going to indique ce qu’on comptait faire, que le projet ait abouti ou non.",
     "Après would ou going to, ajoute le verbe tel qu’il figure dans le dictionnaire."
   ],
+  "pictures": {
+    "would": {"text": "une promesse vue du passé", "explain": "Elle parlait, dans le passé, de ce qui viendrait ensuite. Will devient would."},
+    "was going to": {"text": "c’était prévu, mais ça n’a pas eu lieu", "explain": "Le projet date du passé et ne s’est pas réalisé : was going to."}
+  },
   "exercises": [
     {
       "explain": "La livraison était encore à venir au moment où tu y pensais. Après would, écris arrive.",

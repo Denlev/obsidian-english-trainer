@@ -9,6 +9,11 @@
     "Si le mot se compare avec more, répète seulement more : more and more interesting.",
     "Get, grow et become sont fréquents pour décrire un changement. Tu n’as pas besoin de than."
   ],
+  "pictures": {
+    "bigger and bigger": {"text": "de plus en plus grand", "explain": "Le ballon grandit peu à peu. On répète le mot court avec -er : bigger and bigger."},
+    "smaller and smaller": {"text": "de plus en plus petit", "explain": "Le ballon rétrécit peu à peu. On répète le mot court avec -er."},
+    "more and more": {"text": "de plus en plus chers", "explain": "Le prix monte étape par étape. Avec un mot long, on répète more, pas le mot."}
+  },
   "exercises": [
     {
       "explain": "Répète shorter de chaque côté de and pour dire que la durée du jour diminue.",

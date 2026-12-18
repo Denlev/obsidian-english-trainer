@@ -9,6 +9,11 @@
     "A lot of convient aux deux et sonne naturel dans les phrases affirmatives courantes. Much et many sont fréquents dans les questions et les phrases négatives.",
     "Pour demander « combien », dis How many guests? ou How much flour? selon ce que tu mesures ou comptes."
   ],
+  "pictures": {
+    "many": {"text": "combien, on les compte", "explain": "On peut compter les ballons. On met many."},
+    "much": {"text": "combien, sans compter", "explain": "L’eau ne se compte pas à l’unité. On met much."},
+    "a lot of": {"text": "beaucoup, avec tous les mots", "explain": "Il y a beaucoup de ballons et la phrase est affirmative : a lot of. Devant le nom, il faut of."}
+  },
   "exercises": [
     {
       "explain": "Tu demandes combien de serviettes apporter. Comme tu peux les compter, mets how many devant towels.",

@@ -10,6 +10,11 @@
     "Advice, information, news, furniture und luggage zählst du auf Englisch nicht direkt.",
     "Zähl Portionen, Stücke oder Behälter, etwa mit a piece of advice oder two bottles of water."
   ],
+  "pictures": {
+    "balls": {"text": "zählbar: eins, zwei, drei", "explain": "Bälle kann man zählen, und es sind drei. Deshalb balls mit -s."},
+    "water": {"text": "nicht zählbar", "explain": "Wasser zählt man nicht „eins, zwei“. Deshalb water ohne -s und ohne a."},
+    "glasses of water": {"text": "gezählt werden Portionen", "explain": "Gezählt werden die Gläser: glasses bekommt -s, water bleibt gleich."}
+  },
   "exercises": [
     {
       "explain": "Information lässt sich hier nicht einzeln zählen. Deshalb passt some information.",

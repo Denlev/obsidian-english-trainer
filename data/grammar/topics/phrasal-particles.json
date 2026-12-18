@@ -7,6 +7,15 @@
     "Off — снять, выключить, отменить; on — надеть, включить, продолжать.",
     "Away — прочь, насовсем (throw away); back — назад (give back)."
   ],
+  "pictures": [
+    {"word": "up", "draw": "fill-up", "q": "Fill the glass ___ to the top.", "form": "up", "wrong": ["off", "away", "back"], "vs": ["run-out", "turn-down", "lamp-off"], "text": "вверх, до конца", "explain": "Наливаем до самого верха, поэтому up: «до конца»."},
+    {"word": "down", "draw": "turn-down", "q": "The music is too loud. Turn it ___.", "form": "down", "wrong": ["on", "up", "back"], "vs": ["fill-up", "lamp-on", "give-back"], "text": "вниз, меньше, тише", "explain": "Громкость идёт вниз, поэтому down: «меньше, тише»."},
+    {"word": "out", "draw": "run-out", "q": "We have run ___ of milk.", "form": "out", "wrong": ["off", "away", "down"], "vs": ["fill-up", "throw-away", "give-back"], "text": "закончилось", "explain": "Молока больше нет, поэтому out: run out of — «закончилось»."},
+    {"word": "off", "draw": "lamp-off", "q": "It’s light outside. Turn the lamp ___.", "form": "off", "wrong": ["on", "up", "back"], "vs": ["lamp-on", "fill-up", "throw-away"], "text": "выключить", "explain": "Лампа не горит, поэтому off: turn off — «выключить»."},
+    {"word": "on", "draw": "lamp-on", "q": "It’s dark in here. Turn the lamp ___.", "form": "on", "wrong": ["off", "down", "away"], "vs": ["lamp-off", "turn-down", "give-back"], "text": "включить", "explain": "Лампа горит, поэтому on: turn on — «включить»."},
+    {"word": "away", "draw": "throw-away", "q": "The ball is broken. Throw it ___.", "form": "away", "wrong": ["back", "on", "up"], "vs": ["give-back", "fill-up", "turn-down"], "text": "прочь, насовсем", "explain": "Мяч летит в мусор и не вернётся, поэтому away: «прочь, насовсем»."},
+    {"word": "back", "draw": "give-back", "q": "It’s Ann’s ball. Give it ___ to her.", "form": "back", "wrong": ["on", "off", "up"], "vs": ["throw-away", "turn-down", "run-out"], "text": "назад, обратно", "explain": "Мяч возвращается к хозяйке, поэтому back: «обратно»."}
+  ],
   "exercises": [
     {"type":"choice","q":"We have ___ all the bread. Can you buy some more?","options":["eaten up","eaten off","eaten on"],"answer":0,"explain":"Up здесь значит «до конца»: съели всё.","ru":"Мы съели весь хлеб. Купишь ещё?"},
     {"type":"choice","q":"The music is too loud. Please turn it ___.","options":["up","down","on"],"answer":1,"explain":"Down значит «меньше»: сделать тише.","ru":"Музыка слишком громкая. Сделай потише, пожалуйста."},

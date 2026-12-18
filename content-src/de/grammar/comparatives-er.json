@@ -10,6 +10,11 @@
     "Aus wide wird wider, aus big wird bigger und aus easy wird easier.",
     "Good wird zu better und bad zu worse. Formen mit -er brauchen kein more."
   ],
+  "pictures": {
+    "bigger": {"text": "größer als A", "explain": "Wir vergleichen zwei Bälle. Big ist ein kurzes Wort: bigger."},
+    "smaller": {"text": "kleiner als A", "explain": "Wir vergleichen zwei Bälle. Small ist ein kurzes Wort: smaller."},
+    "taller": {"text": "höher als A", "explain": "Wir vergleichen die Höhe von zwei Kisten. Tall ist ein kurzes Wort: taller."}
+  },
   "exercises": [
     {
       "explain": "Du vergleichst die Länge der Seile. Häng -er an long und setz longer vor than.",

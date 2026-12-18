@@ -9,6 +9,10 @@
     "The least indica o menor grau dentro de um grupo: the least expensive room.",
     "Depois de less e least, use a forma básica da palavra: less safe."
   ],
+  "pictures": {
+    "less expensive": {"text": "menos caro que A", "explain": "Comparamos dois ingressos e B custa menos: less. A palavra não muda."},
+    "the least expensive": {"text": "o menos caro dos três", "explain": "Escolhemos entre três e C é o que custa menos: the least."}
+  },
   "exercises": [
     {
       "explain": "Para comparar a lotação dos dois parques, use less crowded antes de than.",

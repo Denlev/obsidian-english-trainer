@@ -9,6 +9,10 @@
     "Not as … as heißt „nicht so … wie“ (This bag isn’t as heavy as that one).",
     "Nimm as many für Dinge, die du einzeln zählen kannst (chairs), und as much für Mengen (water)."
   ],
+  "pictures": {
+    "as big as": {"text": "genauso groß wie A", "explain": "Die Bälle sind gleich groß: das normale Wort zwischen zwei as."},
+    "not as big as": {"text": "nicht so groß wie A", "explain": "Ball B ist kleiner: not as big as."}
+  },
   "exercises": [
     {
       "explain": "Die Betten sind gleich weich. Dafür sagst du as soft as.",

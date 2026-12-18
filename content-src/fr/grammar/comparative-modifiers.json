@@ -9,6 +9,10 @@
     "Pour un petit écart, ajoute a bit ou a little : a bit warmer.",
     "Place ces mots avant toute l’expression de comparaison : much more useful. Pense à very cheap et à much cheaper."
   ],
+  "pictures": {
+    "much bigger": {"text": "beaucoup plus grand", "explain": "La différence est énorme : much. On ne met pas very devant une comparaison."},
+    "a bit bigger": {"text": "un peu plus grand", "explain": "La différence est petite : a bit."}
+  },
   "exercises": [
     {
       "explain": "Le trajet dure une heure de moins, donc much quicker souligne le gain de temps.",

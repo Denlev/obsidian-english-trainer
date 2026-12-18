@@ -6,6 +6,12 @@
     "Must have — точно, might have — может быть, can’t have — не может быть.",
     "Всегда have (не has, не of): She must have left."
   ],
+  "pictures": [
+    {"word": "must have", "draw": "wet", "q": "The ground is wet. It ___ rained.", "form": "must have", "wrong": ["can’t have", "must", "shouldn’t have"], "vs": ["dry", "curtains-closed", "raining"], "text": "почти наверняка было", "explain": "Лужи — сильный признак того, что было раньше, поэтому must have."},
+    {"word": "might have", "draw": "curtains-closed", "q": "I haven’t looked outside. It ___ rained.", "form": "might have", "wrong": ["must have", "can’t have", "might"], "vs": ["wet", "dry", "raining"], "text": "может, было, а может, и нет", "explain": "Шторы закрыты, мы не знаем, поэтому might have."},
+    {"word": "can’t have", "draw": "dry", "q": "The ground is dry. It ___ rained.", "form": "can’t have", "wrong": ["must have", "might have", "mustn’t have"], "vs": ["wet", "curtains-closed", "raining"], "text": "не может быть, чтобы было", "explain": "Земля сухая, мы уверены, что дождя не было, поэтому can’t have."},
+    {"word": "is raining", "draw": "raining", "q": "Look! It ___ right now.", "form": "is raining", "wrong": ["must have rained", "might have rained", "can’t have rained"], "vs": ["wet", "dry", "curtains-closed"], "text": "факт: видим своими глазами", "explain": "Дождь идёт прямо сейчас, мы его видим. Это факт, догадка не нужна."}
+  ],
   "exercises": [
     {"type":"choice","q":"There’s no cake left. The children ___ it all.","options":["must have eaten","must has eaten","must have ate"],"answer":0,"explain":"Пустая тарелка позволяет сделать вывод с must have eaten.","ru":"Торта не осталось. Дети, должно быть, всё съели."},
     {"type":"choice","q":"I’m not sure where my glasses are. I ___ them at work.","options":["might have leave","might left","might have left"],"answer":2,"explain":"Работа — одно из возможных мест, где я оставил очки, поэтому ставим might have left.","ru":"Не знаю, где мои очки. Возможно, я оставил их на работе."},

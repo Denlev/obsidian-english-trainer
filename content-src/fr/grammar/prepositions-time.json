@@ -9,6 +9,14 @@
     "Le matin s’étend sur plusieurs heures, d’où in the morning. Retiens l’expression at night.",
     "Si tu précises le jour, utilise on, comme dans on Monday morning. N’ajoute rien devant next, last, this ou every."
   ],
+  "pictures": {
+    "at seven": {"text": "une heure précise", "explain": "Sept heures est un point sur l’horloge. On met at."},
+    "on Friday": {"text": "un jour ou une date", "explain": "Vendredi est un jour entier. On met on."},
+    "in May": {"text": "un mois, une saison, une année", "explain": "Mai est une longue période qui contient beaucoup de jours. On met in."},
+    "in the morning": {"text": "une partie de la journée", "explain": "Le matin dure plusieurs heures, ce n’est pas un point. On met in."},
+    "at night": {"text": "l’exception : la nuit", "explain": "La nuit est l’exception parmi les parties de la journée : at night. À retenir tel quel."},
+    "in, on, at": {"text": "plus c’est précis, plus le cercle est petit"}
+  },
   "exercises": [
     {
       "explain": "11:45 est l’heure précise du départ. Écris at.",

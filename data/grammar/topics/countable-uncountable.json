@@ -7,6 +7,11 @@
     "Advice, information, news, furniture, luggage не считают, хотя по-русски их считаем.",
     "Посчитать — через упаковку или порцию: a piece of advice, two bottles of water."
   ],
+  "pictures": [
+    {"word": "balls", "draw": "count-balls", "q": "There are three ___.", "form": "balls", "wrong": ["ball", "a ball", "the ball"], "vs": ["water", "three-glasses", "box-empty"], "text": "можно посчитать: один, два, три", "explain": "Мячи можно посчитать, их три, поэтому balls с -s."},
+    {"word": "water", "draw": "water", "q": "There is some ___ in the glass.", "form": "water", "wrong": ["waters", "a water", "two water"], "vs": ["empty-glass", "box-some", "count-balls"], "text": "нельзя посчитать", "explain": "Воду не считают «одна, две», поэтому water без -s и без a."},
+    {"word": "glasses of water", "draw": "three-glasses", "q": "There are three ___.", "form": "glasses of water", "wrong": ["glass of water", "glasses of waters", "glass of waters"], "vs": ["count-balls", "water", "empty-glass"], "text": "считаем порции, а не воду", "explain": "Считаем стаканы, поэтому -s у glasses, а water не меняется."}
+  ],
   "exercises": [
     {"type":"choice","q":"Can you give me ___ about the night bus?","options":["an information","some informations","some information"],"answer":2,"explain":"Information не считают, поэтому без a и без -s: some information.","ru":"Можешь рассказать мне о ночном автобусе?"},
     {"type":"choice","q":"All the luggage ___ in the boot.","options":["is","are","have"],"answer":0,"explain":"Даже если в багажнике несколько сумок, luggage требует формы is.","ru":"Весь багаж в багажнике."},

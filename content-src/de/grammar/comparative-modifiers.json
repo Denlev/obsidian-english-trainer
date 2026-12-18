@@ -9,6 +9,10 @@
     "Für einen kleinen Unterschied setzt du a bit oder a little davor: a bit warmer.",
     "Die Verstärkung steht vor der ganzen Vergleichsform: much more useful. Merke dir very cheap und much cheaper."
   ],
+  "pictures": {
+    "much bigger": {"text": "viel größer", "explain": "Der Unterschied ist riesig: much. Vor einem Vergleich steht kein very."},
+    "a bit bigger": {"text": "ein bisschen größer", "explain": "Der Unterschied ist klein: a bit."}
+  },
   "exercises": [
     {
       "explain": "Die Fahrt ist eine ganze Stunde kürzer. Mit „much quicker“ machst du den großen Unterschied deutlich.",

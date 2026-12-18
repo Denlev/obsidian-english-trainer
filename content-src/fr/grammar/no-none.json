@@ -9,6 +9,10 @@
     "None remplace ce dont on parle. How many? — None. None of them veut dire « aucun d’eux ».",
     "En anglais standard, I have no cash et I don’t have any cash veulent tous les deux dire que tu n’as pas d’argent liquide."
   ],
+  "pictures": {
+    "no": {"text": "no + nom : pas de ballons", "explain": "Le nom balls vient juste après. On met no."},
+    "none": {"text": "aucun d’entre eux", "explain": "Tous les ballons sont dehors. Devant of the balls, il faut none et non no."}
+  },
   "exercises": [
     {
       "explain": "Place no directement devant free tables pour dire qu’il n’y avait pas de tables libres.",

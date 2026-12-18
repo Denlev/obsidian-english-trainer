@@ -9,6 +9,12 @@
     "Must have indica uma conclusão forte. Might have indica uma possibilidade. Can’t have indica que as pistas descartam algo.",
     "A palavra é have, mesmo que na fala vire ’ve. She must have left."
   ],
+  "pictures": {
+    "must have": {"text": "quase certo que aconteceu", "explain": "As poças são um sinal forte do que aconteceu antes: must have."},
+    "might have": {"text": "talvez sim, talvez não", "explain": "As cortinas estão fechadas e não sabemos: might have."},
+    "can’t have": {"text": "impossível ter acontecido", "explain": "O chão está seco e temos certeza de que não choveu: can’t have."},
+    "is raining": {"text": "um fato: nós vemos", "explain": "Está chovendo agora e nós vemos. É um fato, não é preciso adivinhar."}
+  },
   "exercises": [
     {
       "explain": "Como não sobrou bolo, must have eaten indica a conclusão mais provável sobre o que as crianças fizeram.",

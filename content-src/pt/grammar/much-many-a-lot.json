@@ -9,6 +9,11 @@
     "A lot of funciona nos dois casos e soa natural em afirmações. Much e many são comuns em perguntas e negativas.",
     "Para perguntar “quanto” ou “quantos”, use how much ou how many: How many guests? How much flour?"
   ],
+  "pictures": {
+    "many": {"text": "quantas, dá para contar", "explain": "As bolas podem ser contadas. Use many."},
+    "much": {"text": "quanta, não dá para contar", "explain": "A água não se conta por unidade. Use much."},
+    "a lot of": {"text": "muito, com qualquer palavra", "explain": "Há muitas bolas e a frase é afirmativa: a lot of. Antes do objeto é preciso of."}
+  },
   "exercises": [
     {
       "explain": "Dá para contar as toalhas uma por uma, então use how many antes de towels.",

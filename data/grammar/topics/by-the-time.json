@@ -6,6 +6,10 @@
     "О будущем: by the time + настоящее, в другой части — will have + третья форма.",
     "Без will после by the time; просто срок — by noon."
   ],
+  "pictures": [
+    {"word": "had closed", "draw": "before", "q": "By the time we arrived, the shop ___.", "form": "had closed", "wrong": ["has closed", "closes", "will close"], "vs": ["past", "parallel", "future"], "text": "к тому моменту уже случилось", "explain": "Сначала закрылся магазин (1), потом пришли мы (2). Более раннее ставим в had closed."},
+    {"word": "will have cooked", "draw": "before-future", "q": "By the time you arrive, I ___ dinner.", "form": "will have cooked", "wrong": ["cooked", "had cooked", "am cooking"], "vs": ["before", "future", "past"], "text": "к тому моменту уже будет готово", "explain": "Сначала будет готов ужин (1), потом вы придёте (2). Это будущее, поэтому will have cooked."}
+  ],
   "exercises": [
     {"type":"choice","q":"By the time the courier ___ tomorrow, I'll have packed the order.","options":["will arrive","arrives","will have arrived"],"answer":1,"explain":"О будущем после by the time — настоящее: arrives; will — в другой части.","ru":"К приезду курьера завтра я уже упакую заказ."},
     {"type":"choice","q":"By the time we found the address, the meeting had ___.","options":["begin","began","begun"],"answer":2,"explain":"Встреча началась до того, как мы нашли адрес, поэтому после had нужна форма begun.","ru":"К тому времени, как мы нашли адрес, встреча уже началась."},

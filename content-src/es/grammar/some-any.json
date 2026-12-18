@@ -9,6 +9,11 @@
     "Any es lo habitual en negaciones y preguntas neutras, como en We don’t have any. Do we have any?",
     "Si ofreces o pides algo, normalmente usas some, como en Would you like some tea?"
   ],
+  "pictures": {
+    "some": {"text": "hay algunas", "explain": "En la caja hay pelotas y la frase es afirmativa. Usa some."},
+    "not any": {"text": "no hay ninguna", "explain": "La caja está vacía y la frase lleva not. Usa any."},
+    "any?": {"text": "¿hay alguna?", "explain": "No sabemos qué hay en la caja y preguntamos. Usa any."}
+  },
   "exercises": [
     {
       "explain": "Dices que compraste unas cuantas peras. Pon some antes de pears.",

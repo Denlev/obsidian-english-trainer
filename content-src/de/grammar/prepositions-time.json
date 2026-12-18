@@ -9,6 +9,14 @@
     "Der Morgen dauert mehrere Stunden, daher in the morning. Für „nachts“ sagst du at night.",
     "Wenn du einen Tag nennst, steht on (on Monday morning). Einfache Zeitangaben mit next, last, this und every stehen ohne Präposition."
   ],
+  "pictures": {
+    "at seven": {"text": "ein Punkt auf der Uhr", "explain": "Sieben Uhr ist ein Punkt auf der Uhr. Deshalb at."},
+    "on Friday": {"text": "ein Tag oder ein Datum", "explain": "Freitag ist ein ganzer Tag. Deshalb on."},
+    "in May": {"text": "Monat, Jahreszeit oder Jahr", "explain": "Der Mai ist ein langer Zeitraum mit vielen Tagen darin. Deshalb in."},
+    "in the morning": {"text": "ein Teil des Tages", "explain": "Der Morgen dauert mehrere Stunden und ist kein Punkt. Deshalb in."},
+    "at night": {"text": "die Ausnahme: die Nacht", "explain": "Die Nacht ist die Ausnahme unter den Tageszeiten: at night. Das muss man sich merken."},
+    "in, on, at": {"text": "je genauer die Zeit, desto kleiner der Kreis"}
+  },
   "exercises": [
     {
       "explain": "11:45 ist die genaue Abfahrtszeit. Vor Uhrzeiten steht at.",

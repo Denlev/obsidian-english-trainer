@@ -6,6 +6,10 @@
     "Считаемое слово «вообще» — с -s: Books can be expensive.",
     "Можно ответить «какие именно?» — нужен the: the milk in this jug."
   ],
+  "pictures": [
+    {"word": "balls", "draw": "everything", "q": "___ are round.", "form": "Balls", "wrong": ["A ball", "The ball", "Ball"], "vs": ["in-this-box", "only-one", "any-one"], "text": "вообще все на свете", "explain": "Речь обо всех мячах вообще, а не о каких-то определённых, поэтому артикля нет."},
+    {"word": "the balls", "draw": "in-this-box", "q": "___ in this box are mine.", "form": "The balls", "wrong": ["A ball", "The ball", "Ball"], "vs": ["everything", "only-one", "any-one"], "text": "именно эти", "explain": "Понятно, какие именно мячи: те, что в этой коробке, поэтому the."}
+  ],
   "exercises": [
     {"type":"choice","q":"___ need clean water to grow.","options":["A plants","Plants","An plants"],"answer":1,"explain":"Общее правило относится к растениям во множественном числе, поэтому подходит plants без артикля.","ru":"Для роста растениям нужна чистая вода."},
     {"type":"choice","q":"I prefer ___ to pasta in general.","options":["a rice","the rices","rice"],"answer":2,"explain":"Здесь рис сравнивают с макаронами как продукт, поэтому перед rice артикля нет.","ru":"Вообще я предпочитаю рис макаронам."},

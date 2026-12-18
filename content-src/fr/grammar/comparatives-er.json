@@ -10,6 +10,11 @@
     "Retens ces modèles d’écriture : wide → wider, big → bigger, easy → easier.",
     "Good devient better et bad devient worse. Avec une forme en -er, more est de trop."
   ],
+  "pictures": {
+    "bigger": {"text": "plus grand que A", "explain": "On compare deux ballons. Big est un mot court : bigger."},
+    "smaller": {"text": "plus petit que A", "explain": "On compare deux ballons. Small est un mot court : smaller."},
+    "taller": {"text": "plus haute que A", "explain": "On compare la hauteur de deux boîtes. Tall est un mot court : taller."}
+  },
   "exercises": [
     {
       "explain": "Pour comparer la longueur des deux cordes, ajoute -er à long et mets longer devant than.",

@@ -9,6 +9,10 @@
     "Para falar do futuro, use a forma do presente depois de by the time. Will have + terceira forma pode indicar o que já vai ter acontecido até lá.",
     "Para indicar só uma data ou hora limite, use by, como em by noon."
   ],
+  "pictures": {
+    "had closed": {"text": "naquele momento já tinha acontecido", "explain": "Primeiro a loja fechou (1), depois chegamos (2). O que veio antes fica com had closed."},
+    "will have cooked": {"text": "nesse momento já estará pronto", "explain": "Primeiro o jantar fica pronto (1), depois você chega (2). É futuro: will have cooked."}
+  },
   "exercises": [
     {
       "explain": "A chegada é amanhã, mas depois de by the time use a forma do presente arrives. O will fica na outra parte.",

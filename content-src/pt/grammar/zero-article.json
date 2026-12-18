@@ -9,6 +9,10 @@
     "Se dá para contar um por um, prefira o plural sem artigo para falar em geral: Books can be expensive.",
     "Use the para indicar algo que dá para identificar: the milk in this jug."
   ],
+  "pictures": {
+    "balls": {"text": "todas em geral", "explain": "Falamos das bolas em geral, não de algumas específicas. Não leva artigo."},
+    "the balls": {"text": "exatamente estas", "explain": "Está claro quais são as bolas: as desta caixa. Use the."}
+  },
   "exercises": [
     {
       "explain": "A frase fala de plantas em geral. Use plants, no plural e sem artigo.",

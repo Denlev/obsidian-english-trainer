@@ -7,6 +7,11 @@
     "Good → better, bad → worse, far → farther или further.",
     "«Чем» — than (не then)."
   ],
+  "pictures": [
+    {"word": "more expensive", "draw": "price-more", "q": "Ticket B is ___ than ticket A.", "form": "more expensive", "wrong": ["expensive", "expensiver", "most expensive"], "vs": ["price-less", "price-same", "film-better"], "text": "дороже, чем A", "explain": "Expensive — длинное слово, поэтому more перед ним, а не -er на конце."},
+    {"word": "better", "draw": "film-better", "q": "Film B is ___ than film A.", "form": "better", "wrong": ["good", "gooder", "best"], "vs": ["film-worse", "film-same", "price-more"], "text": "лучше, чем A", "explain": "У good особая форма сравнения: better."},
+    {"word": "worse", "draw": "film-worse", "q": "Film B is ___ than film A.", "form": "worse", "wrong": ["bad", "badder", "worst"], "vs": ["film-better", "film-same", "price-less"], "text": "хуже, чем A", "explain": "У bad особая форма сравнения: worse."}
+  ],
   "exercises": [
     {"type":"choice","q":"This jacket is ___ than my old one.","options":["more comfortable","comfortabler","more comfortabler"],"answer":0,"explain":"Для comfortable сравнительную степень выражает more, а прилагательное сохраняет исходную форму.","ru":"Эта куртка удобнее моей старой."},
     {"type":"choice","q":"The bus is more reliable ___ the train on Sundays.","options":["that","then","than"],"answer":2,"explain":"Воскресный автобус сравнивают с поездом, поэтому перед второй стороной ставим than.","ru":"По воскресеньям автобус надёжнее поезда."},

@@ -6,6 +6,14 @@
     "Перед действием: I often cook. После am, is, are: I am often tired.",
     "Never уже значит «никогда не», don’t рядом не ставим."
   ],
+  "pictures": [
+    {"word": "always", "draw": "week-7", "q": "I ___ walk to work.", "form": "always", "wrong": ["never", "sometimes", "rarely"], "vs": ["week-3", "week-1", "week-0"], "text": "всегда, каждый день", "explain": "Отмечены все семь дней, поэтому always."},
+    {"word": "usually", "draw": "week-6", "q": "I ___ walk to work.", "form": "usually", "wrong": ["never", "sometimes", "rarely"], "vs": ["week-3", "week-1", "week-0"], "text": "обычно, почти каждый день", "explain": "Отмечены почти все дни, кроме одного, поэтому usually."},
+    {"word": "often", "draw": "week-5", "q": "I ___ walk to work.", "form": "often", "wrong": ["never", "rarely", "always"], "vs": ["week-7", "week-1", "week-0"], "text": "часто", "explain": "Отмечено больше половины дней, но не все, поэтому often."},
+    {"word": "sometimes", "draw": "week-3", "q": "I ___ walk to work.", "form": "sometimes", "wrong": ["always", "never", "usually"], "vs": ["week-7", "week-6", "week-0"], "text": "иногда: то да, то нет", "explain": "В одни дни да, в другие нет, поэтому sometimes."},
+    {"word": "rarely", "draw": "week-1", "q": "I ___ walk to work.", "form": "rarely", "wrong": ["always", "usually", "often"], "vs": ["week-7", "week-6", "week-5"], "text": "редко", "explain": "Отмечен только один день из семи, поэтому rarely."},
+    {"word": "never", "draw": "week-0", "q": "I ___ walk to work.", "form": "never", "wrong": ["always", "sometimes", "often"], "vs": ["week-7", "week-5", "week-3"], "text": "никогда", "explain": "Не отмечен ни один день, поэтому never."}
+  ],
   "exercises": [
     {"type":"choice","q":"I ___ take sugar in my tea. Every cup I drink is sugar-free.","options":["always","never","usually"],"answer":1,"explain":"Чай у говорящего каждый раз без сахара, поэтому подходит never.","ru":"Я никогда не кладу сахар в чай. Я всегда пью его без сахара."},
     {"type":"choice","q":"The alarm rings at seven every day. It ___ rings at the same time.","options":["sometimes","never","always"],"answer":2,"explain":"Будильник звонит в одно и то же время каждый день, поэтому выбираем always.","ru":"Будильник звонит в семь каждый день. Он всегда звонит в одно и то же время."},

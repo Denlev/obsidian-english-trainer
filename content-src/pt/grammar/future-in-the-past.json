@@ -10,6 +10,10 @@
     "Was ou were going to indica um plano ou intenção que a pessoa tinha naquele momento.",
     "Depois de would e de going to, use a forma do dicionário: would call, was going to call."
   ],
+  "pictures": {
+    "would": {"text": "uma promessa feita no passado", "explain": "Ela falou no passado sobre algo que viria depois. Will vira would."},
+    "was going to": {"text": "ia fazer, mas não deu certo", "explain": "O plano era do passado e não se realizou: was going to."}
+  },
   "exercises": [
     {
       "explain": "A entrega ainda estava por acontecer quando você pensou nisso. Use arrive depois de would.",

@@ -3,14 +3,14 @@ import assert from "node:assert/strict";
 import { join } from "node:path";
 import { readGrammarTopics } from "../scripts/build-content.ts";
 import { exerciseText, pickPractice, pickReview, PRACTICE_SIZE } from "../src/grammar.ts";
-import { DRAWINGS, TIMELINES } from "../src/grammar-drawings.ts";
-import { hasTimelines, picturesIn, pictureExercises, withPictureExercises } from "../src/grammar-pictures.ts";
+import { DRAWINGS, SCENES, TIMELINES } from "../src/grammar-drawings.ts";
+import { hasContrast, picturesIn, pictureExercises, withPictureExercises } from "../src/grammar-pictures.ts";
 import { learnerGrammar } from "../src/i18n/content.ts";
 import { grammarOverlayProblem } from "../src/i18n/grammar-overlay.ts";
 
 const all = readGrammarTopics(join(import.meta.dirname, "..")).filter((t) => t.pictures);
-const tenses = all.filter(hasTimelines);
-const topics = all.filter((t) => !hasTimelines(t));
+const withForms = all.filter((t) => t.pictures!.some((p) => p.form));
+const topics = all.filter((t) => !withForms.includes(t));
 
 test("every picture has a drawing and every question has one right answer", () => {
   assert.equal(topics.length, 2);
@@ -33,21 +33,38 @@ test("every picture has a drawing and every question has one right answer", () =
   }
 });
 
-test("time lines: every tense question has its drawing, its form and different options", () => {
-  assert.equal(tenses.length, 20);
-  for (const { id, pictures = [] } of tenses) {
+test("time lines and scenes: every question has its drawing, its form and different options of one kind", () => {
+  const isTimeline = (name: string) => name in TIMELINES;
+  assert.equal(withForms.filter((t) => t.pictures!.every((p) => isTimeline(p.draw!))).length, 24);
+  assert.equal(withForms.length, 44);
+  const used = new Set<string>();
+  for (const { id, pictures = [] } of withForms) {
     assert.ok(pictures.length >= 2, id);
     const exercises = pictureExercises(pictures);
-    assert.equal(exercises.length, pictures.length * 2, id);
+    assert.equal(exercises.length, pictures.filter((p) => p.form).length * 2, id);
+    for (const p of pictures) assert.ok(SCENES[p.draw!] ?? TIMELINES[p.draw!], `${id}: no drawing ${p.draw}`);
     for (const ex of exercises) {
       const where = `${id}: ${ex.q}`;
       assert.equal(new Set(ex.options).size, 4, where);
       assert.equal(ex.options[ex.answer], ex.mode === "word" ? ex.word : ex.draw, where);
-      for (const name of ex.mode === "image" ? ex.options : [ex.draw]) assert.ok(TIMELINES[name], `${where}: no drawing ${name}`);
+      const names = ex.mode === "image" ? ex.options : [ex.draw];
+      for (const name of names) assert.ok(SCENES[name] ?? TIMELINES[name], `${where}: no drawing ${name}`);
+      for (const name of names) used.add(name);
+      assert.equal(new Set(names.map(isTimeline)).size, 1, `${where}: drawings of different shapes`);
       assert.ok(ex.explain && !exerciseText(ex).includes("___"), where);
     }
-    assert.deepEqual(picturesIn(withPictureExercises({ ...tenses[0], pictures }), "anything"), pictures);
   }
+  const shown = new Set(withForms.flatMap((t) => t.pictures!.map((p) => p.draw)));
+  assert.deepEqual(Object.keys(SCENES).filter((name) => !used.has(name) && !shown.has(name)), []);
+});
+
+test("a mistake shows all pictures of a small contrast, and only the words in question in a long list", () => {
+  const topic = (id: string) => withForms.find((t) => t.id === id)!;
+  const words = (id: string, text: string) => picturesIn(topic(id), text).map((p) => p.word);
+  assert.ok(hasContrast(topic("demonstratives")) && !hasContrast(topic("phrasal-particles")));
+  assert.deepEqual(words("demonstratives", "anything"), ["this", "that", "these", "those"]);
+  assert.deepEqual(words("phrasal-particles", "Turn the radio on. | off | up"), ["up", "off", "on"]);
+  assert.deepEqual(words("prepositions-time", "We met on Monday. | in"), ["on Friday", "in May", "in the morning"]);
 });
 
 test("practice mixes pictures with writing, reviews ask at most one", () => {

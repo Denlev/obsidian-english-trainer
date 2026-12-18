@@ -6,6 +6,11 @@
     "Any — в отрицании и обычном вопросе: We don’t have any. Do we have any?",
     "Предлагаем или просим — some: Would you like some tea?"
   ],
+  "pictures": [
+    {"word": "some", "draw": "box-some", "q": "There are ___ balls in the box.", "form": "some", "wrong": ["any", "a", "much"], "vs": ["box-empty", "box-one", "balls-outside"], "text": "есть сколько-то", "explain": "Мячи в коробке есть, и это утверждение, поэтому some."},
+    {"word": "not any", "draw": "box-empty", "q": "There aren’t ___ balls in the box.", "form": "any", "wrong": ["some", "no", "a"], "vs": ["box-some", "box-one", "box-full"], "text": "ни одного", "explain": "Коробка пустая, во фразе есть not, поэтому any."},
+    {"word": "any?", "draw": "box-question", "q": "Are there ___ balls in the box?", "form": "any", "wrong": ["a", "much", "no"], "vs": ["box-some", "box-empty", "box-full"], "text": "есть ли хоть сколько-то?", "explain": "Мы не знаем, что в коробке, и спрашиваем, поэтому any."}
+  ],
   "exercises": [
     {"type":"choice","q":"I bought ___ pears for the picnic.","options":["some","any","a"],"answer":0,"explain":"В утверждении о купленных грушах указываем неопределённое количество с помощью some.","ru":"Я купила несколько груш для пикника."},
     {"type":"choice","q":"We don't have ___ clean cups at all.","options":["some","a","any"],"answer":2,"explain":"В отрицании с at all слово any показывает, что чистых чашек совсем нет.","ru":"У нас совсем нет чистых чашек."},

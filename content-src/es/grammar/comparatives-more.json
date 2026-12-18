@@ -10,6 +10,11 @@
     "Good → better, bad → worse, far → farther o further.",
     "Usa than para comparar. Then significa «luego»."
   ],
+  "pictures": {
+    "more expensive": {"text": "más cara que A", "explain": "Expensive es una palabra larga: more delante, no -er al final."},
+    "better": {"text": "mejor que A", "explain": "Good tiene una forma especial para comparar: better."},
+    "worse": {"text": "peor que A", "explain": "Bad tiene una forma especial para comparar: worse."}
+  },
   "exercises": [
     {
       "explain": "Para decir que la chaqueta es más cómoda, pon more delante de comfortable.",

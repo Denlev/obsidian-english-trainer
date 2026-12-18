@@ -9,6 +9,12 @@
     "Después de estas palabras, usa el verbo en su forma básica, sin to ni -s: He must be home.",
     "Para algo que puede estar pasando ahora, di might be driving. Para descartar algo, usa can’t."
   ],
+  "pictures": {
+    "must": {"text": "casi seguro", "explain": "Hay luz, una pista clara. Estamos casi seguros: must."},
+    "might": {"text": "quizás, mitad y mitad", "explain": "No hay pistas: puede que sí y puede que no. Usa might."},
+    "can’t": {"text": "imposible", "explain": "La casa está oscura y vacía. Estamos seguros de que no están: can’t."},
+    "are": {"text": "un hecho, no una suposición", "explain": "Los vemos, no hace falta adivinar: simplemente are."}
+  },
   "exercises": [
     {
       "explain": "Las luces y la voz de Lea son pistas de que está en casa. Usa «must be» para expresar esa conclusión.",

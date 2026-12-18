@@ -9,6 +9,12 @@
     "Must have indica una deducción firme, might have indica una posibilidad y can’t have descarta algo.",
     "En esta fórmula siempre va have, incluso con she, como en «She must have left.» Puedes acortarlo a ’ve."
   ],
+  "pictures": {
+    "must have": {"text": "casi seguro que pasó", "explain": "Los charcos son una pista clara de lo que pasó antes: must have."},
+    "might have": {"text": "quizás pasó, quizás no", "explain": "Las cortinas están cerradas y no lo sabemos: might have."},
+    "can’t have": {"text": "imposible que pasara", "explain": "El suelo está seco y estamos seguros de que no llovió: can’t have."},
+    "is raining": {"text": "un hecho: lo vemos", "explain": "Está lloviendo ahora y lo vemos. Es un hecho, no hace falta adivinar."}
+  },
   "exercises": [
     {
       "explain": "Ya no queda pastel. Must have eaten expresa la deducción de que los niños se lo comieron todo.",

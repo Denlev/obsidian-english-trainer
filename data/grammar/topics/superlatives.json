@@ -6,6 +6,11 @@
     "Почти всегда с the; с my, your, our — без the: my best friend.",
     "Особые формы учим наизусть: good — the best, bad — the worst."
   ],
+  "pictures": [
+    {"word": "the biggest", "draw": "biggest", "q": "Ball C is ___ of the three.", "form": "the biggest", "wrong": ["bigger", "the most big", "the bigger"], "vs": ["smallest", "middle-size", "three-same"], "text": "самый большой из трёх", "explain": "Выбираем один мяч из трёх. Big — короткое слово, поэтому the biggest."},
+    {"word": "the most expensive", "draw": "price-most", "q": "Ticket C is ___ of the three.", "form": "the most expensive", "wrong": ["more expensive", "the expensivest", "the more expensive"], "vs": ["price-least", "price-middle", "price-three-same"], "text": "самый дорогой из трёх", "explain": "Expensive — длинное слово, и выбираем из трёх, поэтому the most."},
+    {"word": "the best", "draw": "film-best", "q": "Film C is ___ of the three.", "form": "the best", "wrong": ["better", "the goodest", "the most good"], "vs": ["film-worst", "film-middle", "film-three-same"], "text": "лучший из трёх", "explain": "У good особая форма: better — лучше, the best — самый лучший."}
+  ],
   "exercises": [
     {"type":"choice","q":"This is ___ shoe shop in town.","options":["the smallest","the most smallest","smaller"],"answer":0,"explain":"Размер магазина сравниваем со всеми магазинами города, поэтому ставим the smallest.","ru":"Это самый маленький обувной магазин в городе."},
     {"type":"choice","q":"Which is ___ route on this map?","options":["the easyest","the easiest","the most easiest"],"answer":1,"explain":"В форме easiest конечная y после согласной заменяется на i.","ru":"Какой маршрут на этой карте самый лёгкий?"},

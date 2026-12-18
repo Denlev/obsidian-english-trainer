@@ -6,6 +6,12 @@
     "A few, a little — «немного, есть»: We have a few minutes.",
     "Few, little без a — «мало, почти нет»: There were few customers."
   ],
+  "pictures": [
+    {"word": "a few", "draw": "few-ok", "q": "There are ___ balls, so we can play.", "form": "a few", "wrong": ["few", "a little", "little"], "vs": ["few-no", "little-ok", "little-no"], "text": "немного, но хватает", "explain": "Мячей немного, но играть можно, поэтому a few."},
+    {"word": "few", "draw": "few-no", "q": "There are ___ balls, so we can’t play.", "form": "few", "wrong": ["a few", "a little", "little"], "vs": ["few-ok", "little-ok", "little-no"], "text": "мало, не хватает", "explain": "Мячей слишком мало, играть не выйдет, поэтому few без a."},
+    {"word": "a little", "draw": "little-ok", "q": "There is ___ water, so I can make tea.", "form": "a little", "wrong": ["little", "a few", "few"], "vs": ["little-no", "few-ok", "empty-glass"], "text": "немного, но хватает", "explain": "Воды немного, но на чай хватит. Воду не считают, поэтому a little."},
+    {"word": "little", "draw": "little-no", "q": "There is ___ water, so I can’t make tea.", "form": "little", "wrong": ["a little", "a few", "few"], "vs": ["little-ok", "few-no", "few-ok"], "text": "мало, не хватает", "explain": "Воды почти нет, на чай не хватит, поэтому little без a."}
+  ],
   "exercises": [
     {"type":"choice","q":"Add ___ water until the sauce is thinner.","options":["a few","a little","few"],"answer":1,"explain":"Воду не считают, поэтому «немного» — a little.","ru":"Добавь немного воды, чтобы соус стал жиже."},
     {"type":"choice","q":"Only ___ shops are open after ten.","options":["a little","little","a few"],"answer":2,"explain":"Магазины считаем по отдельности, а only a few означает, что после десяти открыто всего несколько.","ru":"После десяти открыто всего несколько магазинов."},

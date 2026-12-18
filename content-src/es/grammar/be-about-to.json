@@ -9,6 +9,10 @@
     "Usa am, is o are + about to + el verbo tal como aparece en el diccionario.",
     "Was o were about to … when … indica que algo estaba a punto de pasar cuando ocurrió otra cosa."
   ],
+  "pictures": {
+    "be about to": {"text": "a punto de pasar", "explain": "Faltan segundos para la acción: are about to."},
+    "was about to": {"text": "iba a hacerlo, pero algo pasó", "explain": "Estaba a punto de salir, pero no salió. Es pasado: was about to."}
+  },
   "exercises": [
     {
       "explain": "El teléfono está a punto de caerse. Pon fall después de about to.",

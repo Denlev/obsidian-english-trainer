@@ -10,6 +10,11 @@
     "En español puedes contar consejos, noticias o muebles. En inglés, advice, news y furniture se tratan como un conjunto, igual que information y luggage.",
     "Para indicar cuánto hay, cuenta unidades, recipientes o porciones: a piece of advice, two bottles of water."
   ],
+  "pictures": {
+    "balls": {"text": "se pueden contar: uno, dos, tres", "explain": "Las pelotas se pueden contar y hay tres. Por eso balls, con -s."},
+    "water": {"text": "no se puede contar", "explain": "El agua no se cuenta «una, dos». Por eso water, sin -s y sin a."},
+    "glasses of water": {"text": "contamos porciones, no agua", "explain": "Contamos los vasos: glasses lleva -s y water no cambia."}
+  },
   "exercises": [
     {
       "explain": "Information se usa en conjunto, así que escribe some information, sin a ni terminación de plural.",

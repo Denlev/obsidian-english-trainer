@@ -6,6 +6,10 @@
     "None — вместо предмета: How many? — None. None of them — никто из них.",
     "Одно отрицание на фразу: I have no cash или I don’t have any cash."
   ],
+  "pictures": [
+    {"word": "no", "draw": "box-empty", "q": "There are ___ balls in the box.", "form": "no", "wrong": ["none", "any", "not"], "vs": ["box-one", "box-some", "box-full"], "text": "no + предмет: мячей нет", "explain": "Дальше стоит сам предмет, balls, поэтому no."},
+    {"word": "none", "draw": "balls-outside", "q": "___ of the balls are in the box.", "form": "None", "wrong": ["No", "Any", "Not"], "vs": ["box-some", "box-full", "box-one"], "text": "ни один из них", "explain": "Все мячи снаружи. Перед of the balls нужно none, а не no."}
+  ],
   "exercises": [
     {"type":"choice","q":"There were ___ free tables near the window.","options":["none","no","none of"],"answer":1,"explain":"Перед существительным free tables без уточняющего слова ставим no.","ru":"У окна не было свободных столиков."},
     {"type":"choice","q":"How many of the lights still work? ___ of them.","options":["No","Not","None"],"answer":2,"explain":"После пропуска стоит of them, поэтому ответ «ни одна из них» начинается с none.","ru":"Сколько ламп ещё работает? Ни одной."},

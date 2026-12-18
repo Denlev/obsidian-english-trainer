@@ -9,6 +9,10 @@
     "Not as … as indica um grau menor: This bag isn’t as heavy as that one.",
     "Para comparar quantidades, use as many com o que dá para contar (chairs) e as much com o que você mede de outro jeito (water)."
   ],
+  "pictures": {
+    "as big as": {"text": "tão grande quanto A", "explain": "As bolas são iguais: a palavra normal entre dois as."},
+    "not as big as": {"text": "não tão grande quanto A", "explain": "A bola B é menor: not as big as."}
+  },
   "exercises":[
     {"explain":"As soft as indica que as duas camas são igualmente macias.","translation":"Esta cama é tão macia quanto a lá de casa."},
     {"explain":"Para comparar a velocidade dos fornos, use quickly na forma simples entre os dois as.","translation":"Nosso forno antigo demorava mais para esquentar do que este."},

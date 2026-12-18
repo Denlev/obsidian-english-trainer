@@ -9,6 +9,10 @@
     "None substitui o que você já mencionou: How many? — None. None of them quer dizer “nenhum deles”.",
     "No inglês padrão, você pode dizer I have no cash ou I don’t have any cash."
   ],
+  "pictures": {
+    "no": {"text": "no + objeto: não há bolas", "explain": "Depois vem o objeto, balls. Use no."},
+    "none": {"text": "nenhuma delas", "explain": "Todas as bolas estão fora. Antes de of the balls vai none, e não no."}
+  },
   "exercises": [
     {
       "explain": "Coloque no antes de free tables para dizer que não havia mesas livres.",

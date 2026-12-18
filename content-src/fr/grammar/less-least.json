@@ -9,6 +9,10 @@
     "The least veut dire « le moins » dans un groupe : the least expensive room.",
     "Après less et least, garde la forme de base : less safe plutôt que less safer."
   ],
+  "pictures": {
+    "less expensive": {"text": "moins cher que A", "explain": "On compare deux billets et B coûte moins : less. Le mot ne change pas."},
+    "the least expensive": {"text": "le moins cher des trois", "explain": "On choisit parmi trois et C coûte le moins : the least."}
+  },
   "exercises": [
     {
       "explain": "Tu compares la fréquentation de deux parcs : less crowded than.",

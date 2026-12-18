@@ -9,6 +9,10 @@
     "The least heißt „am wenigsten“, wie in the least expensive room.",
     "Nach less und least bleibt das nächste Wort in der Grundform, wie in less safe."
   ],
+  "pictures": {
+    "less expensive": {"text": "weniger teuer als A", "explain": "Wir vergleichen zwei Tickets, und B kostet weniger: less. Das Wort selbst bleibt gleich."},
+    "the least expensive": {"text": "das am wenigsten teure von dreien", "explain": "Wir wählen aus dreien, und C kostet am wenigsten: the least."}
+  },
   "exercises": [
     {
       "explain": "Vor than steht less crowded. Damit sagst du, dass in diesem Park weniger los ist.",

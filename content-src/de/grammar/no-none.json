@@ -9,6 +9,10 @@
     "None kann allein stehen: How many? — None. None of them heißt „keiner von ihnen“.",
     "Einmal verneinen reicht: I have no cash oder I don’t have any cash."
   ],
+  "pictures": {
+    "no": {"text": "no + Sache: keine Bälle", "explain": "Danach steht die Sache selbst, balls. Deshalb no."},
+    "none": {"text": "keiner von ihnen", "explain": "Alle Bälle liegen draußen. Vor of the balls steht none, nicht no."}
+  },
   "exercises": [
     {
       "explain": "Die freien Tische werden direkt genannt. Deshalb steht no vor free tables.",

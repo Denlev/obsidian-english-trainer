@@ -9,6 +9,12 @@
     "Depois dessas palavras, use o verbo na forma do dicionário, sem to e sem -s: He must be home.",
     "Para supor o que está acontecendo agora, use uma forma como might be driving. Para descartar uma ideia, use can’t."
   ],
+  "pictures": {
+    "must": {"text": "quase certeza", "explain": "A luz está acesa, um sinal forte. Temos quase certeza: must."},
+    "might": {"text": "talvez, meio a meio", "explain": "Não há pistas: pode ser que sim ou que não. Use might."},
+    "can’t": {"text": "impossível", "explain": "A casa está escura e vazia. Temos certeza de que não estão: can’t."},
+    "are": {"text": "um fato, não um palpite", "explain": "Nós os vemos, não é preciso adivinhar: simplesmente are."}
+  },
   "exercises": [
     {
       "explain": "As luzes e a voz indicam que a Lea deve estar em casa. Use must be.",

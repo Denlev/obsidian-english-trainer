@@ -10,6 +10,11 @@
     "Em inglês, advice, information, news, furniture e luggage se referem a algo como um todo. O s de news já faz parte da palavra.",
     "Para indicar quantidade, conte unidades ou porções: a piece of advice, two bottles of water."
   ],
+  "pictures": {
+    "balls": {"text": "dá para contar: um, dois, três", "explain": "As bolas podem ser contadas e são três. Por isso balls, com -s."},
+    "water": {"text": "não dá para contar", "explain": "Não se conta a água “uma, duas”. Por isso water, sem -s e sem a."},
+    "glasses of water": {"text": "contamos as porções, não a água", "explain": "Contamos os copos: glasses leva -s e water não muda."}
+  },
   "exercises":[
     {"explain":"Information indica a informação como um todo. Para pedir informações sobre o ônibus, use some information.","translation":"Você pode me dar algumas informações sobre o ônibus noturno?"},
     {"explain":"Mesmo que haja várias malas no porta-malas, luggage combina com is.","translation":"Toda a bagagem está no porta-malas."},

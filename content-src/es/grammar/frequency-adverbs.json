@@ -9,6 +9,14 @@
     "Pon la palabra antes del verbo en I often cook y después de am, is o are en I am often tired.",
     "Never ya expresa la negación. En I never drive basta con never."
   ],
+  "pictures": {
+    "always": {"text": "siempre, todos los días", "explain": "Están marcados los siete días: always."},
+    "usually": {"text": "normalmente, casi todos los días", "explain": "Están marcados casi todos los días, menos uno: usually."},
+    "often": {"text": "a menudo", "explain": "Está marcada más de la mitad de los días, pero no todos: often."},
+    "sometimes": {"text": "a veces sí, a veces no", "explain": "Unos días sí y otros no: sometimes."},
+    "rarely": {"text": "rara vez", "explain": "Solo está marcado un día de siete: rarely."},
+    "never": {"text": "nunca", "explain": "No está marcado ningún día: never."}
+  },
   "exercises": [
     {
       "explain": "El té siempre va sin azúcar, así que encaja never.",

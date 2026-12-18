@@ -10,6 +10,11 @@
     "Advice, information, news, furniture et luggage s’emploient au singulier, même si leurs équivalents français peuvent se mettre au pluriel.",
     "Précise l’unité, le contenant ou la portion : a piece of advice, two bottles of water."
   ],
+  "pictures": {
+    "balls": {"text": "on peut compter : un, deux, trois", "explain": "On peut compter les ballons et il y en a trois. Donc balls, avec -s."},
+    "water": {"text": "on ne peut pas compter", "explain": "On ne compte pas l’eau « une, deux ». Donc water, sans -s et sans a."},
+    "glasses of water": {"text": "on compte les verres, pas l’eau", "explain": "On compte les verres : glasses prend un -s et water ne change pas."}
+  },
   "exercises": [
     {
       "explain": "Information s’emploie ici sans a et sans pluriel. Utilise some information.",

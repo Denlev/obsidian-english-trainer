@@ -9,6 +9,10 @@
     "Para un momento futuro, usa presente después de by the time. Para algo que ya habrá ocurrido, usa will have + tercera forma.",
     "Con una hora o un día, usa solo by: by noon, by Friday."
   ],
+  "pictures": {
+    "had closed": {"text": "para entonces ya había pasado", "explain": "Primero cerró la tienda (1) y luego llegamos (2). Lo anterior va con had closed."},
+    "will have cooked": {"text": "para entonces ya estará hecho", "explain": "Primero estará la cena (1) y luego llegarás tú (2). Es futuro: will have cooked."}
+  },
   "exercises": [
     {
       "explain": "Aunque el mensajero llegue mañana, después de by the time va arrives. Will va con la acción de preparar el pedido.",

@@ -11,7 +11,7 @@ import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { ExerciseCard, exerciseLabel } from "./exercise.ts";
-import { hasTimelines } from "../grammar-pictures.ts";
+import { hasContrast } from "../grammar-pictures.ts";
 import { pictureGrid } from "./picture.ts";
 import { exercisePictures, grammarKeyPoints } from "./grammar-key-points.ts";
 import { rowDetails } from "./word-details.ts";
@@ -525,7 +525,7 @@ export class TrainView extends View {
         h("h2", { cls: "ew-title", text: it.topic.title }),
         it.topic.titleEn && it.topic.titleEn !== it.topic.title ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: it.topic.titleEn, attr: { lang: "en" } }) : null,
         revealed ? grammarKeyPoints(it.topic, i18n.language) : h("p", { cls: "ew-muted", text: i18n.t("recallRulePrompt") }),
-        revealed && hasTimelines(it.topic) ? pictureGrid(it.topic.pictures ?? []) : null,
+        revealed && hasContrast(it.topic) ? pictureGrid(it.topic.pictures ?? []) : null,
       ]),
       h("footer", { cls: "ew-actions" }, [
         h("span", { cls: "ew-spacer" }),

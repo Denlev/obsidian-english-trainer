@@ -7,6 +7,11 @@
     "The — «тот самый»: уже говорили, понятно из ситуации, уточнили или единственный.",
     "С my, your, this, that артикль не ставим."
   ],
+  "pictures": [
+    {"word": "a", "draw": "any-one", "q": "Take ___ ball. They are all the same.", "form": "a", "wrong": ["the", "an", "two"], "vs": ["only-one", "first-then", "everything"], "text": "любой, какой-то один", "explain": "Мячи одинаковые, годится любой из них, поэтому a."},
+    {"word": "the", "draw": "only-one", "q": "Take ___ ball. There is only one here.", "form": "the", "wrong": ["a", "an", "two"], "vs": ["any-one", "first-then", "everything"], "text": "тот самый, единственный здесь", "explain": "Мяч здесь один, и ясно, о каком речь, поэтому the."},
+    {"word": "a, then the", "draw": "first-then", "q": "I have a ball. ___ ball is new.", "form": "The", "wrong": ["A", "An", "Two"], "vs": ["any-one", "only-one", "everything"], "text": "сначала a, потом the", "explain": "О мяче уже сказали, второй раз это тот самый мяч, поэтому the."}
+  ],
   "exercises": [
     {"type":"choice","q":"Jo is training to be ___ engineer.","options":["a","the","an"],"answer":2,"explain":"Здесь engineer называет профессию и начинается с гласного звука, поэтому нужен an.","ru":"Джо учится на инженера."},
     {"type":"choice","q":"Any clean plate will do. Just grab ___ plate from the shelf.","options":["a","the","an"],"answer":0,"explain":"Подойдёт любая чистая тарелка, а первый звук в plate согласный, поэтому ставим a.","ru":"Подойдёт любая чистая тарелка. Просто возьми с полки одну тарелку."},

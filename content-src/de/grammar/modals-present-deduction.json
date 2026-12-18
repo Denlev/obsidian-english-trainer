@@ -9,6 +9,12 @@
     "Nach diesen Wörtern steht die Grundform ohne to und ohne -s: He must be home.",
     "Für etwas, das vielleicht gerade passiert, passt might be driving. Mit can’t schließt du eine Möglichkeit aus."
   ],
+  "pictures": {
+    "must": {"text": "fast sicher", "explain": "Das Licht brennt, ein starker Hinweis. Wir sind fast sicher: must."},
+    "might": {"text": "vielleicht, fünfzig zu fünfzig", "explain": "Es gibt keinen Hinweis, beides ist möglich: might."},
+    "can’t": {"text": "unmöglich", "explain": "Das Haus ist dunkel und leer. Wir sind sicher, dass sie nicht da sind: can’t."},
+    "are": {"text": "Tatsache, keine Vermutung", "explain": "Wir sehen sie und müssen nicht raten: einfach are."}
+  },
   "exercises": [
     {
       "explain": "Du siehst das Licht und hörst Lea. Mit must be drückst du aus, dass du dir deshalb ziemlich sicher bist.",

@@ -9,6 +9,12 @@
     "A few et a little soulignent qu’il y en a un peu : We have a few minutes.",
     "Few et little sans a insistent sur la faible quantité : There were few customers."
   ],
+  "pictures": {
+    "a few": {"text": "quelques-uns, et ça suffit", "explain": "Il y a quelques ballons et on peut jouer. On met a few."},
+    "few": {"text": "trop peu, ça ne suffit pas", "explain": "Il y a trop peu de ballons et on ne peut pas jouer. On met few, sans a."},
+    "a little": {"text": "un peu, et ça suffit", "explain": "Il y a un peu d’eau, assez pour le thé. L’eau ne se compte pas : a little."},
+    "little": {"text": "trop peu, ça ne suffit pas", "explain": "Il n’y a presque pas d’eau, pas assez pour le thé. On met little, sans a."}
+  },
   "exercises": [
     {
       "explain": "Water désigne une quantité d’eau. Pour en ajouter un peu, utilise a little.",

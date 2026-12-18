@@ -9,6 +9,11 @@
     "Wenn etwas fehlt oder du offen fragst, ob es da ist, passt any, wie in We don’t have any. und Do we have any?",
     "In Angeboten und Bitten wie Would you like some tea? steht meist some."
   ],
+  "pictures": {
+    "some": {"text": "einige sind da", "explain": "In der Kiste sind Bälle, und der Satz ist eine Aussage. Deshalb some."},
+    "not any": {"text": "kein einziger", "explain": "Die Kiste ist leer, und im Satz steht not. Deshalb any."},
+    "any?": {"text": "sind welche da?", "explain": "Wir wissen nicht, was in der Kiste ist, und fragen. Deshalb any."}
+  },
   "exercises": [
     {
       "explain": "Du sagst, dass du ein paar Birnen gekauft hast. Vor pears passt deshalb some.",

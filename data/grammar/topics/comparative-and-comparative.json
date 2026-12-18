@@ -6,6 +6,11 @@
     "Длинное слово — повторяем только more: more and more interesting.",
     "Чаще с get, grow, become; than не нужно."
   ],
+  "pictures": [
+    {"word": "bigger and bigger", "draw": "growing", "q": "The ball is getting ___.", "form": "bigger and bigger", "wrong": ["big and big", "more and more big", "biggest and biggest"], "vs": ["shrinking", "steady", "price-rising"], "text": "всё больше и больше", "explain": "Мяч постепенно растёт. Короткое слово повторяем с -er: bigger and bigger."},
+    {"word": "smaller and smaller", "draw": "shrinking", "q": "The ball is getting ___.", "form": "smaller and smaller", "wrong": ["small and small", "more and more small", "smallest and smallest"], "vs": ["growing", "steady", "price-rising"], "text": "всё меньше и меньше", "explain": "Мяч постепенно уменьшается. Короткое слово повторяем с -er."},
+    {"word": "more and more", "draw": "price-rising", "q": "Tickets are getting ___.", "form": "more and more expensive", "wrong": ["expensiver and expensiver", "more expensive and expensive", "most and most expensive"], "vs": ["growing", "shrinking", "steady"], "text": "всё дороже и дороже", "explain": "Цена растёт шаг за шагом. У длинного слова повторяем more, а не само слово."}
+  ],
   "exercises": [
     {"type":"choice","q":"As winter comes, the days get ___.","options":["shorter and shorter","more and more shorter","shorter and short"],"answer":0,"explain":"Сокращение дня передаём повтором сравнительной формы shorter.","ru":"С приближением зимы дни становятся всё короче."},
     {"type":"choice","q":"The class is getting ___ as we start to use real examples.","options":["more and more interesting","interestinger and interestinger","more and interesting"],"answer":0,"explain":"Растущий интерес к занятиям передаём через more and more перед interesting.","ru":"Занятия становятся всё интереснее, когда мы начинаем разбирать реальные примеры."},

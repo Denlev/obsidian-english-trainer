@@ -9,6 +9,11 @@
     "Bei einer Steigerung mit more wiederholst du nur more: more and more interesting.",
     "Diese Form passt gut zu get, grow und become. Für die Veränderung brauchst du kein than."
   ],
+  "pictures": {
+    "bigger and bigger": {"text": "immer größer", "explain": "Der Ball wächst nach und nach. Das kurze Wort wird mit -er wiederholt: bigger and bigger."},
+    "smaller and smaller": {"text": "immer kleiner", "explain": "Der Ball schrumpft nach und nach. Das kurze Wort wird mit -er wiederholt."},
+    "more and more": {"text": "immer teurer", "explain": "Der Preis steigt Schritt für Schritt. Bei langen Wörtern wird more wiederholt, nicht das Wort."}
+  },
   "exercises": [
     {
       "explain": "Dass die Tage immer kürzer werden, drückst du mit shorter and shorter aus.",

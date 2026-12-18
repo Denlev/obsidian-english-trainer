@@ -9,6 +9,10 @@
     "Use am, is ou are + about to + verbo na forma do dicionário.",
     "Was ou were about to … when … conta o que estava prestes a acontecer quando outra coisa aconteceu."
   ],
+  "pictures": {
+    "be about to": {"text": "prestes a acontecer", "explain": "Faltam segundos para a ação: are about to."},
+    "was about to": {"text": "quase fez, mas algo impediu", "explain": "A pessoa já ia sair, mas não saiu. É passado: was about to."}
+  },
   "exercises": [
     {
       "explain": "O celular está prestes a cair. Depois de about to, use fall.",

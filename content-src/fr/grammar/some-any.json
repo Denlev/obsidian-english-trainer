@@ -9,6 +9,11 @@
     "Pour dire qu’il n’y en a pas ou demander s’il y en a, mets généralement any. We don’t have any. Do we have any?",
     "Quand tu proposes ou demandes quelque chose, pense à some. Would you like some tea?"
   ],
+  "pictures": {
+    "some": {"text": "il y en a quelques-uns", "explain": "Il y a des ballons dans la boîte et la phrase est affirmative. On met some."},
+    "not any": {"text": "il n’y en a aucun", "explain": "La boîte est vide et la phrase contient not. On met any."},
+    "any?": {"text": "y en a-t-il ?", "explain": "On ne sait pas ce qu’il y a dans la boîte et on pose la question. On met any."}
+  },
   "exercises": [
     {
       "explain": "Tu dis que tu as acheté des poires sans préciser combien. Mets some devant pears.",

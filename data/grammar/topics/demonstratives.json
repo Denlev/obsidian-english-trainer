@@ -6,6 +6,12 @@
     "This и that — с is, these и those — с are.",
     "Рядом с this, that, these, those не ставим a и the: that house."
   ],
+  "pictures": [
+    {"word": "this", "draw": "near-one", "q": "___ ball is mine.", "form": "This", "wrong": ["That", "These", "Those"], "vs": ["far-one", "near-many", "far-many"], "text": "один, рядом", "explain": "Мяч один, и до него можно дотянуться, поэтому this."},
+    {"word": "that", "draw": "far-one", "q": "___ ball is mine.", "form": "That", "wrong": ["This", "These", "Those"], "vs": ["near-one", "near-many", "far-many"], "text": "один, далеко", "explain": "Мяч один, и он далеко, поэтому that."},
+    {"word": "these", "draw": "near-many", "q": "___ balls are mine.", "form": "These", "wrong": ["This", "That", "Those"], "vs": ["near-one", "far-one", "far-many"], "text": "несколько, рядом", "explain": "Мячей несколько, и они рядом, поэтому these."},
+    {"word": "those", "draw": "far-many", "q": "___ balls are mine.", "form": "Those", "wrong": ["This", "That", "These"], "vs": ["near-one", "far-one", "near-many"], "text": "несколько, далеко", "explain": "Мячей несколько, и они далеко, поэтому those."}
+  ],
   "exercises": [
     {"type":"choice","q":"___ socks here in my hand are still wet.","options":["This","These","That"],"answer":1,"explain":"Носки находятся рядом с говорящим и стоят во множественном числе, поэтому подходит these.","ru":"Вот эти носки у меня в руке ещё мокрые."},
     {"type":"choice","q":"Can you read ___ sign way up there on the roof?","options":["those","these","that"],"answer":2,"explain":"Говорящий показывает на одну далёкую вывеску, поэтому перед sign ставим that.","ru":"Можешь прочитать вон ту вывеску высоко на крыше?"},

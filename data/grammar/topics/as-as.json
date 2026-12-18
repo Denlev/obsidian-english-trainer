@@ -6,6 +6,10 @@
     "Not as … as = «не такой, слабее»: This bag isn’t as heavy as that one.",
     "Количество: as many — что считаем (chairs), as much — что не считаем (water)."
   ],
+  "pictures": [
+    {"word": "as big as", "draw": "same", "q": "Ball B is ___ ball A.", "form": "as big as", "wrong": ["so big as", "as big than", "bigger as"], "vs": ["bigger", "smaller", "much-bigger"], "text": "такой же, как A", "explain": "Мячи одинаковые, поэтому обычное слово между двумя as."},
+    {"word": "not as big as", "draw": "smaller", "q": "Ball B is ___ ball A.", "form": "not as big as", "wrong": ["not big as", "not as big than", "not bigger as"], "vs": ["same", "bigger", "a-bit-bigger"], "text": "не такой большой, как A", "explain": "Мяч B меньше, поэтому not as big as."}
+  ],
   "exercises": [
     {"type":"choice","q":"This bed is ___ the one at home.","options":["as soft as","as softer as","as soft than"],"answer":0,"explain":"Одинаковую мягкость кроватей описываем с as soft as.","ru":"Эта кровать такая же мягкая, как дома."},
     {"type":"choice","q":"Our old oven didn’t heat up as ___ as this one.","options":["quicker","quickest","quickly"],"answer":2,"explain":"Скорость нагрева сравниваем с наречием quickly в обычной форме.","ru":"Наша старая духовка нагревалась медленнее, чем эта."},

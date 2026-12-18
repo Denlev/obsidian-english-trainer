@@ -9,6 +9,12 @@
     "Après ces mots, garde la forme de base, sans to ni -s, comme dans He must be home.",
     "Pour une action en cours, utilise be et -ing, comme dans might be driving. Pour dire que quelque chose te paraît impossible, pense à can’t."
   ],
+  "pictures": {
+    "must": {"text": "presque certain", "explain": "La lumière est allumée, c’est un indice fort. On est presque sûr : must."},
+    "might": {"text": "peut-être, une chance sur deux", "explain": "Aucun indice : peut-être que oui, peut-être que non. On met might."},
+    "can’t": {"text": "impossible", "explain": "La maison est sombre et vide. On est sûr qu’ils n’y sont pas : can’t."},
+    "are": {"text": "un fait, pas une supposition", "explain": "On les voit, inutile de deviner : simplement are."}
+  },
   "exercises": [
     {
       "explain": "Les lumières allumées et la voix de Léa te font conclure qu’elle est chez elle. Écris must be.",

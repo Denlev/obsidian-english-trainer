@@ -9,6 +9,12 @@
     "Must have drückt einen starken Schluss aus, might have eine Möglichkeit und can’t have etwas, das du ausschließt.",
     "Have bleibt in dieser Kette immer have, wie in She must have left."
   ],
+  "pictures": {
+    "must have": {"text": "ziemlich sicher passiert", "explain": "Pfützen sind ein starker Hinweis auf das, was vorher war: must have."},
+    "might have": {"text": "vielleicht ja, vielleicht nein", "explain": "Die Vorhänge sind zu, wir wissen es nicht: might have."},
+    "can’t have": {"text": "kann nicht passiert sein", "explain": "Der Boden ist trocken, es hat sicher nicht geregnet: can’t have."},
+    "is raining": {"text": "Tatsache: Wir sehen es", "explain": "Es regnet gerade, und wir sehen es. Das ist eine Tatsache, keine Vermutung."}
+  },
   "exercises": [
     {
       "explain": "Der Kuchen ist weg. Mit must have eaten drückst du aus, dass ihn die Kinder wohl aufgegessen haben.",

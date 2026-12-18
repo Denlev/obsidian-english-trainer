@@ -7,6 +7,10 @@
     "Was или were going to — что собирались, часто «но не вышло».",
     "После would и going to — словарный глагол без to и без -ing."
   ],
+  "pictures": [
+    {"word": "would", "draw": "future-from-past", "q": "She said she ___ me.", "form": "would help", "wrong": ["will help", "helps", "has helped"], "vs": ["future", "before", "past"], "text": "обещание из прошлого", "explain": "Она говорила в прошлом о том, что будет потом. Will превращается в would."},
+    {"word": "was going to", "draw": "plan-failed", "q": "I ___ call you, but I forgot.", "form": "was going to", "wrong": ["am going to", "will", "have"], "vs": ["intention", "series", "past"], "text": "собирался, но не вышло", "explain": "План был в прошлом, но не сбылся, поэтому was going to."}
+  ],
   "exercises": [
     {"type":"choice","q":"I thought the parcel would ___ before the weekend.","options":["arrived","to arrive","arrive"],"answer":2,"explain":"Доставка была ещё впереди в момент ожидания, поэтому после would ставим arrive.","ru":"Я думал, что посылка придёт до выходных."},
     {"type":"choice","q":"We ___ going to camp by the lake until we saw the flood warnings.","options":["were","was","did"],"answer":0,"explain":"Прежний план разбить лагерь передаём через were going to с we.","ru":"Мы собирались разбить лагерь у озера, пока не увидели предупреждения о наводнении."},

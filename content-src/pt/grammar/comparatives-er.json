@@ -10,6 +10,11 @@
     "Veja como a escrita muda: wide → wider, big → bigger, easy → easier.",
     "Good vira better e bad vira worse. Com -er, dispense o more."
   ],
+  "pictures": {
+    "bigger": {"text": "maior que A", "explain": "Comparamos duas bolas. Big é uma palavra curta: bigger."},
+    "smaller": {"text": "menor que A", "explain": "Comparamos duas bolas. Small é uma palavra curta: smaller."},
+    "taller": {"text": "mais alta que A", "explain": "Comparamos a altura de duas caixas. Tall é uma palavra curta: taller."}
+  },
   "exercises": [
     {
       "explain": "Para comparar o comprimento das cordas, use longer, com -er, antes de than.",

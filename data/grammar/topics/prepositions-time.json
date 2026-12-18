@@ -6,6 +6,14 @@
     "Утро — не точка, а несколько часов, поэтому in the morning. Исключение — at night.",
     "С названным днём — on: on Monday morning. Перед next, last, this, every предлог не ставим."
   ],
+  "pictures": [
+    {"word": "at seven", "draw": "clock", "q": "The film starts ___ seven.", "form": "at", "wrong": ["on", "in", "to"], "vs": ["day", "month", "morning"], "text": "момент на часах", "explain": "Семь часов — одна точка на часах, поэтому at."},
+    {"word": "on Friday", "draw": "day", "q": "We met ___ Friday.", "form": "on", "wrong": ["in", "at", "to"], "vs": ["clock", "month", "night"], "text": "день или дата", "explain": "Пятница — это целый день, поэтому on."},
+    {"word": "in May", "draw": "month", "q": "We met ___ May.", "form": "in", "wrong": ["on", "at", "to"], "vs": ["clock", "day", "night"], "text": "месяц, сезон, год", "explain": "Май — длинный отрезок, внутри него много дней, поэтому in."},
+    {"word": "in the morning", "draw": "morning", "q": "I drink coffee ___ the morning.", "form": "in", "wrong": ["on", "at", "to"], "vs": ["clock", "day", "night"], "text": "часть дня", "explain": "Утро длится несколько часов, это не точка, поэтому in."},
+    {"word": "at night", "draw": "night", "q": "The town is quiet ___ night.", "form": "at", "wrong": ["in", "on", "to"], "vs": ["morning", "day", "month"], "text": "исключение: ночь", "explain": "Ночь — исключение среди частей дня: at night. Это нужно просто запомнить."},
+    {"word": "in, on, at", "draw": "in-on-at", "text": "чем точнее время, тем меньше круг"}
+  ],
   "exercises": [
     {"type":"choice","q":"The last bus leaves ___ 11:45.","options":["in","at","on"],"answer":1,"explain":"11:45 — точное время отправления на часах, поэтому ставим at.","ru":"Последний автобус отправляется в 11:45."},
     {"type":"choice","q":"My birthday is ___ 16 March.","options":["at","in","on"],"answer":2,"explain":"16 March обозначает полную дату, поэтому перед ней нужен on.","ru":"Мой день рождения 16 марта."},

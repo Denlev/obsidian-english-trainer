@@ -9,6 +9,12 @@
     "Pour dire « c’est » ou « ce sont », mets is avec this et that, et are avec these et those.",
     "Ne mets ni a ni the avec this, that, these ou those : that house."
   ],
+  "pictures": {
+    "this": {"text": "un seul, tout près", "explain": "Il y a un seul ballon et il est tout près. On met this."},
+    "that": {"text": "un seul, loin", "explain": "Il y a un seul ballon et il est loin. On met that."},
+    "these": {"text": "plusieurs, tout près", "explain": "Il y a plusieurs ballons et ils sont tout près. On met these."},
+    "those": {"text": "plusieurs, loin", "explain": "Il y a plusieurs ballons et ils sont loin. On met those."}
+  },
   "exercises": [
     {
       "explain": "Les chaussettes sont tout près, dans la main de la personne qui parle. Comme il y en a plusieurs, mets these.",

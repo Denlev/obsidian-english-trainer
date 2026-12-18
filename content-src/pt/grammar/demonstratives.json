@@ -9,6 +9,12 @@
     "This e that combinam com is. These e those combinam com are.",
     "Não use a nem the junto de this, that, these ou those para falar da mesma coisa: that house."
   ],
+  "pictures": {
+    "this": {"text": "um só, perto", "explain": "Há uma só bola e ela está perto. Use this."},
+    "that": {"text": "um só, longe", "explain": "Há uma só bola e ela está longe. Use that."},
+    "these": {"text": "vários, perto", "explain": "Há várias bolas e elas estão perto. Use these."},
+    "those": {"text": "vários, longe", "explain": "Há várias bolas e elas estão longe. Use those."}
+  },
   "exercises": [
     {
       "explain": "As meias estão na mão de quem fala e são mais de uma. Use these.",

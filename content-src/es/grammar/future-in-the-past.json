@@ -10,6 +10,10 @@
     "Was o were going to cuenta lo que alguien pensaba hacer, aunque el plan haya cambiado.",
     "Después de would y de going to, usa el verbo tal como aparece en el diccionario: would leave, was going to leave."
   ],
+  "pictures": {
+    "would": {"text": "una promesa desde el pasado", "explain": "Habló en el pasado de algo posterior. Will se convierte en would."},
+    "was going to": {"text": "iba a hacerlo, pero no pasó", "explain": "El plan era del pasado y no se cumplió: was going to."}
+  },
   "exercises": [
     {
       "explain": "Esperabas que el paquete llegara más adelante. Pon arrive directamente después de would.",

@@ -10,6 +10,11 @@
     "The sert quand on sait de quoi on parle, grâce à ce qui a été dit, à la situation ou à une précision.",
     "Quand my, your, this ou that est déjà devant le nom, l’article est inutile."
   ],
+  "pictures": {
+    "a": {"text": "n’importe lequel", "explain": "Les ballons sont identiques, n’importe lequel convient. On met a."},
+    "the": {"text": "celui-là, le seul ici", "explain": "Il n’y a qu’un ballon ici et on sait duquel on parle. On met the."},
+    "a, then the": {"text": "d’abord a, ensuite the", "explain": "On a déjà parlé du ballon. La deuxième fois, c’est ce même ballon : the."}
+  },
   "exercises": [
     {
       "explain": "Engineer désigne un métier et commence par un son voyelle. Il faut an.",

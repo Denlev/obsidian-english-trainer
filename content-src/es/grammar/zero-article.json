@@ -9,6 +9,10 @@
     "Para hablar en general de cosas que puedes contar, usa el plural: Books can be expensive.",
     "Usa the cuando sepas de cuáles o de qué cantidad concreta hablas: the milk in this jug."
   ],
+  "pictures": {
+    "balls": {"text": "todas en general", "explain": "Hablamos de las pelotas en general, no de unas concretas. No lleva artículo."},
+    "the balls": {"text": "justo estas", "explain": "Está claro qué pelotas son: las de esta caja. Usa the."}
+  },
   "exercises": [
     {
       "explain": "Plants va en plural y sin artículo porque la frase se aplica a las plantas en general.",

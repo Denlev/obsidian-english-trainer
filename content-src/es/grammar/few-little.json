@@ -9,6 +9,12 @@
     "A few y a little destacan que algo hay: We have a few minutes.",
     "Few y little sin a destacan que hay poco: There were few customers."
   ],
+  "pictures": {
+    "a few": {"text": "pocas, pero bastan", "explain": "Hay pocas pelotas, pero alcanzan para jugar. Usa a few."},
+    "few": {"text": "muy pocas, no bastan", "explain": "Hay muy pocas pelotas y no se puede jugar. Usa few, sin a."},
+    "a little": {"text": "un poco, pero basta", "explain": "Hay un poco de agua y alcanza para el té. El agua no se cuenta: a little."},
+    "little": {"text": "muy poca, no basta", "explain": "Casi no hay agua y no alcanza para el té. Usa little, sin a."}
+  },
   "exercises": [
     {
       "explain": "El agua se mide por cantidad. Para decir «un poco de agua», usa a little.",
