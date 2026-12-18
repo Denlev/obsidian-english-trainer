@@ -4324,3 +4324,56 @@ button.ew-term:focus-visible {
   top: 12px;
   right: 14px;
 }
+
+/* Grammar: rules that are easy to mix up, side by side. */
+.ew-root ul.ew-contrast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 8px;
+  margin: 10px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+.ew-root .ew-contrast li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius-s);
+  background: var(--background-primary);
+  line-height: 1.35;
+}
+.ew-root .ew-contrast li.is-current {
+  border-color: var(--ew-accent);
+}
+.ew-root .ew-contrast li .ew-contrast-link {
+  height: auto;
+  min-height: 0;
+  padding: 2px 0;
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: var(--ew-accent);
+  font-weight: 600;
+  text-align: left;
+  white-space: normal;
+}
+.ew-contrast-example strong {
+  color: var(--ew-accent);
+}
+.ew-contrast-card {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ew-contrast-card > div {
+  flex: 1 1 200px;
+}
+.ew-contrast-card p {
+  margin: 4px 0 0;
+}

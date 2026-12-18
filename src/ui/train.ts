@@ -11,6 +11,7 @@ import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
 import { ExerciseCard, exerciseLabel } from "./exercise.ts";
+import { CONTRASTS, contrastTopic, pickContrasts, studiedContrasts, type Contrast } from "../contrasts.ts";
 import { hasContrast } from "../grammar-pictures.ts";
 import { pictureGrid } from "./picture.ts";
 import { exercisePictures, grammarKeyPoints } from "./grammar-key-points.ts";
@@ -115,6 +116,8 @@ export class TrainView extends View {
   private daily: boolean;
   /** Words picked in the word table; training them starts at once. */
   private picked: Set<string> | null;
+  /** Similar topics to start with: an id from CONTRASTS, or "all". */
+  private contrast: string | undefined;
   /** Steps of today's lesson (2 or 3), for the "шаг 1 из N" label. */
   private steps = 2;
 
@@ -122,6 +125,7 @@ export class TrainView extends View {
     super("ew-train");
     this.ctx = ctx;
     this.daily = !!intent.daily;
+    this.contrast = intent.contrast;
     this.picked = intent.words ? new Set(intent.words) : null;
     for (const pack of ctx.packs) for (const w of pack.words) {
       const key = normalizeWord(w.word);
@@ -158,6 +162,12 @@ export class TrainView extends View {
     const rows = await this.ctx.readTrainRows();
     if (!this.root.isConnected) return;
     this.rows = rows.filter((row) => canTrainRow(row, this.canListen()));
+    if (this.contrast) {
+      const { contrast } = this;
+      this.contrast = undefined;
+      const chosen = contrast === "all" ? studiedContrasts(this.ctx.data.grammar) : CONTRASTS.filter(({ id }) => id === contrast);
+      if (chosen.length) return this.startContrasts(chosen);
+    }
     const { due, fresh } = this.plan();
     const topics = this.grammarDue();
     if (this.picked) {
@@ -234,6 +244,7 @@ export class TrainView extends View {
           ]),
           studied.length ? h("p", { cls: "ew-hint", text: this.ctx.i18n.t("extraPracticeDescription") }) : null,
         ]),
+        this.contrastCard(),
       );
       return;
     }
@@ -257,6 +268,7 @@ export class TrainView extends View {
           ]),
           h("p", { cls: "ew-hint", text: this.ctx.i18n.t("extraPracticeDescription") }),
         ]),
+        this.contrastCard(),
       );
       return;
     }
@@ -271,6 +283,7 @@ export class TrainView extends View {
         h("p", { cls: "ew-muted", text: this.ctx.i18n.t("trainingTime", { minutes: Math.max(1, Math.round(wordCount * 0.2 + topicCount * 1.5)) }) }),
         button(this.ctx.i18n.t("startTraining"), () => this.start(false, false, focus), { cls: "ew-btn-primary ew-btn-lg", icon: "play" }),
       ]),
+      this.contrastCard(),
     );
     this.focus();
   }
@@ -326,6 +339,33 @@ export class TrainView extends View {
     }
     this.session = { queue: withRecall(roundRobin(exercises)), pos: 0, practice: true, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily: false, picked: false };
     this.renderItem();
+  }
+
+  /** Questions about similar rules, mixed and without the topic names; the review schedule stays as it is. */
+  private startContrasts(contrasts: Contrast[]): void {
+    const { i18n } = this.ctx;
+    const grammar = new Map<string, TopicTally>();
+    const queue = roundRobin(pickContrasts(contrasts).map(({ contrast, indexes }) => {
+      const topic = contrastTopic(contrast, i18n.language, i18n.t("similarTopics"));
+      grammar.set(topic.id, { correct: 0, total: 0, expected: indexes.length, shown: indexes, missed: [], ruleRevealed: false });
+      return indexes.map((index): GrammarItem => ({ kind: "grammar", topic, index, card: null }));
+    }));
+    this.session = { queue, pos: 0, practice: true, correct: 0, wrong: 0, scheduled: new Set(), startedAt: Date.now(), grammar, topicsDone: 0, daily: false, picked: false };
+    this.renderItem();
+  }
+
+  /** The way into "Similar topics" on the start screen, once both sides of some pair are studied. */
+  private contrastCard(): HTMLElement | null {
+    const { i18n } = this.ctx;
+    const studied = studiedContrasts(this.ctx.data.grammar);
+    if (!studied.length) return null;
+    return h("section", { cls: "ew-card ew-contrast-card" }, [
+      h("div", {}, [
+        h("h3", { cls: "ew-card-title" }, [icon("git-compare"), h("span", { text: i18n.t("similarTopics") })]),
+        h("p", { cls: "ew-muted ew-small", text: i18n.t("similarTopicsDescription") }),
+      ]),
+      button(i18n.t("startTraining"), () => this.startContrasts(studied), { cls: "ew-btn-secondary", icon: "shuffle" }),
+    ]);
   }
 
   private tile(value: string, label: string, iconName: string): HTMLElement {
@@ -546,13 +586,14 @@ export class TrainView extends View {
     const tally = s.grammar.get(it.topic.id);
     const finished = done && tally && tally.total === tally.expected;
     const wrong = it.card.result === false;
+    const isContrast = it.topic.id.startsWith("contrast:");
     this.setContent(
       this.topBar(s, done),
       h("section", { cls: "ew-card ew-word-card ew-ex-card" }, [
         h("div", { cls: "ew-card-top" }, [
           h("span", { cls: "ew-chip ew-chip-accent" }, [icon("book-open"), h("span", { text: this.ctx.i18n.t("grammar") })]),
           h("span", { cls: "ew-chip", text: this.ctx.i18n.t(exerciseLabel(ex)) }),
-          levelChip(this.ctx.i18n, it.topic.level),
+          isContrast ? null : levelChip(this.ctx.i18n, it.topic.level),
         ]),
         h("div", { cls: "ew-gr-topic-line ew-muted ew-small", text: it.topic.title }),
         it.card.el,
@@ -567,7 +608,7 @@ export class TrainView extends View {
       finished && p?.card ? h("div", { cls: "ew-hint", text: this.ctx.i18n.t("grammarReviewResult", { topic: it.topic.title, correct: tally.correct, total: tally.total, when: dueLabel(p.card, undefined, this.ctx.i18n) }) }) : null,
       done
         ? h("footer", { cls: "ew-actions" }, [
-            wrong ? button(this.ctx.i18n.t("openGrammarTopic"), () => this.ctx.open("grammar", { topic: it.topic.id, fromTraining: true }), { cls: "ew-btn-ghost ew-gr-open-topic", icon: "book-open" }) : null,
+            wrong && !isContrast ? button(this.ctx.i18n.t("openGrammarTopic"), () => this.ctx.open("grammar", { topic: it.topic.id, fromTraining: true }), { cls: "ew-btn-ghost ew-gr-open-topic", icon: "book-open" }) : null,
             h("span", { cls: "ew-spacer" }),
             nextButton(this.ctx.i18n.t("next"), () => this.next()),
           ])

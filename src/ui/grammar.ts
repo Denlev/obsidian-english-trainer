@@ -18,6 +18,7 @@ import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, p
 import { ExerciseCard, exerciseLabel } from "./exercise.ts";
 import { addHints } from "./hints.ts";
 import { grammarKeyPoints } from "./grammar-key-points.ts";
+import { contrastsOf, type Contrast } from "../contrasts.ts";
 import { pictureGrid } from "./picture.ts";
 
 interface PracticeItem {
@@ -261,6 +262,7 @@ export class GrammarView extends View {
         h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") })]),
         grammarKeyPoints(topic, language),
       ]) : null,
+      ...contrastsOf(topic.id).slice(0, 2).map((contrast) => this.contrastCard(contrast, topic)),
       n ? h("section", { cls: "ew-card ew-start ew-gr-cta" }, [
         h("p", { cls: "ew-strong", text: this.ctx.i18n.plural("grammarExerciseCount", n) }),
         h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarPracticeDescription") }),
@@ -282,6 +284,25 @@ export class GrammarView extends View {
     }
     this.articleCleanup = cleanup;
     addHints(article, language);
+  }
+
+  /** "Don't mix up": the rules side by side, with links to their topics. */
+  private contrastCard(contrast: Contrast, topic: GrammarTopic): HTMLElement {
+    const { i18n } = this.ctx;
+    return h("section", { cls: "ew-card ew-gr-contrast" }, [
+      h("h3", { cls: "ew-card-title" }, [icon("git-compare"), h("span", { text: i18n.t("dontMixUp") })]),
+      h("ul", { cls: "ew-contrast" }, contrast.sides.map((side) => {
+        const other = side.topic === topic.id ? null : this.ctx.grammar.find((t) => t.id === side.topic);
+        const label = other
+          ? button(side.label, () => this.openTopic(other), { cls: "ew-contrast-link", iconAfter: "arrow-right", title: other.title })
+          : h("strong", { text: side.label });
+        label.lang = "en";
+        const example = inline(side.example, "ew-contrast-example");
+        example.lang = "en";
+        return h("li", { cls: other ? "" : "is-current" }, [label, example, h("span", { cls: "ew-muted ew-small", text: side.when[i18n.language] })]);
+      })),
+      button(i18n.t("practiseDifference"), () => this.ctx.open("train", { contrast: contrast.id }), { cls: "ew-btn-secondary", icon: "shuffle" }),
+    ]);
   }
 
   private openTopic(t: GrammarTopic): void {

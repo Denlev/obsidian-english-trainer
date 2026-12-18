@@ -1,0 +1,439 @@
+[
+  {
+    "id": "simple-continuous",
+    "sides": [
+      {"topic": "present-simple", "label": "Present Simple", "example": "I **drink** tea every morning.", "when": {"ru": "привычка или факт: каждый день, обычно, всегда", "es": "un hábito o un hecho: cada día, normalmente, siempre", "fr": "une habitude ou un fait : chaque jour, d’habitude, toujours", "de": "eine Gewohnheit oder Tatsache: jeden Tag, meistens, immer", "pt": "um hábito ou um fato: todo dia, normalmente, sempre"}},
+      {"topic": "present-continuous", "label": "Present Continuous", "example": "I **am drinking** tea now.", "when": {"ru": "идёт прямо сейчас или временно", "es": "ocurre ahora mismo o es temporal", "fr": "en ce moment même ou temporaire", "de": "passiert gerade jetzt oder nur vorübergehend", "pt": "acontece agora mesmo ou é temporário"}}
+    ],
+    "questions": [
+      {"q": "She ___ to work by bus every day.", "options": ["goes", "is going"], "side": 0},
+      {"q": "Be quiet! The baby ___.", "options": ["sleeps", "is sleeping"], "side": 1},
+      {"q": "Look! It ___ again.", "options": ["snows", "is snowing"], "side": 1},
+      {"q": "Water ___ at zero degrees.", "options": ["freezes", "is freezing"], "side": 0},
+      {"q": "He usually ___ lunch at noon.", "options": ["has", "is having"], "side": 0},
+      {"q": "I can’t talk now, I ___.", "options": ["drive", "am driving"], "side": 1},
+      {"q": "This week we ___ at a hotel, our flat is being painted.", "options": ["stay", "are staying"], "side": 1},
+      {"q": "My parents ___ in a small town and love it there.", "options": ["live", "are living"], "side": 0}
+    ]
+  },
+  {
+    "id": "past-or-perfect",
+    "sides": [
+      {"topic": "past-simple", "label": "Past Simple", "example": "I **lost** my key yesterday.", "when": {"ru": "сказано или ясно, когда это было; всё закончилось", "es": "se dice o se sabe cuándo pasó; ya terminó", "fr": "on dit ou on sait quand ; c’est terminé", "de": "es ist gesagt oder klar, wann; es ist vorbei", "pt": "sabemos quando foi; já terminou"}},
+      {"topic": "present-perfect-result", "label": "Present Perfect", "example": "I **have lost** my key. I can’t get in.", "when": {"ru": "важен результат сейчас, время не названо", "es": "importa el resultado ahora; no se dice cuándo", "fr": "le résultat compte maintenant ; on ne dit pas quand", "de": "das Ergebnis jetzt zählt; die Zeit wird nicht genannt", "pt": "importa o resultado agora; não se diz quando"}}
+    ],
+    "questions": [
+      {"q": "I ___ this film last week.", "options": ["saw", "have seen"], "side": 0},
+      {"q": "We ___ in Rome in 2019.", "options": ["were", "have been"], "side": 0},
+      {"q": "She can’t walk, she ___ her leg.", "options": ["broke", "has broken"], "side": 1},
+      {"q": "What time ___ home yesterday? — At six.", "options": ["did you get", "have you got"], "side": 0},
+      {"q": "I ___ my homework, so I’m free now.", "options": ["finished", "have finished"], "side": 1},
+      {"q": "He ___ me two days ago.", "options": ["called", "has called"], "side": 0},
+      {"q": "They aren’t here. They ___ to the shop.", "options": ["went", "have gone"], "side": 1},
+      {"q": "I ___ three emails so far today.", "options": ["wrote", "have written"], "side": 1}
+    ]
+  },
+  {
+    "id": "past-simple-continuous",
+    "sides": [
+      {"topic": "past-simple", "label": "Past Simple", "example": "The phone **rang**.", "when": {"ru": "короткое событие целиком", "es": "un hecho corto y completo", "fr": "un événement court et complet", "de": "ein kurzes, abgeschlossenes Ereignis", "pt": "um acontecimento curto e completo"}},
+      {"topic": "past-continuous", "label": "Past Continuous", "example": "I **was sleeping** when it rang.", "when": {"ru": "длинный фон: действие уже шло", "es": "el fondo largo: la acción ya estaba en marcha", "fr": "le fond long : l’action était déjà en cours", "de": "der lange Hintergrund: die Handlung lief schon", "pt": "o fundo longo: a ação já estava em andamento"}}
+    ],
+    "questions": [
+      {"q": "I was cooking when Tom ___.", "options": ["arrived", "was arriving"], "side": 0},
+      {"q": "At nine last night we ___ a film.", "options": ["watched", "were watching"], "side": 1},
+      {"q": "She ___ her arm while she was skiing.", "options": ["broke", "was breaking"], "side": 0},
+      {"q": "While I ___, somebody took my bag.", "options": ["slept", "was sleeping"], "side": 1},
+      {"q": "He opened the door and ___ in.", "options": ["came", "was coming"], "side": 0},
+      {"q": "It ___ when we left, so we took umbrellas.", "options": ["rained", "was raining"], "side": 1},
+      {"q": "They ___ three goals in the second half.", "options": ["scored", "were scoring"], "side": 0},
+      {"q": "What ___ at eight yesterday evening, when I called?", "options": ["did you do", "were you doing"], "side": 1}
+    ]
+  },
+  {
+    "id": "past-or-past-perfect",
+    "sides": [
+      {"topic": "past-simple", "label": "Past Simple", "example": "We arrived and the film **started**.", "when": {"ru": "события идут по порядку", "es": "los hechos van en orden", "fr": "les événements se suivent dans l’ordre", "de": "die Ereignisse folgen der Reihe nach", "pt": "os fatos seguem a ordem"}},
+      {"topic": "past-perfect", "label": "Past Perfect", "example": "We arrived, but the film **had started**.", "when": {"ru": "случилось ещё раньше другого события в прошлом", "es": "pasó antes que otro hecho del pasado", "fr": "c’est arrivé avant un autre fait passé", "de": "es passierte noch vor einem anderen Ereignis", "pt": "aconteceu antes de outro fato do passado"}}
+    ],
+    "questions": [
+      {"q": "I couldn’t get in because I ___ my key at home.", "options": ["left", "had left"], "side": 1},
+      {"q": "She stood up, took her coat and ___.", "options": ["left", "had left"], "side": 0},
+      {"q": "When we got to the station, the train ___, so we missed it.", "options": ["left", "had left"], "side": 1},
+      {"q": "He was hungry because he ___ breakfast.", "options": ["didn’t have", "hadn’t had"], "side": 1},
+      {"q": "Yesterday I ___ up at seven and had a shower.", "options": ["got", "had got"], "side": 0},
+      {"q": "It was my first flight. I ___ before.", "options": ["never flew", "had never flown"], "side": 1},
+      {"q": "We bought some bread and then ___ home.", "options": ["went", "had gone"], "side": 0},
+      {"q": "The kitchen was clean: Ann ___ it before lunch.", "options": ["cleaned", "had cleaned"], "side": 1}
+    ]
+  },
+  {
+    "id": "perfect-simple-continuous",
+    "sides": [
+      {"topic": "present-perfect-result", "label": "Present Perfect", "example": "I **have painted** the door. It is ready.", "when": {"ru": "важен результат: готово, сколько сделано", "es": "importa el resultado: terminado, cuánto se hizo", "fr": "le résultat compte : c’est fini, combien on a fait", "de": "das Ergebnis zählt: fertig, wie viel geschafft ist", "pt": "importa o resultado: pronto, quanto foi feito"}},
+      {"topic": "present-perfect-continuous", "label": "Present Perfect Continuous", "example": "I **have been painting** all day.", "when": {"ru": "важен процесс: как долго, чем был занят", "es": "importa el proceso: cuánto tiempo, en qué andaba", "fr": "le processus compte : combien de temps, à quoi on était occupé", "de": "der Vorgang zählt: wie lange, womit beschäftigt", "pt": "importa o processo: quanto tempo, com o que estava ocupado"}}
+    ],
+    "questions": [
+      {"q": "I ___ two books this month.", "options": ["have read", "have been reading"], "side": 0},
+      {"q": "She ___ for three hours and is still running.", "options": ["has run", "has been running"], "side": 1},
+      {"q": "Your eyes are red. ___?", "options": ["Have you cried", "Have you been crying"], "side": 1},
+      {"q": "He ___ his car, so now he takes the bus.", "options": ["has sold", "has been selling"], "side": 0},
+      {"q": "We ___ since morning, and there is still a lot to do.", "options": ["have cleaned", "have been cleaning"], "side": 1},
+      {"q": "They ___ the bridge at last. You can cross it now.", "options": ["have finished", "have been finishing"], "side": 0},
+      {"q": "How many emails ___ today?", "options": ["have you sent", "have you been sending"], "side": 0},
+      {"q": "Sorry I’m late. ___ long?", "options": ["Have you waited", "Have you been waiting"], "side": 1}
+    ]
+  },
+  {
+    "id": "future-forms",
+    "sides": [
+      {"topic": "future-will", "label": "will", "example": "Wait, I **will help** you.", "when": {"ru": "решил только что, обещание или мнение о будущем", "es": "decidido en este momento, promesa u opinión sobre el futuro", "fr": "décidé à l’instant, promesse ou avis sur l’avenir", "de": "gerade erst entschieden, Versprechen oder Meinung zur Zukunft", "pt": "decidido na hora, promessa ou opinião sobre o futuro"}},
+      {"topic": "going-to", "label": "be going to", "example": "I **am going to learn** Spanish.", "when": {"ru": "решил заранее или видны признаки", "es": "decidido de antes o hay señales visibles", "fr": "décidé à l’avance ou signes visibles", "de": "schon vorher entschieden oder es gibt sichtbare Zeichen", "pt": "decidido antes ou há sinais visíveis"}},
+      {"topic": "present-continuous-arrangements", "label": "Present Continuous", "example": "I **am meeting** Ann at six.", "when": {"ru": "договорились: есть время, место, билет", "es": "ya está acordado: hay hora, lugar o entrada", "fr": "c’est convenu : heure, lieu, billet", "de": "fest verabredet: Zeit, Ort oder Ticket stehen", "pt": "já combinado: há hora, lugar ou ingresso"}}
+    ],
+    "questions": [
+      {"q": "The bag looks heavy. I ___ you with it.", "options": ["will help", "am going to help", "am helping"], "side": 0},
+      {"q": "Look at those black clouds! It ___.", "options": ["will rain", "is going to rain", "is raining"], "side": 1},
+      {"q": "I have the tickets. We ___ to Paris on Friday at nine.", "options": ["will fly", "", "are flying"], "side": 2},
+      {"q": "I promise I ___ anyone.", "options": ["won’t tell", "am not going to tell", "am not telling"], "side": 0},
+      {"q": "I’ve bought some paint. I ___ the kitchen one day soon.", "options": ["will paint", "am going to paint", "am painting"], "side": 1},
+      {"q": "The phone is ringing. — OK, I ___ it.", "options": ["will answer", "am going to answer", "am answering"], "side": 0},
+      {"q": "I ___ the dentist at 3:15 tomorrow. It’s in my calendar.", "options": ["will see", "", "am seeing"], "side": 2},
+      {"q": "Be careful! You ___ that glass, it’s right on the edge.", "options": ["will drop", "are going to drop", "are dropping"], "side": 1}
+    ]
+  },
+  {
+    "id": "used-to",
+    "sides": [
+      {"topic": "used-to", "label": "used to do", "example": "I **used to drive** a lot.", "when": {"ru": "раньше так было, а теперь нет", "es": "antes era así y ahora no", "fr": "c’était le cas avant, plus maintenant", "de": "früher war es so, jetzt nicht mehr", "pt": "antes era assim e agora não é mais"}},
+      {"topic": "be-get-used-to", "label": "be used to doing", "example": "I **am used to driving** at night.", "when": {"ru": "уже привык, это не трудно", "es": "ya estoy acostumbrado, no me cuesta", "fr": "j’en ai l’habitude, ce n’est pas difficile", "de": "ich bin daran gewöhnt, es fällt nicht schwer", "pt": "já estou acostumado, não é difícil"}}
+    ],
+    "questions": [
+      {"q": "I ___ football at school, but now I don’t play at all.", "options": ["used to play", "am used to playing"], "side": 0},
+      {"q": "She works nights. It’s fine, she ___ late.", "options": ["used to sleep", "is used to sleeping"], "side": 1},
+      {"q": "There ___ a cinema here. Now it’s a bank.", "options": ["used to be", "is used to being"], "side": 0},
+      {"q": "I live by the airport, so I ___ the planes every day. They don’t bother me.", "options": ["used to hear", "am used to hearing"], "side": 1},
+      {"q": "We ___ in Spain, but we moved here in May.", "options": ["used to live", "are used to living"], "side": 0},
+      {"q": "He’s a nurse. He ___ long hours, it’s normal for him.", "options": ["used to work", "is used to working"], "side": 1},
+      {"q": "My grandfather ___, but he stopped at fifty.", "options": ["used to smoke", "is used to smoking"], "side": 0},
+      {"q": "I’ve always had cold showers. I ___ cold water.", "options": ["used to use", "am used to using"], "side": 1}
+    ]
+  },
+  {
+    "id": "articles",
+    "sides": [
+      {"topic": "articles-a-an-the", "label": "a, an", "example": "I need **a** pen.", "when": {"ru": "один какой-то, любой; говорим впервые", "es": "uno cualquiera; se menciona por primera vez", "fr": "un parmi d’autres ; première mention", "de": "irgendeiner; zum ersten Mal erwähnt", "pt": "um qualquer; mencionado pela primeira vez"}},
+      {"topic": "articles-a-an-the", "label": "the", "example": "**The** pen on the desk is mine.", "when": {"ru": "тот самый: понятно, какой именно", "es": "ese en concreto: está claro cuál", "fr": "celui-là : on sait lequel", "de": "genau der: es ist klar, welcher", "pt": "aquele mesmo: está claro qual"}},
+      {"topic": "zero-article", "label": "—", "example": "**Pens** are cheap.", "when": {"ru": "вообще все или вещество в целом", "es": "todos en general o una sustancia en general", "fr": "tous en général ou une matière en général", "de": "alle allgemein oder ein Stoff an sich", "pt": "todos em geral ou uma substância em geral"}}
+    ],
+    "questions": [
+      {"q": "She is ___ doctor.", "options": ["a", "the", "—"], "side": 0},
+      {"q": "Could you close ___ window? I’m cold.", "options": ["a", "the", "—"], "side": 1},
+      {"q": "___ cats sleep a lot.", "options": ["A", "The", "—"], "side": 2},
+      {"q": "I bought a shirt and a hat. ___ hat was cheap.", "options": ["A", "The", "—"], "side": 1},
+      {"q": "___ water is important for life.", "options": ["A", "The", "—"], "side": 2},
+      {"q": "There is ___ strange man at the door.", "options": ["a", "the", "—"], "side": 0},
+      {"q": "___ moon is very bright tonight.", "options": ["A", "The", "—"], "side": 1},
+      {"q": "I love ___ music.", "options": ["a", "the", "—"], "side": 2}
+    ]
+  },
+  {
+    "id": "obligation",
+    "sides": [
+      {"topic": "must-have-to", "label": "must, have to", "example": "You **must wear** a helmet.", "when": {"ru": "обязательно, без этого нельзя", "es": "es obligatorio", "fr": "c’est obligatoire", "de": "es ist Pflicht", "pt": "é obrigatório"}},
+      {"topic": "mustnt-dont-have-to", "label": "mustn’t", "example": "You **mustn’t smoke** here.", "when": {"ru": "запрещено", "es": "está prohibido", "fr": "c’est interdit", "de": "es ist verboten", "pt": "é proibido"}},
+      {"topic": "mustnt-dont-have-to", "label": "don’t have to", "example": "You **don’t have to pay**. It’s free.", "when": {"ru": "не обязательно, но можно", "es": "no es necesario, pero se puede", "fr": "ce n’est pas nécessaire, mais c’est possible", "de": "es ist nicht nötig, aber erlaubt", "pt": "não é necessário, mas pode"}}
+    ],
+    "questions": [
+      {"q": "It’s a secret. You ___ tell anyone.", "options": ["must", "mustn’t", "don’t have to"], "side": 1},
+      {"q": "Tomorrow is Sunday, so I ___ get up early.", "options": ["must", "mustn’t", "don’t have to"], "side": 2},
+      {"q": "You ___ stop at a red light.", "options": ["must", "mustn’t", "don’t have to"], "side": 0},
+      {"q": "You ___ touch that wire. It’s dangerous!", "options": ["must", "mustn’t", "don’t have to"], "side": 1},
+      {"q": "The museum is free. You ___ buy a ticket.", "options": ["must", "mustn’t", "don’t have to"], "side": 2},
+      {"q": "All passengers ___ show their passports.", "options": ["must", "mustn’t", "don’t have to"], "side": 0},
+      {"q": "You ___ use your phone during the exam. It’s against the rules.", "options": ["must", "mustn’t", "don’t have to"], "side": 1},
+      {"q": "You ___ bring food. We have enough for everyone.", "options": ["must", "mustn’t", "don’t have to"], "side": 2}
+    ]
+  },
+  {
+    "id": "conditionals",
+    "sides": [
+      {"topic": "first-conditional", "label": "First Conditional", "example": "If it **rains**, we **will stay** home.", "when": {"ru": "реально: вполне может случиться", "es": "es real: puede pasar", "fr": "c’est réel : ça peut arriver", "de": "real: es kann gut passieren", "pt": "é real: pode acontecer"}},
+      {"topic": "second-conditional", "label": "Second Conditional", "example": "If I **had** wings, I **would fly**.", "when": {"ru": "воображаем: сейчас это не так", "es": "lo imaginamos: ahora no es así", "fr": "on imagine : ce n’est pas le cas maintenant", "de": "nur vorgestellt: jetzt ist es nicht so", "pt": "imaginamos: agora não é assim"}},
+      {"topic": "third-conditional", "label": "Third Conditional", "example": "If it **had rained**, we **would have stayed**.", "when": {"ru": "прошлое уже не изменить", "es": "el pasado ya no se puede cambiar", "fr": "on ne peut plus changer le passé", "de": "die Vergangenheit ist nicht mehr zu ändern", "pt": "o passado não pode mais ser mudado"}}
+    ],
+    "questions": [
+      {"q": "If I ___ you, I would take the job.", "options": ["am", "were", "had been"], "side": 1},
+      {"q": "If you hurry, you ___ the bus.", "options": ["will catch", "would catch", "would have caught"], "side": 0},
+      {"q": "If we had left earlier, we ___ the train.", "options": ["won’t miss", "wouldn’t miss", "wouldn’t have missed"], "side": 2},
+      {"q": "If she calls tonight, I ___ her the news.", "options": ["will tell", "would tell", "would have told"], "side": 0},
+      {"q": "If I ___ a million dollars, I would buy an island.", "options": ["have", "had", "had had"], "side": 1},
+      {"q": "If you ___ me about the party, I would have come.", "options": ["tell", "told", "had told"], "side": 2},
+      {"q": "He’s very short. If he ___ taller, he would play basketball.", "options": ["is", "were", "had been"], "side": 1},
+      {"q": "If he had studied, he ___ the exam last June.", "options": ["will pass", "would pass", "would have passed"], "side": 2}
+    ]
+  },
+  {
+    "id": "comparing",
+    "sides": [
+      {"topic": "as-as", "label": "as … as", "example": "Tom is **as tall as** Ann.", "when": {"ru": "одинаково или «не такой, как»", "es": "igual, o «no tan … como»", "fr": "pareil, ou « pas aussi … que »", "de": "gleich oder „nicht so … wie“", "pt": "igual, ou “não tão … quanto”"}},
+      {"topic": "comparatives-er", "label": "-er, more", "example": "Tom is **taller than** Ann.", "when": {"ru": "сравниваем двоих, рядом than", "es": "comparamos dos; aparece than", "fr": "on compare deux éléments, avec than", "de": "wir vergleichen zwei, dabei steht than", "pt": "comparamos dois; aparece than"}},
+      {"topic": "superlatives", "label": "-est, most", "example": "Tom is **the tallest** in the class.", "when": {"ru": "один из всей группы, с the", "es": "uno entre todo un grupo, con the", "fr": "un seul dans tout un groupe, avec the", "de": "einer aus der ganzen Gruppe, mit the", "pt": "um de todo o grupo, com the"}}
+    ],
+    "questions": [
+      {"q": "This box is ___ than that one.", "options": ["as heavy", "heavier", "the heaviest"], "side": 1},
+      {"q": "It’s ___ day of the year.", "options": ["as hot", "hotter", "the hottest"], "side": 2},
+      {"q": "My room isn’t ___ as yours.", "options": ["as big", "bigger", "the biggest"], "side": 0},
+      {"q": "Who is ___ player in the team?", "options": ["as good", "better", "the best"], "side": 2},
+      {"q": "Today is ___ than yesterday.", "options": ["as cold", "colder", "the coldest"], "side": 1},
+      {"q": "She runs ___ as her brother.", "options": ["as fast", "faster", "the fastest"], "side": 0},
+      {"q": "Is gold ___ than silver?", "options": ["as expensive", "more expensive", "the most expensive"], "side": 1},
+      {"q": "This is ___ bridge in the world.", "options": ["as long", "longer", "the longest"], "side": 2}
+    ]
+  },
+  {
+    "id": "my-mine-me",
+    "sides": [
+      {"topic": "possessive-determiners", "label": "my, your, her", "example": "This is **my** bag.", "when": {"ru": "чей; дальше стоит предмет", "es": "de quién; después va el objeto", "fr": "à qui ; le nom suit", "de": "wessen; danach steht die Sache", "pt": "de quem; depois vem o objeto"}},
+      {"topic": "possessive-pronouns", "label": "mine, yours, hers", "example": "This bag is **mine**.", "when": {"ru": "чей; предмет уже не называем", "es": "de quién; ya no se nombra el objeto", "fr": "à qui ; on ne répète pas le nom", "de": "wessen; die Sache wird nicht mehr genannt", "pt": "de quem; o objeto não é repetido"}},
+      {"topic": "object-pronouns", "label": "me, you, her", "example": "Give it to **me**.", "when": {"ru": "кого, кому; после действия или предлога", "es": "a quién; después de la acción o preposición", "fr": "qui, à qui ; après l’action ou la préposition", "de": "wen, wem; nach der Handlung oder Präposition", "pt": "a quem; depois da ação ou preposição"}}
+    ],
+    "questions": [
+      {"q": "Is this ___ phone? I found it on your chair.", "options": ["your", "yours", "you"], "side": 0},
+      {"q": "That isn’t our car. ___ is red.", "options": ["Our", "Ours", "Us"], "side": 1},
+      {"q": "Can you help ___? I’m lost.", "options": ["my", "mine", "me"], "side": 2},
+      {"q": "She lost ___ passport at the airport.", "options": ["her", "hers", "she"], "side": 0},
+      {"q": "I have my ticket, and Ann has ___.", "options": ["her", "hers", "she"], "side": 1},
+      {"q": "They invited ___ to dinner, so we brought a cake.", "options": ["our", "ours", "us"], "side": 2},
+      {"q": "Is this coat ___? — No, my coat is black.", "options": ["your", "yours", "you"], "side": 1},
+      {"q": "Listen to ___ carefully, I’ll say it once.", "options": ["my", "mine", "me"], "side": 2}
+    ]
+  },
+  {
+    "id": "to-or-ing",
+    "sides": [
+      {"topic": "verb-to-infinitive", "label": "want to do", "example": "I **want to leave**.", "when": {"ru": "после want, decide, hope, plan, promise", "es": "después de want, decide, hope, plan, promise", "fr": "après want, decide, hope, plan, promise", "de": "nach want, decide, hope, plan, promise", "pt": "depois de want, decide, hope, plan, promise"}},
+      {"topic": "verb-ing", "label": "enjoy doing", "example": "I **enjoy reading**.", "when": {"ru": "после enjoy, finish, avoid, mind, keep", "es": "después de enjoy, finish, avoid, mind, keep", "fr": "après enjoy, finish, avoid, mind, keep", "de": "nach enjoy, finish, avoid, mind, keep", "pt": "depois de enjoy, finish, avoid, mind, keep"}}
+    ],
+    "questions": [
+      {"q": "She decided ___ a new car.", "options": ["to buy", "buying"], "side": 0},
+      {"q": "Have you finished ___ the report?", "options": ["to write", "writing"], "side": 1},
+      {"q": "I hope ___ you soon.", "options": ["to see", "seeing"], "side": 0},
+      {"q": "Do you mind ___ the window?", "options": ["to open", "opening"], "side": 1},
+      {"q": "He promised ___ me later.", "options": ["to call", "calling"], "side": 0},
+      {"q": "We enjoy ___ in the sea.", "options": ["to swim", "swimming"], "side": 1},
+      {"q": "They plan ___ to Italy in June.", "options": ["to go", "going"], "side": 0},
+      {"q": "Try to avoid ___ at night.", "options": ["to drive", "driving"], "side": 1}
+    ]
+  },
+  {
+    "id": "how-or-what-like",
+    "sides": [
+      {"topic": "adverbs-manner", "label": "quickly, well", "example": "She sings **beautifully**.", "when": {"ru": "как делает: слово описывает действие", "es": "cómo se hace: describe la acción", "fr": "comment on fait : décrit l’action", "de": "wie man etwas tut: beschreibt die Handlung", "pt": "como se faz: descreve a ação"}},
+      {"topic": "linking-verbs", "label": "looks good", "example": "The soup **smells good**.", "when": {"ru": "какой: после look, sound, smell, taste, feel", "es": "cómo es: después de look, sound, smell, taste, feel", "fr": "comment c’est : après look, sound, smell, taste, feel", "de": "wie etwas ist: nach look, sound, smell, taste, feel", "pt": "como é: depois de look, sound, smell, taste, feel"}}
+    ],
+    "questions": [
+      {"q": "He drives very ___.", "options": ["carefully", "careful"], "side": 0},
+      {"q": "You look ___. Go to bed.", "options": ["tiredly", "tired"], "side": 1},
+      {"q": "This cake tastes ___.", "options": ["wonderfully", "wonderful"], "side": 1},
+      {"q": "She answered the question ___.", "options": ["correctly", "correct"], "side": 0},
+      {"q": "That song sounds ___.", "options": ["sadly", "sad"], "side": 1},
+      {"q": "Please speak more ___.", "options": ["slowly", "slow"], "side": 0},
+      {"q": "I feel ___ today.", "options": ["happily", "happy"], "side": 1},
+      {"q": "The team played ___ and lost.", "options": ["badly", "bad"], "side": 0}
+    ]
+  },
+  {
+    "id": "active-passive",
+    "sides": [
+      {"topic": "past-simple", "label": "Past Simple", "example": "Tom **broke** the window.", "when": {"ru": "«кто» сам сделал действие", "es": "el sujeto hace la acción", "fr": "c’est le sujet qui fait l’action", "de": "das „Wer“ tut es selbst", "pt": "quem aparece primeiro faz a ação"}},
+      {"topic": "past-simple-passive", "label": "Past Simple Passive", "example": "The window **was broken**.", "when": {"ru": "действие сделали с ним", "es": "la acción se hace sobre él", "fr": "le sujet subit l’action", "de": "mit ihm wird etwas gemacht", "pt": "a ação é feita sobre ele"}}
+    ],
+    "questions": [
+      {"q": "This house ___ in 1920.", "options": ["built", "was built"], "side": 1},
+      {"q": "My grandfather ___ this house himself.", "options": ["built", "was built"], "side": 0},
+      {"q": "The letter ___ yesterday, so it should arrive soon.", "options": ["sent", "was sent"], "side": 1},
+      {"q": "Somebody ___ my bike last night.", "options": ["stole", "was stolen"], "side": 0},
+      {"q": "My bike ___ last night.", "options": ["stole", "was stolen"], "side": 1},
+      {"q": "The cat ___ the fish from the table.", "options": ["took", "was taken"], "side": 0},
+      {"q": "Dinner ___ at seven by two waiters.", "options": ["served", "was served"], "side": 1},
+      {"q": "The police ___ the thief at the station.", "options": ["caught", "were caught"], "side": 0}
+    ]
+  },
+  {
+    "id": "relatives",
+    "sides": [
+      {"topic": "defining-relatives-subject", "label": "who, which", "example": "The man **who lives** here is a pilot.", "when": {"ru": "кто или что сам делает действие", "es": "quién o qué hace la acción", "fr": "qui ou ce qui fait l’action", "de": "wer oder was die Handlung ausführt", "pt": "quem ou o que faz a ação"}},
+      {"topic": "relative-whose", "label": "whose", "example": "The man **whose car** is red is a pilot.", "when": {"ru": "чей: дальше стоит его предмет", "es": "cuyo: después va su objeto", "fr": "dont : suivi de ce qui lui appartient", "de": "dessen, deren: danach steht die Sache", "pt": "cujo: depois vem o que é dele"}},
+      {"topic": "relative-adverbs", "label": "where", "example": "The house **where he lives** is old.", "when": {"ru": "место, в котором что-то происходит", "es": "el lugar en el que pasa algo", "fr": "le lieu où quelque chose se passe", "de": "der Ort, an dem etwas geschieht", "pt": "o lugar em que algo acontece"}}
+    ],
+    "questions": [
+      {"q": "I know a girl ___ speaks five languages.", "options": ["who", "whose", "where"], "side": 0},
+      {"q": "That’s the boy ___ father is a famous singer.", "options": ["who", "whose", "where"], "side": 1},
+      {"q": "This is the café ___ we first met.", "options": ["which", "whose", "where"], "side": 2},
+      {"q": "The bus ___ goes to the airport leaves at ten.", "options": ["which", "whose", "where"], "side": 0},
+      {"q": "The woman ___ bag was stolen called the police.", "options": ["who", "whose", "where"], "side": 1},
+      {"q": "I miss the town ___ I grew up.", "options": ["which", "whose", "where"], "side": 2},
+      {"q": "The people ___ live upstairs are noisy.", "options": ["who", "whose", "where"], "side": 0},
+      {"q": "He is a writer ___ books I love.", "options": ["who", "whose", "where"], "side": 1}
+    ]
+  },
+  {
+    "id": "reporting",
+    "sides": [
+      {"topic": "reported-statements", "label": "said that", "example": "She **said that** she was tired.", "when": {"ru": "передаём сообщение", "es": "contamos una información", "fr": "on rapporte une information", "de": "wir geben eine Aussage wieder", "pt": "transmitimos uma informação"}},
+      {"topic": "reported-questions", "label": "asked if", "example": "She **asked if** I was tired.", "when": {"ru": "передаём вопрос", "es": "contamos una pregunta", "fr": "on rapporte une question", "de": "wir geben eine Frage wieder", "pt": "transmitimos uma pergunta"}},
+      {"topic": "reported-commands", "label": "told … to", "example": "She **told me to** sit down.", "when": {"ru": "передаём просьбу или приказ", "es": "contamos una petición o una orden", "fr": "on rapporte une demande ou un ordre", "de": "wir geben eine Bitte oder einen Befehl wieder", "pt": "transmitimos um pedido ou uma ordem"}}
+    ],
+    "questions": [
+      {"q": "“I live in Oslo.” → He ___ he lived in Oslo.", "options": ["said that", "asked if", "told me to"], "side": 0},
+      {"q": "“Do you like tea?” → She ___ I liked tea.", "options": ["said that", "asked if", "told me to"], "side": 1},
+      {"q": "“Close the door!” → He ___ close the door.", "options": ["said that", "asked if", "told me to"], "side": 2},
+      {"q": "“Wait here, please.” → She ___ wait there.", "options": ["said that", "asked if", "told me to"], "side": 2},
+      {"q": "“Is it raining?” → Tom ___ it was raining. He was still in bed and didn’t know.", "options": ["said that", "asked if", "told me to"], "side": 1},
+      {"q": "“The shop is closed.” → Ann ___ the shop was closed. She had read the sign.", "options": ["said that", "asked if", "told me to"], "side": 0},
+      {"q": "“Can you swim?” → The coach ___ I could swim.", "options": ["said that", "asked if", "told me to"], "side": 1},
+      {"q": "“Turn off your phone.” → The guard ___ turn off my phone.", "options": ["said that", "asked if", "told me to"], "side": 2}
+    ]
+  },
+  {
+    "id": "guessing",
+    "sides": [
+      {"topic": "modals-present-deduction", "label": "must be", "example": "The lights are on. He **must be** home.", "when": {"ru": "догадка о том, что сейчас", "es": "una suposición sobre el presente", "fr": "une supposition sur le présent", "de": "eine Vermutung über jetzt", "pt": "uma suposição sobre o presente"}},
+      {"topic": "modals-past-deduction", "label": "must have been", "example": "The bed is warm. He **must have been** here.", "when": {"ru": "догадка о том, что было раньше", "es": "una suposición sobre el pasado", "fr": "une supposition sur le passé", "de": "eine Vermutung über früher", "pt": "uma suposição sobre o passado"}}
+    ],
+    "questions": [
+      {"q": "You’ve been working all day. You ___ tired now.", "options": ["must be", "must have been"], "side": 0},
+      {"q": "The ground is wet. It ___ last night.", "options": ["must rain", "must have rained"], "side": 1},
+      {"q": "He isn’t answering. He ___ asleep right now.", "options": ["might be", "might have been"], "side": 0},
+      {"q": "I can’t find my keys. I ___ them at work this morning.", "options": ["might leave", "might have left"], "side": 1},
+      {"q": "That ___ Tom over there. Tom is in Japan this week.", "options": ["can’t be", "can’t have been"], "side": 0},
+      {"q": "She ___ the film yesterday. She was at work until midnight.", "options": ["can’t see", "can’t have seen"], "side": 1},
+      {"q": "They have three cars. They ___ a lot of money.", "options": ["must have", "must have had"], "side": 0},
+      {"q": "Who ate my cake? It ___ the dog.", "options": ["must be", "must have been"], "side": 1}
+    ]
+  },
+  {
+    "id": "reason-result-contrast",
+    "sides": [
+      {"topic": "reason-because", "label": "because", "example": "I stayed home **because** it rained.", "when": {"ru": "дальше идёт причина", "es": "después va la causa", "fr": "la cause suit", "de": "danach steht der Grund", "pt": "depois vem a causa"}},
+      {"topic": "basic-coordination", "label": "so", "example": "It rained, **so** I stayed home.", "when": {"ru": "дальше идёт результат", "es": "después va el resultado", "fr": "le résultat suit", "de": "danach steht die Folge", "pt": "depois vem o resultado"}},
+      {"topic": "although-despite", "label": "although", "example": "I went out **although** it rained.", "when": {"ru": "дальше то, что не помешало", "es": "después va lo que no lo impidió", "fr": "suivi de ce qui n’a pas empêché l’action", "de": "danach steht, was nicht gehindert hat", "pt": "depois vem o que não impediu"}}
+    ],
+    "questions": [
+      {"q": "I was tired, ___ I went to bed early.", "options": ["because", "so", "although"], "side": 1},
+      {"q": "She passed the exam ___ she hadn’t studied at all.", "options": ["because", "so", "although"], "side": 2},
+      {"q": "He didn’t come ___ he was ill.", "options": ["because", "so", "although"], "side": 0},
+      {"q": "We missed the bus, ___ we took a taxi.", "options": ["because", "so", "although"], "side": 1},
+      {"q": "I’m wearing a coat ___ it’s cold outside.", "options": ["because", "so", "although"], "side": 0},
+      {"q": "They bought the house ___ it was too expensive for them.", "options": ["because", "so", "although"], "side": 2},
+      {"q": "The soup was too salty, ___ nobody ate it.", "options": ["because", "so", "although"], "side": 1},
+      {"q": "I enjoyed the film ___ the ending was bad.", "options": ["because", "so", "although"], "side": 2}
+    ]
+  },
+  {
+    "id": "for-since-ago",
+    "sides": [
+      {"topic": "present-perfect-for-since", "label": "for", "example": "I have lived here **for** five years.", "when": {"ru": "сколько длится: отрезок времени", "es": "cuánto dura: un período", "fr": "combien de temps : une durée", "de": "wie lange: ein Zeitraum", "pt": "quanto tempo dura: um período"}},
+      {"topic": "present-perfect-for-since", "label": "since", "example": "I have lived here **since** 2020.", "when": {"ru": "с какого момента: точка начала", "es": "desde cuándo: el punto de inicio", "fr": "depuis quand : le point de départ", "de": "seit wann: der Anfangspunkt", "pt": "desde quando: o ponto de início"}},
+      {"topic": "past-simple", "label": "ago", "example": "I moved here five years **ago**.", "when": {"ru": "сколько времени назад, с Past Simple", "es": "hace cuánto, con Past Simple", "fr": "il y a combien de temps, avec Past Simple", "de": "vor wie langer Zeit, mit Past Simple", "pt": "há quanto tempo, com Past Simple"}}
+    ],
+    "questions": [
+      {"q": "I have known her ___ ten years.", "options": ["for", "since", "ago"], "side": 0},
+      {"q": "She has worked here ___ March.", "options": ["for", "since", "ago"], "side": 1},
+      {"q": "We met two weeks ___.", "options": ["for", "since", "ago"], "side": 2},
+      {"q": "He has been ill ___ Monday.", "options": ["for", "since", "ago"], "side": 1},
+      {"q": "They left an hour ___.", "options": ["for", "since", "ago"], "side": 2},
+      {"q": "It has been raining ___ three days.", "options": ["for", "since", "ago"], "side": 0},
+      {"q": "I haven’t eaten ___ breakfast.", "options": ["for", "since", "ago"], "side": 1},
+      {"q": "I bought this phone a year ___.", "options": ["for", "since", "ago"], "side": 2}
+    ]
+  },
+  {
+    "id": "too-enough-so",
+    "sides": [
+      {"topic": "too-enough-infinitive", "label": "too", "example": "It is **too hot to** drink.", "when": {"ru": "слишком: из-за этого не получится", "es": "demasiado: por eso no se puede", "fr": "trop : ça empêche l’action", "de": "zu sehr: deshalb geht es nicht", "pt": "demais: por isso não dá"}},
+      {"topic": "too-enough-infinitive", "label": "enough", "example": "It is **cool enough to** drink.", "when": {"ru": "достаточно; enough стоит после признака", "es": "suficiente; enough va detrás de la cualidad", "fr": "assez ; enough se place après la qualité", "de": "genug; enough steht nach der Eigenschaft", "pt": "suficiente; enough vem depois da qualidade"}},
+      {"topic": "so-such-that", "label": "so … that", "example": "It was **so hot that** I burnt my tongue.", "when": {"ru": "настолько, что случилось вот это", "es": "tanto que pasó esto", "fr": "tellement que cela est arrivé", "de": "so sehr, dass das passierte", "pt": "tanto que aconteceu isto"}}
+    ],
+    "questions": [
+      {"q": "The box is ___ to lift. Let’s ask for help.", "options": ["too heavy", "heavy enough", "so heavy"], "side": 0},
+      {"q": "He is ___ to drive. He’s only twelve.", "options": ["too young", "young enough", "so young"], "side": 0},
+      {"q": "She is ___ to reach the top shelf, so she’ll get the book for us.", "options": ["too tall", "tall enough", "so tall"], "side": 1},
+      {"q": "I was ___ that I fell asleep on the bus.", "options": ["too tired", "tired enough", "so tired"], "side": 2},
+      {"q": "Is the water ___ to swim in? — Yes, it’s lovely.", "options": ["too warm", "warm enough", "so warm"], "side": 1},
+      {"q": "The film was ___ that we left early.", "options": ["too boring", "boring enough", "so boring"], "side": 2},
+      {"q": "It’s ___ to go out without a coat. Put one on!", "options": ["too cold", "cold enough", "so cold"], "side": 0},
+      {"q": "The room was ___ that I could hear my heart.", "options": ["too quiet", "quiet enough", "so quiet"], "side": 2}
+    ]
+  },
+  {
+    "id": "wishes",
+    "sides": [
+      {"topic": "wish-present", "label": "wish + past", "example": "I wish I **had** a car.", "when": {"ru": "жаль, что сейчас не так", "es": "lástima que ahora no sea así", "fr": "dommage que ce ne soit pas le cas maintenant", "de": "schade, dass es jetzt nicht so ist", "pt": "pena que agora não seja assim"}},
+      {"topic": "wish-past", "label": "wish + had done", "example": "I wish I **had bought** that car.", "when": {"ru": "жаль, что тогда вышло иначе", "es": "lástima que entonces no fuera así", "fr": "dommage que ça ne se soit pas passé ainsi", "de": "schade, dass es damals anders war", "pt": "pena que naquela época não foi assim"}}
+    ],
+    "questions": [
+      {"q": "I wish I ___ taller. I can’t reach the shelf.", "options": ["were", "had been"], "side": 0},
+      {"q": "I wish I ___ to the party last night. It was great.", "options": ["went", "had gone"], "side": 1},
+      {"q": "She wishes she ___ the answer now.", "options": ["knew", "had known"], "side": 0},
+      {"q": "I feel sick. I wish I ___ so much cake at lunch.", "options": ["didn’t eat", "hadn’t eaten"], "side": 1},
+      {"q": "He wishes he ___ closer to his office. The trip takes an hour.", "options": ["lived", "had lived"], "side": 0},
+      {"q": "We got wet. We wish we ___ an umbrella that day.", "options": ["took", "had taken"], "side": 1},
+      {"q": "I wish it ___ so cold today.", "options": ["weren’t", "hadn’t been"], "side": 0},
+      {"q": "They sold the house in 2015. Now they wish they ___ it.", "options": ["didn’t sell", "hadn’t sold"], "side": 1}
+    ]
+  },
+  {
+    "id": "there-it-have",
+    "sides": [
+      {"topic": "there-is-are", "label": "there is", "example": "**There is** a cat in the garden.", "when": {"ru": "где-то что-то есть", "es": "hay algo en algún lugar", "fr": "il y a quelque chose quelque part", "de": "irgendwo gibt es etwas", "pt": "há algo em algum lugar"}},
+      {"topic": "have-possession", "label": "have", "example": "I **have** a cat.", "when": {"ru": "у кого-то что-то есть", "es": "alguien tiene algo", "fr": "quelqu’un possède quelque chose", "de": "jemand hat etwas", "pt": "alguém tem algo"}},
+      {"topic": "be-present", "label": "it is", "example": "**It is** a cat. **It is** black.", "when": {"ru": "что это или какое оно", "es": "qué es o cómo es", "fr": "ce que c’est ou comment c’est", "de": "was es ist oder wie es ist", "pt": "o que é ou como é"}}
+    ],
+    "questions": [
+      {"q": "___ a bank near the station?", "options": ["Is there", "Do you have", "Is it"], "side": 0},
+      {"q": "Listen to that noise! What is it? — ___ the neighbour’s dog.", "options": ["There’s", "We have", "It’s"], "side": 2},
+      {"q": "___ two brothers and a sister.", "options": ["There are", "I have", "They are"], "side": 1},
+      {"q": "___ some milk in the fridge.", "options": ["There is", "I have", "It is"], "side": 0},
+      {"q": "I like your new bag. ___ beautiful!", "options": ["There is", "You have", "It is"], "side": 2},
+      {"q": "___ a car, so we can drive you home.", "options": ["There is", "We have", "It is"], "side": 1},
+      {"q": "___ no chairs in the room, so we stood.", "options": ["There were", "We are", "They were"], "side": 0},
+      {"q": "What’s that bird? — ___ an owl.", "options": ["There’s", "I have", "It’s"], "side": 2}
+    ]
+  },
+  {
+    "id": "future-perfect-continuous",
+    "sides": [
+      {"topic": "future-continuous", "label": "Future Continuous", "example": "At eight I **will be cooking**.", "when": {"ru": "в этот момент действие будет идти", "es": "en ese momento la acción estará en marcha", "fr": "à ce moment-là, l’action sera en cours", "de": "zu diesem Zeitpunkt läuft die Handlung", "pt": "nesse momento a ação estará em andamento"}},
+      {"topic": "future-perfect", "label": "Future Perfect", "example": "By eight I **will have cooked**.", "when": {"ru": "к этому сроку уже будет готово", "es": "para entonces ya estará hecho", "fr": "d’ici là, ce sera déjà fait", "de": "bis dahin ist es schon fertig", "pt": "até lá já estará pronto"}}
+    ],
+    "questions": [
+      {"q": "Don’t call at nine. I ___ a meeting then.", "options": ["will be having", "will have had"], "side": 0},
+      {"q": "By Friday we ___ the work, and you can have the keys.", "options": ["will be finishing", "will have finished"], "side": 1},
+      {"q": "This time tomorrow I ___ on the beach.", "options": ["will be lying", "will have lain"], "side": 0},
+      {"q": "By the end of the year she ___ three books.", "options": ["will be writing", "will have written"], "side": 1},
+      {"q": "At midnight they ___ over the ocean.", "options": ["will be flying", "will have flown"], "side": 0},
+      {"q": "We’ll be there at seven, but the shop ___ by then.", "options": ["will be closing", "will have closed"], "side": 1},
+      {"q": "Come at ten: the children ___ by then, and we can talk.", "options": ["will be going to bed", "will have gone to bed"], "side": 1},
+      {"q": "You’ll see me at the station. I ___ a red hat.", "options": ["will be wearing", "will have worn"], "side": 0}
+    ]
+  },
+  {
+    "id": "done-by-others",
+    "sides": [
+      {"topic": "past-simple", "label": "did it myself", "example": "I **cut** my hair.", "when": {"ru": "сделал сам", "es": "lo hice yo mismo", "fr": "je l’ai fait moi-même", "de": "ich habe es selbst gemacht", "pt": "eu mesmo fiz"}},
+      {"topic": "have-get-something-done", "label": "had it done", "example": "I **had my hair cut**.", "when": {"ru": "поручил, сделал мастер", "es": "lo encargué, lo hizo un profesional", "fr": "je l’ai fait faire par quelqu’un", "de": "ich habe es machen lassen", "pt": "mandei fazer, um profissional fez"}}
+    ],
+    "questions": [
+      {"q": "I’m no good with cars, so I ___ at the garage.", "options": ["repaired my car", "had my car repaired"], "side": 1},
+      {"q": "We ___ ourselves. It took two days.", "options": ["painted the kitchen", "had the kitchen painted"], "side": 0},
+      {"q": "She went to the hairdresser’s and ___.", "options": ["cut her hair", "had her hair cut"], "side": 1},
+      {"q": "He’s a plumber, so he ___ himself.", "options": ["fixed the pipe", "had the pipe fixed"], "side": 0},
+      {"q": "My tooth hurt, so I went to the dentist and ___.", "options": ["took it out", "had it taken out"], "side": 1},
+      {"q": "They paid a photographer and ___.", "options": ["took a family photo", "had a family photo taken"], "side": 1},
+      {"q": "I opened my toolbox and ___.", "options": ["mended the chair", "had the chair mended"], "side": 0},
+      {"q": "The king was too busy to sit down, but at last he ___ by a famous artist.", "options": ["painted his portrait", "had his portrait painted"], "side": 1}
+    ]
+  }
+]

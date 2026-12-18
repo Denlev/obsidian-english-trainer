@@ -19,6 +19,8 @@ export interface PageIntent {
   fromTraining?: boolean;
   /** Grammar: start the topic's practice immediately. */
   practice?: boolean;
+  /** Training: questions about rules that are easy to mix up; an id, or "all" for the studied ones. */
+  contrast?: string;
   /** Learn New Words (daily lesson): start with this dictionary. */
   pack?: string;
   /** Training: train just these words (keys from rowKey), e.g. a filter of the word table. */
