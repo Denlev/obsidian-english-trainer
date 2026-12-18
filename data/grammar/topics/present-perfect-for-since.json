@@ -6,6 +6,10 @@
     "For — «сколько времени» (for a week), since — «с какого момента» (since Monday).",
     "Вопрос строим с How long have или How long has: How long have you known Kim?"
   ],
+  "pictures": [
+    {"word": "for", "draw": "length", "q": "I have lived here ___ five years.", "form": "for", "wrong": ["since", "from", "during"], "vs": ["start", "past", "now"], "text": "сколько времени", "explain": "Пять лет — это длина отрезка до настоящего, поэтому for."},
+    {"word": "since", "draw": "start", "q": "I have lived here ___ 2020.", "form": "since", "wrong": ["for", "during", "by"], "vs": ["length", "past", "now"], "text": "с какого момента", "explain": "2020 — это точка, с которой всё началось, поэтому since."}
+  ],
   "exercises": [
     {"type":"choice","q":"Rita has had the same desk ___ March.","options":["for","during","since"],"answer":2,"explain":"Март обозначает точку отсчёта, с которой у Риты этот стол.","ru":"У Риты один и тот же стол с марта."},
     {"type":"choice","q":"I’ve known Ali ___ half my life.","options":["for","since","at"],"answer":0,"explain":"Half my life обозначает, сколько длится знакомство, поэтому нужен for.","ru":"Я знаю Али полжизни."},

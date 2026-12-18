@@ -10,6 +10,10 @@
     "Para fazer perguntas, use do ou does. Para negar, use don’t ou doesn’t.",
     "Quando há does ou doesn’t, o outro verbo fica na forma do dicionário, sem to: Does she work?"
   ],
+  "pictures": {
+    "Present Simple": {"text": "um hábito: sempre de novo", "explain": "A ação se repete ontem, hoje e amanhã. É um hábito: Present Simple."},
+    "Fact": {"text": "sempre é verdade", "explain": "Acontece sempre, não só agora. É um fato: Present Simple."}
+  },
   "exercises": [
     {
       "explain": "Mia equivale a she. Como wash termina em -sh, acrescente -es para formar washes.",

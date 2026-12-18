@@ -10,6 +10,10 @@
     "Dans une question, seul have ou has passe devant la personne. Has he been running?",
     "Been + -ing met l’activité ou sa durée au premier plan. La troisième forme peut mettre l’accent sur le résultat."
   ],
+  "pictures": {
+    "Present Perfect Continuous": {"text": "dure jusqu’à maintenant", "explain": "On insiste sur la durée de l’action jusqu’à ce moment. On emploie le Present Perfect Continuous."},
+    "Present Continuous": {"text": "en cours en ce moment", "explain": "L’action a commencé avant et n’est pas finie : elle se déroule maintenant. On emploie le Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "L’attente a commencé il y a vingt minutes et continue. On utilise have been waiting.",

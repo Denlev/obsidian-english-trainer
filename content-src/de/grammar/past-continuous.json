@@ -9,6 +9,10 @@
     "Die Formel lautet was oder were + Verb mit -ing. Was gehört zu I, he, she und it. Were gehört zu you, we und they.",
     "Für die Verneinung nimmst du wasn’t oder weren’t. In der Frage rückt was oder were nach vorn: Were you working?"
   ],
+  "pictures": {
+    "Past Continuous": {"text": "lief gerade um sieben", "explain": "Um sieben hatte die Handlung schon begonnen und war noch nicht zu Ende. Also Past Continuous."},
+    "while": {"text": "zwei Dinge gleichzeitig", "explain": "Beide Handlungen liefen zur selben Zeit. In beiden Teilen steht Past Continuous."}
+  },
   "exercises": [
     {
       "explain": "Du warst gestern um sieben gerade am Kochen. Zu I gehört was, also was cooking.",

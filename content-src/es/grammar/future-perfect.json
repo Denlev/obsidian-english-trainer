@@ -9,6 +9,10 @@
     "La fórmula es will have + tercera forma. Have es igual para todas las personas.",
     "By marca el plazo (by Friday, by then). Until indica hasta cuándo dura algo."
   ],
+  "pictures": {
+    "Future Perfect": {"text": "terminado antes del plazo", "explain": "El viernes el informe ya estará terminado. Usa Future Perfect."},
+    "Future Continuous": {"text": "en marcha mañana a las ocho", "explain": "A las ocho la acción ya habrá empezado y no habrá terminado. Usa Future Continuous."}
+  },
   "exercises": [
     {
       "explain": "Para decir que al mediodía los dos contratos ya estarán firmados, pon signed después de have.",

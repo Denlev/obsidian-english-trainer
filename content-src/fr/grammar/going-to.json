@@ -9,6 +9,10 @@
     "Construis la phrase avec am, is ou are + going to + le verbe comme dans le dictionnaire.",
     "Pour dire « ne… pas », mets not après am, is ou are. Pour poser une question, place am, is ou are devant. Are you going to stay?"
   ],
+  "pictures": {
+    "be going to": {"text": "décidé à l’avance", "explain": "La décision est déjà prise : la peinture est achetée. On emploie be going to."},
+    "will": {"text": "décidé sur le moment", "explain": "La décision est prise à l’instant, en parlant. On emploie will."}
+  },
   "exercises": [
     {
       "explain": "Avec I, mets am devant going to pour parler de ton projet de peindre la porte.",

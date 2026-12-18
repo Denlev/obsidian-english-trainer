@@ -10,6 +10,10 @@
     "In der Frage rückt nur have oder has nach vorn: Has he been running?",
     "Wie lange läuft es schon? Dafür passt oft been + -ing. Wie viel ist fertig? Dafür passt hier have oder has + dritte Verbform."
   ],
+  "pictures": {
+    "Present Perfect Continuous": {"text": "dauert bis jetzt", "explain": "Wichtig ist, wie lange die Handlung bis jetzt gedauert hat. Also Present Perfect Continuous."},
+    "Present Continuous": {"text": "läuft gerade", "explain": "Die Handlung hat schon begonnen und ist noch nicht zu Ende: Sie läuft in diesem Moment. Also Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "Du wartest schon seit zwanzig Minuten und bist noch in der Leitung. Deshalb passt have been waiting.",

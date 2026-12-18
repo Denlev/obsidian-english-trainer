@@ -10,6 +10,10 @@
     "Para perguntar quando uma ação passada aconteceu, normalmente usamos o Past Simple: When did you buy it?",
     "A conversa pode começar com a experiência e passar ao Past Simple quando você conta os detalhes."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "o resultado importa agora", "explain": "As chaves foram perdidas antes, mas o importante é que agora não dá para entrar. Use Present Perfect."},
+    "Past Simple": {"text": "uma vez e pronto", "explain": "A ação está completa no passado, sem ligação com o presente. Use Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Two days ago diz quando você encontrou Sam. Use met no Past Simple.",

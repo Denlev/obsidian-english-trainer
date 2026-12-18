@@ -9,6 +9,10 @@
     "Die Form ist will have + dritte Verbform. Have bleibt für alle gleich.",
     "By gibt an, wann etwas spätestens fertig ist: by Friday, by then. Mit until sagst du, bis wann etwas andauert."
   ],
+  "pictures": {
+    "Future Perfect": {"text": "bis zum Termin fertig", "explain": "Am Freitag ist der Bericht schon fertig. Also Future Perfect."},
+    "Future Continuous": {"text": "läuft morgen um acht", "explain": "Um acht hat die Handlung schon begonnen und ist noch nicht zu Ende. Also Future Continuous."}
+  },
   "exercises": [
     {
       "explain": "Bis Mittag sollen beide Verträge unterschrieben sein. Deshalb folgt auf have die Form signed.",

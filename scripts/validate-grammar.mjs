@@ -208,6 +208,13 @@ for (const meta of syllabus) {
         if (typeof p.q === "string" && p.q.split(GAP).length !== 2) err(at, `q must contain exactly one ${GAP}`);
         checkText(at, p.explain, "explain", { ru: true, max: 200 });
       }
+      if (p.form !== undefined) {
+        for (const k of ["form", "draw"]) checkText(at, p[k], k, { en: true, max: 40 });
+        for (const [k, right] of [["wrong", p.form], ["vs", p.draw]]) {
+          const list = Array.isArray(p[k]) ? p[k] : [];
+          if (list.length !== 3 || new Set([right, ...list]).size !== 4) err(at, `${k}: 3 items that differ from each other and from "${right}"`);
+        }
+      }
       for (const other of p.also ?? []) if (!known.has(other) || other === p.word) err(at, `also: unknown word "${other}"`);
     }
   }

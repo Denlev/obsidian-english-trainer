@@ -10,6 +10,10 @@
     "Pour dire « ne… pas », utilise hadn’t. Dans une question, place had devant la personne : Had they paid?",
     "Si before ou after indique déjà l’ordre, le Past Simple peut suffire."
   ],
+  "pictures": {
+    "Past Perfect": {"text": "avant un autre événement", "explain": "Le train est parti d’abord (1), puis la personne est arrivée à la gare (2). L’événement le plus ancien se met au Past Perfect."},
+    "Past Simple": {"text": "une fois, c’est fini", "explain": "L’action est entièrement passée, sans lien avec le présent. On emploie le Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Le dernier bus était parti avant ton arrivée à l’arrêt. Complète avec had pour former had already left et situer le départ avant ton arrivée.",

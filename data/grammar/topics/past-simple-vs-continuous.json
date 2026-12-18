@@ -7,6 +7,11 @@
     "While обычно ставим перед фоном, when — перед событием.",
     "Два действия подряд — оба в Past Simple: I closed the window and turned on the light."
   ],
+  "pictures": [
+    {"word": "Past Continuous", "draw": "past-process", "q": "At seven I ___ dinner.", "form": "was cooking", "wrong": ["cooked", "have cooked", "am cooking"], "vs": ["past", "now", "series"], "text": "было в процессе в семь", "explain": "В семь часов действие уже шло и ещё не закончилось. Поэтому Past Continuous."},
+    {"word": "Past Simple", "draw": "past", "q": "I ___ Ann yesterday.", "form": "called", "wrong": ["call", "have called", "am calling"], "vs": ["now", "habit", "future"], "text": "один раз, и всё", "explain": "Действие целиком в прошлом и с настоящим не связано. Поэтому Past Simple."},
+    {"word": "when", "draw": "interrupted", "q": "I ___ dinner when the phone rang.", "form": "was cooking", "wrong": ["have cooked", "cook", "am cooking"], "vs": ["series", "parallel", "past"], "text": "фон и событие", "explain": "Готовка — длинный фон, звонок — короткое событие на нём. Фон ставим в Past Continuous."}
+  ],
   "exercises": [
     {"type":"choice","q":"I ___ home when a taxi stopped beside me.","options":["was walking","were walking","was walked"],"answer":0,"explain":"Ходьба уже шла в момент остановки такси, поэтому нужен фон was walking.","ru":"Я шёл домой, когда рядом со мной остановилось такси."},
     {"type":"choice","q":"We were watching a film when the TV suddenly ___ off.","options":["was went","were going","went"],"answer":2,"explain":"Телевизор внезапно выключился во время фильма, поэтому разовое событие выражаем went off.","ru":"Мы смотрели фильм, когда телевизор вдруг выключился."},

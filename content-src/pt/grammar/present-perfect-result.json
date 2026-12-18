@@ -10,6 +10,10 @@
     "Just e already costumam ficar entre have ou has e o verbo. Yet costuma ficar no fim.",
     "Na pergunta, have ou has vem antes de quem faz a ação: Has she finished?"
   ],
+  "pictures": {
+    "Present Perfect": {"text": "o resultado importa agora", "explain": "As chaves foram perdidas antes, mas o importante é que agora não dá para entrar. Use Present Perfect."},
+    "Past Simple": {"text": "uma vez e pronto", "explain": "A ação está completa no passado, sem ligação com o presente. Use Past Simple."}
+  },
   "exercises": [
     {
       "explain": "A tinta molhada mostra o resultado da pintura. Use have just painted para dizer que você acabou de pintar.",

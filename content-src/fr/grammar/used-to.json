@@ -9,6 +9,10 @@
     "Après used to, écris le verbe sous sa forme de base, comme dans used to live.",
     "Après did ou didn’t, écris use to sans d. Did you use to…? I didn’t use to…"
   ],
+  "pictures": {
+    "used to": {"text": "avant oui, maintenant non", "explain": "Cela se répétait autrefois, puis cela s’est arrêté. On emploie used to."},
+    "Present Simple": {"text": "une habitude, encore et encore", "explain": "L’action se répète hier, aujourd’hui et demain. C’est une habitude : Present Simple."}
+  },
   "exercises": [
     {
       "explain": "Pour dire à qui le jardin appartenait avant, utilise used to belong.",

@@ -116,7 +116,7 @@ export class ExerciseCard {
     // The translation helps with meaning; for choice and fix it would give the answer away, so it comes after.
     const ru = ex.ru && (ex.type === "input" || ex.type === "order") ? h("div", { cls: "ew-ex-ru", text: ex.ru }) : null;
     if (ex.type === "picture" && ex.mode === "word") {
-      parts.push(h("div", { cls: "ew-ex-picture" }, [drawing(ex.options[ex.answer], this.i18n.t("picture"))]));
+      parts.push(h("div", { cls: "ew-ex-picture" }, [drawing(ex.draw, this.i18n.t("picture"))]));
     }
     if (ex.type === "picture" && ex.mode === "image") parts.push(this.pictureSentence(ex));
     else if (hasOptions(ex) || ex.type === "input") parts.push(this.gapSentence(), ru);
@@ -129,9 +129,9 @@ export class ExerciseCard {
     if (this.ex.type !== "input" || this.done) this.onRender();
   }
 
-  private pictureSentence(ex: OptionsEx): HTMLElement {
+  private pictureSentence(ex: Extract<Exercise, { type: "picture" }>): HTMLElement {
     const [before, after] = ex.q.split(GAP);
-    return h("div", { cls: "ew-ex-sentence", attr: { lang: "en" } }, [before, h("strong", { cls: "ew-ex-word", text: ex.options[ex.answer] }), after]);
+    return h("div", { cls: "ew-ex-sentence", attr: { lang: "en" } }, [before, h("strong", { cls: "ew-ex-word", text: ex.word }), after]);
   }
 
   private gapSentence(): HTMLElement {

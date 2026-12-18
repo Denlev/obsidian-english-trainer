@@ -7,6 +7,10 @@
     "В вопросе вперёд выходит только have или has: Has he been running?",
     "«Сколько времени занимался» — been + -ing, «сколько сделал» — третья форма."
   ],
+  "pictures": [
+    {"word": "Present Perfect Continuous", "draw": "until-now", "q": "I’m tired. I ___ for two hours.", "form": "have been running", "wrong": ["run", "am running", "had been running"], "vs": ["past", "now", "series"], "text": "длится до сих пор", "explain": "Важно, сколько времени шло действие до этого момента. Поэтому Present Perfect Continuous."},
+    {"word": "Present Continuous", "draw": "now", "q": "Quiet, please: the baby ___.", "form": "is sleeping", "wrong": ["sleeps", "slept", "has slept"], "vs": ["habit", "past", "future"], "text": "идёт прямо сейчас", "explain": "Действие началось раньше и ещё не закончилось: оно идёт в этот момент. Поэтому Present Continuous."}
+  ],
   "exercises": [
     {"type":"choice","q":"I’m still on hold. I ___ for someone to answer for twenty minutes.","options":["am waited","have been waiting","have waiting"],"answer":1,"explain":"Ожидание началось двадцать минут назад и продолжается, поэтому нужна форма have been waiting.","ru":"Я всё ещё на линии. Я уже двадцать минут жду, пока кто-нибудь ответит."},
     {"type":"choice","q":"Why are your hands so dirty? ___ in the garden?","options":["Have you been digging","Have you digging","Do you been digging"],"answer":0,"explain":"Грязные руки указывают на недавнюю работу в саду, о которой спрашиваем с have been digging.","ru":"Почему у тебя такие грязные руки? Ты копался в саду?"},

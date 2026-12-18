@@ -10,6 +10,10 @@
     "Bei Fragen wie Will you be using the car? rückt nur will vor you.",
     "Mit dieser Form kannst du höflich nach den Plänen anderer fragen."
   ],
+  "pictures": {
+    "Future Continuous": {"text": "läuft morgen um acht", "explain": "Um acht hat die Handlung schon begonnen und ist noch nicht zu Ende. Also Future Continuous."},
+    "Future Simple": {"text": "ein Ereignis in der Zukunft", "explain": "Es ist eine einzelne, ganze Handlung in der Zukunft. Also Future Simple."}
+  },
   "exercises": [
     {
       "explain": "Um sechs läuft gerade das letzte Vorsprechen. Deshalb folgt auf will die Form be holding.",

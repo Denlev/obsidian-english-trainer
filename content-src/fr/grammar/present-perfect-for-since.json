@@ -9,6 +9,10 @@
     "For répond à « depuis combien de temps ? » (for a week). Since répond à « depuis quand ? » (since Monday).",
     "Pour demander depuis combien de temps, commence par How long have ou How long has. How long have you known Kim?"
   ],
+  "pictures": {
+    "for": {"text": "pendant combien de temps", "explain": "Cinq ans, c’est la durée jusqu’à maintenant. On emploie for."},
+    "since": {"text": "depuis quel moment", "explain": "2020 est le point de départ. On emploie since."}
+  },
   "exercises": [
     {
       "explain": "Rita a ce bureau depuis mars. Since indique le point de départ.",

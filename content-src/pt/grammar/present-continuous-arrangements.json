@@ -9,6 +9,11 @@
     "Tomorrow, tonight e on Friday são pistas de que é no futuro. Às vezes, a situação já deixa isso claro.",
     "Use o Present Continuous para destacar um plano marcado. Going to também serve para uma intenção sem nada marcado."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "combinado, com data", "explain": "Há um combinado e um dia, como na agenda. Use Present Continuous."},
+    "be going to": {"text": "decidido antes", "explain": "A decisão já foi tomada: a tinta está comprada. Use be going to."},
+    "will": {"text": "decidido na hora", "explain": "A decisão é tomada neste momento, durante a fala. Use will."}
+  },
   "exercises": [
     {
       "explain": "A mesa já está reservada. Com we, use are eating para falar do jantar marcado.",

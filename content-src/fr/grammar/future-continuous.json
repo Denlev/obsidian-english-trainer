@@ -10,6 +10,10 @@
     "Dans une question comme Will you be using the car?, seul will passe devant you.",
     "Cette forme permet de se renseigner poliment sur ce que quelqu’un prévoit."
   ],
+  "pictures": {
+    "Future Continuous": {"text": "en cours demain à huit heures", "explain": "À huit heures, l’action aura commencé et ne sera pas finie. On emploie le Future Continuous."},
+    "Future Simple": {"text": "un seul événement à venir", "explain": "C’est une action complète dans le futur. On emploie le Future Simple."}
+  },
   "exercises": [
     {
       "explain": "À six heures, les auditions seront en cours. Mets be holding après will.",

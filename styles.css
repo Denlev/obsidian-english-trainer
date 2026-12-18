@@ -4180,6 +4180,57 @@ button.ew-term:focus-visible {
   opacity: 0.75;
   stroke: none;
 }
+.ew-pic.is-timeline .ew-pic-axis {
+  stroke: var(--text-muted);
+  stroke-width: 1.4;
+}
+.ew-pic.is-timeline .ew-pic-now {
+  stroke-width: 1.8;
+}
+.ew-pic .ew-pic-bar {
+  fill: var(--ew-accent);
+  stroke: none;
+}
+.ew-pic .ew-pic-event {
+  fill: var(--text-normal);
+  stroke: var(--background-primary);
+  stroke-width: 1.4;
+}
+.ew-pic .ew-pic-soft {
+  fill: color-mix(in srgb, var(--ew-accent) 16%, transparent);
+  stroke: none;
+}
+.ew-pic .ew-pic-ring {
+  stroke: var(--ew-accent);
+  stroke-width: 2;
+}
+.ew-pic .ew-pic-tag {
+  fill: var(--text-normal);
+  stroke: none;
+  font-family: var(--font-interface);
+  font-size: 10px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+.ew-root ul.ew-pic-grid.is-wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  justify-content: stretch;
+}
+.ew-pic-grid.is-wide .ew-pic {
+  max-width: 250px;
+}
+.ew-pic-example {
+  margin: 2px 0;
+}
+.ew-pic-example b {
+  color: var(--ew-accent);
+}
+.ew-ex-picture .ew-pic.is-timeline {
+  max-width: 320px;
+}
+.ew-pic-options .ew-pic.is-timeline {
+  max-width: 250px;
+}
 .ew-gr-pictures {
   display: flex;
   flex-direction: column;

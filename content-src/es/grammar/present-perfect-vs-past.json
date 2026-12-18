@@ -10,6 +10,10 @@
     "Si preguntas cuándo ocurrió una acción concreta, suele tocar Past Simple: When did you buy it?",
     "Puedes empezar por la experiencia (Have you ever…?) y pasar a Past Simple para contar cuándo ocurrió."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "el resultado se nota ahora", "explain": "Las llaves se perdieron antes, pero importa que ahora no se puede entrar. Usa Present Perfect."},
+    "Past Simple": {"text": "una vez y ya está", "explain": "La acción está completa en el pasado y no se conecta con el presente. Usa Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Two days ago sitúa el encuentro dos días atrás, así que usa met.",

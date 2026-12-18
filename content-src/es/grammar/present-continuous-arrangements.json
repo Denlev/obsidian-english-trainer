@@ -9,6 +9,11 @@
     "El futuro se entiende por el contexto o por palabras como tomorrow, tonight y on Friday.",
     "Para destacar que un plan ya está organizado, usa el Present Continuous. Para contar qué piensas hacer, puedes usar going to."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "hay una cita con fecha", "explain": "Hay un acuerdo y un día, como una cita en el calendario. Usa Present Continuous."},
+    "be going to": {"text": "ya estaba decidido", "explain": "La decisión es anterior: la pintura ya está comprada. Usa be going to."},
+    "will": {"text": "se decide en el momento", "explain": "La decisión se toma en este momento, al hablar. Usa will."}
+  },
   "exercises": [
     {
       "explain": "La reserva indica que el plan ya está organizado. Con we, pon are delante de eating.",

@@ -10,6 +10,10 @@
     "In Fragen wie Do you eat? helfen do oder does. Für Are you eating? brauchst du am, is oder are.",
     "Every day und usually weisen oft auf Gewohnheiten hin, now und Look! oft auf etwas, das gerade passiert. Die Situation entscheidet."
   ],
+  "pictures": {
+    "Present Simple": {"text": "Gewohnheit: immer wieder", "explain": "Die Handlung wiederholt sich gestern, heute und morgen. Das ist eine Gewohnheit, also Present Simple."},
+    "Present Continuous": {"text": "läuft gerade", "explain": "Die Handlung hat schon begonnen und ist noch nicht zu Ende: Sie läuft in diesem Moment. Also Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "Look! lenkt den Blick auf jemanden, der die Wand gerade streicht. Deshalb passt is painting.",

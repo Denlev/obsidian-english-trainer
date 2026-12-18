@@ -9,6 +9,10 @@
     "Fórmula: will have been + verbo con -ing.",
     "Puedes indicar la duración con for y el momento futuro con by o in."
   ],
+  "pictures": {
+    "Future Perfect Continuous": {"text": "cuánto durará hasta la fecha", "explain": "Calculamos cuánto habrá durado la acción al llegar mayo. Usa Future Perfect Continuous."},
+    "Future Perfect": {"text": "terminado antes del plazo", "explain": "El viernes el informe ya estará terminado. Usa Future Perfect."}
+  },
   "exercises": [
     {
       "explain": "Para expresar cuánto tiempo llevará dirigiendo la sucursal en abril, completa have been managing.",

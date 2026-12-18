@@ -10,6 +10,10 @@
     "Just y already suelen ir entre have o has y la tercera forma. Yet suele ir al final.",
     "Para preguntar, pon have o has delante de la persona o cosa: Has she finished?"
   ],
+  "pictures": {
+    "Present Perfect": {"text": "el resultado se nota ahora", "explain": "Las llaves se perdieron antes, pero importa que ahora no se puede entrar. Usa Present Perfect."},
+    "Past Simple": {"text": "una vez y ya está", "explain": "La acción está completa en el pasado y no se conecta con el presente. Usa Past Simple."}
+  },
   "exercises": [
     {
       "explain": "La pintura aún está húmeda porque acabas de pintar. Usa have just painted.",

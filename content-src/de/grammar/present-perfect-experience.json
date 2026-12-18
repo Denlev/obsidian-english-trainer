@@ -10,6 +10,10 @@
     "Ever heißt hier „schon einmal“, never „noch nie“. Bei never brauchst du kein not.",
     "Liegt das Ereignis in einer genannten, abgeschlossenen Zeit, nimmst du das Past Simple (I went there in 2019)."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "schon erlebt, egal wann", "explain": "Wir zählen, was bis jetzt im Leben passiert ist, ohne Datum. Also Present Perfect."},
+    "Past Simple": {"text": "einmal und vorbei", "explain": "Die Handlung liegt ganz in der Vergangenheit und hat keine Verbindung zu jetzt. Also Past Simple."}
+  },
   "exercises": [
     {
       "explain": "In der Frage nach der Erfahrung mit Nachtzügen brauchst du die dritte Verbform taken.",

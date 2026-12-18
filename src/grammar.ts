@@ -84,11 +84,14 @@ export interface FixEx {
   ru?: string;
 }
 
-/** A question about a drawing: choose the word for the picture, or the picture for the sentence. Options are picture words. */
+/** A question about a drawing: choose the word for the picture ("word"), or the picture for the sentence ("image", options are drawings). */
 export interface PictureEx {
   type: "picture";
   mode: "word" | "image";
   q: string;
+  /** The right word for the gap and the drawing of it. */
+  word: string;
+  draw: string;
   options: string[];
   answer: number;
   explain: string;
@@ -196,8 +199,8 @@ const PRACTICE_MIX: [Exercise["type"], number][] = [
 
 /** Topics with drawings: the pictures take the place of some easier questions. */
 const PICTURE_MIX: [Exercise["type"], number][] = [
-  ["picture", 4],
-  ["choice", 1],
+  ["picture", 3],
+  ["choice", 2],
   ["fix", 1],
   ["order", 2],
   ["input", 2],
@@ -258,7 +261,8 @@ export function dueTopics(topics: GrammarTopic[], progress: Record<string, Gramm
 
 /** Sentence of an exercise as plain text (for lists and the error-correction answer). */
 export function exerciseText(ex: Exercise): string {
-  if (ex.type === "choice" || ex.type === "picture") return ex.q.replace(GAP, ex.options[ex.answer]);
+  if (ex.type === "choice") return ex.q.replace(GAP, ex.options[ex.answer]);
+  if (ex.type === "picture") return ex.q.replace(GAP, ex.word);
   if (ex.type === "input") return ex.q.replace(GAP, ex.answers[0]);
   if (ex.type === "order") return ex.answer;
   return ex.correct;

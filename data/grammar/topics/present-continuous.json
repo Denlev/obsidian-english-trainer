@@ -8,6 +8,10 @@
     "«Не» — not после am, is, are. Вопрос — am, is, are выходят вперёд: Is she reading?",
     "Пишем: write → writing, run → running, play → playing."
   ],
+  "pictures": [
+    {"word": "Present Continuous", "draw": "now", "q": "Quiet, please: the baby ___.", "form": "is sleeping", "wrong": ["sleeps", "slept", "has slept"], "vs": ["habit", "past", "future"], "text": "идёт прямо сейчас", "explain": "Действие началось раньше и ещё не закончилось: оно идёт в этот момент. Поэтому Present Continuous."},
+    {"word": "Present Simple", "draw": "habit", "q": "I ___ coffee every morning.", "form": "drink", "wrong": ["am drinking", "drank", "was drinking"], "vs": ["now", "past", "future"], "text": "привычка: снова и снова", "explain": "Действие повторяется: вчера, сегодня и завтра. Это привычка, поэтому Present Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"Look! The dog ___ in the pond.","options":["swimming","is swimming","is swiming"],"answer":1,"explain":"С the dog ставим is, а в форме swimming удваиваем конечную m глагола swim.","ru":"Смотри! Собака плавает в пруду."},
     {"type":"choice","q":"The guests ___ their coats right now.","options":["are taking off","is taking off","are take off"],"answer":0,"explain":"Гостей несколько и они сейчас снимают пальто, поэтому используем are taking off.","ru":"Гости сейчас снимают пальто."},

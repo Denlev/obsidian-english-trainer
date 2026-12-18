@@ -10,6 +10,10 @@
     "Ever significa «alguna vez» y never, «nunca». Con never no añadas not.",
     "Usa el Past Simple si dices cuándo ocurrió en un momento del pasado que ya terminó: I went there in 2019."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "alguna vez, no importa cuándo", "explain": "Contamos lo vivido hasta ahora sin decir la fecha. Usa Present Perfect."},
+    "Past Simple": {"text": "una vez y ya está", "explain": "La acción está completa en el pasado y no se conecta con el presente. Usa Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Para preguntar por la experiencia de viajar en tren, usa have con taken, la tercera forma de take.",

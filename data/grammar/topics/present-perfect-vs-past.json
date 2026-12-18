@@ -7,6 +7,10 @@
     "Вопрос When и слово ago — всегда Past Simple: When did you buy it?",
     "Начинаем с опыта (Have you ever…?), а детали с датой — в Past Simple."
   ],
+  "pictures": [
+    {"word": "Present Perfect", "draw": "result", "q": "I ___ my keys. I can’t get in.", "form": "have lost", "wrong": ["lose", "am losing", "was losing"], "vs": ["past", "now", "habit"], "text": "результат виден сейчас", "explain": "Ключи потеряны раньше, но важно, что сейчас не войти. Поэтому Present Perfect."},
+    {"word": "Past Simple", "draw": "past", "q": "I ___ Ann yesterday.", "form": "called", "wrong": ["call", "have called", "am calling"], "vs": ["now", "habit", "future"], "text": "один раз, и всё", "explain": "Действие целиком в прошлом и с настоящим не связано. Поэтому Past Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"I ___ Sam at the market two days ago.","options":["have met","met","have meet"],"answer":1,"explain":"Two days ago обозначает закончившийся момент встречи, поэтому выбираем met.","ru":"Я встретила Сэма на рынке два дня назад."},
     {"type":"choice","q":"Last winter we ___ a room near the station.","options":["have rented","have rent","rented"],"answer":2,"explain":"Аренда относится к закончившейся зиме, поэтому подойдёт rented.","ru":"Прошлой зимой мы снимали комнату рядом с вокзалом."},

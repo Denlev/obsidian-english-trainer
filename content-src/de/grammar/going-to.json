@@ -9,6 +9,10 @@
     "Die Formel lautet am, is oder are + going to + Verb in der Grundform.",
     "Setz not nach am, is oder are. In Fragen rückt am, is oder are nach vorn: Are you going to stay?"
   ],
+  "pictures": {
+    "be going to": {"text": "schon vorher entschieden", "explain": "Die Entscheidung ist schon gefallen: Die Farbe ist gekauft. Also be going to."},
+    "will": {"text": "gerade erst entschieden", "explain": "Die Entscheidung fällt in diesem Moment, beim Sprechen. Also will."}
+  },
   "exercises": [
     {
       "explain": "Zu I gehört am. Mit am going to paint erzählst du, dass du die Tür streichen willst.",

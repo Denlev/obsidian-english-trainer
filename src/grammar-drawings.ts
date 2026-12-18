@@ -3,7 +3,7 @@
  * Colours come from CSS (.ew-pic-*), so the drawings follow the light and dark themes.
  */
 
-export type Shape = [tag: "path" | "circle" | "rect" | "ellipse", cls: string, attrs: Record<string, string | number>];
+export type Shape = [tag: "path" | "circle" | "rect" | "ellipse" | "text", cls: string, attrs: Record<string, string | number>];
 
 const path = (cls: string, d: string): Shape => ["path", cls, { d }];
 const rect = (cls: string, x: number, y: number, width: number, height: number, rx = 1.5): Shape => ["rect", cls, { x, y, width, height, rx }];
@@ -52,4 +52,43 @@ export const DRAWINGS: Record<string, Shape[]> = {
   around: [...box(36, 32, 20, 16), ...way("M16 29C24 6 80 4 82 36C82 68 34 72 20 56", 16, 51, -125), ...ball(13, 39)],
   "from … to": [ground(62, 4, 94), ...box(6, 40, 16, 22, 6), ...box(68, 40, 16, 22, 6), ...ball(37, 54.5), ...way("M48 54.5H62", 65, 54.5)],
   "away from": [ground(62, 8, 92), ...box(10, 36, 24, 26), ...ball(52, 54.5), ...way("M63 54.5H82", 86, 54.5)],
+};
+
+/*
+ * Time lines for tenses, 144 x 60. The accent colour is the action the sentence is about: a dot is a whole
+ * event, a bar is a process. The dark dot or bar is the other event.
+ */
+const AXIS = 36;
+const tag = (x: number, y: number, text: string): Shape => ["text", "tag", { x, y, text }];
+const line = (now: number): Shape[] => [path("axis", `M6 ${AXIS}H136M132 ${AXIS - 3.5}L137 ${AXIS}L132 ${AXIS + 3.5}`), path("now", `M${now} 27V45`), tag(now, 56, "now")];
+const dot = (x: number, cls = "ball"): Shape => ["circle", cls, { cx: x, cy: AXIS, r: 5.5 }];
+const bar = (from: number, to: number, cls = "bar", y = AXIS): Shape => rect(cls, from, y - 4, to - from, 8, 4);
+const mark = (x: number, text: string): Shape[] => [path("gap", `M${x} 17V${AXIS}`), tag(x, 12, text)];
+const span = (from: number, to: number, text: string): Shape[] => [path("gap", `M${from} 26V20H${to}V26`), tag((from + to) / 2, 14, text)];
+const link = (from: number, to: number): Shape[] => way(`M${from} 27Q${(from + to) / 2} 2 ${to - 3} 23`, to - 1, 27, 62);
+
+export const TIMELINES: Record<string, Shape[]> = {
+  habit: [...[20, 46, 72, 98, 122].map((x) => dot(x)), ...line(72)],
+  always: [bar(8, 128), ...line(72)],
+  now: [bar(50, 94), ...line(72)],
+  past: [...line(108), dot(48)],
+  series: [...line(116), dot(22), dot(52), dot(82), tag(22, 24, "1"), tag(52, 24, "2"), tag(82, 24, "3")],
+  "past-process": [...line(118), bar(22, 82), ...mark(52, "7:00")],
+  parallel: [...line(118), bar(22, 86), bar(22, 86, "event", 22)],
+  interrupted: [...line(118), bar(18, 88), dot(62, "event")],
+  decision: [...line(44), dot(104), ...link(44, 104), tag(32, 20, "!")],
+  intention: [...line(66), dot(26, "event"), dot(110), ...link(26, 110)],
+  arrangement: [...line(40), dot(100), rect("front", 86, 5, 28, 20, 2.5), path("now", "M86 11H114"), tag(100, 21.5, "Fri")],
+  experience: [rect("soft", 10, 24, 98, 24, 4), ...line(108), dot(28), dot(56), dot(84), tag(28, 19, "?"), tag(56, 19, "?"), tag(84, 19, "?")],
+  result: [...line(106), dot(48), ...link(48, 106), ["circle", "ring", { cx: 106, cy: AXIS, r: 6.5 }]],
+  length: [...line(110), bar(34, 110), ...span(34, 110, "5 years")],
+  start: [...line(110), bar(34, 110), ...mark(34, "2020")],
+  "until-now": [...line(110), bar(48, 110), ...span(48, 110, "2 hours")],
+  before: [...line(122), dot(36), dot(84, "event"), tag(36, 24, "1"), tag(84, 24, "2")],
+  "process-before": [...line(122), bar(20, 76), dot(90, "event"), tag(48, 24, "1"), tag(90, 24, "2")],
+  ended: [...line(116), dot(16), dot(34), dot(52), dot(70), path("line", "M86 32l8 8M94 32l-8 8")],
+  future: [...line(40), dot(100)],
+  "future-process": [...line(30), bar(68, 124), ...mark(96, "8:00")],
+  deadline: [...line(28), dot(72), ...mark(108, "Friday")],
+  "length-by": [bar(16, 106), ...line(46), ...mark(106, "May")],
 };

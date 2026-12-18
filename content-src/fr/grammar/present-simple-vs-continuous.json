@@ -10,6 +10,10 @@
     "Pour poser une question, utilise do ou does au Present Simple et am, is ou are au Present Continuous.",
     "Every day et usually signalent souvent une habitude. Now et Look! attirent l’attention sur l’instant. En cas de doute, regarde la situation."
   ],
+  "pictures": {
+    "Present Simple": {"text": "une habitude, encore et encore", "explain": "L’action se répète hier, aujourd’hui et demain. C’est une habitude : Present Simple."},
+    "Present Continuous": {"text": "en cours en ce moment", "explain": "L’action a commencé avant et n’est pas finie : elle se déroule maintenant. On emploie le Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "Look invite à regarder ce qui se passe sous tes yeux, donc écris is painting.",

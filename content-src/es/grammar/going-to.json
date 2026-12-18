@@ -9,6 +9,10 @@
     "La fórmula es am, is o are + going to + verbo en su forma básica.",
     "Pon not después de am, is o are para negar. Para preguntar, adelanta am, is o are: Are you going to stay?"
   ],
+  "pictures": {
+    "be going to": {"text": "ya estaba decidido", "explain": "La decisión es anterior: la pintura ya está comprada. Usa be going to."},
+    "will": {"text": "se decide en el momento", "explain": "La decisión se toma en este momento, al hablar. Usa will."}
+  },
   "exercises": [
     {
       "explain": "Con I, pon am antes de going to para contar que ya has decidido pintar la puerta.",

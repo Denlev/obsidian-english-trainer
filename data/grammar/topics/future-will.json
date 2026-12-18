@@ -7,6 +7,10 @@
     "«Не» — won’t. Вопрос — will выходит вперёд: Will she call?",
     "Решил сейчас — will, решил заранее — going to."
   ],
+  "pictures": [
+    {"word": "will", "draw": "decision", "q": "It’s cold. I ___ the window.", "form": "will close", "wrong": ["closed", "close", "have closed"], "vs": ["intention", "past", "now"], "text": "решили в этот момент", "explain": "Решение появилось прямо во время разговора. Поэтому will."},
+    {"word": "be going to", "draw": "intention", "q": "I bought some paint. I ___ the kitchen.", "form": "am going to paint", "wrong": ["paint", "painted", "was painting"], "vs": ["decision", "past", "habit"], "text": "решили заранее", "explain": "Решение уже принято раньше: краска куплена. Поэтому be going to."}
+  ],
   "exercises": [
     {"type":"choice","q":"You're carrying two bags. I ___ take one for you.","options":["will to","will","am will"],"answer":1,"explain":"Помощь предлагают прямо сейчас, поэтому после I ставим will перед take.","ru":"У тебя две сумки. Я понесу одну."},
     {"type":"choice","q":"I think the new shop will ___ busy tomorrow.","options":["is","to be","be"],"answer":2,"explain":"В прогнозе после will нужна начальная форма be.","ru":"Думаю, завтра в новом магазине будет много покупателей."},

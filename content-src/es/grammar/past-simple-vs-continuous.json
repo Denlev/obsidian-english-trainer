@@ -10,6 +10,11 @@
     "While suele introducir lo que estaba pasando. When puede introducir esa situación o el hecho que ocurrió.",
     "Para contar dos hechos completos seguidos, usa Past Simple: I closed the window and turned on the light."
   ],
+  "pictures": {
+    "Past Continuous": {"text": "en marcha a las siete", "explain": "A las siete la acción ya había empezado y no había terminado. Usa Past Continuous."},
+    "Past Simple": {"text": "una vez y ya está", "explain": "La acción está completa en el pasado y no se conecta con el presente. Usa Past Simple."},
+    "when": {"text": "el fondo y el suceso", "explain": "Cocinar es el fondo largo y la llamada es un suceso corto. El fondo va en Past Continuous."}
+  },
   "exercises": [
     {
       "explain": "Ya ibas caminando a casa cuando paró el taxi, así que usa was walking.",

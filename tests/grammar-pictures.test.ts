@@ -2,13 +2,15 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { join } from "node:path";
 import { readGrammarTopics } from "../scripts/build-content.ts";
-import { pickPractice, pickReview, PRACTICE_SIZE } from "../src/grammar.ts";
-import { DRAWINGS } from "../src/grammar-drawings.ts";
-import { picturesIn, pictureExercises, withPictureExercises } from "../src/grammar-pictures.ts";
+import { exerciseText, pickPractice, pickReview, PRACTICE_SIZE } from "../src/grammar.ts";
+import { DRAWINGS, TIMELINES } from "../src/grammar-drawings.ts";
+import { hasTimelines, picturesIn, pictureExercises, withPictureExercises } from "../src/grammar-pictures.ts";
 import { learnerGrammar } from "../src/i18n/content.ts";
 import { grammarOverlayProblem } from "../src/i18n/grammar-overlay.ts";
 
-const topics = readGrammarTopics(join(import.meta.dirname, "..")).filter((t) => t.pictures);
+const all = readGrammarTopics(join(import.meta.dirname, "..")).filter((t) => t.pictures);
+const tenses = all.filter(hasTimelines);
+const topics = all.filter((t) => !hasTimelines(t));
 
 test("every picture has a drawing and every question has one right answer", () => {
   assert.equal(topics.length, 2);
@@ -31,13 +33,30 @@ test("every picture has a drawing and every question has one right answer", () =
   }
 });
 
+test("time lines: every tense question has its drawing, its form and different options", () => {
+  assert.equal(tenses.length, 20);
+  for (const { id, pictures = [] } of tenses) {
+    assert.ok(pictures.length >= 2, id);
+    const exercises = pictureExercises(pictures);
+    assert.equal(exercises.length, pictures.length * 2, id);
+    for (const ex of exercises) {
+      const where = `${id}: ${ex.q}`;
+      assert.equal(new Set(ex.options).size, 4, where);
+      assert.equal(ex.options[ex.answer], ex.mode === "word" ? ex.word : ex.draw, where);
+      for (const name of ex.mode === "image" ? ex.options : [ex.draw]) assert.ok(TIMELINES[name], `${where}: no drawing ${name}`);
+      assert.ok(ex.explain && !exerciseText(ex).includes("___"), where);
+    }
+    assert.deepEqual(picturesIn(withPictureExercises({ ...tenses[0], pictures }), "anything"), pictures);
+  }
+});
+
 test("practice mixes pictures with writing, reviews ask at most one", () => {
   const plain = topics[0];
   const topic = withPictureExercises(plain);
   assert.deepEqual(topic.exercises.slice(0, plain.exercises.length), plain.exercises);
   const types = pickPractice(topic).map((i) => topic.exercises[i].type);
   assert.equal(types.length, PRACTICE_SIZE);
-  assert.equal(types.filter((t) => t === "picture").length, 4);
+  assert.equal(types.filter((t) => t === "picture").length, 3);
   for (const type of ["choice", "fix", "order", "input"]) assert.ok(types.includes(type as never));
   for (let i = 0; i < 30; i++) assert.ok(pickReview(topic).filter((n) => ["choice", "picture"].includes(topic.exercises[n].type)).length <= 1);
 });

@@ -10,6 +10,10 @@
     "En una pregunta como Will you be using the car?, solo will pasa delante de you.",
     "Esta forma también sirve para preguntar con amabilidad por los planes de alguien."
   ],
+  "pictures": {
+    "Future Continuous": {"text": "en marcha mañana a las ocho", "explain": "A las ocho la acción ya habrá empezado y no habrá terminado. Usa Future Continuous."},
+    "Future Simple": {"text": "un solo hecho en el futuro", "explain": "Es una acción completa en el futuro. Usa Future Simple."}
+  },
   "exercises": [
     {
       "explain": "A las seis estarán en plena audición. Después de will, pon be holding.",

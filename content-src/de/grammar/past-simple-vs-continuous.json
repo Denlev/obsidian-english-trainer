@@ -10,6 +10,11 @@
     "While bedeutet „während“. When kann hier das Ereignis oder die laufende Handlung einleiten.",
     "Zwei Handlungen nacheinander kannst du im Past Simple erzählen: I closed the window and turned on the light."
   ],
+  "pictures": {
+    "Past Continuous": {"text": "lief gerade um sieben", "explain": "Um sieben hatte die Handlung schon begonnen und war noch nicht zu Ende. Also Past Continuous."},
+    "Past Simple": {"text": "einmal und vorbei", "explain": "Die Handlung liegt ganz in der Vergangenheit und hat keine Verbindung zu jetzt. Also Past Simple."},
+    "when": {"text": "Hintergrund und Ereignis", "explain": "Das Kochen ist der lange Hintergrund, der Anruf ein kurzes Ereignis. Der Hintergrund steht im Past Continuous."}
+  },
   "exercises": [
     {
       "explain": "Du warst schon auf dem Heimweg, als das Taxi anhielt. Dafür passt was walking.",

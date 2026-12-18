@@ -7,6 +7,10 @@
     "«Не» и вопрос строим с помощником: don’t или doesn’t, do или does.",
     "Хвостик -s один на предложение: если есть does или doesn’t, глагол без -s — Does she work?"
   ],
+  "pictures": [
+    {"word": "Present Simple", "draw": "habit", "q": "I ___ coffee every morning.", "form": "drink", "wrong": ["am drinking", "drank", "was drinking"], "vs": ["now", "past", "future"], "text": "привычка: снова и снова", "explain": "Действие повторяется: вчера, сегодня и завтра. Это привычка, поэтому Present Simple."},
+    {"word": "Fact", "draw": "always", "q": "Water ___ at 100 degrees.", "form": "boils", "wrong": ["is boiling", "boiled", "will be boiling"], "vs": ["now", "past", "ended"], "text": "верно всегда", "explain": "Так бывает всегда, а не только сейчас. Это факт, поэтому Present Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"Mia ___ the dishes after dinner.","options":["wash","washes","washs"],"answer":1,"explain":"Mia — это she, а после -sh в утверждении добавляется -es: washes.","ru":"Миа моет посуду после ужина."},
     {"type":"choice","q":"Our neighbours ___ fresh eggs at the market.","options":["sell","sells","are sell"],"answer":0,"explain":"Речь о нескольких соседях, поэтому в Present Simple подходит простая форма sell.","ru":"Наши соседи продают свежие яйца на рынке."},
