@@ -238,6 +238,8 @@ export const en = {
   findMistake: "Find the mistake",
   choosePicture: "Choose the picture",
   grammarPictures: "In pictures",
+  miniDialogue: "Mini dialogue",
+  listenDialogue: "Listen",
   dontMixUp: "Don’t mix up",
   similarTopics: "Similar topics",
   similarTopicsDescription: "Mixed questions about similar rules, with no hint which one you need.",

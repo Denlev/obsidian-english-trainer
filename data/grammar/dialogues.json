@@ -1,0 +1,1016 @@
+{
+  "be-present": [
+    {"en": "Hi! I **am** Leo. I **am** new here.", "ru": "Привет! Я Лео. Я здесь новенький.", "es": "¡Hola! Soy Leo. Soy nuevo aquí.", "fr": "Salut ! Je suis Leo. Je suis nouveau ici.", "de": "Hallo! Ich bin Leo. Ich bin neu hier.", "pt": "Oi! Eu sou o Leo. Sou novo aqui."},
+    {"en": "Welcome! My name **is** Ann.", "ru": "Добро пожаловать! Меня зовут Энн.", "es": "¡Bienvenido! Me llamo Ann.", "fr": "Bienvenue ! Je m’appelle Ann.", "de": "Willkommen! Ich heiße Ann.", "pt": "Bem-vindo! Meu nome é Ann."},
+    {"en": "It **is** cold in this office.", "ru": "В этом офисе холодно.", "es": "Hace frío en esta oficina.", "fr": "Il fait froid dans ce bureau.", "de": "Es ist kalt in diesem Büro.", "pt": "Está frio neste escritório."},
+    {"en": "Yes, the windows **are** old.", "ru": "Да, окна старые.", "es": "Sí, las ventanas son viejas.", "fr": "Oui, les fenêtres sont vieilles.", "de": "Ja, die Fenster sind alt.", "pt": "Sim, as janelas são velhas."}
+  ],
+  "be-questions-negatives": [
+    {"en": "**Are** you ready?", "ru": "Ты готова?", "es": "¿Estás lista?", "fr": "Tu es prête ?", "de": "Bist du fertig?", "pt": "Você está pronta?"},
+    {"en": "No, I**’m not**. Where **is** my bag?", "ru": "Нет. Где моя сумка?", "es": "No. ¿Dónde está mi bolso?", "fr": "Non. Où est mon sac ?", "de": "Nein. Wo ist meine Tasche?", "pt": "Não. Onde está minha bolsa?"},
+    {"en": "**Is** it in the kitchen?", "ru": "Она на кухне?", "es": "¿Está en la cocina?", "fr": "Il est dans la cuisine ?", "de": "Ist sie in der Küche?", "pt": "Está na cozinha?"},
+    {"en": "No, it **isn’t**. Oh, it’s on my back!", "ru": "Нет. Ой, она у меня на спине!", "es": "No. ¡Ah, la llevo en la espalda!", "fr": "Non. Oh, il est sur mon dos !", "de": "Nein. Oh, sie ist auf meinem Rücken!", "pt": "Não. Ah, está nas minhas costas!"}
+  ],
+  "plural-nouns": [
+    {"en": "I need two **boxes** and six **eggs**.", "ru": "Мне нужны две коробки и шесть яиц.", "es": "Necesito dos cajas y seis huevos.", "fr": "Il me faut deux boîtes et six œufs.", "de": "Ich brauche zwei Schachteln und sechs Eier.", "pt": "Preciso de duas caixas e seis ovos."},
+    {"en": "Anything for the **children**?", "ru": "Что-нибудь для детей?", "es": "¿Algo para los niños?", "fr": "Quelque chose pour les enfants ?", "de": "Etwas für die Kinder?", "pt": "Algo para as crianças?"},
+    {"en": "Yes, three **toothbrushes**, please.", "ru": "Да, три зубные щётки, пожалуйста.", "es": "Sí, tres cepillos de dientes, por favor.", "fr": "Oui, trois brosses à dents, s’il vous plaît.", "de": "Ja, drei Zahnbürsten, bitte.", "pt": "Sim, três escovas de dentes, por favor."},
+    {"en": "Small ones for small **teeth**. Here you are!", "ru": "Маленькие для маленьких зубов. Вот, держите!", "es": "Pequeños para dientes pequeños. ¡Aquí tiene!", "fr": "Des petites pour de petites dents. Voilà !", "de": "Kleine für kleine Zähne. Bitte schön!", "pt": "Pequenas para dentes pequenos. Aqui está!"}
+  ],
+  "demonstratives": [
+    {"en": "How much is **this** cup?", "ru": "Сколько стоит эта чашка?", "es": "¿Cuánto cuesta esta taza?", "fr": "Combien coûte cette tasse ?", "de": "Was kostet diese Tasse?", "pt": "Quanto custa esta xícara?"},
+    {"en": "Five dollars. And **those** plates are ten.", "ru": "Пять долларов. А те тарелки — десять.", "es": "Cinco dólares. Y aquellos platos, diez.", "fr": "Cinq dollars. Et ces assiettes là-bas, dix.", "de": "Fünf Dollar. Und die Teller dort zehn.", "pt": "Cinco dólares. E aqueles pratos, dez."},
+    {"en": "**These** here?", "ru": "Вот эти?", "es": "¿Estos de aquí?", "fr": "Celles-ci ?", "de": "Diese hier?", "pt": "Estes aqui?"},
+    {"en": "No, **those** by the window.", "ru": "Нет, те, у окна.", "es": "No, aquellos junto a la ventana.", "fr": "Non, celles près de la fenêtre.", "de": "Nein, die dort am Fenster.", "pt": "Não, aqueles perto da janela."}
+  ],
+  "possessive-determiners": [
+    {"en": "Is this **your** umbrella?", "ru": "Это твой зонт?", "es": "¿Este es tu paraguas?", "fr": "C’est ton parapluie ?", "de": "Ist das dein Regenschirm?", "pt": "Este é o seu guarda-chuva?"},
+    {"en": "No, **my** umbrella is blue. Ask Tom.", "ru": "Нет, мой зонт синий. Спроси Тома.", "es": "No, mi paraguas es azul. Pregúntale a Tom.", "fr": "Non, mon parapluie est bleu. Demande à Tom.", "de": "Nein, mein Schirm ist blau. Frag Tom.", "pt": "Não, meu guarda-chuva é azul. Pergunte ao Tom."},
+    {"en": "**His** umbrella is at home.", "ru": "Его зонт дома.", "es": "Su paraguas está en casa.", "fr": "Son parapluie est à la maison.", "de": "Sein Schirm ist zu Hause.", "pt": "O guarda-chuva dele está em casa."},
+    {"en": "Then it’s Kate’s. **Her** name is on it!", "ru": "Тогда это зонт Кейт. На нём её имя!", "es": "Entonces es de Kate. ¡Lleva su nombre!", "fr": "Alors c’est celui de Kate. Il y a son nom dessus !", "de": "Dann gehört er Kate. Ihr Name steht drauf!", "pt": "Então é da Kate. Tem o nome dela!"}
+  ],
+  "possessive-s": [
+    {"en": "Whose car is that? **Tom’s**?", "ru": "Чья это машина? Тома?", "es": "¿De quién es ese coche? ¿De Tom?", "fr": "À qui est cette voiture ? À Tom ?", "de": "Wessen Auto ist das? Toms?", "pt": "De quem é aquele carro? Do Tom?"},
+    {"en": "No, it’s my **parents’** car.", "ru": "Нет, это машина моих родителей.", "es": "No, es el coche de mis padres.", "fr": "Non, c’est la voiture de mes parents.", "de": "Nein, es ist das Auto meiner Eltern.", "pt": "Não, é o carro dos meus pais."},
+    {"en": "And the **dog’s** toys on the seat?", "ru": "А собачьи игрушки на сиденье?", "es": "¿Y los juguetes del perro en el asiento?", "fr": "Et les jouets du chien sur le siège ?", "de": "Und das Hundespielzeug auf dem Sitz?", "pt": "E os brinquedos do cachorro no banco?"},
+    {"en": "Those are my **brother’s**. He’s three!", "ru": "Это моего брата. Ему три года!", "es": "Son de mi hermano. ¡Tiene tres años!", "fr": "Ils sont à mon frère. Il a trois ans !", "de": "Das ist von meinem Bruder. Er ist drei!", "pt": "São do meu irmão. Ele tem três anos!"}
+  ],
+  "present-simple": [
+    {"en": "What time **do** you **get** up?", "ru": "Во сколько ты встаёшь?", "es": "¿A qué hora te levantas?", "fr": "Tu te lèves à quelle heure ?", "de": "Wann stehst du auf?", "pt": "A que horas você acorda?"},
+    {"en": "I **get** up at six. My sister **sleeps** till nine.", "ru": "Я встаю в шесть. Моя сестра спит до девяти.", "es": "Me levanto a las seis. Mi hermana duerme hasta las nueve.", "fr": "Je me lève à six heures. Ma sœur dort jusqu’à neuf heures.", "de": "Ich stehe um sechs auf. Meine Schwester schläft bis neun.", "pt": "Eu acordo às seis. Minha irmã dorme até as nove."},
+    {"en": "Lucky her! **Does** she **work**?", "ru": "Везёт ей! Она работает?", "es": "¡Qué suerte! ¿Trabaja?", "fr": "La chance ! Elle travaille ?", "de": "Die Glückliche! Arbeitet sie?", "pt": "Que sorte! Ela trabalha?"},
+    {"en": "Yes, but her shop **doesn’t open** before eleven.", "ru": "Да, но её магазин не открывается раньше одиннадцати.", "es": "Sí, pero su tienda no abre antes de las once.", "fr": "Oui, mais sa boutique n’ouvre pas avant onze heures.", "de": "Ja, aber ihr Laden öffnet nicht vor elf.", "pt": "Sim, mas a loja dela não abre antes das onze."}
+  ],
+  "object-pronouns": [
+    {"en": "Where’s Max? I can’t see **him**.", "ru": "Где Макс? Я его не вижу.", "es": "¿Dónde está Max? No lo veo.", "fr": "Où est Max ? Je ne le vois pas.", "de": "Wo ist Max? Ich sehe ihn nicht.", "pt": "Cadê o Max? Não estou vendo ele."},
+    {"en": "He’s with the girls. Call **them**.", "ru": "Он с девочками. Позвони им.", "es": "Está con las chicas. Llámalas.", "fr": "Il est avec les filles. Appelle-les.", "de": "Er ist bei den Mädchen. Ruf sie an.", "pt": "Está com as meninas. Ligue para elas."},
+    {"en": "I don’t have Ann’s number. Can you give it to **me**?", "ru": "У меня нет номера Энн. Дашь мне его?", "es": "No tengo el número de Ann. ¿Me lo das?", "fr": "Je n’ai pas le numéro d’Ann. Tu me le donnes ?", "de": "Ich habe Anns Nummer nicht. Gibst du sie mir?", "pt": "Não tenho o número da Ann. Pode me dar?"},
+    {"en": "Wait, she’s calling **us**!", "ru": "Подожди, она нам звонит!", "es": "¡Espera, nos está llamando!", "fr": "Attends, elle nous appelle !", "de": "Warte, sie ruft uns gerade an!", "pt": "Espere, ela está ligando para nós!"}
+  ],
+  "have-possession": [
+    {"en": "**Do** you **have** a pen?", "ru": "У тебя есть ручка?", "es": "¿Tienes un bolígrafo?", "fr": "Tu as un stylo ?", "de": "Hast du einen Stift?", "pt": "Você tem uma caneta?"},
+    {"en": "No, but I **have** a pencil.", "ru": "Нет, но есть карандаш.", "es": "No, pero tengo un lápiz.", "fr": "Non, mais j’ai un crayon.", "de": "Nein, aber ich habe einen Bleistift.", "pt": "Não, mas tenho um lápis."},
+    {"en": "**Does** Ann **have** one?", "ru": "А у Энн есть?", "es": "¿Ann tiene uno?", "fr": "Ann en a un ?", "de": "Hat Ann einen?", "pt": "A Ann tem uma?"},
+    {"en": "She **has** ten! She’s a teacher.", "ru": "У неё их десять! Она учительница.", "es": "¡Tiene diez! Es profesora.", "fr": "Elle en a dix ! Elle est prof.", "de": "Sie hat zehn! Sie ist Lehrerin.", "pt": "Ela tem dez! É professora."}
+  ],
+  "there-is-are": [
+    {"en": "**Is there** a café near here?", "ru": "Здесь рядом есть кафе?", "es": "¿Hay una cafetería cerca?", "fr": "Il y a un café près d’ici ?", "de": "Gibt es hier in der Nähe ein Café?", "pt": "Tem um café aqui perto?"},
+    {"en": "Yes, **there are** two on this street.", "ru": "Да, на этой улице их два.", "es": "Sí, hay dos en esta calle.", "fr": "Oui, il y en a deux dans cette rue.", "de": "Ja, in dieser Straße sind zwei.", "pt": "Sim, há dois nesta rua."},
+    {"en": "Great. **Is there** Wi-Fi?", "ru": "Отлично. Там есть вайфай?", "es": "Genial. ¿Hay wifi?", "fr": "Super. Il y a du Wi-Fi ?", "de": "Super. Gibt es WLAN?", "pt": "Ótimo. Tem wi-fi?"},
+    {"en": "Yes, but **there aren’t** many tables.", "ru": "Да, но столиков там мало.", "es": "Sí, pero no hay muchas mesas.", "fr": "Oui, mais il n’y a pas beaucoup de tables.", "de": "Ja, aber es gibt nicht viele Tische.", "pt": "Sim, mas não há muitas mesas."}
+  ],
+  "prepositions-place": [
+    {"en": "Where are my glasses?", "ru": "Где мои очки?", "es": "¿Dónde están mis gafas?", "fr": "Où sont mes lunettes ?", "de": "Wo ist meine Brille?", "pt": "Onde estão meus óculos?"},
+    {"en": "**On** the table, **next to** the lamp.", "ru": "На столе, рядом с лампой.", "es": "En la mesa, al lado de la lámpara.", "fr": "Sur la table, à côté de la lampe.", "de": "Auf dem Tisch, neben der Lampe.", "pt": "Na mesa, ao lado do abajur."},
+    {"en": "No. I looked **under** the bed too.", "ru": "Нет. Я и под кроватью смотрел.", "es": "No. También miré debajo de la cama.", "fr": "Non. J’ai regardé sous le lit aussi.", "de": "Nein. Ich habe auch unter dem Bett nachgesehen.", "pt": "Não. Também olhei embaixo da cama."},
+    {"en": "Dad, they are **on** your head!", "ru": "Папа, они у тебя на голове!", "es": "¡Papá, las llevas en la cabeza!", "fr": "Papa, elles sont sur ta tête !", "de": "Papa, sie ist auf deinem Kopf!", "pt": "Pai, estão na sua cabeça!"}
+  ],
+  "prepositions-time": [
+    {"en": "When is the concert?", "ru": "Когда концерт?", "es": "¿Cuándo es el concierto?", "fr": "C’est quand, le concert ?", "de": "Wann ist das Konzert?", "pt": "Quando é o show?"},
+    {"en": "**On** Friday **at** eight.", "ru": "В пятницу в восемь.", "es": "El viernes a las ocho.", "fr": "Vendredi à huit heures.", "de": "Am Freitag um acht.", "pt": "Na sexta, às oito."},
+    {"en": "**At** eight **in** the morning?", "ru": "В восемь утра?", "es": "¿A las ocho de la mañana?", "fr": "À huit heures du matin ?", "de": "Um acht Uhr morgens?", "pt": "Às oito da manhã?"},
+    {"en": "No, **in** the evening! Who sings **in** the morning?", "ru": "Нет, вечера! Кто же поёт утром?", "es": "¡No, de la tarde! ¿Quién canta por la mañana?", "fr": "Non, du soir ! Qui chante le matin ?", "de": "Nein, abends! Wer singt denn morgens?", "pt": "Não, da noite! Quem canta de manhã?"}
+  ],
+  "some-any": [
+    {"en": "Do we have **any** milk?", "ru": "У нас есть молоко?", "es": "¿Tenemos leche?", "fr": "On a du lait ?", "de": "Haben wir Milch?", "pt": "Temos leite?"},
+    {"en": "No, we don’t have **any**. But there is **some** juice.", "ru": "Нет, совсем нет. Но есть сок.", "es": "No, no queda nada. Pero hay zumo.", "fr": "Non, il n’y en a plus. Mais il y a du jus.", "de": "Nein, gar keine. Aber es ist Saft da.", "pt": "Não, não temos. Mas tem suco."},
+    {"en": "Juice in my coffee? No, thanks!", "ru": "Сок в кофе? Нет, спасибо!", "es": "¿Zumo en el café? ¡No, gracias!", "fr": "Du jus dans mon café ? Non merci !", "de": "Saft in den Kaffee? Nein, danke!", "pt": "Suco no café? Não, obrigado!"},
+    {"en": "OK, I’ll buy **some** milk.", "ru": "Ладно, я куплю молока.", "es": "Vale, compraré leche.", "fr": "D’accord, je vais acheter du lait.", "de": "Gut, ich kaufe Milch.", "pt": "Tudo bem, vou comprar leite."}
+  ],
+  "basic-wh-questions": [
+    {"en": "**Where** are you?", "ru": "Ты где?", "es": "¿Dónde estás?", "fr": "Tu es où ?", "de": "Wo bist du?", "pt": "Onde você está?"},
+    {"en": "At the station. **When** does the train leave?", "ru": "На вокзале. Когда отходит поезд?", "es": "En la estación. ¿Cuándo sale el tren?", "fr": "À la gare. Le train part quand ?", "de": "Am Bahnhof. Wann fährt der Zug ab?", "pt": "Na estação. Quando sai o trem?"},
+    {"en": "At six. **What** platform is it?", "ru": "В шесть. Какая платформа?", "es": "A las seis. ¿Qué andén es?", "fr": "À six heures. C’est quel quai ?", "de": "Um sechs. Welcher Bahnsteig ist es?", "pt": "Às seis. Qual é a plataforma?"},
+    {"en": "Four. **Why** are you still at home?", "ru": "Четвёртая. Почему ты ещё дома?", "es": "El cuatro. ¿Por qué sigues en casa?", "fr": "Le quatre. Pourquoi tu es encore à la maison ?", "de": "Vier. Warum bist du noch zu Hause?", "pt": "Quatro. Por que você ainda está em casa?"}
+  ],
+  "can-ability": [
+    {"en": "**Can** you swim?", "ru": "Ты умеешь плавать?", "es": "¿Sabes nadar?", "fr": "Tu sais nager ?", "de": "Kannst du schwimmen?", "pt": "Você sabe nadar?"},
+    {"en": "Yes, but I **can’t** dive.", "ru": "Да, но нырять не умею.", "es": "Sí, pero no sé bucear.", "fr": "Oui, mais je ne sais pas plonger.", "de": "Ja, aber ich kann nicht tauchen.", "pt": "Sim, mas não sei mergulhar."},
+    {"en": "My son **can** dive. He’s six.", "ru": "Мой сын умеет нырять. Ему шесть.", "es": "Mi hijo sabe bucear. Tiene seis años.", "fr": "Mon fils sait plonger. Il a six ans.", "de": "Mein Sohn kann tauchen. Er ist sechs.", "pt": "Meu filho sabe mergulhar. Tem seis anos."},
+    {"en": "Great! **Can** he teach me?", "ru": "Здорово! Он может меня научить?", "es": "¡Genial! ¿Puede enseñarme?", "fr": "Super ! Il peut m’apprendre ?", "de": "Toll! Kann er es mir beibringen?", "pt": "Ótimo! Ele pode me ensinar?"}
+  ],
+  "can-permission": [
+    {"en": "**Can** I sit here?", "ru": "Можно здесь сесть?", "es": "¿Puedo sentarme aquí?", "fr": "Je peux m’asseoir ici ?", "de": "Kann ich mich hier hinsetzen?", "pt": "Posso sentar aqui?"},
+    {"en": "Sure. But you **can’t** smoke.", "ru": "Конечно. Но курить нельзя.", "es": "Claro. Pero no se puede fumar.", "fr": "Bien sûr. Mais on ne peut pas fumer.", "de": "Klar. Aber rauchen darf man nicht.", "pt": "Claro. Mas não pode fumar."},
+    {"en": "I don’t smoke. **Can** I open the window?", "ru": "Я не курю. Можно открыть окно?", "es": "No fumo. ¿Puedo abrir la ventana?", "fr": "Je ne fume pas. Je peux ouvrir la fenêtre ?", "de": "Ich rauche nicht. Kann ich das Fenster öffnen?", "pt": "Não fumo. Posso abrir a janela?"},
+    {"en": "Yes, you **can**. It’s hot today.", "ru": "Да, можно. Сегодня жарко.", "es": "Sí, puedes. Hoy hace calor.", "fr": "Oui, allez-y. Il fait chaud aujourd’hui.", "de": "Ja, das geht. Heute ist es heiß.", "pt": "Pode, sim. Hoje está quente."}
+  ],
+  "imperatives": [
+    {"en": "**Turn** left at the bank.", "ru": "У банка поверни налево.", "es": "Gira a la izquierda en el banco.", "fr": "Tourne à gauche à la banque.", "de": "Bieg an der Bank links ab.", "pt": "Vire à esquerda no banco."},
+    {"en": "OK. And then?", "ru": "Хорошо. А потом?", "es": "Vale. ¿Y luego?", "fr": "D’accord. Et ensuite ?", "de": "Okay. Und dann?", "pt": "Certo. E depois?"},
+    {"en": "**Go** straight and **don’t cross** the bridge.", "ru": "Иди прямо и не переходи мост.", "es": "Sigue recto y no cruces el puente.", "fr": "Va tout droit et ne traverse pas le pont.", "de": "Geh geradeaus und geh nicht über die Brücke.", "pt": "Siga em frente e não atravesse a ponte."},
+    {"en": "I’m on the bridge! **Help** me!", "ru": "Я на мосту! Помоги!", "es": "¡Estoy en el puente! ¡Ayúdame!", "fr": "Je suis sur le pont ! Aide-moi !", "de": "Ich bin auf der Brücke! Hilf mir!", "pt": "Estou na ponte! Me ajude!"}
+  ],
+  "basic-coordination": [
+    {"en": "Tea **or** coffee?", "ru": "Чай или кофе?", "es": "¿Té o café?", "fr": "Thé ou café ?", "de": "Tee oder Kaffee?", "pt": "Chá ou café?"},
+    {"en": "Coffee, please, **but** no sugar.", "ru": "Кофе, пожалуйста, но без сахара.", "es": "Café, por favor, pero sin azúcar.", "fr": "Un café, s’il te plaît, mais sans sucre.", "de": "Kaffee, bitte, aber ohne Zucker.", "pt": "Café, por favor, mas sem açúcar."},
+    {"en": "I have cake **and** biscuits.", "ru": "У меня есть торт и печенье.", "es": "Tengo tarta y galletas.", "fr": "J’ai du gâteau et des biscuits.", "de": "Ich habe Kuchen und Kekse.", "pt": "Tenho bolo e biscoitos."},
+    {"en": "I’m on a diet, **so** just one piece!", "ru": "Я на диете, так что всего кусочек!", "es": "Estoy a dieta, así que solo un trozo.", "fr": "Je suis au régime, donc juste une part !", "de": "Ich mache Diät, also nur ein Stück!", "pt": "Estou de dieta, então só um pedaço!"}
+  ],
+  "frequency-adverbs": [
+    {"en": "Do you **often** cook?", "ru": "Ты часто готовишь?", "es": "¿Cocinas a menudo?", "fr": "Tu cuisines souvent ?", "de": "Kochst du oft?", "pt": "Você cozinha com frequência?"},
+    {"en": "I **usually** cook at weekends.", "ru": "Обычно готовлю по выходным.", "es": "Normalmente cocino los fines de semana.", "fr": "D’habitude, je cuisine le week-end.", "de": "Ich koche meistens am Wochenende.", "pt": "Geralmente cozinho nos fins de semana."},
+    {"en": "And your husband?", "ru": "А твой муж?", "es": "¿Y tu marido?", "fr": "Et ton mari ?", "de": "Und dein Mann?", "pt": "E seu marido?"},
+    {"en": "He **never** cooks, but he is **always** hungry.", "ru": "Он никогда не готовит, но всегда голоден.", "es": "Nunca cocina, pero siempre tiene hambre.", "fr": "Il ne cuisine jamais, mais il a toujours faim.", "de": "Er kocht nie, hat aber immer Hunger.", "pt": "Ele nunca cozinha, mas está sempre com fome."}
+  ],
+  "present-continuous": [
+    {"en": "What **are** you **doing**?", "ru": "Что ты делаешь?", "es": "¿Qué estás haciendo?", "fr": "Qu’est-ce que tu fais ?", "de": "Was machst du gerade?", "pt": "O que você está fazendo?"},
+    {"en": "I**’m looking** for my phone.", "ru": "Ищу свой телефон.", "es": "Estoy buscando mi móvil.", "fr": "Je cherche mon téléphone.", "de": "Ich suche mein Handy.", "pt": "Estou procurando meu celular."},
+    {"en": "But you**’re talking** to me on it!", "ru": "Но ты же по нему со мной говоришь!", "es": "¡Pero si me estás hablando por él!", "fr": "Mais tu es en train de me parler avec !", "de": "Aber du sprichst doch gerade damit!", "pt": "Mas você está falando comigo nele!"},
+    {"en": "Oh. I**’m** not **sleeping** enough.", "ru": "Ой. Я недосыпаю.", "es": "Ay. Estoy durmiendo poco.", "fr": "Oh. Je ne dors pas assez en ce moment.", "de": "Oh. Ich schlafe zurzeit zu wenig.", "pt": "Ah. Não estou dormindo o suficiente."}
+  ],
+  "present-simple-vs-continuous": [
+    {"en": "You **work** in a bank, right?", "ru": "Ты ведь работаешь в банке?", "es": "Trabajas en un banco, ¿verdad?", "fr": "Tu travailles dans une banque, non ?", "de": "Du arbeitest bei einer Bank, oder?", "pt": "Você trabalha em um banco, certo?"},
+    {"en": "Yes, but today I**’m working** from home.", "ru": "Да, но сегодня работаю из дома.", "es": "Sí, pero hoy estoy trabajando desde casa.", "fr": "Oui, mais aujourd’hui je travaille de chez moi.", "de": "Ja, aber heute arbeite ich von zu Hause.", "pt": "Sim, mas hoje estou trabalhando de casa."},
+    {"en": "What’s that noise?", "ru": "Что это за шум?", "es": "¿Qué es ese ruido?", "fr": "C’est quoi, ce bruit ?", "de": "Was ist das für ein Lärm?", "pt": "Que barulho é esse?"},
+    {"en": "My son **is playing** the drums. He **plays** every day!", "ru": "Мой сын играет на барабанах. Он играет каждый день!", "es": "Mi hijo está tocando la batería. ¡Toca todos los días!", "fr": "Mon fils joue de la batterie. Il joue tous les jours !", "de": "Mein Sohn spielt gerade Schlagzeug. Er spielt jeden Tag!", "pt": "Meu filho está tocando bateria. Ele toca todo dia!"}
+  ],
+  "past-be": [
+    {"en": "Where **were** you last night?", "ru": "Где ты был вчера вечером?", "es": "¿Dónde estuviste anoche?", "fr": "Tu étais où hier soir ?", "de": "Wo warst du gestern Abend?", "pt": "Onde você estava ontem à noite?"},
+    {"en": "I **was** at home. I **was** ill.", "ru": "Я был дома. Я болел.", "es": "Estaba en casa. Estaba enfermo.", "fr": "J’étais à la maison. J’étais malade.", "de": "Ich war zu Hause. Ich war krank.", "pt": "Estava em casa. Estava doente."},
+    {"en": "Oh no! The party **was** great.", "ru": "О нет! Вечеринка была отличная.", "es": "¡Oh, no! La fiesta estuvo genial.", "fr": "Oh non ! La fête était super.", "de": "Oh nein! Die Party war toll.", "pt": "Ah, não! A festa foi ótima."},
+    {"en": "**Were** there many people?", "ru": "Много было народу?", "es": "¿Había mucha gente?", "fr": "Il y avait beaucoup de monde ?", "de": "Waren viele Leute da?", "pt": "Tinha muita gente?"}
+  ],
+  "past-simple": [
+    {"en": "How was your weekend?", "ru": "Как выходные?", "es": "¿Qué tal el fin de semana?", "fr": "Ton week-end s’est bien passé ?", "de": "Wie war dein Wochenende?", "pt": "Como foi o fim de semana?"},
+    {"en": "We **went** to the lake and **caught** a fish.", "ru": "Мы ездили на озеро и поймали рыбу.", "es": "Fuimos al lago y pescamos un pez.", "fr": "On est allés au lac et on a pêché un poisson.", "de": "Wir waren am See und haben einen Fisch gefangen.", "pt": "Fomos ao lago e pegamos um peixe."},
+    {"en": "Did you eat it?", "ru": "Вы её съели?", "es": "¿Os lo comisteis?", "fr": "Vous l’avez mangé ?", "de": "Habt ihr ihn gegessen?", "pt": "Vocês comeram?"},
+    {"en": "No, the cat **ate** it first.", "ru": "Нет, кот съел её первым.", "es": "No, el gato se lo comió antes.", "fr": "Non, le chat l’a mangé avant nous.", "de": "Nein, die Katze war schneller.", "pt": "Não, o gato comeu antes."}
+  ],
+  "past-simple-questions-negatives": [
+    {"en": "**Did** you **call** the doctor?", "ru": "Ты позвонила врачу?", "es": "¿Llamaste al médico?", "fr": "Tu as appelé le médecin ?", "de": "Hast du den Arzt angerufen?", "pt": "Você ligou para o médico?"},
+    {"en": "No, I **didn’t**. I **didn’t have** time.", "ru": "Нет. У меня не было времени.", "es": "No. No tuve tiempo.", "fr": "Non. Je n’ai pas eu le temps.", "de": "Nein. Ich hatte keine Zeit.", "pt": "Não. Não tive tempo."},
+    {"en": "What **did** you **do** all day?", "ru": "Что ты делала весь день?", "es": "¿Qué hiciste todo el día?", "fr": "Qu’est-ce que tu as fait toute la journée ?", "de": "Was hast du den ganzen Tag gemacht?", "pt": "O que você fez o dia todo?"},
+    {"en": "I slept. I feel better now!", "ru": "Спала. Теперь мне лучше!", "es": "Dormí. ¡Ya me siento mejor!", "fr": "J’ai dormi. Je me sens mieux !", "de": "Geschlafen. Jetzt geht es mir besser!", "pt": "Dormi. Agora estou melhor!"}
+  ],
+  "comparatives-er": [
+    {"en": "Let’s take this room. It’s **cheaper**.", "ru": "Давай возьмём этот номер. Он дешевле.", "es": "Cojamos esta habitación. Es más barata.", "fr": "Prenons cette chambre. Elle est moins chère.", "de": "Nehmen wir dieses Zimmer. Es ist billiger.", "pt": "Vamos ficar com este quarto. É mais barato."},
+    {"en": "But the other one is **bigger than** this.", "ru": "Но другой больше этого.", "es": "Pero la otra es más grande que esta.", "fr": "Mais l’autre est plus grande que celle-ci.", "de": "Aber das andere ist größer als dieses.", "pt": "Mas o outro é maior que este."},
+    {"en": "It’s also **noisier**.", "ru": "Он ещё и более шумный.", "es": "También es más ruidosa.", "fr": "Elle est aussi plus bruyante.", "de": "Es ist auch lauter.", "pt": "Também é mais barulhento."},
+    {"en": "Not if you snore. You are **louder than** the street!", "ru": "Не при твоём храпе. Ты громче улицы!", "es": "No si roncas. ¡Haces más ruido que la calle!", "fr": "Pas quand tu ronfles. Tu es plus bruyant que la rue !", "de": "Nicht, wenn du schnarchst. Du bist lauter als die Straße!", "pt": "Não quando você ronca. Você faz mais barulho que a rua!"}
+  ],
+  "countable-uncountable": [
+    {"en": "How many **bags** do you have?", "ru": "Сколько у вас сумок?", "es": "¿Cuántas maletas tiene?", "fr": "Vous avez combien de sacs ?", "de": "Wie viele Taschen haben Sie?", "pt": "Quantas malas você tem?"},
+    {"en": "Two. Is this too much **luggage**?", "ru": "Две. Это слишком много багажа?", "es": "Dos. ¿Es demasiado equipaje?", "fr": "Deux. C’est trop de bagages ?", "de": "Zwei. Ist das zu viel Gepäck?", "pt": "Duas. É bagagem demais?"},
+    {"en": "No, it’s fine. Any **water** or **bottles**?", "ru": "Нет, нормально. Вода, бутылки есть?", "es": "No, está bien. ¿Agua o botellas?", "fr": "Non, ça va. De l’eau ou des bouteilles ?", "de": "Nein, das geht. Wasser oder Flaschen?", "pt": "Não, tudo bem. Água ou garrafas?"},
+    {"en": "Just one **piece of cheese**. It’s a gift!", "ru": "Только кусок сыра. Это подарок!", "es": "Solo un trozo de queso. ¡Es un regalo!", "fr": "Juste un morceau de fromage. C’est un cadeau !", "de": "Nur ein Stück Käse. Das ist ein Geschenk!", "pt": "Só um pedaço de queijo. É um presente!"}
+  ],
+  "articles-a-an-the": [
+    {"en": "I saw **a** dog in our garden.", "ru": "Я видел в нашем саду какую-то собаку.", "es": "He visto un perro en nuestro jardín.", "fr": "J’ai vu un chien dans notre jardin.", "de": "Ich habe einen Hund in unserem Garten gesehen.", "pt": "Vi um cachorro no nosso jardim."},
+    {"en": "Is it **the** dog from next door?", "ru": "Это соседская собака?", "es": "¿Es el perro de los vecinos?", "fr": "C’est le chien des voisins ?", "de": "Ist es der Hund von nebenan?", "pt": "É o cachorro do vizinho?"},
+    {"en": "No, **the** neighbours have **an** old cat.", "ru": "Нет, у соседей старая кошка.", "es": "No, los vecinos tienen un gato viejo.", "fr": "Non, les voisins ont un vieux chat.", "de": "Nein, die Nachbarn haben eine alte Katze.", "pt": "Não, os vizinhos têm um gato velho."},
+    {"en": "Then we have **a** new friend!", "ru": "Тогда у нас новый друг!", "es": "¡Entonces tenemos un nuevo amigo!", "fr": "Alors on a un nouvel ami !", "de": "Dann haben wir einen neuen Freund!", "pt": "Então temos um novo amigo!"}
+  ],
+  "zero-article": [
+    {"en": "Do you like **cats**?", "ru": "Ты любишь кошек?", "es": "¿Te gustan los gatos?", "fr": "Tu aimes les chats ?", "de": "Magst du Katzen?", "pt": "Você gosta de gatos?"},
+    {"en": "I love **animals**, but **the cat** here hates me.", "ru": "Я люблю животных, но здешний кот меня ненавидит.", "es": "Me encantan los animales, pero el gato de aquí me odia.", "fr": "J’adore les animaux, mais le chat d’ici me déteste.", "de": "Ich liebe Tiere, aber die Katze hier hasst mich.", "pt": "Adoro animais, mas o gato daqui me odeia."},
+    {"en": "Give him **fish**. **Cats** love **fish**.", "ru": "Дай ему рыбы. Кошки любят рыбу.", "es": "Dale pescado. A los gatos les encanta.", "fr": "Donne-lui du poisson. Les chats adorent ça.", "de": "Gib ihr Fisch. Katzen lieben Fisch.", "pt": "Dê peixe a ele. Gatos adoram peixe."},
+    {"en": "I did. He ate **the fish** and bit me.", "ru": "Дал. Он съел рыбу и укусил меня.", "es": "Ya lo hice. Se comió el pescado y me mordió.", "fr": "Je l’ai fait. Il a mangé le poisson et m’a mordu.", "de": "Hab ich. Sie hat den Fisch gefressen und mich gebissen.", "pt": "Já dei. Ele comeu o peixe e me mordeu."}
+  ],
+  "much-many-a-lot": [
+    {"en": "How **many** people are coming?", "ru": "Сколько человек придёт?", "es": "¿Cuánta gente viene?", "fr": "Combien de personnes viennent ?", "de": "Wie viele Leute kommen?", "pt": "Quantas pessoas vêm?"},
+    {"en": "**A lot**! Maybe twenty.", "ru": "Много! Человек двадцать.", "es": "¡Mucha! Unas veinte personas.", "fr": "Beaucoup ! Une vingtaine, peut-être.", "de": "Viele! Vielleicht zwanzig.", "pt": "Muitas! Umas vinte."},
+    {"en": "How **much** food do we have?", "ru": "Сколько у нас еды?", "es": "¿Cuánta comida tenemos?", "fr": "On a combien de nourriture ?", "de": "Wie viel Essen haben wir?", "pt": "Quanta comida temos?"},
+    {"en": "Not **much**. But we have **a lot of** plates!", "ru": "Немного. Зато тарелок много!", "es": "No mucha. ¡Pero tenemos muchos platos!", "fr": "Pas beaucoup. Mais on a beaucoup d’assiettes !", "de": "Nicht viel. Aber wir haben viele Teller!", "pt": "Não muita. Mas temos muitos pratos!"}
+  ],
+  "few-little": [
+    {"en": "Can you wait **a few** minutes?", "ru": "Подождёшь несколько минут?", "es": "¿Puedes esperar unos minutos?", "fr": "Tu peux attendre quelques minutes ?", "de": "Kannst du ein paar Minuten warten?", "pt": "Pode esperar alguns minutos?"},
+    {"en": "I have **little** time, the bank closes soon.", "ru": "У меня мало времени, банк скоро закроется.", "es": "Tengo poco tiempo, el banco cierra pronto.", "fr": "J’ai peu de temps, la banque ferme bientôt.", "de": "Ich habe wenig Zeit, die Bank schließt bald.", "pt": "Tenho pouco tempo, o banco fecha logo."},
+    {"en": "I just need **a little** help with this form.", "ru": "Мне нужно чуть-чуть помочь с анкетой.", "es": "Solo necesito un poco de ayuda con este formulario.", "fr": "J’ai juste besoin d’un peu d’aide pour ce formulaire.", "de": "Ich brauche nur ein wenig Hilfe mit dem Formular.", "pt": "Só preciso de um pouco de ajuda com este formulário."},
+    {"en": "OK. **Few** people understand these forms!", "ru": "Ладно. Мало кто понимает эти анкеты!", "es": "Vale. ¡Poca gente entiende estos formularios!", "fr": "D’accord. Peu de gens comprennent ces formulaires !", "de": "Okay. Wenige Leute verstehen diese Formulare!", "pt": "Tudo bem. Poucas pessoas entendem esses formulários!"}
+  ],
+  "no-none": [
+    {"en": "Is there any cake left?", "ru": "Торт ещё остался?", "es": "¿Queda tarta?", "fr": "Il reste du gâteau ?", "de": "Ist noch Kuchen da?", "pt": "Sobrou bolo?"},
+    {"en": "No, there’s **none**.", "ru": "Нет, нисколько.", "es": "No, no queda nada.", "fr": "Non, il n’y en a plus.", "de": "Nein, gar keiner.", "pt": "Não, nada."},
+    {"en": "**No** cake? But I baked two!", "ru": "Нет торта? Но я испекла два!", "es": "¿No hay tarta? ¡Pero si hice dos!", "fr": "Plus de gâteau ? Mais j’en ai fait deux !", "de": "Kein Kuchen? Aber ich habe zwei gebacken!", "pt": "Nenhum bolo? Mas eu fiz dois!"},
+    {"en": "**None of** us touched them. Ask the dog.", "ru": "Никто из нас их не трогал. Спроси собаку.", "es": "Ninguno de nosotros las tocó. Pregúntale al perro.", "fr": "Aucun de nous n’y a touché. Demande au chien.", "de": "Keiner von uns hat sie angerührt. Frag den Hund.", "pt": "Nenhum de nós tocou neles. Pergunte ao cachorro."}
+  ],
+  "possessive-pronouns": [
+    {"en": "Is this coat **yours**?", "ru": "Это пальто твоё?", "es": "¿Este abrigo es tuyo?", "fr": "Ce manteau est à toi ?", "de": "Ist das dein Mantel?", "pt": "Este casaco é seu?"},
+    {"en": "No, **mine** is black. Maybe it’s Kate’s.", "ru": "Нет, моё чёрное. Может, оно Кейт.", "es": "No, el mío es negro. Quizás es de Kate.", "fr": "Non, le mien est noir. C’est peut-être celui de Kate.", "de": "Nein, meiner ist schwarz. Vielleicht gehört er Kate.", "pt": "Não, o meu é preto. Talvez seja da Kate."},
+    {"en": "**Hers** is red. I know it well.", "ru": "Её красное. Я точно знаю.", "es": "El suyo es rojo. Lo conozco bien.", "fr": "Le sien est rouge. Je le connais bien.", "de": "Ihrer ist rot. Den kenne ich gut.", "pt": "O dela é vermelho. Conheço bem."},
+    {"en": "Then it’s **ours** now!", "ru": "Значит, теперь оно наше!", "es": "¡Entonces ahora es nuestro!", "fr": "Alors maintenant il est à nous !", "de": "Dann ist es jetzt unserer!", "pt": "Então agora é nosso!"}
+  ],
+  "indefinite-pronouns": [
+    {"en": "Is **anybody** home?", "ru": "Есть кто-нибудь дома?", "es": "¿Hay alguien en casa?", "fr": "Il y a quelqu’un ?", "de": "Ist jemand zu Hause?", "pt": "Tem alguém em casa?"},
+    {"en": "**Nobody** is answering.", "ru": "Никто не отвечает.", "es": "Nadie contesta.", "fr": "Personne ne répond.", "de": "Niemand antwortet.", "pt": "Ninguém responde."},
+    {"en": "But I can hear **something** in the kitchen.", "ru": "Но я что-то слышу на кухне.", "es": "Pero oigo algo en la cocina.", "fr": "Mais j’entends quelque chose dans la cuisine.", "de": "Aber ich höre etwas in der Küche.", "pt": "Mas ouço alguma coisa na cozinha."},
+    {"en": "**Somebody** left the radio on.", "ru": "Кто-то оставил включённым радио.", "es": "Alguien dejó la radio encendida.", "fr": "Quelqu’un a laissé la radio allumée.", "de": "Jemand hat das Radio angelassen.", "pt": "Alguém deixou o rádio ligado."}
+  ],
+  "another-other": [
+    {"en": "This coffee is cold. Can I have **another** one?", "ru": "Этот кофе холодный. Можно другой?", "es": "Este café está frío. ¿Me da otro?", "fr": "Ce café est froid. Je peux en avoir un autre ?", "de": "Dieser Kaffee ist kalt. Kann ich einen anderen haben?", "pt": "Este café está frio. Posso pedir outro?"},
+    {"en": "Of course. Do you need any **other** drinks?", "ru": "Конечно. Ещё какие-нибудь напитки?", "es": "Claro. ¿Quiere otras bebidas?", "fr": "Bien sûr. Vous voulez d’autres boissons ?", "de": "Natürlich. Möchten Sie noch andere Getränke?", "pt": "Claro. Quer outras bebidas?"},
+    {"en": "No, but where are the **others**?", "ru": "Нет, а где остальные?", "es": "No, pero ¿dónde están los demás?", "fr": "Non, mais où sont les autres ?", "de": "Nein, aber wo sind die anderen?", "pt": "Não, mas onde estão os outros?"},
+    {"en": "Your friends? At the **other** table.", "ru": "Ваши друзья? За другим столиком.", "es": "¿Sus amigos? En la otra mesa.", "fr": "Vos amis ? À l’autre table.", "de": "Ihre Freunde? Am anderen Tisch.", "pt": "Seus amigos? Na outra mesa."}
+  ],
+  "comparatives-more": [
+    {"en": "Which film is **better**?", "ru": "Какой фильм лучше?", "es": "¿Qué película es mejor?", "fr": "Quel film est meilleur ?", "de": "Welcher Film ist besser?", "pt": "Qual filme é melhor?"},
+    {"en": "This one is **more interesting**, but it’s longer.", "ru": "Этот интереснее, но длиннее.", "es": "Esta es más interesante, pero más larga.", "fr": "Celui-ci est plus intéressant, mais plus long.", "de": "Der hier ist interessanter, aber länger.", "pt": "Este é mais interessante, mas é mais longo."},
+    {"en": "And the other one?", "ru": "А другой?", "es": "¿Y la otra?", "fr": "Et l’autre ?", "de": "Und der andere?", "pt": "E o outro?"},
+    {"en": "It’s **worse**, but the seats are **more comfortable**.", "ru": "Он хуже, зато кресла удобнее.", "es": "Es peor, pero los asientos son más cómodos.", "fr": "Il est moins bon, mais les sièges sont plus confortables.", "de": "Der ist schlechter, aber die Sitze sind bequemer.", "pt": "É pior, mas as poltronas são mais confortáveis."}
+  ],
+  "superlatives": [
+    {"en": "What’s **the best** place to eat here?", "ru": "Где здесь лучше всего поесть?", "es": "¿Cuál es el mejor sitio para comer aquí?", "fr": "Quel est le meilleur endroit pour manger ici ?", "de": "Wo isst man hier am besten?", "pt": "Qual é o melhor lugar para comer aqui?"},
+    {"en": "The Green Café. It has **the biggest** pizzas in town.", "ru": "«Зелёное кафе». Там самые большие пиццы в городе.", "es": "El Café Verde. Tiene las pizzas más grandes de la ciudad.", "fr": "Le Café Vert. Il a les plus grandes pizzas de la ville.", "de": "Das Grüne Café. Dort gibt es die größten Pizzas der Stadt.", "pt": "O Café Verde. Tem as maiores pizzas da cidade."},
+    {"en": "Is it expensive?", "ru": "Там дорого?", "es": "¿Es caro?", "fr": "C’est cher ?", "de": "Ist es teuer?", "pt": "É caro?"},
+    {"en": "Not at all. **The most expensive** one is nine dollars.", "ru": "Вовсе нет. Самая дорогая — девять долларов.", "es": "Para nada. La más cara cuesta nueve dólares.", "fr": "Pas du tout. La plus chère coûte neuf dollars.", "de": "Gar nicht. Die teuerste kostet neun Dollar.", "pt": "Nem um pouco. A mais cara custa nove dólares."}
+  ],
+  "less-least": [
+    {"en": "These shoes are nice, but I need something **less expensive**.", "ru": "Туфли красивые, но нужно что-то менее дорогое.", "es": "Son bonitos, pero necesito algo menos caro.", "fr": "Elles sont jolies, mais il me faut quelque chose de moins cher.", "de": "Die Schuhe sind schön, aber ich brauche etwas weniger Teures.", "pt": "São bonitos, mas preciso de algo menos caro."},
+    {"en": "**The least expensive** pair is over there.", "ru": "Наименее дорогая пара вон там.", "es": "El par menos caro está allí.", "fr": "La paire la moins chère est là-bas.", "de": "Das am wenigsten teure Paar steht dort.", "pt": "O par menos caro está ali."},
+    {"en": "Hm. They look **less comfortable**.", "ru": "Хм. На вид они менее удобные.", "es": "Mmm. Parecen menos cómodos.", "fr": "Hum. Elles ont l’air moins confortables.", "de": "Hm. Die sehen weniger bequem aus.", "pt": "Hum. Parecem menos confortáveis."},
+    {"en": "They’re slippers, madam!", "ru": "Это тапочки, мадам!", "es": "¡Son zapatillas de casa, señora!", "fr": "Ce sont des pantoufles, madame !", "de": "Das sind Hausschuhe, meine Dame!", "pt": "São chinelos, senhora!"}
+  ],
+  "adverbs-manner": [
+    {"en": "Please drive **carefully**. It’s icy.", "ru": "Веди осторожно. Гололёд.", "es": "Conduce con cuidado. Hay hielo.", "fr": "Conduis prudemment. Ça glisse.", "de": "Fahr bitte vorsichtig. Es ist glatt.", "pt": "Dirija com cuidado. Tem gelo na pista."},
+    {"en": "I always drive **well**!", "ru": "Я всегда хорошо вожу!", "es": "¡Siempre conduzco bien!", "fr": "Je conduis toujours bien !", "de": "Ich fahre immer gut!", "pt": "Eu sempre dirijo bem!"},
+    {"en": "You drive **fast**, not well.", "ru": "Ты ездишь быстро, а не хорошо.", "es": "Conduces rápido, no bien.", "fr": "Tu conduis vite, pas bien.", "de": "Du fährst schnell, nicht gut.", "pt": "Você dirige rápido, não bem."},
+    {"en": "OK, OK. I’ll go **slowly**.", "ru": "Ладно, ладно. Поеду медленно.", "es": "Vale, vale. Iré despacio.", "fr": "D’accord, d’accord. J’irai lentement.", "de": "Ja, ja. Ich fahre langsam.", "pt": "Tá bom, tá bom. Vou devagar."}
+  ],
+  "linking-verbs": [
+    {"en": "You **look tired**. Are you OK?", "ru": "Ты выглядишь усталым. Всё нормально?", "es": "Pareces cansado. ¿Estás bien?", "fr": "Tu as l’air fatigué. Ça va ?", "de": "Du siehst müde aus. Alles okay?", "pt": "Você parece cansado. Está tudo bem?"},
+    {"en": "I **feel** fine. What’s cooking? It **smells great**.", "ru": "Я в порядке. Что готовишь? Пахнет отлично.", "es": "Me siento bien. ¿Qué cocinas? Huele genial.", "fr": "Je me sens bien. Tu cuisines quoi ? Ça sent super bon.", "de": "Mir geht’s gut. Was kochst du? Es riecht toll.", "pt": "Estou bem. O que está cozinhando? O cheiro está ótimo."},
+    {"en": "Soup. Does it **taste** too **salty**?", "ru": "Суп. Не слишком солёный?", "es": "Sopa. ¿Está demasiado salada?", "fr": "De la soupe. Elle est trop salée ?", "de": "Suppe. Schmeckt sie zu salzig?", "pt": "Sopa. Está salgada demais?"},
+    {"en": "It **tastes perfect**. I **feel better** already!", "ru": "Вкус идеальный. Мне уже лучше!", "es": "Está perfecta. ¡Ya me siento mejor!", "fr": "Elle est parfaite. Je me sens déjà mieux !", "de": "Sie schmeckt perfekt. Mir geht’s schon besser!", "pt": "Está perfeita. Já me sinto melhor!"}
+  ],
+  "adjectives-ed-ing": [
+    {"en": "Was the lecture **interesting**?", "ru": "Лекция была интересная?", "es": "¿Fue interesante la clase?", "fr": "Le cours était intéressant ?", "de": "War die Vorlesung interessant?", "pt": "A palestra foi interessante?"},
+    {"en": "No, it was **boring**. I was so **bored**!", "ru": "Нет, скучная. Мне было так скучно!", "es": "No, fue aburrida. ¡Me aburrí muchísimo!", "fr": "Non, c’était ennuyeux. Je me suis tellement ennuyé !", "de": "Nein, langweilig. Ich habe mich so gelangweilt!", "pt": "Não, foi chata. Fiquei tão entediado!"},
+    {"en": "Was anyone **interested**?", "ru": "Кому-нибудь было интересно?", "es": "¿A alguien le interesó?", "fr": "Ça a intéressé quelqu’un ?", "de": "War jemand interessiert?", "pt": "Alguém ficou interessado?"},
+    {"en": "One man. He was **surprised** when I told him it was over.", "ru": "Один мужчина. Он удивился, когда я сказал, что всё кончилось.", "es": "Un hombre. Se sorprendió cuando le dije que había terminado.", "fr": "Un homme. Il a été surpris quand je lui ai dit que c’était fini.", "de": "Ein Mann. Er war überrascht, als ich sagte, dass Schluss ist.", "pt": "Um homem. Ficou surpreso quando eu disse que tinha acabado."}
+  ],
+  "basic-intensifiers": [
+    {"en": "Is the tea OK?", "ru": "Чай нормальный?", "es": "¿Está bien el té?", "fr": "Le thé est bon ?", "de": "Ist der Tee okay?", "pt": "O chá está bom?"},
+    {"en": "It’s **very** good, but **too** hot.", "ru": "Очень вкусный, но слишком горячий.", "es": "Está muy bueno, pero demasiado caliente.", "fr": "Il est très bon, mais trop chaud.", "de": "Sehr gut, aber zu heiß.", "pt": "Está muito bom, mas quente demais."},
+    {"en": "Wait a minute. I’m **really** sorry!", "ru": "Подожди минутку. Мне очень жаль!", "es": "Espera un minuto. ¡Lo siento mucho!", "fr": "Attends une minute. Je suis vraiment désolé !", "de": "Warte kurz. Das tut mir wirklich leid!", "pt": "Espere um minuto. Sinto muito mesmo!"},
+    {"en": "It’s fine. I’m **a bit** impatient.", "ru": "Ничего. Я немного нетерпеливая.", "es": "No pasa nada. Soy un poco impaciente.", "fr": "Ce n’est rien. Je suis un peu impatiente.", "de": "Schon gut. Ich bin ein bisschen ungeduldig.", "pt": "Tudo bem. Sou um pouco impaciente."}
+  ],
+  "double-object-verbs": [
+    {"en": "Did you **give Ann the present**?", "ru": "Ты отдал Энн подарок?", "es": "¿Le diste el regalo a Ann?", "fr": "Tu as donné le cadeau à Ann ?", "de": "Hast du Ann das Geschenk gegeben?", "pt": "Você deu o presente para a Ann?"},
+    {"en": "Yes, and she **showed it to everyone**.", "ru": "Да, и она всем его показала.", "es": "Sí, y se lo enseñó a todos.", "fr": "Oui, et elle l’a montré à tout le monde.", "de": "Ja, und sie hat es allen gezeigt.", "pt": "Sim, e ela mostrou para todo mundo."},
+    {"en": "What did you **buy her**?", "ru": "Что ты ей купил?", "es": "¿Qué le compraste?", "fr": "Tu lui as acheté quoi ?", "de": "Was hast du ihr gekauft?", "pt": "O que você comprou para ela?"},
+    {"en": "I **made her a cake**. It was in the shape of a shoe.", "ru": "Я испёк ей торт. В форме туфли.", "es": "Le hice una tarta. Con forma de zapato.", "fr": "Je lui ai fait un gâteau. En forme de chaussure.", "de": "Ich habe ihr einen Kuchen gebacken. In Form eines Schuhs.", "pt": "Fiz um bolo para ela. Em forma de sapato."}
+  ],
+  "make-object-adjective": [
+    {"en": "This song **makes me sad**.", "ru": "От этой песни мне грустно.", "es": "Esta canción me pone triste.", "fr": "Cette chanson me rend triste.", "de": "Dieses Lied macht mich traurig.", "pt": "Esta música me deixa triste."},
+    {"en": "Really? It **makes me sleepy**.", "ru": "Правда? А меня клонит в сон.", "es": "¿De verdad? A mí me da sueño.", "fr": "Ah bon ? Moi, elle me donne envie de dormir.", "de": "Echt? Mich macht es müde.", "pt": "Sério? A mim me dá sono."},
+    {"en": "What **makes you happy**?", "ru": "А что тебя радует?", "es": "¿Qué te hace feliz?", "fr": "Qu’est-ce qui te rend heureux ?", "de": "Was macht dich glücklich?", "pt": "O que deixa você feliz?"},
+    {"en": "Silence. It **makes everything better**.", "ru": "Тишина. С ней всё лучше.", "es": "El silencio. Lo mejora todo.", "fr": "Le silence. Ça rend tout meilleur.", "de": "Stille. Sie macht alles besser.", "pt": "O silêncio. Deixa tudo melhor."}
+  ],
+  "past-continuous": [
+    {"en": "What **were** you **doing** at ten last night?", "ru": "Что вы делали вчера в десять вечера?", "es": "¿Qué estaba haciendo anoche a las diez?", "fr": "Que faisiez-vous hier soir à dix heures ?", "de": "Was haben Sie gestern um zehn Uhr abends gemacht?", "pt": "O que o senhor estava fazendo ontem às dez da noite?"},
+    {"en": "I **was watching** TV with my wife.", "ru": "Смотрел телевизор с женой.", "es": "Estaba viendo la tele con mi mujer.", "fr": "Je regardais la télé avec ma femme.", "de": "Ich habe mit meiner Frau ferngesehen.", "pt": "Estava vendo TV com minha mulher."},
+    {"en": "And what **was** the dog **doing**?", "ru": "А что делала собака?", "es": "¿Y qué estaba haciendo el perro?", "fr": "Et que faisait le chien ?", "de": "Und was hat der Hund gemacht?", "pt": "E o que o cachorro estava fazendo?"},
+    {"en": "It **wasn’t barking**. It **was sleeping**.", "ru": "Она не лаяла. Она спала.", "es": "No ladraba. Estaba durmiendo.", "fr": "Il n’aboyait pas. Il dormait.", "de": "Er hat nicht gebellt. Er hat geschlafen.", "pt": "Não estava latindo. Estava dormindo."}
+  ],
+  "past-simple-vs-continuous": [
+    {"en": "How **did** you **break** your arm?", "ru": "Как ты сломал руку?", "es": "¿Cómo te rompiste el brazo?", "fr": "Comment tu t’es cassé le bras ?", "de": "Wie hast du dir den Arm gebrochen?", "pt": "Como você quebrou o braço?"},
+    {"en": "I **was skiing** when I **hit** a tree.", "ru": "Я катался на лыжах и врезался в дерево.", "es": "Estaba esquiando cuando choqué con un árbol.", "fr": "Je skiais quand j’ai heurté un arbre.", "de": "Ich bin gerade Ski gefahren, als ich gegen einen Baum prallte.", "pt": "Estava esquiando quando bati numa árvore."},
+    {"en": "**Were** you **going** fast?", "ru": "Ты ехал быстро?", "es": "¿Ibas rápido?", "fr": "Tu allais vite ?", "de": "Warst du schnell unterwegs?", "pt": "Você estava indo rápido?"},
+    {"en": "No, I **was taking** a selfie.", "ru": "Нет, я делал селфи.", "es": "No, me estaba haciendo un selfi.", "fr": "Non, j’étais en train de faire un selfie.", "de": "Nein, ich habe gerade ein Selfie gemacht.", "pt": "Não, estava tirando uma selfie."}
+  ],
+  "prepositions-movement": [
+    {"en": "Excuse me, how do I get **to** the museum?", "ru": "Извините, как пройти к музею?", "es": "Perdone, ¿cómo llego al museo?", "fr": "Excusez-moi, comment aller au musée ?", "de": "Entschuldigung, wie komme ich zum Museum?", "pt": "Com licença, como chego ao museu?"},
+    {"en": "Walk **along** this street and go **across** the bridge.", "ru": "Идите по этой улице и перейдите мост.", "es": "Siga por esta calle y cruce el puente.", "fr": "Longez cette rue et traversez le pont.", "de": "Gehen Sie diese Straße entlang und über die Brücke.", "pt": "Siga por esta rua e atravesse a ponte."},
+    {"en": "**Through** the park?", "ru": "Через парк?", "es": "¿Por el parque?", "fr": "Par le parc ?", "de": "Durch den Park?", "pt": "Pelo parque?"},
+    {"en": "No, **past** the park. The museum is on the left.", "ru": "Нет, мимо парка. Музей слева.", "es": "No, pase el parque. El museo está a la izquierda.", "fr": "Non, passez devant le parc. Le musée est à gauche.", "de": "Nein, am Park vorbei. Das Museum ist links.", "pt": "Não, passe pelo parque. O museu fica à esquerda."}
+  ],
+  "going-to": [
+    {"en": "What **are** you **going to do** this summer?", "ru": "Что будешь делать летом?", "es": "¿Qué vas a hacer este verano?", "fr": "Qu’est-ce que tu vas faire cet été ?", "de": "Was hast du im Sommer vor?", "pt": "O que você vai fazer neste verão?"},
+    {"en": "I**’m going to learn** to surf.", "ru": "Буду учиться сёрфингу.", "es": "Voy a aprender a surfear.", "fr": "Je vais apprendre le surf.", "de": "Ich will surfen lernen.", "pt": "Vou aprender a surfar."},
+    {"en": "Look at that wave! It**’s going to hit** us!", "ru": "Смотри, какая волна! Сейчас накроет!", "es": "¡Mira esa ola! ¡Nos va a dar!", "fr": "Regarde cette vague ! Elle va nous tomber dessus !", "de": "Schau, die Welle! Die trifft uns gleich!", "pt": "Olhe aquela onda! Vai nos atingir!"},
+    {"en": "OK. I**’m going to learn** to swim first.", "ru": "Ладно. Сначала научусь плавать.", "es": "Vale. Primero voy a aprender a nadar.", "fr": "Bon. Je vais d’abord apprendre à nager.", "de": "Okay. Erst lerne ich schwimmen.", "pt": "Tudo bem. Primeiro vou aprender a nadar."}
+  ],
+  "future-will": [
+    {"en": "I’m cold.", "ru": "Мне холодно.", "es": "Tengo frío.", "fr": "J’ai froid.", "de": "Mir ist kalt.", "pt": "Estou com frio."},
+    {"en": "I**’ll close** the window.", "ru": "Я закрою окно.", "es": "Cierro la ventana.", "fr": "Je vais fermer la fenêtre.", "de": "Ich mache das Fenster zu.", "pt": "Vou fechar a janela."},
+    {"en": "Thanks. Do you think it **will snow**?", "ru": "Спасибо. Думаешь, пойдёт снег?", "es": "Gracias. ¿Crees que nevará?", "fr": "Merci. Tu crois qu’il va neiger ?", "de": "Danke. Glaubst du, es wird schneien?", "pt": "Obrigada. Você acha que vai nevar?"},
+    {"en": "No, it **won’t**. It’s July!", "ru": "Нет, не пойдёт. Сейчас июль!", "es": "No. ¡Estamos en julio!", "fr": "Non. On est en juillet !", "de": "Nein. Es ist Juli!", "pt": "Não. Estamos em julho!"}
+  ],
+  "present-continuous-arrangements": [
+    {"en": "**Are** you **doing** anything on Saturday?", "ru": "У тебя есть планы на субботу?", "es": "¿Haces algo el sábado?", "fr": "Tu fais quelque chose samedi ?", "de": "Hast du am Samstag etwas vor?", "pt": "Vai fazer alguma coisa no sábado?"},
+    {"en": "Yes, I**’m meeting** my aunt at noon.", "ru": "Да, в полдень встречаюсь с тётей.", "es": "Sí, he quedado con mi tía a mediodía.", "fr": "Oui, je vois ma tante à midi.", "de": "Ja, ich treffe mittags meine Tante.", "pt": "Sim, vou encontrar minha tia ao meio-dia."},
+    {"en": "And in the evening?", "ru": "А вечером?", "es": "¿Y por la noche?", "fr": "Et le soir ?", "de": "Und abends?", "pt": "E à noite?"},
+    {"en": "We**’re having** dinner at seven. Come with us!", "ru": "В семь мы ужинаем. Пойдём с нами!", "es": "Cenamos a las siete. ¡Ven con nosotros!", "fr": "On dîne à sept heures. Viens avec nous !", "de": "Wir essen um sieben. Komm doch mit!", "pt": "Vamos jantar às sete. Venha com a gente!"}
+  ],
+  "present-perfect-experience": [
+    {"en": "**Have** you ever **eaten** snails?", "ru": "Ты когда-нибудь ел улиток?", "es": "¿Has comido caracoles alguna vez?", "fr": "Tu as déjà mangé des escargots ?", "de": "Hast du schon mal Schnecken gegessen?", "pt": "Você já comeu escargot?"},
+    {"en": "No, never. **Have** you?", "ru": "Нет, никогда. А ты?", "es": "No, nunca. ¿Y tú?", "fr": "Non, jamais. Et toi ?", "de": "Nein, nie. Du?", "pt": "Não, nunca. E você?"},
+    {"en": "Yes, I**’ve been** to France three times.", "ru": "Да, я три раза был во Франции.", "es": "Sí, he estado tres veces en Francia.", "fr": "Oui, je suis allé trois fois en France.", "de": "Ja, ich war schon dreimal in Frankreich.", "pt": "Sim, já fui à França três vezes."},
+    {"en": "And they still let you in?", "ru": "И тебя всё ещё туда пускают?", "es": "¿Y todavía te dejan entrar?", "fr": "Et ils te laissent encore entrer ?", "de": "Und sie lassen dich immer noch rein?", "pt": "E ainda deixam você entrar?"}
+  ],
+  "should-advice": [
+    {"en": "I can’t sleep at night.", "ru": "Я не могу спать по ночам.", "es": "No puedo dormir por la noche.", "fr": "Je n’arrive pas à dormir la nuit.", "de": "Ich kann nachts nicht schlafen.", "pt": "Não consigo dormir à noite."},
+    {"en": "You **shouldn’t drink** coffee in the evening.", "ru": "Тебе не стоит пить кофе вечером.", "es": "No deberías tomar café por la noche.", "fr": "Tu ne devrais pas boire de café le soir.", "de": "Du solltest abends keinen Kaffee trinken.", "pt": "Você não deveria tomar café à noite."},
+    {"en": "What **should** I **do**?", "ru": "Что мне делать?", "es": "¿Qué debería hacer?", "fr": "Qu’est-ce que je devrais faire ?", "de": "Was soll ich tun?", "pt": "O que devo fazer?"},
+    {"en": "You **should read** my report. It works in five minutes.", "ru": "Почитай мой отчёт. Помогает за пять минут.", "es": "Deberías leer mi informe. Funciona en cinco minutos.", "fr": "Tu devrais lire mon rapport. Ça marche en cinq minutes.", "de": "Lies meinen Bericht. Das wirkt in fünf Minuten.", "pt": "Você deveria ler meu relatório. Funciona em cinco minutos."}
+  ],
+  "must-have-to": [
+    {"en": "Can you stay for dinner?", "ru": "Останешься на ужин?", "es": "¿Te quedas a cenar?", "fr": "Tu peux rester dîner ?", "de": "Kannst du zum Essen bleiben?", "pt": "Pode ficar para o jantar?"},
+    {"en": "No, I **have to get** up at five.", "ru": "Нет, мне вставать в пять.", "es": "No, tengo que levantarme a las cinco.", "fr": "Non, je dois me lever à cinq heures.", "de": "Nein, ich muss um fünf aufstehen.", "pt": "Não, tenho que acordar às cinco."},
+    {"en": "Again? You **must get** some rest!", "ru": "Опять? Тебе обязательно нужно отдохнуть!", "es": "¿Otra vez? ¡Tienes que descansar!", "fr": "Encore ? Il faut que tu te reposes !", "de": "Schon wieder? Du musst dich ausruhen!", "pt": "De novo? Você precisa descansar!"},
+    {"en": "I know. But the cows **have to eat** too.", "ru": "Знаю. Но коровам тоже надо есть.", "es": "Lo sé. Pero las vacas también tienen que comer.", "fr": "Je sais. Mais les vaches doivent manger aussi.", "de": "Ich weiß. Aber die Kühe müssen auch fressen.", "pt": "Eu sei. Mas as vacas também têm que comer."}
+  ],
+  "mustnt-dont-have-to": [
+    {"en": "Do I need a tie?", "ru": "Нужен галстук?", "es": "¿Necesito corbata?", "fr": "Il me faut une cravate ?", "de": "Brauche ich eine Krawatte?", "pt": "Preciso de gravata?"},
+    {"en": "No, you **don’t have to wear** one.", "ru": "Нет, надевать его не обязательно.", "es": "No, no hace falta que la lleves.", "fr": "Non, tu n’es pas obligé d’en porter une.", "de": "Nein, du musst keine tragen.", "pt": "Não, não precisa usar."},
+    {"en": "Can I wear shorts?", "ru": "А шорты можно?", "es": "¿Puedo ir en pantalón corto?", "fr": "Je peux mettre un short ?", "de": "Kann ich kurze Hosen tragen?", "pt": "Posso ir de bermuda?"},
+    {"en": "You **mustn’t**! It’s a wedding.", "ru": "Ни в коем случае! Это свадьба.", "es": "¡Ni hablar! Es una boda.", "fr": "Surtout pas ! C’est un mariage.", "de": "Auf keinen Fall! Es ist eine Hochzeit.", "pt": "De jeito nenhum! É um casamento."}
+  ],
+  "could-past-ability": [
+    {"en": "**Could** you read when you were four?", "ru": "Ты умел читать в четыре года?", "es": "¿Sabías leer a los cuatro años?", "fr": "Tu savais lire à quatre ans ?", "de": "Konntest du mit vier lesen?", "pt": "Você sabia ler aos quatro anos?"},
+    {"en": "No, but I **could** count to a hundred.", "ru": "Нет, но умел считать до ста.", "es": "No, pero sabía contar hasta cien.", "fr": "Non, mais je savais compter jusqu’à cent.", "de": "Nein, aber ich konnte bis hundert zählen.", "pt": "Não, mas sabia contar até cem."},
+    {"en": "I **couldn’t** even tie my shoes.", "ru": "А я даже шнурки завязать не мог.", "es": "Yo ni siquiera sabía atarme los zapatos.", "fr": "Moi, je ne savais même pas faire mes lacets.", "de": "Ich konnte nicht mal meine Schuhe binden.", "pt": "Eu não sabia nem amarrar os sapatos."},
+    {"en": "That’s OK. You still can’t!", "ru": "Ничего. Ты и сейчас не умеешь!", "es": "No pasa nada. ¡Todavía no sabes!", "fr": "Ce n’est pas grave. Tu ne sais toujours pas !", "de": "Macht nichts. Das kannst du immer noch nicht!", "pt": "Tudo bem. Você ainda não sabe!"}
+  ],
+  "polite-requests": [
+    {"en": "**Could you** help me with this box?", "ru": "Не поможете мне с коробкой?", "es": "¿Podría ayudarme con esta caja?", "fr": "Vous pourriez m’aider avec ce carton ?", "de": "Könnten Sie mir mit dieser Kiste helfen?", "pt": "Poderia me ajudar com esta caixa?"},
+    {"en": "Sure. Where do you want it?", "ru": "Конечно. Куда поставить?", "es": "Claro. ¿Dónde la pongo?", "fr": "Bien sûr. Je la mets où ?", "de": "Klar. Wohin damit?", "pt": "Claro. Onde coloco?"},
+    {"en": "On the top floor. **Can you** be careful with it?", "ru": "На верхний этаж. Только осторожно, ладно?", "es": "En el último piso. ¿Puede llevarla con cuidado?", "fr": "Au dernier étage. Vous pouvez faire attention ?", "de": "Ins oberste Stockwerk. Können Sie vorsichtig sein?", "pt": "No último andar. Pode ter cuidado?"},
+    {"en": "**Could you** call the lift first?", "ru": "А вы не вызовете сначала лифт?", "es": "¿Podría llamar antes al ascensor?", "fr": "Vous pourriez d’abord appeler l’ascenseur ?", "de": "Könnten Sie erst den Aufzug rufen?", "pt": "Poderia chamar o elevador antes?"}
+  ],
+  "making-suggestions": [
+    {"en": "**Let’s go** out tonight.", "ru": "Давай сходим куда-нибудь вечером.", "es": "Salgamos esta noche.", "fr": "Sortons ce soir.", "de": "Lass uns heute Abend ausgehen.", "pt": "Vamos sair hoje à noite."},
+    {"en": "Good idea. **Why don’t we go** to the cinema?", "ru": "Хорошая мысль. Может, в кино?", "es": "Buena idea. ¿Por qué no vamos al cine?", "fr": "Bonne idée. Pourquoi pas le cinéma ?", "de": "Gute Idee. Warum gehen wir nicht ins Kino?", "pt": "Boa ideia. Por que não vamos ao cinema?"},
+    {"en": "**Shall** I **buy** the tickets?", "ru": "Купить билеты?", "es": "¿Compro las entradas?", "fr": "J’achète les billets ?", "de": "Soll ich die Karten kaufen?", "pt": "Quer que eu compre os ingressos?"},
+    {"en": "Yes, and **let’s eat** something first.", "ru": "Да, и давай сначала поедим.", "es": "Sí, y comamos algo antes.", "fr": "Oui, et mangeons quelque chose avant.", "de": "Ja, und lass uns vorher etwas essen.", "pt": "Sim, e vamos comer alguma coisa antes."}
+  ],
+  "reason-because": [
+    {"en": "Why are you late?", "ru": "Почему ты опоздал?", "es": "¿Por qué llegas tarde?", "fr": "Pourquoi tu es en retard ?", "de": "Warum kommst du zu spät?", "pt": "Por que você se atrasou?"},
+    {"en": "**Because of** the snow.", "ru": "Из-за снега.", "es": "Por la nieve.", "fr": "À cause de la neige.", "de": "Wegen des Schnees.", "pt": "Por causa da neve."},
+    {"en": "But everybody else is here!", "ru": "Но все остальные здесь!", "es": "¡Pero todos los demás están aquí!", "fr": "Mais tous les autres sont là !", "de": "Aber alle anderen sind da!", "pt": "Mas todos os outros estão aqui!"},
+    {"en": "I was late **because** I was making a snowman.", "ru": "Я опоздал, потому что лепил снеговика.", "es": "Llegué tarde porque estaba haciendo un muñeco de nieve.", "fr": "Je suis en retard parce que je faisais un bonhomme de neige.", "de": "Ich bin zu spät, weil ich einen Schneemann gebaut habe.", "pt": "Eu me atrasei porque estava fazendo um boneco de neve."}
+  ],
+  "zero-conditional": [
+    {"en": "Why is the plant dying?", "ru": "Почему цветок вянет?", "es": "¿Por qué se muere la planta?", "fr": "Pourquoi la plante meurt ?", "de": "Warum geht die Pflanze ein?", "pt": "Por que a planta está morrendo?"},
+    {"en": "**If** you **don’t water** plants, they **die**.", "ru": "Если растения не поливать, они погибают.", "es": "Si no riegas las plantas, se mueren.", "fr": "Si on n’arrose pas les plantes, elles meurent.", "de": "Wenn man Pflanzen nicht gießt, gehen sie ein.", "pt": "Se você não rega as plantas, elas morrem."},
+    {"en": "I water it every day!", "ru": "Я поливаю его каждый день!", "es": "¡La riego todos los días!", "fr": "Je l’arrose tous les jours !", "de": "Ich gieße sie jeden Tag!", "pt": "Eu rego todo dia!"},
+    {"en": "**If** they **get** too much water, they **die** too.", "ru": "Если воды слишком много, они тоже погибают.", "es": "Si reciben demasiada agua, también se mueren.", "fr": "Si elles ont trop d’eau, elles meurent aussi.", "de": "Wenn sie zu viel Wasser bekommen, gehen sie auch ein.", "pt": "Se recebem água demais, também morrem."}
+  ],
+  "first-conditional": [
+    {"en": "**If** it **rains**, we**’ll eat** inside.", "ru": "Если пойдёт дождь, поедим в доме.", "es": "Si llueve, comeremos dentro.", "fr": "S’il pleut, on mangera à l’intérieur.", "de": "Wenn es regnet, essen wir drinnen.", "pt": "Se chover, vamos comer lá dentro."},
+    {"en": "**Will** you **be** sad **if** nobody **comes**?", "ru": "Ты расстроишься, если никто не придёт?", "es": "¿Te pondrás triste si no viene nadie?", "fr": "Tu seras triste si personne ne vient ?", "de": "Bist du traurig, wenn niemand kommt?", "pt": "Você vai ficar triste se ninguém vier?"},
+    {"en": "No! **If** nobody **comes**, I**’ll have** all the cake.", "ru": "Нет! Если никто не придёт, весь торт мой.", "es": "¡No! Si no viene nadie, la tarta será toda mía.", "fr": "Non ! Si personne ne vient, j’aurai tout le gâteau.", "de": "Nein! Wenn niemand kommt, gehört der ganze Kuchen mir.", "pt": "Não! Se ninguém vier, o bolo será todo meu."},
+    {"en": "Then I**’ll stay**, whatever the weather!", "ru": "Тогда я остаюсь при любой погоде!", "es": "¡Entonces me quedo, haga el tiempo que haga!", "fr": "Alors je reste, quel que soit le temps !", "de": "Dann bleibe ich, egal bei welchem Wetter!", "pt": "Então eu fico, com qualquer tempo!"}
+  ],
+  "future-time-clauses": [
+    {"en": "Call me **when** you **get** home.", "ru": "Позвони, когда доберёшься домой.", "es": "Llámame cuando llegues a casa.", "fr": "Appelle-moi quand tu seras rentré.", "de": "Ruf mich an, wenn du zu Hause bist.", "pt": "Me ligue quando chegar em casa."},
+    {"en": "OK. I’ll do it **before** I **go** to bed.", "ru": "Хорошо. Позвоню, прежде чем лягу спать.", "es": "Vale. Lo haré antes de acostarme.", "fr": "D’accord. Je le ferai avant d’aller me coucher.", "de": "Okay. Ich mache es, bevor ich ins Bett gehe.", "pt": "Tudo bem. Ligo antes de dormir."},
+    {"en": "I won’t sleep **until** you **call**.", "ru": "Я не усну, пока ты не позвонишь.", "es": "No dormiré hasta que llames.", "fr": "Je ne dormirai pas tant que tu n’auras pas appelé.", "de": "Ich schlafe nicht, bis du anrufst.", "pt": "Não vou dormir até você ligar."},
+    {"en": "Mum, I’m forty!", "ru": "Мам, мне сорок лет!", "es": "¡Mamá, tengo cuarenta años!", "fr": "Maman, j’ai quarante ans !", "de": "Mama, ich bin vierzig!", "pt": "Mãe, eu tenho quarenta anos!"}
+  ],
+  "verb-to-infinitive": [
+    {"en": "I’ve decided **to get** fit.", "ru": "Я решил прийти в форму.", "es": "He decidido ponerme en forma.", "fr": "J’ai décidé de me remettre en forme.", "de": "Ich habe beschlossen, fit zu werden.", "pt": "Decidi entrar em forma."},
+    {"en": "Great! Do you **want to run** with me tomorrow?", "ru": "Отлично! Хочешь завтра побегать со мной?", "es": "¡Genial! ¿Quieres correr conmigo mañana?", "fr": "Super ! Tu veux courir avec moi demain ?", "de": "Super! Willst du morgen mit mir laufen?", "pt": "Ótimo! Quer correr comigo amanhã?"},
+    {"en": "I **hope to start** next week.", "ru": "Надеюсь начать на следующей неделе.", "es": "Espero empezar la semana que viene.", "fr": "J’espère commencer la semaine prochaine.", "de": "Ich hoffe, nächste Woche anzufangen.", "pt": "Espero começar na semana que vem."},
+    {"en": "You **promised to start** last year!", "ru": "Ты обещал начать ещё в прошлом году!", "es": "¡Prometiste empezar el año pasado!", "fr": "Tu avais promis de commencer l’année dernière !", "de": "Du hast versprochen, letztes Jahr anzufangen!", "pt": "Você prometeu começar no ano passado!"}
+  ],
+  "verb-ing": [
+    {"en": "Do you **enjoy cooking**?", "ru": "Тебе нравится готовить?", "es": "¿Te gusta cocinar?", "fr": "Tu aimes cuisiner ?", "de": "Kochst du gern?", "pt": "Você gosta de cozinhar?"},
+    {"en": "Yes, but I **avoid washing** up.", "ru": "Да, но мыть посуду я избегаю.", "es": "Sí, pero evito fregar los platos.", "fr": "Oui, mais j’évite de faire la vaisselle.", "de": "Ja, aber ich drücke mich vor dem Abwasch.", "pt": "Sim, mas evito lavar a louça."},
+    {"en": "I **don’t mind washing** up.", "ru": "А я не против мыть посуду.", "es": "A mí no me importa fregar.", "fr": "Moi, ça ne me dérange pas de la faire.", "de": "Mir macht der Abwasch nichts aus.", "pt": "Eu não me importo de lavar."},
+    {"en": "Perfect! **Keep talking**.", "ru": "Прекрасно! Продолжай.", "es": "¡Perfecto! Sigue hablando.", "fr": "Parfait ! Continue.", "de": "Perfekt! Sprich weiter.", "pt": "Perfeito! Continue falando."}
+  ],
+  "intransitive-phrasal-verbs": [
+    {"en": "What time did you **wake up**?", "ru": "Во сколько ты проснулась?", "es": "¿A qué hora te despertaste?", "fr": "Tu t’es réveillée à quelle heure ?", "de": "Wann bist du aufgewacht?", "pt": "A que horas você acordou?"},
+    {"en": "At six, but I **got up** at eight.", "ru": "В шесть, но встала в восемь.", "es": "A las seis, pero me levanté a las ocho.", "fr": "À six heures, mais je me suis levée à huit heures.", "de": "Um sechs, aber aufgestanden bin ich um acht.", "pt": "Às seis, mas me levantei às oito."},
+    {"en": "**Sit down** and have some tea.", "ru": "Садись, выпей чаю.", "es": "Siéntate y toma un té.", "fr": "Assieds-toi et prends un thé.", "de": "Setz dich und trink einen Tee.", "pt": "Sente-se e tome um chá."},
+    {"en": "I can’t! My car **broke down** and the bus is coming.", "ru": "Не могу! Машина сломалась, а автобус уже подходит.", "es": "¡No puedo! Se me averió el coche y ya viene el autobús.", "fr": "Je ne peux pas ! Ma voiture est en panne et le bus arrive.", "de": "Geht nicht! Mein Auto ist kaputt und der Bus kommt.", "pt": "Não posso! Meu carro quebrou e o ônibus está vindo."}
+  ],
+  "present-simple-passive": [
+    {"en": "This cheese is delicious. Where **is** it **made**?", "ru": "Какой вкусный сыр. Где его делают?", "es": "Este queso está buenísimo. ¿Dónde se hace?", "fr": "Ce fromage est délicieux. Il est fabriqué où ?", "de": "Der Käse ist köstlich. Wo wird er hergestellt?", "pt": "Este queijo é delicioso. Onde é feito?"},
+    {"en": "It**’s made** in my village.", "ru": "Его делают в моей деревне.", "es": "Se hace en mi pueblo.", "fr": "Il est fabriqué dans mon village.", "de": "Er wird in meinem Dorf gemacht.", "pt": "É feito na minha vila."},
+    {"en": "**Is** it **sold** in shops?", "ru": "Его продают в магазинах?", "es": "¿Se vende en tiendas?", "fr": "On le vend dans les magasins ?", "de": "Wird er in Läden verkauft?", "pt": "É vendido em lojas?"},
+    {"en": "No. All of it **is eaten** by my family!", "ru": "Нет. Его весь съедает моя семья!", "es": "No. ¡Se lo come todo mi familia!", "fr": "Non. Il est entièrement mangé par ma famille !", "de": "Nein. Er wird komplett von meiner Familie gegessen!", "pt": "Não. É todo comido pela minha família!"}
+  ],
+  "present-perfect-result": [
+    {"en": "Why are you sitting on the stairs?", "ru": "Почему ты сидишь на лестнице?", "es": "¿Por qué estás sentada en la escalera?", "fr": "Pourquoi tu es assise dans l’escalier ?", "de": "Warum sitzt du auf der Treppe?", "pt": "Por que você está sentada na escada?"},
+    {"en": "I**’ve lost** my key.", "ru": "Я потеряла ключ.", "es": "He perdido la llave.", "fr": "J’ai perdu ma clé.", "de": "Ich habe meinen Schlüssel verloren.", "pt": "Perdi minha chave."},
+    {"en": "**Have** you **called** Max?", "ru": "Ты позвонила Максу?", "es": "¿Has llamado a Max?", "fr": "Tu as appelé Max ?", "de": "Hast du Max angerufen?", "pt": "Você ligou para o Max?"},
+    {"en": "Yes. He**’s** just **found** it in his pocket.", "ru": "Да. Он только что нашёл его у себя в кармане.", "es": "Sí. Acaba de encontrarla en su bolsillo.", "fr": "Oui. Il vient de la trouver dans sa poche.", "de": "Ja. Er hat ihn gerade in seiner Tasche gefunden.", "pt": "Sim. Ele acabou de achar no bolso dele."}
+  ],
+  "present-perfect-vs-past": [
+    {"en": "**Have** you **seen** the new Bond film?", "ru": "Ты видел новый фильм про Бонда?", "es": "¿Has visto la nueva de Bond?", "fr": "Tu as vu le nouveau James Bond ?", "de": "Hast du den neuen Bond-Film gesehen?", "pt": "Você viu o novo filme do Bond?"},
+    {"en": "Yes, I **saw** it last night.", "ru": "Да, вчера вечером посмотрел.", "es": "Sí, la vi anoche.", "fr": "Oui, je l’ai vu hier soir.", "de": "Ja, gestern Abend.", "pt": "Sim, vi ontem à noite."},
+    {"en": "**Did** you **like** it?", "ru": "Понравился?", "es": "¿Te gustó?", "fr": "Ça t’a plu ?", "de": "Hat er dir gefallen?", "pt": "Gostou?"},
+    {"en": "I don’t know. I **fell** asleep after ten minutes.", "ru": "Не знаю. Я уснул через десять минут.", "es": "No sé. Me dormí a los diez minutos.", "fr": "Je ne sais pas. Je me suis endormi au bout de dix minutes.", "de": "Keine Ahnung. Ich bin nach zehn Minuten eingeschlafen.", "pt": "Não sei. Dormi depois de dez minutos."}
+  ],
+  "present-perfect-for-since": [
+    {"en": "How long **have** you **lived** here?", "ru": "Давно вы здесь живёте?", "es": "¿Cuánto hace que vive aquí?", "fr": "Vous vivez ici depuis combien de temps ?", "de": "Wie lange wohnen Sie schon hier?", "pt": "Há quanto tempo a senhora mora aqui?"},
+    {"en": "**Since** 1980. And you?", "ru": "С 1980 года. А вы?", "es": "Desde 1980. ¿Y usted?", "fr": "Depuis 1980. Et vous ?", "de": "Seit 1980. Und Sie?", "pt": "Desde 1980. E o senhor?"},
+    {"en": "Only **for** a week. I haven’t met anybody yet.", "ru": "Всего неделю. Я ещё ни с кем не познакомился.", "es": "Solo una semana. Aún no conozco a nadie.", "fr": "Une semaine seulement. Je n’ai encore rencontré personne.", "de": "Erst seit einer Woche. Ich kenne noch niemanden.", "pt": "Só há uma semana. Ainda não conheci ninguém."},
+    {"en": "Now you have! Come in, the kettle’s on.", "ru": "Теперь познакомились! Заходите, чайник уже на плите.", "es": "¡Pues ya me conoce a mí! Pase, el agua está al fuego.", "fr": "Maintenant si ! Entrez, l’eau chauffe.", "de": "Jetzt schon! Kommen Sie rein, das Teewasser läuft.", "pt": "Agora conheceu! Entre, a água já está no fogo."}
+  ],
+  "present-perfect-continuous": [
+    {"en": "You look hot. What **have** you **been doing**?", "ru": "Ты весь красный. Чем ты занимался?", "es": "Vienes acalorado. ¿Qué has estado haciendo?", "fr": "Tu as l’air d’avoir chaud. Qu’est-ce que tu faisais ?", "de": "Du bist ganz rot. Was hast du gemacht?", "pt": "Você está vermelho. O que andou fazendo?"},
+    {"en": "I**’ve been moving** the sofa.", "ru": "Двигал диван.", "es": "He estado moviendo el sofá.", "fr": "Je déplaçais le canapé.", "de": "Ich habe das Sofa verschoben.", "pt": "Estava mudando o sofá de lugar."},
+    {"en": "For how long?", "ru": "И долго?", "es": "¿Cuánto tiempo?", "fr": "Pendant combien de temps ?", "de": "Wie lange denn?", "pt": "Por quanto tempo?"},
+    {"en": "I**’ve been pushing** it since lunch. It’s back where it was.", "ru": "С обеда толкаю. Он опять на старом месте.", "es": "Llevo empujándolo desde la comida. Está donde estaba.", "fr": "Je le pousse depuis midi. Il est revenu à sa place.", "de": "Ich schiebe es seit Mittag. Es steht wieder am alten Platz.", "pt": "Estou empurrando desde o almoço. Voltou para onde estava."}
+  ],
+  "past-perfect": [
+    {"en": "Did you catch the train?", "ru": "Ты успела на поезд?", "es": "¿Cogiste el tren?", "fr": "Tu as eu ton train ?", "de": "Hast du den Zug bekommen?", "pt": "Você pegou o trem?"},
+    {"en": "No, it **had** already **left** when I got there.", "ru": "Нет, он уже ушёл, когда я приехала.", "es": "No, ya había salido cuando llegué.", "fr": "Non, il était déjà parti quand je suis arrivée.", "de": "Nein, er war schon weg, als ich ankam.", "pt": "Não, já tinha saído quando cheguei."},
+    {"en": "But you left home so early!", "ru": "Но ты вышла так рано!", "es": "¡Pero si saliste muy pronto!", "fr": "Mais tu étais partie si tôt !", "de": "Aber du bist doch so früh los!", "pt": "Mas você saiu tão cedo!"},
+    {"en": "Yes, and then I saw I **had forgotten** my shoes.", "ru": "Да, а потом увидела, что забыла обуться.", "es": "Sí, y luego vi que había olvidado los zapatos.", "fr": "Oui, et puis j’ai vu que j’avais oublié mes chaussures.", "de": "Ja, und dann sah ich, dass ich meine Schuhe vergessen hatte.", "pt": "Sim, e depois vi que tinha esquecido os sapatos."}
+  ],
+  "used-to": [
+    {"en": "**Did** you **use to** have long hair?", "ru": "У тебя раньше были длинные волосы?", "es": "¿Antes tenías el pelo largo?", "fr": "Tu avais les cheveux longs avant ?", "de": "Hattest du früher lange Haare?", "pt": "Você tinha cabelo comprido antes?"},
+    {"en": "Yes! I **used to** play in a rock band.", "ru": "Да! Я раньше играл в рок-группе.", "es": "¡Sí! Tocaba en un grupo de rock.", "fr": "Oui ! Je jouais dans un groupe de rock.", "de": "Ja! Ich habe früher in einer Rockband gespielt.", "pt": "Sim! Eu tocava numa banda de rock."},
+    {"en": "And now you’re an accountant.", "ru": "А теперь ты бухгалтер.", "es": "Y ahora eres contable.", "fr": "Et maintenant tu es comptable.", "de": "Und jetzt bist du Buchhalter.", "pt": "E agora você é contador."},
+    {"en": "The neighbours **didn’t use to** like me. Now they ask for help.", "ru": "Раньше соседи меня не любили. Теперь просят помочь.", "es": "Antes no les caía bien a los vecinos. Ahora me piden ayuda.", "fr": "Avant, les voisins ne m’aimaient pas. Maintenant ils me demandent de l’aide.", "de": "Früher mochten mich die Nachbarn nicht. Jetzt bitten sie mich um Hilfe.", "pt": "Antes os vizinhos não gostavam de mim. Agora pedem ajuda."}
+  ],
+  "would-past-habits": [
+    {"en": "What were summers like at your grandma’s?", "ru": "Каким было лето у бабушки?", "es": "¿Cómo eran los veranos con tu abuela?", "fr": "C’était comment, les étés chez ta grand-mère ?", "de": "Wie waren die Sommer bei deiner Oma?", "pt": "Como eram os verões na casa da sua avó?"},
+    {"en": "Every morning she **would bake** bread.", "ru": "Каждое утро она пекла хлеб.", "es": "Cada mañana hacía pan.", "fr": "Tous les matins, elle faisait du pain.", "de": "Jeden Morgen hat sie Brot gebacken.", "pt": "Toda manhã ela fazia pão."},
+    {"en": "Lovely! And you?", "ru": "Чудесно! А ты?", "es": "¡Qué bonito! ¿Y tú?", "fr": "Quel bonheur ! Et toi ?", "de": "Herrlich! Und du?", "pt": "Que delícia! E você?"},
+    {"en": "I **would steal** it and she **would** pretend not to see.", "ru": "Я его таскал, а она делала вид, что не видит.", "es": "Yo lo robaba y ella fingía no verlo.", "fr": "Je le volais, et elle faisait semblant de ne rien voir.", "de": "Ich habe es stibitzt, und sie tat so, als sähe sie nichts.", "pt": "Eu roubava, e ela fingia que não via."}
+  ],
+  "be-get-used-to": [
+    {"en": "How’s your new job?", "ru": "Как новая работа?", "es": "¿Qué tal el nuevo trabajo?", "fr": "Ça va, ton nouveau travail ?", "de": "Wie ist der neue Job?", "pt": "Como está o novo trabalho?"},
+    {"en": "Hard. I**’m not used to getting** up at five.", "ru": "Тяжело. Я не привыкла вставать в пять.", "es": "Duro. No estoy acostumbrada a levantarme a las cinco.", "fr": "Dur. Je n’ai pas l’habitude de me lever à cinq heures.", "de": "Hart. Ich bin es nicht gewohnt, um fünf aufzustehen.", "pt": "Difícil. Não estou acostumada a acordar às cinco."},
+    {"en": "You’ll **get used to** it.", "ru": "Привыкнешь.", "es": "Ya te acostumbrarás.", "fr": "Tu t’y habitueras.", "de": "Du gewöhnst dich daran.", "pt": "Você vai se acostumar."},
+    {"en": "My husband **is getting used to making** his own coffee.", "ru": "Мой муж уже привыкает сам варить себе кофе.", "es": "Mi marido se está acostumbrando a hacerse el café.", "fr": "Mon mari s’habitue à faire son café tout seul.", "de": "Mein Mann gewöhnt sich daran, sich selbst Kaffee zu kochen.", "pt": "Meu marido está se acostumando a fazer o próprio café."}
+  ],
+  "stative-verbs": [
+    {"en": "**Do** you **know** this song?", "ru": "Ты знаешь эту песню?", "es": "¿Conoces esta canción?", "fr": "Tu connais cette chanson ?", "de": "Kennst du dieses Lied?", "pt": "Você conhece esta música?"},
+    {"en": "Yes, I **love** it!", "ru": "Да, обожаю!", "es": "¡Sí, me encanta!", "fr": "Oui, je l’adore !", "de": "Ja, ich liebe es!", "pt": "Sim, eu adoro!"},
+    {"en": "**Do** you **understand** the words?", "ru": "А слова понимаешь?", "es": "¿Entiendes la letra?", "fr": "Tu comprends les paroles ?", "de": "Verstehst du den Text?", "pt": "Você entende a letra?"},
+    {"en": "No. I **think** it’s about a fish, but I**’m thinking** about it again now.", "ru": "Нет. По-моему, она про рыбу, но теперь я снова задумался.", "es": "No. Creo que habla de un pez, pero ahora lo estoy pensando otra vez.", "fr": "Non. Je crois que ça parle d’un poisson, mais là, j’y réfléchis encore.", "de": "Nein. Ich glaube, es geht um einen Fisch, aber jetzt denke ich noch mal nach.", "pt": "Não. Acho que fala de um peixe, mas agora estou pensando de novo."}
+  ],
+  "as-as": [
+    {"en": "Is your new flat big?", "ru": "Новая квартира большая?", "es": "¿Es grande tu piso nuevo?", "fr": "Il est grand, ton nouvel appart ?", "de": "Ist deine neue Wohnung groß?", "pt": "Seu apartamento novo é grande?"},
+    {"en": "It’s **not as big as** the old one.", "ru": "Не такая большая, как старая.", "es": "No es tan grande como el anterior.", "fr": "Il n’est pas aussi grand que l’ancien.", "de": "Nicht so groß wie die alte.", "pt": "Não é tão grande quanto o antigo."},
+    {"en": "And the rent?", "ru": "А плата?", "es": "¿Y el alquiler?", "fr": "Et le loyer ?", "de": "Und die Miete?", "pt": "E o aluguel?"},
+    {"en": "**Twice as high as** before. But the view is **as good as** a film!", "ru": "Вдвое выше, чем раньше. Зато вид не хуже, чем в кино!", "es": "El doble que antes. ¡Pero las vistas son tan buenas como una película!", "fr": "Deux fois plus élevé qu’avant. Mais la vue vaut un film !", "de": "Doppelt so hoch wie vorher. Aber die Aussicht ist so gut wie ein Film!", "pt": "O dobro de antes. Mas a vista é tão boa quanto um filme!"}
+  ],
+  "comparative-modifiers": [
+    {"en": "How do you feel today?", "ru": "Как вы себя чувствуете сегодня?", "es": "¿Cómo se encuentra hoy?", "fr": "Comment vous sentez-vous aujourd’hui ?", "de": "Wie fühlen Sie sich heute?", "pt": "Como o senhor se sente hoje?"},
+    {"en": "**Much better**, doctor. Only my knee is **a bit worse**.", "ru": "Гораздо лучше, доктор. Только колено чуть хуже.", "es": "Mucho mejor, doctora. Solo la rodilla está un poco peor.", "fr": "Beaucoup mieux, docteur. Seul mon genou va un peu moins bien.", "de": "Viel besser, Frau Doktor. Nur das Knie ist etwas schlechter.", "pt": "Muito melhor, doutora. Só o joelho está um pouco pior."},
+    {"en": "Did you rest?", "ru": "Вы отдыхали?", "es": "¿Descansó?", "fr": "Vous vous êtes reposé ?", "de": "Haben Sie sich geschont?", "pt": "Descansou?"},
+    {"en": "I danced. It’s **far more interesting** than resting.", "ru": "Танцевал. Это намного интереснее, чем отдыхать.", "es": "Bailé. Es mucho más interesante que descansar.", "fr": "J’ai dansé. C’est bien plus intéressant que le repos.", "de": "Ich habe getanzt. Das ist viel interessanter als Ruhe.", "pt": "Dancei. É muito mais interessante que descansar."}
+  ],
+  "comparative-and-comparative": [
+    {"en": "The queue is getting **longer and longer**.", "ru": "Очередь всё длиннее и длиннее.", "es": "La cola es cada vez más larga.", "fr": "La queue est de plus en plus longue.", "de": "Die Schlange wird immer länger.", "pt": "A fila está cada vez mais longa."},
+    {"en": "And I’m getting **more and more hungry**.", "ru": "А я всё голоднее и голоднее.", "es": "Y yo tengo cada vez más hambre.", "fr": "Et moi, j’ai de plus en plus faim.", "de": "Und ich werde immer hungriger.", "pt": "E eu estou com cada vez mais fome."},
+    {"en": "What are they selling?", "ru": "А что тут продают?", "es": "¿Qué venden?", "fr": "Qu’est-ce qu’ils vendent ?", "de": "Was gibt es hier eigentlich?", "pt": "O que eles vendem?"},
+    {"en": "I don’t know, but it smells **better and better**.", "ru": "Не знаю, но пахнет всё лучше и лучше.", "es": "No sé, pero cada vez huele mejor.", "fr": "Je ne sais pas, mais ça sent de mieux en mieux.", "de": "Keine Ahnung, aber es riecht immer besser.", "pt": "Não sei, mas o cheiro está cada vez melhor."}
+  ],
+  "too-enough-infinitive": [
+    {"en": "Let’s swim!", "ru": "Давай искупаемся!", "es": "¡Vamos a nadar!", "fr": "On va se baigner !", "de": "Lass uns schwimmen!", "pt": "Vamos nadar!"},
+    {"en": "It’s **too cold to** swim.", "ru": "Слишком холодно, чтобы купаться.", "es": "Hace demasiado frío para nadar.", "fr": "Il fait trop froid pour se baigner.", "de": "Es ist zu kalt zum Schwimmen.", "pt": "Está frio demais para nadar."},
+    {"en": "The water is **warm enough**.", "ru": "Вода достаточно тёплая.", "es": "El agua está bastante caliente.", "fr": "L’eau est assez chaude.", "de": "Das Wasser ist warm genug.", "pt": "A água está quente o suficiente."},
+    {"en": "Warm enough for you. I’m **old enough to** know better!", "ru": "Для тебя — да. А я достаточно взрослая, чтобы не лезть!", "es": "Para ti. ¡Yo tengo edad suficiente para no caer en eso!", "fr": "Pour toi, oui. Moi, je suis assez âgée pour ne pas m’y risquer !", "de": "Für dich. Ich bin alt genug, um es besser zu wissen!", "pt": "Para você. Eu tenho idade suficiente para não cair nessa!"}
+  ],
+  "so-such-that": [
+    {"en": "How was the hotel?", "ru": "Как гостиница?", "es": "¿Qué tal el hotel?", "fr": "C’était comment, l’hôtel ?", "de": "Wie war das Hotel?", "pt": "Como foi o hotel?"},
+    {"en": "The room was **so small that** we slept with the door open.", "ru": "Номер был такой маленький, что мы спали с открытой дверью.", "es": "La habitación era tan pequeña que dormimos con la puerta abierta.", "fr": "La chambre était si petite qu’on a dormi la porte ouverte.", "de": "Das Zimmer war so klein, dass wir bei offener Tür schliefen.", "pt": "O quarto era tão pequeno que dormimos com a porta aberta."},
+    {"en": "Oh dear. And the food?", "ru": "Ужас. А еда?", "es": "Vaya. ¿Y la comida?", "fr": "Oh là là. Et la nourriture ?", "de": "Oje. Und das Essen?", "pt": "Nossa. E a comida?"},
+    {"en": "It was **such good food that** we’re going back in May!", "ru": "Еда была такая вкусная, что в мае мы едем туда снова!", "es": "¡Era una comida tan buena que volvemos en mayo!", "fr": "Elle était si bonne qu’on y retourne en mai !", "de": "So gutes Essen, dass wir im Mai wieder hinfahren!", "pt": "Era uma comida tão boa que vamos voltar em maio!"}
+  ],
+  "reflexive-pronouns": [
+    {"en": "Who cut your hair?", "ru": "Кто тебя подстриг?", "es": "¿Quién te ha cortado el pelo?", "fr": "Qui t’a coupé les cheveux ?", "de": "Wer hat dir die Haare geschnitten?", "pt": "Quem cortou seu cabelo?"},
+    {"en": "I did it **myself**.", "ru": "Я сам.", "es": "Lo hice yo mismo.", "fr": "Je l’ai fait moi-même.", "de": "Ich selbst.", "pt": "Eu mesmo cortei."},
+    {"en": "Did you hurt **yourself**?", "ru": "Ты не порезался?", "es": "¿Te hiciste daño?", "fr": "Tu t’es fait mal ?", "de": "Hast du dich verletzt?", "pt": "Você se machucou?"},
+    {"en": "No, I really enjoyed **myself**. Until I found a mirror.", "ru": "Нет, мне очень понравилось. Пока не нашёл зеркало.", "es": "No, me lo pasé muy bien. Hasta que encontré un espejo.", "fr": "Non, je me suis bien amusé. Jusqu’à ce que je trouve un miroir.", "de": "Nein, ich hatte viel Spaß. Bis ich einen Spiegel fand.", "pt": "Não, eu me diverti muito. Até achar um espelho."}
+  ],
+  "reciprocal-pronouns": [
+    {"en": "How long have you known **each other**?", "ru": "Давно вы знаете друг друга?", "es": "¿Cuánto hace que os conocéis?", "fr": "Vous vous connaissez depuis longtemps ?", "de": "Wie lange kennt ihr euch schon?", "pt": "Há quanto tempo vocês se conhecem?"},
+    {"en": "Twenty years. We write to **each other** every week.", "ru": "Двадцать лет. Мы каждую неделю друг другу пишем.", "es": "Veinte años. Nos escribimos cada semana.", "fr": "Vingt ans. On s’écrit toutes les semaines.", "de": "Zwanzig Jahre. Wir schreiben uns jede Woche.", "pt": "Vinte anos. Nós nos escrevemos toda semana."},
+    {"en": "How nice! Where does she live?", "ru": "Как мило! А где она живёт?", "es": "¡Qué bonito! ¿Dónde vive ella?", "fr": "C’est mignon ! Elle habite où ?", "de": "Wie schön! Wo wohnt sie?", "pt": "Que legal! Onde ela mora?"},
+    {"en": "Next door. We borrow **each other’s** sugar too.", "ru": "В соседней квартире. Мы ещё и сахар друг у друга берём.", "es": "Al lado. También nos prestamos el azúcar.", "fr": "À côté. On se prête aussi du sucre.", "de": "Nebenan. Wir leihen uns auch gegenseitig Zucker.", "pt": "Ao lado. Também pegamos açúcar uma da outra."}
+  ],
+  "one-ones": [
+    {"en": "Which cake would you like?", "ru": "Какое пирожное вам дать?", "es": "¿Qué pastel quiere?", "fr": "Vous voulez quel gâteau ?", "de": "Welchen Kuchen möchten Sie?", "pt": "Qual bolo a senhora quer?"},
+    {"en": "The **one** with the cherry, please.", "ru": "Вон то, с вишенкой, пожалуйста.", "es": "El de la cereza, por favor.", "fr": "Celui avec la cerise, s’il vous plaît.", "de": "Den mit der Kirsche, bitte.", "pt": "Aquele com a cereja, por favor."},
+    {"en": "And some biscuits? The small **ones** are fresh.", "ru": "А печенье? Маленькие свежие.", "es": "¿Y galletas? Las pequeñas están recién hechas.", "fr": "Et des biscuits ? Les petits sont tout frais.", "de": "Und Kekse? Die kleinen sind frisch.", "pt": "E biscoitos? Os pequenos estão fresquinhos."},
+    {"en": "Then ten small **ones** and a big **one** for the road!", "ru": "Тогда десять маленьких и одно большое в дорогу!", "es": "¡Pues diez pequeñas y una grande para el camino!", "fr": "Alors dix petits et un grand pour la route !", "de": "Dann zehn kleine und einen großen für unterwegs!", "pt": "Então dez pequenos e um grande para a viagem!"}
+  ],
+  "indefinite-pronoun-modifiers": [
+    {"en": "Did you do **anything interesting** at the weekend?", "ru": "Делал что-нибудь интересное в выходные?", "es": "¿Hiciste algo interesante el fin de semana?", "fr": "Tu as fait quelque chose d’intéressant ce week-end ?", "de": "Hast du am Wochenende etwas Interessantes gemacht?", "pt": "Fez alguma coisa interessante no fim de semana?"},
+    {"en": "**Nothing special**. I met **somebody famous** in the lift.", "ru": "Ничего особенного. Встретил в лифте одну знаменитость.", "es": "Nada especial. Vi a alguien famoso en el ascensor.", "fr": "Rien de spécial. J’ai croisé quelqu’un de connu dans l’ascenseur.", "de": "Nichts Besonderes. Im Aufzug traf ich jemand Berühmtes.", "pt": "Nada de especial. Encontrei alguém famoso no elevador."},
+    {"en": "What? Did you say **anything clever**?", "ru": "Что? Ты сказал что-нибудь умное?", "es": "¿Qué? ¿Le dijiste algo inteligente?", "fr": "Quoi ? Tu as dit quelque chose d’intelligent ?", "de": "Was? Hast du etwas Kluges gesagt?", "pt": "O quê? Você disse alguma coisa inteligente?"},
+    {"en": "I said “third floor, please”.", "ru": "Я сказал: «Третий этаж, пожалуйста».", "es": "Dije «al tercero, por favor».", "fr": "J’ai dit « troisième étage, s’il vous plaît ».", "de": "Ich sagte: „Dritter Stock, bitte.“", "pt": "Eu disse “terceiro andar, por favor”."}
+  ],
+  "both-either-neither": [
+    {"en": "Monday or Tuesday?", "ru": "В понедельник или во вторник?", "es": "¿Lunes o martes?", "fr": "Lundi ou mardi ?", "de": "Montag oder Dienstag?", "pt": "Segunda ou terça?"},
+    {"en": "**Either** day is fine.", "ru": "Подойдёт любой из двух.", "es": "Cualquiera de los dos me va bien.", "fr": "L’un ou l’autre, ça me va.", "de": "Beide Tage passen.", "pt": "Qualquer um dos dois está bom."},
+    {"en": "Sorry, **both** days are full. Wednesday or Thursday?", "ru": "Извините, оба дня заняты. В среду или в четверг?", "es": "Lo siento, los dos están completos. ¿Miércoles o jueves?", "fr": "Désolé, les deux sont complets. Mercredi ou jeudi ?", "de": "Leider sind beide voll. Mittwoch oder Donnerstag?", "pt": "Desculpe, os dois estão cheios. Quarta ou quinta?"},
+    {"en": "**Neither** is good for me. Let’s start again!", "ru": "Ни один не подходит. Давайте сначала!", "es": "Ninguno me va bien. ¡Empecemos de nuevo!", "fr": "Aucun des deux ne me va. On recommence !", "de": "Keiner davon passt mir. Fangen wir noch mal an!", "pt": "Nenhum dos dois é bom para mim. Vamos recomeçar!"}
+  ],
+  "reported-statements": [
+    {"en": "What did the doctor say?", "ru": "Что сказал врач?", "es": "¿Qué dijo el médico?", "fr": "Qu’est-ce que le médecin a dit ?", "de": "Was hat der Arzt gesagt?", "pt": "O que o médico disse?"},
+    {"en": "He **said** I **was** healthy.", "ru": "Он сказал, что я здоров.", "es": "Dijo que estaba sano.", "fr": "Il a dit que j’étais en bonne santé.", "de": "Er sagte, ich sei gesund.", "pt": "Disse que eu estava saudável."},
+    {"en": "But you **told me** you **had** a bad back!", "ru": "Но ты говорил мне, что у тебя болит спина!", "es": "¡Pero me dijiste que te dolía la espalda!", "fr": "Mais tu m’as dit que tu avais mal au dos !", "de": "Aber du hast mir gesagt, du hättest Rückenschmerzen!", "pt": "Mas você me disse que estava com dor nas costas!"},
+    {"en": "He **told me** I **needed** a new chair, not a doctor.", "ru": "Он сказал, что мне нужен новый стул, а не врач.", "es": "Me dijo que necesitaba una silla nueva, no un médico.", "fr": "Il m’a dit qu’il me fallait une nouvelle chaise, pas un médecin.", "de": "Er sagte, ich brauche einen neuen Stuhl, keinen Arzt.", "pt": "Ele me disse que eu precisava de uma cadeira nova, não de um médico."}
+  ],
+  "reported-backshift": [
+    {"en": "Where’s Kate? She **said** she **would be** here at six.", "ru": "Где Кейт? Она сказала, что будет в шесть.", "es": "¿Dónde está Kate? Dijo que estaría aquí a las seis.", "fr": "Où est Kate ? Elle a dit qu’elle serait là à six heures.", "de": "Wo ist Kate? Sie sagte, sie wäre um sechs hier.", "pt": "Cadê a Kate? Ela disse que estaria aqui às seis."},
+    {"en": "She **told me** she **had missed** the bus.", "ru": "Она сказала, что опоздала на автобус.", "es": "Me dijo que había perdido el autobús.", "fr": "Elle m’a dit qu’elle avait raté le bus.", "de": "Sie sagte mir, sie habe den Bus verpasst.", "pt": "Ela me disse que tinha perdido o ônibus."},
+    {"en": "And yesterday?", "ru": "А вчера?", "es": "¿Y ayer?", "fr": "Et hier ?", "de": "Und gestern?", "pt": "E ontem?"},
+    {"en": "She **said** she **couldn’t** find the house. She lives opposite!", "ru": "Сказала, что не может найти дом. Она живёт напротив!", "es": "Dijo que no encontraba la casa. ¡Vive enfrente!", "fr": "Elle a dit qu’elle ne trouvait pas la maison. Elle habite en face !", "de": "Sie sagte, sie könne das Haus nicht finden. Sie wohnt gegenüber!", "pt": "Disse que não conseguia achar a casa. Ela mora em frente!"}
+  ],
+  "reported-questions": [
+    {"en": "How was the interview?", "ru": "Как собеседование?", "es": "¿Qué tal la entrevista?", "fr": "Ça s’est passé comment, l’entretien ?", "de": "Wie war das Vorstellungsgespräch?", "pt": "Como foi a entrevista?"},
+    {"en": "Strange. They **asked me if** I **liked** dogs.", "ru": "Странно. Меня спросили, люблю ли я собак.", "es": "Rara. Me preguntaron si me gustaban los perros.", "fr": "Bizarre. On m’a demandé si j’aimais les chiens.", "de": "Seltsam. Sie fragten, ob ich Hunde mag.", "pt": "Estranha. Perguntaram se eu gostava de cachorros."},
+    {"en": "What else did they ask?", "ru": "А ещё что спросили?", "es": "¿Qué más te preguntaron?", "fr": "Et quoi d’autre ?", "de": "Was noch?", "pt": "O que mais perguntaram?"},
+    {"en": "They **asked where** I **lived** and **how fast** I **could** run. It’s a zoo.", "ru": "Спросили, где я живу и как быстро бегаю. Это зоопарк.", "es": "Dónde vivía y lo rápido que podía correr. Es un zoo.", "fr": "Où j’habitais et à quelle vitesse je courais. C’est un zoo.", "de": "Wo ich wohne und wie schnell ich laufen kann. Es ist ein Zoo.", "pt": "Onde eu morava e com que velocidade eu corria. É um zoológico."}
+  ],
+  "reported-commands": [
+    {"en": "Why are you still here?", "ru": "Почему ты ещё здесь?", "es": "¿Por qué sigues aquí?", "fr": "Pourquoi tu es encore là ?", "de": "Warum bist du noch hier?", "pt": "Por que você ainda está aqui?"},
+    {"en": "The boss **told me to** wait.", "ru": "Начальница велела подождать.", "es": "La jefa me dijo que esperara.", "fr": "La chef m’a dit d’attendre.", "de": "Die Chefin sagte, ich soll warten.", "pt": "A chefe me disse para esperar."},
+    {"en": "When was that?", "ru": "Когда это было?", "es": "¿Cuándo fue eso?", "fr": "C’était quand ?", "de": "Wann war das?", "pt": "Quando foi isso?"},
+    {"en": "At noon. She **asked me not to** touch anything, so I haven’t had lunch.", "ru": "В полдень. Просила ничего не трогать, так что я не обедал.", "es": "A mediodía. Me pidió que no tocara nada, así que no he comido.", "fr": "À midi. Elle m’a demandé de ne rien toucher, alors je n’ai pas mangé.", "de": "Mittags. Sie bat mich, nichts anzufassen, also habe ich nichts gegessen.", "pt": "Ao meio-dia. Pediu para eu não tocar em nada, então não almocei."}
+  ],
+  "embedded-questions": [
+    {"en": "Excuse me, **could you tell me where** the station **is**?", "ru": "Извините, не подскажете, где вокзал?", "es": "Perdone, ¿podría decirme dónde está la estación?", "fr": "Excusez-moi, pourriez-vous me dire où est la gare ?", "de": "Entschuldigung, können Sie mir sagen, wo der Bahnhof ist?", "pt": "Com licença, poderia me dizer onde fica a estação?"},
+    {"en": "Sorry, I **don’t know how** you **get** there.", "ru": "Простите, не знаю, как туда добраться.", "es": "Lo siento, no sé cómo se llega.", "fr": "Désolé, je ne sais pas comment on y va.", "de": "Tut mir leid, ich weiß nicht, wie man dort hinkommt.", "pt": "Desculpe, não sei como se chega lá."},
+    {"en": "**Do you know if** there **is** a taxi near here?", "ru": "А не знаете, есть ли рядом такси?", "es": "¿Sabe si hay un taxi por aquí?", "fr": "Vous savez s’il y a un taxi par ici ?", "de": "Wissen Sie, ob es hier ein Taxi gibt?", "pt": "Sabe se há um táxi por aqui?"},
+    {"en": "Yes, I’m the driver. But I’m new here.", "ru": "Да, я таксист. Но я здесь новенький.", "es": "Sí, yo soy el taxista. Pero soy nuevo aquí.", "fr": "Oui, c’est moi le chauffeur. Mais je suis nouveau.", "de": "Ja, ich bin der Fahrer. Aber ich bin neu hier.", "pt": "Sim, eu sou o motorista. Mas sou novo aqui."}
+  ],
+  "question-tags": [
+    {"en": "It’s cold today, **isn’t it**?", "ru": "Холодно сегодня, правда?", "es": "Hace frío hoy, ¿verdad?", "fr": "Il fait froid aujourd’hui, non ?", "de": "Kalt heute, nicht wahr?", "pt": "Está frio hoje, não está?"},
+    {"en": "Very. You’re Tom’s sister, **aren’t you**?", "ru": "Очень. Вы ведь сестра Тома?", "es": "Mucho. Eres la hermana de Tom, ¿no?", "fr": "Très. Vous êtes la sœur de Tom, n’est-ce pas ?", "de": "Sehr. Sie sind Toms Schwester, oder?", "pt": "Muito. Você é irmã do Tom, não é?"},
+    {"en": "Yes! We met at his party, **didn’t we**?", "ru": "Да! Мы познакомились у него на вечеринке, да?", "es": "¡Sí! Nos conocimos en su fiesta, ¿no?", "fr": "Oui ! On s’est rencontrés à sa fête, non ?", "de": "Ja! Wir haben uns auf seiner Party getroffen, oder?", "pt": "Sim! Nós nos conhecemos na festa dele, não foi?"},
+    {"en": "We did. You don’t remember my name, **do you**?", "ru": "Да. Вы ведь не помните, как меня зовут?", "es": "Sí. No te acuerdas de mi nombre, ¿verdad?", "fr": "Oui. Vous ne vous souvenez pas de mon nom, hein ?", "de": "Stimmt. Sie wissen meinen Namen nicht mehr, oder?", "pt": "Foi. Você não lembra meu nome, lembra?"}
+  ],
+  "subject-questions": [
+    {"en": "**Who ate** my sandwich?", "ru": "Кто съел мой бутерброд?", "es": "¿Quién se ha comido mi bocadillo?", "fr": "Qui a mangé mon sandwich ?", "de": "Wer hat mein Brot gegessen?", "pt": "Quem comeu meu sanduíche?"},
+    {"en": "Not me. **What happened** to the fridge?", "ru": "Не я. Что случилось с холодильником?", "es": "Yo no. ¿Qué le ha pasado a la nevera?", "fr": "Pas moi. Qu’est-ce qui est arrivé au frigo ?", "de": "Ich nicht. Was ist mit dem Kühlschrank passiert?", "pt": "Eu não. O que aconteceu com a geladeira?"},
+    {"en": "Somebody left it open. **Who was** here last?", "ru": "Кто-то оставил его открытым. Кто был здесь последним?", "es": "Alguien la dejó abierta. ¿Quién estuvo aquí el último?", "fr": "Quelqu’un l’a laissé ouvert. Qui était là en dernier ?", "de": "Jemand hat ihn offen gelassen. Wer war zuletzt hier?", "pt": "Alguém deixou aberta. Quem esteve aqui por último?"},
+    {"en": "Look at the cat. **Who looks** very happy?", "ru": "Посмотри на кота. Кто у нас такой довольный?", "es": "Mira al gato. ¿Quién parece muy contento?", "fr": "Regarde le chat. Qui a l’air très content ?", "de": "Sieh dir die Katze an. Wer sieht da sehr zufrieden aus?", "pt": "Olhe o gato. Quem parece muito feliz?"}
+  ],
+  "second-conditional": [
+    {"en": "What **would** you **do if** you **won** a million?", "ru": "Что бы ты сделал, если бы выиграл миллион?", "es": "¿Qué harías si ganaras un millón?", "fr": "Tu ferais quoi si tu gagnais un million ?", "de": "Was würdest du tun, wenn du eine Million gewinnen würdest?", "pt": "O que você faria se ganhasse um milhão?"},
+    {"en": "I**’d buy** a house by the sea.", "ru": "Купил бы дом у моря.", "es": "Me compraría una casa junto al mar.", "fr": "J’achèterais une maison au bord de la mer.", "de": "Ich würde ein Haus am Meer kaufen.", "pt": "Compraria uma casa na praia."},
+    {"en": "**If** I **were** you, I**’d buy** a ticket first.", "ru": "На твоём месте я бы сначала купила билет.", "es": "Yo que tú, primero compraría un billete.", "fr": "À ta place, j’achèterais d’abord un ticket.", "de": "An deiner Stelle würde ich erst mal ein Los kaufen.", "pt": "Se eu fosse você, primeiro compraria um bilhete."},
+    {"en": "**If** tickets **were** free, I**’d win** every week!", "ru": "Если бы билеты были бесплатные, я бы выигрывал каждую неделю!", "es": "¡Si los billetes fueran gratis, ganaría cada semana!", "fr": "Si les tickets étaient gratuits, je gagnerais toutes les semaines !", "de": "Wenn Lose kostenlos wären, würde ich jede Woche gewinnen!", "pt": "Se os bilhetes fossem grátis, eu ganharia toda semana!"}
+  ],
+  "third-conditional": [
+    {"en": "**If** you **had told** me, I **would have helped** you.", "ru": "Если бы ты сказал, я бы тебе помогла.", "es": "Si me lo hubieras dicho, te habría ayudado.", "fr": "Si tu me l’avais dit, je t’aurais aidé.", "de": "Wenn du es mir gesagt hättest, hätte ich dir geholfen.", "pt": "Se você tivesse me dito, eu teria ajudado."},
+    {"en": "I sent you three messages!", "ru": "Я отправил тебе три сообщения!", "es": "¡Te mandé tres mensajes!", "fr": "Je t’ai envoyé trois messages !", "de": "Ich habe dir drei Nachrichten geschickt!", "pt": "Mandei três mensagens para você!"},
+    {"en": "Oh. **If** I **hadn’t lost** my phone, I **would have read** them.", "ru": "Ой. Если бы я не потеряла телефон, я бы их прочитала.", "es": "Ah. Si no hubiera perdido el móvil, los habría leído.", "fr": "Oh. Si je n’avais pas perdu mon téléphone, je les aurais lus.", "de": "Oh. Wenn ich mein Handy nicht verloren hätte, hätte ich sie gelesen.", "pt": "Ah. Se eu não tivesse perdido o celular, teria lido."},
+    {"en": "I found it. It was in the soup.", "ru": "Я его нашёл. Он был в супе.", "es": "Lo encontré yo. Estaba en la sopa.", "fr": "Je l’ai retrouvé. Il était dans la soupe.", "de": "Ich habe es gefunden. Es lag in der Suppe.", "pt": "Eu achei. Estava na sopa."}
+  ],
+  "unless-as-long-as": [
+    {"en": "Can I borrow your car?", "ru": "Одолжишь машину?", "es": "¿Me dejas el coche?", "fr": "Tu me prêtes ta voiture ?", "de": "Kann ich dein Auto leihen?", "pt": "Você me empresta o carro?"},
+    {"en": "Yes, **as long as** you bring it back by six.", "ru": "Да, если вернёшь до шести.", "es": "Sí, siempre que lo devuelvas antes de las seis.", "fr": "Oui, à condition que tu la ramènes avant six heures.", "de": "Ja, solange du es bis sechs zurückbringst.", "pt": "Sim, desde que você devolva até as seis."},
+    {"en": "I will, **unless** there’s a traffic jam.", "ru": "Верну, если только не будет пробки.", "es": "Claro, a menos que haya atasco.", "fr": "D’accord, sauf s’il y a un bouchon.", "de": "Mache ich, außer es gibt Stau.", "pt": "Devolvo, a menos que haja trânsito."},
+    {"en": "Then take my bike. No traffic jams, **provided that** you can ride!", "ru": "Тогда бери велосипед. Никаких пробок, если, конечно, умеешь ездить!", "es": "Entonces coge mi bici. ¡Sin atascos, siempre que sepas montar!", "fr": "Alors prends mon vélo. Pas de bouchons, si tu sais en faire !", "de": "Dann nimm mein Rad. Kein Stau, vorausgesetzt, du kannst fahren!", "pt": "Então pegue minha bicicleta. Sem trânsito, desde que saiba andar!"}
+  ],
+  "past-simple-passive": [
+    {"en": "This is a beautiful old house.", "ru": "Какой красивый старый дом.", "es": "Qué casa antigua tan bonita.", "fr": "Quelle belle maison ancienne.", "de": "Ein schönes altes Haus.", "pt": "Que casa antiga bonita."},
+    {"en": "It **was built** in 1890.", "ru": "Он построен в 1890 году.", "es": "Se construyó en 1890.", "fr": "Elle a été construite en 1890.", "de": "Es wurde 1890 gebaut.", "pt": "Foi construída em 1890."},
+    {"en": "**Was** it ever **damaged**?", "ru": "Он когда-нибудь страдал?", "es": "¿Sufrió daños alguna vez?", "fr": "Elle a déjà été endommagée ?", "de": "Wurde es jemals beschädigt?", "pt": "Ela já foi danificada?"},
+    {"en": "Once. The kitchen **was destroyed** by my first cake.", "ru": "Один раз. Кухню уничтожил мой первый торт.", "es": "Una vez. Mi primera tarta destruyó la cocina.", "fr": "Une fois. La cuisine a été détruite par mon premier gâteau.", "de": "Einmal. Die Küche wurde von meinem ersten Kuchen zerstört.", "pt": "Uma vez. A cozinha foi destruída pelo meu primeiro bolo."}
+  ],
+  "get-passive": [
+    {"en": "What happened to your bike?", "ru": "Что с твоим велосипедом?", "es": "¿Qué le pasó a tu bici?", "fr": "Qu’est-ce qui est arrivé à ton vélo ?", "de": "Was ist mit deinem Rad passiert?", "pt": "O que aconteceu com sua bicicleta?"},
+    {"en": "It **got stolen** last week.", "ru": "Его украли на прошлой неделе.", "es": "Me la robaron la semana pasada.", "fr": "Il s’est fait voler la semaine dernière.", "de": "Es wurde letzte Woche geklaut.", "pt": "Foi roubada na semana passada."},
+    {"en": "**Did** the thief **get caught**?", "ru": "Вора поймали?", "es": "¿Pillaron al ladrón?", "fr": "Le voleur s’est fait prendre ?", "de": "Wurde der Dieb erwischt?", "pt": "O ladrão foi pego?"},
+    {"en": "Yes. The brakes don’t work, so he **got hurt** at the first corner.", "ru": "Да. Тормоза не работают, так что он ушибся на первом же повороте.", "es": "Sí. Los frenos no van, así que se hizo daño en la primera curva.", "fr": "Oui. Les freins sont morts, il s’est blessé au premier virage.", "de": "Ja. Die Bremsen gehen nicht, er hat sich an der ersten Ecke verletzt.", "pt": "Sim. Os freios não funcionam, e ele se machucou na primeira esquina."}
+  ],
+  "modals-present-deduction": [
+    {"en": "Who’s at the door?", "ru": "Кто там за дверью?", "es": "¿Quién llama?", "fr": "Qui est à la porte ?", "de": "Wer ist an der Tür?", "pt": "Quem está na porta?"},
+    {"en": "It **must be** the pizza.", "ru": "Наверняка пицца.", "es": "Debe de ser la pizza.", "fr": "Ça doit être la pizza.", "de": "Das muss die Pizza sein.", "pt": "Deve ser a pizza."},
+    {"en": "It **can’t be**. We ordered it a minute ago.", "ru": "Не может быть. Мы заказали её минуту назад.", "es": "No puede ser. La pedimos hace un minuto.", "fr": "Impossible. On l’a commandée il y a une minute.", "de": "Das kann nicht sein. Wir haben sie vor einer Minute bestellt.", "pt": "Não pode ser. Pedimos há um minuto."},
+    {"en": "Then it **might be** your mother. Quick, hide the shoes!", "ru": "Тогда это, может быть, твоя мама. Скорее, прячь обувь!", "es": "Entonces puede que sea tu madre. ¡Rápido, esconde los zapatos!", "fr": "Alors c’est peut-être ta mère. Vite, cache les chaussures !", "de": "Dann ist es vielleicht deine Mutter. Schnell, versteck die Schuhe!", "pt": "Então pode ser sua mãe. Rápido, esconda os sapatos!"}
+  ],
+  "modals-past-deduction": [
+    {"en": "The cake is gone!", "ru": "Торт исчез!", "es": "¡La tarta ha desaparecido!", "fr": "Le gâteau a disparu !", "de": "Der Kuchen ist weg!", "pt": "O bolo sumiu!"},
+    {"en": "The children **must have eaten** it.", "ru": "Должно быть, его съели дети.", "es": "Se la habrán comido los niños.", "fr": "Les enfants ont dû le manger.", "de": "Die Kinder müssen ihn gegessen haben.", "pt": "As crianças devem ter comido."},
+    {"en": "They **can’t have done** it. They’re at school.", "ru": "Не могли они. Они в школе.", "es": "No pueden haber sido ellos. Están en el colegio.", "fr": "Ce n’est pas possible. Ils sont à l’école.", "de": "Das können sie nicht gewesen sein. Sie sind in der Schule.", "pt": "Não podem ter sido elas. Estão na escola."},
+    {"en": "Then I **might have eaten** it myself. I was very tired last night.", "ru": "Тогда, может, я сам его съел. Вчера я очень устал.", "es": "Entonces quizá me la comí yo. Anoche estaba muy cansado.", "fr": "Alors je l’ai peut-être mangé moi-même. J’étais très fatigué hier soir.", "de": "Dann habe ich ihn vielleicht selbst gegessen. Ich war gestern sehr müde.", "pt": "Então talvez eu mesmo tenha comido. Eu estava muito cansado ontem à noite."}
+  ],
+  "be-able-to": [
+    {"en": "**Will** you **be able to** come on Friday?", "ru": "Сможешь прийти в пятницу?", "es": "¿Podrás venir el viernes?", "fr": "Tu pourras venir vendredi ?", "de": "Kannst du am Freitag kommen?", "pt": "Você vai poder vir na sexta?"},
+    {"en": "I hope so. I **haven’t been able to** find a babysitter.", "ru": "Надеюсь. Пока не смогла найти няню.", "es": "Eso espero. No he podido encontrar canguro.", "fr": "J’espère. Je n’ai pas réussi à trouver de baby-sitter.", "de": "Hoffentlich. Ich konnte noch keinen Babysitter finden.", "pt": "Espero que sim. Não consegui achar uma babá."},
+    {"en": "Were you **able to** ask your sister?", "ru": "А сестру удалось спросить?", "es": "¿Pudiste preguntarle a tu hermana?", "fr": "Tu as pu demander à ta sœur ?", "de": "Konntest du deine Schwester fragen?", "pt": "Conseguiu perguntar para sua irmã?"},
+    {"en": "Yes. She said she’d love **to be able to** say yes.", "ru": "Да. Она сказала, что была бы рада иметь возможность согласиться.", "es": "Sí. Dijo que le encantaría poder decir que sí.", "fr": "Oui. Elle a dit qu’elle aimerait pouvoir dire oui.", "de": "Ja. Sie sagte, sie würde gern Ja sagen können.", "pt": "Sim. Ela disse que adoraria poder dizer sim."}
+  ],
+  "separable-phrasal-verbs": [
+    {"en": "Can you **turn** the music **down**?", "ru": "Можешь сделать музыку потише?", "es": "¿Puedes bajar la música?", "fr": "Tu peux baisser la musique ?", "de": "Kannst du die Musik leiser machen?", "pt": "Pode abaixar a música?"},
+    {"en": "Sorry, I’ll **turn** it **off**.", "ru": "Прости, сейчас выключу.", "es": "Perdona, la apago.", "fr": "Désolé, je l’éteins.", "de": "Entschuldigung, ich mache sie aus.", "pt": "Desculpe, vou desligar."},
+    {"en": "And **pick up** your socks, please. **Pick** them **up** now!", "ru": "И подними, пожалуйста, свои носки. Сейчас же!", "es": "Y recoge los calcetines, por favor. ¡Recógelos ya!", "fr": "Et ramasse tes chaussettes, s’il te plaît. Maintenant !", "de": "Und heb bitte deine Socken auf. Jetzt gleich!", "pt": "E pegue suas meias do chão, por favor. Agora!"},
+    {"en": "Can I **put** it **off** till tomorrow?", "ru": "А можно отложить это до завтра?", "es": "¿Puedo dejarlo para mañana?", "fr": "Je peux remettre ça à demain ?", "de": "Kann ich das auf morgen verschieben?", "pt": "Posso deixar para amanhã?"}
+  ],
+  "phrasal-particles": [
+    {"en": "Why did you stop? **Go on**!", "ru": "Почему остановился? Продолжай!", "es": "¿Por qué paras? ¡Sigue!", "fr": "Pourquoi tu t’arrêtes ? Continue !", "de": "Warum hörst du auf? Mach weiter!", "pt": "Por que parou? Continue!"},
+    {"en": "We’ve **run out** of petrol.", "ru": "У нас кончился бензин.", "es": "Nos hemos quedado sin gasolina.", "fr": "On n’a plus d’essence.", "de": "Uns ist das Benzin ausgegangen.", "pt": "Ficamos sem gasolina."},
+    {"en": "Didn’t you **fill** it **up** yesterday?", "ru": "Ты разве вчера не заправился?", "es": "¿No llenaste el depósito ayer?", "fr": "Tu n’as pas fait le plein hier ?", "de": "Hast du gestern nicht vollgetankt?", "pt": "Você não encheu o tanque ontem?"},
+    {"en": "No, I **used up** all my money on your present.", "ru": "Нет, я потратил все деньги тебе на подарок.", "es": "No, me gasté todo el dinero en tu regalo.", "fr": "Non, j’ai dépensé tout mon argent pour ton cadeau.", "de": "Nein, ich habe mein ganzes Geld für dein Geschenk ausgegeben.", "pt": "Não, gastei todo o dinheiro no seu presente."}
+  ],
+  "preposition-gerund": [
+    {"en": "Are you good **at cooking**?", "ru": "Ты хорошо готовишь?", "es": "¿Se te da bien cocinar?", "fr": "Tu cuisines bien ?", "de": "Kannst du gut kochen?", "pt": "Você cozinha bem?"},
+    {"en": "I’m good **at eating**!", "ru": "Я хорошо ем!", "es": "¡Se me da bien comer!", "fr": "Je mange bien !", "de": "Ich kann gut essen!", "pt": "Eu como bem!"},
+    {"en": "Then thank you **for coming**. You can wash the plates.", "ru": "Тогда спасибо, что пришёл. Помоешь тарелки.", "es": "Entonces, gracias por venir. Puedes fregar los platos.", "fr": "Alors merci d’être venu. Tu peux laver les assiettes.", "de": "Dann danke fürs Kommen. Du kannst die Teller spülen.", "pt": "Então obrigada por vir. Você pode lavar os pratos."},
+    {"en": "**Before washing** them, I need to fill them again!", "ru": "Прежде чем мыть, их надо снова наполнить!", "es": "¡Antes de fregarlos, tengo que llenarlos otra vez!", "fr": "Avant de les laver, il faut que je les remplisse encore !", "de": "Bevor ich sie spüle, muss ich sie noch mal füllen!", "pt": "Antes de lavar, preciso encher de novo!"}
+  ],
+  "gerund-infinitive-meaning": [
+    {"en": "Did you **remember to lock** the door?", "ru": "Ты не забыла запереть дверь?", "es": "¿Te acordaste de cerrar con llave?", "fr": "Tu as pensé à fermer la porte à clé ?", "de": "Hast du daran gedacht, die Tür abzuschließen?", "pt": "Você lembrou de trancar a porta?"},
+    {"en": "I **remember closing** it. But locking…", "ru": "Помню, как закрывала. А вот запирала ли…", "es": "Recuerdo haberla cerrado. Pero con llave…", "fr": "Je me souviens de l’avoir fermée. Mais à clé…", "de": "Ich erinnere mich, sie zugemacht zu haben. Aber abgeschlossen…", "pt": "Lembro de ter fechado. Mas trancado…"},
+    {"en": "Let’s **stop to call** the neighbour.", "ru": "Давай остановимся и позвоним соседке.", "es": "Paremos para llamar a la vecina.", "fr": "Arrêtons-nous pour appeler la voisine.", "de": "Halten wir an und rufen die Nachbarin an.", "pt": "Vamos parar para ligar para a vizinha."},
+    {"en": "You must **stop worrying**! Oh. The key is still in the door.", "ru": "Хватит волноваться! Ой. Ключ так и торчит в двери.", "es": "¡Deja de preocuparte! Ay. La llave sigue en la puerta.", "fr": "Arrête de t’inquiéter ! Oh. La clé est restée sur la porte.", "de": "Hör auf, dir Sorgen zu machen! Oh. Der Schlüssel steckt noch.", "pt": "Pare de se preocupar! Ah. A chave ficou na porta."}
+  ],
+  "verb-object-infinitive": [
+    {"en": "I **want you to meet** my parents.", "ru": "Хочу, чтобы ты познакомился с моими родителями.", "es": "Quiero que conozcas a mis padres.", "fr": "Je veux que tu rencontres mes parents.", "de": "Ich möchte, dass du meine Eltern kennenlernst.", "pt": "Quero que você conheça meus pais."},
+    {"en": "Would they **like me to bring** something?", "ru": "Хотят ли они, чтобы я что-нибудь принёс?", "es": "¿Quieren que lleve algo?", "fr": "Ils voudraient que j’apporte quelque chose ?", "de": "Möchten sie, dass ich etwas mitbringe?", "pt": "Eles querem que eu leve alguma coisa?"},
+    {"en": "Mum **asked you to be** on time. That’s all.", "ru": "Мама просила тебя прийти вовремя. И всё.", "es": "Mamá te pide que seas puntual. Nada más.", "fr": "Maman te demande d’être à l’heure. C’est tout.", "de": "Mama bittet dich, pünktlich zu sein. Das ist alles.", "pt": "Mamãe pediu para você ser pontual. Só isso."},
+    {"en": "And what does your dad **expect me to do**?", "ru": "А чего ждёт от меня твой папа?", "es": "¿Y qué espera tu padre que haga?", "fr": "Et ton père, il attend quoi de moi ?", "de": "Und was erwartet dein Vater von mir?", "pt": "E o que seu pai espera que eu faça?"}
+  ],
+  "anticipatory-it-infinitive": [
+    {"en": "**It’s hard to** find your house!", "ru": "Трудно найти ваш дом!", "es": "¡Es difícil encontrar vuestra casa!", "fr": "C’est difficile de trouver votre maison !", "de": "Es ist schwer, euer Haus zu finden!", "pt": "É difícil achar a casa de vocês!"},
+    {"en": "I know. **It’s easy to** miss the turn.", "ru": "Знаю. Поворот легко пропустить.", "es": "Lo sé. Es fácil pasarse el desvío.", "fr": "Je sais. C’est facile de rater le virage.", "de": "Ich weiß. Man verpasst leicht die Abzweigung.", "pt": "Eu sei. É fácil perder a entrada."},
+    {"en": "**It took me** an hour **to** get here.", "ru": "Я добирался целый час.", "es": "He tardado una hora en llegar.", "fr": "J’ai mis une heure pour venir.", "de": "Ich habe eine Stunde hierher gebraucht.", "pt": "Levei uma hora para chegar."},
+    {"en": "**It’s nice to** see you anyway. Dinner was at seven.", "ru": "Всё равно приятно тебя видеть. Ужин был в семь.", "es": "De todos modos, me alegro de verte. La cena era a las siete.", "fr": "Ça fait plaisir de te voir quand même. Le dîner était à sept heures.", "de": "Schön, dich trotzdem zu sehen. Das Essen war um sieben.", "pt": "É bom ver você mesmo assim. O jantar era às sete."}
+  ],
+  "clauses-of-purpose": [
+    {"en": "Why are you whispering?", "ru": "Почему ты шепчешь?", "es": "¿Por qué susurras?", "fr": "Pourquoi tu chuchotes ?", "de": "Warum flüsterst du?", "pt": "Por que você está sussurrando?"},
+    {"en": "**So that** the baby **doesn’t** wake up.", "ru": "Чтобы малыш не проснулся.", "es": "Para que el bebé no se despierte.", "fr": "Pour que le bébé ne se réveille pas.", "de": "Damit das Baby nicht aufwacht.", "pt": "Para o bebê não acordar."},
+    {"en": "And why is the radio on?", "ru": "А радио зачем включено?", "es": "¿Y por qué está puesta la radio?", "fr": "Et pourquoi la radio est allumée ?", "de": "Und warum läuft das Radio?", "pt": "E por que o rádio está ligado?"},
+    {"en": "**To** help him sleep. I’m whispering **in order not to** miss the news.", "ru": "Чтобы ему лучше спалось. А шепчу я, чтобы не пропустить новости.", "es": "Para ayudarlo a dormir. Y susurro para no perderme las noticias.", "fr": "Pour l’aider à dormir. Je chuchote pour ne pas rater les infos.", "de": "Damit er besser schläft. Ich flüstere, um die Nachrichten nicht zu verpassen.", "pt": "Para ajudar ele a dormir. Estou sussurrando para não perder as notícias."}
+  ],
+  "although-despite": [
+    {"en": "Did you enjoy the picnic?", "ru": "Понравился пикник?", "es": "¿Os gustó el pícnic?", "fr": "C’était bien, le pique-nique ?", "de": "War das Picknick schön?", "pt": "Gostou do piquenique?"},
+    {"en": "Yes, **although** it rained.", "ru": "Да, хотя шёл дождь.", "es": "Sí, aunque llovió.", "fr": "Oui, même s’il a plu.", "de": "Ja, obwohl es geregnet hat.", "pt": "Sim, embora tenha chovido."},
+    {"en": "You stayed there **despite the rain**?", "ru": "Вы остались, несмотря на дождь?", "es": "¿Os quedasteis a pesar de la lluvia?", "fr": "Vous êtes restés malgré la pluie ?", "de": "Ihr seid trotz des Regens geblieben?", "pt": "Vocês ficaram apesar da chuva?"},
+    {"en": "Of course. **Even though** the sandwiches could swim!", "ru": "Конечно. Хотя бутерброды уже плавали!", "es": "Claro. ¡Aunque los bocadillos ya nadaban!", "fr": "Bien sûr. Même si les sandwichs nageaient !", "de": "Klar. Obwohl die Brote schon schwammen!", "pt": "Claro. Mesmo com os sanduíches nadando!"}
+  ],
+  "defining-relatives-subject": [
+    {"en": "Who’s the woman **who is** waving at us?", "ru": "Кто эта женщина, которая нам машет?", "es": "¿Quién es la mujer que nos saluda?", "fr": "C’est qui, la femme qui nous fait signe ?", "de": "Wer ist die Frau, die uns zuwinkt?", "pt": "Quem é a mulher que está acenando para nós?"},
+    {"en": "That’s the neighbour **who has** ten cats.", "ru": "Это соседка, у которой десять кошек.", "es": "Es la vecina que tiene diez gatos.", "fr": "C’est la voisine qui a dix chats.", "de": "Das ist die Nachbarin, die zehn Katzen hat.", "pt": "É a vizinha que tem dez gatos."},
+    {"en": "What’s she holding?", "ru": "Что это у неё в руках?", "es": "¿Qué lleva en la mano?", "fr": "Qu’est-ce qu’elle tient ?", "de": "Was hält sie da?", "pt": "O que ela está segurando?"},
+    {"en": "A box **which makes** noises. Don’t open the door!", "ru": "Коробка, которая издаёт звуки. Не открывай дверь!", "es": "Una caja que hace ruidos. ¡No abras la puerta!", "fr": "Une boîte qui fait du bruit. N’ouvre pas la porte !", "de": "Eine Kiste, die Geräusche macht. Mach nicht auf!", "pt": "Uma caixa que faz barulho. Não abra a porta!"}
+  ],
+  "defining-relatives-object": [
+    {"en": "Is this the book **you were looking for**?", "ru": "Это та книга, которую ты искала?", "es": "¿Es este el libro que buscabas?", "fr": "C’est le livre que tu cherchais ?", "de": "Ist das das Buch, das du gesucht hast?", "pt": "É este o livro que você estava procurando?"},
+    {"en": "No, the one **I need** is blue.", "ru": "Нет, та, что мне нужна, синяя.", "es": "No, el que necesito es azul.", "fr": "Non, celui dont j’ai besoin est bleu.", "de": "Nein, das, was ich brauche, ist blau.", "pt": "Não, o que eu preciso é azul."},
+    {"en": "Is it the book **that I gave** you?", "ru": "Это та, которую я тебе подарил?", "es": "¿Es el que te regalé yo?", "fr": "C’est celui que je t’ai offert ?", "de": "Ist es das Buch, das ich dir geschenkt habe?", "pt": "É o livro que eu dei para você?"},
+    {"en": "Yes. The table **we bought** has one short leg.", "ru": "Да. У стола, который мы купили, одна ножка короче.", "es": "Sí. La mesa que compramos tiene una pata corta.", "fr": "Oui. La table qu’on a achetée a un pied trop court.", "de": "Ja. Der Tisch, den wir gekauft haben, hat ein zu kurzes Bein.", "pt": "Sim. A mesa que compramos tem um pé mais curto."}
+  ],
+  "relative-whose": [
+    {"en": "Who is Mr Hall?", "ru": "Кто такой мистер Холл?", "es": "¿Quién es el señor Hall?", "fr": "Qui est M. Hall ?", "de": "Wer ist Herr Hall?", "pt": "Quem é o senhor Hall?"},
+    {"en": "He’s the man **whose dog** bit the postman.", "ru": "Это человек, чья собака укусила почтальона.", "es": "Es el hombre cuyo perro mordió al cartero.", "fr": "C’est l’homme dont le chien a mordu le facteur.", "de": "Der Mann, dessen Hund den Postboten gebissen hat.", "pt": "É o homem cujo cachorro mordeu o carteiro."},
+    {"en": "And the lady next to him?", "ru": "А дама рядом с ним?", "es": "¿Y la señora de al lado?", "fr": "Et la dame à côté de lui ?", "de": "Und die Dame neben ihm?", "pt": "E a senhora ao lado dele?"},
+    {"en": "That’s the postman’s wife, **whose cat** bit the dog.", "ru": "Это жена почтальона, чья кошка укусила собаку.", "es": "Es la mujer del cartero, cuyo gato mordió al perro.", "fr": "C’est la femme du facteur, dont le chat a mordu le chien.", "de": "Die Frau des Postboten, deren Katze den Hund gebissen hat.", "pt": "É a mulher do carteiro, cujo gato mordeu o cachorro."}
+  ],
+  "relative-adverbs": [
+    {"en": "Is this the place **where** you two met?", "ru": "Это то место, где вы познакомились?", "es": "¿Es este el lugar donde os conocisteis?", "fr": "C’est l’endroit où vous vous êtes rencontrés ?", "de": "Ist das der Ort, wo ihr euch kennengelernt habt?", "pt": "É este o lugar onde vocês se conheceram?"},
+    {"en": "Yes. I remember the day **when** he walked in.", "ru": "Да. Помню тот день, когда он вошёл.", "es": "Sí. Recuerdo el día en que entró.", "fr": "Oui. Je me souviens du jour où il est entré.", "de": "Ja. Ich erinnere mich an den Tag, als er hereinkam.", "pt": "Sim. Lembro do dia em que ele entrou."},
+    {"en": "Was it love at first sight?", "ru": "Любовь с первого взгляда?", "es": "¿Amor a primera vista?", "fr": "Le coup de foudre ?", "de": "Liebe auf den ersten Blick?", "pt": "Amor à primeira vista?"},
+    {"en": "No. He broke my tooth. He’s a dentist, that’s **why** we met.", "ru": "Нет. Он сломал мне зуб. Он стоматолог, вот почему мы и встретились.", "es": "No. Me rompió un diente. Es dentista, por eso nos conocimos.", "fr": "Non. Il m’a cassé une dent. Il est dentiste, c’est pour ça qu’on s’est connus.", "de": "Nein. Er hat mir einen Zahn abgebrochen. Er ist Zahnarzt, deshalb trafen wir uns.", "pt": "Não. Ele quebrou meu dente. É dentista, foi por isso que nos conhecemos."}
+  ],
+  "articles-geography": [
+    {"en": "Have you ever been to **Italy**?", "ru": "Ты был когда-нибудь в Италии?", "es": "¿Has estado en Italia?", "fr": "Tu es déjà allé en Italie ?", "de": "Warst du schon mal in Italien?", "pt": "Você já foi à Itália?"},
+    {"en": "Yes, I skied in **the Alps** and swam in **Lake** Como.", "ru": "Да, катался на лыжах в Альпах и плавал в озере Комо.", "es": "Sí, esquié en los Alpes y nadé en el lago de Como.", "fr": "Oui, j’ai skié dans les Alpes et nagé dans le lac de Côme.", "de": "Ja, ich war in den Alpen Ski fahren und im Comer See schwimmen.", "pt": "Sim, esquiei nos Alpes e nadei no lago de Como."},
+    {"en": "I dream of **the USA** and **the Pacific**.", "ru": "А я мечтаю о США и Тихом океане.", "es": "Yo sueño con Estados Unidos y el Pacífico.", "fr": "Moi, je rêve des États-Unis et du Pacifique.", "de": "Ich träume von den USA und dem Pazifik.", "pt": "Eu sonho com os Estados Unidos e o Pacífico."},
+    {"en": "Start with **the Thames**. It’s two streets away.", "ru": "Начни с Темзы. До неё две улицы.", "es": "Empieza por el Támesis. Está a dos calles.", "fr": "Commence par la Tamise. Elle est à deux rues d’ici.", "de": "Fang mit der Themse an. Sie ist zwei Straßen weiter.", "pt": "Comece pelo Tâmisa. Fica a duas ruas daqui."}
+  ],
+  "articles-institutions": [
+    {"en": "Where’s your son? **At school**?", "ru": "Где твой сын? В школе?", "es": "¿Dónde está tu hijo? ¿En el colegio?", "fr": "Où est ton fils ? À l’école ?", "de": "Wo ist dein Sohn? In der Schule?", "pt": "Onde está seu filho? Na escola?"},
+    {"en": "No, he’s **in bed**. He’s ill.", "ru": "Нет, он в постели. Болеет.", "es": "No, en la cama. Está enfermo.", "fr": "Non, au lit. Il est malade.", "de": "Nein, im Bett. Er ist krank.", "pt": "Não, na cama. Está doente."},
+    {"en": "Then why are you going to **the school**?", "ru": "А зачем ты тогда идёшь в школу?", "es": "¿Y por qué vas tú al colegio?", "fr": "Alors pourquoi tu vas à l’école ?", "de": "Warum gehst du dann zur Schule?", "pt": "Então por que você vai à escola?"},
+    {"en": "I’m a builder. I’m mending **the school** roof before I go **home**.", "ru": "Я строитель. Чиню школьную крышу, а потом домой.", "es": "Soy albañil. Arreglo el tejado del colegio y luego a casa.", "fr": "Je suis maçon. Je répare le toit de l’école avant de rentrer.", "de": "Ich bin Bauarbeiter. Ich repariere das Schuldach, bevor ich heimgehe.", "pt": "Sou pedreiro. Conserto o telhado da escola antes de ir para casa."}
+  ],
+  "future-continuous": [
+    {"en": "Can I call you at eight?", "ru": "Можно позвонить тебе в восемь?", "es": "¿Te puedo llamar a las ocho?", "fr": "Je peux t’appeler à huit heures ?", "de": "Kann ich dich um acht anrufen?", "pt": "Posso ligar para você às oito?"},
+    {"en": "No, I**’ll be putting** the kids to bed.", "ru": "Нет, я буду укладывать детей.", "es": "No, estaré acostando a los niños.", "fr": "Non, je serai en train de coucher les enfants.", "de": "Nein, da bringe ich gerade die Kinder ins Bett.", "pt": "Não, vou estar colocando as crianças para dormir."},
+    {"en": "And at nine?", "ru": "А в девять?", "es": "¿Y a las nueve?", "fr": "Et à neuf heures ?", "de": "Und um neun?", "pt": "E às nove?"},
+    {"en": "At nine I**’ll be sleeping** next to them.", "ru": "В девять я уже буду спать рядом с ними.", "es": "A las nueve estaré durmiendo a su lado.", "fr": "À neuf heures, je dormirai à côté d’eux.", "de": "Um neun schlafe ich dann neben ihnen.", "pt": "Às nove vou estar dormindo ao lado delas."}
+  ],
+  "future-perfect": [
+    {"en": "**Will** you **have finished** the report by Friday?", "ru": "Вы закончите отчёт к пятнице?", "es": "¿Habrá terminado el informe para el viernes?", "fr": "Vous aurez fini le rapport d’ici vendredi ?", "de": "Sind Sie bis Freitag mit dem Bericht fertig?", "pt": "Você terá terminado o relatório até sexta?"},
+    {"en": "By Friday I**’ll have written** half of it.", "ru": "К пятнице я напишу половину.", "es": "Para el viernes habré escrito la mitad.", "fr": "D’ici vendredi, j’en aurai écrit la moitié.", "de": "Bis Freitag habe ich die Hälfte geschrieben.", "pt": "Até sexta terei escrito metade."},
+    {"en": "The meeting is on Thursday.", "ru": "Совещание в четверг.", "es": "La reunión es el jueves.", "fr": "La réunion est jeudi.", "de": "Die Besprechung ist am Donnerstag.", "pt": "A reunião é na quinta."},
+    {"en": "Then by Thursday I**’ll have changed** my name.", "ru": "Тогда к четвергу я успею сменить имя.", "es": "Entonces para el jueves me habré cambiado de nombre.", "fr": "Alors d’ici jeudi, j’aurai changé de nom.", "de": "Dann habe ich bis Donnerstag meinen Namen geändert.", "pt": "Então até quinta terei mudado de nome."}
+  ],
+  "future-perfect-continuous": [
+    {"en": "In June we**’ll have been living** here for ten years.", "ru": "В июне будет десять лет, как мы здесь живём.", "es": "En junio llevaremos diez años viviendo aquí.", "fr": "En juin, ça fera dix ans qu’on vit ici.", "de": "Im Juni wohnen wir seit zehn Jahren hier.", "pt": "Em junho vai fazer dez anos que moramos aqui."},
+    {"en": "And how long **will** you **have been painting** the hall?", "ru": "А сколько к тому времени ты будешь красить коридор?", "es": "¿Y cuánto llevarás pintando el pasillo?", "fr": "Et ça fera combien de temps que tu peins le couloir ?", "de": "Und wie lange streichst du dann schon den Flur?", "pt": "E há quanto tempo você vai estar pintando o corredor?"},
+    {"en": "By then? I**’ll have been painting** it for nine.", "ru": "К тому времени? Девять лет.", "es": "¿Para entonces? Llevaré nueve.", "fr": "À ce moment-là ? Neuf ans.", "de": "Bis dahin? Neun Jahre.", "pt": "Até lá? Nove anos."},
+    {"en": "Good. No need to hurry, then.", "ru": "Хорошо. Значит, спешить некуда.", "es": "Bien. Entonces no hay prisa.", "fr": "Bien. Pas la peine de se presser, alors.", "de": "Gut. Dann besteht ja keine Eile.", "pt": "Ótimo. Então não há pressa."}
+  ],
+  "past-perfect-continuous": [
+    {"en": "Why were your hands blue?", "ru": "Почему у тебя были синие руки?", "es": "¿Por qué tenías las manos azules?", "fr": "Pourquoi tu avais les mains bleues ?", "de": "Warum waren deine Hände blau?", "pt": "Por que suas mãos estavam azuis?"},
+    {"en": "I**’d been painting** the boat.", "ru": "Я красил лодку.", "es": "Había estado pintando el barco.", "fr": "J’avais peint le bateau toute la journée.", "de": "Ich hatte das Boot gestrichen.", "pt": "Eu tinha passado o dia pintando o barco."},
+    {"en": "How long **had** you **been working** when it started raining?", "ru": "Сколько ты уже работал, когда пошёл дождь?", "es": "¿Cuánto llevabas trabajando cuando empezó a llover?", "fr": "Tu travaillais depuis combien de temps quand il s’est mis à pleuvoir ?", "de": "Wie lange warst du schon dabei, als es anfing zu regnen?", "pt": "Há quanto tempo você estava trabalhando quando começou a chover?"},
+    {"en": "All day. Now the lake is blue too.", "ru": "Целый день. Теперь и озеро синее.", "es": "Todo el día. Ahora el lago también está azul.", "fr": "Toute la journée. Maintenant, le lac est bleu aussi.", "de": "Den ganzen Tag. Jetzt ist der See auch blau.", "pt": "O dia todo. Agora o lago também está azul."}
+  ],
+  "future-in-the-past": [
+    {"en": "I thought you **were going to** cook tonight.", "ru": "Я думала, ты сегодня готовишь.", "es": "Creía que ibas a cocinar esta noche.", "fr": "Je croyais que tu allais cuisiner ce soir.", "de": "Ich dachte, du wolltest heute kochen.", "pt": "Achei que você fosse cozinhar hoje."},
+    {"en": "I **was going to**, but the oven broke.", "ru": "Собирался, но сломалась духовка.", "es": "Iba a hacerlo, pero se rompió el horno.", "fr": "J’allais le faire, mais le four est tombé en panne.", "de": "Wollte ich, aber der Ofen ging kaputt.", "pt": "Eu ia, mas o forno quebrou."},
+    {"en": "You said you **would** call me!", "ru": "Ты говорил, что позвонишь!", "es": "¡Dijiste que me llamarías!", "fr": "Tu as dit que tu m’appellerais !", "de": "Du hast gesagt, du rufst mich an!", "pt": "Você disse que ia me ligar!"},
+    {"en": "I **was about to**. Then I smelled your favourite pizza downstairs.", "ru": "Уже хотел. Но тут запахло твоей любимой пиццей снизу.", "es": "Estaba a punto. Entonces olí tu pizza favorita abajo.", "fr": "J’allais le faire. Puis j’ai senti ta pizza préférée en bas.", "de": "Ich wollte gerade. Dann roch ich unten deine Lieblingspizza.", "pt": "Eu estava prestes a ligar. Aí senti o cheiro da sua pizza favorita lá embaixo."}
+  ],
+  "be-about-to": [
+    {"en": "Shh! The film **is about to** start.", "ru": "Тсс! Фильм вот-вот начнётся.", "es": "¡Chis! La película está a punto de empezar.", "fr": "Chut ! Le film va commencer.", "de": "Pst! Der Film fängt gleich an.", "pt": "Psiu! O filme está prestes a começar."},
+    {"en": "I **was** just **about to** buy popcorn.", "ru": "А я как раз собирался купить попкорн.", "es": "Justo iba a comprar palomitas.", "fr": "J’allais justement acheter du pop-corn.", "de": "Ich wollte gerade Popcorn kaufen.", "pt": "Eu estava indo comprar pipoca."},
+    {"en": "Too late. The lights **are about to** go out.", "ru": "Поздно. Сейчас погаснет свет.", "es": "Demasiado tarde. Las luces están a punto de apagarse.", "fr": "Trop tard. La lumière va s’éteindre.", "de": "Zu spät. Das Licht geht gleich aus.", "pt": "Tarde demais. As luzes já vão apagar."},
+    {"en": "Good. Nobody will see me take yours.", "ru": "Хорошо. Никто не увидит, как я ем твой.", "es": "Bien. Nadie me verá coger las tuyas.", "fr": "Parfait. Personne ne me verra prendre le tien.", "de": "Gut. Dann sieht keiner, wie ich deins nehme.", "pt": "Ótimo. Ninguém vai me ver pegar a sua."}
+  ],
+  "non-defining-relatives": [
+    {"en": "My boss, **who** is seventy, has just bought a motorbike.", "ru": "Моя начальница, которой семьдесят, только что купила мотоцикл.", "es": "Mi jefa, que tiene setenta años, acaba de comprarse una moto.", "fr": "Ma chef, qui a soixante-dix ans, vient d’acheter une moto.", "de": "Meine Chefin, die siebzig ist, hat sich gerade ein Motorrad gekauft.", "pt": "Minha chefe, que tem setenta anos, acabou de comprar uma moto."},
+    {"en": "Really? Does she ride it to work?", "ru": "Правда? Она ездит на нём на работу?", "es": "¿De verdad? ¿Va al trabajo en ella?", "fr": "Ah bon ? Elle vient au travail avec ?", "de": "Echt? Fährt sie damit zur Arbeit?", "pt": "Sério? Ela vai trabalhar com ela?"},
+    {"en": "Yes, **which** makes the parking much more fun.", "ru": "Да, и на парковке стало намного веселее.", "es": "Sí, lo que hace el aparcamiento mucho más divertido.", "fr": "Oui, ce qui rend le parking bien plus amusant.", "de": "Ja, was den Parkplatz viel lustiger macht.", "pt": "Sim, o que deixa o estacionamento bem mais divertido."},
+    {"en": "My grandad, **whose** knees are terrible, would love that.", "ru": "Моему деду, у которого совсем плохо с коленями, это бы понравилось.", "es": "A mi abuelo, que tiene las rodillas fatal, le encantaría.", "fr": "Mon grand-père, dont les genoux sont en mauvais état, adorerait.", "de": "Mein Opa, dessen Knie furchtbar sind, fände das toll.", "pt": "Meu avô, cujos joelhos são péssimos, adoraria."}
+  ],
+  "relative-prepositions": [
+    {"en": "Is that the man **you work with**?", "ru": "Это тот, с кем ты работаешь?", "es": "¿Es ese el hombre con el que trabajas?", "fr": "C’est l’homme avec qui tu travailles ?", "de": "Ist das der Mann, mit dem du arbeitest?", "pt": "É aquele o homem com quem você trabalha?"},
+    {"en": "No, he’s the one **I told** you **about**.", "ru": "Нет, это тот, о ком я тебе рассказывал.", "es": "No, es el hombre del que te hablé.", "fr": "Non, c’est celui dont je t’ai parlé.", "de": "Nein, der, von dem ich dir erzählt habe.", "pt": "Não, é aquele de quem eu falei para você."},
+    {"en": "The man **to whom** you lent your ladder?", "ru": "Тот, кому ты одолжил лестницу?", "es": "¿El hombre a quien le prestaste la escalera?", "fr": "L’homme à qui tu as prêté ton échelle ?", "de": "Der Mann, dem du deine Leiter geliehen hast?", "pt": "O homem a quem você emprestou a escada?"},
+    {"en": "Yes. And that’s the roof **he’s** sitting **on**.", "ru": "Да. А вон крыша, на которой он сидит.", "es": "Sí. Y ese es el tejado en el que está sentado.", "fr": "Oui. Et voilà le toit sur lequel il est assis.", "de": "Ja. Und das ist das Dach, auf dem er sitzt.", "pt": "Sim. E aquele é o telhado em que ele está sentado."}
+  ],
+  "reduced-relatives": [
+    {"en": "Who’s the girl **talking to** your brother?", "ru": "Кто эта девушка, которая говорит с твоим братом?", "es": "¿Quién es la chica que habla con tu hermano?", "fr": "C’est qui, la fille qui parle à ton frère ?", "de": "Wer ist das Mädchen, das mit deinem Bruder redet?", "pt": "Quem é a moça falando com seu irmão?"},
+    {"en": "The one **wearing** a red hat? That’s his teacher.", "ru": "Та, в красной шляпе? Это его учительница.", "es": "¿La del sombrero rojo? Es su profesora.", "fr": "Celle au chapeau rouge ? C’est sa prof.", "de": "Die mit dem roten Hut? Das ist seine Lehrerin.", "pt": "A de chapéu vermelho? É a professora dele."},
+    {"en": "And the cake **made** by your mum?", "ru": "А торт, который испекла твоя мама?", "es": "¿Y la tarta hecha por tu madre?", "fr": "Et le gâteau fait par ta mère ?", "de": "Und der Kuchen, den deine Mutter gebacken hat?", "pt": "E o bolo feito pela sua mãe?"},
+    {"en": "That’s the plate **standing** empty over there.", "ru": "Вон та пустая тарелка.", "es": "Es ese plato vacío de allí.", "fr": "C’est l’assiette vide, là-bas.", "de": "Das ist der leere Teller da drüben.", "pt": "É aquele prato vazio ali."}
+  ],
+  "participle-clauses": [
+    {"en": "How did you break the vase?", "ru": "Как ты разбил вазу?", "es": "¿Cómo rompiste el jarrón?", "fr": "Comment tu as cassé le vase ?", "de": "Wie hast du die Vase zerbrochen?", "pt": "Como você quebrou o vaso?"},
+    {"en": "**Running** to answer the phone, I hit the table.", "ru": "Побежал к телефону и задел стол.", "es": "Corriendo a coger el teléfono, choqué con la mesa.", "fr": "En courant pour répondre au téléphone, j’ai heurté la table.", "de": "Als ich zum Telefon rannte, stieß ich gegen den Tisch.", "pt": "Correndo para atender o telefone, bati na mesa."},
+    {"en": "Who was it?", "ru": "А кто звонил?", "es": "¿Quién era?", "fr": "C’était qui ?", "de": "Wer war dran?", "pt": "Quem era?"},
+    {"en": "**Not knowing** what to say, I didn’t answer. It was you.", "ru": "Не зная, что сказать, я не ответил. Это была ты.", "es": "Al no saber qué decir, no contesté. Eras tú.", "fr": "Ne sachant pas quoi dire, je n’ai pas répondu. C’était toi.", "de": "Weil ich nicht wusste, was ich sagen soll, ging ich nicht ran. Du warst es.", "pt": "Sem saber o que dizer, não atendi. Era você."}
+  ],
+  "perfect-participle": [
+    {"en": "Are you hungry?", "ru": "Хочешь есть?", "es": "¿Tienes hambre?", "fr": "Tu as faim ?", "de": "Hast du Hunger?", "pt": "Está com fome?"},
+    {"en": "**Having eaten** your lasagne twice, no, thank you.", "ru": "Я уже дважды съел твою лазанью, так что нет, спасибо.", "es": "Habiendo comido tu lasaña dos veces, no, gracias.", "fr": "Ayant mangé deux fois de tes lasagnes, non merci.", "de": "Nachdem ich zweimal von deiner Lasagne gegessen habe, nein danke.", "pt": "Tendo comido sua lasanha duas vezes, não, obrigado."},
+    {"en": "**Having cooked** all day, I want you to have more!", "ru": "Я весь день готовила, так что ешь ещё!", "es": "Después de cocinar todo el día, ¡quiero que repitas!", "fr": "Ayant cuisiné toute la journée, je veux que tu en reprennes !", "de": "Nachdem ich den ganzen Tag gekocht habe, sollst du noch mehr essen!", "pt": "Tendo cozinhado o dia todo, quero que você coma mais!"},
+    {"en": "**Having met** your mother, I know I can’t win.", "ru": "Я знаком с твоей мамой и знаю: спорить бесполезно.", "es": "Habiendo conocido a tu madre, sé que no puedo ganar.", "fr": "Ayant rencontré ta mère, je sais que je ne peux pas gagner.", "de": "Da ich deine Mutter kenne, weiß ich, dass ich nicht gewinnen kann.", "pt": "Tendo conhecido sua mãe, sei que não posso ganhar."}
+  ],
+  "mixed-conditionals": [
+    {"en": "**If** I **had studied** law, I**’d be** rich now.", "ru": "Если бы я выучился на юриста, сейчас был бы богат.", "es": "Si hubiera estudiado Derecho, ahora sería rico.", "fr": "Si j’avais fait du droit, je serais riche aujourd’hui.", "de": "Wenn ich Jura studiert hätte, wäre ich jetzt reich.", "pt": "Se eu tivesse estudado Direito, agora seria rico."},
+    {"en": "**If** you **were** patient, you**’d have finished** the first year.", "ru": "Будь ты терпеливым, ты бы закончил первый курс.", "es": "Si fueras paciente, habrías acabado el primer año.", "fr": "Si tu étais patient, tu aurais terminé la première année.", "de": "Wenn du geduldig wärst, hättest du das erste Jahr geschafft.", "pt": "Se você fosse paciente, teria terminado o primeiro ano."},
+    {"en": "True. But then we **wouldn’t be** here together.", "ru": "Правда. Но тогда мы не были бы сейчас вместе.", "es": "Cierto. Pero entonces no estaríamos aquí juntos.", "fr": "C’est vrai. Mais alors on ne serait pas ici ensemble.", "de": "Stimmt. Aber dann wären wir jetzt nicht zusammen hier.", "pt": "Verdade. Mas então não estaríamos aqui juntos."},
+    {"en": "Good point. Pass me the fishing rod.", "ru": "И то верно. Передай мне удочку.", "es": "Tienes razón. Pásame la caña.", "fr": "Pas faux. Passe-moi la canne à pêche.", "de": "Auch wieder wahr. Gib mir mal die Angel.", "pt": "Tem razão. Me passe a vara de pesca."}
+  ],
+  "wish-present": [
+    {"en": "I **wish** I **had** a garden.", "ru": "Жаль, что у меня нет сада.", "es": "Ojalá tuviera un jardín.", "fr": "J’aimerais bien avoir un jardin.", "de": "Ich wünschte, ich hätte einen Garten.", "pt": "Queria ter um jardim."},
+    {"en": "I **wish** mine **were** smaller!", "ru": "А я бы хотел, чтобы мой был поменьше!", "es": "¡Ojalá el mío fuera más pequeño!", "fr": "Moi, j’aimerais que le mien soit plus petit !", "de": "Ich wünschte, meiner wäre kleiner!", "pt": "Eu queria que o meu fosse menor!"},
+    {"en": "Why? Too much work?", "ru": "Почему? Много работы?", "es": "¿Por qué? ¿Mucho trabajo?", "fr": "Pourquoi ? Trop de travail ?", "de": "Warum? Zu viel Arbeit?", "pt": "Por quê? Dá muito trabalho?"},
+    {"en": "Yes. And I **wish** the neighbour’s goat **would** stay at home.", "ru": "Да. И ещё хоть бы соседская коза сидела дома.", "es": "Sí. Y ojalá la cabra del vecino se quedara en su casa.", "fr": "Oui. Et si seulement la chèvre du voisin restait chez elle.", "de": "Ja. Und ich wünschte, die Ziege vom Nachbarn bliebe zu Hause.", "pt": "Sim. E queria que a cabra do vizinho ficasse em casa."}
+  ],
+  "wish-past": [
+    {"en": "How was the haircut?", "ru": "Как стрижка?", "es": "¿Qué tal el corte de pelo?", "fr": "Alors, cette coupe ?", "de": "Wie war der Friseur?", "pt": "Como foi o corte de cabelo?"},
+    {"en": "I **wish** I **hadn’t gone**.", "ru": "Лучше бы я туда не ходила.", "es": "Ojalá no hubiera ido.", "fr": "J’aurais mieux fait de ne pas y aller.", "de": "Ich wünschte, ich wäre nicht hingegangen.", "pt": "Queria não ter ido."},
+    {"en": "It can’t be that bad. Take off the hat.", "ru": "Не может быть всё так плохо. Сними шапку.", "es": "No puede ser para tanto. Quítate el gorro.", "fr": "Ça ne peut pas être si terrible. Enlève ton bonnet.", "de": "So schlimm kann es nicht sein. Nimm die Mütze ab.", "pt": "Não pode ser tão ruim. Tire o gorro."},
+    {"en": "Oh. I **wish** you **had kept** it on.", "ru": "Ой. Лучше бы ты её не снимала.", "es": "Ay. Ojalá te lo hubieras dejado puesto.", "fr": "Oh. Tu aurais dû le garder.", "de": "Oh. Ich wünschte, du hättest sie aufgelassen.", "pt": "Ah. Queria que você tivesse ficado com ele."}
+  ],
+  "as-if": [
+    {"en": "You look **as if** you’ve seen a ghost!", "ru": "У тебя такой вид, будто ты увидел привидение!", "es": "¡Tienes cara de haber visto un fantasma!", "fr": "On dirait que tu as vu un fantôme !", "de": "Du siehst aus, als hättest du einen Geist gesehen!", "pt": "Parece que você viu um fantasma!"},
+    {"en": "My boss smiled at me **as though** we **were** friends.", "ru": "Начальник улыбнулся мне так, будто мы друзья.", "es": "Mi jefe me sonrió como si fuéramos amigos.", "fr": "Mon chef m’a souri comme si on était amis.", "de": "Mein Chef hat mich angelächelt, als wären wir Freunde.", "pt": "Meu chefe sorriu para mim como se fôssemos amigos."},
+    {"en": "Maybe he’s just happy.", "ru": "Может, он просто рад.", "es": "Quizás solo está contento.", "fr": "Il est peut-être juste content.", "de": "Vielleicht ist er einfach froh.", "pt": "Talvez ele só esteja feliz."},
+    {"en": "He spoke **as if** he **were** leaving. Forever!", "ru": "Он говорил так, словно уходит. Навсегда!", "es": "Hablaba como si se marchara. ¡Para siempre!", "fr": "Il parlait comme s’il partait. Pour toujours !", "de": "Er sprach, als würde er gehen. Für immer!", "pt": "Falava como se estivesse indo embora. Para sempre!"}
+  ],
+  "continuous-passive": [
+    {"en": "Why can’t we use the lift?", "ru": "Почему нельзя ехать на лифте?", "es": "¿Por qué no podemos usar el ascensor?", "fr": "Pourquoi on ne peut pas prendre l’ascenseur ?", "de": "Warum können wir den Aufzug nicht benutzen?", "pt": "Por que não podemos usar o elevador?"},
+    {"en": "It**’s being repaired**.", "ru": "Его чинят.", "es": "Lo están reparando.", "fr": "Il est en train d’être réparé.", "de": "Er wird gerade repariert.", "pt": "Está sendo consertado."},
+    {"en": "It **was being repaired** last month too!", "ru": "Его и в прошлом месяце чинили!", "es": "¡El mes pasado también lo estaban reparando!", "fr": "Il était déjà en réparation le mois dernier !", "de": "Letzten Monat wurde er auch repariert!", "pt": "No mês passado também estava sendo consertado!"},
+    {"en": "Yes. And we **are being told** that stairs are healthy.", "ru": "Да. И нам говорят, что лестница полезна.", "es": "Sí. Y nos dicen que las escaleras son sanas.", "fr": "Oui. Et on nous dit que l’escalier, c’est bon pour la santé.", "de": "Ja. Und man erzählt uns, Treppen seien gesund.", "pt": "Sim. E estão nos dizendo que escada faz bem à saúde."}
+  ],
+  "perfect-passive": [
+    {"en": "Where’s the old piano?", "ru": "Где старое пианино?", "es": "¿Dónde está el piano viejo?", "fr": "Où est le vieux piano ?", "de": "Wo ist das alte Klavier?", "pt": "Onde está o piano velho?"},
+    {"en": "It**’s been sold**.", "ru": "Его продали.", "es": "Lo han vendido.", "fr": "Il a été vendu.", "de": "Es ist verkauft worden.", "pt": "Foi vendido."},
+    {"en": "**Has** the money **been paid**?", "ru": "А деньги заплатили?", "es": "¿Han pagado ya?", "fr": "On a été payés ?", "de": "Ist das Geld schon bezahlt worden?", "pt": "Já foi pago?"},
+    {"en": "Not yet. But the neighbours **have been seen** dancing.", "ru": "Ещё нет. Но соседей видели танцующими.", "es": "Todavía no. Pero se ha visto a los vecinos bailar.", "fr": "Pas encore. Mais on a vu les voisins danser.", "de": "Noch nicht. Aber die Nachbarn sind beim Tanzen gesehen worden.", "pt": "Ainda não. Mas os vizinhos foram vistos dançando."}
+  ],
+  "passive-two-objects": [
+    {"en": "What did you get for your birthday?", "ru": "Что тебе подарили на день рождения?", "es": "¿Qué te regalaron por tu cumpleaños?", "fr": "Tu as eu quoi pour ton anniversaire ?", "de": "Was hast du zum Geburtstag bekommen?", "pt": "O que você ganhou de aniversário?"},
+    {"en": "I **was given a** drum.", "ru": "Мне подарили барабан.", "es": "Me regalaron un tambor.", "fr": "On m’a offert un tambour.", "de": "Mir wurde eine Trommel geschenkt.", "pt": "Me deram um tambor."},
+    {"en": "**Were** your parents **told** about it?", "ru": "А родителям сказали?", "es": "¿Se lo dijeron a tus padres?", "fr": "On l’a dit à tes parents ?", "de": "Hat man das deinen Eltern gesagt?", "pt": "Contaram para os seus pais?"},
+    {"en": "No. But I**’ve been offered** fifty dollars to give it back.", "ru": "Нет. Но мне предложили пятьдесят долларов, чтобы я его вернул.", "es": "No. Pero me han ofrecido cincuenta dólares por devolverlo.", "fr": "Non. Mais on m’a proposé cinquante dollars pour le rendre.", "de": "Nein. Aber mir wurden fünfzig Dollar angeboten, damit ich sie zurückgebe.", "pt": "Não. Mas me ofereceram cinquenta dólares para devolver."}
+  ],
+  "reporting-passive": [
+    {"en": "This house **is said to** be haunted.", "ru": "Говорят, в этом доме есть привидения.", "es": "Se dice que esta casa está embrujada.", "fr": "On dit que cette maison est hantée.", "de": "In diesem Haus soll es spuken.", "pt": "Dizem que esta casa é mal-assombrada."},
+    {"en": "By whom?", "ru": "И кто там?", "es": "¿Por quién?", "fr": "Par qui ?", "de": "Wer spukt denn?", "pt": "Por quem?"},
+    {"en": "**It’s believed that** an old cook still walks here at night.", "ru": "Считается, что ночью здесь до сих пор ходит старая повариха.", "es": "Se cree que una vieja cocinera aún camina aquí de noche.", "fr": "On croit qu’une vieille cuisinière s’y promène encore la nuit.", "de": "Man glaubt, dass eine alte Köchin nachts noch hier umgeht.", "pt": "Acredita-se que uma velha cozinheira ainda anda aqui à noite."},
+    {"en": "**Is** she **known to** make breakfast? Then I’ll take it!", "ru": "А завтрак она готовит? Тогда беру!", "es": "¿Se sabe si hace el desayuno? ¡Entonces me la quedo!", "fr": "Est-ce qu’elle prépare le petit-déjeuner ? Alors je la prends !", "de": "Macht sie bekanntlich auch Frühstück? Dann nehme ich das Haus!", "pt": "Sabe-se se ela faz café da manhã? Então eu fico com a casa!"}
+  ],
+  "have-get-something-done": [
+    {"en": "Your car looks new!", "ru": "Твоя машина как новая!", "es": "¡Tu coche parece nuevo!", "fr": "Ta voiture a l’air neuve !", "de": "Dein Auto sieht aus wie neu!", "pt": "Seu carro parece novo!"},
+    {"en": "I **had it washed** yesterday.", "ru": "Вчера её помыли на мойке.", "es": "Lo llevé a lavar ayer.", "fr": "Je l’ai fait laver hier.", "de": "Ich habe es gestern waschen lassen.", "pt": "Mandei lavar ontem."},
+    {"en": "I need to **get mine repaired**.", "ru": "Мне надо отдать свою в ремонт.", "es": "Yo tengo que llevar el mío a reparar.", "fr": "Moi, je dois faire réparer la mienne.", "de": "Ich muss meins reparieren lassen.", "pt": "Preciso mandar consertar o meu."},
+    {"en": "**Have the brakes checked** first. You’re on my foot.", "ru": "Сначала проверь тормоза. Ты стоишь у меня на ноге.", "es": "Primero haz que revisen los frenos. Estás encima de mi pie.", "fr": "Fais d’abord vérifier les freins. Tu es sur mon pied.", "de": "Lass erst die Bremsen prüfen. Du stehst auf meinem Fuß.", "pt": "Primeiro mande checar os freios. Você está em cima do meu pé."}
+  ],
+  "verbs-of-perception": [
+    {"en": "I **heard you come** in at three.", "ru": "Я слышала, как ты пришёл в три.", "es": "Te oí entrar a las tres.", "fr": "Je t’ai entendu rentrer à trois heures.", "de": "Ich habe dich um drei kommen hören.", "pt": "Ouvi você chegar às três."},
+    {"en": "It was two. I **saw the clock** myself.", "ru": "В два. Я сам видел часы.", "es": "Eran las dos. Vi el reloj yo mismo.", "fr": "Il était deux heures. J’ai vu l’horloge moi-même.", "de": "Es war zwei. Ich habe selbst auf die Uhr gesehen.", "pt": "Eram duas. Eu mesmo vi o relógio."},
+    {"en": "I also **heard you singing** on the stairs.", "ru": "Ещё я слышала, как ты пел на лестнице.", "es": "También te oí cantando en la escalera.", "fr": "Je t’ai aussi entendu chanter dans l’escalier.", "de": "Ich habe dich auch auf der Treppe singen hören.", "pt": "Também ouvi você cantando na escada."},
+    {"en": "That wasn’t me. I **watched the neighbour do** it.", "ru": "Это не я. Я смотрел, как это делал сосед.", "es": "No era yo. Vi al vecino hacerlo.", "fr": "Ce n’était pas moi. J’ai regardé le voisin le faire.", "de": "Das war ich nicht. Ich habe dem Nachbarn dabei zugesehen.", "pt": "Não era eu. Eu vi o vizinho fazer isso."}
+  ],
+  "causative-bare-infinitive": [
+    {"en": "Does your mum **let you stay** up late?", "ru": "Мама разрешает тебе поздно ложиться?", "es": "¿Tu madre te deja acostarte tarde?", "fr": "Ta mère te laisse te coucher tard ?", "de": "Lässt deine Mutter dich lange aufbleiben?", "pt": "Sua mãe deixa você dormir tarde?"},
+    {"en": "No, she **makes me go** to bed at nine.", "ru": "Нет, заставляет ложиться в девять.", "es": "No, me hace acostarme a las nueve.", "fr": "Non, elle me fait aller au lit à neuf heures.", "de": "Nein, sie schickt mich um neun ins Bett.", "pt": "Não, ela me faz ir para a cama às nove."},
+    {"en": "Can’t your dad **help you change** her mind?", "ru": "А папа не может помочь её уговорить?", "es": "¿No puede tu padre ayudarte a convencerla?", "fr": "Ton père ne peut pas t’aider à la faire changer d’avis ?", "de": "Kann dein Vater dir nicht helfen, sie umzustimmen?", "pt": "Seu pai não pode ajudar você a convencer ela?"},
+    {"en": "Dad? She **makes him go** to bed at eight!", "ru": "Папа? Его она укладывает в восемь!", "es": "¿Papá? ¡A él lo hace acostarse a las ocho!", "fr": "Papa ? Elle l’envoie au lit à huit heures !", "de": "Papa? Den schickt sie um acht ins Bett!", "pt": "Papai? Ele ela faz ir para a cama às oito!"}
+  ],
+  "gerund-subject": [
+    {"en": "**Getting** up early is good for you.", "ru": "Вставать рано полезно.", "es": "Madrugar es bueno.", "fr": "Se lever tôt, c’est bon pour la santé.", "de": "Früh aufstehen ist gesund.", "pt": "Acordar cedo faz bem."},
+    {"en": "**Sleeping** is better.", "ru": "Спать полезнее.", "es": "Dormir es mejor.", "fr": "Dormir, c’est mieux.", "de": "Schlafen ist besser.", "pt": "Dormir é melhor."},
+    {"en": "**Running** in the park makes you strong.", "ru": "Бег в парке делает сильным.", "es": "Correr en el parque te hace fuerte.", "fr": "Courir dans le parc rend fort.", "de": "Im Park laufen macht stark.", "pt": "Correr no parque deixa você forte."},
+    {"en": "**Not talking** before coffee makes us friends.", "ru": "А не болтать до кофе — вот залог нашей дружбы.", "es": "No hablar antes del café nos hace amigos.", "fr": "Ne pas parler avant le café, c’est ce qui fait de nous des amis.", "de": "Vor dem Kaffee nicht reden, das macht uns zu Freunden.", "pt": "Não falar antes do café faz de nós amigos."}
+  ],
+  "negative-passive-gerund": [
+    {"en": "I’m sorry for **not calling** you.", "ru": "Прости, что не позвонил.", "es": "Perdona por no llamarte.", "fr": "Désolé de ne pas t’avoir appelée.", "de": "Entschuldige, dass ich nicht angerufen habe.", "pt": "Desculpe por não ter ligado."},
+    {"en": "I hate **being forgotten**!", "ru": "Терпеть не могу, когда обо мне забывают!", "es": "¡Odio que se olviden de mí!", "fr": "Je déteste qu’on m’oublie !", "de": "Ich hasse es, vergessen zu werden!", "pt": "Odeio ser esquecida!"},
+    {"en": "I was afraid of **being shouted** at.", "ru": "Я боялся, что на меня накричат.", "es": "Tenía miedo de que me gritaran.", "fr": "J’avais peur de me faire crier dessus.", "de": "Ich hatte Angst, angeschrien zu werden.", "pt": "Eu tinha medo de que gritassem comigo."},
+    {"en": "After **not hearing** from you for a week? Good thinking.", "ru": "Неделю ни слова? Правильно боялся.", "es": "¿Tras una semana sin saber de ti? Bien pensado.", "fr": "Après une semaine sans nouvelles ? Bien vu.", "de": "Nach einer Woche ohne ein Wort? Gut gedacht.", "pt": "Depois de uma semana sem notícias suas? Bem pensado."}
+  ],
+  "passive-infinitive": [
+    {"en": "There’s a lot **to be done** before the party.", "ru": "До праздника ещё многое нужно сделать.", "es": "Hay mucho que hacer antes de la fiesta.", "fr": "Il y a beaucoup à faire avant la fête.", "de": "Vor der Party ist noch viel zu erledigen.", "pt": "Há muito a ser feito antes da festa."},
+    {"en": "The floor needs **to be washed**.", "ru": "Нужно вымыть пол.", "es": "Hay que fregar el suelo.", "fr": "Le sol doit être lavé.", "de": "Der Boden muss gewischt werden.", "pt": "O chão precisa ser lavado."},
+    {"en": "And the cake has **to be picked** up at five.", "ru": "А в пять надо забрать торт.", "es": "Y hay que recoger la tarta a las cinco.", "fr": "Et il faut aller chercher le gâteau à cinq heures.", "de": "Und der Kuchen muss um fünf abgeholt werden.", "pt": "E o bolo tem que ser buscado às cinco."},
+    {"en": "I want **to be told** about these things earlier. It’s six.", "ru": "Хочу, чтобы о таком мне говорили раньше. Сейчас шесть.", "es": "Quiero que me avisen antes de estas cosas. Son las seis.", "fr": "J’aimerais être prévenu plus tôt. Il est six heures.", "de": "So etwas will ich früher gesagt bekommen. Es ist sechs.", "pt": "Quero ser avisado dessas coisas antes. São seis horas."}
+  ],
+  "modal-continuous": [
+    {"en": "Kate isn’t answering.", "ru": "Кейт не отвечает.", "es": "Kate no contesta.", "fr": "Kate ne répond pas.", "de": "Kate geht nicht ran.", "pt": "A Kate não atende."},
+    {"en": "She **may be driving**.", "ru": "Возможно, она за рулём.", "es": "Puede que esté conduciendo.", "fr": "Elle est peut-être en train de conduire.", "de": "Vielleicht fährt sie gerade Auto.", "pt": "Ela pode estar dirigindo."},
+    {"en": "At midnight? She **must be sleeping**.", "ru": "В полночь? Наверняка спит.", "es": "¿A medianoche? Estará durmiendo.", "fr": "À minuit ? Elle doit dormir.", "de": "Um Mitternacht? Sie schläft bestimmt.", "pt": "À meia-noite? Deve estar dormindo."},
+    {"en": "And we **should be sleeping** too. Put the phone down!", "ru": "И нам бы тоже спать. Положи телефон!", "es": "Y nosotros también deberíamos estar durmiendo. ¡Deja el móvil!", "fr": "Et on devrait dormir aussi. Pose ce téléphone !", "de": "Und wir sollten auch schlafen. Leg das Handy weg!", "pt": "E nós também deveríamos estar dormindo. Largue o celular!"}
+  ],
+  "modal-perfect-evaluation": [
+    {"en": "We **should have booked** a table.", "ru": "Надо было заказать столик.", "es": "Deberíamos haber reservado mesa.", "fr": "On aurait dû réserver une table.", "de": "Wir hätten einen Tisch reservieren sollen.", "pt": "Deveríamos ter reservado uma mesa."},
+    {"en": "You **could have told** me it was popular!", "ru": "Мог бы и сказать, что здесь так людно!", "es": "¡Podrías haberme dicho que estaba de moda!", "fr": "Tu aurais pu me dire que c’était si fréquenté !", "de": "Du hättest mir sagen können, dass es so beliebt ist!", "pt": "Você podia ter me dito que era tão concorrido!"},
+    {"en": "I **needn’t have worn** this tie, then.", "ru": "Выходит, зря я надел галстук.", "es": "Entonces no hacía falta que me pusiera corbata.", "fr": "Je n’avais donc pas besoin de mettre cette cravate.", "de": "Dann hätte ich die Krawatte gar nicht anziehen müssen.", "pt": "Então eu não precisava ter posto esta gravata."},
+    {"en": "No. The burger van doesn’t mind.", "ru": "Да. В фургоне с бургерами всё равно.", "es": "No. En el puesto de hamburguesas les da igual.", "fr": "Non. Au camion à burgers, ils s’en moquent.", "de": "Nein. Dem Burgerwagen ist das egal.", "pt": "Não. O carrinho de hambúrguer não liga."}
+  ],
+  "would-rather": [
+    {"en": "Shall we go out?", "ru": "Сходим куда-нибудь?", "es": "¿Salimos?", "fr": "On sort ?", "de": "Gehen wir aus?", "pt": "Vamos sair?"},
+    {"en": "I**’d rather stay** in tonight.", "ru": "Я бы лучше осталась сегодня дома.", "es": "Prefiero quedarme en casa esta noche.", "fr": "Je préfère rester à la maison ce soir.", "de": "Ich würde heute lieber zu Hause bleiben.", "pt": "Prefiro ficar em casa hoje."},
+    {"en": "OK, I’ll cook.", "ru": "Ладно, тогда я готовлю.", "es": "Vale, cocino yo.", "fr": "D’accord, je cuisine.", "de": "Okay, dann koche ich.", "pt": "Tudo bem, eu cozinho."},
+    {"en": "I**’d rather** you **didn’t**. Where are my shoes?", "ru": "Лучше не надо. Где мои туфли?", "es": "Preferiría que no. ¿Dónde están mis zapatos?", "fr": "J’aimerais autant pas. Où sont mes chaussures ?", "de": "Lieber nicht. Wo sind meine Schuhe?", "pt": "Prefiro que não. Onde estão meus sapatos?"}
+  ],
+  "the-more-the-better": [
+    {"en": "How many people can I bring?", "ru": "Сколько человек можно привести?", "es": "¿Cuánta gente puedo llevar?", "fr": "Je peux amener combien de personnes ?", "de": "Wie viele Leute darf ich mitbringen?", "pt": "Quantas pessoas posso levar?"},
+    {"en": "**The more, the better**!", "ru": "Чем больше, тем лучше!", "es": "¡Cuantos más, mejor!", "fr": "Plus on est de fous, plus on rit !", "de": "Je mehr, desto besser!", "pt": "Quanto mais, melhor!"},
+    {"en": "And when should we come?", "ru": "А когда приходить?", "es": "¿Y cuándo vamos?", "fr": "Et on vient quand ?", "de": "Und wann sollen wir kommen?", "pt": "E quando devemos ir?"},
+    {"en": "**The sooner** you come, **the more** boxes you can carry. I’m moving house!", "ru": "Чем раньше придёте, тем больше коробок перенесёте. Я переезжаю!", "es": "Cuanto antes vengáis, más cajas podréis llevar. ¡Me mudo!", "fr": "Plus vous viendrez tôt, plus vous porterez de cartons. Je déménage !", "de": "Je früher ihr kommt, desto mehr Kisten könnt ihr tragen. Ich ziehe um!", "pt": "Quanto antes vierem, mais caixas podem carregar. Vou me mudar!"}
+  ],
+  "superlative-modifiers": [
+    {"en": "This is **by far the best** soup in town!", "ru": "Это, без сомнения, лучший суп в городе!", "es": "¡Esta es, con mucho, la mejor sopa de la ciudad!", "fr": "C’est de loin la meilleure soupe de la ville !", "de": "Das ist mit Abstand die beste Suppe der Stadt!", "pt": "Esta é de longe a melhor sopa da cidade!"},
+    {"en": "It’s also **one of the cheapest**.", "ru": "И одна из самых дешёвых.", "es": "También es una de las más baratas.", "fr": "C’est aussi l’une des moins chères.", "de": "Sie ist auch eine der billigsten.", "pt": "Também é uma das mais baratas."},
+    {"en": "And the bread?", "ru": "А хлеб?", "es": "¿Y el pan?", "fr": "Et le pain ?", "de": "Und das Brot?", "pt": "E o pão?"},
+    {"en": "**The second best**. My gran’s is **the very best**.", "ru": "Второй по вкусу. Самый лучший — у моей бабушки.", "es": "El segundo mejor. El de mi abuela es el mejor de todos.", "fr": "Le deuxième meilleur. Celui de ma grand-mère est le meilleur de tous.", "de": "Das zweitbeste. Das von meiner Oma ist das allerbeste.", "pt": "O segundo melhor. O da minha avó é o melhor de todos."}
+  ],
+  "so-neither-agreement": [
+    {"en": "I love Mondays.", "ru": "Обожаю понедельники.", "es": "Me encantan los lunes.", "fr": "J’adore les lundis.", "de": "Ich liebe Montage.", "pt": "Adoro segundas-feiras."},
+    {"en": "**So do I**! I can’t stand Sundays.", "ru": "И я! Терпеть не могу воскресенья.", "es": "¡A mí también! No soporto los domingos.", "fr": "Moi aussi ! Je ne supporte pas les dimanches.", "de": "Ich auch! Sonntage kann ich nicht ausstehen.", "pt": "Eu também! Não suporto domingos."},
+    {"en": "**Neither can I**! I’ve never met anyone like you.", "ru": "И я! Никогда не встречал таких, как ты.", "es": "¡Yo tampoco! Nunca he conocido a nadie como tú.", "fr": "Moi non plus ! Je n’ai jamais rencontré quelqu’un comme toi.", "de": "Ich auch nicht! So jemanden wie dich habe ich noch nie getroffen.", "pt": "Nem eu! Nunca conheci ninguém como você."},
+    {"en": "**Neither have I**. What’s your job? — I sell coffee.", "ru": "Я тоже. Кем ты работаешь? — Продаю кофе.", "es": "Yo tampoco. ¿En qué trabajas? — Vendo café.", "fr": "Moi non plus. Tu fais quoi ? — Je vends du café.", "de": "Ich auch nicht. Was machst du beruflich? — Ich verkaufe Kaffee.", "pt": "Nem eu. O que você faz? — Vendo café."}
+  ],
+  "three-part-phrasal-verbs": [
+    {"en": "I can’t **put up with** this noise any more.", "ru": "Я больше не могу терпеть этот шум.", "es": "Ya no aguanto más este ruido.", "fr": "Je ne supporte plus ce bruit.", "de": "Ich halte diesen Lärm nicht mehr aus.", "pt": "Não aguento mais este barulho."},
+    {"en": "Do you **get on with** the neighbours?", "ru": "Ты ладишь с соседями?", "es": "¿Te llevas bien con los vecinos?", "fr": "Tu t’entends bien avec les voisins ?", "de": "Verstehst du dich mit den Nachbarn?", "pt": "Você se dá bem com os vizinhos?"},
+    {"en": "Yes, and I **look forward to** their holidays.", "ru": "Да, и с нетерпением жду их отпуска.", "es": "Sí, y espero con ganas sus vacaciones.", "fr": "Oui, et j’attends leurs vacances avec impatience.", "de": "Ja, und ich freue mich auf ihren Urlaub.", "pt": "Sim, e espero ansioso pelas férias deles."},
+    {"en": "Then we’ll have to **come up with** another plan. They’ve **run out of** money.", "ru": "Тогда придётся придумать другой план. У них кончились деньги.", "es": "Pues habrá que pensar otro plan. Se han quedado sin dinero.", "fr": "Alors il faudra trouver un autre plan. Ils n’ont plus d’argent.", "de": "Dann müssen wir uns etwas anderes überlegen. Ihnen ist das Geld ausgegangen.", "pt": "Então teremos que pensar em outro plano. Eles ficaram sem dinheiro."}
+  ],
+  "future-passives": [
+    {"en": "When **will** my sofa **be delivered**?", "ru": "Когда доставят мой диван?", "es": "¿Cuándo me entregarán el sofá?", "fr": "Quand mon canapé sera-t-il livré ?", "de": "Wann wird mein Sofa geliefert?", "pt": "Quando meu sofá será entregue?"},
+    {"en": "It**’s going to be sent** today.", "ru": "Его отправят сегодня.", "es": "Lo van a enviar hoy.", "fr": "Il va être expédié aujourd’hui.", "de": "Es wird heute verschickt.", "pt": "Vai ser enviado hoje."},
+    {"en": "**Will** I **be called** first?", "ru": "Мне сначала позвонят?", "es": "¿Me llamarán antes?", "fr": "On va m’appeler avant ?", "de": "Werde ich vorher angerufen?", "pt": "Vão me ligar antes?"},
+    {"en": "You**’ll be woken** at six. The drivers are very keen.", "ru": "Вас разбудят в шесть. Водители у нас очень старательные.", "es": "Lo despertarán a las seis. Los repartidores son muy entusiastas.", "fr": "On vous réveillera à six heures. Les livreurs sont très motivés.", "de": "Sie werden um sechs geweckt. Die Fahrer sind sehr eifrig.", "pt": "O senhor será acordado às seis. Os entregadores são muito animados."}
+  ],
+  "modal-passive": [
+    {"en": "**Can** this jacket **be washed**?", "ru": "Эту куртку можно стирать?", "es": "¿Se puede lavar esta chaqueta?", "fr": "Cette veste peut être lavée ?", "de": "Kann man diese Jacke waschen?", "pt": "Esta jaqueta pode ser lavada?"},
+    {"en": "Yes, but it **must be washed** by hand.", "ru": "Да, но только вручную.", "es": "Sí, pero debe lavarse a mano.", "fr": "Oui, mais elle doit être lavée à la main.", "de": "Ja, aber sie muss von Hand gewaschen werden.", "pt": "Sim, mas deve ser lavada à mão."},
+    {"en": "And what if it’s washed in a machine?", "ru": "А если в машинке?", "es": "¿Y si se lava a máquina?", "fr": "Et si on la lave en machine ?", "de": "Und in der Maschine?", "pt": "E se for lavada na máquina?"},
+    {"en": "Then it **can be worn** by a small dog.", "ru": "Тогда её сможет носить маленькая собака.", "es": "Entonces la podrá llevar un perro pequeño.", "fr": "Alors elle pourra être portée par un petit chien.", "de": "Dann kann sie ein kleiner Hund tragen.", "pt": "Aí pode ser usada por um cachorro pequeno."}
+  ],
+  "by-the-time": [
+    {"en": "**By the time** I got there, everyone **had left**.", "ru": "К тому времени, как я приехал, все ушли.", "es": "Cuando llegué, ya se había ido todo el mundo.", "fr": "Quand je suis arrivé, tout le monde était parti.", "de": "Als ich ankam, waren schon alle weg.", "pt": "Quando cheguei, todo mundo já tinha ido embora."},
+    {"en": "What time was that?", "ru": "Во сколько это было?", "es": "¿A qué hora fue eso?", "fr": "Il était quelle heure ?", "de": "Um wie viel Uhr war das?", "pt": "Que horas eram?"},
+    {"en": "Eight. **By the time** I find a taxi now, it**’ll be** morning.", "ru": "В восемь. Пока я теперь найду такси, настанет утро.", "es": "Las ocho. Para cuando encuentre un taxi, será de día.", "fr": "Huit heures. Le temps que je trouve un taxi, il fera jour.", "de": "Acht. Bis ich jetzt ein Taxi finde, ist es Morgen.", "pt": "Oito. Quando eu achar um táxi, já será de manhã."},
+    {"en": "Good. The party is tomorrow!", "ru": "Отлично. Вечеринка завтра!", "es": "Bien. ¡La fiesta es mañana!", "fr": "Parfait. La fête est demain !", "de": "Gut. Die Party ist morgen!", "pt": "Ótimo. A festa é amanhã!"}
+  ],
+  "modal-perfect-passive": [
+    {"en": "The painting is gone!", "ru": "Картина исчезла!", "es": "¡El cuadro ha desaparecido!", "fr": "Le tableau a disparu !", "de": "Das Gemälde ist weg!", "pt": "O quadro sumiu!"},
+    {"en": "It **must have been stolen** last night.", "ru": "Должно быть, её украли ночью.", "es": "Deben de haberlo robado anoche.", "fr": "Il a dû être volé cette nuit.", "de": "Es muss letzte Nacht gestohlen worden sein.", "pt": "Deve ter sido roubado ontem à noite."},
+    {"en": "The door **should have been locked**.", "ru": "Дверь должна была быть заперта.", "es": "La puerta debería haber estado cerrada con llave.", "fr": "La porte aurait dû être fermée à clé.", "de": "Die Tür hätte abgeschlossen sein müssen.", "pt": "A porta deveria ter sido trancada."},
+    {"en": "Wait. It **might have been taken** for cleaning. By me.", "ru": "Подождите. Возможно, её забрали почистить. Я забрал.", "es": "Espere. Puede que se lo llevaran a limpiar. Yo.", "fr": "Attendez. Il a peut-être été emporté pour un nettoyage. Par moi.", "de": "Moment. Vielleicht wurde es zur Reinigung gebracht. Von mir.", "pt": "Espere. Pode ter sido levado para limpeza. Por mim."}
+  ],
+  "perfect-passive-participle": [
+    {"en": "Why is the cat so angry?", "ru": "Почему кошка такая злая?", "es": "¿Por qué está tan enfadado el gato?", "fr": "Pourquoi le chat est si fâché ?", "de": "Warum ist die Katze so sauer?", "pt": "Por que o gato está tão bravo?"},
+    {"en": "**Having been washed** twice today, she trusts nobody.", "ru": "Её сегодня дважды мыли, и она никому не доверяет.", "es": "Después de que lo lavaran dos veces hoy, no se fía de nadie.", "fr": "Ayant été lavé deux fois aujourd’hui, il ne fait confiance à personne.", "de": "Nachdem sie heute zweimal gebadet wurde, traut sie niemandem.", "pt": "Tendo sido lavado duas vezes hoje, ele não confia em ninguém."},
+    {"en": "Why twice?", "ru": "А почему дважды?", "es": "¿Por qué dos veces?", "fr": "Pourquoi deux fois ?", "de": "Warum zweimal?", "pt": "Por que duas vezes?"},
+    {"en": "**Having been dried**, she went straight back to the mud.", "ru": "Её вытерли, и она сразу вернулась в грязь.", "es": "Una vez seco, volvió directo al barro.", "fr": "Une fois séché, il est retourné droit dans la boue.", "de": "Kaum abgetrocknet, ging sie sofort zurück in den Matsch.", "pt": "Depois de seco, voltou direto para a lama."}
+  ],
+  "absolute-clauses": [
+    {"en": "How did the wedding go?", "ru": "Как прошла свадьба?", "es": "¿Qué tal la boda?", "fr": "Comment s’est passé le mariage ?", "de": "Wie war die Hochzeit?", "pt": "Como foi o casamento?"},
+    {"en": "**The rain having stopped**, we moved to the garden.", "ru": "Когда дождь кончился, мы перешли в сад.", "es": "Al parar la lluvia, nos fuimos al jardín.", "fr": "La pluie ayant cessé, on est passés au jardin.", "de": "Als der Regen aufgehört hatte, gingen wir in den Garten.", "pt": "Tendo parado a chuva, fomos para o jardim."},
+    {"en": "Lovely! And the speech?", "ru": "Прекрасно! А речь?", "es": "¡Qué bonito! ¿Y el discurso?", "fr": "Charmant ! Et le discours ?", "de": "Schön! Und die Rede?", "pt": "Que lindo! E o discurso?"},
+    {"en": "Dad spoke for an hour, **his eyes full of tears**. And ours too, **dinner being cold**.", "ru": "Папа говорил целый час со слезами на глазах. И мы со слезами: ужин остыл.", "es": "Papá habló una hora, con los ojos llenos de lágrimas. Y los nuestros también: la cena estaba fría.", "fr": "Papa a parlé une heure, les yeux pleins de larmes. Les nôtres aussi, le dîner étant froid.", "de": "Papa sprach eine Stunde, Tränen in den Augen. Wir auch, denn das Essen war kalt.", "pt": "Papai falou por uma hora, os olhos cheios de lágrimas. Os nossos também, com o jantar frio."}
+  ],
+  "negative-adverb-inversion": [
+    {"en": "**Never have I seen** such a mess!", "ru": "Никогда ещё я не видела такого беспорядка!", "es": "¡Nunca he visto semejante desorden!", "fr": "Jamais je n’ai vu un tel désordre !", "de": "Noch nie habe ich so ein Chaos gesehen!", "pt": "Nunca vi tamanha bagunça!"},
+    {"en": "**Rarely do I have** time to tidy up.", "ru": "У меня редко бывает время прибраться.", "es": "Rara vez tengo tiempo de ordenar.", "fr": "J’ai rarement le temps de ranger.", "de": "Ich habe selten Zeit aufzuräumen.", "pt": "Raramente tenho tempo de arrumar."},
+    {"en": "**Under no circumstances should you** invite your mother.", "ru": "Ни в коем случае не приглашай маму.", "es": "Bajo ningún concepto invites a tu madre.", "fr": "N’invite ta mère sous aucun prétexte.", "de": "Auf keinen Fall solltest du deine Mutter einladen.", "pt": "Em hipótese alguma convide sua mãe."},
+    {"en": "Too late. **Not only is she** coming, she’s parking now.", "ru": "Поздно. Она не только приедет, она уже паркуется.", "es": "Demasiado tarde. No solo viene, sino que está aparcando.", "fr": "Trop tard. Non seulement elle vient, mais elle se gare.", "de": "Zu spät. Sie kommt nicht nur, sie parkt gerade ein.", "pt": "Tarde demais. Ela não só vem, como já está estacionando."}
+  ],
+  "hardly-no-sooner": [
+    {"en": "How was the beach?", "ru": "Как пляж?", "es": "¿Qué tal la playa?", "fr": "C’était bien, la plage ?", "de": "Wie war der Strand?", "pt": "Como foi a praia?"},
+    {"en": "**Hardly had we sat** down **when** it started to rain.", "ru": "Едва мы сели, как пошёл дождь.", "es": "Apenas nos habíamos sentado cuando empezó a llover.", "fr": "À peine étions-nous assis qu’il s’est mis à pleuvoir.", "de": "Kaum hatten wir uns gesetzt, fing es an zu regnen.", "pt": "Mal tínhamos sentado quando começou a chover."},
+    {"en": "So you came home?", "ru": "И вы поехали домой?", "es": "¿Y os volvisteis a casa?", "fr": "Alors vous êtes rentrés ?", "de": "Also seid ihr heimgefahren?", "pt": "Então vocês voltaram para casa?"},
+    {"en": "Yes, and **no sooner had we closed** the door **than** the sun came out.", "ru": "Да, и не успели мы закрыть дверь, как вышло солнце.", "es": "Sí, y en cuanto cerramos la puerta, salió el sol.", "fr": "Oui, et à peine avions-nous fermé la porte que le soleil est sorti.", "de": "Ja, und kaum hatten wir die Tür zu, kam die Sonne raus.", "pt": "Sim, e mal fechamos a porta, o sol apareceu."}
+  ],
+  "only-not-until-inversion": [
+    {"en": "When did you notice the mistake?", "ru": "Когда ты заметил ошибку?", "es": "¿Cuándo viste el error?", "fr": "Quand as-tu remarqué l’erreur ?", "de": "Wann hast du den Fehler bemerkt?", "pt": "Quando você percebeu o erro?"},
+    {"en": "**Only when** I got to the airport **did I look** at the ticket.", "ru": "Только в аэропорту я посмотрел на билет.", "es": "Solo al llegar al aeropuerto miré el billete.", "fr": "Ce n’est qu’à l’aéroport que j’ai regardé le billet.", "de": "Erst am Flughafen habe ich auf das Ticket geschaut.", "pt": "Só quando cheguei ao aeroporto olhei a passagem."},
+    {"en": "And it was the wrong day?", "ru": "И день был не тот?", "es": "¿Y era otro día?", "fr": "Et c’était le mauvais jour ?", "de": "Und es war der falsche Tag?", "pt": "E era o dia errado?"},
+    {"en": "**Not until** they laughed **did I understand**. It was the wrong year.", "ru": "Понял, только когда они засмеялись. Был не тот год.", "es": "No lo entendí hasta que se rieron. Era otro año.", "fr": "Je n’ai compris que quand ils ont ri. C’était la mauvaise année.", "de": "Erst als sie lachten, verstand ich. Es war das falsche Jahr.", "pt": "Só quando riram é que entendi. Era o ano errado."}
+  ],
+  "locative-inversion": [
+    {"en": "Where’s the bus?", "ru": "Где автобус?", "es": "¿Dónde está el autobús?", "fr": "Où est le bus ?", "de": "Wo ist der Bus?", "pt": "Cadê o ônibus?"},
+    {"en": "**Here it comes**!", "ru": "Вот он едет!", "es": "¡Aquí viene!", "fr": "Le voilà !", "de": "Da kommt er!", "pt": "Lá vem ele!"},
+    {"en": "That’s not ours. **Here comes** the wrong one again.", "ru": "Это не наш. Опять едет не тот.", "es": "Ese no es el nuestro. Otra vez viene el que no es.", "fr": "Ce n’est pas le nôtre. Voilà encore le mauvais.", "de": "Das ist nicht unserer. Da kommt wieder der falsche.", "pt": "Esse não é o nosso. Lá vem o errado de novo."},
+    {"en": "Look, **on the bus sits** our driver. **There goes** our trip!", "ru": "Смотри, в автобусе сидит наш водитель. Прощай, поездка!", "es": "Mira, en ese autobús va sentado nuestro conductor. ¡Adiós al viaje!", "fr": "Regarde, dans le bus est assis notre chauffeur. Adieu notre voyage !", "de": "Schau, in dem Bus sitzt unser Fahrer. Da geht er hin, unser Ausflug!", "pt": "Olhe, no ônibus está sentado nosso motorista. Lá se vai nosso passeio!"}
+  ],
+  "conditional-inversion": [
+    {"en": "**Should you need** anything, call me.", "ru": "Если что-нибудь понадобится, звоните.", "es": "Si necesita algo, llámeme.", "fr": "Si vous avez besoin de quoi que ce soit, appelez-moi.", "de": "Sollten Sie etwas brauchen, rufen Sie mich an.", "pt": "Se precisar de alguma coisa, me ligue."},
+    {"en": "**Had I known** the lift was broken, I’d have taken a lower room.", "ru": "Если бы я знал, что лифт сломан, я взял бы номер пониже.", "es": "De haber sabido que el ascensor no iba, habría cogido una habitación más baja.", "fr": "Si j’avais su que l’ascenseur était en panne, j’aurais pris une chambre plus bas.", "de": "Hätte ich gewusst, dass der Aufzug kaputt ist, hätte ich ein Zimmer weiter unten genommen.", "pt": "Se eu soubesse que o elevador estava quebrado, teria pegado um quarto mais baixo."},
+    {"en": "**Were we** less busy, sir, I’d move you today.", "ru": "Будь у нас посвободнее, сэр, я бы переселила вас сегодня.", "es": "Si tuviéramos menos gente, señor, lo cambiaría hoy.", "fr": "Si nous étions moins complets, monsieur, je vous changerais aujourd’hui.", "de": "Wären wir weniger voll, mein Herr, würde ich Sie heute umquartieren.", "pt": "Se estivéssemos menos cheios, senhor, eu o mudaria hoje."},
+    {"en": "Then send up breakfast. And lunch. And dinner.", "ru": "Тогда пришлите завтрак. И обед. И ужин.", "es": "Entonces súbame el desayuno. Y la comida. Y la cena.", "fr": "Alors montez-moi le petit-déjeuner. Et le déjeuner. Et le dîner.", "de": "Dann schicken Sie Frühstück hoch. Und Mittag. Und Abendessen.", "pt": "Então mande subir o café. E o almoço. E o jantar."}
+  ],
+  "if-only": [
+    {"en": "**If only** it **weren’t** raining!", "ru": "Если бы только не шёл дождь!", "es": "¡Ojalá no estuviera lloviendo!", "fr": "Si seulement il ne pleuvait pas !", "de": "Wenn es nur nicht regnen würde!", "pt": "Quem dera não estivesse chovendo!"},
+    {"en": "**If only** you **had brought** the umbrella!", "ru": "Если бы только ты взял зонт!", "es": "¡Ojalá hubieras traído el paraguas!", "fr": "Si seulement tu avais pris le parapluie !", "de": "Hättest du nur den Schirm mitgenommen!", "pt": "Se pelo menos você tivesse trazido o guarda-chuva!"},
+    {"en": "I did bring it.", "ru": "Я его взял.", "es": "Sí que lo traje.", "fr": "Mais je l’ai pris.", "de": "Hab ich doch.", "pt": "Eu trouxe."},
+    {"en": "**If only** you **would tell** me these things!", "ru": "Если бы ты ещё говорил мне об этом!", "es": "¡Ojalá me dijeras estas cosas!", "fr": "Si seulement tu me disais ces choses-là !", "de": "Wenn du mir so etwas nur mal sagen würdest!", "pt": "Se pelo menos você me contasse essas coisas!"}
+  ],
+  "if-it-werent-for": [
+    {"en": "**If it weren’t for** coffee, I’d still be asleep.", "ru": "Если бы не кофе, я бы до сих пор спала.", "es": "Si no fuera por el café, seguiría dormida.", "fr": "Sans le café, je dormirais encore.", "de": "Ohne Kaffee würde ich noch schlafen.", "pt": "Se não fosse o café, eu ainda estaria dormindo."},
+    {"en": "**If it hadn’t been for** me, there would be no coffee.", "ru": "Если бы не я, не было бы и кофе.", "es": "Si no hubiera sido por mí, no habría café.", "fr": "Sans moi, il n’y aurait pas eu de café.", "de": "Ohne mich gäbe es keinen Kaffee.", "pt": "Se não fosse por mim, não haveria café."},
+    {"en": "True. **But for** you, this kitchen would be quiet too.", "ru": "Верно. Если бы не ты, на кухне ещё и тихо было бы.", "es": "Cierto. De no ser por ti, esta cocina también estaría en silencio.", "fr": "C’est vrai. Sans toi, cette cuisine serait aussi silencieuse.", "de": "Stimmt. Ohne dich wäre diese Küche auch ruhig.", "pt": "Verdade. Não fosse você, esta cozinha também estaria em silêncio."},
+    {"en": "You’re welcome!", "ru": "Не за что!", "es": "¡De nada!", "fr": "De rien !", "de": "Gern geschehen!", "pt": "De nada!"}
+  ],
+  "it-clefts": [
+    {"en": "Did Tom break the window?", "ru": "Это Том разбил окно?", "es": "¿Rompió Tom la ventana?", "fr": "C’est Tom qui a cassé la vitre ?", "de": "Hat Tom das Fenster zerbrochen?", "pt": "Foi o Tom que quebrou a janela?"},
+    {"en": "No, **it was Max who** broke it.", "ru": "Нет, его разбил Макс.", "es": "No, fue Max quien la rompió.", "fr": "Non, c’est Max qui l’a cassée.", "de": "Nein, es war Max, der es zerbrochen hat.", "pt": "Não, foi o Max que quebrou."},
+    {"en": "Yesterday?", "ru": "Вчера?", "es": "¿Ayer?", "fr": "Hier ?", "de": "Gestern?", "pt": "Ontem?"},
+    {"en": "**It was on Monday that** he did it. **It’s only now that** you’ve noticed.", "ru": "Он сделал это ещё в понедельник. Просто вы заметили только сейчас.", "es": "Fue el lunes cuando lo hizo. Solo ahora se ha dado cuenta.", "fr": "C’est lundi qu’il l’a fait. C’est seulement maintenant que vous le remarquez.", "de": "Es war am Montag. Sie haben es nur jetzt erst bemerkt.", "pt": "Foi na segunda que ele fez isso. Só agora o senhor percebeu."}
+  ],
+  "what-clefts": [
+    {"en": "**What I need** is a holiday.", "ru": "Что мне нужно, так это отпуск.", "es": "Lo que necesito son unas vacaciones.", "fr": "Ce qu’il me faut, ce sont des vacances.", "de": "Was ich brauche, ist Urlaub.", "pt": "O que eu preciso é de férias."},
+    {"en": "You had one last week!", "ru": "Ты же была в отпуске на прошлой неделе!", "es": "¡Tuviste vacaciones la semana pasada!", "fr": "Tu en as eu la semaine dernière !", "de": "Du hattest doch letzte Woche Urlaub!", "pt": "Você teve férias na semana passada!"},
+    {"en": "**What happened was that** my children came too.", "ru": "Дело в том, что дети поехали с нами.", "es": "Lo que pasó es que también vinieron mis hijos.", "fr": "Ce qui s’est passé, c’est que mes enfants sont venus aussi.", "de": "Es war nämlich so, dass meine Kinder mitkamen.", "pt": "O que aconteceu foi que meus filhos também foram."},
+    {"en": "Ah. **All you need** is a door with a lock.", "ru": "А. Тогда тебе нужна просто дверь с замком.", "es": "Ah. Entonces lo único que necesitas es una puerta con cerrojo.", "fr": "Ah. Tout ce qu’il te faut, c’est une porte qui ferme à clé.", "de": "Ah. Dann brauchst du nur eine Tür mit Schloss.", "pt": "Ah. Tudo o que você precisa é de uma porta com tranca."}
+  ],
+  "ellipsis-auxiliaries": [
+    {"en": "Have you fed the cat?", "ru": "Ты покормил кота?", "es": "¿Le has dado de comer al gato?", "fr": "Tu as nourri le chat ?", "de": "Hast du die Katze gefüttert?", "pt": "Você deu comida ao gato?"},
+    {"en": "I thought you **had**.", "ru": "Я думал, ты покормила.", "es": "Creía que se la habías dado tú.", "fr": "Je croyais que tu l’avais fait.", "de": "Ich dachte, du hättest es getan.", "pt": "Achei que você tivesse dado."},
+    {"en": "No, I **haven’t**. I asked you **to**!", "ru": "Нет, не кормила. Я тебя просила!", "es": "No, yo no. ¡Te lo pedí a ti!", "fr": "Non, pas moi. Je te l’avais demandé !", "de": "Nein, habe ich nicht. Ich hatte dich gebeten!", "pt": "Não dei. Pedi para você!"},
+    {"en": "He says you **did**. Look at his face. Twice, I **think so**.", "ru": "Кот говорит, что кормила. Посмотри на его морду. Кажется, даже дважды.", "es": "Él dice que sí. Mira qué cara. Dos veces, creo.", "fr": "Lui dit que si. Regarde sa tête. Deux fois, je crois.", "de": "Sie sagt, doch. Sieh dir ihr Gesicht an. Sogar zweimal, glaube ich.", "pt": "Ele diz que sim. Olhe a cara dele. Duas vezes, eu acho."}
+  ],
+  "emphatic-do": [
+    {"en": "You never listen to me.", "ru": "Ты никогда меня не слушаешь.", "es": "Nunca me escuchas.", "fr": "Tu ne m’écoutes jamais.", "de": "Du hörst mir nie zu.", "pt": "Você nunca me escuta."},
+    {"en": "I **do listen**!", "ru": "Я слушаю!", "es": "¡Sí que te escucho!", "fr": "Mais si, je t’écoute !", "de": "Doch, ich höre zu!", "pt": "Eu escuto, sim!"},
+    {"en": "So what did I say?", "ru": "И что я сказала?", "es": "¿Y qué he dicho?", "fr": "Alors, qu’est-ce que j’ai dit ?", "de": "Und was habe ich gesagt?", "pt": "Então o que eu disse?"},
+    {"en": "I **did hear** it, I just don’t remember. **Do tell** me again!", "ru": "Я правда слышал, просто не помню. Ну расскажи ещё раз!", "es": "De verdad lo oí, pero no me acuerdo. ¡Anda, dímelo otra vez!", "fr": "Je l’ai bien entendu, mais j’ai oublié. Allez, redis-le-moi !", "de": "Ich habe es wirklich gehört, weiß es nur nicht mehr. Sag es doch noch mal!", "pt": "Eu ouvi, sim, só não lembro. Vai, conte de novo!"}
+  ],
+  "mandative-subjunctive": [
+    {"en": "The doctor **recommended that** he **rest** for a week.", "ru": "Врач посоветовал ему неделю отдыхать.", "es": "El médico recomendó que descansara una semana.", "fr": "Le médecin a recommandé qu’il se repose une semaine.", "de": "Der Arzt empfahl, dass er sich eine Woche ausruht.", "pt": "O médico recomendou que ele descansasse uma semana."},
+    {"en": "And is he resting?", "ru": "И он отдыхает?", "es": "¿Y está descansando?", "fr": "Et il se repose ?", "de": "Und ruht er sich aus?", "pt": "E ele está descansando?"},
+    {"en": "He **insisted that** I **bring** him his laptop.", "ru": "Он настоял, чтобы я принесла ему ноутбук.", "es": "Insistió en que le llevara el portátil.", "fr": "Il a insisté pour que je lui apporte son ordinateur.", "de": "Er bestand darauf, dass ich ihm den Laptop bringe.", "pt": "Ele insistiu que eu levasse o notebook."},
+    {"en": "**It’s essential that** you **hide** the charger.", "ru": "Крайне важно спрятать зарядку.", "es": "Es esencial que escondas el cargador.", "fr": "Il est essentiel que tu caches le chargeur.", "de": "Du musst unbedingt das Ladegerät verstecken.", "pt": "É essencial que você esconda o carregador."}
+  ],
+  "be-to": [
+    {"en": "The president **is to visit** our town on Friday.", "ru": "В пятницу наш город посетит президент.", "es": "El presidente visitará nuestra ciudad el viernes.", "fr": "Le président doit visiter notre ville vendredi.", "de": "Der Präsident soll am Freitag unsere Stadt besuchen.", "pt": "O presidente vai visitar nossa cidade na sexta."},
+    {"en": "And what **are** we **to do**?", "ru": "А нам что делать?", "es": "¿Y qué tenemos que hacer nosotros?", "fr": "Et que devons-nous faire ?", "de": "Und was sollen wir tun?", "pt": "E o que nós devemos fazer?"},
+    {"en": "All children **are to be** at the school by nine.", "ru": "Все дети должны быть в школе к девяти.", "es": "Todos los niños deben estar en el colegio a las nueve.", "fr": "Tous les enfants doivent être à l’école à neuf heures.", "de": "Alle Kinder sollen um neun in der Schule sein.", "pt": "Todas as crianças devem estar na escola às nove."},
+    {"en": "If this day **is to go** well, hide the goats.", "ru": "Если мы хотим, чтобы всё прошло хорошо, спрячьте коз.", "es": "Si queremos que el día salga bien, esconded las cabras.", "fr": "Si l’on veut que la journée se passe bien, cachez les chèvres.", "de": "Wenn der Tag gut laufen soll, versteckt die Ziegen.", "pt": "Se quisermos que o dia corra bem, escondam as cabras."}
+  ],
+  "perfect-infinitives": [
+    {"en": "You seem **to have lost** weight.", "ru": "Вы, кажется, похудели.", "es": "Parece que ha adelgazado.", "fr": "On dirait que vous avez maigri.", "de": "Sie scheinen abgenommen zu haben.", "pt": "O senhor parece ter emagrecido."},
+    {"en": "I’m glad **to have met** somebody who noticed!", "ru": "Рад, что хоть кто-то заметил!", "es": "¡Me alegro de haber encontrado a alguien que lo note!", "fr": "Je suis ravi d’avoir rencontré quelqu’un qui le remarque !", "de": "Schön, jemanden getroffen zu haben, dem das auffällt!", "pt": "Fico feliz por ter encontrado alguém que notou!"},
+    {"en": "What’s your secret?", "ru": "В чём ваш секрет?", "es": "¿Cuál es su secreto?", "fr": "Quel est votre secret ?", "de": "Was ist Ihr Geheimnis?", "pt": "Qual é o seu segredo?"},
+    {"en": "My wife is said **to have hidden** the biscuits.", "ru": "Говорят, жена спрятала печенье.", "es": "Dicen que mi mujer ha escondido las galletas.", "fr": "Il paraît que ma femme a caché les biscuits.", "de": "Meine Frau soll die Kekse versteckt haben.", "pt": "Dizem que minha mulher escondeu os biscoitos."}
+  ],
+  "anticipatory-it-that": [
+    {"en": "**It’s strange that** nobody is here.", "ru": "Странно, что никого нет.", "es": "Es raro que no haya nadie.", "fr": "C’est bizarre qu’il n’y ait personne.", "de": "Seltsam, dass niemand da ist.", "pt": "É estranho que não haja ninguém."},
+    {"en": "**It seems that** we’re early.", "ru": "Похоже, мы рано.", "es": "Parece que llegamos pronto.", "fr": "On dirait qu’on est en avance.", "de": "Anscheinend sind wir zu früh.", "pt": "Parece que chegamos cedo."},
+    {"en": "**It’s a pity that** the café is closed.", "ru": "Жаль, что кафе закрыто.", "es": "Es una pena que la cafetería esté cerrada.", "fr": "C’est dommage que le café soit fermé.", "de": "Schade, dass das Café zu ist.", "pt": "É uma pena que o café esteja fechado."},
+    {"en": "**It turns out that** it’s Sunday.", "ru": "Оказывается, сегодня воскресенье.", "es": "Resulta que es domingo.", "fr": "Il se trouve qu’on est dimanche.", "de": "Wie sich herausstellt, ist Sonntag.", "pt": "Acontece que hoje é domingo."}
+  ],
+  "whatever-clauses": [
+    {"en": "**Whatever** you do, don’t press the red button.", "ru": "Что бы ты ни делал, не нажимай красную кнопку.", "es": "Hagas lo que hagas, no pulses el botón rojo.", "fr": "Quoi que tu fasses, n’appuie pas sur le bouton rouge.", "de": "Was du auch tust, drück nicht den roten Knopf.", "pt": "Faça o que fizer, não aperte o botão vermelho."},
+    {"en": "**Whoever** made it red wanted it pressed!", "ru": "Кто бы ни сделал её красной, он хотел, чтобы её нажали!", "es": "¡Quien lo hizo rojo quería que lo pulsaran!", "fr": "Celui qui l’a fait rouge voulait qu’on appuie dessus !", "de": "Wer ihn rot gemacht hat, wollte, dass man ihn drückt!", "pt": "Quem fez ele vermelho queria que apertassem!"},
+    {"en": "**However** much you want to, don’t.", "ru": "Как бы тебе ни хотелось, не надо.", "es": "Por mucho que quieras, no lo hagas.", "fr": "Même si tu en meurs d’envie, ne le fais pas.", "de": "So gern du auch willst, lass es.", "pt": "Por mais que você queira, não aperte."},
+    {"en": "**Wherever** that noise is coming from, it wasn’t me.", "ru": "Откуда бы ни шёл этот звук, это не я.", "es": "Venga de donde venga ese ruido, no he sido yo.", "fr": "D’où que vienne ce bruit, ce n’était pas moi.", "de": "Woher dieses Geräusch auch kommt, ich war es nicht.", "pt": "Venha de onde vier esse barulho, não fui eu."}
+  ],
+  "concessive-as-though": [
+    {"en": "**Tired as** I was, I finished the book.", "ru": "Как я ни устала, книгу я дочитала.", "es": "Cansada como estaba, terminé el libro.", "fr": "Aussi fatiguée que j’étais, j’ai fini le livre.", "de": "So müde ich auch war, ich habe das Buch beendet.", "pt": "Cansada como estava, terminei o livro."},
+    {"en": "Was it good?", "ru": "Хорошая книга?", "es": "¿Era bueno?", "fr": "Il était bien ?", "de": "War es gut?", "pt": "Era bom?"},
+    {"en": "**Strange though** it sounds, I don’t remember the end.", "ru": "Как ни странно, конца я не помню.", "es": "Por raro que suene, no recuerdo el final.", "fr": "Aussi étrange que cela paraisse, je ne me souviens pas de la fin.", "de": "So seltsam es klingt, ich weiß das Ende nicht mehr.", "pt": "Por estranho que pareça, não lembro do final."},
+    {"en": "**Much as** I love you, you fell asleep on page two.", "ru": "При всей моей любви, ты уснула на второй странице.", "es": "Por mucho que te quiera, te dormiste en la página dos.", "fr": "J’ai beau t’aimer, tu t’es endormie à la page deux.", "de": "So sehr ich dich liebe, du bist auf Seite zwei eingeschlafen.", "pt": "Por mais que eu ame você, você dormiu na página dois."}
+  ],
+  "degree-adjective-before-article": [
+    {"en": "Was it **as bad a film as** they say?", "ru": "Фильм и правда такой плохой, как говорят?", "es": "¿Es tan mala la película como dicen?", "fr": "C’est un aussi mauvais film qu’on le dit ?", "de": "Ist der Film so schlecht, wie man sagt?", "pt": "O filme é tão ruim quanto dizem?"},
+    {"en": "No, it’s **too good a story** to miss.", "ru": "Нет, история слишком хороша, чтобы её пропустить.", "es": "No, es una historia demasiado buena para perdérsela.", "fr": "Non, c’est une trop bonne histoire pour la rater.", "de": "Nein, die Geschichte ist zu gut, um sie zu verpassen.", "pt": "Não, é uma história boa demais para perder."},
+    {"en": "And the actors?", "ru": "А актёры?", "es": "¿Y los actores?", "fr": "Et les acteurs ?", "de": "Und die Schauspieler?", "pt": "E os atores?"},
+    {"en": "I’ve never seen **so young an actor** play **so old a man**.", "ru": "Никогда не видел, чтобы такой молодой актёр играл такого старика.", "es": "Nunca había visto a un actor tan joven hacer de un hombre tan viejo.", "fr": "Je n’avais jamais vu un acteur si jeune jouer un homme si vieux.", "de": "Ich habe noch nie einen so jungen Schauspieler einen so alten Mann spielen sehen.", "pt": "Nunca vi um ator tão jovem fazer um homem tão velho."}
+  ],
+  "may-might-well": [
+    {"en": "Do you think Ann will be late?", "ru": "Думаешь, Энн опоздает?", "es": "¿Crees que Ann llegará tarde?", "fr": "Tu crois qu’Ann sera en retard ?", "de": "Glaubst du, Ann kommt zu spät?", "pt": "Você acha que a Ann vai se atrasar?"},
+    {"en": "She **may well be**. She usually is.", "ru": "Вполне возможно. Обычно так и бывает.", "es": "Es muy probable. Suele pasar.", "fr": "C’est bien possible. D’habitude, oui.", "de": "Gut möglich. Meistens ist es so.", "pt": "É bem provável. Normalmente se atrasa."},
+    {"en": "Then we **might as well order**.", "ru": "Тогда можно уже и заказывать.", "es": "Entonces ya podemos pedir.", "fr": "Alors autant commander.", "de": "Dann können wir auch gleich bestellen.", "pt": "Então podemos pedir logo."},
+    {"en": "And we **may as well eat** her cake too.", "ru": "И её пирожное заодно съесть.", "es": "Y ya puestos, comernos también su pastel.", "fr": "Et autant manger son gâteau aussi.", "de": "Und ihren Kuchen können wir dann auch gleich essen.", "pt": "E aproveitar para comer o bolo dela também."}
+  ]
+}

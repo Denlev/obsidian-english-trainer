@@ -13,7 +13,8 @@ Learn English in Obsidian with vocabulary quizzes, grammar exercises, reading co
 ## What you can do
 
 - **Learn new words.** Filter by CEFR level (A1–C1+) and quiz yourself on 5,000 common words grouped by frequency, phrasal verbs, or themed vocabulary.
-- **Practise grammar.** Read short explanations, see prepositions as drawings and tenses as time lines, and get feedback on exercises such as filling gaps, putting words in order, and correcting mistakes.
+- **Practise grammar.** Read short explanations, see rules as drawings and time lines, listen to the examples, and follow a mini dialogue in every topic. Exercises include filling gaps, putting words in order, and correcting mistakes; sentences you got wrong come back first.
+- **Tell similar rules apart.** **Don’t mix up** cards compare rules such as *will* and *be going to*, and **Similar topics** mixes questions about them without saying which rule you need.
 - **Review with spaced repetition.** FSRS schedules word and grammar reviews. Word practice includes recall, typing, and dictation.
 - **Work through free courses.** Find everyday phrases, short stories, classics, and VOA Learning English articles in **Materials**. Read, listen, and do exercises, including dictation in the phrases course.
 - **Build a daily routine.** Start with reviews, find new words, and practise grammar when it’s scheduled. Take a vocabulary-size test on Home and see your past activity in History.

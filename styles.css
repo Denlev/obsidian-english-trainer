@@ -4377,3 +4377,52 @@ button.ew-term:focus-visible {
 .ew-contrast-card p {
   margin: 4px 0 0;
 }
+
+/* Grammar: mini dialogue (two people, left and right) and audio for the article's examples. */
+.ew-dialogue-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ew-root ol.ew-dialogue {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ew-root .ew-dialogue li {
+  align-self: flex-start;
+  max-width: 88%;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--ew-border);
+  border-radius: 14px 14px 14px 4px;
+  background: var(--background-primary);
+  line-height: 1.4;
+}
+.ew-root .ew-dialogue li:nth-child(even) {
+  align-self: flex-end;
+  border-radius: 14px 14px 4px 14px;
+  background: color-mix(in srgb, var(--ew-accent) 10%, transparent);
+}
+.ew-dialogue-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.ew-dialogue-en strong {
+  color: var(--ew-accent);
+}
+.ew-root .ew-article li .ew-speak {
+  display: inline-flex;
+  width: 26px;
+  height: 26px;
+  min-height: 0;
+  margin: -4px 0;
+  padding: 0;
+  vertical-align: middle;
+}

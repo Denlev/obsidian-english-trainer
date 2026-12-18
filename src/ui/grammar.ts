@@ -14,11 +14,12 @@ import {
 import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { withoutAccents } from "../search.ts";
 import { dueLabel } from "../srs.ts";
-import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, progressBar, View } from "./dom.ts";
+import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, progressBar, View, speakButton } from "./dom.ts";
 import { ExerciseCard, exerciseLabel } from "./exercise.ts";
 import { addHints } from "./hints.ts";
 import { grammarKeyPoints } from "./grammar-key-points.ts";
 import { contrastsOf, type Contrast } from "../contrasts.ts";
+import { DIALOGUES, exampleSpeech, plainEnglish } from "../dialogues.ts";
 import { pictureGrid } from "./picture.ts";
 
 interface PracticeItem {
@@ -258,6 +259,7 @@ export class GrammarView extends View {
         pictureGrid(topic.pictures),
       ]) : null,
       topic.article ? article : h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarArticleUnavailable") }),
+      this.dialogueCard(topic),
       topic.keyPoints.length ? h("section", { cls: "ew-card ew-gr-key" }, [
         h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") })]),
         grammarKeyPoints(topic, language),
@@ -284,6 +286,40 @@ export class GrammarView extends View {
     }
     this.articleCleanup = cleanup;
     addHints(article, language);
+    this.addExampleAudio(article);
+  }
+
+  /** A button to hear the English sentence after every example in the article. */
+  private addExampleAudio(article: HTMLElement): void {
+    for (const item of article.querySelectorAll("li")) {
+      const english = item.querySelector("ul, ol") ? null : exampleSpeech(item.textContent ?? "");
+      const listen = english ? speakButton(this.ctx, english) : null;
+      if (listen) (item.querySelector("p") ?? item).append(" ", listen);
+    }
+  }
+
+  /** A short conversation that uses the rule, with its translation. */
+  private dialogueCard(topic: GrammarTopic): HTMLElement | null {
+    const { i18n } = this.ctx;
+    const lines = DIALOGUES[topic.id];
+    if (!lines) return null;
+    const { language } = i18n;
+    return h("section", { cls: "ew-card ew-gr-dialogue" }, [
+      h("div", { cls: "ew-dialogue-head" }, [
+        h("h3", { cls: "ew-card-title" }, [icon("messages-square"), h("span", { text: i18n.t("miniDialogue") })]),
+        this.ctx.data.settings.tts
+          ? button(i18n.t("listenDialogue"), () => this.ctx.speak(lines.map(({ en }) => plainEnglish(en)).join(" ")), { cls: "ew-btn-ghost", icon: "volume-2" })
+          : null,
+      ]),
+      h("ol", { cls: "ew-dialogue" }, lines.map((line) => {
+        const english = inline(line.en, "ew-dialogue-en");
+        english.lang = "en";
+        return h("li", {}, [
+          h("div", { cls: "ew-dialogue-line" }, [english, speakButton(this.ctx, plainEnglish(line.en))]),
+          h("div", { cls: "ew-muted ew-small", text: line[language] }),
+        ]);
+      })),
+    ]);
   }
 
   /** "Don't mix up": the rules side by side, with links to their topics. */

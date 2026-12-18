@@ -240,6 +240,8 @@ export const pt = {
   findMistake: "Encontre o erro",
   choosePicture: "Escolha a imagem",
   grammarPictures: "Em imagens",
+  miniDialogue: "Minidiálogo",
+  listenDialogue: "Ouvir",
   dontMixUp: "Não confunda",
   similarTopics: "Temas parecidos",
   similarTopicsDescription: "Perguntas misturadas sobre regras parecidas, sem dica de qual usar.",

@@ -240,6 +240,8 @@ export const ru = {
   findMistake: "Найдите ошибку",
   choosePicture: "Выберите картинку",
   grammarPictures: "В картинках",
+  miniDialogue: "Мини-диалог",
+  listenDialogue: "Послушать",
   dontMixUp: "Не путайте",
   similarTopics: "Похожие темы",
   similarTopicsDescription: "Вопросы по похожим правилам вперемешку, без подсказки, какое из них нужно.",
