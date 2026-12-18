@@ -6,6 +6,7 @@ import type { Pack, StudyRow, WordEntry } from "../types.ts";
 import type { I18n } from "./index.ts";
 import type { Language } from "./language.ts";
 import { applyCourseFields, courseOverlayKey, isBundledCourse, isCourseOverlay, needsLearnerLanguage } from "./course-overlay.ts";
+import { withPictureExercises } from "../grammar-pictures.ts";
 import { isGrammarOverlay } from "./grammar-overlay.ts";
 import { isWordOverlay } from "./word-overlay.ts";
 
@@ -161,34 +162,38 @@ function englishExercise(exercise: Exercise): Exercise {
 }
 
 export function learnerGrammar(topics: GrammarTopic[], language: Language, overlays?: unknown): GrammarTopic[] {
-  if (language === "ru") return topics;
-  return topics.map((topic) => {
-    const overlay = overlays && typeof overlays === "object" && Object.hasOwn(overlays, topic.id)
-      ? (overlays as Record<string, unknown>)[topic.id] : null;
-    if (isGrammarOverlay(overlay, topic, language)) {
-      const { title, summary, article, keyPoints } = overlay;
-      return {
-        ...topic,
-        title,
-        summary,
-        article,
-        keyPoints,
-        exercises: topic.exercises.map((exercise, i) => {
-          const { explain, translation, hint } = overlay.exercises[i];
-          const localized = { ...exercise, explain, ru: translation };
-          return localized.type === "input" && hint !== undefined ? { ...localized, hint } : localized;
-        }),
-      };
-    }
+  if (language === "ru") return topics.some((topic) => topic.pictures) ? topics.map(withPictureExercises) : topics;
+  return topics.map((topic) => withPictureExercises(learnerTopic(topic, language, overlays)));
+}
+
+function learnerTopic(topic: GrammarTopic, language: Language, overlays: unknown): GrammarTopic {
+  const overlay = overlays && typeof overlays === "object" && Object.hasOwn(overlays, topic.id)
+    ? (overlays as Record<string, unknown>)[topic.id] : null;
+  if (isGrammarOverlay(overlay, topic, language)) {
+    const { title, summary, article, keyPoints } = overlay;
     return {
       ...topic,
-      title: topic.titleEn,
-      summary: "",
-      article: "",
-      keyPoints: [],
-      exercises: topic.exercises.map(englishExercise),
+      title,
+      summary,
+      article,
+      keyPoints,
+      ...(topic.pictures ? { pictures: topic.pictures.map((p) => ({ ...p, ...overlay.pictures?.[p.word] })) } : {}),
+      exercises: topic.exercises.map((exercise, i) => {
+        const { explain, translation, hint } = overlay.exercises[i];
+        const localized = { ...exercise, explain, ru: translation };
+        return localized.type === "input" && hint !== undefined ? { ...localized, hint } : localized;
+      }),
     };
-  });
+  }
+  return {
+    ...topic,
+    title: topic.titleEn,
+    summary: "",
+    article: "",
+    keyPoints: [],
+    ...(topic.pictures ? { pictures: topic.pictures.map((p) => ({ ...p, text: "", explain: "" })) } : {}),
+    exercises: topic.exercises.map(englishExercise),
+  };
 }
 
 export async function readLearnerGrammar(topics: GrammarTopic[], language: Language, read: (path: string) => Promise<string>): Promise<GrammarTopic[]> {

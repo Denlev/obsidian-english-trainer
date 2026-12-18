@@ -1,3 +1,4 @@
+import type { GrammarPicture } from "./grammar-pictures.ts";
 import type { LabelKey } from "./i18n/index.ts";
 import { today, type PluginData } from "./data.ts";
 import { shuffle } from "./quiz.ts";
@@ -83,7 +84,18 @@ export interface FixEx {
   ru?: string;
 }
 
-export type Exercise = (ChoiceEx | InputEx | OrderEx | FixEx) & { unavailable?: boolean };
+/** A question about a drawing: choose the word for the picture, or the picture for the sentence. Options are picture words. */
+export interface PictureEx {
+  type: "picture";
+  mode: "word" | "image";
+  q: string;
+  options: string[];
+  answer: number;
+  explain: string;
+  ru?: string;
+}
+
+export type Exercise = (ChoiceEx | InputEx | OrderEx | FixEx | PictureEx) & { unavailable?: boolean };
 
 export interface GrammarTopic {
   id: string;
@@ -97,6 +109,8 @@ export interface GrammarTopic {
   /** Markdown, Russian with English examples. */
   article: string;
   keyPoints: string[];
+  /** Drawings shown above the article and used in picture questions. */
+  pictures?: GrammarPicture[];
   exercises: Exercise[];
 }
 
@@ -180,14 +194,24 @@ const PRACTICE_MIX: [Exercise["type"], number][] = [
   ["input", 2],
 ];
 
+/** Topics with drawings: the pictures take the place of some easier questions. */
+const PICTURE_MIX: [Exercise["type"], number][] = [
+  ["picture", 4],
+  ["choice", 1],
+  ["fix", 1],
+  ["order", 2],
+  ["input", 2],
+];
+
 /** Indexes of exercises for the practice after the article: easy types first, then production. */
 export function pickPractice(topic: GrammarTopic, n = PRACTICE_SIZE): number[] {
   const byType = (type: Exercise["type"]) => shuffle(topic.exercises.map((e, i) => [e, i] as const).filter(([e]) => e.type === type && !e.unavailable).map(([, i]) => i));
+  const mix = topic.exercises.some((e) => e.type === "picture") ? PICTURE_MIX : PRACTICE_MIX;
   const picked: number[] = [];
-  for (const [type, count] of PRACTICE_MIX) picked.push(...byType(type).slice(0, count));
+  for (const [type, count] of mix) picked.push(...byType(type).slice(0, count));
   const rest = shuffle(topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable && !picked.includes(i)));
   while (picked.length < n && rest.length) picked.push(rest.shift()!);
-  const rank = (i: number) => PRACTICE_MIX.findIndex(([t]) => t === topic.exercises[i].type);
+  const rank = (i: number) => mix.findIndex(([t]) => t === topic.exercises[i].type);
   return picked.slice(0, n).sort((a, b) => rank(a) - rank(b));
 }
 
@@ -196,8 +220,9 @@ export function pickReview(topic: GrammarTopic, recent: number[] = [], n = REVIE
   const all = topic.exercises.map((_, i) => i).filter((i) => !topic.exercises[i].unavailable);
   const fresh = all.filter((i) => !recent.includes(i));
   const pool = fresh.length >= n ? fresh : all;
-  const productive = shuffle(pool.filter((i) => topic.exercises[i].type !== "choice"));
-  const choice = shuffle(pool.filter((i) => topic.exercises[i].type === "choice"));
+  const recognition = (i: number) => topic.exercises[i].type === "choice" || topic.exercises[i].type === "picture";
+  const productive = shuffle(pool.filter((i) => !recognition(i)));
+  const choice = shuffle(pool.filter(recognition));
   const picked = [...productive.slice(0, n - 1), ...choice.slice(0, 1)];
   for (const i of [...productive.slice(n - 1), ...choice.slice(1)]) if (picked.length < n) picked.push(i);
   return shuffle(picked.slice(0, n));
@@ -233,7 +258,7 @@ export function dueTopics(topics: GrammarTopic[], progress: Record<string, Gramm
 
 /** Sentence of an exercise as plain text (for lists and the error-correction answer). */
 export function exerciseText(ex: Exercise): string {
-  if (ex.type === "choice") return ex.q.replace(GAP, ex.options[ex.answer]);
+  if (ex.type === "choice" || ex.type === "picture") return ex.q.replace(GAP, ex.options[ex.answer]);
   if (ex.type === "input") return ex.q.replace(GAP, ex.answers[0]);
   if (ex.type === "order") return ex.answer;
   return ex.correct;

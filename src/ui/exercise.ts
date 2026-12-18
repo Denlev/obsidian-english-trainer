@@ -2,13 +2,22 @@ import type { I18n, LabelKey } from "../i18n/index.ts";
 import { checkInput, checkOrder, exerciseText, finalPunct, fixTokens, GAP, isWrongToken, orderTokens, type Exercise } from "../grammar.ts";
 import { button, h, icon } from "./dom.ts";
 import { addHints } from "./hints.ts";
+import { drawing } from "./picture.ts";
 
-export const EXERCISE_LABEL: Record<Exercise["type"], LabelKey> = {
+const LABEL: Record<Exercise["type"], LabelKey> = {
   choice: "chooseAnswer",
   input: "fillGap",
   order: "buildSentence",
   fix: "findMistake",
+  picture: "chooseAnswer",
 };
+
+export function exerciseLabel(ex: Exercise): LabelKey {
+  return ex.type === "picture" && ex.mode === "image" ? "choosePicture" : LABEL[ex.type];
+}
+
+type OptionsEx = Extract<Exercise, { type: "choice" | "picture" }>;
+const hasOptions = (ex: Exercise): ex is OptionsEx => ex.type === "choice" || ex.type === "picture";
 
 /**
  * One grammar exercise with its answer area and feedback. The owner puts `el` on the page,
@@ -51,7 +60,7 @@ export class ExerciseCard {
   handleKey(e: KeyboardEvent): boolean {
     if (this.done || e.target instanceof HTMLInputElement) return false;
     const ex = this.ex;
-    if (ex.type === "choice" && /^[1-9]$/.test(e.key) && Number(e.key) <= ex.options.length) {
+    if (hasOptions(ex) && /^[1-9]$/.test(e.key) && Number(e.key) <= ex.options.length) {
       this.choose(Number(e.key) - 1);
       return true;
     }
@@ -77,7 +86,7 @@ export class ExerciseCard {
   }
 
   private choose(i: number): void {
-    if (this.done || this.ex.type !== "choice") return;
+    if (this.done || !hasOptions(this.ex)) return;
     this.chosen = i;
     this.finish(i === this.ex.answer);
   }
@@ -106,26 +115,35 @@ export class ExerciseCard {
     const parts: (HTMLElement | null)[] = [];
     // The translation helps with meaning; for choice and fix it would give the answer away, so it comes after.
     const ru = ex.ru && (ex.type === "input" || ex.type === "order") ? h("div", { cls: "ew-ex-ru", text: ex.ru }) : null;
-    if (ex.type === "choice" || ex.type === "input") parts.push(this.gapSentence(), ru);
+    if (ex.type === "picture" && ex.mode === "word") {
+      parts.push(h("div", { cls: "ew-ex-picture" }, [drawing(ex.options[ex.answer], this.i18n.t("picture"))]));
+    }
+    if (ex.type === "picture" && ex.mode === "image") parts.push(this.pictureSentence(ex));
+    else if (hasOptions(ex) || ex.type === "input") parts.push(this.gapSentence(), ru);
     if (ex.type === "order") parts.push(ru, this.orderArea());
     if (ex.type === "fix") parts.push(this.fixSentence());
-    if (ex.type === "choice") parts.push(this.options());
+    if (hasOptions(ex)) parts.push(this.options());
     if (ex.type === "input") parts.push(this.typeRow());
     if (this.done) parts.push(this.feedback());
     this.el.replaceChildren(...parts.filter((p): p is HTMLElement => !!p));
     if (this.ex.type !== "input" || this.done) this.onRender();
   }
 
+  private pictureSentence(ex: OptionsEx): HTMLElement {
+    const [before, after] = ex.q.split(GAP);
+    return h("div", { cls: "ew-ex-sentence", attr: { lang: "en" } }, [before, h("strong", { cls: "ew-ex-word", text: ex.options[ex.answer] }), after]);
+  }
+
   private gapSentence(): HTMLElement {
-    const ex = this.ex as Extract<Exercise, { type: "choice" | "input" }>;
+    const ex = this.ex as Extract<Exercise, { type: "choice" | "input" | "picture" }>;
     const [before, after] = ex.q.split(GAP);
     let gap: HTMLElement;
     if (!this.done) {
       gap = h("span", { cls: "ew-blank", text: ex.type === "input" && ex.hint ? ex.hint : "   " });
       if (ex.type === "input" && ex.hint) gap.classList.add("ew-blank-hint");
     } else {
-      const right = ex.type === "choice" ? ex.options[ex.answer] : ex.answers[0];
-      const given = ex.type === "choice" ? (this.chosen !== null ? ex.options[this.chosen] : "") : this.typed.trim();
+      const right = hasOptions(ex) ? ex.options[ex.answer] : ex.answers[0];
+      const given = hasOptions(ex) ? (this.chosen !== null ? ex.options[this.chosen] : "") : this.typed.trim();
       gap = this.result
         ? h("span", { cls: "ew-blank is-correct", text: given || right })
         : h("span", { cls: "ew-blank is-wrong" }, [given ? h("s", { text: given }) : null, h("span", { text: ` ${right}` })]);
@@ -134,16 +152,17 @@ export class ExerciseCard {
   }
 
   private options(): HTMLElement {
-    const ex = this.ex as Extract<Exercise, { type: "choice" }>;
+    const ex = this.ex as OptionsEx;
+    const images = ex.type === "picture" && ex.mode === "image";
     return h(
       "div",
-      { cls: "ew-options", attr: { role: "group", "aria-label": this.i18n.t("answerOptions") } },
+      { cls: `ew-options ${images ? "ew-pic-options" : ""}`.trim(), attr: { role: "group", "aria-label": this.i18n.t("answerOptions") } },
       ex.options.map((text, i) => {
         let state = "";
         if (this.done) state = i === ex.answer ? "is-correct" : i === this.chosen ? "is-wrong" : "is-dim";
         const b = h("button", { cls: `ew-option ${state}`, attr: { type: "button" } }, [
           h("span", { cls: "ew-option-key", text: String(i + 1) }),
-          h("span", { cls: "ew-option-text", text, attr: { lang: "en" } }),
+          images ? drawing(text, this.i18n.t("picture")) : h("span", { cls: "ew-option-text", text, attr: { lang: "en" } }),
           state === "is-correct" ? icon("check", "ew-icon ew-option-mark") : null,
           state === "is-wrong" ? icon("x", "ew-icon ew-option-mark") : null,
         ]);

@@ -3,12 +3,65 @@
   "lang": "de",
   "title": "Wohin und auf welchem Weg?",
   "summary": "Beschreibe Richtung und Weg: walk across the road, run into the house.",
-  "article": "### Wohin geht’s und auf welchem Weg?\n\nStell dir den Weg auf einer Karte vor. Jedes Wort zeichnet eine andere Bewegung.\n\n| Wort | Richtung | Beispiel |\n| --- | --- | --- |\n| **to** | → zum Ziel | walk **to** the station — zum Bahnhof gehen |\n| **into** | → hinein | jump **into** the car — ins Auto springen |\n| **out of** | ← hinaus | walk **out of** the room — aus dem Zimmer gehen |\n| **onto** | ↑ auf eine Fläche | jump **onto** the bed — aufs Bett springen |\n| **across** | ⟷ quer zur anderen Seite | run **across** the road — über die Straße rennen |\n| **along** | ⟶ entlang | walk **along** the river — am Fluss entlanggehen |\n| **through** | ⇢ hindurch | drive **through** the tunnel — durch den Tunnel fahren |\n| **past** | ↗ vorbei | go **past** the bank — an der Bank vorbeigehen |\n\n### To oder into?\n\n- run **to** the house — zum Haus laufen (das Haus ist das Ziel)\n- run **into** the house — ins Haus laufen (hinein)\n\n### Weg und Ziel lassen sich verbinden\n\nWeg + Ziel: We walked **along** the river **to** the bridge. — Wir gingen am Fluss entlang bis zur Brücke.\n\n### Beispiele\n\n- She ran **across the road**. — Sie rannte über die Straße.\n- The bus went **through the tunnel**. — Der Bus fuhr durch den Tunnel.\n- Go **past the pharmacy**. — Geh an der Apotheke vorbei.\n\n### So merkst du es dir\n\n- **Zeichne den Weg:** zum Ziel (to), hinein (into), hinüber (across), entlang (along), hindurch (through), vorbei (past).\n- **Out of — mit of** in Ausdrücken wie out of the room. Gerade im amerikanischen Englisch hörst du bei Türen und Fenstern auch out ohne of, etwa out the window.\n\n### Häufige Fehler\n\n- ❌ We walked **at the station** to catch a train. → ✅ We walked **to the station**. — Der Bahnhof ist das Ziel. Dafür nimmst du to.\n- ❌ She walked **out off the room**. → ✅ She walked **out of the room**. — Für „aus dem Zimmer hinaus“ schreibst du of mit einem f.\n- ❌ We walked **along of the river**. → ✅ We walked **along the river**. — Direkt vor the river steht along ohne of.",
+  "article": "### Wohin geht’s und auf welchem Weg?\n\nStell dir den Weg auf einer Karte vor. Jedes Wort zeichnet eine andere Bewegung.\n\n| Wort | Richtung | Beispiel |\n| --- | --- | --- |\n| **to** | → zum Ziel | walk **to** the station — zum Bahnhof gehen |\n| **into** | → hinein | jump **into** the car — ins Auto springen |\n| **out of** | ← hinaus | walk **out of** the room — aus dem Zimmer gehen |\n| **onto** | ↑ auf eine Fläche | jump **onto** the bed — aufs Bett springen |\n| **across** | ⟷ quer zur anderen Seite | run **across** the road — über die Straße rennen |\n| **along** | ⟶ entlang | walk **along** the river — am Fluss entlanggehen |\n| **through** | ⇢ hindurch | drive **through** the tunnel — durch den Tunnel fahren |\n| **past** | ↗ vorbei | go **past** the bank — an der Bank vorbeigehen |\n| **over** | ↷ darüber hinweg | jump **over** the fence — über den Zaun springen |\n| **around** | ↻ drum herum | walk **around** the lake — um den See gehen |\n| **towards** | → in Richtung | walk **towards** the exit — in Richtung Ausgang gehen |\n| **away from** | ← weg von | run **away from** the dog — vor dem Hund weglaufen |\n| **from … to** | → von einem Punkt zum anderen | drive **from** London **to** Oxford — von London nach Oxford fahren |\n\n### To oder into?\n\n- run **to** the house — zum Haus laufen (das Haus ist das Ziel)\n- run **into** the house — ins Haus laufen (hinein)\n\n### Weg und Ziel lassen sich verbinden\n\nWeg + Ziel: We walked **along** the river **to** the bridge. — Wir gingen am Fluss entlang bis zur Brücke.\n\n### Beispiele\n\n- She ran **across the road**. — Sie rannte über die Straße.\n- The bus went **through the tunnel**. — Der Bus fuhr durch den Tunnel.\n- Go **past the pharmacy**. — Geh an der Apotheke vorbei.\n\n### So merkst du es dir\n\n- **Zeichne den Weg:** zum Ziel (to), hinein (into), hinüber (across), entlang (along), hindurch (through), vorbei (past).\n- **Out of — mit of** in Ausdrücken wie out of the room. Gerade im amerikanischen Englisch hörst du bei Türen und Fenstern auch out ohne of, etwa out the window.\n\n### Häufige Fehler\n\n- ❌ We walked **at the station** to catch a train. → ✅ We walked **to the station**. — Der Bahnhof ist das Ziel. Dafür nimmst du to.\n- ❌ She walked **out off the room**. → ✅ She walked **out of the room**. — Für „aus dem Zimmer hinaus“ schreibst du of mit einem f.\n- ❌ We walked **along of the river**. → ✅ We walked **along the river**. — Direkt vor the river steht along ohne of.",
   "keyPoints": [
     "To führt zum Ziel, into hinein, out of hinaus und onto auf eine Fläche.",
     "Across führt hinüber, along entlang, through hindurch und past vorbei.",
     "Wenn du sagst, woher etwas herauskommt, nimm out of. Bei along, across und through folgt der Ort direkt."
   ],
+  "pictures": {
+    "to": {
+      "text": "zu, bis zum Ziel",
+      "explain": "Der Ball rollt bis zur Schachtel, sie ist das Ziel. Deshalb to."
+    },
+    "towards": {
+      "text": "in Richtung",
+      "explain": "Der Ball rollt in Richtung der Schachtel, ist aber noch weit weg. Deshalb towards."
+    },
+    "into": {
+      "text": "hinein",
+      "explain": "Der Ball landet in der Schachtel. Deshalb into."
+    },
+    "out of": {
+      "text": "hinaus, heraus",
+      "explain": "Der Ball war in der Schachtel und kommt heraus. Deshalb out of."
+    },
+    "onto": {
+      "text": "auf … hinauf",
+      "explain": "Der Ball springt oben auf die Schachtel. Deshalb onto."
+    },
+    "across": {
+      "text": "auf die andere Seite",
+      "explain": "Der Ball überquert die Straße von einer Seite zur anderen. Deshalb across."
+    },
+    "along": {
+      "text": "entlang",
+      "explain": "Der Ball rollt die Straße entlang und überquert sie nicht. Deshalb along."
+    },
+    "through": {
+      "text": "durch",
+      "explain": "Der Ball rollt auf einer Seite in den Tunnel und auf der anderen hinaus. Deshalb through."
+    },
+    "past": {
+      "text": "vorbei an",
+      "explain": "Der Ball rollt an der Schachtel vorbei und weiter. Deshalb past."
+    },
+    "over": {
+      "text": "über … hinweg",
+      "explain": "Der Ball fliegt über die Schachtel hinweg. Deshalb over."
+    },
+    "around": {
+      "text": "um … herum",
+      "explain": "Der Ball rollt um die Schachtel herum. Deshalb around."
+    },
+    "from … to": {
+      "text": "von … nach/zu"
+    },
+    "away from": {
+      "text": "weg von",
+      "explain": "Der Ball entfernt sich von der Schachtel. Deshalb away from."
+    }
+  },
   "exercises": [
     {
       "explain": "Der Weg führt durch den Tunnel vom Eingang bis zum Ausgang. Dafür passt through.",

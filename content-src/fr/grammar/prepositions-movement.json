@@ -3,12 +3,65 @@
   "lang": "fr",
   "title": "Dire où l’on va",
   "summary": "Visualise le trajet pour choisir entre to, into, out of, onto, across, along, through et past.",
-  "article": "### Quel trajet suis-tu ?\n\nImagine un trajet sur une carte. Chaque mot dessine un parcours différent.\n\n| Mot | Trajet | Exemple |\n| --- | --- | --- |\n| **to** | → vers la destination | walk **to** the station — aller à pied jusqu’à la gare |\n| **into** | → vers l’intérieur | jump **into** the car — bondir dans la voiture |\n| **out of** | ← vers l’extérieur | walk **out of** the room — sortir de la pièce |\n| **onto** | ↑ sur une surface | jump **onto** the bed — sauter sur le lit |\n| **across** | ⟷ d’un côté à l’autre | run **across** the road — traverser la route en courant |\n| **along** | ⟶ le long de | walk **along** the river — marcher le long de la rivière |\n| **through** | ⇢ en passant à l’intérieur | drive **through** the tunnel — traverser le tunnel en voiture |\n| **past** | ↗ en passant devant | go **past** the bank — passer devant la banque |\n\n### To ou into ?\n\n- run **to** the house — courir jusqu’à la maison, par exemple jusqu’à la porte.\n- run **into** the house — entrer dans la maison en courant.\n\n### Combine le trajet et la destination\n\nTrajet + destination : We walked **along** the river **to** the bridge. — Nous avons longé la rivière à pied jusqu’au pont.\n\n### Exemples\n\n- She ran **across the road**. — Elle a traversé la route en courant.\n- The bus went **through the tunnel**. — Le bus est passé par le tunnel.\n- Go **past the pharmacy**. — Passe devant la pharmacie et continue.\n\n### Comment t’en souvenir\n\n- **Dessine le trajet** : jusqu’à → to, vers l’intérieur → into, d’un côté à l’autre → across, le long de → along, à travers → through, en passant devant → past.\n- **Out of** — retiens ces deux mots ensemble pour dire d’où tu sors.\n\n### Erreurs fréquentes\n\n- ❌ We walked **at the station** to catch a train. → ✅ We walked **to the station** to catch a train. — La gare est la destination, donc choisis **to**.\n- ❌ She walked **out the room**. → ✅ She walked **out of the room**. — Pour dire « sortir de la pièce », retiens **out of the room** en anglais standard.\n- ❌ We walked **along of the river**. → ✅ We walked **along the river**. — Mets **along** directement devant **the river**.",
+  "article": "### Quel trajet suis-tu ?\n\nImagine un trajet sur une carte. Chaque mot dessine un parcours différent.\n\n| Mot | Trajet | Exemple |\n| --- | --- | --- |\n| **to** | → vers la destination | walk **to** the station — aller à pied jusqu’à la gare |\n| **into** | → vers l’intérieur | jump **into** the car — bondir dans la voiture |\n| **out of** | ← vers l’extérieur | walk **out of** the room — sortir de la pièce |\n| **onto** | ↑ sur une surface | jump **onto** the bed — sauter sur le lit |\n| **across** | ⟷ d’un côté à l’autre | run **across** the road — traverser la route en courant |\n| **along** | ⟶ le long de | walk **along** the river — marcher le long de la rivière |\n| **through** | ⇢ en passant à l’intérieur | drive **through** the tunnel — traverser le tunnel en voiture |\n| **past** | ↗ en passant devant | go **past** the bank — passer devant la banque |\n| **over** | ↷ par-dessus | jump **over** the fence — sauter par-dessus la clôture |\n| **around** | ↻ autour | walk **around** the lake — faire le tour du lac |\n| **towards** | → en direction de | walk **towards** the exit — marcher vers la sortie |\n| **away from** | ← en s’éloignant | run **away from** the dog — s’enfuir loin du chien |\n| **from … to** | → d’un point à un autre | drive **from** London **to** Oxford — aller de Londres à Oxford en voiture |\n\n### To ou into ?\n\n- run **to** the house — courir jusqu’à la maison, par exemple jusqu’à la porte.\n- run **into** the house — entrer dans la maison en courant.\n\n### Combine le trajet et la destination\n\nTrajet + destination : We walked **along** the river **to** the bridge. — Nous avons longé la rivière à pied jusqu’au pont.\n\n### Exemples\n\n- She ran **across the road**. — Elle a traversé la route en courant.\n- The bus went **through the tunnel**. — Le bus est passé par le tunnel.\n- Go **past the pharmacy**. — Passe devant la pharmacie et continue.\n\n### Comment t’en souvenir\n\n- **Dessine le trajet** : jusqu’à → to, vers l’intérieur → into, d’un côté à l’autre → across, le long de → along, à travers → through, en passant devant → past.\n- **Out of** — retiens ces deux mots ensemble pour dire d’où tu sors.\n\n### Erreurs fréquentes\n\n- ❌ We walked **at the station** to catch a train. → ✅ We walked **to the station** to catch a train. — La gare est la destination, donc choisis **to**.\n- ❌ She walked **out the room**. → ✅ She walked **out of the room**. — Pour dire « sortir de la pièce », retiens **out of the room** en anglais standard.\n- ❌ We walked **along of the river**. → ✅ We walked **along the river**. — Mets **along** directement devant **the river**.",
   "keyPoints": [
     "To indique la destination, into l’entrée, out of la sortie, onto le mouvement vers une surface.",
     "Across traverse d’un côté à l’autre, along longe, through passe par l’intérieur et past dépasse un point de repère.",
     "Retiens la tournure out of the room. Along, across et through se placent directement devant le lieu."
   ],
+  "pictures": {
+    "to": {
+      "text": "à, jusqu’à",
+      "explain": "Le ballon va jusqu’à la boîte, qui est sa destination. On emploie to."
+    },
+    "towards": {
+      "text": "vers",
+      "explain": "Le ballon va en direction de la boîte, mais il en est encore loin. On emploie towards."
+    },
+    "into": {
+      "text": "vers l’intérieur de",
+      "explain": "Le ballon entre dans la boîte. On emploie into."
+    },
+    "out of": {
+      "text": "hors de",
+      "explain": "Le ballon était à l’intérieur et sort de la boîte. On emploie out of."
+    },
+    "onto": {
+      "text": "sur (avec mouvement)",
+      "explain": "Le ballon saute et arrive sur la boîte. On emploie onto."
+    },
+    "across": {
+      "text": "d’un côté à l’autre",
+      "explain": "Le ballon traverse la route d’un côté à l’autre. On emploie across."
+    },
+    "along": {
+      "text": "le long de",
+      "explain": "Le ballon suit la route sans la traverser. On emploie along."
+    },
+    "through": {
+      "text": "à travers",
+      "explain": "Le ballon entre dans le tunnel d’un côté et sort de l’autre. On emploie through."
+    },
+    "past": {
+      "text": "en passant devant",
+      "explain": "Le ballon passe devant la boîte et continue. On emploie past."
+    },
+    "over": {
+      "text": "par-dessus",
+      "explain": "Le ballon passe par-dessus la boîte. On emploie over."
+    },
+    "around": {
+      "text": "autour de",
+      "explain": "Le ballon fait le tour de la boîte. On emploie around."
+    },
+    "from … to": {
+      "text": "de … à"
+    },
+    "away from": {
+      "text": "en s’éloignant de",
+      "explain": "Le ballon s’éloigne de la boîte. On emploie away from."
+    }
+  },
   "exercises": [
     {
       "explain": "Le trajet passe à l’intérieur du tunnel, de l’entrée à la sortie. Choisis through.",

@@ -3,12 +3,62 @@
   "lang": "fr",
   "title": "Où se trouve l’objet ?",
   "summary": "Repère le lieu, l’intérieur ou la surface pour situer un objet avec des mots comme at the door et under the table.",
-  "article": "### Trois mots utiles : at, in, on\n\n« À l’arrêt », « dans le tiroir » et « sur le mur » se traduisent ici par at, in et on. Le mot français ne suffit pas toujours. Par exemple, « au mur » se dit aussi on the wall.\n\n| Image | Mot | Exemple |\n| --- | --- | --- |\n| **Un point** sur la carte | **at** | at the door — à la porte, at the bus stop — à l’arrêt de bus |\n| **Une boîte** avec quelque chose dedans | **in** | in the drawer — dans le tiroir, in my pocket — dans ma poche |\n| **Une table** sur laquelle on pose quelque chose | **on** | on the shelf — sur l’étagère, on the wall — au mur |\n\nPour vérifier, demande-toi où est la chose. À l’intérieur ? **In**. Posée, suspendue ou fixée à une surface ? **On**. À un point de rendez-vous ? **At**.\n\n- I left the keys **in** the drawer. — J’ai laissé les clés dans le tiroir.\n- There’s a map **on** the wall. — Il y a une carte accrochée au mur.\n- Wait for me **at** the entrance. — Attends-moi à l’entrée.\n\n### D’autres façons de situer un objet\n\n| Mot | Sens | Exemple |\n| --- | --- | --- |\n| **under** | sous | under the sofa |\n| **behind** | derrière | behind the garage |\n| **in front of** | devant | in front of the school |\n| **next to** | à côté de | next to the window |\n| **between** | entre (des repères distincts) | between the bank and the post office |\n\nGarde tous les mots de **in front of** et de **next to**.\n\n### Exemples\n\n- The cat is asleep **under** the sofa. — Le chat dort sous le canapé.\n- The bakery is **between** the bank and the post office. — La boulangerie est entre la banque et la poste.\n\n### Comment t’en souvenir\n\n- **At — le point. In, la boîte. On, la table.**\n- **In front of — garde toujours of** quand tu précises devant quoi.\n\n### Erreurs fréquentes\n\n- ❌ There’s a photo **at** the wall. → ✅ There’s a photo **on** the wall. — La photo est accrochée au mur. En anglais, utilise on pour la surface.\n- ❌ I keep my keys **on** my pocket. → ✅ I keep my keys **in** my pocket. — Les clés sont à l’intérieur de la poche, d’où in.\n- ❌ She is waiting **in front** the school. → ✅ She is waiting **in front of** the school. — Garde of avant the school.",
+  "article": "### Trois mots utiles : at, in, on\n\n« À l’arrêt », « dans le tiroir » et « sur le mur » se traduisent ici par at, in et on. Le mot français ne suffit pas toujours. Par exemple, « au mur » se dit aussi on the wall.\n\n| Image | Mot | Exemple |\n| --- | --- | --- |\n| **Un point** sur la carte | **at** | at the door — à la porte, at the bus stop — à l’arrêt de bus |\n| **Une boîte** avec quelque chose dedans | **in** | in the drawer — dans le tiroir, in my pocket — dans ma poche |\n| **Une table** sur laquelle on pose quelque chose | **on** | on the shelf — sur l’étagère, on the wall — au mur |\n\nPour vérifier, demande-toi où est la chose. À l’intérieur ? **In**. Posée, suspendue ou fixée à une surface ? **On**. À un point de rendez-vous ? **At**.\n\n- I left the keys **in** the drawer. — J’ai laissé les clés dans le tiroir.\n- There’s a map **on** the wall. — Il y a une carte accrochée au mur.\n- Wait for me **at** the entrance. — Attends-moi à l’entrée.\n\n### D’autres façons de situer un objet\n\n| Mot | Sens | Exemple |\n| --- | --- | --- |\n| **under** | sous | under the sofa |\n| **behind** | derrière | behind the garage |\n| **in front of** | devant | in front of the school |\n| **next to** | à côté de | next to the window |\n| **between** | entre (des repères distincts) | between the bank and the post office |\n| **above** | au-dessus de, sans toucher | above the door |\n| **below** | au-dessous de | below the shelf |\n| **near** | près de | near the station |\n| **among** | parmi plusieurs | among the trees |\n\nGarde tous les mots de **in front of** et de **next to**.\n\n### Exemples\n\n- The cat is asleep **under** the sofa. — Le chat dort sous le canapé.\n- The bakery is **between** the bank and the post office. — La boulangerie est entre la banque et la poste.\n\n### Comment t’en souvenir\n\n- **At — le point. In, la boîte. On, la table.**\n- **In front of — garde toujours of** quand tu précises devant quoi.\n\n### Erreurs fréquentes\n\n- ❌ There’s a photo **at** the wall. → ✅ There’s a photo **on** the wall. — La photo est accrochée au mur. En anglais, utilise on pour la surface.\n- ❌ I keep my keys **on** my pocket. → ✅ I keep my keys **in** my pocket. — Les clés sont à l’intérieur de la poche, d’où in.\n- ❌ She is waiting **in front** the school. → ✅ She is waiting **in front of** the school. — Garde of avant the school.",
   "keyPoints": [
     "At indique un point (at the door), in l’intérieur (in the drawer) et on une surface (on the wall).",
     "Under veut dire « sous », behind « derrière » et in front of « devant ».",
     "Next to veut dire « à côté de » et between « entre », par exemple entre le lit et la fenêtre."
   ],
+  "pictures": {
+    "at": {
+      "text": "à (un point précis)",
+      "explain": "Le ballon est à l’arrêt de bus, vu comme un point sur la carte. On emploie at."
+    },
+    "in": {
+      "text": "dans",
+      "explain": "Le ballon est à l’intérieur de la boîte. On emploie in."
+    },
+    "on": {
+      "text": "sur",
+      "explain": "Le ballon est posé sur la boîte et la touche. On emploie on."
+    },
+    "under": {
+      "text": "sous",
+      "explain": "Le ballon est juste sous la table. On emploie under."
+    },
+    "above": {
+      "text": "au-dessus de",
+      "explain": "Le ballon est plus haut que la boîte et ne la touche pas. On emploie above."
+    },
+    "below": {
+      "text": "au-dessous de",
+      "explain": "Le ballon est plus bas que l’étagère et ne la touche pas. On emploie below."
+    },
+    "next to": {
+      "text": "à côté de",
+      "explain": "Le ballon est tout contre la boîte, sur le côté. On emploie next to."
+    },
+    "near": {
+      "text": "près de",
+      "explain": "Le ballon est près de la boîte, mais il y a un espace entre les deux. On emploie near."
+    },
+    "between": {
+      "text": "entre deux",
+      "explain": "Il y a une boîte de chaque côté du ballon. On emploie between."
+    },
+    "among": {
+      "text": "parmi plusieurs",
+      "explain": "Il y a plusieurs boîtes autour du ballon. On emploie among."
+    },
+    "behind": {
+      "text": "derrière",
+      "explain": "La boîte cache le ballon, car il est derrière elle. On emploie behind."
+    },
+    "in front of": {
+      "text": "devant",
+      "explain": "Le ballon est plus près de nous que la boîte. On emploie in front of."
+    }
+  },
   "exercises": [
     {
       "explain": "L’autocollant est collé sur la surface de l’ordinateur, d’où on.",

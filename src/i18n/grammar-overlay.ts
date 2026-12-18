@@ -15,6 +15,8 @@ export interface GrammarOverlay {
   summary: string;
   article: string;
   keyPoints: string[];
+  /** Captions and explanations by picture word; required when the topic has pictures. */
+  pictures?: Record<string, { text: string; explain?: string }>;
   exercises: ExerciseOverlay[];
 }
 
@@ -75,6 +77,25 @@ function exerciseProblem(value: unknown, source: Exercise): string | undefined {
   if (sourceHint && typeof value.hint === "string") {
     const part = missingHintPart(sourceHint, value.hint);
     if (part) return "hint must keep the English text " + JSON.stringify(part);
+  }
+}
+
+function picturesProblem(value: unknown, topic: GrammarTopic): string | undefined {
+  const pictures = topic.pictures ?? [];
+  if (!pictures.length) return value === undefined ? undefined : "unexpected field pictures";
+  if (!record(value)) return "pictures must be an object";
+  const extra = Object.keys(value).find((word) => !pictures.some((p) => p.word === word));
+  if (extra) return "pictures: unexpected word " + extra;
+  for (const { word, explain } of pictures) {
+    const entry = value[word];
+    if (!record(entry)) return `pictures: missing ${word}`;
+    const fields = explain ? ["text", "explain"] : ["text"];
+    for (const field of fields) {
+      const problem = textProblem(entry[field]);
+      if (problem) return `pictures, ${word}: ${field} ${problem}`;
+    }
+    const other = Object.keys(entry).find((field) => !fields.includes(field));
+    if (other) return `pictures, ${word}: unexpected field ${other}`;
   }
 }
 
@@ -192,7 +213,7 @@ export function grammarOverlayProblem(
 ): string | undefined {
   if (!record(value)) return "overlay must be an object";
   if (value.topic !== topic.id || value.lang !== lang) return "expected topic " + topic.id + " and lang " + lang;
-  const extra = Object.keys(value).find((field) => !["topic", "lang", "title", "summary", "article", "keyPoints", "exercises"].includes(field));
+  const extra = Object.keys(value).find((field) => !["topic", "lang", "title", "summary", "article", "keyPoints", "pictures", "exercises"].includes(field));
   if (extra) return "unexpected field " + extra;
   for (const field of ["title", "summary", "article"]) {
     const problem = textProblem(value[field]);
@@ -207,6 +228,8 @@ export function grammarOverlayProblem(
       if (problem) return field + "[" + i + "]: " + problem;
     }
   }
+  const picture = picturesProblem(value.pictures, topic);
+  if (picture) return picture;
   return articleProblem(value.article as string, topic.article, warn);
 }
 
