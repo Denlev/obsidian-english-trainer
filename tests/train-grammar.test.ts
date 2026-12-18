@@ -40,6 +40,10 @@ class ElementStub extends EventTarget {
   setAttribute(key: string, value: string) { this.attributes.set(key, value); }
   toggleAttribute(key: string, on: boolean) { if (on) this.attributes.set(key, ""); else this.attributes.delete(key); }
   focus() {}
+  querySelectorAll(tags: string): ElementStub[] {
+    return this.children.flatMap((child) => typeof child === "string" ? [] : [...(tags.split(", ").includes(child.tag) ? [child] : []), ...child.querySelectorAll(tags)]);
+  }
+  querySelector(tags: string): ElementStub | null { return this.querySelectorAll(tags)[0] ?? null; }
   closest(selectors: string) { return selectors.split(", ").includes(this.tag) ? this : null; }
   click() { this.dispatchEvent(new Event("click", { cancelable: true })); }
 
