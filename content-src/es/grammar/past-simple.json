@@ -10,6 +10,10 @@
     "Añade -ed a los verbos regulares (closed, carried, stopped). Aprende los irregulares en parejas: go — went.",
     "Usa did para preguntar y didn’t para negar, con el otro verbo en su forma básica: She didn’t go. Did she go?"
   ],
+  "pictures": {
+    "Past Simple": {"text": "una vez y ya está", "explain": "La acción está completa en el pasado y no se conecta con el presente. Usa Past Simple."},
+    "One after another": {"text": "un hecho tras otro", "explain": "Las acciones van en orden: termina una y empieza la siguiente. Para esta cadena usa Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Yesterday indica que Meg limpió la cocina ayer. Añade -ed a clean.",

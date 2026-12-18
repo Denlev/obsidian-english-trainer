@@ -7,6 +7,10 @@
     "В вопросе вперёд выходит только will: Will you be using the car?",
     "Вопрос с этой формой — вежливый способ узнать чужие планы."
   ],
+  "pictures": [
+    {"word": "Future Continuous", "draw": "future-process", "q": "At eight tomorrow I ___ dinner.", "form": "will be having", "wrong": ["had", "have had", "was having"], "vs": ["future", "past-process", "now"], "text": "будет в процессе в восемь", "explain": "В восемь действие уже будет идти и ещё не закончится. Поэтому Future Continuous."},
+    {"word": "Future Simple", "draw": "future", "q": "I ___ you tomorrow.", "form": "will call", "wrong": ["called", "was calling", "have called"], "vs": ["past", "now", "habit"], "text": "одно событие впереди", "explain": "Это одно действие в будущем, целиком. Поэтому Future Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"At six tomorrow we will ___ the final auditions, so the hall will be closed.","options":["be hold","be holding","holding"],"answer":1,"explain":"В шесть прослушивания будут идти, поэтому после will нужны be и holding.","ru":"Завтра в шесть у нас будут идти финальные прослушивания, поэтому зал будет закрыт."},
     {"type":"choice","q":"Will Mina ___ the van tomorrow morning, or can I borrow it?","options":["using","be use","be using"],"answer":2,"explain":"В вопросе о планах Мины be using ставится после её имени.","ru":"Мина будет пользоваться фургоном завтра утром или я могу его одолжить?"},

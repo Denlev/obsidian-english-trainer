@@ -9,6 +9,10 @@
     "Depois de used to, use o verbo na forma do dicionário, como em used to live.",
     "Com did, escreva use sem d: Did you use to…? I didn’t use to…"
   ],
+  "pictures": {
+    "used to": {"text": "antes sim, agora não", "explain": "Antes isso se repetia, depois parou. Use used to."},
+    "Present Simple": {"text": "um hábito: sempre de novo", "explain": "A ação se repete ontem, hoje e amanhã. É um hábito: Present Simple."}
+  },
   "exercises": [
     {
       "explain": "Use used to belong para dizer que o jardim pertencia à sua tia antes.",

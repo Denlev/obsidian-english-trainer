@@ -10,6 +10,10 @@
     "Na negativa, use hadn’t. Na pergunta, had vem na frente: Had they paid?",
     "Se before ou after já deixa a ordem clara, você também pode usar o Past Simple."
   ],
+  "pictures": {
+    "Past Perfect": {"text": "antes de outro fato", "explain": "Primeiro o trem partiu (1), depois a pessoa chegou à estação (2). O fato anterior vai para o Past Perfect."},
+    "Past Simple": {"text": "uma vez e pronto", "explain": "A ação está completa no passado, sem ligação com o presente. Use Past Simple."}
+  },
   "exercises": [
     {
       "explain": "O último ônibus partiu antes de você chegar ao ponto. Use had left para indicar essa ordem.",

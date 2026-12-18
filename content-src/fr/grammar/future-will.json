@@ -10,6 +10,10 @@
     "Pour dire « ne… pas », utilise won’t. Dans une question, fais passer will devant la personne, comme dans Will she call?",
     "Pour une décision prise sur le moment, pense à will. Pour un projet déjà décidé, pense à going to."
   ],
+  "pictures": {
+    "will": {"text": "décidé sur le moment", "explain": "La décision est prise à l’instant, en parlant. On emploie will."},
+    "be going to": {"text": "décidé à l’avance", "explain": "La décision est déjà prise : la peinture est achetée. On emploie be going to."}
+  },
   "exercises": [
     {
       "explain": "Tu proposes ton aide sur le moment. Place will après I, puis écris take.",

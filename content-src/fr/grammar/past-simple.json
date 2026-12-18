@@ -10,6 +10,10 @@
     "Ajoute -ed aux verbes réguliers, avec quelques changements d’orthographe. Apprends les formes irrégulières par paires, comme go et went.",
     "Avec un verbe comme go, utilise did pour poser une question et didn’t pour dire « ne… pas ». Garde la forme de base. She didn’t go. Did she go?"
   ],
+  "pictures": {
+    "Past Simple": {"text": "une fois, c’est fini", "explain": "L’action est entièrement passée, sans lien avec le présent. On emploie le Past Simple."},
+    "One after another": {"text": "un événement après l’autre", "explain": "Les actions se suivent : l’une finit, l’autre commence. Pour cette suite, on emploie le Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Yesterday situe le ménage dans le passé. Ajoute -ed à clean.",

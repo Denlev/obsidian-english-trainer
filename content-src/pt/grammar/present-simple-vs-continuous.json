@@ -10,6 +10,10 @@
     "Nesse contraste, as perguntas de hábito usam do ou does, e as de ação em andamento usam am, is ou are.",
     "Every day e usually sugerem hábito. Now e Look! podem apontar para o que está acontecendo agora. Sem pistas, veja a situação."
   ],
+  "pictures": {
+    "Present Simple": {"text": "um hábito: sempre de novo", "explain": "A ação se repete ontem, hoje e amanhã. É um hábito: Present Simple."},
+    "Present Continuous": {"text": "está acontecendo agora", "explain": "A ação começou antes e ainda não terminou: acontece neste momento. Use Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "Look chama a atenção para o que está acontecendo agora, então use is painting.",

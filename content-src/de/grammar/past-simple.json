@@ -10,6 +10,10 @@
     "Regelmäßige Verben bekommen -ed. Unregelmäßige lernst du paarweise: go — went.",
     "Bei Fragen und Verneinungen mit did bleibt das andere Verb in der Grundform: Did she go? She didn’t go."
   ],
+  "pictures": {
+    "Past Simple": {"text": "einmal und vorbei", "explain": "Die Handlung liegt ganz in der Vergangenheit und hat keine Verbindung zu jetzt. Also Past Simple."},
+    "One after another": {"text": "eins nach dem anderen", "explain": "Die Ereignisse folgen aufeinander: Eins endet, das nächste beginnt. Für diese Reihe steht Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Yesterday sagt, wann Meg geputzt hat. An clean hängst du deshalb -ed an.",

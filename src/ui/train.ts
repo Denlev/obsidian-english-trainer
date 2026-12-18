@@ -10,8 +10,10 @@ import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
 import type { Grade, StudyRow, WordEntry } from "../types.ts";
 import { button, h, icon, keyHint, levelChip, nextButton, posLabel, progressBar, speakButton, View } from "./dom.ts";
-import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
-import { grammarKeyPoints } from "./grammar-key-points.ts";
+import { ExerciseCard, exerciseLabel } from "./exercise.ts";
+import { hasTimelines } from "../grammar-pictures.ts";
+import { pictureGrid } from "./picture.ts";
+import { exercisePictures, grammarKeyPoints } from "./grammar-key-points.ts";
 import { rowDetails } from "./word-details.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
@@ -523,6 +525,7 @@ export class TrainView extends View {
         h("h2", { cls: "ew-title", text: it.topic.title }),
         it.topic.titleEn && it.topic.titleEn !== it.topic.title ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: it.topic.titleEn, attr: { lang: "en" } }) : null,
         revealed ? grammarKeyPoints(it.topic, i18n.language) : h("p", { cls: "ew-muted", text: i18n.t("recallRulePrompt") }),
+        revealed && hasTimelines(it.topic) ? pictureGrid(it.topic.pictures ?? []) : null,
       ]),
       h("footer", { cls: "ew-actions" }, [
         h("span", { cls: "ew-spacer" }),
@@ -546,7 +549,7 @@ export class TrainView extends View {
       h("section", { cls: "ew-card ew-word-card ew-ex-card" }, [
         h("div", { cls: "ew-card-top" }, [
           h("span", { cls: "ew-chip ew-chip-accent" }, [icon("book-open"), h("span", { text: this.ctx.i18n.t("grammar") })]),
-          h("span", { cls: "ew-chip", text: this.ctx.i18n.t(EXERCISE_LABEL[ex.type]) }),
+          h("span", { cls: "ew-chip", text: this.ctx.i18n.t(exerciseLabel(ex)) }),
           levelChip(this.ctx.i18n, it.topic.level),
         ]),
         h("div", { cls: "ew-gr-topic-line ew-muted ew-small", text: it.topic.title }),
@@ -556,6 +559,7 @@ export class TrainView extends View {
             icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") }), icon("chevron-down", "ew-icon ew-more-chevron"),
           ]),
           grammarKeyPoints(it.topic, this.ctx.i18n.language),
+          exercisePictures(it.topic, ex),
         ]) : null,
       ]),
       finished && p?.card ? h("div", { cls: "ew-hint", text: this.ctx.i18n.t("grammarReviewResult", { topic: it.topic.title, correct: tally.correct, total: tally.total, when: dueLabel(p.card, undefined, this.ctx.i18n) }) }) : null,
@@ -566,8 +570,8 @@ export class TrainView extends View {
             nextButton(this.ctx.i18n.t("next"), () => this.next()),
           ])
         : null,
-      keyHint(this.ctx.i18n, done ? ["keyNext"] : ex.type === "choice" ? ["keyChoose"] : ex.type === "input" ? ["keyCheck"] : [],
-        done || ex.type === "choice" || ex.type === "input" ? undefined : ex.type === "order" ? "tapWordsInOrder" : "tapMistake"),
+      keyHint(this.ctx.i18n, done ? ["keyNext"] : ex.type === "choice" || ex.type === "picture" ? ["keyChoose"] : ex.type === "input" ? ["keyCheck"] : [],
+        done || ex.type === "choice" || ex.type === "picture" || ex.type === "input" ? undefined : ex.type === "order" ? "tapWordsInOrder" : "tapMistake"),
     );
     if (!done && ex.type === "input") it.card.focusInput();
     else this.focus();

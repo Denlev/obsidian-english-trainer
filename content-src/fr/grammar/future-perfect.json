@@ -9,6 +9,10 @@
     "Formule : will have + troisième forme. Have garde la même forme pour tout le monde.",
     "By donne l’échéance (by Friday, by then). Until indique jusqu’à quand une situation dure."
   ],
+  "pictures": {
+    "Future Perfect": {"text": "terminé avant l’échéance", "explain": "Vendredi, le rapport sera déjà terminé. On emploie le Future Perfect."},
+    "Future Continuous": {"text": "en cours demain à huit heures", "explain": "À huit heures, l’action aura commencé et ne sera pas finie. On emploie le Future Continuous."}
+  },
   "exercises": [
     {
       "explain": "Les deux contrats seront déjà signés à midi. Après have, écris signed.",

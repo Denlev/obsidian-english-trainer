@@ -9,6 +9,10 @@
     "A fórmula é am, is ou are + going to + verbo na forma do dicionário.",
     "Na negativa, ponha not depois de am, is ou are. Na pergunta, ponha am, is ou are antes da pessoa: Are you going to stay?"
   ],
+  "pictures": {
+    "be going to": {"text": "decidido antes", "explain": "A decisão já foi tomada: a tinta está comprada. Use be going to."},
+    "will": {"text": "decidido na hora", "explain": "A decisão é tomada neste momento, durante a fala. Use will."}
+  },
   "exercises": [
     {
       "explain": "Com I, use am antes de going to pra falar do plano de pintar a porta.",

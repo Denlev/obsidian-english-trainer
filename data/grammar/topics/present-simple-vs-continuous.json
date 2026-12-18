@@ -7,6 +7,10 @@
     "Вопрос «обычно» — с do или does, вопрос «сейчас» — с am, is или are.",
     "Every day, usually — обычно. Now, Look! — сейчас. Нет подсказок — смотрим на ситуацию."
   ],
+  "pictures": [
+    {"word": "Present Simple", "draw": "habit", "q": "I ___ coffee every morning.", "form": "drink", "wrong": ["am drinking", "drank", "was drinking"], "vs": ["now", "past", "future"], "text": "привычка: снова и снова", "explain": "Действие повторяется: вчера, сегодня и завтра. Это привычка, поэтому Present Simple."},
+    {"word": "Present Continuous", "draw": "now", "q": "Quiet, please: the baby ___.", "form": "is sleeping", "wrong": ["sleeps", "slept", "has slept"], "vs": ["habit", "past", "future"], "text": "идёт прямо сейчас", "explain": "Действие началось раньше и ещё не закончилось: оно идёт в этот момент. Поэтому Present Continuous."}
+  ],
   "exercises": [
     {"type":"choice","q":"Look! Someone ___ our wall bright pink.","options":["paints","is painting","is paint"],"answer":1,"explain":"Look предлагает взглянуть на действие, которое происходит сейчас, поэтому выбираем is painting.","ru":"Смотри! Кто-то красит нашу стену в ярко-розовый цвет."},
     {"type":"choice","q":"As a rule, Max ___ breakfast at home.","options":["eats","is eating","eat"],"answer":0,"explain":"As a rule описывает привычку, а в утверждении с Max к eat добавляем -s.","ru":"Как правило, Макс завтракает дома."},

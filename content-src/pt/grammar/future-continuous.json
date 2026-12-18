@@ -10,6 +10,10 @@
     "Na pergunta, só will vai para a frente: Will you be using the car?",
     "Você também pode usar essa forma para perguntar sobre planos sem fazer um pedido direto."
   ],
+  "pictures": {
+    "Future Continuous": {"text": "em andamento amanhã às oito", "explain": "Às oito, a ação já terá começado e não terá terminado. Use Future Continuous."},
+    "Future Simple": {"text": "um só fato no futuro", "explain": "É uma ação completa no futuro. Use Future Simple."}
+  },
   "exercises": [
     {
       "explain": "Os testes vão estar em andamento às seis, então use be holding depois de will.",

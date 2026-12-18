@@ -10,6 +10,11 @@
     "While costuma vir antes da ação em andamento. When pode introduzir o acontecimento.",
     "Para contar duas ações em sequência, use o Past Simple nas duas: I closed the window and turned on the light."
   ],
+  "pictures": {
+    "Past Continuous": {"text": "em andamento às sete", "explain": "Às sete, a ação já tinha começado e não tinha terminado. Use Past Continuous."},
+    "Past Simple": {"text": "uma vez e pronto", "explain": "A ação está completa no passado, sem ligação com o presente. Use Past Simple."},
+    "when": {"text": "o fundo e o acontecimento", "explain": "Cozinhar é o fundo longo e a ligação é um acontecimento curto. O fundo vai para o Past Continuous."}
+  },
   "exercises": [
     {
       "explain": "A caminhada já estava em andamento quando o táxi parou. Use was walking.",

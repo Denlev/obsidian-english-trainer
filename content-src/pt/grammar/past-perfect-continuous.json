@@ -9,6 +9,10 @@
     "Use had been + verbo em -ing. Had vale para qualquer pessoa.",
     "Na pergunta, had vai para a frente: Had you been waiting long?"
   ],
+  "pictures": {
+    "Past Perfect Continuous": {"text": "durou até outro fato", "explain": "Choveu por muito tempo (1) e só depois alguém viu o chão molhado (2). Use Past Perfect Continuous."},
+    "Past Perfect": {"text": "antes de outro fato", "explain": "Primeiro o trem partiu (1), depois a pessoa chegou à estação (2). O fato anterior vai para o Past Perfect."}
+  },
   "exercises": [
     {
       "explain": "A chuva da manhã explica por que a calçada estava escorregadia. Use had been raining.",

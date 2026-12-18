@@ -10,6 +10,10 @@
     "Avec un verbe comme work, utilise don’t ou doesn’t pour dire « ne… pas » et do ou does pour une question comme Do you work?",
     "Avec does ou doesn’t, le verbe garde sa forme de base, comme dans Does she work?"
   ],
+  "pictures": {
+    "Present Simple": {"text": "une habitude, encore et encore", "explain": "L’action se répète hier, aujourd’hui et demain. C’est une habitude : Present Simple."},
+    "Fact": {"text": "toujours vrai", "explain": "C’est vrai tout le temps, pas seulement maintenant. C’est un fait : Present Simple."}
+  },
   "exercises": [
     {
       "explain": "Mia correspond à she. Comme wash finit par -sh, ajoute -es pour obtenir washes.",

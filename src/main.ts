@@ -1,7 +1,7 @@
 import { App, Component, FuzzySuggestModal, ItemView, MarkdownRenderer, normalizePath, Notice, Plugin, requestUrl, PluginSettingTab, TFile, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import type { Ctx, Page, PageIntent } from "./controller.ts";
 import { loadI18n, russian, type LabelKey, type Language } from "./i18n/index.ts";
-import { learnerCourse, learnerCourseUnit, learnerRows, readCourseOverlays, readLearnerGrammar, readLearnerPacks, type CourseOverlays } from "./i18n/content.ts";
+import { learnerCourse, learnerCourseUnit, learnerGrammar, learnerRows, readCourseOverlays, readLearnerGrammar, readLearnerPacks, type CourseOverlays } from "./i18n/content.ts";
 import { checkCancelled, ContentDownloadError, ReleaseContentStore, type ContentFiles, type LanguageResult, type LanguageProgressCallback } from "./i18n/release-content.ts";
 import { FREE_COURSE_IDS } from "./i18n/course-overlay.ts";
 import { renderSettings } from "./ui/settings.ts";
@@ -92,7 +92,7 @@ export default class EnglishWordsPlugin extends Plugin implements Ctx {
   data: PluginData = defaultData();
   i18n = russian;
   packs: Pack[] = PACKS;
-  grammar: GrammarTopic[] = GRAMMAR;
+  grammar: GrammarTopic[] = learnerGrammar(GRAMMAR, "ru");
   private courseOverlays: CourseOverlays = {};
   private sharedCourses?: ContentFiles;
   private localCourseIds = new Set<string>();

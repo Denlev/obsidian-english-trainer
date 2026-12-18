@@ -10,6 +10,10 @@
     "Verbos regulares recebem -ed, com ajustes como closed, carried e stopped. Aprenda os irregulares em pares: go, went.",
     "Em perguntas e negativas com did, use o outro verbo na forma do dicionário: She didn’t go. Did she go?"
   ],
+  "pictures": {
+    "Past Simple": {"text": "uma vez e pronto", "explain": "A ação está completa no passado, sem ligação com o presente. Use Past Simple."},
+    "One after another": {"text": "um fato depois do outro", "explain": "As ações vêm em ordem: uma termina e a outra começa. Para essa sequência, use Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Yesterday indica que a limpeza aconteceu no passado. Acrescente -ed a clean.",

@@ -820,20 +820,12 @@
       "examples": [
         {
           "en": "A burning candle stood in the window.",
-          "ru": "На окне стояла горящая свеча."
-        },
-        {
-          "en": "I felt a burning pain in my hand.",
-          "ru": "Я почувствовал жгучую боль в руке."
-        },
-        {
-          "en": "Smoke poured from the roof of the burning house.",
-          "ru": "Из-под крыши горящего дома валил дым.",
+          "ru": "На окне стояла горящая свеча.",
           "sense": 0
         },
         {
-          "en": "I felt a burning pain where the nettle touched my hand.",
-          "ru": "Там, где я задел рукой крапиву, сильно жгло.",
+          "en": "I felt a burning pain in my hand.",
+          "ru": "Я почувствовал жгучую боль в руке.",
           "sense": 1
         },
         {
@@ -1298,20 +1290,12 @@
       "examples": [
         {
           "en": "Have you got a lighter for the candles?",
-          "ru": "У тебя есть зажигалка, чтобы зажечь свечи?"
-        },
-        {
-          "en": "This bag is lighter than my old one.",
-          "ru": "Эта сумка легче моей старой."
-        },
-        {
-          "en": "Have you got a lighter for these candles?",
-          "ru": "У тебя есть зажигалка, чтобы зажечь эти свечи?",
+          "ru": "У тебя есть зажигалка, чтобы зажечь свечи?",
           "sense": 0
         },
         {
-          "en": "My bag feels lighter without all those books.",
-          "ru": "Без всех этих книг сумка стала легче.",
+          "en": "This bag is lighter than my old one.",
+          "ru": "Эта сумка легче моей старой.",
           "sense": 1
         },
         {
@@ -1419,26 +1403,18 @@
       "examples": [
         {
           "en": "We had stuffed peppers and rice for dinner.",
-          "ru": "На ужин у нас были фаршированные перцы и рис."
+          "ru": "На ужин у нас были фаршированные перцы и рис.",
+          "sense": 0
         },
         {
           "en": "No more cake for me, thanks. I'm stuffed.",
-          "ru": "Спасибо, мне больше не надо торта. Я уже объелась."
-        },
-        {
-          "en": "We had peppers stuffed with rice for dinner.",
-          "ru": "На ужин у нас был перец, фаршированный рисом.",
-          "sense": 0
+          "ru": "Спасибо, мне больше не надо торта. Я уже объелась.",
+          "sense": 2
         },
         {
           "en": "The cushion was stuffed with bits of old fabric.",
           "ru": "Подушка была набита обрезками старой ткани.",
           "sense": 1
-        },
-        {
-          "en": "I'm stuffed after that huge bowl of pasta.",
-          "ru": "После такой огромной порции пасты в меня больше ничего не влезет.",
-          "sense": 2
         }
       ]
     },
@@ -1810,20 +1786,12 @@
       "examples": [
         {
           "en": "The wizard turned the king into a frog.",
-          "ru": "Волшебник превратил короля в лягушку."
-        },
-        {
-          "en": "Maya's a wizard with numbers.",
-          "ru": "Майя виртуозно обращается с числами."
-        },
-        {
-          "en": "The wizard turned the frog back into a prince.",
-          "ru": "Волшебник снова превратил лягушку в принца.",
+          "ru": "Волшебник превратил короля в лягушку.",
           "sense": 0
         },
         {
-          "en": "My sister is a wizard at fixing bikes.",
-          "ru": "Моя сестра здорово чинит велосипеды.",
+          "en": "Maya's a wizard with numbers.",
+          "ru": "Майя виртуозно обращается с числами.",
           "sense": 1
         },
         {
@@ -2143,26 +2111,18 @@
       "examples": [
         {
           "en": "It was raining, but we went to the beach anyhow.",
-          "ru": "Шёл дождь, но мы всё равно пошли на пляж."
+          "ru": "Шёл дождь, но мы всё равно пошли на пляж.",
+          "sense": 0
         },
         {
           "en": "Don't just throw the plates in the box anyhow.",
-          "ru": "Не бросай тарелки в коробку как попало."
-        },
-        {
-          "en": "The shop was closing, but they let us in anyhow.",
-          "ru": "Магазин уже закрывался, но нас всё равно впустили.",
-          "sense": 0
+          "ru": "Не бросай тарелки в коробку как попало.",
+          "sense": 2
         },
         {
           "en": "Anyhow, where were we before the phone rang?",
           "ru": "Так вот, на чём мы остановились до звонка?",
           "sense": 1
-        },
-        {
-          "en": "He folded the shirts anyhow and shoved them into a drawer.",
-          "ru": "Он сложил рубашки как попало и запихнул их в ящик.",
-          "sense": 2
         }
       ]
     },
@@ -2543,20 +2503,12 @@
       "examples": [
         {
           "en": "I bumped my knee on the corner of the table.",
-          "ru": "Я ударился коленом об угол стола."
-        },
-        {
-          "en": "There's a painful bump on the back of my head.",
-          "ru": "У меня на затылке болезненная шишка."
-        },
-        {
-          "en": "Try not to bump the doorframe with that chair.",
-          "ru": "Постарайся не задеть стулом дверной косяк.",
+          "ru": "Я ударился коленом об угол стола.",
           "sense": 0
         },
         {
-          "en": "She had a bump on her head after the fall.",
-          "ru": "После падения у неё на голове вскочила шишка.",
+          "en": "There's a painful bump on the back of my head.",
+          "ru": "У меня на затылке болезненная шишка.",
           "sense": 1
         },
         {
@@ -3714,20 +3666,12 @@
       "examples": [
         {
           "en": "A glint of light caught my eye under the sofa.",
-          "ru": "Под диваном что-то блеснуло и привлекло моё внимание."
-        },
-        {
-          "en": "The river glinted in the afternoon sun.",
-          "ru": "Река поблёскивала на солнце после полудня."
-        },
-        {
-          "en": "A glint from the mirror caught my eye.",
-          "ru": "Я краем глаза заметил блик от зеркала.",
+          "ru": "Под диваном что-то блеснуло и привлекло моё внимание.",
           "sense": 0
         },
         {
-          "en": "Her silver ring glinted as she waved goodbye.",
-          "ru": "Когда она помахала на прощание, её серебряное кольцо блеснуло.",
+          "en": "The river glinted in the afternoon sun.",
+          "ru": "Река поблёскивала на солнце после полудня.",
           "sense": 1
         },
         {
@@ -4841,26 +4785,18 @@
       "examples": [
         {
           "en": "The baby is having a nap upstairs.",
-          "ru": "Малыш спит наверху."
+          "ru": "Малыш спит наверху.",
+          "sense": 0
         },
         {
           "en": "This brush lifts the nap on suede shoes.",
-          "ru": "Эта щётка поднимает ворс на замшевой обуви."
-        },
-        {
-          "en": "A quick nap helped me get through the afternoon.",
-          "ru": "После короткого сна мне стало легче продержаться до вечера.",
-          "sense": 0
+          "ru": "Эта щётка поднимает ворс на замшевой обуви.",
+          "sense": 2
         },
         {
           "en": "I usually nap for twenty minutes after lunch.",
           "ru": "Я обычно дремлю минут двадцать после обеда.",
           "sense": 1
-        },
-        {
-          "en": "The velvet feels smoother if you brush with the nap.",
-          "ru": "Бархат кажется более гладким, если провести рукой по ворсу.",
-          "sense": 2
         }
       ]
     },
@@ -5063,20 +4999,12 @@
       "examples": [
         {
           "en": "He wiped his oily hands on an old cloth.",
-          "ru": "Он вытер испачканные маслом руки старой тряпкой."
-        },
-        {
-          "en": "This soap is meant for oily skin.",
-          "ru": "Это мыло предназначено для жирной кожи."
-        },
-        {
-          "en": "His hands were oily after he fixed the bike chain.",
-          "ru": "После того как он починил велосипедную цепь, руки были в масле.",
+          "ru": "Он вытер испачканные маслом руки старой тряпкой.",
           "sense": 0
         },
         {
-          "en": "Salmon is an oily fish that's easy to cook.",
-          "ru": "Лосось — жирная рыба, которую легко приготовить.",
+          "en": "This soap is meant for oily skin.",
+          "ru": "Это мыло предназначено для жирной кожи.",
           "sense": 1
         },
         {
@@ -5276,26 +5204,18 @@
       "examples": [
         {
           "en": "I dropped my paddle halfway across the lake.",
-          "ru": "Я уронил весло на середине озера."
+          "ru": "Я уронил весло на середине озера.",
+          "sense": 0
         },
         {
           "en": "The children paddled in the sea after lunch.",
-          "ru": "После обеда дети побродили по морскому мелководью."
-        },
-        {
-          "en": "Use the spare paddle if you drop yours overboard.",
-          "ru": "Если уронишь весло за борт, возьми запасное.",
-          "sense": 0
+          "ru": "После обеда дети побродили по морскому мелководью.",
+          "sense": 2
         },
         {
           "en": "We paddled the canoe back to the shore.",
           "ru": "Мы догребли на каноэ обратно до берега.",
           "sense": 1
-        },
-        {
-          "en": "The children paddled barefoot in the shallow stream.",
-          "ru": "Дети босиком плескались в мелком ручье.",
-          "sense": 2
         }
       ]
     },
@@ -5840,20 +5760,12 @@
       "examples": [
         {
           "en": "You can reclaim your bag at the lost property office.",
-          "ru": "Свою сумку можно забрать в бюро находок."
-        },
-        {
-          "en": "The city reclaimed land from the sea to build houses.",
-          "ru": "Город отвоевал у моря землю для строительства домов."
-        },
-        {
-          "en": "You can reclaim your lost bag at the station.",
-          "ru": "Свою потерянную сумку можно забрать на вокзале.",
+          "ru": "Свою сумку можно забрать в бюро находок.",
           "sense": 0
         },
         {
-          "en": "The town reclaimed land from the sea for a new park.",
-          "ru": "Город отвоевал у моря участок земли под новый парк.",
+          "en": "The city reclaimed land from the sea to build houses.",
+          "ru": "Город отвоевал у моря землю для строительства домов.",
           "sense": 1
         },
         {
@@ -6038,20 +5950,12 @@
       "examples": [
         {
           "en": "We found the runaway pony behind the school.",
-          "ru": "Мы нашли сбежавшего пони за школой."
-        },
-        {
-          "en": "A runaway trolley rolled into the road.",
-          "ru": "Вышедшая из-под контроля тележка выкатилась на дорогу."
-        },
-        {
-          "en": "The runaway teenager had left home without telling anyone.",
-          "ru": "Подросток сбежал из дома, никому ничего не сказав.",
+          "ru": "Мы нашли сбежавшего пони за школой.",
           "sense": 0
         },
         {
-          "en": "A runaway shopping trolley rolled down the hill.",
-          "ru": "Тележка из супермаркета сама покатилась с горки.",
+          "en": "A runaway trolley rolled into the road.",
+          "ru": "Вышедшая из-под контроля тележка выкатилась на дорогу.",
           "sense": 1
         },
         {
@@ -6356,20 +6260,12 @@
       "examples": [
         {
           "en": "He shaves before leaving for work.",
-          "ru": "Он бреется перед уходом на работу."
-        },
-        {
-          "en": "Shave a little chocolate over each bowl of ice cream.",
-          "ru": "Сними немного шоколадной стружки прямо над каждой порцией мороженого."
-        },
-        {
-          "en": "I shave my face before work every morning.",
-          "ru": "Я бреюсь каждое утро перед работой.",
+          "ru": "Он бреется перед уходом на работу.",
           "sense": 0
         },
         {
-          "en": "Shave a little wood off the door so it closes properly.",
-          "ru": "Сними с края двери немного дерева, чтобы она нормально закрывалась.",
+          "en": "Shave a little chocolate over each bowl of ice cream.",
+          "ru": "Сними немного шоколадной стружки прямо над каждой порцией мороженого.",
           "sense": 1
         },
         {
@@ -6891,26 +6787,18 @@
       "examples": [
         {
           "en": "The box hit the floor with a loud thump.",
-          "ru": "Коробка с глухим стуком ударилась о пол."
+          "ru": "Коробка с глухим стуком ударилась о пол.",
+          "sense": 0
         },
         {
           "en": "My heart was thumping as I opened the letter.",
-          "ru": "У меня сильно колотилось сердце, когда я вскрывал письмо."
-        },
-        {
-          "en": "The heavy bag landed on the floor with a thump.",
-          "ru": "Тяжёлая сумка с глухим стуком упала на пол.",
-          "sense": 0
+          "ru": "У меня сильно колотилось сердце, когда я вскрывал письмо.",
+          "sense": 2
         },
         {
           "en": "He thumped the table with his fist in frustration.",
           "ru": "Он с досады стукнул кулаком по столу.",
           "sense": 1
-        },
-        {
-          "en": "My heart thumped as I waited to go onstage.",
-          "ru": "Сердце колотилось, пока я ждал выхода на сцену.",
-          "sense": 2
         }
       ]
     },
@@ -7060,20 +6948,12 @@
       "examples": [
         {
           "en": "She tumbled out of the boat into the water.",
-          "ru": "Она кувырком вылетела из лодки и упала в воду."
-        },
-        {
-          "en": "Ticket prices tumbled after the holidays.",
-          "ru": "После праздников цены на билеты резко упали."
-        },
-        {
-          "en": "Several apples tumbled out of the torn shopping bag.",
-          "ru": "Из порванного пакета вывалилось несколько яблок.",
+          "ru": "Она кувырком вылетела из лодки и упала в воду.",
           "sense": 0
         },
         {
-          "en": "Ticket prices tumbled after the holiday weekend.",
-          "ru": "После праздничных выходных цены на билеты резко упали.",
+          "en": "Ticket prices tumbled after the holidays.",
+          "ru": "После праздников цены на билеты резко упали.",
           "sense": 1
         },
         {
@@ -7263,20 +7143,12 @@
       "examples": [
         {
           "en": "Can you undo the zip at the back for me?",
-          "ru": "Можешь расстегнуть мне молнию на спине?"
-        },
-        {
-          "en": "Click here to undo your last change.",
-          "ru": "Нажмите сюда, чтобы отменить последнее изменение."
-        },
-        {
-          "en": "Can you undo the knot in my shoelace?",
-          "ru": "Поможешь развязать узел на шнурке?",
+          "ru": "Можешь расстегнуть мне молнию на спине?",
           "sense": 0
         },
         {
-          "en": "Press this button to undo the last change.",
-          "ru": "Нажми эту кнопку, чтобы отменить последнее изменение.",
+          "en": "Click here to undo your last change.",
+          "ru": "Нажмите сюда, чтобы отменить последнее изменение.",
           "sense": 1
         },
         {

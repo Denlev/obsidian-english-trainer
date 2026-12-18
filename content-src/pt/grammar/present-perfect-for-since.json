@@ -9,6 +9,10 @@
     "For indica a duração (for a week). Since indica quando começou (since Monday).",
     "Para perguntar há quanto tempo, use How long have ou How long has: How long have you known Kim?"
   ],
+  "pictures": {
+    "for": {"text": "por quanto tempo", "explain": "Cinco anos é a duração até hoje. Use for."},
+    "since": {"text": "desde quando", "explain": "2020 é o ponto em que tudo começou. Use since."}
+  },
   "exercises": [
     {
       "explain": "Março marca o início do período em que Rita está com a mesma mesa. Use since.",

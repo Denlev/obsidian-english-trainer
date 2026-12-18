@@ -7,6 +7,10 @@
     "«Не» — hadn’t, вопрос — had выходит вперёд: Had they paid?",
     "Если порядок ясен из before или after, можно и Past Simple."
   ],
+  "pictures": [
+    {"word": "Past Perfect", "draw": "before", "q": "The train ___ when I got to the station.", "form": "had left", "wrong": ["leaves", "has left", "is leaving"], "vs": ["interrupted", "parallel", "process-before"], "text": "раньше другого события", "explain": "Сначала ушёл поезд (1), потом человек приехал на вокзал (2). Более раннее событие ставим в Past Perfect."},
+    {"word": "Past Simple", "draw": "past", "q": "I ___ Ann yesterday.", "form": "called", "wrong": ["call", "have called", "am calling"], "vs": ["now", "habit", "future"], "text": "один раз, и всё", "explain": "Действие целиком в прошлом и с настоящим не связано. Поэтому Past Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"When I reached the bus stop, the last bus ___ already left.","options":["has","had","was"],"answer":1,"explain":"Автобус ушёл до того, как я добрался до остановки, поэтому ставим had left.","ru":"Когда я добрался до остановки, последний автобус уже ушёл."},
     {"type":"choice","q":"I could open the door because Kim had ___ me her key.","options":["gave","give","given"],"answer":2,"explain":"Ким дала мне ключ раньше, поэтому после had нужна третья форма given.","ru":"Я мог открыть дверь, потому что Ким дала мне свой ключ."},

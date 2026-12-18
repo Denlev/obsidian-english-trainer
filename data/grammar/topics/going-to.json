@@ -6,6 +6,10 @@
     "Формула: am, is или are + going to + словарный глагол.",
     "«Не» — not после am, is, are. Вопрос — am, is, are выходят вперёд: Are you going to stay?"
   ],
+  "pictures": [
+    {"word": "be going to", "draw": "intention", "q": "I bought some paint. I ___ the kitchen.", "form": "am going to paint", "wrong": ["paint", "painted", "was painting"], "vs": ["decision", "past", "habit"], "text": "решили заранее", "explain": "Решение уже принято раньше: краска куплена. Поэтому be going to."},
+    {"word": "will", "draw": "decision", "q": "It’s cold. I ___ the window.", "form": "will close", "wrong": ["closed", "close", "have closed"], "vs": ["intention", "past", "now"], "text": "решили в этот момент", "explain": "Решение появилось прямо во время разговора. Поэтому will."}
+  ],
   "exercises": [
     {"type":"choice","q":"I bought the paint. I ___ going to paint the door.","options":["is","am","do"],"answer":1,"explain":"С I ставим am перед going to, чтобы рассказать о решении покрасить дверь.","ru":"Я купил краску. Я собираюсь покрасить дверь."},
     {"type":"choice","q":"Careful! That glass is going to ___.","options":["falls","falling","fall"],"answer":2,"explain":"В прогнозе о падении стакана после going to ставим начальную форму fall.","ru":"Осторожно! Этот стакан сейчас упадёт."},

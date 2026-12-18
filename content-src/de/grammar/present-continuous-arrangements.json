@@ -9,6 +9,11 @@
     "An Wörtern wie tomorrow, tonight und on Friday oder an der Situation erkennst du, dass es um später geht.",
     "Für eine feste Verabredung passt -ing gut. Für eine Absicht bietet sich going to an."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "fest verabredet mit Termin", "explain": "Es gibt eine Verabredung und einen Tag, wie im Kalender. Also Present Continuous."},
+    "be going to": {"text": "schon vorher entschieden", "explain": "Die Entscheidung ist schon gefallen: Die Farbe ist gekauft. Also be going to."},
+    "will": {"text": "gerade erst entschieden", "explain": "Die Entscheidung fällt in diesem Moment, beim Sprechen. Also will."}
+  },
   "exercises": [
     {
       "explain": "Der Tisch ist schon reserviert. Für den festen Plan passt are eating nach we.",

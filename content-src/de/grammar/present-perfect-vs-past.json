@@ -10,6 +10,10 @@
     "Wenn ago das Ereignis zeitlich festlegt oder When nach dessen Zeitpunkt fragt, nimmst du hier das Past Simple: When did you buy it?",
     "Frag erst nach der Erfahrung mit Have you ever …? Mit Past Simple erzählst du anschließend, wann und wie es war."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "das Ergebnis zählt jetzt", "explain": "Die Schlüssel gingen früher verloren, aber wichtig ist: Jetzt kommt man nicht hinein. Also Present Perfect."},
+    "Past Simple": {"text": "einmal und vorbei", "explain": "Die Handlung liegt ganz in der Vergangenheit und hat keine Verbindung zu jetzt. Also Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Two days ago sagt, wann das Treffen war. Für dieses Ereignis nimmst du met.",

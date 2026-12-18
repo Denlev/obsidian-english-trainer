@@ -176,7 +176,7 @@ for (const meta of syllabus) {
   }
   const w = meta.id;
   if (t.id !== meta.id) err(w, "id differs from file name");
-  const extra = Object.keys(t).filter((k) => !["id", "article", "keyPoints", "exercises"].includes(k));
+  const extra = Object.keys(t).filter((k) => !["id", "article", "keyPoints", "pictures", "exercises"].includes(k));
   if (extra.length) err(w, `unexpected fields ${extra.join(", ")}`);
 
   // Article
@@ -195,6 +195,30 @@ for (const meta of syllabus) {
   if (!Array.isArray(t.keyPoints) || t.keyPoints.length < 3 || t.keyPoints.length > 5) err(w, "keyPoints: 3–5 items");
   else for (const [i, k] of t.keyPoints.entries()) checkText(`${w} keyPoints[${i}]`, k, "keyPoint", { ru: true, max: 160 });
 
+  // Pictures
+  if (t.pictures !== undefined) {
+    const known = new Set(Array.isArray(t.pictures) ? t.pictures.map((p) => p?.word) : []);
+    if (!known.size || known.size !== t.pictures.length) err(w, "pictures: a list with one entry per word");
+    else for (const p of t.pictures) {
+      const at = `${w} pictures "${p.word}"`;
+      checkText(at, p.word, "word", { en: true, max: 30 });
+      checkText(at, p.text, "text", { ru: true, max: 60 });
+      if (p.q !== undefined) {
+        checkText(at, p.q, "q", { en: true, max: 80 });
+        if (typeof p.q === "string" && p.q.split(GAP).length !== 2) err(at, `q must contain exactly one ${GAP}`);
+        checkText(at, p.explain, "explain", { ru: true, max: 200 });
+      }
+      if (p.form !== undefined) {
+        for (const k of ["form", "draw"]) checkText(at, p[k], k, { en: true, max: 40 });
+        for (const [k, right] of [["wrong", p.form], ["vs", p.draw]]) {
+          const list = Array.isArray(p[k]) ? p[k] : [];
+          if (list.length !== 3 || new Set([right, ...list]).size !== 4) err(at, `${k}: 3 items that differ from each other and from "${right}"`);
+        }
+      }
+      for (const other of p.also ?? []) if (!known.has(other) || other === p.word) err(at, `also: unknown word "${other}"`);
+    }
+  }
+
   // Exercises
   if (!Array.isArray(t.exercises)) err(w, "exercises must be an array");
   else {
@@ -208,7 +232,7 @@ for (const meta of syllabus) {
     }
     for (const [type, min] of Object.entries(MIN)) if ((count[type] ?? 0) < min) err(w, `needs at least ${min} ${type} exercises (has ${count[type] ?? 0})`);
   }
-  if (errors.length === before) merged.push({ ...meta, article: t.article, keyPoints: t.keyPoints, exercises: t.exercises });
+  if (errors.length === before) merged.push({ ...meta, article: t.article, keyPoints: t.keyPoints, ...(t.pictures ? { pictures: t.pictures } : {}), exercises: t.exercises });
 }
 
 for (const [text, n] of explainCount) if (n > 2) err("explain", `the same explanation is used ${n} times: "${text.slice(0, 60)}"`);

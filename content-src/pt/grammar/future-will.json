@@ -10,6 +10,10 @@
     "Na negativa, use won’t. Na pergunta, will vem antes de quem ou do que você está falando: Will she call?",
     "Para uma decisão na hora, will é comum. Para um plano já decidido, going to é uma boa opção."
   ],
+  "pictures": {
+    "will": {"text": "decidido na hora", "explain": "A decisão é tomada neste momento, durante a fala. Use will."},
+    "be going to": {"text": "decidido antes", "explain": "A decisão já foi tomada: a tinta está comprada. Use be going to."}
+  },
   "exercises": [
     {
       "explain": "A pessoa oferece ajuda na hora. Coloque will entre I e take.",

@@ -10,6 +10,10 @@
     "En las preguntas, solo have o has va delante de la persona: Has he been running?",
     "Para destacar la duración, suele servir have o has + been + -ing. Para decir cuánto has completado, usa have o has + tercera forma."
   ],
+  "pictures": {
+    "Present Perfect Continuous": {"text": "dura hasta ahora", "explain": "Importa cuánto tiempo ha durado la acción hasta este momento. Usa Present Perfect Continuous."},
+    "Present Continuous": {"text": "está pasando ahora", "explain": "La acción empezó antes y todavía no ha terminado: ocurre en este momento. Usa Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "La espera empezó hace veinte minutos y sigue. Por eso usamos have been waiting.",

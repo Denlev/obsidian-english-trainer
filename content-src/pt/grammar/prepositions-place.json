@@ -3,12 +3,62 @@
   "lang": "pt",
   "title": "Onde as coisas estão",
   "summary": "Use at para indicar um ponto, in para dizer que algo está dentro e on para localizar algo numa superfície.",
-  "article": "### As três principais: at, in e on\n\nEm português, “em” pode indicar um ponto, um espaço ou uma superfície. Em inglês, imagine a cena:\n\n| Imagem | Palavra | Exemplo |\n| --- | --- | --- |\n| **ponto** no mapa — um local específico | **at** | at the door — junto à porta, at the bus stop — no ponto de ônibus |\n| **caixa** — dentro | **in** | in the drawer — na gaveta, in my pocket — no meu bolso |\n| **mesa** — numa superfície | **on** | on the shelf — na prateleira, on the wall — na parede |\n\nPra conferir: se está dentro de algo, use in. Se está apoiado, pendurado ou grudado numa superfície, use on. Se o lugar é um ponto de referência, use at.\n\n- I left the keys **in** the drawer. — Deixei as chaves na gaveta.\n- There’s a map **on** the wall. — Tem um mapa na parede.\n- Wait for me **at** the entrance. — Me espera na entrada.\n\n### Outras formas de dizer onde algo está\n\n| Palavra | Significado | Exemplo |\n| --- | --- | --- |\n| **under** | embaixo de | under the sofa |\n| **behind** | atrás de | behind the garage |\n| **in front of** | na frente de | in front of the school |\n| **next to** | ao lado de | next to the window |\n| **between** | entre | between the bank and the post office |\n\nIn front **of** e next **to** têm mais de uma palavra. Lembre de usar todas.\n\n### Exemplos\n\n- The cat is asleep **under** the sofa. — O gato está dormindo embaixo do sofá.\n- The bakery is **between** the bank and the post office. — A padaria fica entre o banco e a agência dos Correios.\n\n### Como lembrar\n\n- **At — ponto, in é caixa, on é mesa.**\n- **In front of — sempre com of.**\n\n### Erros comuns\n\n- ❌ There’s a photo **in** the wall. → ✅ There’s a photo **on** the wall. — A foto está pendurada na superfície da parede. Use on.\n- ❌ I keep my keys **on** my pocket. → ✅ I keep my keys **in** my pocket. — As chaves ficam dentro do bolso. Use in.\n- ❌ She is waiting **in front** the school. → ✅ She is waiting **in front of** the school. — Lembre do of.",
+  "article": "### As três principais: at, in e on\n\nEm português, “em” pode indicar um ponto, um espaço ou uma superfície. Em inglês, imagine a cena:\n\n| Imagem | Palavra | Exemplo |\n| --- | --- | --- |\n| **ponto** no mapa — um local específico | **at** | at the door — junto à porta, at the bus stop — no ponto de ônibus |\n| **caixa** — dentro | **in** | in the drawer — na gaveta, in my pocket — no meu bolso |\n| **mesa** — numa superfície | **on** | on the shelf — na prateleira, on the wall — na parede |\n\nPra conferir: se está dentro de algo, use in. Se está apoiado, pendurado ou grudado numa superfície, use on. Se o lugar é um ponto de referência, use at.\n\n- I left the keys **in** the drawer. — Deixei as chaves na gaveta.\n- There’s a map **on** the wall. — Tem um mapa na parede.\n- Wait for me **at** the entrance. — Me espera na entrada.\n\n### Outras formas de dizer onde algo está\n\n| Palavra | Significado | Exemplo |\n| --- | --- | --- |\n| **under** | embaixo de | under the sofa |\n| **behind** | atrás de | behind the garage |\n| **in front of** | na frente de | in front of the school |\n| **next to** | ao lado de | next to the window |\n| **between** | entre | between the bank and the post office |\n| **above** | acima de, sem encostar | above the door |\n| **below** | abaixo de | below the shelf |\n| **near** | perto de | near the station |\n| **among** | no meio de vários | among the trees |\n\nIn front **of** e next **to** têm mais de uma palavra. Lembre de usar todas.\n\n### Exemplos\n\n- The cat is asleep **under** the sofa. — O gato está dormindo embaixo do sofá.\n- The bakery is **between** the bank and the post office. — A padaria fica entre o banco e a agência dos Correios.\n\n### Como lembrar\n\n- **At — ponto, in é caixa, on é mesa.**\n- **In front of — sempre com of.**\n\n### Erros comuns\n\n- ❌ There’s a photo **in** the wall. → ✅ There’s a photo **on** the wall. — A foto está pendurada na superfície da parede. Use on.\n- ❌ I keep my keys **on** my pocket. → ✅ I keep my keys **in** my pocket. — As chaves ficam dentro do bolso. Use in.\n- ❌ She is waiting **in front** the school. → ✅ She is waiting **in front of** the school. — Lembre do of.",
   "keyPoints": [
     "At indica um ponto (at the door), in indica que algo está dentro (in the drawer) e on indica uma superfície (on the wall).",
     "Under é “embaixo de”, behind é “atrás de” e in front of é “na frente de”.",
     "Next to é “ao lado de” e between é “entre”."
   ],
+  "pictures": {
+    "at": {
+      "text": "em, junto a",
+      "explain": "A bola está no ponto de ônibus, visto como um ponto no mapa. Use at."
+    },
+    "in": {
+      "text": "dentro de",
+      "explain": "A bola está dentro da caixa. Use in."
+    },
+    "on": {
+      "text": "em cima de",
+      "explain": "A bola está em cima da caixa e encosta nela. Use on."
+    },
+    "under": {
+      "text": "embaixo de",
+      "explain": "A bola está bem embaixo da mesa. Use under."
+    },
+    "above": {
+      "text": "acima de",
+      "explain": "A bola está mais alta que a caixa e não encosta nela. Use above."
+    },
+    "below": {
+      "text": "abaixo de",
+      "explain": "A bola está mais baixa que a prateleira e não encosta nela. Use below."
+    },
+    "next to": {
+      "text": "ao lado de",
+      "explain": "A bola está bem ao lado da caixa. Use next to."
+    },
+    "near": {
+      "text": "perto de",
+      "explain": "A bola está perto da caixa, mas há um espaço entre as duas. Use near."
+    },
+    "between": {
+      "text": "entre dois",
+      "explain": "Há uma caixa de cada lado da bola. Use between."
+    },
+    "among": {
+      "text": "no meio de vários",
+      "explain": "Há várias caixas ao redor da bola. Use among."
+    },
+    "behind": {
+      "text": "atrás de",
+      "explain": "A caixa esconde a bola, que está atrás dela. Use behind."
+    },
+    "in front of": {
+      "text": "na frente de",
+      "explain": "A bola está mais perto de nós do que a caixa. Use in front of."
+    }
+  },
   "exercises": [
     {
       "explain": "O adesivo está colado na superfície do notebook, então usamos on.",

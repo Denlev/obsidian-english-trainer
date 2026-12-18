@@ -10,6 +10,11 @@
     "While introduit souvent ce qui était en cours. When peut introduire l’événement.",
     "Pour raconter deux événements qui se suivent, tu peux utiliser deux fois le Past Simple : I closed the window and turned on the light."
   ],
+  "pictures": {
+    "Past Continuous": {"text": "en cours à sept heures", "explain": "À sept heures, l’action avait commencé et n’était pas finie. On emploie le Past Continuous."},
+    "Past Simple": {"text": "une fois, c’est fini", "explain": "L’action est entièrement passée, sans lien avec le présent. On emploie le Past Simple."},
+    "when": {"text": "le décor et l’événement", "explain": "Cuisiner est le décor long, l’appel est un événement bref. Le décor se met au Past Continuous."}
+  },
   "exercises": [
     {
       "explain": "Tu étais déjà en train de marcher quand le taxi s’est arrêté. Utilise was walking.",

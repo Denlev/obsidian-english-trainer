@@ -4126,3 +4126,180 @@ button.ew-term:focus-visible {
   font-variant-numeric: tabular-nums;
 }
 .is-mobile .ew-train-focus .ew-seg-btn { min-height: 44px; }
+
+/* Grammar drawings: lines follow the text colour, the ball follows the accent. */
+.ew-pic {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ew-pic * {
+  fill: none;
+  stroke: var(--text-normal);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.ew-pic .ew-pic-front {
+  fill: var(--background-primary);
+}
+.ew-pic .ew-pic-top {
+  fill: color-mix(in srgb, var(--text-normal) 9%, var(--background-primary));
+}
+.ew-pic .ew-pic-side {
+  fill: color-mix(in srgb, var(--text-normal) 22%, var(--background-primary));
+}
+.ew-pic .ew-pic-inside {
+  fill: color-mix(in srgb, var(--text-normal) 34%, var(--background-primary));
+}
+.ew-pic .ew-pic-glass {
+  fill: color-mix(in srgb, var(--text-normal) 14%, transparent);
+}
+.ew-pic .ew-pic-line {
+  stroke-width: 2.4;
+}
+.ew-pic .ew-pic-lane {
+  stroke: var(--background-primary);
+  stroke-width: 2.4;
+}
+.ew-pic .ew-pic-ground {
+  stroke: var(--text-faint);
+  stroke-width: 1.4;
+}
+.ew-pic .ew-pic-gap {
+  stroke: var(--text-muted);
+  stroke-dasharray: 2 3.5;
+}
+.ew-pic .ew-pic-way,
+.ew-pic .ew-pic-head {
+  stroke: var(--ew-accent);
+  stroke-width: 2.2;
+}
+.ew-pic .ew-pic-way {
+  stroke-dasharray: 3 4.5;
+}
+.ew-pic .ew-pic-ball {
+  fill: var(--ew-accent);
+  stroke: none;
+}
+.ew-pic .ew-pic-shine {
+  fill: #fff;
+  opacity: 0.75;
+  stroke: none;
+}
+.ew-pic.is-timeline .ew-pic-axis {
+  stroke: var(--text-muted);
+  stroke-width: 1.4;
+}
+.ew-pic.is-timeline .ew-pic-now {
+  stroke-width: 1.8;
+}
+.ew-pic .ew-pic-bar {
+  fill: var(--ew-accent);
+  stroke: none;
+}
+.ew-pic .ew-pic-event {
+  fill: var(--text-normal);
+  stroke: var(--background-primary);
+  stroke-width: 1.4;
+}
+.ew-pic .ew-pic-soft {
+  fill: color-mix(in srgb, var(--ew-accent) 16%, transparent);
+  stroke: none;
+}
+.ew-pic .ew-pic-ring {
+  stroke: var(--ew-accent);
+  stroke-width: 2;
+}
+.ew-pic .ew-pic-tag {
+  fill: var(--text-normal);
+  stroke: none;
+  font-family: var(--font-interface);
+  font-size: 10px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+.ew-root ul.ew-pic-grid.is-wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  justify-content: stretch;
+}
+.ew-pic-grid.is-wide .ew-pic {
+  max-width: 250px;
+}
+.ew-pic-example {
+  margin: 2px 0;
+}
+.ew-pic-example b {
+  color: var(--ew-accent);
+}
+.ew-ex-picture .ew-pic.is-timeline {
+  max-width: 320px;
+}
+.ew-pic-options .ew-pic.is-timeline {
+  max-width: 250px;
+}
+.ew-gr-pictures {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ew-gr-pictures .ew-section-title {
+  margin: 0;
+}
+.ew-root ul.ew-pic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ew-root ul.ew-pic-grid.is-compact {
+  grid-template-columns: repeat(auto-fit, minmax(92px, 120px));
+  justify-content: center;
+  margin-top: 12px;
+}
+.ew-root .ew-pic-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin: 0;
+  padding: 8px 6px 10px;
+  border: 1px solid var(--ew-border);
+  border-radius: var(--ew-radius-s);
+  background: var(--ew-surface-2);
+  text-align: center;
+  line-height: 1.3;
+}
+.ew-pic-card .ew-pic {
+  max-width: 112px;
+}
+.ew-ex-picture {
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+.ew-ex-picture .ew-pic {
+  max-width: 230px;
+}
+.ew-ex-word {
+  color: var(--ew-accent);
+}
+.ew-root .ew-options.ew-pic-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ew-root .ew-pic-options .ew-option {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+.ew-pic-options .ew-pic {
+  max-width: 180px;
+  margin: 0 auto;
+}
+.ew-pic-options .ew-option-mark {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+}

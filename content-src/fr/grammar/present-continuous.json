@@ -11,6 +11,10 @@
     "Place not après am, is ou are. Pour une question, mets am, is ou are devant. Is she reading?",
     "Retiens l’orthographe de ces trois exemples. Write → writing, run → running, play → playing."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "en cours en ce moment", "explain": "L’action a commencé avant et n’est pas finie : elle se déroule maintenant. On emploie le Present Continuous."},
+    "Present Simple": {"text": "une habitude, encore et encore", "explain": "L’action se répète hier, aujourd’hui et demain. C’est une habitude : Present Simple."}
+  },
   "exercises": [
     {
       "explain": "The dog correspond à it, d’où is. Dans swimming, on double le m de swim.",

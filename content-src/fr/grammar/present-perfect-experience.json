@@ -10,6 +10,10 @@
     "Dans une question, ever veut souvent dire « déjà ». Never veut dire « jamais » et s’emploie sans not.",
     "Situe un événement dans une période passée et terminée avec le Past Simple : I went there in 2019."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "déjà vécu, peu importe quand", "explain": "On compte ce qu’on a vécu jusqu’à maintenant, sans donner de date. On emploie le Present Perfect."},
+    "Past Simple": {"text": "une fois, c’est fini", "explain": "L’action est entièrement passée, sans lien avec le présent. On emploie le Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Pour demander si tu as déjà pris un train de nuit, utilise taken, la troisième forme de take, avec have.",

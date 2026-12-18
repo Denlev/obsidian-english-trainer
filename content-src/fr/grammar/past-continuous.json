@@ -9,6 +9,10 @@
     "Ajoute le verbe en -ing à was (I, he, she, it) ou à were (you, we, they).",
     "Pour une négation, utilise wasn’t ou weren’t. Pour une question, place was ou were devant la personne. Were you working?"
   ],
+  "pictures": {
+    "Past Continuous": {"text": "en cours à sept heures", "explain": "À sept heures, l’action avait commencé et n’était pas finie. On emploie le Past Continuous."},
+    "while": {"text": "deux actions en même temps", "explain": "Les deux actions se déroulaient en même temps. On emploie le Past Continuous dans les deux parties."}
+  },
   "exercises": [
     {
       "explain": "La préparation du dîner était en cours à sept heures. Avec I, on met was cooking.",

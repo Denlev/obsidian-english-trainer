@@ -161,20 +161,12 @@
       "examples": [
         {
           "en": "Loud voices agitated the dog.",
-          "ru": "Громкие голоса встревожили собаку."
-        },
-        {
-          "en": "Tenants are agitating for better heating.",
-          "ru": "Жильцы активно требуют улучшить отопление."
-        },
-        {
-          "en": "Loud alarms always agitate our dog, so we keep the volume low.",
-          "ru": "Громкие сигналы всегда нервируют нашу собаку, поэтому мы убавляем громкость.",
+          "ru": "Громкие голоса встревожили собаку.",
           "sense": 0
         },
         {
-          "en": "Parents are agitating for a safer crossing outside the school.",
-          "ru": "Родители добиваются, чтобы у школы сделали более безопасный переход.",
+          "en": "Tenants are agitating for better heating.",
+          "ru": "Жильцы активно требуют улучшить отопление.",
           "sense": 1
         },
         {
@@ -1441,26 +1433,18 @@
       "examples": [
         {
           "en": "The old clock tower is the town's best-known landmark.",
-          "ru": "Старая часовая башня — самая известная достопримечательность города."
+          "ru": "Старая часовая башня — самая известная достопримечательность города.",
+          "sense": 1
         },
         {
           "en": "The ruling was a landmark in the fight for equal pay.",
-          "ru": "Это решение стало вехой в борьбе за равную оплату труда."
+          "ru": "Это решение стало вехой в борьбе за равную оплату труда.",
+          "sense": 2
         },
         {
           "en": "Use the tall chimney as a landmark when you're walking back.",
           "ru": "На обратном пути ориентируйся на высокую трубу.",
           "sense": 0
-        },
-        {
-          "en": "The red lighthouse is the most famous landmark on this coast.",
-          "ru": "Красный маяк — самая известная достопримечательность этого побережья.",
-          "sense": 1
-        },
-        {
-          "en": "Opening our first shop was a landmark in the company's history.",
-          "ru": "Открытие первого магазина стало важной вехой в истории компании.",
-          "sense": 2
         }
       ]
     },
@@ -2500,26 +2484,18 @@
       "examples": [
         {
           "en": "The sky darkened just before the rain.",
-          "ru": "Перед самым дождём небо потемнело."
+          "ru": "Перед самым дождём небо потемнело.",
+          "sense": 0
         },
         {
           "en": "The news darkened the mood at the table.",
-          "ru": "Эта новость омрачила настроение за столом."
-        },
-        {
-          "en": "The sky darkened just before the rain started.",
-          "ru": "Небо потемнело незадолго до дождя.",
-          "sense": 0
+          "ru": "Эта новость омрачила настроение за столом.",
+          "sense": 2
         },
         {
           "en": "These thick curtains darken the room enough for daytime naps.",
           "ru": "Эти плотные шторы затемняют комнату так, что можно вздремнуть днём.",
           "sense": 1
-        },
-        {
-          "en": "The news darkened everyone's mood at dinner.",
-          "ru": "За ужином эта новость всем испортила настроение.",
-          "sense": 2
         }
       ]
     },
@@ -3117,26 +3093,18 @@
       "examples": [
         {
           "en": "The cat curled up beside the fire.",
-          "ru": "Кот свернулся клубком у камина."
+          "ru": "Кот свернулся клубком у камина.",
+          "sense": 1
         },
         {
           "en": "A dark curl fell across his forehead.",
-          "ru": "На лоб ему упал тёмный локон."
+          "ru": "На лоб ему упал тёмный локон.",
+          "sense": 2
         },
         {
           "en": "The edges of the paper curled as the glue dried.",
           "ru": "Края бумаги загнулись, когда клей высох.",
           "sense": 0
-        },
-        {
-          "en": "The cat curled into a ball on my lap.",
-          "ru": "Кошка свернулась клубком у меня на коленях.",
-          "sense": 1
-        },
-        {
-          "en": "A curl fell across her forehead as she bent down.",
-          "ru": "Когда она наклонилась, локон упал ей на лоб.",
-          "sense": 2
         }
       ]
     },
@@ -3589,20 +3557,12 @@
       "examples": [
         {
           "en": "Each claimant must provide proof of income.",
-          "ru": "Каждый заявитель должен подтвердить свой доход."
-        },
-        {
-          "en": "The claimant told the court that the goods had arrived damaged.",
-          "ru": "Истец сообщил суду, что товар доставили повреждённым."
-        },
-        {
-          "en": "Each claimant must show proof of income to receive the benefit.",
-          "ru": "Чтобы получить пособие, каждый заявитель должен подтвердить свой доход.",
+          "ru": "Каждый заявитель должен подтвердить свой доход.",
           "sense": 0
         },
         {
-          "en": "The claimant told the court why the contract was unfair.",
-          "ru": "Истец объяснил суду, почему условия договора были несправедливыми.",
+          "en": "The claimant told the court that the goods had arrived damaged.",
+          "ru": "Истец сообщил суду, что товар доставили повреждённым.",
           "sense": 1
         },
         {
@@ -3721,20 +3681,12 @@
       "examples": [
         {
           "en": "The doctor showed me where the injury was on my backbone.",
-          "ru": "Врач показал мне, в какой части позвоночника была травма."
-        },
-        {
-          "en": "Volunteers are the backbone of the food bank.",
-          "ru": "Работа продовольственного банка держится на волонтёрах."
-        },
-        {
-          "en": "The X-ray showed a small crack in one bone of his backbone.",
-          "ru": "На снимке была видна небольшая трещина в одном из позвонков.",
+          "ru": "Врач показал мне, в какой части позвоночника была травма.",
           "sense": 0
         },
         {
-          "en": "Volunteers are the backbone of our little community garden.",
-          "ru": "На волонтёрах держится наш небольшой общественный сад.",
+          "en": "Volunteers are the backbone of the food bank.",
+          "ru": "Работа продовольственного банка держится на волонтёрах.",
           "sense": 1
         },
         {
@@ -3819,20 +3771,12 @@
       "examples": [
         {
           "en": "The village sits beside a deep glacial lake.",
-          "ru": "Деревня находится у глубокого ледникового озера."
-        },
-        {
-          "en": "She gave him a glacial look and walked away.",
-          "ru": "Она бросила на него ледяной взгляд и ушла."
-        },
-        {
-          "en": "We hiked through a glacial valley surrounded by steep cliffs.",
-          "ru": "Мы прошли по долине, которую когда-то вырезал ледник, среди крутых скал.",
+          "ru": "Деревня находится у глубокого ледникового озера.",
           "sense": 0
         },
         {
-          "en": "She gave me a glacial stare when I mentioned the party.",
-          "ru": "Когда я упомянул вечеринку, она окинула меня ледяным взглядом.",
+          "en": "She gave him a glacial look and walked away.",
+          "ru": "Она бросила на него ледяной взгляд и ушла.",
           "sense": 1
         },
         {
@@ -3892,26 +3836,18 @@
       "examples": [
         {
           "en": "The lower price could spur more people to buy electric bikes.",
-          "ru": "Снижение цены может побудить больше людей купить электровелосипеды."
+          "ru": "Снижение цены может побудить больше людей купить электровелосипеды.",
+          "sense": 0
         },
         {
           "en": "One of his spurs caught on the stable door.",
-          "ru": "Одна из его шпор зацепилась за дверь конюшни."
-        },
-        {
-          "en": "Lower prices could spur more people to buy electric bikes.",
-          "ru": "Более низкие цены могут подтолкнуть больше людей к покупке электровелосипедов.",
-          "sense": 0
+          "ru": "Одна из его шпор зацепилась за дверь конюшни.",
+          "sense": 2
         },
         {
           "en": "The deadline was a spur to finish painting the kitchen.",
           "ru": "Срок подстегнул меня закончить покраску кухни.",
           "sense": 1
-        },
-        {
-          "en": "The rider touched the horse's side with a spur.",
-          "ru": "Всадник коснулся шпорой бока лошади.",
-          "sense": 2
         }
       ]
     },
@@ -4119,26 +4055,18 @@
       "examples": [
         {
           "en": "A wooden path crosses the swamp behind the farm.",
-          "ru": "Через болото за фермой проложен деревянный настил."
+          "ru": "Через болото за фермой проложен деревянный настил.",
+          "sense": 0
         },
         {
           "en": "Readers swamped the newspaper with letters of complaint.",
-          "ru": "Читатели завалили редакцию газеты письмами с жалобами."
-        },
-        {
-          "en": "Frogs croaked in the swamp behind the old house.",
-          "ru": "На болоте за старым домом квакали лягушки.",
-          "sense": 0
+          "ru": "Читатели завалили редакцию газеты письмами с жалобами.",
+          "sense": 2
         },
         {
           "en": "A wave swamped our little boat before we reached shore.",
           "ru": "Волна захлестнула нашу лодку, когда мы ещё не добрались до берега.",
           "sense": 1
-        },
-        {
-          "en": "I'm swamped with messages after just one day off.",
-          "ru": "Я всего день отдохнул, а меня уже завалили сообщениями.",
-          "sense": 2
         }
       ]
     },
@@ -4297,26 +4225,18 @@
       "examples": [
         {
           "en": "The pay rise will be retrospective to January.",
-          "ru": "Повышение зарплаты будет действовать задним числом с января."
+          "ru": "Повышение зарплаты будет действовать задним числом с января.",
+          "sense": 1
         },
         {
           "en": "The gallery is holding a retrospective of her work.",
-          "ru": "Галерея проводит ретроспективу её работ."
+          "ru": "Галерея проводит ретроспективу её работ.",
+          "sense": 2
         },
         {
           "en": "We wrote a retrospective article about the club's first ten years.",
           "ru": "Мы написали статью о том, как прошли первые десять лет жизни клуба.",
           "sense": 0
-        },
-        {
-          "en": "The new fee is retrospective, so last month's bookings cost more too.",
-          "ru": "Новый сбор действует задним числом, поэтому брони за прошлый месяц тоже обойдутся дороже.",
-          "sense": 1
-        },
-        {
-          "en": "The gallery's retrospective includes paintings from every decade of her career.",
-          "ru": "На ретроспективе в галерее есть картины из каждого десятилетия её творческой жизни.",
-          "sense": 2
         }
       ]
     },
@@ -4453,26 +4373,18 @@
       "examples": [
         {
           "en": "One blue jewel was missing from the crown.",
-          "ru": "На короне недоставало одного синего драгоценного камня."
+          "ru": "На короне недоставало одного синего драгоценного камня.",
+          "sense": 0
         },
         {
           "en": "The old theatre is the jewel of the neighbourhood.",
-          "ru": "Старинный театр — жемчужина района."
-        },
-        {
-          "en": "The ring held a single blue jewel cut into a square.",
-          "ru": "В кольцо был вставлен один синий камень квадратной огранки.",
-          "sense": 0
+          "ru": "Старинный театр — жемчужина района.",
+          "sense": 2
         },
         {
           "en": "She keeps her finest jewels in a safe at home.",
           "ru": "Свои самые дорогие украшения она хранит дома в сейфе.",
           "sense": 1
-        },
-        {
-          "en": "This little rose garden is a jewel of the neighbourhood.",
-          "ru": "Этот маленький розарий — настоящее украшение нашего района.",
-          "sense": 2
         }
       ]
     },
@@ -4749,20 +4661,12 @@
       "examples": [
         {
           "en": "There's an open tub of ice cream in the freezer.",
-          "ru": "В морозилке стоит открытая упаковка мороженого."
-        },
-        {
-          "en": "She filled the tub and sank into the hot water.",
-          "ru": "Она наполнила ванну и погрузилась в горячую воду."
-        },
-        {
-          "en": "I bought a tub of ice cream for dessert.",
-          "ru": "Я купил упаковку мороженого на десерт.",
+          "ru": "В морозилке стоит открытая упаковка мороженого.",
           "sense": 0
         },
         {
-          "en": "I soaked in the tub after a long day at work.",
-          "ru": "После долгого рабочего дня я полежал в ванне.",
+          "en": "She filled the tub and sank into the hot water.",
+          "ru": "Она наполнила ванну и погрузилась в горячую воду.",
           "sense": 1
         },
         {
@@ -4906,26 +4810,18 @@
       "examples": [
         {
           "en": "Tilt the bowl so the last drops run out.",
-          "ru": "Наклони миску, чтобы стекли последние капли."
+          "ru": "Наклони миску, чтобы стекли последние капли.",
+          "sense": 0
         },
         {
           "en": "The newspaper has a noticeable tilt towards the governing party.",
-          "ru": "Газета заметно благоволит правящей партии."
-        },
-        {
-          "en": "Tilt the pan so the oil runs to one side.",
-          "ru": "Наклони сковороду, чтобы масло стекло к одному краю.",
-          "sense": 0
+          "ru": "Газета заметно благоволит правящей партии.",
+          "sense": 2
         },
         {
           "en": "The tilt of the shelf made the marbles roll off.",
           "ru": "Полка стояла под наклоном, и шарики с неё скатились.",
           "sense": 1
-        },
-        {
-          "en": "The newspaper's tilt toward the mayor showed in its election coverage.",
-          "ru": "По тому, как газета освещала выборы, было видно, что она на стороне мэра.",
-          "sense": 2
         }
       ]
     },
@@ -5170,20 +5066,12 @@
       "examples": [
         {
           "en": "I need a rhyme for the word rain.",
-          "ru": "Мне нужна рифма к слову «дождь»."
-        },
-        {
-          "en": "In English, blue rhymes with shoe.",
-          "ru": "Английские слова «блу» и «шу» рифмуются."
-        },
-        {
-          "en": "There's a perfect rhyme between the words light and night.",
-          "ru": "Английские слова light и night отлично рифмуются.",
+          "ru": "Мне нужна рифма к слову «дождь».",
           "sense": 0
         },
         {
-          "en": "Does the word blue rhyme with shoe?",
-          "ru": "Английское слово blue рифмуется с shoe?",
+          "en": "In English, blue rhymes with shoe.",
+          "ru": "Английские слова «блу» и «шу» рифмуются.",
           "sense": 1
         },
         {
@@ -5354,26 +5242,18 @@
       "examples": [
         {
           "en": "Divers spotted the wreck near the harbour entrance.",
-          "ru": "Водолазы заметили затонувшее судно у входа в гавань."
+          "ru": "Водолазы заметили затонувшее судно у входа в гавань.",
+          "sense": 0
         },
         {
           "en": "A burst pipe wrecked our plans to open on Monday.",
-          "ru": "Прорыв трубы сорвал наши планы открыться в понедельник."
-        },
-        {
-          "en": "Divers found the wreck on the seabed near the harbour.",
-          "ru": "Водолазы нашли обломки судна на дне недалеко от порта.",
-          "sense": 0
+          "ru": "Прорыв трубы сорвал наши планы открыться в понедельник.",
+          "sense": 2
         },
         {
           "en": "After years in the rain, the old shed was a wreck.",
           "ru": "За годы под дождём старый сарай совсем развалился.",
           "sense": 1
-        },
-        {
-          "en": "A broken oven wrecked our plans for Sunday lunch.",
-          "ru": "Из-за сломанной духовки все наши планы на воскресный обед пошли прахом.",
-          "sense": 2
         }
       ]
     },
@@ -5651,26 +5531,18 @@
       "examples": [
         {
           "en": "Take your muddy shoes off before you come in.",
-          "ru": "Сними грязные ботинки, прежде чем войти."
+          "ru": "Сними грязные ботинки, прежде чем войти.",
+          "sense": 0
         },
         {
           "en": "That extra rule will only muddy the issue.",
-          "ru": "Это дополнительное правило только запутает дело."
-        },
-        {
-          "en": "Leave your muddy boots by the door, please.",
-          "ru": "Оставь грязные ботинки у двери, пожалуйста.",
-          "sense": 0
+          "ru": "Это дополнительное правило только запутает дело.",
+          "sense": 2
         },
         {
           "en": "After the storm, muddy water flowed out of the stream.",
           "ru": "После бури из ручья потекла мутная вода.",
           "sense": 1
-        },
-        {
-          "en": "Adding more exceptions will only muddy the issue.",
-          "ru": "Если добавить ещё исключений, разобраться в вопросе будет только сложнее.",
-          "sense": 2
         }
       ]
     },
@@ -5749,26 +5621,18 @@
       "examples": [
         {
           "en": "The judge ruled that the committee's appointment was illegitimate.",
-          "ru": "Судья постановил, что комитет был назначен незаконно."
+          "ru": "Судья постановил, что комитет был назначен незаконно.",
+          "sense": 0
         },
         {
           "en": "His illegitimate daughter appears only briefly in the family records.",
-          "ru": "Его внебрачная дочь лишь мельком упоминается в семейных записях."
-        },
-        {
-          "en": "The judge ruled that the search was illegitimate without a warrant.",
-          "ru": "Судья признал обыск без ордера незаконным.",
-          "sense": 0
+          "ru": "Его внебрачная дочь лишь мельком упоминается в семейных записях.",
+          "sense": 2
         },
         {
           "en": "It's illegitimate to dismiss her idea just because she's new.",
           "ru": "Несправедливо отмахиваться от её идеи только потому, что она новенькая.",
           "sense": 1
-        },
-        {
-          "en": "The old register described children born outside marriage as illegitimate.",
-          "ru": "В старой книге записей детей, рождённых вне брака, называли незаконнорождёнными.",
-          "sense": 2
         }
       ]
     },
@@ -5986,20 +5850,12 @@
       "examples": [
         {
           "en": "The company was on the verge of closing.",
-          "ru": "Компания была на грани закрытия."
-        },
-        {
-          "en": "Wildflowers grow on the verge outside our house.",
-          "ru": "На обочине перед нашим домом растут полевые цветы."
-        },
-        {
-          "en": "I was on the verge of laughing when she winked.",
-          "ru": "Я чуть не рассмеялся, когда она мне подмигнула.",
+          "ru": "Компания была на грани закрытия.",
           "sense": 0
         },
         {
-          "en": "Daisies grew on the verge beside the road.",
-          "ru": "На травяной обочине росли маргаритки.",
+          "en": "Wildflowers grow on the verge outside our house.",
+          "ru": "На обочине перед нашим домом растут полевые цветы.",
           "sense": 1
         },
         {
@@ -6255,20 +6111,12 @@
       "examples": [
         {
           "en": "The tractor barely fitted through the stone gateway.",
-          "ru": "Трактор едва прошёл в каменные ворота."
-        },
-        {
-          "en": "For many students, the course is a gateway to further study.",
-          "ru": "Для многих студентов этот курс открывает путь к дальнейшему обучению."
-        },
-        {
-          "en": "A delivery van barely fit through the narrow gateway.",
-          "ru": "Фургон доставки едва проехал через узкие ворота.",
+          "ru": "Трактор едва прошёл в каменные ворота.",
           "sense": 0
         },
         {
-          "en": "The evening class was my gateway to a career in design.",
-          "ru": "С вечерних курсов началась моя карьера в дизайне.",
+          "en": "For many students, the course is a gateway to further study.",
+          "ru": "Для многих студентов этот курс открывает путь к дальнейшему обучению.",
           "sense": 1
         },
         {
@@ -6773,26 +6621,18 @@
       "examples": [
         {
           "en": "Beans are a staple in many local dishes.",
-          "ru": "Фасоль — один из основных продуктов в местной кухне."
+          "ru": "Фасоль — один из основных продуктов в местной кухне.",
+          "sense": 0
         },
         {
           "en": "Please staple the receipt to the form.",
-          "ru": "Прикрепите чек к бланку степлером."
-        },
-        {
-          "en": "Rice is a staple in our house because it's cheap and filling.",
-          "ru": "У нас дома рис едят постоянно: он недорогой и сытный.",
-          "sense": 0
+          "ru": "Прикрепите чек к бланку степлером.",
+          "sense": 2
         },
         {
           "en": "A bent staple was all that held the receipts together.",
           "ru": "Чеки держались на одной погнутой скобе.",
           "sense": 1
-        },
-        {
-          "en": "Could you staple these three pages together for me?",
-          "ru": "Можешь скрепить мне эти три страницы степлером?",
-          "sense": 2
         }
       ]
     },
@@ -7191,26 +7031,18 @@
       "examples": [
         {
           "en": "We hauled the boat up the beach before dark.",
-          "ru": "До темноты мы вытащили лодку на берег."
+          "ru": "До темноты мы вытащили лодку на берег.",
+          "sense": 0
         },
         {
           "en": "The fishermen returned with their biggest haul of the season.",
-          "ru": "Рыбаки вернулись с самым большим уловом за сезон."
-        },
-        {
-          "en": "We hauled the sofa up two flights of stairs.",
-          "ru": "Мы втащили диван на два лестничных пролёта.",
-          "sense": 0
+          "ru": "Рыбаки вернулись с самым большим уловом за сезон.",
+          "sense": 2
         },
         {
           "en": "Trucks haul fresh fruit from the farms to city markets.",
           "ru": "Грузовики возят свежие фрукты с ферм на городские рынки.",
           "sense": 1
-        },
-        {
-          "en": "We brought home a huge haul of apples from the orchard.",
-          "ru": "Мы привезли из сада целую гору яблок.",
-          "sense": 2
         }
       ]
     },
@@ -7342,20 +7174,12 @@
       "examples": [
         {
           "en": "A wooden planter stood beside the front door.",
-          "ru": "У входной двери стояло деревянное кашпо."
-        },
-        {
-          "en": "The museum tells the story of a wealthy sugar planter.",
-          "ru": "В музее рассказывают историю богатого владельца плантации сахарного тростника."
-        },
-        {
-          "en": "I planted mint in a blue planter by the front door.",
-          "ru": "Я посадил мяту в синее кашпо у входной двери.",
+          "ru": "У входной двери стояло деревянное кашпо.",
           "sense": 0
         },
         {
-          "en": "Her grandfather was a tea planter who owned land in the hills.",
-          "ru": "Её дед владел чайной плантацией в горах.",
+          "en": "The museum tells the story of a wealthy sugar planter.",
+          "ru": "В музее рассказывают историю богатого владельца плантации сахарного тростника.",
           "sense": 1
         },
         {
@@ -7551,20 +7375,12 @@
       "examples": [
         {
           "en": "The doctor suggested a less invasive procedure.",
-          "ru": "Врач предложил менее инвазивную процедуру."
-        },
-        {
-          "en": "Volunteers removed invasive plants from the riverbank.",
-          "ru": "Волонтёры удалили с берега реки инвазивные растения."
-        },
-        {
-          "en": "The doctor suggested an ultrasound before trying any invasive tests.",
-          "ru": "Врач предложил сначала сделать УЗИ, прежде чем переходить к обследованиям с вмешательством.",
+          "ru": "Врач предложил менее инвазивную процедуру.",
           "sense": 0
         },
         {
-          "en": "Invasive plants are crowding out the wildflowers along the trail.",
-          "ru": "Инвазивные растения вытесняют полевые цветы вдоль тропы.",
+          "en": "Volunteers removed invasive plants from the riverbank.",
+          "ru": "Волонтёры удалили с берега реки инвазивные растения.",
           "sense": 1
         },
         {
@@ -7954,26 +7770,18 @@
       "examples": [
         {
           "en": "A stout man in a blue coat opened the door.",
-          "ru": "Дверь открыл полный мужчина в синем пальто."
+          "ru": "Дверь открыл полный мужчина в синем пальто.",
+          "sense": 0
         },
         {
           "en": "She ordered a pint of stout at the bar.",
-          "ru": "У барной стойки она заказала пинту стаута."
-        },
-        {
-          "en": "A stout man in a red coat held the door for us.",
-          "ru": "Полный мужчина в красном пальто придержал нам дверь.",
-          "sense": 0
+          "ru": "У барной стойки она заказала пинту стаута.",
+          "sense": 2
         },
         {
           "en": "Use a stout rope to tie the canoe to the dock.",
           "ru": "Привяжи каноэ к причалу прочной верёвкой.",
           "sense": 1
-        },
-        {
-          "en": "He ordered a pint of stout with his pie.",
-          "ru": "К пирогу он заказал пинту тёмного пива.",
-          "sense": 2
         }
       ]
     },
@@ -8226,26 +8034,18 @@
       "examples": [
         {
           "en": "Apples rot quickly if you leave them in a warm room.",
-          "ru": "Если оставить яблоки в тёплой комнате, они быстро сгниют."
+          "ru": "Если оставить яблоки в тёплой комнате, они быстро сгниют.",
+          "sense": 0
         },
         {
           "en": "Don't listen to him. He's talking rot.",
-          "ru": "Не слушай его. Он несёт чушь."
-        },
-        {
-          "en": "The apples will rot if you leave them in that bag.",
-          "ru": "Яблоки сгниют, если оставить их в этом пакете.",
-          "sense": 0
+          "ru": "Не слушай его. Он несёт чушь.",
+          "sense": 2
         },
         {
           "en": "Rot had spread from the window frame to the floorboards.",
           "ru": "Гниль с оконной рамы перекинулась на половицы.",
           "sense": 1
-        },
-        {
-          "en": "That's absolute rot, and I can show you the receipt.",
-          "ru": "Да это полная чушь, могу показать тебе чек.",
-          "sense": 2
         }
       ]
     },
@@ -8386,20 +8186,12 @@
       "examples": [
         {
           "en": "The apples were still crisp after a week.",
-          "ru": "Даже через неделю яблоки оставались хрустящими."
-        },
-        {
-          "en": "The new lens produces crisp images in low light.",
-          "ru": "Новый объектив даёт чёткие снимки при слабом освещении."
-        },
-        {
-          "en": "These apples are still crisp after a week in the fridge.",
-          "ru": "Эти яблоки всё ещё хрустят, хотя уже неделю лежат в холодильнике.",
+          "ru": "Даже через неделю яблоки оставались хрустящими.",
           "sense": 0
         },
         {
-          "en": "The video looks crisp even on a large screen.",
-          "ru": "Видео выглядит чётким даже на большом экране.",
+          "en": "The new lens produces crisp images in low light.",
+          "ru": "Новый объектив даёт чёткие снимки при слабом освещении.",
           "sense": 1
         },
         {
@@ -8749,20 +8541,12 @@
       "examples": [
         {
           "en": "The keeper fed the seals just before noon.",
-          "ru": "Смотритель покормил тюленей незадолго до полудня."
-        },
-        {
-          "en": "The keeper pushed the ball over the bar.",
-          "ru": "Вратарь перевёл мяч через перекладину."
-        },
-        {
-          "en": "The keeper feeds the penguins every morning at nine.",
-          "ru": "Смотритель кормит пингвинов каждое утро в девять.",
+          "ru": "Смотритель покормил тюленей незадолго до полудня.",
           "sense": 0
         },
         {
-          "en": "Our keeper saved two penalties in the final minutes.",
-          "ru": "Наш вратарь отбил два пенальти в последние минуты.",
+          "en": "The keeper pushed the ball over the bar.",
+          "ru": "Вратарь перевёл мяч через перекладину.",
           "sense": 1
         },
         {
@@ -8798,26 +8582,18 @@
       "examples": [
         {
           "en": "The instructor checked my harness before I started climbing.",
-          "ru": "Инструктор проверил мою страховочную обвязку перед подъёмом."
+          "ru": "Инструктор проверил мою страховочную обвязку перед подъёмом.",
+          "sense": 0
         },
         {
           "en": "The mill was built to harness the power of the river.",
-          "ru": "Мельницу построили, чтобы использовать силу течения реки."
-        },
-        {
-          "en": "The climbing instructor checked my harness before I left the ground.",
-          "ru": "Инструктор по скалолазанию проверил мою страховочную обвязку, прежде чем я полез вверх.",
-          "sense": 0
+          "ru": "Мельницу построили, чтобы использовать силу течения реки.",
+          "sense": 2
         },
         {
           "en": "She fitted a harness to the pony before attaching the cart.",
           "ru": "Она надела на пони сбрую, а потом прицепила тележку.",
           "sense": 1
-        },
-        {
-          "en": "We harness the wind to generate power for the village.",
-          "ru": "Мы используем энергию ветра, чтобы обеспечить деревню электричеством.",
-          "sense": 2
         }
       ]
     },
@@ -8900,20 +8676,12 @@
       "examples": [
         {
           "en": "Without the missing letter, his reasons remain a matter of conjecture.",
-          "ru": "Без пропавшего письма о его мотивах остаётся лишь гадать."
-        },
-        {
-          "en": "The students tried to prove a conjecture about prime numbers.",
-          "ru": "Студенты пытались доказать гипотезу о простых числах."
-        },
-        {
-          "en": "Without a letter or a diary, her reasons remain a matter of conjecture.",
-          "ru": "Без письма или дневника о её причинах можно только гадать.",
+          "ru": "Без пропавшего письма о его мотивах остаётся лишь гадать.",
           "sense": 0
         },
         {
-          "en": "The lecturer explained why nobody had managed to prove the conjecture.",
-          "ru": "Преподаватель объяснил, почему эту гипотезу пока никому не удалось доказать.",
+          "en": "The students tried to prove a conjecture about prime numbers.",
+          "ru": "Студенты пытались доказать гипотезу о простых числах.",
           "sense": 1
         },
         {
@@ -9242,20 +9010,12 @@
       "examples": [
         {
           "en": "We gasped when the lights revealed the finished painting.",
-          "ru": "Мы ахнули, когда в свете ламп увидели законченную картину."
-        },
-        {
-          "en": "After the last sprint, he was gasping for breath.",
-          "ru": "После последнего рывка он никак не мог отдышаться."
-        },
-        {
-          "en": "I gasped when I saw how much the repair would cost.",
-          "ru": "Я ахнул, когда увидел, сколько будет стоить ремонт.",
+          "ru": "Мы ахнули, когда в свете ламп увидели законченную картину.",
           "sense": 0
         },
         {
-          "en": "He was gasping for breath after running up four flights of stairs.",
-          "ru": "Пробежав четыре лестничных пролёта, он никак не мог отдышаться.",
+          "en": "After the last sprint, he was gasping for breath.",
+          "ru": "После последнего рывка он никак не мог отдышаться.",
           "sense": 1
         },
         {
@@ -9481,26 +9241,18 @@
       "examples": [
         {
           "en": "Water slopped over the rim as I carried the bucket.",
-          "ru": "Пока я нёс ведро, вода расплёскивалась через край."
+          "ru": "Пока я нёс ведро, вода расплёскивалась через край.",
+          "sense": 0
         },
         {
           "en": "The pigs came running when they heard the slop bucket.",
-          "ru": "Свиньи прибежали на звук ведра с помоями."
-        },
-        {
-          "en": "Soup slopped over the rim as I carried the bowl upstairs.",
-          "ru": "Когда я нёс миску наверх, суп выплеснулся через край.",
-          "sense": 0
+          "ru": "Свиньи прибежали на звук ведра с помоями.",
+          "sense": 2
         },
         {
           "en": "He slopped coffee onto the table while trying to fill my cup.",
           "ru": "Он расплескал кофе по столу, пока наливал мне чашку.",
           "sense": 1
-        },
-        {
-          "en": "We took a bucket of slop from the kitchen to the pigs.",
-          "ru": "Мы отнесли свиньям ведро кухонных объедков.",
-          "sense": 2
         }
       ]
     },
@@ -9661,26 +9413,18 @@
       "examples": [
         {
           "en": "The rule is a relic of the town's days as a port.",
-          "ru": "Это правило осталось с тех времён, когда город был портом."
+          "ru": "Это правило осталось с тех времён, когда город был портом.",
+          "sense": 0
         },
         {
           "en": "Pilgrims came to pray before the saint's relics.",
-          "ru": "Паломники приезжали помолиться перед мощами святого."
-        },
-        {
-          "en": "The fax machine in our office is a relic from the nineties.",
-          "ru": "Факс у нас в офисе — пережиток девяностых.",
-          "sense": 0
+          "ru": "Паломники приезжали помолиться перед мощами святого.",
+          "sense": 2
         },
         {
           "en": "The museum keeps a bronze helmet as a relic of the town's past.",
           "ru": "В музее хранится бронзовый шлем — реликвия из прошлого города.",
           "sense": 1
-        },
-        {
-          "en": "The chapel houses a relic said to be a saint's finger bone.",
-          "ru": "В часовне хранятся мощи, предположительно кость пальца святого.",
-          "sense": 2
         }
       ]
     },
@@ -9867,26 +9611,18 @@
       "examples": [
         {
           "en": "The bank keeps the original documents in a vault.",
-          "ru": "Банк хранит подлинники документов в защищённом хранилище."
+          "ru": "Банк хранит подлинники документов в защищённом хранилище.",
+          "sense": 0
         },
         {
           "en": "She vaulted over the low fence and kept running.",
-          "ru": "Она перемахнула через низкий забор и побежала дальше."
-        },
-        {
-          "en": "The jeweller locks the diamonds in a vault every night.",
-          "ru": "Ювелир каждый вечер запирает бриллианты в защищённом хранилище.",
-          "sense": 0
+          "ru": "Она перемахнула через низкий забор и побежала дальше.",
+          "sense": 2
         },
         {
           "en": "We looked up at the stone vault above the church aisle.",
           "ru": "Мы подняли голову и посмотрели на каменный свод над проходом в церкви.",
           "sense": 1
-        },
-        {
-          "en": "She put both hands on the rail and vaulted over it.",
-          "ru": "Она опёрлась обеими руками о перила и перепрыгнула через них.",
-          "sense": 2
         }
       ]
     },
@@ -10197,20 +9933,12 @@
       "examples": [
         {
           "en": "Don't stray from the path once you reach the woods.",
-          "ru": "Когда дойдёшь до леса, не сходи с тропы."
-        },
-        {
-          "en": "A stray cat sometimes sleeps under our steps.",
-          "ru": "Под нашими ступеньками иногда спит бездомная кошка."
-        },
-        {
-          "en": "We strayed from the marked trail and ended up in a field.",
-          "ru": "Мы сбились с обозначенной тропы и вышли в поле.",
+          "ru": "Когда дойдёшь до леса, не сходи с тропы.",
           "sense": 0
         },
         {
-          "en": "A stray cat had been sleeping under our porch for days.",
-          "ru": "Бездомная кошка уже несколько дней ночевала под нашим крыльцом.",
+          "en": "A stray cat sometimes sleeps under our steps.",
+          "ru": "Под нашими ступеньками иногда спит бездомная кошка.",
           "sense": 1
         },
         {
@@ -10275,20 +10003,12 @@
       "examples": [
         {
           "en": "We practised first aid on a dummy.",
-          "ru": "Мы тренировались оказывать первую помощь на манекене."
-        },
-        {
-          "en": "The baby dropped her dummy on the floor.",
-          "ru": "Малышка уронила пустышку на пол."
-        },
-        {
-          "en": "The shop put a winter coat on the dummy by the door.",
-          "ru": "В магазине на манекен у входа надели зимнее пальто.",
+          "ru": "Мы тренировались оказывать первую помощь на манекене.",
           "sense": 0
         },
         {
-          "en": "The baby stopped crying as soon as she found her dummy.",
-          "ru": "Малышка перестала плакать, как только нашла свою соску.",
+          "en": "The baby dropped her dummy on the floor.",
+          "ru": "Малышка уронила пустышку на пол.",
           "sense": 1
         },
         {
@@ -10687,26 +10407,18 @@
       "examples": [
         {
           "en": "Blueberries grow well in acidic soil.",
-          "ru": "Голубика хорошо растёт на кислой почве."
+          "ru": "Голубика хорошо растёт на кислой почве.",
+          "sense": 0
         },
         {
           "en": "He ended the review with an acidic remark about the ending.",
-          "ru": "В конце отзыва он язвительно высказался о развязке."
-        },
-        {
-          "en": "Blueberries grow best in acidic soil with a pH around five.",
-          "ru": "Голубика лучше всего растёт в кислой почве с pH около пяти.",
-          "sense": 0
+          "ru": "В конце отзыва он язвительно высказался о развязке.",
+          "sense": 2
         },
         {
           "en": "The sauce tasted too acidic, so I added a pinch of sugar.",
           "ru": "Соус оказался слишком кислым, и я добавил щепотку сахара.",
           "sense": 1
-        },
-        {
-          "en": "His acidic reply about my cooking made everyone at the table uncomfortable.",
-          "ru": "От его едкого замечания о моей стряпне всем за столом стало неловко.",
-          "sense": 2
         }
       ]
     },
@@ -10926,20 +10638,12 @@
       "examples": [
         {
           "en": "We took a flask of tea on the walk.",
-          "ru": "Мы взяли на прогулку термос с чаем."
-        },
-        {
-          "en": "The students poured the liquid into a glass flask.",
-          "ru": "Ученики перелили жидкость в стеклянную колбу."
-        },
-        {
-          "en": "I poured hot tea from my flask halfway up the hill.",
-          "ru": "На полпути к вершине я налил себе горячего чая из термоса.",
+          "ru": "Мы взяли на прогулку термос с чаем.",
           "sense": 0
         },
         {
-          "en": "We poured the solution into a glass flask with a narrow neck.",
-          "ru": "Мы перелили раствор в стеклянную колбу с узким горлышком.",
+          "en": "The students poured the liquid into a glass flask.",
+          "ru": "Ученики перелили жидкость в стеклянную колбу.",
           "sense": 1
         },
         {
@@ -10975,26 +10679,18 @@
       "examples": [
         {
           "en": "The lender contacted customers with delinquent accounts.",
-          "ru": "Кредитор связался с клиентами, допустившими просрочку платежей."
+          "ru": "Кредитор связался с клиентами, допустившими просрочку платежей.",
+          "sense": 0
         },
         {
           "en": "The film follows a teenage delinquent who takes up boxing.",
-          "ru": "В фильме рассказывается о подростке-правонарушителе, который начинает заниматься боксом."
-        },
-        {
-          "en": "The bank sent a reminder about a delinquent loan payment.",
-          "ru": "Банк прислал напоминание о просроченном платеже по кредиту.",
-          "sense": 0
+          "ru": "В фильме рассказывается о подростке-правонарушителе, который начинает заниматься боксом.",
+          "sense": 2
         },
         {
           "en": "The centre helps delinquent teens who have been caught stealing.",
           "ru": "В центре помогают подросткам, которых поймали на воровстве.",
           "sense": 1
-        },
-        {
-          "en": "The film follows a young delinquent who's been arrested several times.",
-          "ru": "Фильм о молодом правонарушителе, которого уже несколько раз арестовывали.",
-          "sense": 2
         }
       ]
     },
@@ -11102,26 +10798,18 @@
       "examples": [
         {
           "en": "I closed the curtain to cut the glare on the screen.",
-          "ru": "Я задёрнул штору, чтобы убрать блики с экрана."
+          "ru": "Я задёрнул штору, чтобы убрать блики с экрана.",
+          "sense": 0
         },
         {
           "en": "Dad glared at me when I interrupted again.",
-          "ru": "Папа сердито посмотрел на меня, когда я снова его перебил."
-        },
-        {
-          "en": "I lowered the blinds to cut the glare on my screen.",
-          "ru": "Я опустил жалюзи, чтобы на экране не было бликов.",
-          "sense": 0
+          "ru": "Папа сердито посмотрел на меня, когда я снова его перебил.",
+          "sense": 2
         },
         {
           "en": "She gave me a furious glare when I interrupted her.",
           "ru": "Она сердито на меня посмотрела, когда я её перебил.",
           "sense": 1
-        },
-        {
-          "en": "She glared at me when I read her message aloud.",
-          "ru": "Она сердито уставилась на меня, когда я прочитал её сообщение вслух.",
-          "sense": 2
         }
       ]
     },
@@ -11262,20 +10950,12 @@
       "examples": [
         {
           "en": "Chew each bite well before you swallow.",
-          "ru": "Хорошо прожёвывай каждый кусок, прежде чем проглотить."
-        },
-        {
-          "en": "The puppy chewed the corner of my notebook.",
-          "ru": "Щенок погрыз угол моей тетради."
-        },
-        {
-          "en": "Chew each bite well before you swallow it.",
-          "ru": "Хорошо пережёвывай каждый кусочек, прежде чем проглотить.",
+          "ru": "Хорошо прожёвывай каждый кусок, прежде чем проглотить.",
           "sense": 0
         },
         {
-          "en": "He chewed the end of his pencil while he thought.",
-          "ru": "Он грыз кончик карандаша, пока думал.",
+          "en": "The puppy chewed the corner of my notebook.",
+          "ru": "Щенок погрыз угол моей тетради.",
           "sense": 1
         },
         {
@@ -11417,20 +11097,12 @@
       "examples": [
         {
           "en": "They conversed quietly while everyone else watched the film.",
-          "ru": "Они тихо беседовали, пока остальные смотрели фильм."
-        },
-        {
-          "en": "Every square is a rectangle, but the converse is false.",
-          "ru": "Любой квадрат — прямоугольник, но обратное утверждение неверно."
-        },
-        {
-          "en": "We conversed in the kitchen while the kettle boiled.",
-          "ru": "Мы болтали на кухне, пока закипал чайник.",
+          "ru": "Они тихо беседовали, пока остальные смотрели фильм.",
           "sense": 0
         },
         {
-          "en": "Every square is a rectangle, but the converse isn't true.",
-          "ru": "Каждый квадрат — прямоугольник, но обратное неверно.",
+          "en": "Every square is a rectangle, but the converse is false.",
+          "ru": "Любой квадрат — прямоугольник, но обратное утверждение неверно.",
           "sense": 1
         },
         {
@@ -11491,20 +11163,12 @@
       "examples": [
         {
           "en": "Her resonant voice filled the small hall.",
-          "ru": "Её звучный голос заполнил небольшой зал."
-        },
-        {
-          "en": "The image of an empty chair was especially resonant for him.",
-          "ru": "Образ пустого стула особенно глубоко его тронул."
-        },
-        {
-          "en": "His resonant voice carried easily to the back of the hall.",
-          "ru": "Его глубокий, звучный голос был хорошо слышен даже в конце зала.",
+          "ru": "Её звучный голос заполнил небольшой зал.",
           "sense": 0
         },
         {
-          "en": "Her story about leaving home was deeply resonant for many listeners.",
-          "ru": "Её рассказ об отъезде из дома сильно тронул многих слушателей.",
+          "en": "The image of an empty chair was especially resonant for him.",
+          "ru": "Образ пустого стула особенно глубоко его тронул.",
           "sense": 1
         },
         {
@@ -11598,26 +11262,18 @@
       "examples": [
         {
           "en": "The old plastic had become brittle and cracked in my hands.",
-          "ru": "Старый пластик стал ломким и треснул у меня в руках."
+          "ru": "Старый пластик стал ломким и треснул у меня в руках.",
+          "sense": 0
         },
         {
           "en": "She gave a brittle laugh and changed the subject.",
-          "ru": "Она натянуто рассмеялась и сменила тему."
-        },
-        {
-          "en": "The old plastic had become so brittle that it snapped in my hand.",
-          "ru": "Старый пластик стал таким хрупким, что треснул у меня в руке.",
-          "sense": 0
+          "ru": "Она натянуто рассмеялась и сменила тему.",
+          "sense": 2
         },
         {
           "en": "Their brittle friendship fell apart after one small disagreement.",
           "ru": "Их непрочная дружба развалилась после одного мелкого спора.",
           "sense": 1
-        },
-        {
-          "en": "She gave a brittle laugh and quickly changed the subject.",
-          "ru": "Она натянуто рассмеялась и быстро сменила тему.",
-          "sense": 2
         }
       ]
     },
@@ -11676,20 +11332,12 @@
       "examples": [
         {
           "en": "A fresh pastry on Fridays is my little indulgence.",
-          "ru": "По пятницам я балую себя свежей выпечкой."
-        },
-        {
-          "en": "She smiled with indulgence at the child's long explanation.",
-          "ru": "Выслушивая длинное объяснение ребёнка, она снисходительно улыбалась."
-        },
-        {
-          "en": "A slice of chocolate cake is my usual Friday indulgence.",
-          "ru": "По пятницам я обычно балую себя кусочком шоколадного торта.",
+          "ru": "По пятницам я балую себя свежей выпечкой.",
           "sense": 0
         },
         {
-          "en": "The teacher treated our silly excuses with surprising indulgence.",
-          "ru": "Учитель отнёсся к нашим нелепым оправданиям на удивление снисходительно.",
+          "en": "She smiled with indulgence at the child's long explanation.",
+          "ru": "Выслушивая длинное объяснение ребёнка, она снисходительно улыбалась.",
           "sense": 1
         },
         {
@@ -11803,20 +11451,12 @@
       "examples": [
         {
           "en": "The board voted to override the manager's decision.",
-          "ru": "Совет проголосовал за отмену решения руководителя."
-        },
-        {
-          "en": "Press this switch to override the automatic timer.",
-          "ru": "Нажмите этот выключатель, чтобы отключить автоматический таймер."
-        },
-        {
-          "en": "The board voted to override the chair's decision to close the library.",
-          "ru": "Совет проголосовал за отмену решения председателя закрыть библиотеку.",
+          "ru": "Совет проголосовал за отмену решения руководителя.",
           "sense": 0
         },
         {
-          "en": "Press this button to override the automatic temperature setting.",
-          "ru": "Нажми эту кнопку, чтобы отключить автоматическую регулировку температуры.",
+          "en": "Press this switch to override the automatic timer.",
+          "ru": "Нажмите этот выключатель, чтобы отключить автоматический таймер.",
           "sense": 1
         },
         {
@@ -11934,26 +11574,18 @@
       "examples": [
         {
           "en": "The drummer gave the song an elemental force.",
-          "ru": "Ударные придали песне первозданную силу."
+          "ru": "Ударные придали песне первозданную силу.",
+          "sense": 1
         },
         {
           "en": "The sample contained elemental copper as well as copper compounds.",
-          "ru": "Образец содержал и чистую медь, и её соединения."
+          "ru": "Образец содержал и чистую медь, и её соединения.",
+          "sense": 2
         },
         {
           "en": "She felt an elemental fear when she realised her child was missing.",
           "ru": "Когда она поняла, что ребёнок пропал, её охватил первобытный страх.",
           "sense": 0
-        },
-        {
-          "en": "We felt the elemental force of the wind as trees bent around us.",
-          "ru": "Мы ощутили всю силу ветра, когда вокруг нас гнулись деревья.",
-          "sense": 1
-        },
-        {
-          "en": "The rock contains tiny flakes of elemental gold.",
-          "ru": "В камне есть крошечные чешуйки чистого золота.",
-          "sense": 2
         }
       ]
     },
@@ -12218,20 +11850,12 @@
       "examples": [
         {
           "en": "Without proper care, the damaged tissue may degenerate.",
-          "ru": "Без надлежащего ухода повреждённая ткань может начать разрушаться."
-        },
-        {
-          "en": "The debate soon degenerated into a shouting match.",
-          "ru": "Дискуссия быстро переросла в перепалку."
-        },
-        {
-          "en": "Without regular upkeep, the building gradually degenerated into a damp, crumbling ruin.",
-          "ru": "Без ухода здание постепенно превратилось в сырые, осыпающиеся развалины.",
+          "ru": "Без надлежащего ухода повреждённая ткань может начать разрушаться.",
           "sense": 0
         },
         {
-          "en": "The discussion degenerated into a shouting match over the parking spaces.",
-          "ru": "Обсуждение парковочных мест переросло в перепалку с криками.",
+          "en": "The debate soon degenerated into a shouting match.",
+          "ru": "Дискуссия быстро переросла в перепалку.",
           "sense": 1
         },
         {
@@ -12296,20 +11920,12 @@
       "examples": [
         {
           "en": "My father went bald in his thirties.",
-          "ru": "Мой отец облысел, когда ему было за тридцать."
-        },
-        {
-          "en": "The mechanic warned me that both rear tyres were bald.",
-          "ru": "Механик предупредил меня, что протектор на обеих задних шинах стёрся."
-        },
-        {
-          "en": "My dad went bald before he turned thirty.",
-          "ru": "Папа облысел ещё до тридцати.",
+          "ru": "Мой отец облысел, когда ему было за тридцать.",
           "sense": 0
         },
         {
-          "en": "The mechanic pointed out that both rear tyres were bald.",
-          "ru": "Механик показал, что обе задние шины совсем лысые.",
+          "en": "The mechanic warned me that both rear tyres were bald.",
+          "ru": "Механик предупредил меня, что протектор на обеих задних шинах стёрся.",
           "sense": 1
         },
         {
@@ -12370,20 +11986,12 @@
       "examples": [
         {
           "en": "I'll take that as a compliment.",
-          "ru": "Я приму это за комплимент."
-        },
-        {
-          "en": "The conductor complimented the choir on its clear singing.",
-          "ru": "Дирижёр похвалил хор за чистое пение."
-        },
-        {
-          "en": "She gave me a lovely compliment about my homemade bread.",
-          "ru": "Она очень приятно отозвалась о моём домашнем хлебе.",
+          "ru": "Я приму это за комплимент.",
           "sense": 0
         },
         {
-          "en": "He complimented me on how clearly I explained the rules.",
-          "ru": "Он похвалил меня за то, что я понятно объяснил правила.",
+          "en": "The conductor complimented the choir on its clear singing.",
+          "ru": "Дирижёр похвалил хор за чистое пение.",
           "sense": 1
         },
         {
@@ -12472,26 +12080,18 @@
       "examples": [
         {
           "en": "We carried the sofa sideways through the narrow doorway.",
-          "ru": "Мы пронесли диван боком через узкий дверной проём."
+          "ru": "Мы пронесли диван боком через узкий дверной проём.",
+          "sense": 0
         },
         {
           "en": "The waiter gave me a sideways look when I asked for ketchup.",
-          "ru": "Официант покосился на меня, когда я попросил кетчуп."
-        },
-        {
-          "en": "We turned sideways to squeeze past the bookcase in the hallway.",
-          "ru": "Мы повернулись боком, чтобы протиснуться мимо книжного шкафа в коридоре.",
-          "sense": 0
+          "ru": "Официант покосился на меня, когда я попросил кетчуп.",
+          "sense": 2
         },
         {
           "en": "The car slid sideways across the road on the ice.",
           "ru": "На льду машину занесло поперёк дороги.",
           "sense": 1
-        },
-        {
-          "en": "She looked sideways at me when I said I'd already done the dishes.",
-          "ru": "Она покосилась на меня, когда я сказал, что уже помыл посуду.",
-          "sense": 2
         }
       ]
     },
@@ -12550,20 +12150,12 @@
       "examples": [
         {
           "en": "I used a torch to find the fuse box.",
-          "ru": "Я нашёл щиток с помощью фонарика."
-        },
-        {
-          "en": "A runner carried the Olympic torch into the stadium.",
-          "ru": "Бегун внёс олимпийский факел на стадион."
-        },
-        {
-          "en": "Take a torch so you can see the steps outside.",
-          "ru": "Возьми фонарик, чтобы на улице было видно ступеньки.",
+          "ru": "Я нашёл щиток с помощью фонарика.",
           "sense": 0
         },
         {
-          "en": "A guard held a burning torch above the dark passage.",
-          "ru": "Стражник поднял горящий факел над тёмным проходом.",
+          "en": "A runner carried the Olympic torch into the stadium.",
+          "ru": "Бегун внёс олимпийский факел на стадион.",
           "sense": 1
         },
         {
@@ -12599,20 +12191,12 @@
       "examples": [
         {
           "en": "We contrived to miss the bus despite arriving early.",
-          "ru": "Мы умудрились пропустить автобус, хотя пришли заранее."
-        },
-        {
-          "en": "She contrived a meeting between the two neighbours.",
-          "ru": "Она устроила встречу двух соседей."
-        },
-        {
-          "en": "I contrived to get everyone seated around our tiny kitchen table.",
-          "ru": "Я умудрился усадить всех за наш крошечный кухонный стол.",
+          "ru": "Мы умудрились пропустить автобус, хотя пришли заранее.",
           "sense": 0
         },
         {
-          "en": "We contrived a meeting so the two neighbours could finally talk.",
-          "ru": "Мы устроили встречу, чтобы соседи наконец смогли поговорить.",
+          "en": "She contrived a meeting between the two neighbours.",
+          "ru": "Она устроила встречу двух соседей.",
           "sense": 1
         },
         {
@@ -12648,20 +12232,12 @@
       "examples": [
         {
           "en": "He ordered tonic with ice and a slice of lime.",
-          "ru": "Он заказал тоник со льдом и долькой лайма."
-        },
-        {
-          "en": "That walk by the sea was a tonic after weeks indoors.",
-          "ru": "Прогулка у моря взбодрила нас после нескольких недель взаперти."
-        },
-        {
-          "en": "I'll have tonic with ice and a slice of lime.",
-          "ru": "Мне тоник со льдом и долькой лайма.",
+          "ru": "Он заказал тоник со льдом и долькой лайма.",
           "sense": 0
         },
         {
-          "en": "A walk by the sea was just the tonic I needed.",
-          "ru": "Прогулка у моря — как раз то, что мне нужно было, чтобы взбодриться.",
+          "en": "That walk by the sea was a tonic after weeks indoors.",
+          "ru": "Прогулка у моря взбодрила нас после нескольких недель взаперти.",
           "sense": 1
         },
         {
@@ -12697,20 +12273,12 @@
       "examples": [
         {
           "en": "The printer feeds a plastic filament through a heated nozzle.",
-          "ru": "Принтер протягивает пластиковую нить через нагретое сопло."
-        },
-        {
-          "en": "The bulb went dark when its filament broke.",
-          "ru": "Лампочка погасла, когда оборвалась нить накала."
-        },
-        {
-          "en": "A single filament of silk hung from the edge of the fabric.",
-          "ru": "С края ткани свисала тонкая шёлковая нить.",
+          "ru": "Принтер протягивает пластиковую нить через нагретое сопло.",
           "sense": 0
         },
         {
-          "en": "The lamp went out when the bulb's filament broke.",
-          "ru": "Лампа погасла, когда в лампочке перегорела нить накаливания.",
+          "en": "The bulb went dark when its filament broke.",
+          "ru": "Лампочка погасла, когда оборвалась нить накала.",
           "sense": 1
         },
         {
@@ -12852,26 +12420,18 @@
       "examples": [
         {
           "en": "Several families were starving after the crops failed.",
-          "ru": "После неурожая несколько семей голодали."
+          "ru": "После неурожая несколько семей голодали.",
+          "sense": 0
         },
         {
           "en": "Cuts have starved the library of money for new books.",
-          "ru": "Из-за сокращения расходов библиотека осталась без денег на новые книги."
-        },
-        {
-          "en": "Many birds starved when ice covered their usual feeding grounds.",
-          "ru": "Многие птицы погибли от голода, когда места их кормёжки покрыл лёд.",
-          "sense": 0
+          "ru": "Из-за сокращения расходов библиотека осталась без денег на новые книги.",
+          "sense": 2
         },
         {
           "en": "The rescued dog had been starved by its previous owner.",
           "ru": "Прежний хозяин морил спасённую собаку голодом.",
           "sense": 1
-        },
-        {
-          "en": "The tall hedge starves our vegetable patch of sunlight.",
-          "ru": "Из-за высокой живой изгороди на наш огород почти не попадает солнце.",
-          "sense": 2
         }
       ]
     },
@@ -12901,20 +12461,12 @@
       "examples": [
         {
           "en": "The eruption covered the village in a layer of ash.",
-          "ru": "После извержения деревню покрыл слой пепла."
-        },
-        {
-          "en": "The joke caused an eruption of laughter at the back.",
-          "ru": "Шутка вызвала взрыв смеха в задних рядах."
-        },
-        {
-          "en": "The eruption covered the nearby village in ash overnight.",
-          "ru": "За ночь извержение засыпало соседнюю деревню пеплом.",
+          "ru": "После извержения деревню покрыл слой пепла.",
           "sense": 0
         },
         {
-          "en": "His imitation of the teacher caused an eruption of laughter.",
-          "ru": "Когда он передразнил учителя, все разразились смехом.",
+          "en": "The joke caused an eruption of laughter at the back.",
+          "ru": "Шутка вызвала взрыв смеха в задних рядах.",
           "sense": 1
         },
         {
@@ -13008,26 +12560,18 @@
       "examples": [
         {
           "en": "To my dismay, the books were still in the car.",
-          "ru": "К моему огорчению, книги всё ещё лежали в машине."
+          "ru": "К моему огорчению, книги всё ещё лежали в машине.",
+          "sense": 0
         },
         {
           "en": "The council's refusal dismayed those who had raised money for the park.",
-          "ru": "Отказ совета огорчил тех, кто собирал деньги на парк."
-        },
-        {
-          "en": "To our dismay, the bakery had sold out before we arrived.",
-          "ru": "К нашему огорчению, до нашего прихода в пекарне всё распродали.",
-          "sense": 0
+          "ru": "Отказ совета огорчил тех, кто собирал деньги на парк.",
+          "sense": 2
         },
         {
           "en": "She stared in dismay as water poured through the ceiling.",
           "ru": "Она в ужасе смотрела, как с потолка льётся вода.",
           "sense": 1
-        },
-        {
-          "en": "The decision to close the pool dismayed families across the neighbourhood.",
-          "ru": "Решение закрыть бассейн очень расстроило семьи по всему району.",
-          "sense": 2
         }
       ]
     },
@@ -13143,26 +12687,18 @@
       "examples": [
         {
           "en": "We managed to salvage several photos from the soaked album.",
-          "ru": "Мы смогли спасти несколько фотографий из промокшего альбома."
+          "ru": "Мы смогли спасти несколько фотографий из промокшего альбома.",
+          "sense": 0
         },
         {
           "en": "The captain hired a salvage team to recover the wreck.",
-          "ru": "Капитан нанял специалистов, чтобы поднять затонувшее судно."
-        },
-        {
-          "en": "We managed to salvage the family photos after the flood.",
-          "ru": "После наводнения нам удалось спасти семейные фотографии.",
-          "sense": 0
+          "ru": "Капитан нанял специалистов, чтобы поднять затонувшее судно.",
+          "sense": 2
         },
         {
           "en": "We bought timber salvage from a barn that had partly collapsed.",
           "ru": "Мы купили доски, спасённые из частично обрушившегося сарая.",
           "sense": 1
-        },
-        {
-          "en": "Salvage of the sunken boat took the crew three days.",
-          "ru": "Команда потратила три дня на подъём затонувшей лодки.",
-          "sense": 2
         }
       ]
     },
@@ -13245,20 +12781,12 @@
       "examples": [
         {
           "en": "Pierce the pastry with a fork before putting it in the oven.",
-          "ru": "Проколите тесто вилкой, прежде чем ставить его в духовку."
-        },
-        {
-          "en": "A single cry pierced the silence.",
-          "ru": "Одинокий крик пронзил тишину."
-        },
-        {
-          "en": "Pierce the lid with a fork before heating the meal.",
-          "ru": "Проколи крышку вилкой, прежде чем разогревать еду.",
+          "ru": "Проколите тесто вилкой, прежде чем ставить его в духовку.",
           "sense": 0
         },
         {
-          "en": "A baby's cry pierced the silence in the waiting room.",
-          "ru": "Тишину в комнате ожидания пронзил плач ребёнка.",
+          "en": "A single cry pierced the silence.",
+          "ru": "Одинокий крик пронзил тишину.",
           "sense": 1
         },
         {
@@ -13319,26 +12847,18 @@
       "examples": [
         {
           "en": "Warm weather hastened the melting of the snow.",
-          "ru": "Тёплая погода ускорила таяние снега."
+          "ru": "Тёплая погода ускорила таяние снега.",
+          "sense": 0
         },
         {
           "en": "I hasten to add that nobody was hurt.",
-          "ru": "Спешу добавить, что никто не пострадал."
-        },
-        {
-          "en": "Opening the windows will hasten the drying of the paint.",
-          "ru": "Если открыть окна, краска высохнет быстрее.",
-          "sense": 0
+          "ru": "Спешу добавить, что никто не пострадал.",
+          "sense": 2
         },
         {
           "en": "She hastened over to help me pick up the groceries.",
           "ru": "Она поспешила ко мне, чтобы помочь собрать рассыпавшиеся продукты.",
           "sense": 1
-        },
-        {
-          "en": "I hasten to add that nobody expects you to pay for this.",
-          "ru": "Спешу добавить, что никто не ждёт, что ты за это заплатишь.",
-          "sense": 2
         }
       ]
     },
@@ -13421,26 +12941,18 @@
       "examples": [
         {
           "en": "She lobbed the keys to me from across the room.",
-          "ru": "Она перебросила мне ключи через всю комнату."
+          "ru": "Она перебросила мне ключи через всю комнату.",
+          "sense": 0
         },
         {
           "en": "He won the point with a lob over his opponent.",
-          "ru": "Он выиграл очко, перебросив мяч через соперника свечой."
-        },
-        {
-          "en": "I lobbed the keys across the yard to my sister.",
-          "ru": "Я подбросил ключи по дуге, и сестра поймала их на другом конце двора.",
-          "sense": 0
+          "ru": "Он выиграл очко, перебросив мяч через соперника свечой.",
+          "sense": 2
         },
         {
           "en": "She lobbed the ball over her opponent and won the point.",
           "ru": "Она перебросила мяч через соперницу и выиграла очко.",
           "sense": 1
-        },
-        {
-          "en": "His lob sailed over the goalkeeper and into the net.",
-          "ru": "После навесного удара мяч перелетел через вратаря и влетел в сетку.",
-          "sense": 2
         }
       ]
     },
@@ -13495,20 +13007,12 @@
       "examples": [
         {
           "en": "He wiped the paintbrush on an old rag.",
-          "ru": "Он вытер кисть о старую тряпку."
-        },
-        {
-          "en": "That rag prints a new rumour every week.",
-          "ru": "Эта газетёнка каждую неделю печатает новый слух."
-        },
-        {
-          "en": "I used an old rag to wipe the mud off my bike.",
-          "ru": "Я вытер грязь с велосипеда старой тряпкой.",
+          "ru": "Он вытер кисть о старую тряпку.",
           "sense": 0
         },
         {
-          "en": "That rag prints gossip about anyone who ends up in the news.",
-          "ru": "Эта жёлтая газетёнка печатает сплетни обо всех, кто попадает в новости.",
+          "en": "That rag prints a new rumour every week.",
+          "ru": "Эта газетёнка каждую неделю печатает новый слух.",
           "sense": 1
         },
         {
@@ -13598,20 +13102,12 @@
       "examples": [
         {
           "en": "Doctors implanted a small device to help her heart beat regularly.",
-          "ru": "Врачи имплантировали небольшое устройство для поддержания ровного сердечного ритма."
-        },
-        {
-          "en": "The dentist checked that the implant was firmly in place.",
-          "ru": "Стоматолог проверил, что имплантат надёжно держится на месте."
-        },
-        {
-          "en": "The surgeon implanted a tiny device under the skin.",
-          "ru": "Хирург установил крошечное устройство под кожу.",
+          "ru": "Врачи имплантировали небольшое устройство для поддержания ровного сердечного ритма.",
           "sense": 0
         },
         {
-          "en": "My dentist fitted an implant to replace the missing tooth.",
-          "ru": "Стоматолог поставил мне имплант вместо недостающего зуба.",
+          "en": "The dentist checked that the implant was firmly in place.",
+          "ru": "Стоматолог проверил, что имплантат надёжно держится на месте.",
           "sense": 1
         },
         {
@@ -13647,26 +13143,18 @@
       "examples": [
         {
           "en": "A dwarf in the story guards a door under the mountain.",
-          "ru": "В сказке карлик сторожит дверь под горой."
+          "ru": "В сказке карлик сторожит дверь под горой.",
+          "sense": 0
         },
         {
           "en": "The new tower dwarfs the houses along the street.",
-          "ru": "Рядом с новой башней дома вдоль улицы кажутся крошечными."
-        },
-        {
-          "en": "A dwarf in the story lived in a house under the mountain.",
-          "ru": "Гном из сказки жил в домике под горой.",
-          "sense": 0
+          "ru": "Рядом с новой башней дома вдоль улицы кажутся крошечными.",
+          "sense": 2
         },
         {
           "en": "We planted a dwarf apple tree on our small patio.",
           "ru": "Мы посадили карликовую яблоню во внутреннем дворике.",
           "sense": 1
-        },
-        {
-          "en": "The new hotel dwarfs the little houses along the street.",
-          "ru": "На фоне нового отеля домики вдоль улицы кажутся крошечными.",
-          "sense": 2
         }
       ]
     },
@@ -13833,26 +13321,18 @@
       "examples": [
         {
           "en": "The artists set up a commune on an old farm.",
-          "ru": "Художники основали коммуну на старой ферме."
+          "ru": "Художники основали коммуну на старой ферме.",
+          "sense": 0
         },
         {
           "en": "He went to the woods to commune with nature.",
-          "ru": "Он ушёл в лес, чтобы побыть наедине с природой."
-        },
-        {
-          "en": "She joined a commune where everyone shared the cooking and rent.",
-          "ru": "Она поселилась в коммуне, где жильцы вместе готовили и делили плату за жильё.",
-          "sense": 0
+          "ru": "Он ушёл в лес, чтобы побыть наедине с природой.",
+          "sense": 2
         },
         {
           "en": "The mayor of the commune opened the village market on Saturday.",
           "ru": "В субботу мэр коммуны открыл деревенский рынок.",
           "sense": 1
-        },
-        {
-          "en": "I go to the woods to commune with nature after work.",
-          "ru": "После работы я хожу в лес, чтобы побыть наедине с природой.",
-          "sense": 2
         }
       ]
     },
@@ -13935,26 +13415,18 @@
       "examples": [
         {
           "en": "This ticket allows the bearer to bring one guest.",
-          "ru": "Предъявитель этого билета может привести одного гостя."
+          "ru": "Предъявитель этого билета может привести одного гостя.",
+          "sense": 0
         },
         {
           "en": "The flag bearer led the team into the stadium.",
-          "ru": "Знаменосец вывел команду на стадион."
-        },
-        {
-          "en": "This voucher entitles the bearer to a free cup of coffee.",
-          "ru": "Предъявителю этого купона полагается бесплатная чашка кофе.",
-          "sense": 0
+          "ru": "Знаменосец вывел команду на стадион.",
+          "sense": 2
         },
         {
           "en": "I hate being the bearer of bad news before a holiday.",
           "ru": "Терпеть не могу сообщать плохие новости перед праздником.",
           "sense": 1
-        },
-        {
-          "en": "The flag bearer led the parade down the main street.",
-          "ru": "Знаменосец шёл во главе парада по главной улице.",
-          "sense": 2
         }
       ]
     },
@@ -13984,20 +13456,12 @@
       "examples": [
         {
           "en": "We threw away the rotten pears.",
-          "ru": "Мы выбросили гнилые груши."
-        },
-        {
-          "en": "They had rotten luck with the weather on their holiday.",
-          "ru": "Им ужасно не повезло с погодой в отпуске."
-        },
-        {
-          "en": "I threw out a rotten tomato that had gone soft and mouldy.",
-          "ru": "Я выбросил гнилой помидор: он размяк и покрылся плесенью.",
+          "ru": "Мы выбросили гнилые груши.",
           "sense": 0
         },
         {
-          "en": "We had rotten weather for most of our camping trip.",
-          "ru": "Почти весь поход погода была отвратительная.",
+          "en": "They had rotten luck with the weather on their holiday.",
+          "ru": "Им ужасно не повезло с погодой в отпуске.",
           "sense": 1
         },
         {
@@ -14033,20 +13497,12 @@
       "examples": [
         {
           "en": "My aunt knitted me a pair of socks.",
-          "ru": "Тётя связала мне пару носков."
-        },
-        {
-          "en": "The doctor said the bone was starting to knit.",
-          "ru": "Врач сказал, что кость начала срастаться."
-        },
-        {
-          "en": "My aunt knitted me a warm hat for winter.",
-          "ru": "Тётя связала мне тёплую шапку на зиму.",
+          "ru": "Тётя связала мне пару носков.",
           "sense": 0
         },
         {
-          "en": "The broken bone took six weeks to knit together.",
-          "ru": "Кость после перелома срослась за шесть недель.",
+          "en": "The doctor said the bone was starting to knit.",
+          "ru": "Врач сказал, что кость начала срастаться.",
           "sense": 1
         },
         {
@@ -14320,20 +13776,12 @@
       "examples": [
         {
           "en": "Take the second exit after the motorway interchange.",
-          "ru": "После автомагистральной развязки сверните на втором съезде."
-        },
-        {
-          "en": "The workshop encouraged an open interchange of ideas.",
-          "ru": "На семинаре поощряли открытый обмен идеями."
-        },
-        {
-          "en": "Stay left at the interchange to get onto the coastal highway.",
-          "ru": "На развязке держись левее, чтобы выехать на прибрежное шоссе.",
+          "ru": "После автомагистральной развязки сверните на втором съезде.",
           "sense": 0
         },
         {
-          "en": "The workshop encouraged a lively interchange of ideas between teachers.",
-          "ru": "На семинаре учителя оживлённо обменивались идеями.",
+          "en": "The workshop encouraged an open interchange of ideas.",
+          "ru": "На семинаре поощряли открытый обмен идеями.",
           "sense": 1
         },
         {
@@ -14481,20 +13929,12 @@
       "examples": [
         {
           "en": "She began playing the trumpet at school.",
-          "ru": "Она начала играть на трубе в школе."
-        },
-        {
-          "en": "The company trumpeted its record profits in a full-page advert.",
-          "ru": "Компания на всю полосу объявила в рекламе о рекордной прибыли."
-        },
-        {
-          "en": "My neighbour practises the trumpet in his garage on Saturdays.",
-          "ru": "По субботам сосед упражняется в игре на трубе у себя в гараже.",
+          "ru": "Она начала играть на трубе в школе.",
           "sense": 0
         },
         {
-          "en": "The shop trumpeted its record sales in a big window display.",
-          "ru": "Магазин громко объявил о рекордных продажах прямо на витрине.",
+          "en": "The company trumpeted its record profits in a full-page advert.",
+          "ru": "Компания на всю полосу объявила в рекламе о рекордной прибыли.",
           "sense": 1
         },
         {
@@ -14613,20 +14053,12 @@
       "examples": [
         {
           "en": "The soup gave me a feeling of fullness for hours.",
-          "ru": "После супа я несколько часов оставался сытым."
-        },
-        {
-          "en": "The new haircut gives her fine hair more fullness.",
-          "ru": "Новая стрижка придаёт её тонким волосам больше объёма."
-        },
-        {
-          "en": "I stopped eating as soon as I noticed a feeling of fullness.",
-          "ru": "Почувствовав, что наелся, я отложил вилку.",
+          "ru": "После супа я несколько часов оставался сытым.",
           "sense": 0
         },
         {
-          "en": "The new haircut gives her fine hair a little more fullness.",
-          "ru": "С новой стрижкой её тонкие волосы выглядят чуть объёмнее.",
+          "en": "The new haircut gives her fine hair more fullness.",
+          "ru": "Новая стрижка придаёт её тонким волосам больше объёма.",
           "sense": 1
         },
         {
@@ -14691,26 +14123,18 @@
       "examples": [
         {
           "en": "The aim is twofold: to save money and reduce waste.",
-          "ru": "Цель двойная: сэкономить деньги и сократить количество отходов."
+          "ru": "Цель двойная: сэкономить деньги и сократить количество отходов.",
+          "sense": 0
         },
         {
           "en": "Online sales rose twofold in just three months.",
-          "ru": "Продажи через интернет выросли вдвое всего за три месяца."
-        },
-        {
-          "en": "The plan has a twofold aim: to save money and reduce waste.",
-          "ru": "У плана две цели: сэкономить деньги и сократить количество отходов.",
-          "sense": 0
+          "ru": "Продажи через интернет выросли вдвое всего за три месяца.",
+          "sense": 2
         },
         {
           "en": "We saw a twofold increase in orders, from fifty to a hundred.",
           "ru": "У нас стало вдвое больше заказов: было пятьдесят, а стало сто.",
           "sense": 1
-        },
-        {
-          "en": "Sales rose twofold after we moved the stall nearer the entrance.",
-          "ru": "Продажи выросли вдвое после того, как мы переставили прилавок ближе ко входу.",
-          "sense": 2
         }
       ]
     },
@@ -14904,20 +14328,12 @@
       "examples": [
         {
           "en": "We went to the circus for her birthday.",
-          "ru": "На её день рождения мы пошли в цирк."
-        },
-        {
-          "en": "The trial turned into a media circus.",
-          "ru": "Судебный процесс превратился в балаган для прессы."
-        },
-        {
-          "en": "We took the kids to the circus to see the acrobats.",
-          "ru": "Мы сводили детей в цирк посмотреть на акробатов.",
+          "ru": "На её день рождения мы пошли в цирк.",
           "sense": 0
         },
         {
-          "en": "The press conference turned into a circus when reporters started shouting.",
-          "ru": "Когда журналисты начали кричать, пресс-конференция превратилась в балаган.",
+          "en": "The trial turned into a media circus.",
+          "ru": "Судебный процесс превратился в балаган для прессы.",
           "sense": 1
         },
         {

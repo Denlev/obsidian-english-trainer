@@ -7,6 +7,10 @@
     "Ever — «когда-нибудь», never — «никогда» (без not).",
     "Назвали дату — переходим на Past Simple: I went there in 2019."
   ],
+  "pictures": [
+    {"word": "Present Perfect", "draw": "experience", "q": "I ___ to Italy three times.", "form": "have been", "wrong": ["am", "was", "had been"], "vs": ["past", "now", "future"], "text": "было хотя бы раз, неважно когда", "explain": "Считаем всё, что было в жизни до этого момента, а даты не называем. Поэтому Present Perfect."},
+    {"word": "Past Simple", "draw": "past", "q": "I ___ Ann yesterday.", "form": "called", "wrong": ["call", "have called", "am calling"], "vs": ["now", "habit", "future"], "text": "один раз, и всё", "explain": "Действие целиком в прошлом и с настоящим не связано. Поэтому Past Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"Have you ever ___ a night train?","options":["took","taken","take"],"answer":1,"explain":"В вопросе об опыте поездок после have нужна третья форма taken.","ru":"Ты когда-нибудь ездил на ночном поезде?"},
     {"type":"choice","q":"My aunt ___ never ridden a bike.","options":["have","does","has"],"answer":2,"explain":"My aunt соответствует she, поэтому перед never ridden ставим has.","ru":"Моя тётя никогда не ездила на велосипеде."},

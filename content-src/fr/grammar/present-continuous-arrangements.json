@@ -9,6 +9,11 @@
     "Tomorrow, tonight, on Friday ou la situation indiquent que c’est pour plus tard.",
     "Le présent en -ing met l’accent sur un projet organisé. Avec going to, tu peux aussi exprimer une simple intention."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "un rendez-vous fixé", "explain": "Il y a un accord et un jour, comme dans un agenda. On emploie le Present Continuous."},
+    "be going to": {"text": "décidé à l’avance", "explain": "La décision est déjà prise : la peinture est achetée. On emploie be going to."},
+    "will": {"text": "décidé sur le moment", "explain": "La décision est prise à l’instant, en parlant. On emploie will."}
+  },
   "exercises": [
     {
       "explain": "La table est réservée. Pour ce projet déjà prévu, dis we are eating.",

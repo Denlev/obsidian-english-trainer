@@ -15,9 +15,10 @@ import { LEVEL_INFO, LEVELS } from "../levels.ts";
 import { withoutAccents } from "../search.ts";
 import { dueLabel } from "../srs.ts";
 import { button, h, icon, inline, keyHint, levelChip, levelPicker, nextButton, progressBar, View } from "./dom.ts";
-import { ExerciseCard, EXERCISE_LABEL } from "./exercise.ts";
+import { ExerciseCard, exerciseLabel } from "./exercise.ts";
 import { addHints } from "./hints.ts";
 import { grammarKeyPoints } from "./grammar-key-points.ts";
+import { pictureGrid } from "./picture.ts";
 
 interface PracticeItem {
   index: number;
@@ -250,6 +251,10 @@ export class GrammarView extends View {
         topic.titleEn && topic.titleEn !== topic.title ? h("div", { cls: "ew-gr-en ew-gr-hero-en", text: topic.titleEn, attr: { lang: "en" } }) : null,
         topic.summary ? addHints(inline(topic.summary, "ew-subtitle", "p"), language) : null,
       ]),
+      topic.pictures?.length ? h("section", { cls: "ew-gr-pictures" }, [
+        h("h3", { cls: "ew-section-title", text: this.ctx.i18n.t("grammarPictures") }),
+        pictureGrid(topic.pictures),
+      ]) : null,
       topic.article ? article : h("p", { cls: "ew-muted", text: this.ctx.i18n.t("grammarArticleUnavailable") }),
       topic.keyPoints.length ? h("section", { cls: "ew-card ew-gr-key" }, [
         h("h3", { cls: "ew-card-title" }, [icon("list-checks"), h("span", { text: this.ctx.i18n.t("keyPoints") })]),
@@ -344,7 +349,7 @@ export class GrammarView extends View {
       progressBar(Math.min(pr.total, firstCount), firstCount, "ew-bar-thin"),
       h("section", { cls: "ew-card ew-word-card ew-ex-card" }, [
         h("div", { cls: "ew-card-top" }, [
-          h("span", { cls: "ew-chip", text: this.ctx.i18n.t(EXERCISE_LABEL[ex.type]) }),
+          h("span", { cls: "ew-chip", text: this.ctx.i18n.t(exerciseLabel(ex)) }),
           it.retry ? h("span", { cls: "ew-chip", text: this.ctx.i18n.t("againLower") }) : null,
         ]),
         it.card.el,
@@ -361,7 +366,7 @@ export class GrammarView extends View {
   private hint(type: string, done: boolean): HTMLElement | null {
     const i18n = this.ctx.i18n;
     if (done) return keyHint(i18n, ["keyNext"]);
-    if (type === "choice") return keyHint(i18n, ["keyChoose"]);
+    if (type === "choice" || type === "picture") return keyHint(i18n, ["keyChoose"]);
     if (type === "input") return keyHint(i18n, ["keyCheck"]);
     if (type === "order") return keyHint(i18n, ["keyUndo", "keyCheck"], "tapWordsInOrder");
     return keyHint(i18n, [], "tapMistake");

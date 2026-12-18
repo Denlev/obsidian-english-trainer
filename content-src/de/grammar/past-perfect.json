@@ -10,6 +10,10 @@
     "Für „nicht“ nimmst du hadn’t. In einer Ja-Nein-Frage kommt Had nach vorn, wie in Had they paid?",
     "Wenn before oder after die Reihenfolge schon zeigen, reicht oft das Past Simple."
   ],
+  "pictures": {
+    "Past Perfect": {"text": "vor einem anderen Ereignis", "explain": "Zuerst fuhr der Zug ab (1), dann kam die Person zum Bahnhof (2). Das frühere Ereignis steht im Past Perfect."},
+    "Past Simple": {"text": "einmal und vorbei", "explain": "Die Handlung liegt ganz in der Vergangenheit und hat keine Verbindung zu jetzt. Also Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Der letzte Bus war schon weg, als du zur Haltestelle kamst. Dafür passt had left.",

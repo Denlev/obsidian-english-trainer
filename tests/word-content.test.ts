@@ -225,3 +225,18 @@ test("Spanish rows round trip and only the plugin table is localized", () => {
     assert.deepEqual(own.words[0].examples, food.words[0].examples);
   }
 });
+
+test("Saved dictionary rows gain the missing example per sense, edited rows stay as stored", () => {
+  const core = PACKS.find(({ id }) => id === "core-1")!;
+  const entry = core.words.find(({ senses, examples }) => senses.length === 3 && examples.some(({ sense }) => sense === 2))!;
+  const saved = { ...entry, examples: entry.examples.slice(0, 2).map(({ en, ru }) => ({ en, ru })) };
+  const [row] = parseStudyTable(appendEntry("", saved)!);
+  const [completed] = learnerRows([row], [core], "ru");
+  assert.deepEqual(completed, { ...row, examples: entry.examples });
+  assert.ok(groupExamples(entry.senses.length, completed.examples).bySense.every((examples) => examples.length === 1));
+
+  const ownExample = { ...row, examples: [{ en: "My own sentence.", ru: "" }, row.examples[1]] };
+  const ownSense = { ...row, explanation: ["1) My own meaning.", "2) Another one."] };
+  assert.equal(learnerRows([ownExample], [core], "ru")[0], ownExample);
+  assert.equal(learnerRows([ownSense], [core], "ru")[0], ownSense);
+});

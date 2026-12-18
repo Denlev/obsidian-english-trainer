@@ -10,6 +10,10 @@
     "Won’t ist die Kurzform von will not. In der Frage rückt will nach vorn: Will she call?",
     "Bei spontanen Entscheidungen passt oft will, bei einem Plan, den du schon hast, going to."
   ],
+  "pictures": {
+    "will": {"text": "gerade erst entschieden", "explain": "Die Entscheidung fällt in diesem Moment, beim Sprechen. Also will."},
+    "be going to": {"text": "schon vorher entschieden", "explain": "Die Entscheidung ist schon gefallen: Die Farbe ist gekauft. Also be going to."}
+  },
   "exercises": [
     {
       "explain": "Du bietest spontan deine Hilfe an. Dafür steht will vor take.",

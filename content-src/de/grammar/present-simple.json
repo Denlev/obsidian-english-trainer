@@ -10,6 +10,10 @@
     "Bei gewöhnlichen Verben helfen do und does in Fragen sowie don’t und doesn’t in Sätzen mit „nicht“.",
     "Nach does oder doesn’t steht das andere Verb in der Grundform: Does she work?"
   ],
+  "pictures": {
+    "Present Simple": {"text": "Gewohnheit: immer wieder", "explain": "Die Handlung wiederholt sich gestern, heute und morgen. Das ist eine Gewohnheit, also Present Simple."},
+    "Fact": {"text": "stimmt immer", "explain": "Das gilt immer, nicht nur jetzt. Es ist eine Tatsache, also Present Simple."}
+  },
   "exercises": [
     {
       "explain": "Mia steht für she. Nach -sh hängst du -es an, also washes.",

@@ -9,6 +9,10 @@
     "For sagt, wie lange etwas dauert (for a week). Since nennt den Startpunkt (since Monday).",
     "Eine Frage nach der Dauer beginnt mit How long have oder How long has: How long have you known Kim?"
   ],
+  "pictures": {
+    "for": {"text": "wie lange", "explain": "Fünf Jahre sind die Dauer bis heute. Also for."},
+    "since": {"text": "seit wann", "explain": "2020 ist der Punkt, an dem es begann. Also since."}
+  },
   "exercises": [
     {
       "explain": "March nennt den Monat, seit dem Rita den Schreibtisch hat. Dazu passt since.",

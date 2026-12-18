@@ -10,6 +10,10 @@
     "Ever quer dizer “alguma vez” e never quer dizer “nunca”. No inglês padrão, never já expressa a negação.",
     "Se você indicar quando a experiência aconteceu num período passado e encerrado, use o Past Simple: I went there in 2019."
   ],
+  "pictures": {
+    "Present Perfect": {"text": "já aconteceu, não importa quando", "explain": "Contamos o que foi vivido até agora, sem dizer a data. Use Present Perfect."},
+    "Past Simple": {"text": "uma vez e pronto", "explain": "A ação está completa no passado, sem ligação com o presente. Use Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Para perguntar sobre a experiência de pegar um trem noturno, use taken, a terceira forma de take.",

@@ -10,6 +10,10 @@
     "Para negar, usa won’t. Para preguntar, mueve will delante de la persona o cosa: Will she call?",
     "Para una decisión del momento, puedes usar will. Para un plan que ya tenías, puedes usar going to."
   ],
+  "pictures": {
+    "will": {"text": "se decide en el momento", "explain": "La decisión se toma en este momento, al hablar. Usa will."},
+    "be going to": {"text": "ya estaba decidido", "explain": "La decisión es anterior: la pintura ya está comprada. Usa be going to."}
+  },
   "exercises": [
     {
       "explain": "Como ofreces ayuda en el momento, pon «will» delante de «take».",

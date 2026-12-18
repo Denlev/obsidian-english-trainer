@@ -10,6 +10,10 @@
     "Just und already stehen meist zwischen have oder has und der dritten Verbform, yet meist am Satzende.",
     "In Fragen rückt have oder has nach vorn: Has she finished?"
   ],
+  "pictures": {
+    "Present Perfect": {"text": "das Ergebnis zählt jetzt", "explain": "Die Schlüssel gingen früher verloren, aber wichtig ist: Jetzt kommt man nicht hinein. Also Present Perfect."},
+    "Past Simple": {"text": "einmal und vorbei", "explain": "Die Handlung liegt ganz in der Vergangenheit und hat keine Verbindung zu jetzt. Also Past Simple."}
+  },
   "exercises": [
     {
       "explain": "Die Farbe ist noch nass. Mit have just painted sagst du, dass du die Tür gerade erst gestrichen hast.",

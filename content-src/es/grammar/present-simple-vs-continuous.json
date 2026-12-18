@@ -10,6 +10,10 @@
     "Para preguntar por hábitos con verbos como eat, usa do o does. Para preguntar por una acción en curso, usa am, is o are con -ing.",
     "Every day y usually suelen señalar hábitos. Look! o right now pueden señalar una acción en curso. Fíjate en la situación."
   ],
+  "pictures": {
+    "Present Simple": {"text": "un hábito: una y otra vez", "explain": "La acción se repite ayer, hoy y mañana. Es un hábito: Present Simple."},
+    "Present Continuous": {"text": "está pasando ahora", "explain": "La acción empezó antes y todavía no ha terminado: ocurre en este momento. Usa Present Continuous."}
+  },
   "exercises": [
     {
       "explain": "Look! llama la atención sobre lo que está pasando, así que usamos is painting.",

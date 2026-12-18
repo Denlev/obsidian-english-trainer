@@ -6,6 +6,10 @@
     "Формула: had been + глагол с -ing. Had один для всех.",
     "Вопрос — had выходит вперёд: Had you been waiting long?"
   ],
+  "pictures": [
+    {"word": "Past Perfect Continuous", "draw": "process-before", "q": "The ground was wet. It ___ all night.", "form": "had been raining", "wrong": ["rains", "is raining", "has been raining"], "vs": ["before", "now", "past"], "text": "длилось до другого события", "explain": "Дождь шёл долго (1), и только потом увидели мокрую землю (2). Поэтому Past Perfect Continuous."},
+    {"word": "Past Perfect", "draw": "before", "q": "The train ___ when I got to the station.", "form": "had left", "wrong": ["leaves", "has left", "is leaving"], "vs": ["interrupted", "parallel", "process-before"], "text": "раньше другого события", "explain": "Сначала ушёл поезд (1), потом человек приехал на вокзал (2). Более раннее событие ставим в Past Perfect."}
+  ],
   "exercises": [
     {"type":"choice","q":"The pavement was slick because it had ___ raining all morning.","options":["being","been","be"],"answer":1,"explain":"Дождь до описываемого момента объясняет скользкий тротуар, поэтому ставим had been raining.","ru":"Тротуар был скользким, потому что всё утро шёл дождь."},
     {"type":"choice","q":"I was hoarse because I'd been ___ at the match.","options":["shout","shouted","shouting"],"answer":2,"explain":"После had been ставим shouting, чтобы назвать процесс, от которого я охрип.","ru":"Я охрип, потому что кричал на матче."},

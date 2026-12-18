@@ -10,6 +10,10 @@
     "Place généralement just et already entre have ou has et le verbe, et yet à la fin.",
     "Pour poser une question, commence par have ou has : Has she finished?"
   ],
+  "pictures": {
+    "Present Perfect": {"text": "le résultat compte maintenant", "explain": "Les clés ont été perdues avant, mais l’important est qu’on ne peut pas entrer maintenant. On emploie le Present Perfect."},
+    "Past Simple": {"text": "une fois, c’est fini", "explain": "L’action est entièrement passée, sans lien avec le présent. On emploie le Past Simple."}
+  },
   "exercises": [
     {
       "explain": "La peinture est encore humide. Have just painted indique que tu viens de peindre la porte.",

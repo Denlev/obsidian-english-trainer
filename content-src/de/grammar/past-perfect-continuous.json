@@ -9,6 +9,10 @@
     "Die Formel lautet had been + Verb mit -ing. Had bleibt bei allen Personen gleich.",
     "Für Fragen rückt had nach vorn: Had you been waiting long?"
   ],
+  "pictures": {
+    "Past Perfect Continuous": {"text": "dauerte bis zu einem Ereignis", "explain": "Es regnete lange (1), erst danach sah man den nassen Boden (2). Also Past Perfect Continuous."},
+    "Past Perfect": {"text": "vor einem anderen Ereignis", "explain": "Zuerst fuhr der Zug ab (1), dann kam die Person zum Bahnhof (2). Das frühere Ereignis steht im Past Perfect."}
+  },
   "exercises": [
     {
       "explain": "Der Regen hatte schon den ganzen Morgen gedauert und erklärt, warum der Gehweg rutschig war. Deshalb brauchst du been zwischen had und raining.",

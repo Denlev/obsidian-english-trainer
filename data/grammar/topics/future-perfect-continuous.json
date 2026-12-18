@@ -6,6 +6,10 @@
     "Формула: will have been + глагол с -ing.",
     "Длительность — for, будущий срок — by или in."
   ],
+  "pictures": [
+    {"word": "Future Perfect Continuous", "draw": "length-by", "q": "In May I ___ here for ten years.", "form": "will have been working", "wrong": ["work", "have been working", "worked"], "vs": ["deadline", "future-process", "until-now"], "text": "сколько продлится к сроку", "explain": "Считаем, сколько действие продлится к маю. Поэтому Future Perfect Continuous."},
+    {"word": "Future Perfect", "draw": "deadline", "q": "I ___ the report by Friday.", "form": "will have finished", "wrong": ["finish", "have finished", "was finishing"], "vs": ["future-process", "result", "past"], "text": "будет готово к сроку", "explain": "К пятнице отчёт уже будет закончен. Поэтому Future Perfect."}
+  ],
   "exercises": [
     {"type":"choice","q":"By April she'll have ___ managing the branch for a year.","options":["be","being","been"],"answer":2,"explain":"Стаж работы к апрелю выражен формой have been managing.","ru":"К апрелю исполнится год, как она руководит филиалом."},
     {"type":"choice","q":"By midnight we'll ___ monitoring the river for twelve hours.","options":["have been","has been","have being"],"answer":0,"explain":"Продолжительность наблюдения к полуночи требует have been после ’ll.","ru":"К полуночи мы будем наблюдать за рекой уже двенадцать часов."},

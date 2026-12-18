@@ -11,6 +11,10 @@
     "Für die Verneinung kommt not nach am, is oder are. Für die Frage rückt am, is oder are nach vorn: Is she reading?",
     "So schreibst du die -ing-Form: write → writing, run → running, play → playing."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "läuft gerade", "explain": "Die Handlung hat schon begonnen und ist noch nicht zu Ende: Sie läuft in diesem Moment. Also Present Continuous."},
+    "Present Simple": {"text": "Gewohnheit: immer wieder", "explain": "Die Handlung wiederholt sich gestern, heute und morgen. Das ist eine Gewohnheit, also Present Simple."}
+  },
   "exercises": [
     {
       "explain": "The dog ist hier ein einzelner Hund, also brauchst du is. Bei swimming verdoppelst du das m von swim.",

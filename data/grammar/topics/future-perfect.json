@@ -6,6 +6,10 @@
     "Формула: will have + третья форма. Have одинаковый для всех.",
     "Срок вводим через by («к»): by Friday, by then. Until — «всё время до»."
   ],
+  "pictures": [
+    {"word": "Future Perfect", "draw": "deadline", "q": "I ___ the report by Friday.", "form": "will have finished", "wrong": ["finish", "have finished", "was finishing"], "vs": ["future-process", "result", "past"], "text": "будет готово к сроку", "explain": "К пятнице отчёт уже будет закончен. Поэтому Future Perfect."},
+    {"word": "Future Continuous", "draw": "future-process", "q": "At eight tomorrow I ___ dinner.", "form": "will be having", "wrong": ["had", "have had", "was having"], "vs": ["future", "past-process", "now"], "text": "будет в процессе в восемь", "explain": "В восемь действие уже будет идти и ещё не закончится. Поэтому Future Continuous."}
+  ],
   "exercises": [
     {"type":"choice","q":"By noon I'll have ___ both contracts.","options":["sign","signed","signing"],"answer":1,"explain":"К полудню оба договора будут подписаны, поэтому после have ставим signed.","ru":"К полудню я подпишу оба договора."},
     {"type":"choice","q":"By Friday Max will ___ packed all the samples.","options":["has","had","have"],"answer":2,"explain":"В прогнозе о готовности образцов после will употребляем have.","ru":"К пятнице Макс упакует все образцы."},

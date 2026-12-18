@@ -1,3 +1,4 @@
+import { groupExamples } from "../word-examples.ts";
 import type { CourseExercise, CourseInfo, CourseUnit, RulePart } from "../course.ts";
 import type { Exercise, GrammarTopic } from "../grammar.ts";
 import { sensesFrom } from "../own.ts";
@@ -6,6 +7,7 @@ import type { Pack, StudyRow, WordEntry } from "../types.ts";
 import type { I18n } from "./index.ts";
 import type { Language } from "./language.ts";
 import { applyCourseFields, courseOverlayKey, isBundledCourse, isCourseOverlay, needsLearnerLanguage } from "./course-overlay.ts";
+import { withPictureExercises } from "../grammar-pictures.ts";
 import { isGrammarOverlay } from "./grammar-overlay.ts";
 import { isWordOverlay } from "./word-overlay.ts";
 
@@ -112,11 +114,21 @@ function unambiguous(entries: WordEntry[]): WordEntry | undefined {
     && entry.translations.every((value, i) => value === first.translations[i])) ? first : undefined;
 }
 
-/** Localizes the plugin's word table in memory. Matching rows keep the text stored in the note. */
+/** Some sense of the row has no example: rows saved before the dictionaries had one example per sense. */
+function lacksSenseExample(row: StudyRow): boolean {
+  const senses = sensesFrom(row.explanation, row.glossLanguage);
+  return senses.length > 1 && row.examples.length > 0
+    && groupExamples(senses.length, row.examples).bySense.some((examples) => !examples.length);
+}
+
+/**
+ * Localizes the plugin's word table in memory. Matching rows keep the text stored in the note,
+ * except that unedited dictionary examples are completed with the entry's newer ones.
+ */
 export function learnerRows(rows: StudyRow[], packs: Pack[], language: Language): StudyRow[] {
   const needsGloss = (row: StudyRow) => (row.glossLanguage ?? "ru") !== language
     && (language !== "ru" || row.glossLanguage !== "en");
-  const requested = new Set(rows.filter(needsGloss).map((row) => normalizeWord(row.word)));
+  const requested = new Set(rows.filter((row) => needsGloss(row) || lacksSenseExample(row)).map((row) => normalizeWord(row.word)));
   if (!requested.size) return rows;
   const entries = new Map<string, WordEntry[]>();
   for (const pack of packs) {
@@ -129,11 +141,17 @@ export function learnerRows(rows: StudyRow[], packs: Pack[], language: Language)
     }
   }
   return rows.map((row) => {
-    if (!needsGloss(row)) return row;
+    const translate = needsGloss(row);
+    if (!translate && !lacksSenseExample(row)) return row;
     const candidates = entries.get(normalizeWord(row.word)) ?? [];
     const ownDefinitions = sensesFrom(row.explanation, row.glossLanguage).map(({ en }) => stripMd(en)).filter((text) => text && english(text));
     const sameSenses = ownDefinitions.length ? candidates.filter(({ senses }) => senses.length === ownDefinitions.length
       && senses.every(({ en }, i) => stripMd(en) === ownDefinitions[i])) : [];
+    if (!translate) {
+      const entry = sameSenses.find((entry) => (entry.glossLanguage ?? "ru") === language
+        && row.examples.every(({ en }) => entry.examples.some((example) => stripMd(example.en) === stripMd(en))));
+      return entry ? { ...row, examples: entry.examples } : row;
+    }
     const matches = sameSenses.length ? sameSenses : candidates;
     const localized = unambiguous(matches.filter((entry) => (entry.glossLanguage ?? "ru") === language));
     if (localized) return {
@@ -161,34 +179,38 @@ function englishExercise(exercise: Exercise): Exercise {
 }
 
 export function learnerGrammar(topics: GrammarTopic[], language: Language, overlays?: unknown): GrammarTopic[] {
-  if (language === "ru") return topics;
-  return topics.map((topic) => {
-    const overlay = overlays && typeof overlays === "object" && Object.hasOwn(overlays, topic.id)
-      ? (overlays as Record<string, unknown>)[topic.id] : null;
-    if (isGrammarOverlay(overlay, topic, language)) {
-      const { title, summary, article, keyPoints } = overlay;
-      return {
-        ...topic,
-        title,
-        summary,
-        article,
-        keyPoints,
-        exercises: topic.exercises.map((exercise, i) => {
-          const { explain, translation, hint } = overlay.exercises[i];
-          const localized = { ...exercise, explain, ru: translation };
-          return localized.type === "input" && hint !== undefined ? { ...localized, hint } : localized;
-        }),
-      };
-    }
+  if (language === "ru") return topics.some((topic) => topic.pictures) ? topics.map(withPictureExercises) : topics;
+  return topics.map((topic) => withPictureExercises(learnerTopic(topic, language, overlays)));
+}
+
+function learnerTopic(topic: GrammarTopic, language: Language, overlays: unknown): GrammarTopic {
+  const overlay = overlays && typeof overlays === "object" && Object.hasOwn(overlays, topic.id)
+    ? (overlays as Record<string, unknown>)[topic.id] : null;
+  if (isGrammarOverlay(overlay, topic, language)) {
+    const { title, summary, article, keyPoints } = overlay;
     return {
       ...topic,
-      title: topic.titleEn,
-      summary: "",
-      article: "",
-      keyPoints: [],
-      exercises: topic.exercises.map(englishExercise),
+      title,
+      summary,
+      article,
+      keyPoints,
+      ...(topic.pictures ? { pictures: topic.pictures.map((p) => ({ ...p, ...overlay.pictures?.[p.word] })) } : {}),
+      exercises: topic.exercises.map((exercise, i) => {
+        const { explain, translation, hint } = overlay.exercises[i];
+        const localized = { ...exercise, explain, ru: translation };
+        return localized.type === "input" && hint !== undefined ? { ...localized, hint } : localized;
+      }),
     };
-  });
+  }
+  return {
+    ...topic,
+    title: topic.titleEn,
+    summary: "",
+    article: "",
+    keyPoints: [],
+    ...(topic.pictures ? { pictures: topic.pictures.map((p) => ({ ...p, text: "", explain: "" })) } : {}),
+    exercises: topic.exercises.map(englishExercise),
+  };
 }
 
 export async function readLearnerGrammar(topics: GrammarTopic[], language: Language, read: (path: string) => Promise<string>): Promise<GrammarTopic[]> {

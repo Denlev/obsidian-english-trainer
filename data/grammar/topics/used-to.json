@@ -6,6 +6,10 @@
     "После used to — начальная форма глагола: used to live, не used to lived.",
     "С did — use без d: Did you use to…? I didn’t use to…"
   ],
+  "pictures": [
+    {"word": "used to", "draw": "ended", "q": "I ___ to school by bus as a child.", "form": "used to go", "wrong": ["go", "have gone", "am going"], "vs": ["habit", "now", "future"], "text": "раньше было, теперь нет", "explain": "Раньше это повторялось, а потом прекратилось. Поэтому used to."},
+    {"word": "Present Simple", "draw": "habit", "q": "I ___ coffee every morning.", "form": "drink", "wrong": ["am drinking", "drank", "was drinking"], "vs": ["now", "past", "future"], "text": "привычка: снова и снова", "explain": "Действие повторяется: вчера, сегодня и завтра. Это привычка, поэтому Present Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"This garden ___ belong to my aunt.","options":["used to","use to","was used to"],"answer":0,"explain":"Прежнее владение садом описываем с used to belong.","ru":"Этот сад раньше принадлежал моей тёте."},
     {"type":"choice","q":"I didn’t ___ like olives.","options":["used","use to","use"],"answer":1,"explain":"После didn’t в фразе о прежних вкусах пишем use to.","ru":"Раньше я не любила оливки."},

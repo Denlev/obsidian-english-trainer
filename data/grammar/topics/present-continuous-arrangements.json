@@ -6,6 +6,11 @@
     "О будущем говорят слова tomorrow, tonight, on Friday или сама ситуация.",
     "Есть договорённость — -ing, есть только намерение — going to."
   ],
+  "pictures": [
+    {"word": "Present Continuous", "draw": "arrangement", "q": "I ___ Ann on Friday. The table is booked.", "form": "am meeting", "wrong": ["met", "have met", "was meeting"], "vs": ["now", "past", "habit"], "text": "договорились, есть дата", "explain": "Есть договорённость и день, как запись в календаре. Поэтому Present Continuous."},
+    {"word": "be going to", "draw": "intention", "q": "I bought some paint. I ___ the kitchen.", "form": "am going to paint", "wrong": ["paint", "painted", "was painting"], "vs": ["decision", "past", "habit"], "text": "решили заранее", "explain": "Решение уже принято раньше: краска куплена. Поэтому be going to."},
+    {"word": "will", "draw": "decision", "q": "It’s cold. I ___ the window.", "form": "will close", "wrong": ["closed", "close", "have closed"], "vs": ["intention", "past", "now"], "text": "решили в этот момент", "explain": "Решение появилось прямо во время разговора. Поэтому will."}
+  ],
   "exercises": [
     {"type":"choice","q":"We booked a table at the new café. We ___ eating there tonight.","options":["is","are","do"],"answer":1,"explain":"Забронированный столик указывает на договорённость, поэтому с we ставим are eating.","ru":"Мы забронировали столик в новом кафе. Сегодня мы ужинаем там."},
     {"type":"choice","q":"___ you meeting the plumber tomorrow morning?","options":["Do","Is","Are"],"answer":2,"explain":"В вопросе о завтрашней встрече ставим are перед you.","ru":"Ты завтра утром встречаешься с сантехником?"},

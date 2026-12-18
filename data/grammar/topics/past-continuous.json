@@ -6,6 +6,10 @@
     "Формула: was или were + глагол с -ing. Was — с I, he, she, it; were — с you, we, they.",
     "«Не» — wasn’t или weren’t. Вопрос — was или were выходят вперёд: Were you working?"
   ],
+  "pictures": [
+    {"word": "Past Continuous", "draw": "past-process", "q": "At seven I ___ dinner.", "form": "was cooking", "wrong": ["cooked", "have cooked", "am cooking"], "vs": ["past", "now", "series"], "text": "было в процессе в семь", "explain": "В семь часов действие уже шло и ещё не закончилось. Поэтому Past Continuous."},
+    {"word": "while", "draw": "parallel", "q": "While I was cooking, Tom ___ TV.", "form": "was watching", "wrong": ["has watched", "watches", "is watching"], "vs": ["interrupted", "series", "now"], "text": "два дела одновременно", "explain": "Оба дела шли в одно и то же время. После while и во второй части берём Past Continuous."}
+  ],
   "exercises": [
     {"type":"choice","q":"At seven yesterday I ___ dinner.","options":["was cooking","were cooking","was cook"],"answer":0,"explain":"Для процесса готовки в семь часов с I нужна форма was cooking.","ru":"Вчера в семь я готовил ужин."},
     {"type":"choice","q":"What ___ the dogs doing at midnight?","options":["was","did","were"],"answer":2,"explain":"В вопросе о том, чем были заняты собаки, перед the dogs ставим were.","ru":"Что собаки делали в полночь?"},

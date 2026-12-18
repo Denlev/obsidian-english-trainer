@@ -7,6 +7,10 @@
     "Правильные глаголы + -ed (closed, carried, stopped), неправильные учим парами: go — went.",
     "«Не» и вопрос — с did, а глагол словарный: She didn’t go. Did she go?"
   ],
+  "pictures": [
+    {"word": "Past Simple", "draw": "past", "q": "I ___ Ann yesterday.", "form": "called", "wrong": ["call", "have called", "am calling"], "vs": ["now", "habit", "future"], "text": "один раз, и всё", "explain": "Действие целиком в прошлом и с настоящим не связано. Поэтому Past Simple."},
+    {"word": "One after another", "draw": "series", "q": "I came home, ___ dinner and went to bed.", "form": "cooked", "wrong": ["was cooking", "have cooked", "cook"], "vs": ["past-process", "habit", "now"], "text": "событие за событием", "explain": "События идут по очереди: одно закончилось, началось другое. Для такой цепочки берём Past Simple."}
+  ],
   "exercises": [
     {"type":"choice","q":"Meg ___ the kitchen yesterday.","options":["clean","cleaned","cleans"],"answer":1,"explain":"Yesterday относит уборку к прошлому, поэтому добавляем -ed к clean.","ru":"Мег вчера убрала на кухне."},
     {"type":"choice","q":"I ___ my keys on the bus last night.","options":["losed","lose","lost"],"answer":2,"explain":"Для потери ключей вчера вечером берём неправильную форму lost от lose.","ru":"Вчера вечером я потерял ключи в автобусе."},

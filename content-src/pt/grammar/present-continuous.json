@@ -11,6 +11,10 @@
     "Para negar, ponha not depois de am, is ou are. Para perguntar, leve am, is ou are para a frente: Is she reading?",
     "Na escrita: write → writing, run → running, play → playing."
   ],
+  "pictures": {
+    "Present Continuous": {"text": "está acontecendo agora", "explain": "A ação começou antes e ainda não terminou: acontece neste momento. Use Present Continuous."},
+    "Present Simple": {"text": "um hábito: sempre de novo", "explain": "A ação se repete ontem, hoje e amanhã. É um hábito: Present Simple."}
+  },
   "exercises": [
     {
       "explain": "The dog pede is. Em swimming, dobre o m de swim antes de -ing.",
