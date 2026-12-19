@@ -15,6 +15,7 @@ import { CONTRASTS, contrastTopic, pickContrasts, studiedContrasts, type Contras
 import { hasContrast } from "../grammar-pictures.ts";
 import { pictureGrid } from "./picture.ts";
 import { exercisePictures, grammarKeyPoints } from "./grammar-key-points.ts";
+import { isSynonym, letterHint } from "../synonyms.ts";
 import { rowDetails } from "./word-details.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
@@ -37,6 +38,8 @@ interface Item {
   correctIndex: number;
   chosen: number | null;
   typed: string;
+  /** A synonym was typed first: the answer gets one more try and counts as hard. */
+  hinted?: boolean;
   result: TypedResult | null;
   isNew: boolean;
   /** The answer moves the word's review schedule (off in practice and for words not due yet). */
@@ -645,7 +648,7 @@ export class TrainView extends View {
     const key = rowKey(it.row);
     if (it.schedule && !it.retry && !s.scheduled.has(key)) {
       s.scheduled.add(key);
-      const grade: Grade = result === "correct" ? "good" : result === "typo" ? "hard" : "again";
+      const grade: Grade = result === "wrong" ? "again" : result === "typo" || it.hinted ? "hard" : "good";
       const card = await this.ctx.review(it.row.word, grade);
       if (!this.root.isConnected) return;
       it.nextLabel = dueLabel(card, undefined, this.ctx.i18n);
@@ -671,7 +674,14 @@ export class TrainView extends View {
     if (!it || it.result || !TYPED.includes(it.mode)) return;
     it.typed = this.input?.value ?? "";
     if (!it.typed.trim()) return;
-    void this.finish(it, checkTyped(it.typed, it.answer ?? it.row.word));
+    const result = checkTyped(it.typed, it.answer ?? it.row.word);
+    if (result === "wrong" && it.mode === "type" && !it.hinted && isSynonym(it.typed, it.row.word)) {
+      it.hinted = true;
+      this.renderItem();
+      this.input?.select();
+      return;
+    }
+    void this.finish(it, result);
   }
 
   private next(): void {
@@ -721,6 +731,7 @@ export class TrainView extends View {
     }
 
     // Answer area
+    let reveal: HTMLElement | null = null;
     let answer: HTMLElement;
     if (TYPED.includes(it.mode)) {
       const input = h("input", {
@@ -742,6 +753,12 @@ export class TrainView extends View {
         input,
         done ? null : button(this.ctx.i18n.t("check"), () => this.submitTyped(), { cls: "ew-btn-primary" }),
       ]);
+      if (it.hinted && !done) {
+        reveal = h("section", { cls: "ew-feedback", attr: { role: "status" } }, [
+          h("div", { cls: "ew-feedback-title", text: this.ctx.i18n.t("synonymFits") }),
+          h("div", {}, [`${this.ctx.i18n.t("synonymRetry")} `, h("strong", { text: letterHint(it.row.word), attr: { lang: "en" } })]),
+        ]);
+      }
     } else {
       answer = h(
         "div",
@@ -765,7 +782,6 @@ export class TrainView extends View {
     const glossLanguage = it.row.glossLanguage ?? "ru";
 
     // Reveal: the English word with its definition from the table.
-    let reveal: HTMLElement | null = null;
     if (done) {
       const verdict = it.result === "correct" ? this.ctx.i18n.t("correct") : it.result === "typo" ? this.ctx.i18n.t("typo") : this.ctx.i18n.t("incorrect");
       reveal = h("section", { cls: `ew-card ew-reveal is-${it.result}`, attr: { role: "status" } }, [
@@ -779,7 +795,7 @@ export class TrainView extends View {
           speakButton(this.ctx, it.row.word),
         ]),
         h("div", { cls: "ew-reveal-tr", text: it.row.translations.join(" · "), attr: { lang: glossLanguage } }),
-        h("div", { cls: "ew-def" }, rowDetails(it.row, "", "div")),
+        h("div", { cls: "ew-def" }, rowDetails(this.ctx.i18n, it.row, "", "div")),
       ]);
     }
 

@@ -216,7 +216,7 @@ export class WordsView extends View {
     if (!expanded) return [tr];
     const details = h("tr", { cls: "ew-words-details" }, [
       h("td", { attr: { colspan: "3" } }, [
-        ...rowDetails(it.row, "ew-words-expl", "p", "ew-words-ex"),
+        ...rowDetails(this.ctx.i18n, it.row, "ew-words-expl", "p", "ew-words-ex"),
         it.card && it.card.reps > 0
           ? h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("wordReviewDetails", { reviews: it.card.reps, lapses: it.card.lapses }) })
           : null,

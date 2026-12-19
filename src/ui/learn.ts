@@ -546,7 +546,7 @@ export class LearnView extends View {
           : h("div", { cls: "ew-feedback-title" }, [icon("x-circle"), h("span", { text: s.pack.own ? this.ctx.i18n.t("wrongAddedTraining") : this.ctx.i18n.t("wrongAddedTable") })]);
       feedback = h("div", { cls: `ew-feedback ${right ? "is-correct" : it.chosen === null ? "is-info" : "is-wrong"}`, attr: { role: "status" } }, [
         title,
-        ...entryDetails(it.entry, "ew-feedback-def"),
+        ...entryDetails(this.ctx.i18n, it.entry, "ew-feedback-def"),
       ]);
     }
 

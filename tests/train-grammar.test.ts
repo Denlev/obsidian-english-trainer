@@ -7,6 +7,8 @@ import { defaultData } from "../src/data.ts";
 import { recordGrammar, type GrammarTopic } from "../src/grammar.ts";
 import { loadI18n } from "../src/i18n/index.ts";
 import { Srs } from "../src/srs.ts";
+import { PHRASAL_PACKS } from "../src/packs/index.ts";
+import { appendEntry, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
 
 // Exercise the rendered training flow in Node. The stub supplies only the DOM
 // operations used here; browser layout and native disclosure behavior are separate.
@@ -40,6 +42,7 @@ class ElementStub extends EventTarget {
   setAttribute(key: string, value: string) { this.attributes.set(key, value); }
   toggleAttribute(key: string, on: boolean) { if (on) this.attributes.set(key, ""); else this.attributes.delete(key); }
   focus() {}
+  select() {}
   querySelectorAll(tags: string): ElementStub[] {
     return this.children.flatMap((child) => typeof child === "string" ? [] : [...(tags.split(", ").includes(child.tag) ? [child] : []), ...child.querySelectorAll(tags)]);
   }
@@ -253,4 +256,66 @@ test("training can focus on words or grammar, and grammar practice keeps the sch
   assert.doesNotMatch(root.textContent, /Тема A/);
   assert.match(root.textContent, /cat|кошка/);
   shell.destroy();
+});
+
+test("a synonym typed instead of a phrasal verb gets one more try, which counts as hard", async (t) => {
+  const body = new ElementStub("body");
+  const globals = {
+    document: { body, activeElement: body, createElement: (tag: string) => new ElementStub(tag), createTreeWalker: () => ({ nextNode: () => false }) },
+    Element: ElementStub,
+    HTMLInputElement: class extends ElementStub {},
+    NodeFilter: { SHOW_TEXT: 4 },
+  };
+  for (const [key, value] of Object.entries(globals)) Object.defineProperty(globalThis, key, { value, configurable: true });
+  t.after(() => {
+    for (const key of Object.keys(globals)) Reflect.deleteProperty(globalThis, key);
+  });
+  t.mock.method(Math, "random", () => 0.1);
+
+  const i18n = await loadI18n("ru");
+  const entry = PHRASAL_PACKS.flatMap(({ words }) => words).find(({ word }) => word === "carry on")!;
+  const rows = parseStudyTable(appendEntry(`${TABLE_HEADER}\n`, entry)!);
+  const srs = await Srs.create();
+  const settle = () => new Promise<void>((resolve) => setImmediate(resolve));
+
+  // Typed answers come with well-known words, so the card is a stable one that is due.
+  const answer = async (...typed: string[]) => {
+    const data = defaultData();
+    data.settings.tts = false;
+    const card = srs.review(undefined, "good", new Date(2020, 0, 1));
+    data.cards["carry on"] = { ...card, stability: 60, reps: 5, dueAt: new Date(2020, 1, 1).toISOString() };
+    const grades: string[] = [];
+    const ctx: Partial<Ctx> = {
+      data, i18n, grammar: [], packs: [],
+      readTrainRows: async () => rows, readStudyRows: async () => rows, readOwnPacks: async () => [],
+      onChange: () => () => {},
+      review: async (_word, grade) => { grades.push(grade); return data.cards["carry on"]; },
+    };
+    const shell = new Shell(ctx as Ctx);
+    const root = shell.root as unknown as ElementStub;
+    shell.navigate("train", true, { words: ["carry on"] });
+    await settle();
+    const screens: string[] = [];
+    for (const text of typed) {
+      const input = root.find((el) => el.tag === "input") as (ElementStub & { value: string }) | undefined;
+      assert.ok(input, root.textContent);
+      input.value = text;
+      click(root, i18n.t("check"));
+      await settle();
+      screens.push(root.textContent);
+    }
+    shell.destroy();
+    return { grades, screens };
+  };
+
+  const hinted = await answer("continue", "carry on");
+  assert.match(hinted.screens[0], /По смыслу подходит/);
+  assert.match(hinted.screens[0], /c____ o_/);
+  assert.doesNotMatch(hinted.screens[0], /≈|carry on/);
+  assert.match(hinted.screens[1], /≈ continue/);
+  assert.deepEqual(hinted.grades, ["hard"]);
+
+  assert.deepEqual((await answer("carry on")).grades, ["good"]);
+  assert.deepEqual((await answer("arrive")).grades, ["again"]);
+  assert.deepEqual((await answer("continue", "continue")).grades, ["again"]);
 });

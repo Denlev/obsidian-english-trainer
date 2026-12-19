@@ -30,7 +30,7 @@ export function foundCard(
   const pos = posLabel(ctx.i18n, entry.pos);
   const posChip = pos ? h("span", { cls: "ew-chip", text: pos }) : null;
   const language = entry.glossLanguage ?? "ru";
-  const details = h("div", { cls: "ew-word-details" }, entryDetails(entry, "ew-muted ew-small"));
+  const details = h("div", { cls: "ew-word-details" }, entryDetails(ctx.i18n, entry, "ew-muted ew-small"));
   const el = h("section", { cls: compact ? "ew-find-card" : "ew-card ew-find-card" }, [
     h("div", { cls: "ew-find-head" }, [
       h("span", { cls: "ew-find-word", text: entry.word, attr: { lang: "en" } }),

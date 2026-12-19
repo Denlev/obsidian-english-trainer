@@ -1002,6 +1002,12 @@
   gap: 3px;
 }
 
+/* A simple English equivalent of a phrasal verb, under the sense it belongs to. */
+.ew-synonyms,
+.ew-synonyms strong {
+  color: var(--ew-accent);
+}
+
 .ew-example {
   display: flex;
   flex-direction: column;
