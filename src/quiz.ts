@@ -201,6 +201,9 @@ export function checkTyped(input: string, word: string): TypedResult {
   return "wrong";
 }
 
+/** First letters and a dash for every other letter: "carry on" → "c____ o_". */
+export const letterHint = (word: string): string => word.replace(/\p{L}+/gu, ([first, ...rest]) => first + "_".repeat(rest.length));
+
 /** Legacy notes without translations are skipped. A fallback row can still supply cloze or dictation. */
 export function canTrainRow(row: StudyRow, canListen: boolean): boolean {
   return row.translations.length > 0 || (row.glossLanguage === "en"

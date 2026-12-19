@@ -32,6 +32,3 @@ export function isSynonym(typed: string, word: string): boolean {
   const answer = typed.trim().replace(/^to\s+/i, "");
   return (SYNONYMS[normalizeWord(word)] ?? []).flatMap(parse).some(({ text }) => checkTyped(answer, text) !== "wrong");
 }
-
-/** "carry on" → "c____ o_". */
-export const letterHint = (word: string): string => word.replace(/[a-z]+/gi, (part) => part[0] + "_".repeat(part.length - 1));

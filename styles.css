@@ -987,6 +987,10 @@
   color: var(--ew-warn);
 }
 
+.ew-reveal.is-forgot .ew-verdict {
+  color: var(--ew-accent);
+}
+
 .ew-feedback-def {
   color: var(--text-normal);
 }
@@ -1032,6 +1036,14 @@
 }
 
 /* ---------- train ---------- */
+
+/* First letters and length of a word to type; spaced so the dashes can be counted. */
+.ew-letters {
+  color: var(--ew-accent);
+  font-size: 1.35em;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
 
 .ew-start,
 .ew-empty,

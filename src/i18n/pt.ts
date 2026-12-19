@@ -50,6 +50,8 @@ export const pt = {
   check: "Conferir",
   correct: "Acertou!",
   incorrect: "Incorreto",
+  forgotWord: "Não lembro",
+  forgotVerdict: "Tudo bem, vamos revisar em breve",
   moreFormal: "mais formal",
   synonymFits: "O sentido está certo",
   synonymRetry: "Mas aqui é preciso um phrasal verb. Tente de novo:",

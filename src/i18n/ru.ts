@@ -50,6 +50,8 @@ export const ru = {
   check: "Проверить",
   correct: "Верно!",
   incorrect: "Неверно",
+  forgotWord: "Не помню",
+  forgotVerdict: "Ничего, скоро повторим",
   moreFormal: "официальнее",
   synonymFits: "По смыслу подходит",
   synonymRetry: "Но здесь нужен фразовый глагол. Попробуйте ещё раз:",

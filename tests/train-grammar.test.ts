@@ -258,7 +258,7 @@ test("training can focus on words or grammar, and grammar practice keeps the sch
   shell.destroy();
 });
 
-test("a synonym typed instead of a phrasal verb gets one more try, which counts as hard", async (t) => {
+test("typed words: a letter hint while learning, a second try after a synonym, and forgetting", async (t) => {
   const body = new ElementStub("body");
   const globals = {
     document: { body, activeElement: body, createElement: (tag: string) => new ElementStub(tag), createTreeWalker: () => ({ nextNode: () => false }) },
@@ -278,12 +278,12 @@ test("a synonym typed instead of a phrasal verb gets one more try, which counts 
   const srs = await Srs.create();
   const settle = () => new Promise<void>((resolve) => setImmediate(resolve));
 
-  // Typed answers come with well-known words, so the card is a stable one that is due.
-  const answer = async (...typed: string[]) => {
+  // Types each answer in turn; null presses "I don't remember".
+  const answerAt = async (stability: number, ...typed: (string | null)[]) => {
     const data = defaultData();
     data.settings.tts = false;
     const card = srs.review(undefined, "good", new Date(2020, 0, 1));
-    data.cards["carry on"] = { ...card, stability: 60, reps: 5, dueAt: new Date(2020, 1, 1).toISOString() };
+    data.cards["carry on"] = { ...card, stability, reps: 5, dueAt: new Date(2020, 1, 1).toISOString() };
     const grades: string[] = [];
     const ctx: Partial<Ctx> = {
       data, i18n, grammar: [], packs: [],
@@ -295,12 +295,15 @@ test("a synonym typed instead of a phrasal verb gets one more try, which counts 
     const root = shell.root as unknown as ElementStub;
     shell.navigate("train", true, { words: ["carry on"] });
     await settle();
-    const screens: string[] = [];
+    const screens: string[] = [root.textContent];
     for (const text of typed) {
       const input = root.find((el) => el.tag === "input") as (ElementStub & { value: string }) | undefined;
       assert.ok(input, root.textContent);
-      input.value = text;
-      click(root, i18n.t("check"));
+      if (text === null) click(root, i18n.t("forgotWord"));
+      else {
+        input.value = text;
+        click(root, i18n.t("check"));
+      }
       await settle();
       screens.push(root.textContent);
     }
@@ -308,14 +311,28 @@ test("a synonym typed instead of a phrasal verb gets one more try, which counts 
     return { grades, screens };
   };
 
+  const answer = (...typed: string[]) => answerAt(60, ...typed);
+
   const hinted = await answer("continue", "carry on");
-  assert.match(hinted.screens[0], /По смыслу подходит/);
-  assert.match(hinted.screens[0], /c____ o_/);
-  assert.doesNotMatch(hinted.screens[0], /≈|carry on/);
-  assert.match(hinted.screens[1], /≈ continue/);
+  assert.doesNotMatch(hinted.screens[0], /c____ o_/);
+  assert.match(hinted.screens[1], /По смыслу подходит/);
+  assert.match(hinted.screens[1], /c____ o_/);
+  assert.doesNotMatch(hinted.screens[1], /≈|carry on/);
+  assert.match(hinted.screens[2], /≈ continue/);
   assert.deepEqual(hinted.grades, ["hard"]);
 
   assert.deepEqual((await answer("carry on")).grades, ["good"]);
   assert.deepEqual((await answer("arrive")).grades, ["again"]);
   assert.deepEqual((await answer("continue", "continue")).grades, ["again"]);
+
+  const learning = await answerAt(10, "carry on");
+  assert.match(learning.screens[0], /c____ o_/);
+  assert.doesNotMatch(learning.screens[1], /c____ o_/);
+  assert.deepEqual(learning.grades, ["good"]);
+
+  const forgotten = await answerAt(10, null);
+  assert.match(forgotten.screens[1], /Ничего, скоро повторим/);
+  assert.match(forgotten.screens[1], /≈ continue/);
+  assert.doesNotMatch(forgotten.screens[1], /Неверно|Не помню/);
+  assert.deepEqual(forgotten.grades, ["again"]);
 });

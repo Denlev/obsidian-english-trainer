@@ -50,6 +50,8 @@ export const de = {
   check: "Prüfen",
   correct: "Richtig!",
   incorrect: "Leider falsch",
+  forgotWord: "Weiß ich nicht mehr",
+  forgotVerdict: "Macht nichts, wir wiederholen es bald",
   moreFormal: "formeller",
   synonymFits: "Vom Sinn her passt es",
   synonymRetry: "Aber hier brauchst du ein Phrasal Verb. Versuch es noch einmal:",

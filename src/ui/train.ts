@@ -4,7 +4,7 @@ import { loadDailyPlan, nextStep, stepCount } from "../daily.ts";
 import { openStep } from "./daily-choice.ts";
 import { today, type TrainFocus } from "../data.ts";
 import { dueTopics, interleave, pickReview, REVIEW_TOPICS_PER_SESSION, roundRobin, type GrammarTopic } from "../grammar.ts";
-import { buildChoice, canTrainRow, checkTyped, entryExclude, findWordParts, plainTranslation, rowKey, shuffle, translationOption, type TypedResult } from "../quiz.ts";
+import { buildChoice, canTrainRow, checkTyped, entryExclude, findWordParts, letterHint, plainTranslation, rowKey, shuffle, translationOption, type TypedResult } from "../quiz.ts";
 import { dueLabel, isDue, type StoredCard } from "../srs.ts";
 import { levelOf } from "../levels.ts";
 import { normalizeWord } from "../table.ts";
@@ -15,13 +15,16 @@ import { CONTRASTS, contrastTopic, pickContrasts, studiedContrasts, type Contras
 import { hasContrast } from "../grammar-pictures.ts";
 import { pictureGrid } from "./picture.ts";
 import { exercisePictures, grammarKeyPoints } from "./grammar-key-points.ts";
-import { isSynonym, letterHint } from "../synonyms.ts";
+import { isSynonym } from "../synonyms.ts";
 import { rowDetails } from "./word-details.ts";
 
 type Mode = "en-ru" | "ru-en" | "cloze" | "type" | "listen";
 
 /** Modes answered by typing. */
 const TYPED: Mode[] = ["type", "listen"];
+
+/** Memory stability in days from which a word counts as well known and is typed without a letter hint. */
+const WELL_KNOWN = 21;
 
 interface Item {
   kind: "word";
@@ -40,6 +43,10 @@ interface Item {
   typed: string;
   /** A synonym was typed first: the answer gets one more try and counts as hard. */
   hinted?: boolean;
+  /** Typed word that is still being learned: its first letters and length are shown. */
+  letters?: string;
+  /** "I don't remember": a mistake for the schedule, shown without blame. */
+  forgot?: boolean;
   result: TypedResult | null;
   isNew: boolean;
   /** The answer moves the word's review schedule (off in practice and for words not due yet). */
@@ -434,8 +441,9 @@ export class TrainView extends View {
     if (!card || card.reps === 0) return "en-ru";
     if (card.stability < 3) return r < 0.5 ? "en-ru" : "ru-en";
     // Dictation trains listening and spelling once the word is somewhat familiar.
-    if (canListen && Math.random() < (card.stability < 21 ? 0.2 : 0.25)) return "listen";
-    if (card.stability < 21) return hasCloze && r < 0.5 ? "cloze" : "ru-en";
+    if (canListen && Math.random() < (card.stability < WELL_KNOWN ? 0.2 : 0.25)) return "listen";
+    // Recalling a word is harder than recognising it, so part of the answers are typed early, with a letter hint.
+    if (card.stability < WELL_KNOWN) return r < 0.4 ? "type" : hasCloze && r < 0.7 ? "cloze" : "ru-en";
     return r < 0.6 ? "type" : hasCloze ? "cloze" : "ru-en";
   }
 
@@ -519,7 +527,8 @@ export class TrainView extends View {
       }
       return { ...base, prompt: "", listen: { speak: row.word, segments: null, ru: row.translations.length ? prompt : "", played: false } };
     }
-    return { ...base, prompt };
+    const stability = this.card(row)?.stability ?? 0;
+    return { ...base, prompt, ...(stability < WELL_KNOWN ? { letters: letterHint(row.word) } : {}) };
   }
 
   private get current(): QueueItem | null {
@@ -684,6 +693,14 @@ export class TrainView extends View {
     void this.finish(it, result);
   }
 
+  private forget(): void {
+    const it = this.item;
+    if (!it || it.result || !TYPED.includes(it.mode)) return;
+    it.forgot = true;
+    it.typed = "";
+    void this.finish(it, "wrong");
+  }
+
   private next(): void {
     const s = this.session;
     if (!s) return;
@@ -711,6 +728,7 @@ export class TrainView extends View {
 
     // Prompt
     let prompt: HTMLElement;
+    let letters: HTMLElement | null = null;
     if (it.mode === "en-ru") {
       prompt = h("div", { cls: "ew-word", text: it.row.word, attr: { lang: "en" } });
     } else if (it.mode === "cloze" && it.cloze) {
@@ -728,12 +746,15 @@ export class TrainView extends View {
       prompt = this.listenPrompt(it.listen, done, it.result);
     } else {
       prompt = h("div", { cls: "ew-word ew-word-ru", text: it.prompt, attr: { lang: it.row.glossLanguage ?? "ru" } });
+      if (it.letters && !done) letters = h("div", { cls: "ew-letters", text: it.letters, attr: { lang: "en" } });
     }
 
     // Answer area
     let reveal: HTMLElement | null = null;
-    let answer: HTMLElement;
-    if (TYPED.includes(it.mode)) {
+    let answer: HTMLElement | null;
+    if (it.forgot) {
+      answer = null;
+    } else if (TYPED.includes(it.mode)) {
       const input = h("input", {
         cls: `ew-input ${done ? (it.result === "wrong" ? "is-wrong" : "is-correct") : ""}`,
         attr: { type: "text", placeholder: it.mode === "listen" ? this.ctx.i18n.t("whatDidYouHear") : this.ctx.i18n.t("typeWordPlaceholder"), autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": this.ctx.i18n.t("englishWord") },
@@ -783,10 +804,10 @@ export class TrainView extends View {
 
     // Reveal: the English word with its definition from the table.
     if (done) {
-      const verdict = it.result === "correct" ? this.ctx.i18n.t("correct") : it.result === "typo" ? this.ctx.i18n.t("typo") : this.ctx.i18n.t("incorrect");
-      reveal = h("section", { cls: `ew-card ew-reveal is-${it.result}`, attr: { role: "status" } }, [
+      const verdict = it.forgot ? this.ctx.i18n.t("forgotVerdict") : it.result === "correct" ? this.ctx.i18n.t("correct") : it.result === "typo" ? this.ctx.i18n.t("typo") : this.ctx.i18n.t("incorrect");
+      reveal = h("section", { cls: `ew-card ew-reveal is-${it.forgot ? "forgot" : it.result}`, attr: { role: "status" } }, [
         h("div", { cls: "ew-reveal-head" }, [
-          h("span", { cls: "ew-verdict" }, [icon(it.result === "wrong" ? "x-circle" : "check-circle-2"), h("span", { text: verdict })]),
+          h("span", { cls: "ew-verdict" }, [icon(it.forgot ? "rotate-ccw" : it.result === "wrong" ? "x-circle" : "check-circle-2"), h("span", { text: verdict })]),
           it.nextLabel ? h("span", { cls: "ew-chip", attr: { title: this.ctx.i18n.t("nextReviewLabel") } }, [icon("calendar-clock"), h("span", { text: it.nextLabel })]) : null,
         ]),
         h("div", { cls: "ew-reveal-word" }, [
@@ -810,13 +831,16 @@ export class TrainView extends View {
           posLabel(this.ctx.i18n, entry?.pos) && it.mode === "en-ru" ? h("span", { cls: "ew-chip", text: posLabel(this.ctx.i18n, entry?.pos) }) : null,
         ]),
         prompt,
+        letters,
         it.mode === "en-ru" && !done ? h("div", { cls: "ew-ipa-row" }, [entry?.ipa ? h("span", { cls: "ew-ipa", text: `/${entry.ipa}/` }) : null, speakButton(this.ctx, it.row.word)]) : null,
       ]),
       answer,
       reveal,
       done
         ? h("footer", { cls: "ew-actions" }, [h("span", { cls: "ew-spacer" }), nextButton(this.ctx.i18n.t("next"), () => this.next())])
-        : null,
+        : TYPED.includes(it.mode)
+          ? h("footer", { cls: "ew-actions" }, [button(this.ctx.i18n.t("forgotWord"), () => this.forget(), { cls: "ew-btn-secondary" })])
+          : null,
       keyHint(this.ctx.i18n, TYPED.includes(it.mode) ? ["keyCheck"] : ["keyChoose", "keyNext"]),
     );
     if (this.input && !done) this.input.focus({ preventScroll: true });

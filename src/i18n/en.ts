@@ -48,6 +48,8 @@ export const en = {
   check: "Check",
   correct: "Correct!",
   incorrect: "Incorrect",
+  forgotWord: "I don’t remember",
+  forgotVerdict: "No problem, we’ll review it soon",
   moreFormal: "more formal",
   synonymFits: "The meaning fits",
   synonymRetry: "But this one is a phrasal verb. Try again:",

@@ -50,6 +50,8 @@ export const fr = {
   check: "Vérifier",
   correct: "Bien joué !",
   incorrect: "Incorrect",
+  forgotWord: "Je ne sais plus",
+  forgotVerdict: "Pas grave, on le reverra bientôt",
   moreFormal: "plus soutenu",
   synonymFits: "Le sens convient",
   synonymRetry: "Mais ici, il faut un verbe à particule. Réessaie :",

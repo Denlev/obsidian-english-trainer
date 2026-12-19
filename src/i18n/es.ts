@@ -50,6 +50,8 @@ export const es = {
   check: "Comprobar",
   correct: "¡Correcto!",
   incorrect: "Incorrecto",
+  forgotWord: "No me acuerdo",
+  forgotVerdict: "No pasa nada, lo repasaremos pronto",
   moreFormal: "más formal",
   synonymFits: "El significado encaja",
   synonymRetry: "Pero aquí hace falta un verbo frasal. Inténtalo otra vez:",

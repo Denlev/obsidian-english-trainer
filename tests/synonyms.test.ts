@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import data from "../data/phrasal/synonyms.json" with { type: "json" };
 import { parseSenseLines } from "../src/own.ts";
 import { PHRASAL_PACKS } from "../src/packs/index.ts";
-import { isSynonym, letterHint, synonymsOf } from "../src/synonyms.ts";
+import { isSynonym, synonymsOf } from "../src/synonyms.ts";
+import { letterHint } from "../src/quiz.ts";
 import { appendEntry, parseStudyTable, TABLE_HEADER } from "../src/table.ts";
 
 const synonyms = data as Record<string, string[]>;
@@ -41,4 +42,5 @@ test("a typed synonym is recognised, other words are not", () => {
   assert.ok(!isSynonym("", "carry on"));
   assert.ok(!isSynonym("continue", "house"));
   assert.equal(letterHint("carry on"), "c____ o_");
+  assert.equal(letterHint("café"), "c___");
 });
