@@ -1,4 +1,4 @@
-import { russian, type I18n, type LabelKey } from "./i18n/index.ts";
+import type { LabelKey } from "./i18n/index.ts";
 import levels from "../data/levels.json" with { type: "json" };
 import phrasal1 from "../data/packs/phrasal-1.json" with { type: "json" };
 import phrasal2 from "../data/packs/phrasal-2.json" with { type: "json" };
@@ -35,15 +35,4 @@ export function levelOf(word: string): Level | undefined {
 export function byLevels(words: WordEntry[], levels: Level[]): WordEntry[] {
   const set = new Set(levels);
   return words.filter((w) => set.has(w.level ?? "C1"));
-}
-
-/** "A1–B1", "A2, B2", "все уровни" — a short label for the current choice. */
-export function levelsLabel(levels: Level[], i18n: I18n = russian): string {
-  const chosen = LEVELS.filter((l) => levels.includes(l));
-  if (chosen.length === LEVELS.length) return i18n.t("allLevels");
-  const idx = chosen.map((l) => LEVELS.indexOf(l));
-  const contiguous = idx.every((v, i) => i === 0 || v === idx[i - 1] + 1);
-  const label = (l: Level) => LEVEL_INFO[l].label;
-  if (contiguous && chosen.length > 2) return `${label(chosen[0])}–${label(chosen[chosen.length - 1])}`;
-  return chosen.map(label).join(", ");
 }

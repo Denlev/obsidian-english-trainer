@@ -27,8 +27,6 @@ export interface Settings {
   grammarLevels: Level[];
   /** Dictionary for new words in the daily lesson: the one the user opened last. */
   dailyPack: string | null;
-  /** "Подробнее" on Home is open. */
-  homeDetails: boolean;
   /** Daily lesson, step 2: test new words until this many unknown ones are found. */
   dailyFind: number;
   /** Daily lesson, step 3: a new grammar topic every day, every other day, or never. */
@@ -98,7 +96,6 @@ export function defaultData(): PluginData {
       levels: ["A1", "A2", "B1", "B2", "C1"],
       grammarLevels: ["A1", "A2", "B1", "B2", "C1"],
       dailyPack: null,
-      homeDetails: false,
       dailyFind: 10,
       dailyGrammar: "every2",
       dailyTopic: null,

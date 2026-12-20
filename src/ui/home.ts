@@ -6,9 +6,8 @@ import { languageButton } from "./language.ts";
 import { openStep } from "./daily-choice.ts";
 import { rowKey } from "../quiz.ts";
 import { wordStatus } from "../srs.ts";
-import { byLevels, LEVEL_INFO, LEVELS, levelsLabel } from "../levels.ts";
-import { normalizeWord } from "../table.ts";
-import type { Level, Pack, StudyRow } from "../types.ts";
+import { LEVEL_INFO, LEVELS } from "../levels.ts";
+import type { Level } from "../types.ts";
 import { countKnown, nextMilestone } from "../vocab.ts";
 import { vocabBands, type VocabBand } from "../vocab-test.ts";
 import { button, h, icon, progressBar, View } from "./dom.ts";
@@ -68,7 +67,7 @@ export class HomeView extends View {
         this.navItem("train", "dumbbell", this.ctx.i18n.t("training"), plan.reviews ? this.ctx.i18n.plural("cardsDue", plan.reviews) : this.ctx.i18n.t("noReviewToday"), plan.reviews),
         this.navItem("materials", "library", this.ctx.i18n.t("materials"), this.ctx.i18n.t("materialsNavDescription")),
       ]),
-      this.details([
+      h("div", { cls: "ew-stats-row" }, [
         h("section", { cls: "ew-card" }, [
           h("h3", { cls: "ew-card-title", text: this.ctx.i18n.t("trainingProgress") }),
           this.statusBar(counts, rows.length),
@@ -82,9 +81,8 @@ export class HomeView extends View {
         h("section", { cls: "ew-card" }, [
           h("h3", { cls: "ew-card-title", text: this.ctx.i18n.t("knownByLevel") }),
           this.levelBreakdown(vocab.byLevel),
-          h("p", { cls: "ew-hint", text: this.ctx.i18n.t("knownByLevelDescription") }),
+          h("p", { cls: "ew-muted ew-small", text: this.ctx.i18n.t("knownByLevelDescription") }),
         ]),
-        this.topics(rows, own),
       ]),
     );
     if (this.focusLanguage) {
@@ -194,22 +192,6 @@ export class HomeView extends View {
     ]);
   }
 
-  /** Statistics and topics, folded away so the page reads at a glance. */
-  private details(children: HTMLElement[]): HTMLElement {
-    const settings = this.ctx.data.settings;
-    const el = h("details", { cls: "ew-more" }, [
-      h("summary", { cls: "ew-more-summary" }, [icon("bar-chart-3"), h("span", { text: this.ctx.i18n.t("statsAndDictionaries") }), icon("chevron-down", "ew-icon ew-more-chevron")]),
-      h("div", { cls: "ew-more-body" }, children),
-    ]);
-    el.open = settings.homeDetails;
-    el.addEventListener("toggle", () => {
-      if (settings.homeDetails === el.open) return;
-      settings.homeDetails = el.open;
-      this.ctx.persist();
-    });
-    return el;
-  }
-
   // ---------- known words ----------
 
   private vocabCard(c: ReturnType<typeof countKnown>): HTMLElement {
@@ -255,14 +237,14 @@ export class HomeView extends View {
     ]);
   }
 
-  /** Known words per CEFR level as small bars. */
+  /** Known words per CEFR level: a thin bar and a count in each row. */
   private levelBreakdown(byLevel: Record<Level, number>): HTMLElement {
     const max = Math.max(1, ...LEVELS.map((l) => byLevel[l]));
     return h("div", { cls: "ew-lvbars", attr: { role: "img", "aria-label": LEVELS.map((l) => `${LEVEL_INFO[l].label}: ${byLevel[l]}`).join(", ") } }, LEVELS.map((l) =>
       h("div", { cls: `ew-lvbar ew-lv-${l.toLowerCase()}` }, [
-        h("div", { cls: "ew-lvbar-track" }, [h("div", { cls: "ew-lvbar-fill", style: { height: `${byLevel[l] ? Math.max(8, (byLevel[l] / max) * 100) : 0}%` } })]),
-        h("span", { cls: "ew-lvbar-count", text: String(byLevel[l]) }),
-        h("span", { cls: "ew-lvbar-label", text: LEVEL_INFO[l].label }),
+        h("span", { cls: "ew-chip ew-lv", text: LEVEL_INFO[l].label }),
+        h("div", { cls: "ew-lvbar-track" }, [h("div", { cls: "ew-lvbar-fill", style: { width: `${(byLevel[l] / max) * 100}%` } })]),
+        h("span", { cls: "ew-lvbar-count", text: this.ctx.i18n.number(byLevel[l]) }),
       ]),
     ));
   }
@@ -387,37 +369,6 @@ export class HomeView extends View {
       ]),
       bars,
       h("div", { cls: "ew-muted ew-small", text: total ? this.ctx.i18n.plural("activitySummary", total, { days: active }) : this.ctx.i18n.t("activityEmpty") }),
-    ]);
-  }
-
-  private topics(rows: StudyRow[], own: Pack[]): HTMLElement {
-    const inStudy = new Set(rows.map((r) => normalizeWord(r.word)));
-    const known = new Set(this.ctx.data.known);
-    return h("section", { cls: "ew-card" }, [
-      h("div", { cls: "ew-card-head" }, [
-        h("h3", { cls: "ew-card-title" }, [
-          h("span", { text: this.ctx.i18n.t("topics") }),
-          h("button", { cls: "ew-levels-link", text: `· ${levelsLabel(this.ctx.data.settings.levels, this.ctx.i18n)}`, attr: { type: "button", title: this.ctx.i18n.t("chooseWordLevel") }, on: { click: () => this.ctx.open("learn") } }),
-        ]),
-      ]),
-      h("div", { cls: "ew-topic-list" }, [...own, ...this.ctx.packs].map((pack) => {
-        const seen = new Set(this.ctx.data.seen[pack.id] ?? []);
-        const words = byLevels(pack.words, this.ctx.data.settings.levels);
-        const done = words.filter((w) => {
-          const k = normalizeWord(w.word);
-          return seen.has(k) || known.has(k) || (!pack.own && inStudy.has(k));
-        }).length;
-        const rowEl = h("button", { cls: "ew-topic-row", attr: { type: "button" } }, [
-          h("span", { cls: "ew-topic-emoji", text: pack.emoji }),
-          h("span", { cls: "ew-topic-row-main" }, [
-            h("span", { cls: "ew-topic-row-title" }, [h("span", { text: pack.title })]),
-            progressBar(done, words.length),
-          ]),
-          h("span", { cls: "ew-muted ew-small ew-nowrap", text: `${done} / ${words.length}` }),
-        ]);
-        rowEl.addEventListener("click", () => this.ctx.open("learn"));
-        return rowEl;
-      })),
     ]);
   }
 }
