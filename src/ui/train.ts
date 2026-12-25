@@ -15,6 +15,7 @@ import { CONTRASTS, contrastTopic, pickContrasts, studiedContrasts, type Contras
 import { hasContrast } from "../grammar-pictures.ts";
 import { pictureGrid } from "./picture.ts";
 import { exercisePictures, grammarKeyPoints } from "./grammar-key-points.ts";
+import { SharedTranslations, typedShared } from "../shared-translations.ts";
 import { isSynonym } from "../synonyms.ts";
 import { rowDetails } from "./word-details.ts";
 
@@ -43,6 +44,8 @@ interface Item {
   typed: string;
   /** A synonym was typed first: the answer gets one more try and counts as hard. */
   hinted?: boolean;
+  /** Another word with the same translation was typed: it counts, as hard, and the card names the word that was meant. */
+  shared?: string;
   /** Typed word that is still being learned: its first letters and length are shown. */
   letters?: string;
   /** "I don't remember": a mistake for the schedule, shown without blame. */
@@ -121,6 +124,8 @@ export class TrainView extends View {
   private rows: StudyRow[] = [];
   private session: Session | null = null;
   private dict = new Map<string, WordEntry>();
+  /** Words with a common translation, across all dictionaries and the word table. */
+  private shared = new SharedTranslations([]);
   private input: HTMLInputElement | null = null;
 
   private daily: boolean;
@@ -172,6 +177,7 @@ export class TrainView extends View {
     const rows = await this.ctx.readTrainRows();
     if (!this.root.isConnected) return;
     this.rows = rows.filter((row) => canTrainRow(row, this.canListen()));
+    this.shared = new SharedTranslations([...this.ctx.packs.flatMap(({ words }) => words), ...this.rows]);
     if (this.contrast) {
       const { contrast } = this;
       this.contrast = undefined;
@@ -491,12 +497,16 @@ export class TrainView extends View {
       // A phrasal verb is asked among other phrasal verbs, so the answer can't be told by its shape.
       const phrasal = row.word.trim().includes(" ");
       const like = ({ word }: StudyRow | WordEntry) => word.trim().includes(" ") === phrasal;
+      // A word with the same translation would be a second right answer.
+      const shared = this.shared.of(row);
+      const unlike = ({ word }: StudyRow | WordEntry) => !shared.has(normalizeWord(word));
+      const [mine, dict] = [others.filter(unlike), dictOthers.filter(unlike)];
       const option = (candidate: StudyRow | WordEntry) => localized && candidate.glossLanguage === language
         ? translationOption(candidate, candidate.word) : candidate.word;
       const choice = buildChoice(
         row.word,
-        others.filter(like).map(option),
-        [...dictOthers.filter(like), ...others, ...dictOthers].map(option),
+        mine.filter(like).map(option),
+        [...dict.filter(like), ...mine, ...dict].map(option),
         localized ? entryExclude(row) : [], 4, Math.random, localized ? language : this.ctx.i18n.language === "ru" ? "ru" : "en",
       );
       if (mode === "cloze") {
@@ -657,7 +667,7 @@ export class TrainView extends View {
     const key = rowKey(it.row);
     if (it.schedule && !it.retry && !s.scheduled.has(key)) {
       s.scheduled.add(key);
-      const grade: Grade = result === "wrong" ? "again" : result === "typo" || it.hinted ? "hard" : "good";
+      const grade: Grade = result === "wrong" ? "again" : result === "typo" || it.hinted || it.shared ? "hard" : "good";
       const card = await this.ctx.review(it.row.word, grade);
       if (!this.root.isConnected) return;
       it.nextLabel = dueLabel(card, undefined, this.ctx.i18n);
@@ -688,6 +698,13 @@ export class TrainView extends View {
       it.hinted = true;
       this.renderItem();
       this.input?.select();
+      return;
+    }
+    // Dictation asks for the very word that was spoken, so only a translation prompt accepts another one.
+    const other = it.mode === "type" && result !== "correct" ? typedShared(it.typed, this.shared.of(it.row)) : null;
+    if (other && (result === "wrong" || other.result === "correct")) {
+      it.shared = other.word;
+      void this.finish(it, other.result);
       return;
     }
     void this.finish(it, result);
@@ -810,6 +827,7 @@ export class TrainView extends View {
           h("span", { cls: "ew-verdict" }, [icon(it.forgot ? "rotate-ccw" : it.result === "wrong" ? "x-circle" : "check-circle-2"), h("span", { text: verdict })]),
           it.nextLabel ? h("span", { cls: "ew-chip", attr: { title: this.ctx.i18n.t("nextReviewLabel") } }, [icon("calendar-clock"), h("span", { text: it.nextLabel })]) : null,
         ]),
+        it.shared ? h("div", { text: this.ctx.i18n.t("sharedTranslation", { typed: it.shared, word: it.row.word }) }) : null,
         h("div", { cls: "ew-reveal-word" }, [
           h("span", { cls: "ew-word-sm", text: it.row.word, attr: { lang: "en" } }),
           entry?.ipa ? h("span", { cls: "ew-ipa", text: `/${entry.ipa}/` }) : null,

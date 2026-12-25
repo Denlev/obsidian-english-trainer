@@ -54,6 +54,7 @@ export const ru = {
   moreFormal: "официальнее",
   synonymFits: "По смыслу подходит",
   synonymRetry: "Но здесь нужен фразовый глагол. Попробуйте ещё раз:",
+  sharedTranslation: "«{typed}» тоже подходит по переводу. Здесь имелось в виду «{word}».",
   typo: "Почти — опечатка",
   nothingFound: "Ничего не найдено.",
   trainAction: "Тренировать",

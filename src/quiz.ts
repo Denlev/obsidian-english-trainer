@@ -97,12 +97,23 @@ export function entryExclude(entry: Pick<WordEntry, "translations" | "glossLangu
   return entry.glossLanguage === "en" ? entry.translations : [...entry.translations, ...entry.translations.map(plainTranslation)];
 }
 
+/** The equivalents are worked out only for the options a question looks at: the pools hold every word of the dictionaries. */
+class TranslationOption {
+  readonly label: string;
+  private readonly entry: Pick<WordEntry, "translations" | "glossLanguage">;
+  constructor(entry: Pick<WordEntry, "translations" | "glossLanguage">, label: string) {
+    this.entry = entry;
+    this.label = label;
+  }
+  get equivalents(): string[] { return entryExclude(this.entry); }
+}
+
 export function translationOption(
   entry: Pick<WordEntry, "translations" | "glossLanguage">,
   label: string,
 ): ChoiceOption {
   const language = entry.glossLanguage ?? "ru";
-  return language === "en" || language === "ru" ? label : { label, equivalents: entryExclude(entry) };
+  return language === "en" ? label : new TranslationOption(entry, label);
 }
 
 /** Distractor pools for a dictionary word: same pack and part of speech first. */

@@ -52,6 +52,7 @@ export const en = {
   moreFormal: "more formal",
   synonymFits: "The meaning fits",
   synonymRetry: "But this one is a phrasal verb. Try again:",
+  sharedTranslation: "“{typed}” fits this translation too. The word meant here was “{word}”.",
   typo: "Almost — a typo",
   nothingFound: "No results.",
   trainAction: "Train",

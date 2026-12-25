@@ -54,6 +54,7 @@ export const fr = {
   moreFormal: "plus soutenu",
   synonymFits: "Le sens convient",
   synonymRetry: "Mais ici, il faut un verbe à particule. Réessaie :",
+  sharedTranslation: "« {typed} » correspond aussi à cette traduction. Ici, on attendait « {word} ».",
   typo: "Presque, une faute de frappe",
   nothingFound: "Aucun résultat.",
   trainAction: "S’entraîner",

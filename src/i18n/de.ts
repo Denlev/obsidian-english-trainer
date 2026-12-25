@@ -54,6 +54,7 @@ export const de = {
   moreFormal: "formeller",
   synonymFits: "Vom Sinn her passt es",
   synonymRetry: "Aber hier brauchst du ein Phrasal Verb. Versuch es noch einmal:",
+  sharedTranslation: "„{typed}“ passt auch zu dieser Übersetzung. Gemeint war hier „{word}“.",
   typo: "Fast richtig, ein Tippfehler",
   nothingFound: "Keine Ergebnisse.",
   trainAction: "Trainieren",

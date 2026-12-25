@@ -336,3 +336,73 @@ test("typed words: a letter hint while learning, a second try after a synonym, a
   assert.doesNotMatch(forgotten.screens[1], /Неверно|Не помню/);
   assert.deepEqual(forgotten.grades, ["again"]);
 });
+
+test("choices never offer a second right answer, and a typed word with the same translation counts", async (t) => {
+  const body = new ElementStub("body");
+  const globals = {
+    document: { body, activeElement: body, createElement: (tag: string) => new ElementStub(tag), createTreeWalker: () => ({ nextNode: () => false }) },
+    Element: ElementStub,
+    HTMLInputElement: class extends ElementStub {},
+    NodeFilter: { SHOW_TEXT: 4 },
+  };
+  for (const [key, value] of Object.entries(globals)) Object.defineProperty(globalThis, key, { value, configurable: true });
+  t.after(() => {
+    for (const key of Object.keys(globals)) Reflect.deleteProperty(globalThis, key);
+  });
+  const srs = await Srs.create();
+  const settle = () => new Promise<void>((resolve) => setImmediate(resolve));
+
+  for (const [language, jail, house] of [["ru", "тюрьма", "дом"], ["es", "cárcel", "casa"], ["fr", "prison", "maison"], ["de", "Gefängnis", "Haus"], ["pt", "prisão", "casa"]] as const) {
+    const i18n = await loadI18n(language);
+    const entry = (word: string, ...translations: string[]) => ({
+      word, translations, glossLanguage: language, pos: "noun" as const, senses: [{ en: `${word}.`, ru: "" }], examples: [{ en: `The ${word} is old.`, ru: "" }],
+    });
+    // "jail" is written differently in its first dictionary; the second one shares the translation.
+    const words = [entry("prison", jail), entry("house", house), entry("river", "x1"), entry("table", "x2"), entry("window", "x3")];
+    const packs = [{ id: "a", title: "", emoji: "", description: "", words }, { id: "b", title: "", emoji: "", description: "", words: [entry("jail", jail, "x4")] },
+      { id: "c", title: "", emoji: "", description: "", words: [entry("jail", "x5")] }];
+    const row = { word: "prison", translations: [jail], glossLanguage: language, explanation: [], examples: words[0].examples, n: null };
+    // Opens the word's card at a point of the 0–1 range that picks the kind of question.
+    const open = async (random: number, stability: number) => {
+      const mock = t.mock.method(Math, "random", () => random);
+      const data = defaultData();
+      data.settings.tts = false;
+      data.cards.prison = { ...srs.review(undefined, "good", new Date(2020, 0, 1)), stability, reps: 5, dueAt: new Date(2020, 1, 1).toISOString() };
+      const grades: string[] = [];
+      const ctx: Partial<Ctx> = {
+        data, i18n, grammar: [], packs,
+        readTrainRows: async () => [row], readStudyRows: async () => [row], readOwnPacks: async () => [],
+        onChange: () => () => {},
+        review: async (_word, grade) => { grades.push(grade); return data.cards.prison; },
+      };
+      const shell = new Shell(ctx as Ctx);
+      const root = shell.root as unknown as ElementStub;
+      shell.navigate("train", true, { words: ["prison"] });
+      await settle();
+      mock.mock.restore();
+      return { shell, root, grades };
+    };
+
+    // Choosing the English word (stability 2) and filling a gap (stability 10).
+    for (const [random, stability] of [[0.5, 2], [0.9, 2], [0.5, 10], [0.65, 10]]) {
+      const { shell, root } = await open(random, stability);
+      const options = root.find((el) => el.classList.contains("ew-options"))!.textContent;
+      assert.match(options, /prison/, language);
+      assert.match(options, /house|river|table|window/, language);
+      assert.doesNotMatch(options, /jail/, language);
+      shell.destroy();
+    }
+
+    for (const [typed, grade] of [["jail", "hard"], ["prison", "good"], ["house", "again"]]) {
+      const { shell, root, grades } = await open(0.1, 60);
+      (root.find((el) => el.tag === "input") as ElementStub & { value: string }).value = typed;
+      click(root, i18n.t("check"));
+      await settle();
+      assert.deepEqual(grades, [grade], `${language}: ${typed}`);
+      const note = i18n.t("sharedTranslation", { typed: "jail", word: "prison" });
+      assert.equal(root.textContent.includes(note), typed === "jail", `${language}: ${typed}`);
+      assert.equal(root.textContent.includes(i18n.t("incorrect")), typed === "house", `${language}: ${typed}`);
+      shell.destroy();
+    }
+  }
+});

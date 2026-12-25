@@ -54,6 +54,7 @@ export const pt = {
   moreFormal: "mais formal",
   synonymFits: "O sentido está certo",
   synonymRetry: "Mas aqui é preciso um phrasal verb. Tente de novo:",
+  sharedTranslation: "“{typed}” também serve para esta tradução. Aqui a resposta esperada era “{word}”.",
   typo: "Quase! Erro de digitação",
   nothingFound: "Nenhum resultado.",
   trainAction: "Treinar",

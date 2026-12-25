@@ -54,6 +54,7 @@ export const es = {
   moreFormal: "más formal",
   synonymFits: "El significado encaja",
   synonymRetry: "Pero aquí hace falta un verbo frasal. Inténtalo otra vez:",
+  sharedTranslation: "«{typed}» también encaja con esta traducción. Aquí se buscaba «{word}».",
   typo: "Casi, hay una errata",
   nothingFound: "No se encontraron resultados.",
   trainAction: "Practicar",
